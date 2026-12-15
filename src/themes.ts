@@ -1,0 +1,21 @@
+import type { Niveau, ThemeId } from './types'
+
+export const THEMES: { id: ThemeId; nom: string; emoji: string; bg: string; text: string; ring: string }[] = [
+  { id: 'maths', nom: 'Maths', emoji: '🔢', bg: 'bg-blue-500', text: 'text-blue-600', ring: 'ring-blue-500' },
+  { id: 'francais', nom: 'Français', emoji: '📚', bg: 'bg-red-500', text: 'text-red-600', ring: 'ring-red-500' },
+  { id: 'histoire-geo', nom: 'Histoire-géo', emoji: '🌍', bg: 'bg-orange-500', text: 'text-orange-600', ring: 'ring-orange-500' },
+  { id: 'sciences', nom: 'Sciences', emoji: '🔬', bg: 'bg-green-600', text: 'text-green-700', ring: 'ring-green-600' },
+  { id: 'nature', nom: 'Nature', emoji: '🌿', bg: 'bg-yellow-500', text: 'text-yellow-700', ring: 'ring-yellow-500' },
+  { id: 'divertissement', nom: 'Divertissement', emoji: '🎬', bg: 'bg-violet-500', text: 'text-violet-600', ring: 'ring-violet-500' },
+]
+export const theme = (id: ThemeId) => THEMES.find((t) => t.id === id)!
+
+export const NIVEAUX: { niveau: Niveau; nom: string; ages: string; classe: string }[] = [
+  { niveau: 1, nom: 'Pousse', ages: '4–6 ans', classe: 'Maternelle, CP' },
+  { niveau: 2, nom: 'Explorateur', ages: '7–8 ans', classe: 'CE1, CE2' },
+  { niveau: 3, nom: 'Aventurier', ages: '9–11 ans', classe: 'CM1, CM2, 6e' },
+  { niveau: 4, nom: 'Expert', ages: '12–15 ans', classe: '5e à 3e' },
+  { niveau: 5, nom: 'Maître', ages: '16 ans et +', classe: 'Lycée, adultes' },
+]
+
+export const AVATARS = ['🦊', '🐼', '🦁', '🐸', '🐙', '🦄', '🐯', '🐧', '🐨', '🦖', '🐝', '🐬']

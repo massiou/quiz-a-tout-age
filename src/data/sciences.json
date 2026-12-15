@@ -1,0 +1,364 @@
+[
+  {
+    "id": "sci-1-0001",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi voit-on ?",
+    "choix": [
+      "Les yeux",
+      "Les oreilles",
+      "Le nez"
+    ],
+    "reponse": 0,
+    "explication": "Les yeux servent à voir, les oreilles à entendre.",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0002",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que devient la glace quand il fait chaud ?",
+    "choix": [
+      "De l'eau",
+      "Du sable",
+      "Du bois"
+    ],
+    "reponse": 0,
+    "explication": "La glace fond et redevient de l'eau.",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0003",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle saison est la plus froide ?",
+    "choix": [
+      "L'hiver",
+      "L'été",
+      "Le printemps"
+    ],
+    "reponse": 0,
+    "explication": "En hiver il fait froid, parfois il neige.",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0004",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet attire les trombones en fer ?",
+    "choix": [
+      "Un aimant",
+      "Une plume",
+      "Un ballon"
+    ],
+    "reponse": 0,
+    "explication": "L'aimant attire le fer.",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0005",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Une plante a besoin d'eau pour vivre.",
+    "reponse": true,
+    "explication": "Sans eau, une plante se dessèche.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0001",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Sur quelle planète vivons-nous ?",
+    "choix": [
+      "Mars",
+      "La Terre",
+      "Jupiter"
+    ],
+    "reponse": 1,
+    "explication": "Nous vivons sur la Terre, la troisième planète à partir du Soleil.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0002",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel organe fait circuler le sang dans le corps ?",
+    "choix": [
+      "Le cœur",
+      "Les poumons",
+      "L'estomac"
+    ],
+    "reponse": 0,
+    "explication": "Le cœur est une pompe qui envoie le sang partout dans le corps.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0003",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "À quelle température l'eau gèle-t-elle ?",
+    "choix": [
+      "0 °C",
+      "10 °C",
+      "100 °C"
+    ],
+    "reponse": 0,
+    "explication": "L'eau gèle à 0 °C et bout à 100 °C.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0004",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien avons-nous de sens ?",
+    "choix": [
+      "3",
+      "5",
+      "7"
+    ],
+    "reponse": 1,
+    "explication": "La vue, l'ouïe, l'odorat, le goût et le toucher.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0005",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La Lune produit sa propre lumière.",
+    "reponse": false,
+    "explication": "La Lune renvoie la lumière du Soleil.",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0001",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la planète la plus proche du Soleil ?",
+    "choix": [
+      "Vénus",
+      "Mercure",
+      "Mars",
+      "La Terre"
+    ],
+    "reponse": 1,
+    "explication": "Mercure est la plus petite planète et la plus proche du Soleil.",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0002",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel gaz les plantes absorbent-elles pour faire la photosynthèse ?",
+    "choix": [
+      "L'oxygène",
+      "Le dioxyde de carbone",
+      "L'azote",
+      "L'hélium"
+    ],
+    "reponse": 1,
+    "explication": "Elles absorbent du CO₂ et rejettent de l'oxygène.",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0003",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'os compte environ le squelette d'un adulte ?",
+    "choix": [
+      "106",
+      "206",
+      "306",
+      "406"
+    ],
+    "reponse": 1,
+    "explication": "Un adulte a 206 os.",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0004",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels sont les trois états de l'eau ?",
+    "choix": [
+      "Solide, liquide, gazeux",
+      "Chaud, froid, tiède",
+      "Dur, mou, liquide",
+      "Glace, neige, pluie"
+    ],
+    "reponse": 0,
+    "explication": "Glace (solide), eau (liquide) et vapeur (gaz).",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0005",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le son va plus vite que la lumière.",
+    "reponse": false,
+    "explication": "La lumière est bien plus rapide : on voit l'éclair avant d'entendre le tonnerre.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0001",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la formule chimique de l'eau ?",
+    "choix": [
+      "HO",
+      "H₂O",
+      "O₂H",
+      "H₂O₂"
+    ],
+    "reponse": 1,
+    "explication": "Deux atomes d'hydrogène et un atome d'oxygène.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0002",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle partie de la cellule contient l'ADN ?",
+    "choix": [
+      "La membrane",
+      "Le noyau",
+      "Le cytoplasme",
+      "La paroi"
+    ],
+    "reponse": 1,
+    "explication": "Chez les animaux et les plantes, l'ADN est rangé dans le noyau.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0003",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'unité de mesure d'une force ?",
+    "choix": [
+      "Le joule",
+      "Le newton",
+      "Le watt",
+      "Le pascal"
+    ],
+    "reponse": 1,
+    "explication": "Le newton, en hommage à Isaac Newton.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0004",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est environ la vitesse de la lumière ?",
+    "choix": [
+      "300 km/s",
+      "3 000 km/s",
+      "300 000 km/s",
+      "3 millions de km/s"
+    ],
+    "reponse": 2,
+    "explication": "Environ 300 000 km par seconde.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0005",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les globules rouges transportent l'oxygène dans le sang.",
+    "reponse": true,
+    "explication": "Grâce à l'hémoglobine qu'ils contiennent.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0001",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le symbole chimique du potassium ?",
+    "choix": [
+      "P",
+      "Po",
+      "K",
+      "Pt"
+    ],
+    "reponse": 2,
+    "explication": "K vient du latin kalium.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0002",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a formulé la théorie de la relativité ?",
+    "choix": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Niels Bohr",
+      "Marie Curie"
+    ],
+    "reponse": 1,
+    "explication": "Einstein : relativité restreinte en 1905, générale en 1915.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0003",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pH d'une solution neutre à 25 °C ?",
+    "choix": [
+      "0",
+      "7",
+      "10",
+      "14"
+    ],
+    "reponse": 1,
+    "explication": "En dessous de 7 c'est acide, au-dessus c'est basique.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0004",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de chromosomes contient une cellule humaine (hors cellules reproductrices) ?",
+    "choix": [
+      "23",
+      "46",
+      "48",
+      "64"
+    ],
+    "reponse": 1,
+    "explication": "46 chromosomes, soit 23 paires.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0005",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Marie Curie a reçu deux prix Nobel.",
+    "reponse": true,
+    "explication": "Physique en 1903 et chimie en 1911.",
+    "valide": true
+  }
+]

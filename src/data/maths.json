@@ -1,0 +1,366 @@
+[
+  {
+    "id": "math-1-0001",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de doigts sur une main ?",
+    "choix": [
+      "4",
+      "5",
+      "6"
+    ],
+    "reponse": 1,
+    "explication": "Une main a 5 doigts, et les deux mains en ont 10.",
+    "valide": true
+  },
+  {
+    "id": "math-1-0002",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle forme a une roue ?",
+    "choix": [
+      "Un carré",
+      "Un rond",
+      "Un triangle"
+    ],
+    "reponse": 1,
+    "explication": "Une roue est ronde : c'est grâce à sa forme qu'elle peut rouler.",
+    "valide": true
+  },
+  {
+    "id": "math-1-0003",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 2 + 1 ?",
+    "choix": [
+      "2",
+      "3",
+      "4"
+    ],
+    "reponse": 1,
+    "explication": "Si on a 2 billes et qu'on en ajoute 1, on en a 3.",
+    "valide": true
+  },
+  {
+    "id": "math-1-0004",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de côtés a un triangle ?",
+    "choix": [
+      "3",
+      "4",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "« Tri » veut dire trois : un triangle a 3 côtés.",
+    "valide": true
+  },
+  {
+    "id": "math-1-0005",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "5 est plus grand que 3.",
+    "reponse": true,
+    "explication": "Quand on compte, 5 vient après 3 : 3, 4, 5.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0001",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 7 × 3 ?",
+    "choix": [
+      "18",
+      "21",
+      "24",
+      "27"
+    ],
+    "reponse": 1,
+    "explication": "7 × 3 = 7 + 7 + 7 = 21.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0002",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 45 + 38 ?",
+    "choix": [
+      "73",
+      "83",
+      "84",
+      "93"
+    ],
+    "reponse": 1,
+    "explication": "40 + 30 = 70, 5 + 8 = 13, et 70 + 13 = 83.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0003",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien y a-t-il de centimètres dans 1 mètre ?",
+    "choix": [
+      "10",
+      "100",
+      "1 000"
+    ],
+    "reponse": 1,
+    "explication": "1 mètre = 100 centimètres.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0004",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien y a-t-il de minutes dans une heure ?",
+    "choix": [
+      "30",
+      "60",
+      "100"
+    ],
+    "reponse": 1,
+    "explication": "Une heure dure 60 minutes.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0005",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Un carré a 4 côtés de même longueur.",
+    "reponse": true,
+    "explication": "C'est ce qui le distingue du rectangle, dont les côtés peuvent être différents.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0001",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font les 3/4 de 20 ?",
+    "choix": [
+      "5",
+      "12",
+      "15",
+      "16"
+    ],
+    "reponse": 2,
+    "explication": "Un quart de 20, c'est 5, donc trois quarts font 15.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0002",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le périmètre d'un carré de 6 cm de côté ?",
+    "choix": [
+      "12 cm",
+      "18 cm",
+      "24 cm",
+      "36 cm"
+    ],
+    "reponse": 2,
+    "explication": "Périmètre = 4 × 6 cm = 24 cm.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0003",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 2,5 + 1,75 ?",
+    "choix": [
+      "3,25",
+      "3,8",
+      "4,25",
+      "4,3"
+    ],
+    "reponse": 2,
+    "explication": "2,50 + 1,75 = 4,25.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0004",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de degrés mesure un angle droit ?",
+    "choix": [
+      "45°",
+      "90°",
+      "180°",
+      "360°"
+    ],
+    "reponse": 1,
+    "explication": "Un angle droit mesure 90°, comme le coin d'une feuille.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0005",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Tout nombre qui se termine par 0 est divisible par 5.",
+    "reponse": true,
+    "explication": "Un nombre est divisible par 5 s'il se termine par 0 ou par 5.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0001",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut 2 puissance 5 ?",
+    "choix": [
+      "10",
+      "25",
+      "32",
+      "64"
+    ],
+    "reponse": 2,
+    "explication": "2 × 2 × 2 × 2 × 2 = 32.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0002",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Si 3x + 5 = 20, combien vaut x ?",
+    "choix": [
+      "3",
+      "5",
+      "6",
+      "15"
+    ],
+    "reponse": 1,
+    "explication": "3x = 20 − 5 = 15, donc x = 15 ÷ 3 = 5.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0003",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Un triangle rectangle a des côtés de 3 cm et 4 cm autour de l'angle droit. Combien mesure l'hypoténuse ?",
+    "choix": [
+      "5 cm",
+      "6 cm",
+      "7 cm",
+      "12 cm"
+    ],
+    "reponse": 0,
+    "explication": "Pythagore : 3² + 4² = 9 + 16 = 25, et √25 = 5.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0004",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la somme des angles d'un triangle ?",
+    "choix": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "reponse": 1,
+    "explication": "Dans tout triangle, la somme des trois angles vaut 180°.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0005",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "(−3) × (−4) = −12.",
+    "reponse": false,
+    "explication": "Moins par moins donne plus : (−3) × (−4) = 12.",
+    "valide": true
+  },
+  {
+    "id": "math-5-0001",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de x² ?",
+    "choix": [
+      "x",
+      "2x",
+      "x²/2",
+      "2"
+    ],
+    "reponse": 1,
+    "explication": "La dérivée de xⁿ est n·xⁿ⁻¹, donc celle de x² est 2x.",
+    "valide": true
+  },
+  {
+    "id": "math-5-0002",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien y a-t-il de nombres premiers entre 1 et 20 ?",
+    "choix": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "reponse": 2,
+    "explication": "2, 3, 5, 7, 11, 13, 17 et 19 : il y en a 8.",
+    "valide": true
+  },
+  {
+    "id": "math-5-0003",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la valeur approchée de π ?",
+    "choix": [
+      "3,12",
+      "3,14",
+      "3,16",
+      "3,41"
+    ],
+    "reponse": 1,
+    "explication": "π ≈ 3,14159…",
+    "valide": true
+  },
+  {
+    "id": "math-5-0004",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut log₁₀(1 000) ?",
+    "choix": [
+      "2",
+      "3",
+      "10",
+      "100"
+    ],
+    "reponse": 1,
+    "explication": "10³ = 1 000, donc log₁₀(1 000) = 3.",
+    "valide": true
+  },
+  {
+    "id": "math-5-0005",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "√2 est un nombre rationnel.",
+    "reponse": false,
+    "explication": "√2 ne peut pas s'écrire sous forme de fraction : il est irrationnel.",
+    "valide": true
+  }
+]

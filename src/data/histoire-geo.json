@@ -1,0 +1,364 @@
+[
+  {
+    "id": "geo-1-0001",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Paris est la capitale de quel pays ?",
+    "choix": [
+      "La France",
+      "L'Espagne",
+      "L'Italie"
+    ],
+    "reponse": 0,
+    "explication": "Paris est la capitale de la France.",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0002",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Au Moyen Âge, qui habitait dans un château fort ?",
+    "choix": [
+      "Un seigneur",
+      "Un astronaute",
+      "Un cow-boy"
+    ],
+    "reponse": 0,
+    "explication": "Le seigneur vivait dans son château fort avec sa famille et ses chevaliers.",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0003",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelles sont les couleurs du drapeau français ?",
+    "choix": [
+      "Bleu, blanc, rouge",
+      "Vert, blanc, rouge",
+      "Bleu, jaune, rouge"
+    ],
+    "reponse": 0,
+    "explication": "Le drapeau français est bleu, blanc, rouge.",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0004",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où trouve-t-on du sable et des vagues ?",
+    "choix": [
+      "À la plage",
+      "À la montagne",
+      "En forêt"
+    ],
+    "reponse": 0,
+    "explication": "La plage est au bord de la mer, avec ses vagues.",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0005",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "vf",
+    "question": "La Terre est ronde.",
+    "reponse": true,
+    "explication": "La Terre a la forme d'une boule.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0001",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a été le premier homme à marcher sur la Lune ?",
+    "choix": [
+      "Neil Armstrong",
+      "Thomas Pesquet",
+      "Youri Gagarine"
+    ],
+    "reponse": 0,
+    "explication": "Neil Armstrong a marché sur la Lune en 1969.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0002",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la capitale de l'Espagne ?",
+    "choix": [
+      "Barcelone",
+      "Madrid",
+      "Séville"
+    ],
+    "reponse": 1,
+    "explication": "Madrid est la capitale de l'Espagne.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0003",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la grande tour en fer de Paris ?",
+    "choix": [
+      "La tour Eiffel",
+      "La tour de Pise",
+      "Big Ben"
+    ],
+    "reponse": 0,
+    "explication": "La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0004",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle mer borde le sud de la France ?",
+    "choix": [
+      "La mer Méditerranée",
+      "La mer du Nord",
+      "La mer Rouge"
+    ],
+    "reponse": 0,
+    "explication": "Marseille et Nice sont au bord de la Méditerranée.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0005",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les hommes préhistoriques peignaient sur les murs des grottes.",
+    "reponse": true,
+    "explication": "Comme dans la grotte de Lascaux, il y a environ 20 000 ans.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0001",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel fleuve traverse Paris ?",
+    "choix": [
+      "La Loire",
+      "La Seine",
+      "Le Rhône",
+      "La Garonne"
+    ],
+    "reponse": 1,
+    "explication": "La Seine traverse Paris d'est en ouest.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0002",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a été sacré empereur des Français en 1804 ?",
+    "choix": [
+      "Louis XIV",
+      "Napoléon Ier",
+      "Charlemagne",
+      "Clovis"
+    ],
+    "reponse": 1,
+    "explication": "Napoléon Bonaparte devient Napoléon Ier en 1804.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0003",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel roi était surnommé le Roi-Soleil ?",
+    "choix": [
+      "Louis XIV",
+      "Louis XVI",
+      "Henri IV",
+      "François Ier"
+    ],
+    "reponse": 0,
+    "explication": "Louis XIV a fait construire le château de Versailles.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0004",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le plus long fleuve de France ?",
+    "choix": [
+      "La Seine",
+      "La Loire",
+      "Le Rhône",
+      "La Garonne"
+    ],
+    "reponse": 1,
+    "explication": "La Loire mesure environ 1 000 km.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0005",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Jules Ferry a rendu l'école gratuite, laïque et obligatoire.",
+    "reponse": true,
+    "explication": "Ce sont les lois Jules Ferry de 1881 et 1882.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0001",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année a eu lieu la prise de la Bastille ?",
+    "choix": [
+      "1515",
+      "1789",
+      "1848",
+      "1914"
+    ],
+    "reponse": 1,
+    "explication": "Le 14 juillet 1789, début de la Révolution française.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0002",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la capitale de l'Australie ?",
+    "choix": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "reponse": 2,
+    "explication": "Canberra a été choisie comme compromis entre Sydney et Melbourne.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0003",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année a commencé la Première Guerre mondiale ?",
+    "choix": [
+      "1870",
+      "1914",
+      "1918",
+      "1939"
+    ],
+    "reponse": 1,
+    "explication": "Elle a duré de 1914 à 1918.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0004",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le plus grand océan du monde ?",
+    "choix": [
+      "L'Atlantique",
+      "L'océan Indien",
+      "Le Pacifique",
+      "L'Arctique"
+    ],
+    "reponse": 2,
+    "explication": "Le Pacifique couvre environ un tiers de la surface de la Terre.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0005",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le mur de Berlin est tombé en 1989.",
+    "reponse": true,
+    "explication": "Le 9 novembre 1989.",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0001",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité a fondé la Communauté économique européenne en 1957 ?",
+    "choix": [
+      "Le traité de Versailles",
+      "Le traité de Rome",
+      "Le traité de Maastricht",
+      "Le traité de Lisbonne"
+    ],
+    "reponse": 1,
+    "explication": "Le traité de Rome a été signé le 25 mars 1957.",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0002",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a été le premier président de la Ve République ?",
+    "choix": [
+      "Georges Pompidou",
+      "Charles de Gaulle",
+      "René Coty",
+      "Vincent Auriol"
+    ],
+    "reponse": 1,
+    "explication": "Charles de Gaulle, élu en décembre 1958.",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0003",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a la plus grande superficie ?",
+    "choix": [
+      "Le Canada",
+      "La Chine",
+      "La Russie",
+      "Les États-Unis"
+    ],
+    "reponse": 2,
+    "explication": "La Russie couvre environ 17 millions de km².",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0004",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle civilisation a construit le Machu Picchu ?",
+    "choix": [
+      "Les Aztèques",
+      "Les Mayas",
+      "Les Incas",
+      "Les Olmèques"
+    ],
+    "reponse": 2,
+    "explication": "Le Machu Picchu, au Pérou, a été bâti par les Incas au XVe siècle.",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0005",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'édit de Nantes a été signé par Louis XIV.",
+    "reponse": false,
+    "explication": "Il a été signé par Henri IV en 1598 ; Louis XIV l'a révoqué en 1685.",
+    "valide": true
+  }
+]

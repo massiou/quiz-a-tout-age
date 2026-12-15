@@ -1,0 +1,11 @@
+import type { Question } from '../types'
+import maths from './maths.json'
+import francais from './francais.json'
+import histoireGeo from './histoire-geo.json'
+import sciences from './sciences.json'
+import nature from './nature.json'
+import divertissement from './divertissement.json'
+
+export const QUESTIONS = [
+  ...maths, ...francais, ...histoireGeo, ...sciences, ...nature, ...divertissement,
+] as Question[]

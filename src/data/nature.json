@@ -1,0 +1,364 @@
+[
+  {
+    "id": "nat-1-0001",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal fait « meuh » ?",
+    "choix": [
+      "La vache",
+      "Le chien",
+      "Le canard"
+    ],
+    "reponse": 0,
+    "explication": "La vache meugle : « meuh » !",
+    "valide": true
+  },
+  {
+    "id": "nat-1-0002",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal a une trompe ?",
+    "choix": [
+      "L'éléphant",
+      "La girafe",
+      "Le lion"
+    ],
+    "reponse": 0,
+    "explication": "L'éléphant se sert de sa trompe pour boire et attraper la nourriture.",
+    "valide": true
+  },
+  {
+    "id": "nat-1-0003",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur sont les feuilles des arbres au printemps ?",
+    "choix": [
+      "Vertes",
+      "Bleues",
+      "Violettes"
+    ],
+    "reponse": 0,
+    "explication": "Au printemps les feuilles sont vertes ; en automne elles jaunissent.",
+    "valide": true
+  },
+  {
+    "id": "nat-1-0004",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui fabrique le miel ?",
+    "choix": [
+      "Les abeilles",
+      "Les fourmis",
+      "Les papillons"
+    ],
+    "reponse": 0,
+    "explication": "Les abeilles fabriquent le miel avec le nectar des fleurs.",
+    "valide": true
+  },
+  {
+    "id": "nat-1-0005",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le poussin sort d'un œuf.",
+    "reponse": true,
+    "explication": "La poule couve l'œuf, puis le poussin casse la coquille.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0001",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit de la vache ?",
+    "choix": [
+      "Le poulain",
+      "Le veau",
+      "L'agneau"
+    ],
+    "reponse": 1,
+    "explication": "Le poulain est le petit du cheval, l'agneau celui du mouton.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0002",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que devient une chenille ?",
+    "choix": [
+      "Un papillon",
+      "Une abeille",
+      "Une coccinelle"
+    ],
+    "reponse": 0,
+    "explication": "La chenille fabrique un cocon puis devient papillon.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0003",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le plus grand animal du monde ?",
+    "choix": [
+      "L'éléphant",
+      "La baleine bleue",
+      "La girafe"
+    ],
+    "reponse": 1,
+    "explication": "La baleine bleue peut mesurer plus de 25 mètres.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0004",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de pattes a une araignée ?",
+    "choix": [
+      "6",
+      "8",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "L'araignée a 8 pattes : ce n'est pas un insecte.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0005",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La chauve-souris est un oiseau.",
+    "reponse": false,
+    "explication": "C'est un mammifère qui vole.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0001",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un animal qui mange uniquement des plantes ?",
+    "choix": [
+      "Carnivore",
+      "Herbivore",
+      "Omnivore",
+      "Insectivore"
+    ],
+    "reponse": 1,
+    "explication": "Herbivore : qui mange de l'herbe et des plantes.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0002",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'animal terrestre le plus rapide ?",
+    "choix": [
+      "Le lion",
+      "Le guépard",
+      "L'antilope",
+      "Le cheval"
+    ],
+    "reponse": 1,
+    "explication": "Le guépard peut dépasser 100 km/h en pointe.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0003",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de pattes a un insecte ?",
+    "choix": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Tous les insectes ont 6 pattes.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0004",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel arbre produit les glands ?",
+    "choix": [
+      "Le chêne",
+      "Le sapin",
+      "Le bouleau",
+      "Le marronnier"
+    ],
+    "reponse": 0,
+    "explication": "Le gland est le fruit du chêne.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0005",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le dauphin est un poisson.",
+    "reponse": false,
+    "explication": "C'est un mammifère : il respire de l'air et allaite ses petits.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0001",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la transformation du têtard en grenouille ?",
+    "choix": [
+      "La photosynthèse",
+      "La métamorphose",
+      "La mue",
+      "La germination"
+    ],
+    "reponse": 1,
+    "explication": "La métamorphose transforme complètement le corps de l'animal.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0002",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Lequel de ces animaux est un marsupial ?",
+    "choix": [
+      "Le koala",
+      "Le panda",
+      "Le paresseux",
+      "Le raton laveur"
+    ],
+    "reponse": 0,
+    "explication": "Comme le kangourou, le koala porte son petit dans une poche.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0003",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la plus grande forêt tropicale du monde ?",
+    "choix": [
+      "La forêt du Congo",
+      "L'Amazonie",
+      "Bornéo",
+      "La taïga"
+    ],
+    "reponse": 1,
+    "explication": "L'Amazonie s'étend sur 9 pays d'Amérique du Sud.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0004",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de cœurs a une pieuvre ?",
+    "choix": [
+      "1",
+      "2",
+      "3",
+      "8"
+    ],
+    "reponse": 2,
+    "explication": "Deux cœurs pour les branchies et un pour le reste du corps.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0005",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les champignons sont des végétaux.",
+    "reponse": false,
+    "explication": "Ils forment un règne à part, celui des fungi.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0001",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'étude des insectes ?",
+    "choix": [
+      "L'ornithologie",
+      "L'entomologie",
+      "L'herpétologie",
+      "L'ichtyologie"
+    ],
+    "reponse": 1,
+    "explication": "Ornithologie : oiseaux ; herpétologie : reptiles ; ichtyologie : poissons.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0002",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre est surnommé « fossile vivant » ?",
+    "choix": [
+      "Le ginkgo",
+      "Le chêne",
+      "Le baobab",
+      "Le séquoia"
+    ],
+    "reponse": 0,
+    "explication": "Le ginkgo existait déjà à l'époque des dinosaures.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0003",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère terrestre a la plus longue gestation ?",
+    "choix": [
+      "La baleine",
+      "L'éléphant",
+      "La girafe",
+      "Le rhinocéros"
+    ],
+    "reponse": 1,
+    "explication": "La gestation de l'éléphante dure environ 22 mois.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0004",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la principale cause du blanchissement des coraux ?",
+    "choix": [
+      "La hausse de la température de l'eau",
+      "Les requins",
+      "La marée basse",
+      "La pleine lune"
+    ],
+    "reponse": 0,
+    "explication": "L'eau trop chaude fait fuir les algues qui nourrissent et colorent le corail.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0005",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les abeilles communiquent entre elles par une danse.",
+    "reponse": true,
+    "explication": "Leur danse indique la direction et la distance des fleurs.",
+    "valide": true
+  }
+]

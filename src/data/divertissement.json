@@ -1,0 +1,364 @@
+[
+  {
+    "id": "div-1-0001",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un ballon rond et des buts ?",
+    "choix": [
+      "Le football",
+      "Le tennis",
+      "Le judo"
+    ],
+    "reponse": 0,
+    "explication": "Au football, on marque en envoyant le ballon dans le but.",
+    "valide": true
+  },
+  {
+    "id": "div-1-0002",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel instrument a des touches noires et blanches ?",
+    "choix": [
+      "Le piano",
+      "La guitare",
+      "Le tambour"
+    ],
+    "reponse": 0,
+    "explication": "Un piano classique a 88 touches.",
+    "valide": true
+  },
+  {
+    "id": "div-1-0003",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de faces a un dé classique ?",
+    "choix": [
+      "4",
+      "6",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "Un dé a 6 faces, numérotées de 1 à 6.",
+    "valide": true
+  },
+  {
+    "id": "div-1-0004",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans le conte, qui perd sa pantoufle de verre au bal ?",
+    "choix": [
+      "Cendrillon",
+      "Blanche-Neige",
+      "Raiponce"
+    ],
+    "reponse": 0,
+    "explication": "Le prince retrouve Cendrillon grâce à sa pantoufle.",
+    "valide": true
+  },
+  {
+    "id": "div-1-0005",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Un violon a des cordes.",
+    "reponse": true,
+    "explication": "Le violon a 4 cordes qu'on frotte avec un archet.",
+    "valide": true
+  },
+  {
+    "id": "div-2-0001",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
+    "choix": [
+      "9",
+      "11",
+      "15"
+    ],
+    "reponse": 1,
+    "explication": "11 joueurs, dont le gardien de but.",
+    "valide": true
+  },
+  {
+    "id": "div-2-0002",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la marionnette en bois dont le nez s'allonge quand il ment ?",
+    "choix": [
+      "Pinocchio",
+      "Peter Pan",
+      "Tintin"
+    ],
+    "reponse": 0,
+    "explication": "Pinocchio a été sculpté par Geppetto.",
+    "valide": true
+  },
+  {
+    "id": "div-2-0003",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le chien de Tintin ?",
+    "choix": [
+      "Milou",
+      "Idéfix",
+      "Rantanplan"
+    ],
+    "reponse": 0,
+    "explication": "Idéfix est le chien d'Obélix, Rantanplan celui de Lucky Luke.",
+    "valide": true
+  },
+  {
+    "id": "div-2-0004",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle course cycliste traverse la France chaque été ?",
+    "choix": [
+      "Le Tour de France",
+      "Le Dakar",
+      "Les 24 Heures du Mans"
+    ],
+    "reponse": 0,
+    "explication": "Le Tour de France existe depuis 1903.",
+    "valide": true
+  },
+  {
+    "id": "div-2-0005",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Astérix est un Gaulois.",
+    "reponse": true,
+    "explication": "Il vit dans un petit village qui résiste aux Romains.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0001",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de cases a un échiquier ?",
+    "choix": [
+      "36",
+      "49",
+      "64",
+      "100"
+    ],
+    "reponse": 2,
+    "explication": "8 lignes × 8 colonnes = 64 cases.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0002",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+    "choix": [
+      "2 ans",
+      "3 ans",
+      "4 ans",
+      "5 ans"
+    ],
+    "reponse": 2,
+    "explication": "Tous les 4 ans, comme les Jeux d'hiver, en décalé de 2 ans.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0003",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel compositeur, devenu sourd, a écrit la 9e symphonie ?",
+    "choix": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Chopin"
+    ],
+    "reponse": 1,
+    "explication": "Beethoven a composé sa 9e symphonie alors qu'il était presque totalement sourd.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0004",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « La Joconde » ?",
+    "choix": [
+      "Michel-Ange",
+      "Léonard de Vinci",
+      "Picasso",
+      "Van Gogh"
+    ],
+    "reponse": 1,
+    "explication": "La Joconde est exposée au musée du Louvre.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0005",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Au tennis, le point qui suit 15 s'appelle 30.",
+    "reponse": true,
+    "explication": "On compte 15, 30, puis 40.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0001",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel peintre s'est coupé une partie de l'oreille ?",
+    "choix": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Paul Cézanne",
+      "Paul Gauguin"
+    ],
+    "reponse": 1,
+    "explication": "Van Gogh, en 1888, à Arles.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0002",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de points vaut un essai au rugby à XV ?",
+    "choix": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "reponse": 2,
+    "explication": "Un essai vaut 5 points, la transformation en ajoute 2.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0003",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a réalisé le film « E.T. l'extra-terrestre » ?",
+    "choix": [
+      "George Lucas",
+      "Steven Spielberg",
+      "James Cameron",
+      "Tim Burton"
+    ],
+    "reponse": 1,
+    "explication": "Steven Spielberg, en 1982.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0004",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel groupe chantait « Yellow Submarine » ?",
+    "choix": [
+      "The Beatles",
+      "The Rolling Stones",
+      "Queen",
+      "ABBA"
+    ],
+    "reponse": 0,
+    "explication": "Une chanson des Beatles de 1966.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0005",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes en 1896.",
+    "reponse": true,
+    "explication": "À l'initiative de Pierre de Coubertin.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0001",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a composé le « Boléro » ?",
+    "choix": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Georges Bizet"
+    ],
+    "reponse": 1,
+    "explication": "Maurice Ravel, en 1928.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0002",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé le film « Les Quatre Cents Coups » ?",
+    "choix": [
+      "Jean-Luc Godard",
+      "François Truffaut",
+      "Claude Chabrol",
+      "Éric Rohmer"
+    ],
+    "reponse": 1,
+    "explication": "François Truffaut, en 1959, un film fondateur de la Nouvelle Vague.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0003",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a fondé le cubisme avec Georges Braque ?",
+    "choix": [
+      "Pablo Picasso",
+      "Henri Matisse",
+      "Salvador Dalí",
+      "Joan Miró"
+    ],
+    "reponse": 0,
+    "explication": "Picasso et Braque ont inventé le cubisme vers 1907-1908.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0004",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région du monde est né le tango ?",
+    "choix": [
+      "Au Brésil",
+      "En Espagne",
+      "Autour du Río de la Plata (Argentine, Uruguay)",
+      "À Cuba"
+    ],
+    "reponse": 2,
+    "explication": "Le tango est né à Buenos Aires et Montevideo à la fin du XIXe siècle.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0005",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Festival de Cannes décerne la Palme d'or.",
+    "reponse": true,
+    "explication": "C'est la récompense suprême du festival.",
+    "valide": true
+  }
+]

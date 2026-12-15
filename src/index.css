@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html, body, #root { min-height: 100%; }
+body {
+  font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, sans-serif;
+  background: #eef2ff;
+  color: #1e1b4b;
+  -webkit-tap-highlight-color: transparent;
+}
+button { cursor: pointer; }
+button:disabled { cursor: default; }
