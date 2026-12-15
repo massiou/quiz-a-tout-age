@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { AVATARS, NIVEAUX } from '../themes'
+import { niveauPourAge } from '../banque'
 import type { Joueur, Niveau } from '../types'
 
 const MAX = 6
@@ -18,14 +19,22 @@ export function Joueurs(props: {
   const [nom, setNom] = useState('')
   const [avatar, setAvatar] = useState(AVATARS[joueurs.length % AVATARS.length])
   const [niveau, setNiveau] = useState<Niveau>(3)
+  const [age, setAge] = useState('')
+  const changerAge = (v: string) => {
+    setAge(v)
+    const n = Number(v)
+    if (v && Number.isInteger(n) && n >= 3 && n <= 120) setNiveau(niveauPourAge(n))
+  }
 
   const ajouter = () => {
     const n = nom.trim()
     if (!n) return
-    const j: Joueur = { id: crypto.randomUUID(), nom: n, avatar, niveau }
+    const a = Number(age)
+    const j: Joueur = { id: crypto.randomUUID(), nom: n, avatar, niveau, ...(age && a > 0 ? { age: a } : {}) }
     const sel = mode === 'solo' ? [j.id] : selection.length < max ? [...selection, j.id] : selection
     onChange([...joueurs, j], sel)
     setNom('')
+    setAge('')
     setAvatar(AVATARS[(joueurs.length + 1) % AVATARS.length])
   }
   const basculer = (id: string) => {
@@ -60,7 +69,7 @@ export function Joueurs(props: {
                   <span className="text-4xl">{j.avatar}</span>
                   <span>
                     <span className="block text-xl font-bold">{j.nom}</span>
-                    <span className="text-sm text-indigo-900/60">Niveau {j.niveau} · {nv.nom} ({nv.ages})</span>
+                    <span className="text-sm text-indigo-900/60">{j.age ? `${j.age} ans · ` : ''}Niveau {j.niveau} · {nv.nom} ({nv.ages})</span>
                   </span>
                 </button>
                 <div className="flex items-center gap-1">
@@ -84,6 +93,19 @@ export function Joueurs(props: {
           maxLength={16}
           className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-xl outline-none focus:border-indigo-500"
         />
+        <label className="flex items-center gap-3">
+          <span className="font-bold">Âge</span>
+          <input
+            value={age}
+            onChange={(e) => changerAge(e.target.value.replace(/\D/g, ''))}
+            inputMode="numeric"
+            placeholder="ans"
+            maxLength={3}
+            aria-label="Âge"
+            className="w-24 rounded-xl border-2 border-indigo-200 bg-white px-3 py-2 text-xl outline-none focus:border-indigo-500"
+          />
+          <span className="text-sm text-indigo-900/60">facultatif, choisit le niveau tout seul</span>
+        </label>
         <div className="flex flex-wrap gap-2">
           {AVATARS.map((a) => (
             <button key={a} onClick={() => setAvatar(a)} className={`h-12 w-12 rounded-xl text-3xl ${a === avatar ? 'bg-indigo-200 ring-2 ring-indigo-500' : 'bg-white'}`}>

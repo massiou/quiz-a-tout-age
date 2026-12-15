@@ -1,7 +1,10 @@
-import type { Joueur, Niveau } from './types'
+import type { Joueur, Niveau, PartieJouee, Question } from './types'
 
 const CLE_JOUEURS = 'quiz.joueurs'
 const CLE_RECORDS = 'quiz.records'
+const CLE_HISTORIQUE = 'quiz.historique'
+const CLE_PERSO = 'quiz.questionsPerso'
+const MAX_HISTORIQUE = 500
 
 function lire<T>(cle: string, defaut: T): T {
   try {
@@ -35,3 +38,21 @@ export function enregistrerRecord(nom: string, niveau: Niveau, score: number): b
   ecrire(CLE_RECORDS, records)
   return true
 }
+
+export const chargerHistorique = () => lire<PartieJouee[]>(CLE_HISTORIQUE, [])
+export function ajouterHistorique(parties: PartieJouee[]) {
+  ecrire(CLE_HISTORIQUE, [...chargerHistorique(), ...parties].slice(-MAX_HISTORIQUE))
+}
+export function effacerHistorique(joueurId: string) {
+  ecrire(CLE_HISTORIQUE, chargerHistorique().filter((p) => p.joueurId !== joueurId))
+}
+
+/** Questions ajoutées ou corrigées dans l'éditeur, gardées sur cet appareil. */
+export interface QuestionsPerso {
+  /** Questions nouvelles ou versions corrigées, indexées par id. */
+  questions: Record<string, Question>
+  /** Ids des questions de base retirées du jeu. */
+  masquees: string[]
+}
+export const chargerPerso = () => lire<QuestionsPerso>(CLE_PERSO, { questions: {}, masquees: [] })
+export const sauverPerso = (p: QuestionsPerso) => ecrire(CLE_PERSO, p)

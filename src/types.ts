@@ -8,7 +8,10 @@ interface QuestionBase {
   question: string
   explication: string
   image?: string | null
+  /** Lien vers l'article Wikipédia qui confirme la réponse, ou 'calcul' / 'langue' / 'evident'. */
   source?: string
+  /** Mots qui doivent figurer dans l'article source (vérification automatique). */
+  verif?: string[]
   valide: boolean
 }
 export interface QuestionQcm extends QuestionBase { type: 'qcm'; choix: string[]; reponse: number }
@@ -17,7 +20,25 @@ export interface QuestionVf extends QuestionBase { type: 'vf'; reponse: boolean 
 export interface QuestionSaisie extends QuestionBase { type: 'saisie'; reponse: string; variantes?: string[] }
 export type Question = QuestionQcm | QuestionVf | QuestionSaisie
 
-export interface Joueur { id: string; nom: string; avatar: string; niveau: Niveau }
+export interface Joueur {
+  id: string
+  nom: string
+  avatar: string
+  niveau: Niveau
+  /** Âge en années, facultatif : sert à proposer un niveau. */
+  age?: number
+}
+
+/** Résumé d'une partie, gardé dans l'historique du joueur (sur l'appareil). */
+export interface PartieJouee {
+  date: string
+  joueurId: string
+  mode: 'famille' | 'solo'
+  niveau: Niveau
+  bonnes: number
+  total: number
+  parTheme: Partial<Record<ThemeId, { bonnes: number; total: number }>>
+}
 
 export interface Reglages {
   mode: 'famille' | 'solo'

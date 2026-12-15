@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { NIVEAUX, theme } from '../themes'
 import { BONUS_MS, dureeChrono, scores, verifierSaisie } from '../game'
+import { libelleSource } from '../banque'
 import { arreterLecture, lire, texteALire, voixDisponible } from '../voix'
 import type { Joueur, Reglages, Reponse, ThemeId, Tour } from '../types'
 
@@ -84,6 +85,7 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
   const solo = reglages.mode === 'solo'
   const libelleSuivant = dernierTour && derniereManche ? 'Voir les résultats 🏆' : solo || dernierTour ? 'Question suivante' : 'Joueur suivant'
   const prochain = !dernierTour ? joueurs.find((j) => j.id === manche.tours[t + 1].joueurId) : null
+  const source = libelleSource(q.source)
   const bonneReponse = q.type === 'saisie' ? q.reponse : tour.choix[tour.bonne]
 
   return (
@@ -176,6 +178,11 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
             </p>
             {!correct && <p className="mt-1 font-bold">La bonne réponse : {bonneReponse}</p>}
             <p className="mt-2">{q.explication}</p>
+            {source?.url && (
+              <p className="mt-2 text-xs text-indigo-900/60">
+                Source : <a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.texte}</a> (CC BY-SA)
+              </p>
+            )}
           </div>
 
           {!solo && (

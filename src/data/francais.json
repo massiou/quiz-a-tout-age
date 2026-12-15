@@ -12,7 +12,8 @@
     ],
     "reponse": 0,
     "explication": "B comme Ballon !",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-1-0002",
@@ -27,7 +28,8 @@
     ],
     "reponse": 0,
     "explication": "Le contraire de grand, c'est petit.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-1-0003",
@@ -42,7 +44,11 @@
     ],
     "reponse": 1,
     "explication": "C'est le grand méchant loup !",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Chaperon_rouge",
+    "verif": [
+      "loup"
+    ]
   },
   {
     "id": "fr-1-0004",
@@ -57,7 +63,8 @@
     ],
     "reponse": 0,
     "explication": "Chat et rat finissent par le même son : « a ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-1-0005",
@@ -67,7 +74,15 @@
     "question": "La lettre A est une voyelle.",
     "reponse": true,
     "explication": "Les voyelles sont A, E, I, O, U et Y.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Voyelle",
+    "verif": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u"
+    ]
   },
   {
     "id": "fr-2-0001",
@@ -82,7 +97,8 @@
     ],
     "reponse": 1,
     "explication": "Les mots en -al font souvent leur pluriel en -aux : un cheval, des chevaux.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-2-0002",
@@ -97,7 +113,8 @@
     ],
     "reponse": 2,
     "explication": "« Dort » est le verbe dormir : c'est l'action du chat.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-2-0003",
@@ -112,7 +129,8 @@
     ],
     "reponse": 1,
     "explication": "« Maison » est un nom ; manger est un verbe et joli un adjectif.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-2-0004",
@@ -127,7 +145,8 @@
     ],
     "reponse": 1,
     "explication": "Avec « ils », le verbe au présent se termine par -ent.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-2-0005",
@@ -137,7 +156,8 @@
     "question": "« Rapide » et « lent » sont des synonymes.",
     "reponse": false,
     "explication": "Ce sont des contraires. Un synonyme de rapide est « véloce ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-3-0001",
@@ -153,7 +173,11 @@
     ],
     "reponse": 1,
     "explication": "Jean de La Fontaine a écrit ses Fables au XVIIe siècle.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Corbeau_et_le_Renard",
+    "verif": [
+      "La Fontaine"
+    ]
   },
   {
     "id": "fr-3-0002",
@@ -169,7 +193,8 @@
     ],
     "reponse": 1,
     "explication": "On écrit « j'ai pris ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-3-0003",
@@ -185,7 +210,8 @@
     ],
     "reponse": 0,
     "explication": "« Partir » se conjugue avec l'auxiliaire être : ils sont partis.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-3-0004",
@@ -201,7 +227,8 @@
     ],
     "reponse": 1,
     "explication": "Les mots en -teur font souvent leur féminin en -trice.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-3-0005",
@@ -211,7 +238,8 @@
     "question": "Dans « Il mange une pomme », « une pomme » est un complément d'objet direct.",
     "reponse": true,
     "explication": "Il mange quoi ? Une pomme : c'est le COD.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-4-0001",
@@ -227,7 +255,11 @@
     ],
     "reponse": 1,
     "explication": "C'est une métaphore : il n'y a pas d'outil de comparaison comme « comme ».",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9taphore",
+    "verif": [
+      "comparaison"
+    ]
   },
   {
     "id": "fr-4-0002",
@@ -243,7 +275,11 @@
     ],
     "reponse": 1,
     "explication": "Victor Hugo a publié Les Misérables en 1862.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables",
+    "verif": [
+      "Victor Hugo"
+    ]
   },
   {
     "id": "fr-4-0003",
@@ -259,7 +295,8 @@
     ],
     "reponse": 1,
     "explication": "Il vint, ils vinrent.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-4-0004",
@@ -275,7 +312,11 @@
     ],
     "reponse": 2,
     "explication": "L'alexandrin est un vers de 12 syllabes.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexandrin",
+    "verif": [
+      "douze syllabes"
+    ]
   },
   {
     "id": "fr-4-0005",
@@ -285,7 +326,8 @@
     "question": "« Quoique » et « quoi que » ont le même sens.",
     "reponse": false,
     "explication": "« Quoique » veut dire « bien que » ; « quoi que » veut dire « quelle que soit la chose que ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-5-0001",
@@ -301,7 +343,11 @@
     ],
     "reponse": 1,
     "explication": "Flaubert a publié Madame Bovary en 1857.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Madame_Bovary",
+    "verif": [
+      "Flaubert"
+    ]
   },
   {
     "id": "fr-5-0002",
@@ -317,7 +363,11 @@
     ],
     "reponse": 1,
     "explication": "Baudelaire a publié Les Fleurs du mal en 1857.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal",
+    "verif": [
+      "Baudelaire"
+    ]
   },
   {
     "id": "fr-5-0003",
@@ -333,7 +383,8 @@
     ],
     "reponse": 1,
     "explication": "Avec avoir, le participe s'accorde avec le COD placé avant : « que » reprend « les fleurs ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-5-0004",
@@ -349,7 +400,11 @@
     ],
     "reponse": 1,
     "explication": "Par exemple « cette obscure clarté » chez Corneille.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oxymore",
+    "verif": [
+      "contraire"
+    ]
   },
   {
     "id": "fr-5-0005",
@@ -359,7 +414,8 @@
     "question": "« Après que » est suivi du subjonctif.",
     "reponse": false,
     "explication": "« Après que » se construit avec l'indicatif : « après qu'il est parti ».",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-1-0006",
@@ -375,7 +431,8 @@
     ],
     "reponse": 0,
     "explication": "C'est un chat : C comme Chat.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-1-0007",
@@ -391,7 +448,8 @@
     ],
     "reponse": 0,
     "explication": "C'est un croissant de lune.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-2-0006",
@@ -404,7 +462,8 @@
       "des yeux"
     ],
     "explication": "Un œil, des yeux : c'est un pluriel irrégulier.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-3-0006",
@@ -414,7 +473,8 @@
     "question": "Quel est l'infinitif du verbe dans « nous finissons » ?",
     "reponse": "finir",
     "explication": "Finir est un verbe du 2e groupe.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-4-0006",
@@ -424,7 +484,8 @@
     "question": "Quel est le contraire de « optimiste » ?",
     "reponse": "pessimiste",
     "explication": "L'optimiste voit le bon côté, le pessimiste le mauvais.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "fr-5-0006",
@@ -437,6 +498,2378 @@
       "Antoine de Saint-Exupéry"
     ],
     "explication": "Antoine de Saint-Exupéry l'a publié en 1943.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+    "verif": [
+      "Saint-Exupéry",
+      "1943"
+    ]
+  },
+  {
+    "id": "fr-1-0008",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre M ?",
+    "choix": [
+      "Maman",
+      "Papa",
+      "Soleil"
+    ],
+    "reponse": 0,
+    "explication": "M comme Maman.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0009",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre S ?",
+    "choix": [
+      "Soleil",
+      "Lune",
+      "Arbre"
+    ],
+    "reponse": 0,
+    "explication": "S comme Soleil.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0010",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « chaud » ?",
+    "choix": [
+      "Froid",
+      "Grand",
+      "Lent"
+    ],
+    "reponse": 0,
+    "explication": "Le contraire de chaud, c'est froid.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0011",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « jour » ?",
+    "choix": [
+      "Nuit",
+      "Matin",
+      "Soleil"
+    ],
+    "reponse": 0,
+    "explication": "Le jour et la nuit.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0012",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « petit » ?",
+    "choix": [
+      "Grand",
+      "Gentil",
+      "Joli"
+    ],
+    "reponse": 0,
+    "explication": "Petit et grand sont des contraires.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0013",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « bateau » ?",
+    "choix": [
+      "Gâteau",
+      "Maison",
+      "Chien"
+    ],
+    "reponse": 0,
+    "explication": "Bateau et gâteau finissent par « -teau ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0014",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « souris » ?",
+    "choix": [
+      "Tapis",
+      "Fleur",
+      "Lapin"
+    ],
+    "reponse": 0,
+    "explication": "Souris et tapis finissent par le son « i ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0015",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « lapin » ?",
+    "choix": [
+      "Sapin",
+      "Chat",
+      "Soleil"
+    ],
+    "reponse": 0,
+    "explication": "Lapin et sapin finissent par « -pin ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0016",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Par quelle lettre commence le mot « école » ?",
+    "choix": [
+      "É",
+      "A",
+      "O"
+    ],
+    "reponse": 0,
+    "explication": "École commence par É.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0017",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de lettres y a-t-il dans le mot « chat » ?",
+    "choix": [
+      "4",
+      "3",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "C-H-A-T : 4 lettres.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0018",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle lettre vient après A dans l'alphabet ?",
+    "choix": [
+      "B",
+      "C",
+      "Z"
+    ],
+    "reponse": 0,
+    "explication": "A, B, C…",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0019",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle est la dernière lettre de l'alphabet ?",
+    "choix": [
+      "Z",
+      "Y",
+      "A"
+    ],
+    "reponse": 0,
+    "explication": "L'alphabet va de A à Z.",
+    "source": "https://fr.wikipedia.org/wiki/Alphabet_fran%C3%A7ais",
+    "verif": [
+      "Z"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-1-0020",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un animal ?",
+    "choix": [
+      "Chien",
+      "Table",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "Le chien est un animal.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0021",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un fruit ?",
+    "choix": [
+      "Pomme",
+      "Chaise",
+      "Voiture"
+    ],
+    "reponse": 0,
+    "explication": "La pomme est un fruit.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0022",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne une couleur ?",
+    "choix": [
+      "Bleu",
+      "Chat",
+      "Courir"
+    ],
+    "reponse": 0,
+    "explication": "Le bleu est une couleur.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0023",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un vêtement ?",
+    "choix": [
+      "Pantalon",
+      "Pomme",
+      "Vélo"
+    ],
+    "reponse": 0,
+    "explication": "On porte un pantalon.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0024",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on pour remercier ?",
+    "choix": [
+      "Merci",
+      "Bonjour",
+      "Au revoir"
+    ],
+    "reponse": 0,
+    "explication": "On dit merci.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0025",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on en arrivant le matin ?",
+    "choix": [
+      "Bonjour",
+      "Bonne nuit",
+      "Au revoir"
+    ],
+    "reponse": 0,
+    "explication": "On dit bonjour.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0026",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot va avec « un » : un … ?",
+    "choix": [
+      "Chat",
+      "Maison",
+      "Table"
+    ],
+    "reponse": 0,
+    "explication": "Un chat, une maison, une table.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0027",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot va avec « une » : une … ?",
+    "choix": [
+      "Fleur",
+      "Livre",
+      "Ballon"
+    ],
+    "reponse": 0,
+    "explication": "Une fleur, un livre, un ballon.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0028",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "« Chat » et « chien » commencent par les mêmes lettres « ch ».",
+    "reponse": true,
+    "explication": "Les deux mots commencent par « ch ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0029",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quelle histoire un loup souffle sur des maisons ?",
+    "choix": [
+      "Les Trois Petits Cochons",
+      "Cendrillon",
+      "Blanche-Neige"
+    ],
+    "reponse": 0,
+    "explication": "La maison en briques résiste au loup.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+    "verif": [
+      "loup"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-1-0030",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel conte une citrouille se transforme-t-elle en carrosse ?",
+    "choix": [
+      "Cendrillon",
+      "Le Petit Chaperon rouge",
+      "Boucle d'or"
+    ],
+    "reponse": 0,
+    "explication": "La marraine fée transforme la citrouille.",
+    "source": "https://fr.wikipedia.org/wiki/Cendrillon",
+    "verif": [
+      "citrouille"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-1-0031",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte le Petit Chaperon rouge à sa grand-mère ?",
+    "choix": [
+      "Une galette et un petit pot de beurre",
+      "Un gâteau au chocolat",
+      "Des fleurs"
+    ],
+    "reponse": 0,
+    "explication": "Dans le conte de Perrault : une galette et un petit pot de beurre.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Chaperon_rouge",
+    "verif": [
+      "galette"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-1-0032",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot est le plus long ?",
+    "choix": [
+      "Éléphant",
+      "Chat",
+      "Rat"
+    ],
+    "reponse": 0,
+    "explication": "Éléphant a 8 lettres.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0033",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot veut dire « très content » ?",
+    "choix": [
+      "Joyeux",
+      "Triste",
+      "Fâché"
+    ],
+    "reponse": 0,
+    "explication": "Joyeux veut dire plein de joie.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0034",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de voyelles y a-t-il dans « papa » ?",
+    "choix": [
+      "2",
+      "1",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Les deux « a ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0007",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « journal » ?",
+    "choix": [
+      "Journaux",
+      "Journals",
+      "Journales"
+    ],
+    "reponse": 0,
+    "explication": "Un journal, des journaux.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0008",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « bijou » ?",
+    "choix": [
+      "Bijoux",
+      "Bijous",
+      "Bijou"
+    ],
+    "reponse": 0,
+    "explication": "Bijou, caillou, chou, genou, hibou, joujou, pou prennent un x.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0009",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « gâteau » ?",
+    "choix": [
+      "Gâteaux",
+      "Gâteaus",
+      "Gâteau"
+    ],
+    "reponse": 0,
+    "explication": "Les mots en -eau prennent un x au pluriel.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0010",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « chanteur » ?",
+    "choix": [
+      "Chanteuse",
+      "Chantrice",
+      "Chanteure"
+    ],
+    "reponse": 0,
+    "explication": "Un chanteur, une chanteuse.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0011",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « lion » ?",
+    "choix": [
+      "Lionne",
+      "Lione",
+      "Lionnesse"
+    ],
+    "reponse": 0,
+    "explication": "Un lion, une lionne.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0012",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le contraire de « ouvrir » ?",
+    "choix": [
+      "Fermer",
+      "Sortir",
+      "Monter"
+    ],
+    "reponse": 0,
+    "explication": "Ouvrir et fermer sont des contraires.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0013",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est un adjectif ?",
+    "choix": [
+      "Joli",
+      "Courir",
+      "Table"
+    ],
+    "reponse": 0,
+    "explication": "Un adjectif décrit un nom : une jolie fleur.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0014",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est un verbe ?",
+    "choix": [
+      "Sauter",
+      "Bleu",
+      "Maison"
+    ],
+    "reponse": 0,
+    "explication": "Un verbe exprime une action.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0015",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Nous … à l'école. »",
+    "choix": [
+      "allons",
+      "allez",
+      "vont"
+    ],
+    "reponse": 0,
+    "explication": "Nous allons, vous allez, ils vont.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0016",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Tu … un gâteau. »",
+    "choix": [
+      "manges",
+      "mange",
+      "mangent"
+    ],
+    "reponse": 0,
+    "explication": "Avec « tu », le verbe se termine par -s.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0017",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Ils … contents. »",
+    "choix": [
+      "sont",
+      "est",
+      "ont"
+    ],
+    "reponse": 0,
+    "explication": "Ils sont : verbe être au présent.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0018",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « J'… un chien. »",
+    "choix": [
+      "ai",
+      "est",
+      "es"
+    ],
+    "reponse": 0,
+    "explication": "J'ai : verbe avoir au présent.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0019",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est écrit correctement ?",
+    "choix": [
+      "Maintenant",
+      "Maintenent",
+      "Mintenant"
+    ],
+    "reponse": 0,
+    "explication": "On écrit « maintenant ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0020",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le synonyme de « content » ?",
+    "choix": [
+      "Heureux",
+      "Triste",
+      "Fatigué"
+    ],
+    "reponse": 0,
+    "explication": "Content et heureux ont presque le même sens.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0021",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel signe met-on à la fin d'une question ?",
+    "choix": [
+      "Un point d'interrogation",
+      "Un point",
+      "Une virgule"
+    ],
+    "reponse": 0,
+    "explication": "La question se termine par « ? ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0022",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel signe met-on à la fin d'une phrase qui exprime la surprise ?",
+    "choix": [
+      "Un point d'exclamation",
+      "Une virgule",
+      "Deux-points"
+    ],
+    "reponse": 0,
+    "explication": "« Oh ! »",
+    "source": "https://fr.wikipedia.org/wiki/Point_d'exclamation",
+    "verif": [
+      "exclamation"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-2-0023",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « La petite fille chante », quel est le sujet ?",
+    "choix": [
+      "La petite fille",
+      "chante",
+      "petite"
+    ],
+    "reponse": 0,
+    "explication": "Qui chante ? La petite fille.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0024",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans l'ordre alphabétique, quel mot vient en premier ?",
+    "choix": [
+      "Abeille",
+      "Banane",
+      "Cerise"
+    ],
+    "reponse": 0,
+    "explication": "A vient avant B et C.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0025",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot désigne un groupe de chiens ?",
+    "choix": [
+      "Une meute",
+      "Un troupeau",
+      "Un essaim"
+    ],
+    "reponse": 0,
+    "explication": "Une meute de chiens ou de loups.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0026",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot désigne un groupe d'abeilles ?",
+    "choix": [
+      "Un essaim",
+      "Une meute",
+      "Une horde"
+    ],
+    "reponse": 0,
+    "explication": "Un essaim d'abeilles.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0027",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « œil » ?",
+    "choix": [
+      "Yeux",
+      "Œils",
+      "Œuils"
+    ],
+    "reponse": 0,
+    "explication": "Un œil, des yeux.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0028",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "« Il était une fois » est une formule qui commence souvent les contes.",
+    "reponse": true,
+    "explication": "C'est la formule d'ouverture des contes.",
+    "source": "https://fr.wikipedia.org/wiki/Il_%C3%A9tait_une_fois",
+    "verif": [
+      "contes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-2-0029",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de syllabes dans le mot « papillon » ?",
+    "choix": [
+      "3",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Pa-pi-llon : 3 syllabes.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0030",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel est le masculin de « boulangère » ?",
+    "reponse": "boulanger",
+    "explication": "Une boulangère, un boulanger.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0031",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Petit Chaperon rouge » en 1697 ?",
+    "choix": [
+      "Charles Perrault",
+      "Jules Verne",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Dans les « Contes de ma mère l'Oye ».",
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Chaperon_rouge",
+    "verif": [
+      "Perrault"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-2-0032",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot désigne le petit du chat ?",
+    "choix": [
+      "Chaton",
+      "Chiot",
+      "Poulain"
+    ],
+    "reponse": 0,
+    "explication": "Le chaton est le petit du chat.",
+    "source": "https://fr.wikipedia.org/wiki/Chaton_(animal)",
+    "verif": [
+      "chat"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0007",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'imparfait de « nous chantons » ?",
+    "choix": [
+      "Nous chantions",
+      "Nous chanterons",
+      "Nous avons chanté",
+      "Nous chantâmes"
+    ],
+    "reponse": 0,
+    "explication": "Terminaison -ions à l'imparfait avec « nous ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0008",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le futur de « je fais » ?",
+    "choix": [
+      "Je ferai",
+      "Je faisais",
+      "Je fis",
+      "J'ai fait"
+    ],
+    "reponse": 0,
+    "explication": "Faire au futur : je ferai.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0009",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le futur de « il va » ?",
+    "choix": [
+      "Il ira",
+      "Il allera",
+      "Il vait",
+      "Il alla"
+    ],
+    "reponse": 0,
+    "explication": "Aller au futur : il ira.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0010",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le participe passé de « mettre » ?",
+    "choix": [
+      "Mis",
+      "Metté",
+      "Mettu",
+      "Mit"
+    ],
+    "reponse": 0,
+    "explication": "J'ai mis.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0011",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le participe passé de « voir » ?",
+    "choix": [
+      "Vu",
+      "Voyé",
+      "Vis",
+      "Vut"
+    ],
+    "reponse": 0,
+    "explication": "J'ai vu.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0012",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'infinitif de « nous pouvons » ?",
+    "choix": [
+      "Pouvoir",
+      "Pouver",
+      "Pouvre",
+      "Pouvir"
+    ],
+    "reponse": 0,
+    "explication": "Pouvoir est un verbe du 3e groupe.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0013",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quel groupe appartient le verbe « finir » ?",
+    "choix": [
+      "2e groupe",
+      "1er groupe",
+      "3e groupe",
+      "Aucun"
+    ],
+    "reponse": 0,
+    "explication": "Les verbes en -ir comme finir (nous finissons) sont du 2e groupe.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0014",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quel groupe appartient le verbe « chanter » ?",
+    "choix": [
+      "1er groupe",
+      "2e groupe",
+      "3e groupe",
+      "Aucun"
+    ],
+    "reponse": 0,
+    "explication": "Les verbes en -er (sauf aller) sont du 1er groupe.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0015",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un adverbe ?",
+    "choix": [
+      "Rapidement",
+      "Rapide",
+      "Rapidité",
+      "Rapider"
+    ],
+    "reponse": 0,
+    "explication": "Beaucoup d'adverbes se terminent par -ment.",
+    "source": "https://fr.wikipedia.org/wiki/Adverbe",
+    "verif": [
+      "-ment"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0016",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un synonyme de « débuter » ?",
+    "choix": [
+      "Commencer",
+      "Finir",
+      "Arrêter",
+      "Continuer"
+    ],
+    "reponse": 0,
+    "explication": "Débuter et commencer ont le même sens.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0017",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un antonyme de « généreux » ?",
+    "choix": [
+      "Avare",
+      "Gentil",
+      "Riche",
+      "Aimable"
+    ],
+    "reponse": 0,
+    "explication": "L'avare garde tout pour lui.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0018",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Il a … son goûter. » (manger)",
+    "choix": [
+      "mangé",
+      "manger",
+      "mangez",
+      "mangeait"
+    ],
+    "reponse": 0,
+    "explication": "Après « avoir », on met le participe passé.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0019",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Elle va … au parc. » (jouer)",
+    "choix": [
+      "jouer",
+      "joué",
+      "jouée",
+      "jouez"
+    ],
+    "reponse": 0,
+    "explication": "Après « aller », on met l'infinitif.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0020",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « … est-ce que tu fais ? »",
+    "choix": [
+      "Qu'",
+      "Quand",
+      "Où",
+      "Combien"
+    ],
+    "reponse": 0,
+    "explication": "« Qu'est-ce que tu fais ? »",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0021",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Il … beau aujourd'hui. »",
+    "choix": [
+      "fait",
+      "fais",
+      "fé",
+      "fet"
+    ],
+    "reponse": 0,
+    "explication": "Il fait beau : verbe faire.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0022",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot contient un préfixe qui signifie le contraire ?",
+    "choix": [
+      "Impossible",
+      "Possible",
+      "Possibilité",
+      "Possiblement"
+    ],
+    "reponse": 0,
+    "explication": "Le préfixe « im- » exprime le contraire.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0023",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la nature du mot « sous » dans « sous la table » ?",
+    "choix": [
+      "Une préposition",
+      "Un adverbe",
+      "Un nom",
+      "Un verbe"
+    ],
+    "reponse": 0,
+    "explication": "Sous, sur, dans, avec… sont des prépositions.",
+    "source": "https://fr.wikipedia.org/wiki/Pr%C3%A9position",
+    "verif": [
+      "sous"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0024",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un mot qui désigne une personne, un animal ou une chose ?",
+    "choix": [
+      "Un nom",
+      "Un verbe",
+      "Un adverbe",
+      "Un pronom"
+    ],
+    "reponse": 0,
+    "explication": "Le nom commun ou le nom propre.",
+    "source": "https://fr.wikipedia.org/wiki/Nom_(grammaire)",
+    "verif": [
+      "chose"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0025",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un pronom personnel ?",
+    "choix": [
+      "Elle",
+      "Belle",
+      "Table",
+      "Avec"
+    ],
+    "reponse": 0,
+    "explication": "Je, tu, il, elle, nous, vous, ils, elles.",
+    "source": "https://fr.wikipedia.org/wiki/Pronom_personnel",
+    "verif": [
+      "elle"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0026",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Le Lièvre et la Tortue » ?",
+    "choix": [
+      "Jean de La Fontaine",
+      "Charles Perrault",
+      "Ésope seulement",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Une fable reprise d'Ésope par La Fontaine.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Li%C3%A8vre_et_la_Tortue",
+    "verif": [
+      "La Fontaine"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0027",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un texte court qui finit par une morale ?",
+    "choix": [
+      "Une fable",
+      "Un roman",
+      "Une recette",
+      "Un dictionnaire"
+    ],
+    "reponse": 0,
+    "explication": "Les fables de La Fontaine ont une morale.",
+    "source": "https://fr.wikipedia.org/wiki/Fable",
+    "verif": [
+      "morale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0028",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel livre range les mots par ordre alphabétique avec leur définition ?",
+    "choix": [
+      "Le dictionnaire",
+      "L'atlas",
+      "Le roman",
+      "L'agenda"
+    ],
+    "reponse": 0,
+    "explication": "Le dictionnaire donne le sens des mots.",
+    "source": "https://fr.wikipedia.org/wiki/Dictionnaire",
+    "verif": [
+      "alphabétique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-3-0029",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "vf",
+    "question": "« Ses » et « ces » s'écrivent pareil et ont le même sens.",
+    "reponse": false,
+    "explication": "« Ses » indique la possession, « ces » montre.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0030",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un travail » ?",
+    "choix": [
+      "Des travaux",
+      "Des travails",
+      "Des travaille",
+      "Des travaus"
+    ],
+    "reponse": 0,
+    "explication": "Un travail, des travaux.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0031",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Il … que tu viennes. » (vouloir, présent)",
+    "choix": [
+      "veut",
+      "veux",
+      "voulait",
+      "voulu"
+    ],
+    "reponse": 0,
+    "explication": "Il veut : 3e personne du singulier.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0032",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le féminin de « gentil » ?",
+    "reponse": "gentille",
+    "explication": "On double le l : gentille.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0033",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros de Jules Verne passe vingt mille lieues sous les mers ?",
+    "choix": [
+      "Le capitaine Nemo",
+      "Phileas Fogg",
+      "Robinson",
+      "Gulliver"
+    ],
+    "reponse": 0,
+    "explication": "Il commande le sous-marin Nautilus.",
+    "source": "https://fr.wikipedia.org/wiki/Capitaine_Nemo",
+    "verif": [
+      "Nautilus"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0007",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle figure de style compare avec « comme » ?",
+    "choix": [
+      "La comparaison",
+      "La métaphore",
+      "L'hyperbole",
+      "La litote"
+    ],
+    "reponse": 0,
+    "explication": "« Fort comme un lion » est une comparaison.",
+    "source": "https://fr.wikipedia.org/wiki/Comparaison_(rh%C3%A9torique)",
+    "verif": [
+      "comme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0008",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle figure de style exagère volontairement ?",
+    "choix": [
+      "L'hyperbole",
+      "La litote",
+      "L'euphémisme",
+      "L'anaphore"
+    ],
+    "reponse": 0,
+    "explication": "« Je meurs de faim » est une hyperbole.",
+    "source": "https://fr.wikipedia.org/wiki/Hyperbole",
+    "verif": [
+      "exagération"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0009",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle figure de style donne des caractéristiques humaines à une chose ?",
+    "choix": [
+      "La personnification",
+      "La métonymie",
+      "L'antithèse",
+      "L'allitération"
+    ],
+    "reponse": 0,
+    "explication": "« Le vent hurle » est une personnification.",
+    "source": "https://fr.wikipedia.org/wiki/Personnification",
+    "verif": [
+      "humain"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0010",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle figure de style répète un mot en début de vers ou de phrase ?",
+    "choix": [
+      "L'anaphore",
+      "L'oxymore",
+      "La périphrase",
+      "La litote"
+    ],
+    "reponse": 0,
+    "explication": "« Rome, l'unique objet de mon ressentiment ! Rome… » (Corneille).",
+    "source": "https://fr.wikipedia.org/wiki/Anaphore_(rh%C3%A9torique)",
+    "verif": [
+      "répétition"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0011",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle figure de style dit moins pour suggérer plus, comme « Va, je ne te hais point » ?",
+    "choix": [
+      "La litote",
+      "L'hyperbole",
+      "L'anaphore",
+      "La métaphore"
+    ],
+    "reponse": 0,
+    "explication": "Chimène avoue ainsi son amour dans « Le Cid ».",
+    "source": "https://fr.wikipedia.org/wiki/Litote",
+    "verif": [
+      "Cid"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0012",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Cid » ?",
+    "choix": [
+      "Pierre Corneille",
+      "Jean Racine",
+      "Molière",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Tragi-comédie créée en 1637.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Cid",
+    "verif": [
+      "Corneille"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0013",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Bourgeois gentilhomme » ?",
+    "choix": [
+      "Molière",
+      "Racine",
+      "Corneille",
+      "Marivaux"
+    ],
+    "reponse": 0,
+    "explication": "Comédie-ballet créée en 1670.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme",
+    "verif": [
+      "Molière"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0014",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel était le vrai nom de Molière ?",
+    "choix": [
+      "Jean-Baptiste Poquelin",
+      "François-Marie Arouet",
+      "Henri Beyle",
+      "Jean Racine"
+    ],
+    "reponse": 0,
+    "explication": "Il prend le nom de Molière en 1644.",
+    "source": "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "verif": [
+      "Poquelin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0015",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le vrai nom de Voltaire ?",
+    "choix": [
+      "François-Marie Arouet",
+      "Jean-Baptiste Poquelin",
+      "Henri Beyle",
+      "Aurore Dupin"
+    ],
+    "reponse": 0,
+    "explication": "Voltaire est un pseudonyme.",
+    "source": "https://fr.wikipedia.org/wiki/Voltaire",
+    "verif": [
+      "Arouet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0016",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Candide » ?",
+    "choix": [
+      "Voltaire",
+      "Rousseau",
+      "Diderot",
+      "Montesquieu"
+    ],
+    "reponse": 0,
+    "explication": "Conte philosophique publié en 1759.",
+    "source": "https://fr.wikipedia.org/wiki/Candide",
+    "verif": [
+      "Voltaire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0017",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Les Contemplations » ?",
+    "choix": [
+      "Victor Hugo",
+      "Alfred de Musset",
+      "Lamartine",
+      "Baudelaire"
+    ],
+    "reponse": 0,
+    "explication": "Recueil de poèmes publié en 1856.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Contemplations",
+    "verif": [
+      "Victor Hugo"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0018",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle un poème de quatorze vers (deux quatrains et deux tercets) ?",
+    "choix": [
+      "Un sonnet",
+      "Une ballade",
+      "Un haïku",
+      "Une ode"
+    ],
+    "reponse": 0,
+    "explication": "Le sonnet vient d'Italie.",
+    "source": "https://fr.wikipedia.org/wiki/Sonnet",
+    "verif": [
+      "quatorze vers"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0019",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle une strophe de quatre vers ?",
+    "choix": [
+      "Un quatrain",
+      "Un tercet",
+      "Un distique",
+      "Un sizain"
+    ],
+    "reponse": 0,
+    "explication": "Quatrain : quatre vers.",
+    "source": "https://fr.wikipedia.org/wiki/Quatrain",
+    "verif": [
+      "quatre vers"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0020",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel temps est utilisé dans « Il chanta » ?",
+    "choix": [
+      "Le passé simple",
+      "L'imparfait",
+      "Le passé composé",
+      "Le plus-que-parfait"
+    ],
+    "reponse": 0,
+    "explication": "Chanter au passé simple : il chanta.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0021",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel temps est « nous étions partis » ?",
+    "choix": [
+      "Le plus-que-parfait",
+      "Le passé composé",
+      "L'imparfait",
+      "Le futur antérieur"
+    ],
+    "reponse": 0,
+    "explication": "Auxiliaire à l'imparfait + participe passé.",
+    "source": "https://fr.wikipedia.org/wiki/Plus-que-parfait",
+    "verif": [
+      "imparfait"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0022",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mode est utilisé dans « Il faut que tu viennes » ?",
+    "choix": [
+      "Le subjonctif",
+      "L'indicatif",
+      "L'impératif",
+      "Le conditionnel"
+    ],
+    "reponse": 0,
+    "explication": "« Il faut que » est suivi du subjonctif.",
+    "source": "https://fr.wikipedia.org/wiki/Subjonctif_en_fran%C3%A7ais",
+    "verif": [
+      "il faut que"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0023",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mode est utilisé dans « Viens ici ! » ?",
+    "choix": [
+      "L'impératif",
+      "Le subjonctif",
+      "L'indicatif",
+      "Le participe"
+    ],
+    "reponse": 0,
+    "explication": "L'impératif sert à donner un ordre.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0024",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Complète : « Si j'avais le temps, je … » (venir)",
+    "choix": [
+      "viendrais",
+      "viendrai",
+      "venais",
+      "vienne"
+    ],
+    "reponse": 0,
+    "explication": "Si + imparfait → conditionnel présent.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0025",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Complète : « Les filles se sont … » (laver, sans COD après)",
+    "choix": [
+      "lavées",
+      "lavé",
+      "lavés",
+      "laver"
+    ],
+    "reponse": 0,
+    "explication": "Le pronom « se » est COD et placé avant : accord.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0026",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mot est un homophone de « verre » ?",
+    "choix": [
+      "Vert",
+      "Venir",
+      "Verger",
+      "Verbe"
+    ],
+    "reponse": 0,
+    "explication": "Verre, vert, ver, vers, vair se prononcent pareil.",
+    "source": "https://fr.wikipedia.org/wiki/Homophonie",
+    "verif": [
+      "homophones"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0027",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le registre d'un texte qui fait rire ?",
+    "choix": [
+      "Comique",
+      "Tragique",
+      "Lyrique",
+      "Épique"
+    ],
+    "reponse": 0,
+    "explication": "Le registre comique cherche à faire rire.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0028",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel genre littéraire raconte la vie de son auteur par lui-même ?",
+    "choix": [
+      "L'autobiographie",
+      "La biographie",
+      "Le roman policier",
+      "La fable"
+    ],
+    "reponse": 0,
+    "explication": "« Les Confessions » de Rousseau en sont un exemple célèbre.",
+    "source": "https://fr.wikipedia.org/wiki/Autobiographie",
+    "verif": [
+      "Rousseau"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0029",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel auteur a écrit « L'Avare » ?",
+    "reponse": "Molière",
+    "explication": "Harpagon est obsédé par sa cassette.",
+    "source": "https://fr.wikipedia.org/wiki/L'Avare",
+    "verif": [
+      "Molière"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0030",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "vf",
+    "question": "« Leur » s'écrit toujours sans s.",
+    "reponse": false,
+    "explication": "Déterminant possessif, il prend un s au pluriel : « leurs livres ».",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0031",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Germinal » ?",
+    "choix": [
+      "Émile Zola",
+      "Victor Hugo",
+      "Guy de Maupassant",
+      "Honoré de Balzac"
+    ],
+    "reponse": 0,
+    "explication": "Roman de 1885 sur les mineurs du Nord.",
+    "source": "https://fr.wikipedia.org/wiki/Germinal_(roman)",
+    "verif": [
+      "Zola"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0032",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Horla » ?",
+    "choix": [
+      "Guy de Maupassant",
+      "Edgar Allan Poe",
+      "Émile Zola",
+      "Jules Verne"
+    ],
+    "reponse": 0,
+    "explication": "Nouvelle fantastique publiée en 1887.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Horla",
+    "verif": [
+      "Maupassant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-4-0033",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les mots de la même famille que « terre » : terrain, terrestre, enterrer ?",
+    "choix": [
+      "Une famille de mots",
+      "Des synonymes",
+      "Des homonymes",
+      "Des antonymes"
+    ],
+    "reponse": 0,
+    "explication": "Ils partagent le même radical.",
+    "source": "https://fr.wikipedia.org/wiki/Famille_de_mots",
+    "verif": [
+      "radical"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0007",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Les Liaisons dangereuses » ?",
+    "choix": [
+      "Choderlos de Laclos",
+      "Marivaux",
+      "Diderot",
+      "Rousseau"
+    ],
+    "reponse": 0,
+    "explication": "Roman épistolaire de 1782.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Liaisons_dangereuses",
+    "verif": [
+      "Laclos"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0008",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pseudonyme d'Henri Beyle, auteur du « Rouge et le Noir » ?",
+    "choix": [
+      "Stendhal",
+      "Balzac",
+      "Nerval",
+      "Musset"
+    ],
+    "reponse": 0,
+    "explication": "« Le Rouge et le Noir » paraît en 1830.",
+    "source": "https://fr.wikipedia.org/wiki/Stendhal",
+    "verif": [
+      "Henri Beyle"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0009",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pseudonyme d'Aurore Dupin ?",
+    "choix": [
+      "George Sand",
+      "Colette",
+      "Marguerite Duras",
+      "Madame de Staël"
+    ],
+    "reponse": 0,
+    "explication": "Autrice de « La Mare au diable ».",
+    "source": "https://fr.wikipedia.org/wiki/George_Sand",
+    "verif": [
+      "Aurore Dupin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0010",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « Phèdre » (1677) ?",
+    "choix": [
+      "Jean Racine",
+      "Pierre Corneille",
+      "Molière",
+      "Voltaire"
+    ],
+    "reponse": 0,
+    "explication": "Tragédie en cinq actes et en alexandrins.",
+    "source": "https://fr.wikipedia.org/wiki/Ph%C3%A8dre_(Racine)",
+    "verif": [
+      "Racine"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0011",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle règle classique impose unité de temps, de lieu et d'action ?",
+    "choix": [
+      "La règle des trois unités",
+      "La règle de bienséance",
+      "La loi de Murphy",
+      "La règle d'or"
+    ],
+    "reponse": 0,
+    "explication": "Formulée par Boileau dans « L'Art poétique ».",
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A8gle_des_trois_unit%C3%A9s",
+    "verif": [
+      "unité de temps"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0012",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mouvement littéraire du XIXe siècle est représenté par Zola ?",
+    "choix": [
+      "Le naturalisme",
+      "Le romantisme",
+      "Le surréalisme",
+      "Le classicisme"
+    ],
+    "reponse": 0,
+    "explication": "Zola en est le chef de file.",
+    "source": "https://fr.wikipedia.org/wiki/Naturalisme_(litt%C3%A9rature)",
+    "verif": [
+      "Zola"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0013",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mouvement littéraire est lancé par le « Manifeste » d'André Breton en 1924 ?",
+    "choix": [
+      "Le surréalisme",
+      "Le dadaïsme",
+      "Le symbolisme",
+      "Le Nouveau Roman"
+    ],
+    "reponse": 0,
+    "explication": "Breton publie le « Manifeste du surréalisme ».",
+    "source": "https://fr.wikipedia.org/wiki/Surr%C3%A9alisme",
+    "verif": [
+      "Breton"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0014",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « En attendant Godot » ?",
+    "choix": [
+      "Samuel Beckett",
+      "Eugène Ionesco",
+      "Jean Genet",
+      "Albert Camus"
+    ],
+    "reponse": 0,
+    "explication": "Pièce créée en 1953.",
+    "source": "https://fr.wikipedia.org/wiki/En_attendant_Godot",
+    "verif": [
+      "Beckett"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0015",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Le Bateau ivre » ?",
+    "choix": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Stéphane Mallarmé"
+    ],
+    "reponse": 0,
+    "explication": "Écrit en 1871, à 16 ans.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Bateau_ivre",
+    "verif": [
+      "Rimbaud"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0016",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Alcools » (1913) ?",
+    "choix": [
+      "Guillaume Apollinaire",
+      "Paul Éluard",
+      "Louis Aragon",
+      "Blaise Cendrars"
+    ],
+    "reponse": 0,
+    "explication": "Recueil sans ponctuation, dont « Le Pont Mirabeau ».",
+    "source": "https://fr.wikipedia.org/wiki/Alcools",
+    "verif": [
+      "Apollinaire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0017",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Les Essais » au XVIe siècle ?",
+    "choix": [
+      "Michel de Montaigne",
+      "François Rabelais",
+      "Pierre de Ronsard",
+      "Joachim du Bellay"
+    ],
+    "reponse": 0,
+    "explication": "Montaigne y fait son propre portrait.",
+    "source": "https://fr.wikipedia.org/wiki/Essais_(Montaigne)",
+    "verif": [
+      "Montaigne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0018",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a créé Gargantua et Pantagruel ?",
+    "choix": [
+      "François Rabelais",
+      "Montaigne",
+      "Ronsard",
+      "Marot"
+    ],
+    "reponse": 0,
+    "explication": "Pantagruel paraît en 1532.",
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais",
+    "verif": [
+      "Gargantua"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0019",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel groupe de poètes du XVIe siècle comprenait Ronsard et Du Bellay ?",
+    "choix": [
+      "La Pléiade",
+      "Le Parnasse",
+      "Les Encyclopédistes",
+      "L'Oulipo"
+    ],
+    "reponse": 0,
+    "explication": "Ils défendent la langue française.",
+    "source": "https://fr.wikipedia.org/wiki/Pierre_de_Ronsard",
+    "verif": [
+      "Pléiade"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0020",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle œuvre dirigée par Diderot et d'Alembert paraît de 1751 à 1772 ?",
+    "choix": [
+      "L'Encyclopédie",
+      "Le Dictionnaire de l'Académie",
+      "La Comédie humaine",
+      "Les Lettres persanes"
+    ],
+    "reponse": 0,
+    "explication": "Symbole des Lumières.",
+    "source": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences%2C_des_arts_et_des_m%C3%A9tiers",
+    "verif": [
+      "Diderot"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0021",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Les Lettres persanes » ?",
+    "choix": [
+      "Montesquieu",
+      "Voltaire",
+      "Rousseau",
+      "Diderot"
+    ],
+    "reponse": 0,
+    "explication": "Roman épistolaire publié en 1721.",
+    "source": "https://fr.wikipedia.org/wiki/Lettres_persanes",
+    "verif": [
+      "Montesquieu"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0022",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle l'ensemble des romans de Balzac ?",
+    "choix": [
+      "La Comédie humaine",
+      "Les Rougon-Macquart",
+      "À la recherche du temps perdu",
+      "Les Thibault"
+    ],
+    "reponse": 0,
+    "explication": "Plus de 90 œuvres.",
+    "source": "https://fr.wikipedia.org/wiki/La_Com%C3%A9die_humaine",
+    "verif": [
+      "Balzac"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0023",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le cycle de vingt romans de Zola ?",
+    "choix": [
+      "Les Rougon-Macquart",
+      "La Comédie humaine",
+      "Les Hommes de bonne volonté",
+      "Les Misérables"
+    ],
+    "reponse": 0,
+    "explication": "« Histoire naturelle et sociale d'une famille sous le Second Empire ».",
+    "source": "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart",
+    "verif": [
+      "vingt"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0024",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure associe deux termes par un lien logique de contiguïté, comme « boire un verre » ?",
+    "choix": [
+      "La métonymie",
+      "La métaphore",
+      "L'oxymore",
+      "La synecdoque inverse"
+    ],
+    "reponse": 0,
+    "explication": "Le contenant désigne le contenu.",
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9tonymie",
+    "verif": [
+      "contenant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0025",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure répète des sons consonnes, comme « Pour qui sont ces serpents qui sifflent sur vos têtes » ?",
+    "choix": [
+      "L'allitération",
+      "L'assonance",
+      "L'anaphore",
+      "Le chiasme"
+    ],
+    "reponse": 0,
+    "explication": "Racine, « Andromaque » : répétition du son « s ».",
+    "source": "https://fr.wikipedia.org/wiki/Allit%C3%A9ration",
+    "verif": [
+      "serpents"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0026",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure croise des termes en ABBA, comme « Il faut manger pour vivre et non vivre pour manger » ?",
+    "choix": [
+      "Le chiasme",
+      "Le parallélisme",
+      "L'anacoluthe",
+      "La prétérition"
+    ],
+    "reponse": 0,
+    "explication": "Molière, « L'Avare ».",
+    "source": "https://fr.wikipedia.org/wiki/Chiasme",
+    "verif": [
+      "manger"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0027",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « naître » à la 3e personne du singulier ?",
+    "choix": [
+      "Il naquit",
+      "Il naissa",
+      "Il naît",
+      "Il nacquit"
+    ],
+    "reponse": 0,
+    "explication": "Naître : il naquit, ils naquirent.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-5-0028",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le subjonctif présent de « savoir » à la 1re personne du singulier ?",
+    "choix": [
+      "Que je sache",
+      "Que je sais",
+      "Que je savais",
+      "Que je saurai"
+    ],
+    "reponse": 0,
+    "explication": "Que je sache, que nous sachions.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-5-0029",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Quelle que … ta décision, je la respecterai. »",
+    "choix": [
+      "soit",
+      "sois",
+      "soient",
+      "soit-elle"
+    ],
+    "reponse": 0,
+    "explication": "« Quelle que soit » : accord avec « décision » et subjonctif.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-5-0030",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Les efforts qu'il a … ont payé. » (faire)",
+    "choix": [
+      "faits",
+      "fait",
+      "faite",
+      "faites"
+    ],
+    "reponse": 0,
+    "explication": "COD « qu' » (les efforts) placé avant avoir : accord au masculin pluriel.",
+    "source": "langue",
+    "valide": true
+  },
+  {
+    "id": "fr-5-0031",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel auteur a reçu le prix Nobel de littérature en 2022 ?",
+    "reponse": "Annie Ernaux",
+    "variantes": [
+      "Ernaux"
+    ],
+    "explication": "Première Française lauréate de ce prix.",
+    "source": "https://fr.wikipedia.org/wiki/Annie_Ernaux",
+    "verif": [
+      "Nobel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0032",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Académie française a été fondée par Richelieu.",
+    "reponse": true,
+    "explication": "En 1635, sous Louis XIII.",
+    "source": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
+    "verif": [
+      "Richelieu"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-5-0033",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mot « oxymore » est féminin.",
+    "reponse": false,
+    "explication": "On dit « un oxymore » : le mot est masculin.",
+    "source": "https://fr.wikipedia.org/wiki/Oxymore",
+    "verif": [
+      "oxymore"
+    ],
+    "valide": true
+  },
+  {
+    "id": "fr-2-0033",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle orthographe est correcte ?",
+    "choix": [
+      "Beaucoup",
+      "Baucoup",
+      "Beaucou"
+    ],
+    "reponse": 0,
+    "explication": "On écrit « beaucoup ».",
+    "source": "langue",
     "valide": true
   }
 ]

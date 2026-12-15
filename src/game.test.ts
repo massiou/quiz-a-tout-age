@@ -55,11 +55,12 @@ describe('partie en famille', () => {
   it('fait tourner les thèmes avant d’en répéter un', () => {
     expect(new Set(partie.slice(0, 6).map((m) => m.theme)).size).toBe(6)
   })
-  it('se rabat sur un autre thème quand un thème est épuisé', () => {
+  it('reste dans les thèmes choisis sans répéter de question', () => {
     const p = construirePartie(QUESTIONS, [joueurs[0]], { ...famille, manches: 15, themes: ['maths', 'nature'] })
     const ids = p.flatMap((m) => m.tours.map((t) => t.question.id))
     expect(ids).toHaveLength(15)
-    expect(new Set(ids).size).toBe(14) // 7 + 7 questions de niveau 1 disponibles, puis répétitions
+    expect(new Set(ids).size).toBe(15)
+    expect(p.every((m) => m.tours.every((t) => ['maths', 'nature'].includes(t.question.theme)))).toBe(true)
   })
 })
 
@@ -134,5 +135,57 @@ describe('V2', () => {
       { joueurId: 'a', questionId: 'y', theme: 'maths', correcte: true },
     ])
     expect(s).toMatchObject({ bonnes: 2, bonus: 1, points: 3 })
+  })
+})
+
+describe('V3', () => {
+  it('compte environ 1 000 questions, toutes sourcées', () => {
+    expect(QUESTIONS.length).toBeGreaterThanOrEqual(950)
+    for (const q of QUESTIONS) {
+      expect(q.source, q.id).toMatch(/^(https:\/\/fr\.wikipedia\.org\/wiki\/.+|calcul|langue|evident)$/)
+    }
+    for (const t of tousThemes) for (const n of [1, 2, 3, 4, 5]) {
+      expect(QUESTIONS.filter((q) => q.theme === t && q.niveau === n).length).toBeGreaterThanOrEqual(30)
+    }
+  })
+  it('a des réponses justes aux calculs simples « Combien font a op b ? »', () => {
+    const lire = (t: string) => Number(t.replace(/\s/g, '').replace(',', '.').replace('−', '-'))
+    let verifiees = 0
+    for (const q of QUESTIONS) {
+      const m = q.question.match(/^Combien font ([\d,]+) ([+−×÷]) ([\d,]+) \?$/)
+      if (!m || q.type === 'vf') continue
+      const [a, b] = [lire(m[1]), lire(m[3])]
+      const attendu = { '+': a + b, '−': a - b, '×': a * b, '÷': a / b }[m[2] as '+' | '−' | '×' | '÷']
+      const donne = q.type === 'qcm' ? lire(q.choix[q.reponse]) : lire(q.reponse)
+      expect(donne, q.question).toBeCloseTo(attendu, 6)
+      verifiees++
+    }
+    expect(verifiees).toBeGreaterThan(25)
+  })
+  it('fusionne les questions de base avec les corrections, ajouts et masquages', async () => {
+    const { fusionner } = await import('./banque')
+    const [a, b] = QUESTIONS
+    const ajout = { ...a, id: 'perso-x', question: 'Nouvelle ?' }
+    const corrigee = { ...b, question: 'Corrigée ?' }
+    const r = fusionner([a, b], { questions: { [b.id]: corrigee, 'perso-x': ajout }, masquees: [a.id] })
+    expect(r.map((q) => q.question)).toEqual(['Corrigée ?', 'Nouvelle ?'])
+  })
+  it('conseille un niveau selon l’âge', async () => {
+    const { niveauPourAge } = await import('./banque')
+    expect([5, 7, 10, 13, 40].map(niveauPourAge)).toEqual([1, 2, 3, 4, 5])
+  })
+  it('refuse une question incomplète dans l’éditeur', async () => {
+    const { erreurs } = await import('./screens/Editeur')
+    const q = { id: 'x', theme: 'maths' as const, niveau: 1 as const, type: 'qcm' as const, question: 'Q ?', choix: ['a', 'a', ''], reponse: 2, explication: '', valide: true }
+    expect(erreurs(q)).toEqual(['Ajoute une courte explication.', 'Deux choix sont identiques.', 'Coche la bonne réponse parmi les choix remplis.'])
+    expect(erreurs({ ...q, choix: ['a', 'b'], reponse: 1, explication: 'ok' })).toEqual([])
+  })
+  it('cumule la réussite par thème dans le profil', async () => {
+    const { statistiques } = await import('./screens/Profils')
+    const s = statistiques([
+      { date: '', joueurId: 'a', mode: 'solo', niveau: 1, bonnes: 3, total: 5, parTheme: { maths: { bonnes: 2, total: 3 }, nature: { bonnes: 1, total: 2 } } },
+      { date: '', joueurId: 'a', mode: 'solo', niveau: 1, bonnes: 1, total: 1, parTheme: { maths: { bonnes: 1, total: 1 } } },
+    ])
+    expect(s).toMatchObject({ parties: 2, bonnes: 4, total: 6, parTheme: { maths: { bonnes: 3, total: 4 } } })
   })
 })

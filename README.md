@@ -2,6 +2,24 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Nouveautés V3
+
+- 996 questions (environ 33 par thème et par niveau), chacune avec sa source.
+- 782 réponses sont vérifiées automatiquement dans l'article Wikipédia cité (`npm run verifier`) ; les autres sont des calculs, des règles de langue ou des évidences.
+- Profils : âge (qui choisit le niveau), historique des parties et réussite par thème, sur l'appareil.
+- Éditeur de questions : ajouter, corriger, masquer, exporter et importer (JSON).
+- Page « À propos » et lien vers la source sous chaque réponse.
+
+## Sources et licence des questions
+
+Les faits sont vérifiés dans [Wikipédia en français](https://fr.wikipedia.org/), sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les questions et explications (`src/data/*.json`), rédigées pour le jeu, sont partagées sous la même licence.
+
+Format d'une question : `id`, `theme`, `niveau`, `type` (`qcm`, `vf`, `saisie`), `question`, `choix`, `reponse`, `variantes`, `explication`, `image`, `source` (lien Wikipédia ou `calcul` / `langue` / `evident`), `verif` (mots qui doivent figurer dans l'article).
+
+```bash
+NODE_USE_ENV_PROXY=1 npm run verifier   # vérifie toutes les réponses dans Wikipédia (articles en cache dans .cache/)
+```
+
 ## Nouveautés V2
 
 - Questions à réponse tapée (tolérantes aux accents, majuscules et articles) et questions illustrées au niveau 1.
@@ -29,5 +47,5 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
 - Usage privé, sans compte ni serveur : rien ne quitte l'appareil.
-- 186 questions de départ (dont 24 à saisir et 12 en images) rédigées par Claude, à relire ; objectif 1 500.
+- Questions rédigées par Claude et vérifiées dans Wikipédia ; une relecture humaine reste conseillée rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

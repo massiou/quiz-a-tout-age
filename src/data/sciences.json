@@ -12,7 +12,11 @@
     ],
     "reponse": 0,
     "explication": "Les yeux servent à voir, les oreilles à entendre.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%92il",
+    "verif": [
+      "vision"
+    ]
   },
   {
     "id": "sci-1-0002",
@@ -27,7 +31,11 @@
     ],
     "reponse": 0,
     "explication": "La glace fond et redevient de l'eau.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glace",
+    "verif": [
+      "fusion"
+    ]
   },
   {
     "id": "sci-1-0003",
@@ -42,7 +50,11 @@
     ],
     "reponse": 0,
     "explication": "En hiver il fait froid, parfois il neige.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hiver",
+    "verif": [
+      "plus froide"
+    ]
   },
   {
     "id": "sci-1-0004",
@@ -57,7 +69,11 @@
     ],
     "reponse": 0,
     "explication": "L'aimant attire le fer.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aimant",
+    "verif": [
+      "fer"
+    ]
   },
   {
     "id": "sci-1-0005",
@@ -67,7 +83,11 @@
     "question": "Une plante a besoin d'eau pour vivre.",
     "reponse": true,
     "explication": "Sans eau, une plante se dessèche.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plante",
+    "verif": [
+      "eau"
+    ]
   },
   {
     "id": "sci-2-0001",
@@ -82,7 +102,11 @@
     ],
     "reponse": 1,
     "explication": "Nous vivons sur la Terre, la troisième planète à partir du Soleil.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terre",
+    "verif": [
+      "planète"
+    ]
   },
   {
     "id": "sci-2-0002",
@@ -97,7 +121,11 @@
     ],
     "reponse": 0,
     "explication": "Le cœur est une pompe qui envoie le sang partout dans le corps.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C5%93ur",
+    "verif": [
+      "sang"
+    ]
   },
   {
     "id": "sci-2-0003",
@@ -112,7 +140,11 @@
     ],
     "reponse": 0,
     "explication": "L'eau gèle à 0 °C et bout à 100 °C.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glace",
+    "verif": [
+      "0 °C"
+    ]
   },
   {
     "id": "sci-2-0004",
@@ -127,7 +159,11 @@
     ],
     "reponse": 1,
     "explication": "La vue, l'ouïe, l'odorat, le goût et le toucher.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sens_(physiologie)",
+    "verif": [
+      "cinq sens"
+    ]
   },
   {
     "id": "sci-2-0005",
@@ -137,7 +173,11 @@
     "question": "La Lune produit sa propre lumière.",
     "reponse": false,
     "explication": "La Lune renvoie la lumière du Soleil.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lune",
+    "verif": [
+      "lumière du Soleil"
+    ]
   },
   {
     "id": "sci-3-0001",
@@ -153,7 +193,11 @@
     ],
     "reponse": 1,
     "explication": "Mercure est la plus petite planète et la plus proche du Soleil.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mercure_(plan%C3%A8te)",
+    "verif": [
+      "plus proche du Soleil"
+    ]
   },
   {
     "id": "sci-3-0002",
@@ -169,7 +213,11 @@
     ],
     "reponse": 1,
     "explication": "Elles absorbent du CO₂ et rejettent de l'oxygène.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+    "verif": [
+      "dioxyde de carbone"
+    ]
   },
   {
     "id": "sci-3-0003",
@@ -185,7 +233,11 @@
     ],
     "reponse": 1,
     "explication": "Un adulte a 206 os.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Squelette_humain",
+    "verif": [
+      "206"
+    ]
   },
   {
     "id": "sci-3-0004",
@@ -201,7 +253,13 @@
     ],
     "reponse": 0,
     "explication": "Glace (solide), eau (liquide) et vapeur (gaz).",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eau",
+    "verif": [
+      "solide",
+      "liquide",
+      "gazeux"
+    ]
   },
   {
     "id": "sci-3-0005",
@@ -211,7 +269,11 @@
     "question": "Le son va plus vite que la lumière.",
     "reponse": false,
     "explication": "La lumière est bien plus rapide : on voit l'éclair avant d'entendre le tonnerre.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitesse_du_son",
+    "verif": [
+      "lumière"
+    ]
   },
   {
     "id": "sci-4-0001",
@@ -227,7 +289,11 @@
     ],
     "reponse": 1,
     "explication": "Deux atomes d'hydrogène et un atome d'oxygène.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eau",
+    "verif": [
+      "H2O"
+    ]
   },
   {
     "id": "sci-4-0002",
@@ -243,7 +309,11 @@
     ],
     "reponse": 1,
     "explication": "Chez les animaux et les plantes, l'ADN est rangé dans le noyau.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Noyau_cellulaire",
+    "verif": [
+      "ADN"
+    ]
   },
   {
     "id": "sci-4-0003",
@@ -259,7 +329,11 @@
     ],
     "reponse": 1,
     "explication": "Le newton, en hommage à Isaac Newton.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Newton_(unit%C3%A9)",
+    "verif": [
+      "force"
+    ]
   },
   {
     "id": "sci-4-0004",
@@ -275,7 +349,11 @@
     ],
     "reponse": 2,
     "explication": "Environ 300 000 km par seconde.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+    "verif": [
+      "299 792 458"
+    ]
   },
   {
     "id": "sci-4-0005",
@@ -285,7 +363,11 @@
     "question": "Les globules rouges transportent l'oxygène dans le sang.",
     "reponse": true,
     "explication": "Grâce à l'hémoglobine qu'ils contiennent.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Globule_rouge",
+    "verif": [
+      "oxygène"
+    ]
   },
   {
     "id": "sci-5-0001",
@@ -301,7 +383,11 @@
     ],
     "reponse": 2,
     "explication": "K vient du latin kalium.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Potassium",
+    "verif": [
+      "K"
+    ]
   },
   {
     "id": "sci-5-0002",
@@ -317,7 +403,11 @@
     ],
     "reponse": 1,
     "explication": "Einstein : relativité restreinte en 1905, générale en 1915.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_g%C3%A9n%C3%A9rale",
+    "verif": [
+      "Einstein"
+    ]
   },
   {
     "id": "sci-5-0003",
@@ -333,7 +423,12 @@
     ],
     "reponse": 1,
     "explication": "En dessous de 7 c'est acide, au-dessus c'est basique.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Potentiel_hydrog%C3%A8ne",
+    "verif": [
+      "neutre",
+      "7"
+    ]
   },
   {
     "id": "sci-5-0004",
@@ -349,7 +444,11 @@
     ],
     "reponse": 1,
     "explication": "46 chromosomes, soit 23 paires.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chromosome",
+    "verif": [
+      "46"
+    ]
   },
   {
     "id": "sci-5-0005",
@@ -359,7 +458,12 @@
     "question": "Marie Curie a reçu deux prix Nobel.",
     "reponse": true,
     "explication": "Physique en 1903 et chimie en 1911.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marie_Curie",
+    "verif": [
+      "prix Nobel de physique",
+      "prix Nobel de chimie"
+    ]
   },
   {
     "id": "sci-1-0006",
@@ -375,7 +479,11 @@
     ],
     "reponse": 0,
     "explication": "Les nuages sont faits de petites gouttes d'eau qui tombent en pluie.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pluie",
+    "verif": [
+      "nuage"
+    ]
   },
   {
     "id": "sci-1-0007",
@@ -391,7 +499,8 @@
     ],
     "reponse": 1,
     "explication": "Matin et soir, pendant 2 minutes.",
-    "valide": true
+    "valide": true,
+    "source": "langue"
   },
   {
     "id": "sci-2-0006",
@@ -401,7 +510,11 @@
     "question": "Quel gaz respirons-nous pour vivre ?",
     "reponse": "oxygène",
     "explication": "Nos poumons font passer l'oxygène de l'air dans le sang.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Respiration",
+    "verif": [
+      "oxygène"
+    ]
   },
   {
     "id": "sci-3-0006",
@@ -411,7 +524,11 @@
     "question": "Quelle est la plus grande planète du système solaire ?",
     "reponse": "Jupiter",
     "explication": "Jupiter est une géante gazeuse.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jupiter_(plan%C3%A8te)",
+    "verif": [
+      "plus grande planète"
+    ]
   },
   {
     "id": "sci-4-0006",
@@ -421,7 +538,11 @@
     "question": "Quel est le symbole chimique du fer ?",
     "reponse": "Fe",
     "explication": "Fe vient du latin ferrum.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fer",
+    "verif": [
+      "Fe"
+    ]
   },
   {
     "id": "sci-5-0006",
@@ -434,6 +555,2572 @@
       "huit"
     ],
     "explication": "Depuis 2006, Pluton est classée planète naine : il en reste 8.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
+    "verif": [
+      "huit planètes"
+    ]
+  },
+  {
+    "id": "sci-1-0008",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi entend-on ?",
+    "choix": [
+      "Les oreilles",
+      "Les yeux",
+      "Les mains"
+    ],
+    "reponse": 0,
+    "explication": "Les oreilles captent les sons.",
+    "source": "https://fr.wikipedia.org/wiki/Oreille",
+    "verif": [
+      "audition"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0009",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi sent-on les odeurs ?",
+    "choix": [
+      "Le nez",
+      "Les pieds",
+      "Les coudes"
+    ],
+    "reponse": 0,
+    "explication": "Le nez sert à l'odorat.",
+    "source": "https://fr.wikipedia.org/wiki/Nez",
+    "verif": [
+      "odorat"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0010",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il mettre quand il pleut ?",
+    "choix": [
+      "Un imperméable ou un parapluie",
+      "Un maillot de bain",
+      "Des lunettes de soleil"
+    ],
+    "reponse": 0,
+    "explication": "Le parapluie nous protège de la pluie.",
+    "source": "https://fr.wikipedia.org/wiki/Parapluie",
+    "verif": [
+      "pluie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0011",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui brille dans le ciel la nuit ?",
+    "choix": [
+      "La Lune et les étoiles",
+      "Le Soleil",
+      "Les nuages"
+    ],
+    "reponse": 0,
+    "explication": "La nuit, on voit la Lune et les étoiles.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89toile",
+    "verif": [
+      "nuit"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0012",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quand il fait très froid, l'eau devient…",
+    "choix": [
+      "De la glace",
+      "Du feu",
+      "Du sable"
+    ],
+    "reponse": 0,
+    "explication": "L'eau gèle et devient de la glace.",
+    "source": "https://fr.wikipedia.org/wiki/Glace",
+    "verif": [
+      "gel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0013",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il faire avant de manger ?",
+    "choix": [
+      "Se laver les mains",
+      "Se coucher",
+      "Courir"
+    ],
+    "reponse": 0,
+    "explication": "Se laver les mains retire les microbes.",
+    "source": "https://fr.wikipedia.org/wiki/Lavage_des_mains",
+    "verif": [
+      "microbes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0014",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet donne l'heure ?",
+    "choix": [
+      "Une horloge",
+      "Une cuillère",
+      "Un ballon"
+    ],
+    "reponse": 0,
+    "explication": "L'horloge et la montre indiquent l'heure.",
+    "source": "https://fr.wikipedia.org/wiki/Horloge",
+    "verif": [
+      "heure"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0015",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui fait fondre un bonhomme de neige ?",
+    "choix": [
+      "La chaleur du soleil",
+      "Le vent froid",
+      "La nuit"
+    ],
+    "reponse": 0,
+    "explication": "La chaleur fait fondre la neige.",
+    "source": "https://fr.wikipedia.org/wiki/Neige",
+    "verif": [
+      "fond"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0016",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que voit-on parfois dans le ciel quand il y a du soleil et de la pluie ?",
+    "choix": [
+      "Un arc-en-ciel",
+      "Une étoile filante",
+      "Une fusée"
+    ],
+    "reponse": 0,
+    "explication": "La lumière du soleil se décompose dans les gouttes de pluie.",
+    "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+    "verif": [
+      "gouttes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0017",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de dents de lait a un enfant ?",
+    "choix": [
+      "20",
+      "5",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "Un enfant a 20 dents de lait.",
+    "source": "https://fr.wikipedia.org/wiki/Dent_de_lait",
+    "verif": [
+      "20 dents"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0018",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel aliment est un légume ?",
+    "choix": [
+      "La carotte",
+      "Le chocolat",
+      "Le bonbon"
+    ],
+    "reponse": 0,
+    "explication": "La carotte est un légume racine.",
+    "source": "https://fr.wikipedia.org/wiki/Carotte",
+    "verif": [
+      "légume"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0019",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que boivent les bébés ?",
+    "choix": [
+      "Du lait",
+      "Du café",
+      "Du soda"
+    ],
+    "reponse": 0,
+    "explication": "Les bébés boivent du lait.",
+    "source": "https://fr.wikipedia.org/wiki/Allaitement",
+    "verif": [
+      "lait"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0020",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel organe bat dans notre poitrine ?",
+    "choix": [
+      "Le cœur",
+      "L'estomac",
+      "Le pied"
+    ],
+    "reponse": 0,
+    "explication": "Le cœur bat pour faire circuler le sang.",
+    "source": "https://fr.wikipedia.org/wiki/C%C5%93ur",
+    "verif": [
+      "sang"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0021",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que se passe-t-il quand on lâche une balle ?",
+    "choix": [
+      "Elle tombe",
+      "Elle s'envole",
+      "Elle disparaît"
+    ],
+    "reponse": 0,
+    "explication": "La gravité attire les objets vers le sol.",
+    "source": "https://fr.wikipedia.org/wiki/Gravitation",
+    "verif": [
+      "chute"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0022",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le Soleil se lève le matin.",
+    "reponse": true,
+    "explication": "Le Soleil se lève à l'est le matin.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0023",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui flotte sur l'eau ?",
+    "choix": [
+      "Un bouchon en liège",
+      "Une pierre",
+      "Une clé"
+    ],
+    "reponse": 0,
+    "explication": "Le liège est plus léger que l'eau.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0024",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait un thermomètre ?",
+    "choix": [
+      "Il mesure la température",
+      "Il donne l'heure",
+      "Il mesure la taille"
+    ],
+    "reponse": 0,
+    "explication": "Il indique s'il fait chaud ou froid.",
+    "source": "https://fr.wikipedia.org/wiki/Thermom%C3%A8tre",
+    "verif": [
+      "température"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0025",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que produisent les nuages gris quand il fait froid ?",
+    "choix": [
+      "De la neige",
+      "Du chocolat",
+      "Du sable"
+    ],
+    "reponse": 0,
+    "explication": "Quand il fait très froid, il neige.",
+    "source": "https://fr.wikipedia.org/wiki/Neige",
+    "verif": [
+      "flocons"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0026",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de saisons y a-t-il dans une année ?",
+    "choix": [
+      "4",
+      "2",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "Printemps, été, automne et hiver.",
+    "source": "https://fr.wikipedia.org/wiki/Saison",
+    "verif": [
+      "quatre saisons"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0027",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui nous éclaire la journée ?",
+    "choix": [
+      "Le Soleil",
+      "La Lune",
+      "Une bougie"
+    ],
+    "reponse": 0,
+    "explication": "Le Soleil est une étoile qui nous éclaire.",
+    "source": "https://fr.wikipedia.org/wiki/Soleil",
+    "verif": [
+      "étoile"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0028",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi goûte-t-on les aliments ?",
+    "choix": [
+      "La langue",
+      "Les oreilles",
+      "Les cheveux"
+    ],
+    "reponse": 0,
+    "explication": "La langue porte les papilles gustatives.",
+    "source": "https://fr.wikipedia.org/wiki/Go%C3%BBt",
+    "verif": [
+      "langue"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0029",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il pour qu'une lampe de poche s'allume ?",
+    "choix": [
+      "Des piles",
+      "De l'eau",
+      "Du sable"
+    ],
+    "reponse": 0,
+    "explication": "Les piles fournissent l'électricité.",
+    "source": "https://fr.wikipedia.org/wiki/Pile_%C3%A9lectrique",
+    "verif": [
+      "électricité"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0030",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'on respire ?",
+    "choix": [
+      "De l'air",
+      "De l'eau",
+      "Du jus"
+    ],
+    "reponse": 0,
+    "explication": "Nos poumons respirent l'air.",
+    "source": "https://fr.wikipedia.org/wiki/Respiration",
+    "verif": [
+      "air"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0031",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte-t-on sur la tête à vélo pour se protéger ?",
+    "choix": [
+      "Un casque",
+      "Une couronne",
+      "Un chapeau de paille"
+    ],
+    "reponse": 0,
+    "explication": "Le casque protège la tête en cas de chute.",
+    "source": "https://fr.wikipedia.org/wiki/Casque_de_v%C3%A9lo",
+    "verif": [
+      "tête"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0032",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "La nuit, il fait sombre.",
+    "reponse": true,
+    "explication": "La nuit, notre côté de la Terre ne reçoit pas la lumière du Soleil.",
+    "source": "https://fr.wikipedia.org/wiki/Nuit",
+    "verif": [
+      "Soleil"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0033",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'utilise-t-on pour voir les choses très petites ?",
+    "choix": [
+      "Une loupe",
+      "Une fourchette",
+      "Un tambour"
+    ],
+    "reponse": 0,
+    "explication": "La loupe grossit les objets.",
+    "source": "https://fr.wikipedia.org/wiki/Loupe",
+    "verif": [
+      "grossir"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-1-0034",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel aliment vient de la vache ?",
+    "choix": [
+      "Le lait",
+      "Les œufs",
+      "Le miel"
+    ],
+    "reponse": 0,
+    "explication": "La vache donne du lait.",
+    "source": "https://fr.wikipedia.org/wiki/Lait",
+    "verif": [
+      "vache"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0007",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel organe nous permet de respirer ?",
+    "choix": [
+      "Les poumons",
+      "Le cœur",
+      "Le foie"
+    ],
+    "reponse": 0,
+    "explication": "Les poumons font entrer l'air dans le corps.",
+    "source": "https://fr.wikipedia.org/wiki/Poumon",
+    "verif": [
+      "respiration"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0008",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel organe digère les aliments en premier après la bouche ?",
+    "choix": [
+      "L'estomac",
+      "Le cœur",
+      "Les poumons"
+    ],
+    "reponse": 0,
+    "explication": "Les aliments descendent par l'œsophage jusqu'à l'estomac.",
+    "source": "https://fr.wikipedia.org/wiki/Estomac",
+    "verif": [
+      "digestion"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0009",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "À quelle température l'eau bout-elle (au niveau de la mer) ?",
+    "choix": [
+      "100 °C",
+      "50 °C",
+      "0 °C"
+    ],
+    "reponse": 0,
+    "explication": "L'eau bout à 100 °C à pression normale.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89bullition",
+    "verif": [
+      "100 °C"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0010",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est l'étoile la plus proche de la Terre ?",
+    "choix": [
+      "Le Soleil",
+      "L'étoile Polaire",
+      "Sirius"
+    ],
+    "reponse": 0,
+    "explication": "Le Soleil est une étoile.",
+    "source": "https://fr.wikipedia.org/wiki/Soleil",
+    "verif": [
+      "étoile"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0011",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de temps met la Terre pour faire le tour du Soleil ?",
+    "choix": [
+      "Un an",
+      "Un jour",
+      "Un mois"
+    ],
+    "reponse": 0,
+    "explication": "Environ 365 jours.",
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_la_Terre",
+    "verif": [
+      "365"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0012",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de temps met la Terre pour tourner sur elle-même ?",
+    "choix": [
+      "Un jour (24 heures)",
+      "Une semaine",
+      "Un an"
+    ],
+    "reponse": 0,
+    "explication": "C'est ce qui crée le jour et la nuit.",
+    "source": "https://fr.wikipedia.org/wiki/Rotation_de_la_Terre",
+    "verif": [
+      "24 heures"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0013",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle planète est surnommée la planète rouge ?",
+    "choix": [
+      "Mars",
+      "Vénus",
+      "Saturne"
+    ],
+    "reponse": 0,
+    "explication": "Sa surface est riche en oxyde de fer.",
+    "source": "https://fr.wikipedia.org/wiki/Mars_(plan%C3%A8te)",
+    "verif": [
+      "planète rouge"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0014",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle planète a de beaux anneaux bien visibles ?",
+    "choix": [
+      "Saturne",
+      "Mars",
+      "Mercure"
+    ],
+    "reponse": 0,
+    "explication": "Les anneaux de Saturne sont faits de glace et de roches.",
+    "source": "https://fr.wikipedia.org/wiki/Saturne_(plan%C3%A8te)",
+    "verif": [
+      "anneaux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0015",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel métal est attiré par un aimant ?",
+    "choix": [
+      "Le fer",
+      "L'or",
+      "L'aluminium"
+    ],
+    "reponse": 0,
+    "explication": "Le fer est magnétique.",
+    "source": "https://fr.wikipedia.org/wiki/Aimant",
+    "verif": [
+      "fer"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0016",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle force nous retient au sol ?",
+    "choix": [
+      "La gravité",
+      "Le vent",
+      "L'électricité"
+    ],
+    "reponse": 0,
+    "explication": "La Terre attire tout vers elle.",
+    "source": "https://fr.wikipedia.org/wiki/Gravitation",
+    "verif": [
+      "attraction"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0017",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le plus grand organe du corps humain ?",
+    "choix": [
+      "La peau",
+      "Le cœur",
+      "Le foie"
+    ],
+    "reponse": 0,
+    "explication": "La peau couvre environ 2 m² chez l'adulte.",
+    "source": "https://fr.wikipedia.org/wiki/Peau",
+    "verif": [
+      "organe"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0018",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument sert à observer les étoiles ?",
+    "choix": [
+      "Le télescope",
+      "Le microscope",
+      "Le stéthoscope"
+    ],
+    "reponse": 0,
+    "explication": "Le télescope grossit les objets lointains.",
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9lescope",
+    "verif": [
+      "astronomie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0019",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument sert à observer les microbes ?",
+    "choix": [
+      "Le microscope",
+      "Le télescope",
+      "Les jumelles"
+    ],
+    "reponse": 0,
+    "explication": "Le microscope grossit les très petits objets.",
+    "source": "https://fr.wikipedia.org/wiki/Microscope",
+    "verif": [
+      "grossissement"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0020",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Les os sont durs grâce à quel minéral ?",
+    "choix": [
+      "Le calcium",
+      "Le sucre",
+      "Le sel"
+    ],
+    "reponse": 0,
+    "explication": "Le calcium rend les os solides.",
+    "source": "https://fr.wikipedia.org/wiki/Os",
+    "verif": [
+      "calcium"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0021",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de dents a un adulte en général ?",
+    "choix": [
+      "32",
+      "20",
+      "50"
+    ],
+    "reponse": 0,
+    "explication": "32 dents avec les dents de sagesse.",
+    "source": "https://fr.wikipedia.org/wiki/Dent_humaine",
+    "verif": [
+      "32"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0022",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle énergie produit une éolienne ?",
+    "choix": [
+      "De l'électricité",
+      "De l'eau",
+      "Du pétrole"
+    ],
+    "reponse": 0,
+    "explication": "Le vent fait tourner les pales qui produisent de l'électricité.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89olienne",
+    "verif": [
+      "électricité"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0023",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La Terre tourne autour du Soleil.",
+    "reponse": true,
+    "explication": "Elle fait un tour en un an.",
+    "source": "https://fr.wikipedia.org/wiki/Terre",
+    "verif": [
+      "orbite"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0024",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la couleur du ciel par beau temps ?",
+    "choix": [
+      "Bleu",
+      "Vert",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "L'air diffuse davantage la lumière bleue.",
+    "source": "https://fr.wikipedia.org/wiki/Diffusion_Rayleigh",
+    "verif": [
+      "bleu"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0025",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un astronaute ?",
+    "choix": [
+      "Une personne qui voyage dans l'espace",
+      "Un médecin des étoiles",
+      "Un pilote de sous-marin"
+    ],
+    "reponse": 0,
+    "explication": "Les astronautes vont dans l'espace.",
+    "source": "https://fr.wikipedia.org/wiki/Astronaute",
+    "verif": [
+      "espace"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0026",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel Français est allé dans la Station spatiale internationale en 2016-2017 ?",
+    "choix": [
+      "Thomas Pesquet",
+      "Thomas Edison",
+      "Jules Verne"
+    ],
+    "reponse": 0,
+    "explication": "Il y est retourné en 2021.",
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Pesquet",
+    "verif": [
+      "Station spatiale internationale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0027",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que produit une vache que l'on transforme en fromage ?",
+    "choix": [
+      "Du lait",
+      "De la laine",
+      "Des œufs"
+    ],
+    "reponse": 0,
+    "explication": "Le fromage est fait à partir de lait caillé.",
+    "source": "https://fr.wikipedia.org/wiki/Fromage",
+    "verif": [
+      "lait"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0028",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel muscle nous sert à mâcher et parler, en plus des lèvres ?",
+    "choix": [
+      "La langue",
+      "Le biceps",
+      "Le mollet"
+    ],
+    "reponse": 0,
+    "explication": "La langue est un muscle très mobile.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0029",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qu'est-ce qui fait pousser les plantes vers le haut ?",
+    "choix": [
+      "La lumière",
+      "Le bruit",
+      "Le froid"
+    ],
+    "reponse": 0,
+    "explication": "Les plantes poussent vers la lumière.",
+    "source": "https://fr.wikipedia.org/wiki/Phototropisme",
+    "verif": [
+      "lumière"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0030",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que fabriquent nos poumons quand on expire ?",
+    "choix": [
+      "Ils rejettent du dioxyde de carbone",
+      "Ils rejettent du sucre",
+      "Ils rejettent de l'eau salée"
+    ],
+    "reponse": 0,
+    "explication": "Nous inspirons de l'oxygène et rejetons du CO₂.",
+    "source": "https://fr.wikipedia.org/wiki/Respiration",
+    "verif": [
+      "dioxyde de carbone"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0031",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel objet sert à mesurer une longueur ?",
+    "choix": [
+      "Une règle",
+      "Une balance",
+      "Un thermomètre"
+    ],
+    "reponse": 0,
+    "explication": "La règle graduée mesure en centimètres.",
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A8gle_gradu%C3%A9e",
+    "verif": [
+      "longueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0032",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel objet sert à peser ?",
+    "reponse": "balance",
+    "explication": "La balance mesure la masse.",
+    "source": "https://fr.wikipedia.org/wiki/Balance_(instrument)",
+    "verif": [
+      "masse"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-2-0033",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Soleil tourne autour de la Terre.",
+    "reponse": false,
+    "explication": "C'est la Terre qui tourne autour du Soleil.",
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9liocentrisme",
+    "verif": [
+      "Soleil"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0007",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de planètes y a-t-il dans le système solaire ?",
+    "choix": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "Depuis 2006, Pluton est une planète naine.",
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
+    "verif": [
+      "huit planètes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0008",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle planète est la plus éloignée du Soleil ?",
+    "choix": [
+      "Neptune",
+      "Uranus",
+      "Saturne",
+      "Pluton"
+    ],
+    "reponse": 0,
+    "explication": "Neptune est la huitième planète.",
+    "source": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
+    "verif": [
+      "Soleil"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0009",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le satellite naturel de la Terre ?",
+    "choix": [
+      "La Lune",
+      "Mars",
+      "Le Soleil",
+      "Phobos"
+    ],
+    "reponse": 0,
+    "explication": "La Lune tourne autour de la Terre en environ 27 jours.",
+    "source": "https://fr.wikipedia.org/wiki/Lune",
+    "verif": [
+      "satellite"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0010",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel savant a découvert le vaccin contre la rage ?",
+    "choix": [
+      "Louis Pasteur",
+      "Marie Curie",
+      "Isaac Newton",
+      "Albert Einstein"
+    ],
+    "reponse": 0,
+    "explication": "Pasteur vaccine Joseph Meister en 1885.",
+    "source": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+    "verif": [
+      "rage"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0011",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Selon la légende, quel fruit serait tombé sur la tête de Newton ?",
+    "choix": [
+      "Une pomme",
+      "Une poire",
+      "Une orange",
+      "Une noix de coco"
+    ],
+    "reponse": 0,
+    "explication": "Cette anecdote illustre sa réflexion sur la gravitation.",
+    "source": "https://fr.wikipedia.org/wiki/Isaac_Newton",
+    "verif": [
+      "pomme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0012",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'organe qui filtre le sang pour fabriquer l'urine ?",
+    "choix": [
+      "Les reins",
+      "Le foie",
+      "Le cœur",
+      "L'estomac"
+    ],
+    "reponse": 0,
+    "explication": "Les reins éliminent les déchets du sang.",
+    "source": "https://fr.wikipedia.org/wiki/Rein",
+    "verif": [
+      "urine"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0013",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel organe commande tout le corps ?",
+    "choix": [
+      "Le cerveau",
+      "Le cœur",
+      "Le foie",
+      "Les poumons"
+    ],
+    "reponse": 0,
+    "explication": "Le cerveau reçoit les informations et envoie des ordres.",
+    "source": "https://fr.wikipedia.org/wiki/Cerveau",
+    "verif": [
+      "système nerveux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0014",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le plus long os du corps humain ?",
+    "choix": [
+      "Le fémur",
+      "Le tibia",
+      "L'humérus",
+      "Le radius"
+    ],
+    "reponse": 0,
+    "explication": "Le fémur est l'os de la cuisse.",
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9mur",
+    "verif": [
+      "plus long"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0015",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un volcan rejette quand il entre en éruption ?",
+    "choix": [
+      "De la lave",
+      "De la neige",
+      "Du sable mouvant",
+      "De l'eau douce"
+    ],
+    "reponse": 0,
+    "explication": "La lave est de la roche fondue.",
+    "source": "https://fr.wikipedia.org/wiki/Volcan",
+    "verif": [
+      "lave"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0016",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un tremblement de terre ?",
+    "choix": [
+      "Un séisme",
+      "Un cyclone",
+      "Une avalanche",
+      "Un tsunami"
+    ],
+    "reponse": 0,
+    "explication": "Les séismes sont dus aux mouvements des plaques.",
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9isme",
+    "verif": [
+      "plaques"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0017",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mélange de gaz respirons-nous principalement ?",
+    "choix": [
+      "Surtout de l'azote et de l'oxygène",
+      "Surtout de l'hélium",
+      "Surtout du dioxyde de carbone",
+      "Surtout de l'hydrogène"
+    ],
+    "reponse": 0,
+    "explication": "L'air contient environ 78 % d'azote et 21 % d'oxygène.",
+    "source": "https://fr.wikipedia.org/wiki/Air",
+    "verif": [
+      "78"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0018",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel type d'énergie produisent les panneaux solaires photovoltaïques ?",
+    "choix": [
+      "De l'électricité",
+      "Du gaz",
+      "Du pétrole",
+      "Du charbon"
+    ],
+    "reponse": 0,
+    "explication": "Ils transforment la lumière en électricité.",
+    "source": "https://fr.wikipedia.org/wiki/Panneau_solaire",
+    "verif": [
+      "électricité"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0019",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le passage de l'eau liquide à la vapeur ?",
+    "choix": [
+      "L'évaporation",
+      "La fusion",
+      "La condensation",
+      "La solidification"
+    ],
+    "reponse": 0,
+    "explication": "Le soleil fait évaporer l'eau des mers.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89vaporation",
+    "verif": [
+      "vapeur"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0020",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le passage de la vapeur d'eau à l'eau liquide ?",
+    "choix": [
+      "La condensation",
+      "L'évaporation",
+      "La fusion",
+      "La sublimation"
+    ],
+    "reponse": 0,
+    "explication": "La buée sur une vitre froide est de la condensation.",
+    "source": "https://fr.wikipedia.org/wiki/Condensation",
+    "verif": [
+      "liquide"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0021",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel matériau conduit bien l'électricité ?",
+    "choix": [
+      "Le cuivre",
+      "Le plastique",
+      "Le bois",
+      "Le verre"
+    ],
+    "reponse": 0,
+    "explication": "Les fils électriques sont souvent en cuivre.",
+    "source": "https://fr.wikipedia.org/wiki/Cuivre",
+    "verif": [
+      "conducteur"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0022",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle source d'énergie est renouvelable ?",
+    "choix": [
+      "Le vent",
+      "Le pétrole",
+      "Le charbon",
+      "Le gaz naturel"
+    ],
+    "reponse": 0,
+    "explication": "Le vent ne s'épuise pas.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable",
+    "verif": [
+      "éolien"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0023",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'heures dure une journée sur Terre ?",
+    "choix": [
+      "24",
+      "12",
+      "36",
+      "48"
+    ],
+    "reponse": 0,
+    "explication": "La Terre tourne sur elle-même en environ 24 heures.",
+    "source": "https://fr.wikipedia.org/wiki/Jour",
+    "verif": [
+      "24 heures"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0024",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que mesure-t-on en kilogrammes ?",
+    "choix": [
+      "La masse",
+      "La longueur",
+      "La température",
+      "Le temps"
+    ],
+    "reponse": 0,
+    "explication": "Le kilogramme est l'unité de masse.",
+    "source": "https://fr.wikipedia.org/wiki/Kilogramme",
+    "verif": [
+      "masse"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0025",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel savant a inventé l'ampoule électrique à incandescence de façon commerciale ?",
+    "choix": [
+      "Thomas Edison",
+      "Isaac Newton",
+      "Louis Pasteur",
+      "Galilée"
+    ],
+    "reponse": 0,
+    "explication": "Edison la perfectionne en 1879.",
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Edison",
+    "verif": [
+      "ampoule"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0026",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel savant italien a observé les lunes de Jupiter avec une lunette ?",
+    "choix": [
+      "Galilée",
+      "Copernic",
+      "Newton",
+      "Kepler"
+    ],
+    "reponse": 0,
+    "explication": "Il les découvre en 1610.",
+    "source": "https://fr.wikipedia.org/wiki/Galil%C3%A9e_(savant)",
+    "verif": [
+      "Jupiter"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0027",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal a été le premier être vivant envoyé en orbite ?",
+    "choix": [
+      "La chienne Laïka",
+      "Un singe",
+      "Un chat",
+      "Une souris"
+    ],
+    "reponse": 0,
+    "explication": "Laïka a été lancée en 1957 à bord de Spoutnik 2.",
+    "source": "https://fr.wikipedia.org/wiki/La%C3%AFka",
+    "verif": [
+      "Spoutnik 2"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0028",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel liquide circule dans nos veines ?",
+    "reponse": "sang",
+    "explication": "Le sang transporte l'oxygène et les nutriments.",
+    "source": "https://fr.wikipedia.org/wiki/Sang",
+    "verif": [
+      "oxygène"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0029",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "L'eau de mer est salée.",
+    "reponse": true,
+    "explication": "Elle contient en moyenne 35 g de sel par litre.",
+    "source": "https://fr.wikipedia.org/wiki/Eau_de_mer",
+    "verif": [
+      "sel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0030",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les étoiles ne brillent que la nuit.",
+    "reponse": false,
+    "explication": "Elles brillent tout le temps, mais le jour le Soleil nous éblouit.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89toile",
+    "verif": [
+      "lumière"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0031",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de vertèbres compte environ la colonne vertébrale humaine ?",
+    "choix": [
+      "33",
+      "12",
+      "100",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Environ 33 vertèbres, dont certaines soudées.",
+    "source": "https://fr.wikipedia.org/wiki/Colonne_vert%C3%A9brale",
+    "verif": [
+      "vertèbres"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0032",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel organe produit la bile ?",
+    "choix": [
+      "Le foie",
+      "Le cœur",
+      "Les poumons",
+      "Les reins"
+    ],
+    "reponse": 0,
+    "explication": "La bile aide à digérer les graisses.",
+    "source": "https://fr.wikipedia.org/wiki/Foie",
+    "verif": [
+      "bile"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-3-0033",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle invention de Gutenberg a révolutionné le livre ?",
+    "choix": [
+      "L'imprimerie à caractères mobiles",
+      "Le papier",
+      "Le stylo",
+      "La machine à écrire"
+    ],
+    "reponse": 0,
+    "explication": "Vers 1450, à Mayence.",
+    "source": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+    "verif": [
+      "imprimerie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0007",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle particule a une charge électrique négative ?",
+    "choix": [
+      "L'électron",
+      "Le proton",
+      "Le neutron",
+      "Le photon"
+    ],
+    "reponse": 0,
+    "explication": "Les électrons tournent autour du noyau.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lectron",
+    "verif": [
+      "négative"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0008",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Que contient le noyau d'un atome ?",
+    "choix": [
+      "Des protons et des neutrons",
+      "Des électrons uniquement",
+      "Des molécules",
+      "Des cellules"
+    ],
+    "reponse": 0,
+    "explication": "Les électrons sont autour du noyau.",
+    "source": "https://fr.wikipedia.org/wiki/Noyau_atomique",
+    "verif": [
+      "protons",
+      "neutrons"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0009",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le symbole chimique de l'oxygène ?",
+    "choix": [
+      "O",
+      "Ox",
+      "Og",
+      "Oy"
+    ],
+    "reponse": 0,
+    "explication": "O pour oxygène.",
+    "source": "https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne",
+    "verif": [
+      "O"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0010",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le symbole chimique de l'or ?",
+    "choix": [
+      "Au",
+      "Or",
+      "Ag",
+      "Go"
+    ],
+    "reponse": 0,
+    "explication": "Au vient du latin aurum.",
+    "source": "https://fr.wikipedia.org/wiki/Or",
+    "verif": [
+      "aurum"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0011",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le symbole chimique de l'argent ?",
+    "choix": [
+      "Ag",
+      "Ar",
+      "Au",
+      "Si"
+    ],
+    "reponse": 0,
+    "explication": "Ag vient du latin argentum.",
+    "source": "https://fr.wikipedia.org/wiki/Argent",
+    "verif": [
+      "argentum"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0012",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le symbole chimique du sodium ?",
+    "choix": [
+      "Na",
+      "So",
+      "Sd",
+      "S"
+    ],
+    "reponse": 0,
+    "explication": "Na vient du latin natrium.",
+    "source": "https://fr.wikipedia.org/wiki/Sodium",
+    "verif": [
+      "natrium"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0013",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le gaz le plus abondant dans l'atmosphère terrestre ?",
+    "choix": [
+      "L'azote",
+      "L'oxygène",
+      "Le dioxyde de carbone",
+      "L'argon"
+    ],
+    "reponse": 0,
+    "explication": "L'azote représente environ 78 % de l'air.",
+    "source": "https://fr.wikipedia.org/wiki/Atmosph%C3%A8re_terrestre",
+    "verif": [
+      "azote"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0014",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'unité de la puissance électrique ?",
+    "choix": [
+      "Le watt",
+      "Le volt",
+      "L'ampère",
+      "L'ohm"
+    ],
+    "reponse": 0,
+    "explication": "Nommé d'après James Watt.",
+    "source": "https://fr.wikipedia.org/wiki/Watt",
+    "verif": [
+      "puissance"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0015",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'unité de la tension électrique ?",
+    "choix": [
+      "Le volt",
+      "Le watt",
+      "Le joule",
+      "Le newton"
+    ],
+    "reponse": 0,
+    "explication": "Nommé d'après Alessandro Volta.",
+    "source": "https://fr.wikipedia.org/wiki/Volt",
+    "verif": [
+      "tension"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0016",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'unité de l'énergie dans le Système international ?",
+    "choix": [
+      "Le joule",
+      "Le watt",
+      "Le newton",
+      "Le pascal"
+    ],
+    "reponse": 0,
+    "explication": "Nommé d'après James Prescott Joule.",
+    "source": "https://fr.wikipedia.org/wiki/Joule",
+    "verif": [
+      "énergie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0017",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la molécule qui porte l'information génétique ?",
+    "choix": [
+      "L'ADN",
+      "L'ATP",
+      "L'hémoglobine",
+      "L'insuline"
+    ],
+    "reponse": 0,
+    "explication": "ADN : acide désoxyribonucléique.",
+    "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+    "verif": [
+      "génétique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0018",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel organe produit l'insuline ?",
+    "choix": [
+      "Le pancréas",
+      "Le foie",
+      "La rate",
+      "Les reins"
+    ],
+    "reponse": 0,
+    "explication": "L'insuline régule le taux de sucre dans le sang.",
+    "source": "https://fr.wikipedia.org/wiki/Pancr%C3%A9as",
+    "verif": [
+      "insuline"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0019",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel type de cellules sanguines défend le corps contre les infections ?",
+    "choix": [
+      "Les globules blancs",
+      "Les globules rouges",
+      "Les plaquettes",
+      "Les neurones"
+    ],
+    "reponse": 0,
+    "explication": "Les globules blancs font partie du système immunitaire.",
+    "source": "https://fr.wikipedia.org/wiki/Leucocyte",
+    "verif": [
+      "immunitaire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0020",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel médicament découvert par Fleming combat les bactéries ?",
+    "choix": [
+      "La pénicilline",
+      "L'aspirine",
+      "Le paracétamol",
+      "La morphine"
+    ],
+    "reponse": 0,
+    "explication": "Alexander Fleming la découvre en 1928.",
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
+    "verif": [
+      "Fleming"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0021",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appellent les plaques qui forment la surface de la Terre ?",
+    "choix": [
+      "Les plaques tectoniques",
+      "Les plaques de verre",
+      "Les strates",
+      "Les dorsales"
+    ],
+    "reponse": 0,
+    "explication": "Leur mouvement crée montagnes et séismes.",
+    "source": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
+    "verif": [
+      "plaques"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0022",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la couche la plus externe de la Terre ?",
+    "choix": [
+      "La croûte terrestre",
+      "Le manteau",
+      "Le noyau",
+      "Le magma"
+    ],
+    "reponse": 0,
+    "explication": "Elle mesure de 5 à 70 km d'épaisseur.",
+    "source": "https://fr.wikipedia.org/wiki/Cro%C3%BBte_terrestre",
+    "verif": [
+      "manteau"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0023",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la vitesse approximative du son dans l'air ?",
+    "choix": [
+      "340 m/s",
+      "3 000 m/s",
+      "34 m/s",
+      "300 000 km/s"
+    ],
+    "reponse": 0,
+    "explication": "Environ 340 m/s à 15 °C.",
+    "source": "https://fr.wikipedia.org/wiki/Vitesse_du_son",
+    "verif": [
+      "340"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0024",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la formule du dioxyde de carbone ?",
+    "choix": [
+      "CO₂",
+      "CO",
+      "C₂O",
+      "O₂C₂"
+    ],
+    "reponse": 0,
+    "explication": "Un atome de carbone et deux d'oxygène.",
+    "source": "https://fr.wikipedia.org/wiki/Dioxyde_de_carbone",
+    "verif": [
+      "CO2"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0025",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la galaxie dans laquelle se trouve le système solaire ?",
+    "choix": [
+      "La Voie lactée",
+      "Andromède",
+      "Le Grand Nuage de Magellan",
+      "Orion"
+    ],
+    "reponse": 0,
+    "explication": "Elle contient des centaines de milliards d'étoiles.",
+    "source": "https://fr.wikipedia.org/wiki/Voie_lact%C3%A9e",
+    "verif": [
+      "système solaire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0026",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de temps met la lumière du Soleil pour atteindre la Terre ?",
+    "choix": [
+      "Environ 8 minutes",
+      "Environ 8 secondes",
+      "Environ 8 heures",
+      "Environ 8 jours"
+    ],
+    "reponse": 0,
+    "explication": "Environ 8 minutes et 20 secondes.",
+    "source": "https://fr.wikipedia.org/wiki/Soleil",
+    "verif": [
+      "8 minutes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0027",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel physicien a énoncé les trois lois du mouvement ?",
+    "choix": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galilée",
+      "Blaise Pascal"
+    ],
+    "reponse": 0,
+    "explication": "Publiées en 1687 dans les Principia.",
+    "source": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton",
+    "verif": [
+      "Newton"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0028",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel savant a proposé que la Terre tourne autour du Soleil au XVIe siècle ?",
+    "choix": [
+      "Nicolas Copernic",
+      "Ptolémée",
+      "Aristote",
+      "Newton"
+    ],
+    "reponse": 0,
+    "explication": "Il publie sa théorie en 1543.",
+    "source": "https://fr.wikipedia.org/wiki/Nicolas_Copernic",
+    "verif": [
+      "héliocentrisme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0029",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le diamant est fait de carbone.",
+    "reponse": true,
+    "explication": "Comme le graphite des crayons, mais arrangé autrement.",
+    "source": "https://fr.wikipedia.org/wiki/Diamant",
+    "verif": [
+      "carbone"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0030",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le son peut se propager dans le vide.",
+    "reponse": false,
+    "explication": "Le son a besoin d'un milieu (air, eau, solide) pour se propager.",
+    "source": "https://fr.wikipedia.org/wiki/Son_(physique)",
+    "verif": [
+      "vide"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0031",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le symbole chimique de l'hydrogène ?",
+    "reponse": "H",
+    "explication": "L'hydrogène est l'élément le plus léger.",
+    "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne",
+    "verif": [
+      "H"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0032",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le pH d'un acide ?",
+    "choix": [
+      "Inférieur à 7",
+      "Égal à 7",
+      "Supérieur à 7",
+      "Toujours 14"
+    ],
+    "reponse": 0,
+    "explication": "Plus le pH est bas, plus la solution est acide.",
+    "source": "https://fr.wikipedia.org/wiki/Potentiel_hydrog%C3%A8ne",
+    "verif": [
+      "acide"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-4-0033",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle le mélange de plusieurs métaux, comme le bronze ?",
+    "choix": [
+      "Un alliage",
+      "Un minerai",
+      "Un cristal",
+      "Un polymère"
+    ],
+    "reponse": 0,
+    "explication": "Le bronze est un alliage de cuivre et d'étain.",
+    "source": "https://fr.wikipedia.org/wiki/Alliage",
+    "verif": [
+      "bronze"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0007",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'élément chimique le plus abondant dans l'Univers ?",
+    "choix": [
+      "L'hydrogène",
+      "L'hélium",
+      "L'oxygène",
+      "Le carbone"
+    ],
+    "reponse": 0,
+    "explication": "Il représente environ 74 % de la matière ordinaire.",
+    "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne",
+    "verif": [
+      "abondant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0008",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle constante vaut environ 6,02 × 10²³ ?",
+    "choix": [
+      "Le nombre d'Avogadro",
+      "La constante de Planck",
+      "La constante de gravitation",
+      "La vitesse de la lumière"
+    ],
+    "reponse": 0,
+    "explication": "C'est le nombre d'entités dans une mole.",
+    "source": "https://fr.wikipedia.org/wiki/Nombre_d'Avogadro",
+    "verif": [
+      "mole"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0009",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'équation la plus célèbre d'Einstein ?",
+    "choix": [
+      "E = mc²",
+      "F = ma",
+      "PV = nRT",
+      "E = hν"
+    ],
+    "reponse": 0,
+    "explication": "Elle relie énergie et masse.",
+    "source": "https://fr.wikipedia.org/wiki/E%3Dmc2",
+    "verif": [
+      "Einstein"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0010",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel scientifique a établi le tableau périodique des éléments en 1869 ?",
+    "choix": [
+      "Dmitri Mendeleïev",
+      "Antoine Lavoisier",
+      "Niels Bohr",
+      "Ernest Rutherford"
+    ],
+    "reponse": 0,
+    "explication": "Il prédit même des éléments inconnus.",
+    "source": "https://fr.wikipedia.org/wiki/Dmitri_Mendele%C3%AFev",
+    "verif": [
+      "tableau périodique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0011",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a énoncé « Rien ne se perd, rien ne se crée, tout se transforme » (idée) ?",
+    "choix": [
+      "Antoine Lavoisier",
+      "Louis Pasteur",
+      "Pierre Curie",
+      "Blaise Pascal"
+    ],
+    "reponse": 0,
+    "explication": "C'est le principe de conservation de la masse.",
+    "source": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier",
+    "verif": [
+      "conservation"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0012",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organite produit l'essentiel de l'énergie de la cellule ?",
+    "choix": [
+      "La mitochondrie",
+      "Le ribosome",
+      "Le noyau",
+      "L'appareil de Golgi"
+    ],
+    "reponse": 0,
+    "explication": "Elle produit l'ATP par la respiration cellulaire.",
+    "source": "https://fr.wikipedia.org/wiki/Mitochondrie",
+    "verif": [
+      "ATP"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0013",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les quatre bases de l'ADN ?",
+    "choix": [
+      "A, T, G, C",
+      "A, U, G, C",
+      "A, B, C, D",
+      "H, O, N, C"
+    ],
+    "reponse": 0,
+    "explication": "Adénine, thymine, guanine, cytosine.",
+    "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+    "verif": [
+      "thymine"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0014",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a découvert la structure en double hélice de l'ADN en 1953 (avec Crick) ?",
+    "choix": [
+      "James Watson",
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Alexander Fleming"
+    ],
+    "reponse": 0,
+    "explication": "Avec l'aide des clichés de Rosalind Franklin.",
+    "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+    "verif": [
+      "Watson"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0015",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité SI de la résistance électrique ?",
+    "choix": [
+      "L'ohm",
+      "Le siemens",
+      "Le farad",
+      "Le henry"
+    ],
+    "reponse": 0,
+    "explication": "Nommée d'après Georg Ohm.",
+    "source": "https://fr.wikipedia.org/wiki/Ohm",
+    "verif": [
+      "résistance"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0016",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle loi relie tension, intensité et résistance (U = R × I) ?",
+    "choix": [
+      "La loi d'Ohm",
+      "La loi de Newton",
+      "La loi de Boyle",
+      "La loi de Coulomb"
+    ],
+    "reponse": 0,
+    "explication": "Établie par Georg Ohm en 1827.",
+    "source": "https://fr.wikipedia.org/wiki/Loi_d'Ohm",
+    "verif": [
+      "tension"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0017",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le zéro absolu en degrés Celsius ?",
+    "choix": [
+      "−273,15 °C",
+      "−100 °C",
+      "0 °C",
+      "−459,67 °C"
+    ],
+    "reponse": 0,
+    "explication": "C'est 0 kelvin.",
+    "source": "https://fr.wikipedia.org/wiki/Z%C3%A9ro_absolu",
+    "verif": [
+      "273,15"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0018",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément radioactif Marie et Pierre Curie ont-ils découvert en 1898 avec le polonium ?",
+    "choix": [
+      "Le radium",
+      "L'uranium",
+      "Le plutonium",
+      "Le thorium"
+    ],
+    "reponse": 0,
+    "explication": "Ils découvrent le polonium puis le radium.",
+    "source": "https://fr.wikipedia.org/wiki/Radium",
+    "verif": [
+      "1898"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0019",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle force maintient les planètes en orbite autour du Soleil ?",
+    "choix": [
+      "La gravitation",
+      "La force électromagnétique",
+      "La force nucléaire forte",
+      "La force centrifuge seule"
+    ],
+    "reponse": 0,
+    "explication": "Décrite par Newton puis par Einstein.",
+    "source": "https://fr.wikipedia.org/wiki/Gravitation",
+    "verif": [
+      "orbite"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0020",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde a été la première à quitter l'héliosphère (2012) ?",
+    "choix": [
+      "Voyager 1",
+      "Curiosity",
+      "Rosetta",
+      "Apollo 13"
+    ],
+    "reponse": 0,
+    "explication": "Lancée en 1977.",
+    "source": "https://fr.wikipedia.org/wiki/Voyager_1",
+    "verif": [
+      "héliosphère"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0021",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la mission européenne qui a posé Philae sur une comète en 2014 ?",
+    "choix": [
+      "Rosetta",
+      "Hubble",
+      "Cassini",
+      "Juno"
+    ],
+    "reponse": 0,
+    "explication": "Philae s'est posé sur la comète Tchourioumov-Guérassimenko.",
+    "source": "https://fr.wikipedia.org/wiki/Rosetta_(sonde_spatiale)",
+    "verif": [
+      "Philae"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0022",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel télescope spatial lancé en 2021 observe dans l'infrarouge ?",
+    "choix": [
+      "James Webb",
+      "Hubble",
+      "Kepler",
+      "Spitzer"
+    ],
+    "reponse": 0,
+    "explication": "Il a été lancé le 25 décembre 2021 par une fusée Ariane 5.",
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9lescope_spatial_James-Webb",
+    "verif": [
+      "infrarouge"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0023",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom porte le tunnel d'accélérateur de particules du CERN ?",
+    "choix": [
+      "Le LHC (Grand collisionneur de hadrons)",
+      "ITER",
+      "Le Tokamak",
+      "Le synchrotron SOLEIL"
+    ],
+    "reponse": 0,
+    "explication": "Il mesure 27 km de circonférence.",
+    "source": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons",
+    "verif": [
+      "27 km"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0024",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particule a été mise en évidence au CERN en 2012 ?",
+    "choix": [
+      "Le boson de Higgs",
+      "Le neutrino",
+      "Le quark top",
+      "L'électron"
+    ],
+    "reponse": 0,
+    "explication": "Annoncée le 4 juillet 2012.",
+    "source": "https://fr.wikipedia.org/wiki/Boson_de_Higgs",
+    "verif": [
+      "2012"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0025",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le gaz rare utilisé dans les enseignes lumineuses rouges ?",
+    "choix": [
+      "Le néon",
+      "L'argon",
+      "Le krypton",
+      "Le xénon"
+    ],
+    "reponse": 0,
+    "explication": "Le néon émet une lumière rouge-orangé.",
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9on",
+    "verif": [
+      "enseignes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0026",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la réaction qui fait briller le Soleil ?",
+    "choix": [
+      "La fusion nucléaire",
+      "La fission nucléaire",
+      "La combustion",
+      "L'électrolyse"
+    ],
+    "reponse": 0,
+    "explication": "Des noyaux d'hydrogène fusionnent en hélium.",
+    "source": "https://fr.wikipedia.org/wiki/Soleil",
+    "verif": [
+      "fusion"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0027",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien d'électrons peut contenir au maximum la première couche électronique ?",
+    "reponse": "2",
+    "variantes": [
+      "deux"
+    ],
+    "explication": "La couche K contient au plus 2 électrons.",
+    "source": "https://fr.wikipedia.org/wiki/Couche_%C3%A9lectronique",
+    "verif": [
+      "2"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0028",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le verre est un solide cristallin.",
+    "reponse": false,
+    "explication": "Le verre est un solide amorphe, sans structure cristalline ordonnée.",
+    "source": "https://fr.wikipedia.org/wiki/Verre",
+    "verif": [
+      "amorphe"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0029",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La lumière visible est une onde électromagnétique.",
+    "reponse": true,
+    "explication": "Comme les ondes radio ou les rayons X, à d'autres longueurs d'onde.",
+    "source": "https://fr.wikipedia.org/wiki/Lumi%C3%A8re",
+    "verif": [
+      "électromagnétique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0030",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vaccin a permis d'éradiquer une maladie en 1980 ?",
+    "choix": [
+      "Le vaccin contre la variole",
+      "Le vaccin contre la grippe",
+      "Le vaccin contre la rougeole",
+      "Le vaccin contre la polio"
+    ],
+    "reponse": 0,
+    "explication": "La variole est déclarée éradiquée par l'OMS en 1980.",
+    "source": "https://fr.wikipedia.org/wiki/Variole",
+    "verif": [
+      "éradication"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0031",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant a proposé le principe d'incertitude en mécanique quantique ?",
+    "choix": [
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Max Planck",
+      "Paul Dirac"
+    ],
+    "reponse": 0,
+    "explication": "Énoncé en 1927.",
+    "source": "https://fr.wikipedia.org/wiki/Principe_d'incertitude",
+    "verif": [
+      "Heisenberg"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0032",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle unité mesure la radioactivité (désintégrations par seconde) ?",
+    "choix": [
+      "Le becquerel",
+      "Le sievert",
+      "Le gray",
+      "Le curie"
+    ],
+    "reponse": 0,
+    "explication": "1 Bq = 1 désintégration par seconde.",
+    "source": "https://fr.wikipedia.org/wiki/Becquerel",
+    "verif": [
+      "désintégration"
+    ],
+    "valide": true
+  },
+  {
+    "id": "sci-5-0033",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du supercontinent qui existait il y a environ 300 millions d'années ?",
+    "choix": [
+      "La Pangée",
+      "Le Gondwana seul",
+      "L'Atlantide",
+      "La Laurasie seule"
+    ],
+    "reponse": 0,
+    "explication": "Il s'est ensuite fragmenté.",
+    "source": "https://fr.wikipedia.org/wiki/Pang%C3%A9e",
+    "verif": [
+      "supercontinent"
+    ],
     "valide": true
   }
 ]

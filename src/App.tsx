@@ -1,16 +1,19 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
 import { Reglages } from './screens/Reglages'
 import { Jeu, type Manche } from './screens/Jeu'
 import { Fin } from './screens/Fin'
-import { QUESTIONS } from './data'
+import { Profils } from './screens/Profils'
+import { Editeur } from './screens/Editeur'
+import { APropos } from './screens/APropos'
+import { banqueDeBase, fusionner } from './banque'
 import { THEMES } from './themes'
-import { construirePartie } from './game'
-import { chargerJoueurs, enregistrerRecord, lireRecord, sauverJoueurs } from './storage'
+import { construirePartie, scores } from './game'
+import { ajouterHistorique, chargerJoueurs, chargerPerso, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso } from './storage'
 import type { Joueur, Reglages as R, Reponse } from './types'
 
-type Ecran = 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin'
+type Ecran = 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos'
 
 export default function App() {
   const [ecran, setEcran] = useState<Ecran>('accueil')
@@ -21,8 +24,11 @@ export default function App() {
   const [partieId, setPartieId] = useState(0)
   const [reponses, setReponses] = useState<Reponse[]>([])
   const [record, setRecord] = useState<{ nouveau: boolean; meilleur: number | null } | null>(null)
+  const [perso, setPerso] = useState(chargerPerso)
+  const banque = useMemo(() => fusionner(banqueDeBase, perso), [perso])
 
   useEffect(() => { sauverJoueurs(joueurs) }, [joueurs])
+  useEffect(() => { sauverPerso(perso) }, [perso])
   useEffect(() => { window.scrollTo(0, 0) }, [ecran])
 
   const participants = selection.map((id) => joueurs.find((j) => j.id === id)!).filter(Boolean)
@@ -33,12 +39,24 @@ export default function App() {
     setEcran('joueurs')
   }
   function lancer() {
-    setManches(construirePartie(QUESTIONS, participants, reglages))
+    setManches(construirePartie(banque, participants, reglages))
     setPartieId((n) => n + 1)
     setEcran('jeu')
   }
   function terminer(rs: Reponse[]) {
     setReponses(rs)
+    const date = new Date().toISOString()
+    ajouterHistorique(
+      scores(participants, rs).map((s) => ({
+        date,
+        joueurId: s.joueur.id,
+        mode: reglages.mode,
+        niveau: s.joueur.niveau,
+        bonnes: s.bonnes,
+        total: s.total,
+        parTheme: s.parTheme,
+      })),
+    )
     if (reglages.mode === 'solo') {
       const j = participants[0]
       const points = rs.filter((r) => r.correcte).length
@@ -51,7 +69,13 @@ export default function App() {
 
   switch (ecran) {
     case 'accueil':
-      return <Accueil onJouer={choisirMode} />
+      return <Accueil nbQuestions={banque.length} onJouer={choisirMode} onAller={setEcran} />
+    case 'profils':
+      return <Profils joueurs={joueurs} onRetour={() => setEcran('accueil')} />
+    case 'editeur':
+      return <Editeur base={banqueDeBase} perso={perso} onChange={setPerso} onRetour={() => setEcran('accueil')} />
+    case 'apropos':
+      return <APropos questions={banque} onRetour={() => setEcran('accueil')} />
     case 'joueurs':
       return (
         <Joueurs

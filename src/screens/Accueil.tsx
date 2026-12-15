@@ -1,8 +1,11 @@
 import { Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
-import { QUESTIONS } from '../data'
 
-export function Accueil({ onJouer }: { onJouer: (mode: 'famille' | 'solo') => void }) {
+export function Accueil({ nbQuestions, onJouer, onAller }: {
+  nbQuestions: number
+  onJouer: (mode: 'famille' | 'solo') => void
+  onAller: (ecran: 'profils' | 'editeur' | 'apropos') => void
+}) {
   return (
     <Ecran>
       <div className="flex flex-1 flex-col items-center justify-center gap-8 text-center">
@@ -24,7 +27,12 @@ export function Accueil({ onJouer }: { onJouer: (mode: 'famille' | 'solo') => vo
           <Bouton onClick={() => onJouer('famille')}>👨‍👩‍👧 Jouer en famille</Bouton>
           <Bouton variante="secondaire" onClick={() => onJouer('solo')}>🙋 Jouer seul</Bouton>
         </div>
-        <p className="text-sm text-indigo-900/50">{QUESTIONS.length} questions · 6 thèmes · 5 niveaux</p>
+        <nav className="flex flex-wrap justify-center gap-2">
+          <button onClick={() => onAller('profils')} className="rounded-full bg-white px-4 py-2 font-bold shadow">📈 Profils</button>
+          <button onClick={() => onAller('editeur')} className="rounded-full bg-white px-4 py-2 font-bold shadow">✏️ Questions</button>
+          <button onClick={() => onAller('apropos')} className="rounded-full bg-white px-4 py-2 font-bold shadow">ℹ️ À propos</button>
+        </nav>
+        <p className="text-sm text-indigo-900/50">{nbQuestions} questions · 6 thèmes · 5 niveaux · sources Wikipédia</p>
       </div>
     </Ecran>
   )

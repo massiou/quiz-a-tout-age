@@ -12,7 +12,12 @@
     ],
     "reponse": 0,
     "explication": "Au football, on marque en envoyant le ballon dans le but.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "ballon",
+      "buts"
+    ]
   },
   {
     "id": "div-1-0002",
@@ -27,7 +32,8 @@
     ],
     "reponse": 0,
     "explication": "Un piano classique a 88 touches.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piano"
   },
   {
     "id": "div-1-0003",
@@ -42,7 +48,11 @@
     ],
     "reponse": 1,
     "explication": "Un dé a 6 faces, numérotées de 1 à 6.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9",
+    "verif": [
+      "six faces"
+    ]
   },
   {
     "id": "div-1-0004",
@@ -57,7 +67,11 @@
     ],
     "reponse": 0,
     "explication": "Le prince retrouve Cendrillon grâce à sa pantoufle.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cendrillon",
+    "verif": [
+      "pantoufle de verre"
+    ]
   },
   {
     "id": "div-1-0005",
@@ -67,7 +81,11 @@
     "question": "Un violon a des cordes.",
     "reponse": true,
     "explication": "Le violon a 4 cordes qu'on frotte avec un archet.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Violon",
+    "verif": [
+      "cordes"
+    ]
   },
   {
     "id": "div-2-0001",
@@ -82,7 +100,11 @@
     ],
     "reponse": 1,
     "explication": "11 joueurs, dont le gardien de but.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "onze joueurs"
+    ]
   },
   {
     "id": "div-2-0002",
@@ -97,7 +119,11 @@
     ],
     "reponse": 0,
     "explication": "Pinocchio a été sculpté par Geppetto.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pinocchio",
+    "verif": [
+      "nez"
+    ]
   },
   {
     "id": "div-2-0003",
@@ -112,7 +138,8 @@
     ],
     "reponse": 0,
     "explication": "Idéfix est le chien d'Obélix, Rantanplan celui de Lucky Luke.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Milou"
   },
   {
     "id": "div-2-0004",
@@ -127,7 +154,8 @@
     ],
     "reponse": 0,
     "explication": "Le Tour de France existe depuis 1903.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France"
   },
   {
     "id": "div-2-0005",
@@ -137,7 +165,11 @@
     "question": "Astérix est un Gaulois.",
     "reponse": true,
     "explication": "Il vit dans un petit village qui résiste aux Romains.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
+    "verif": [
+      "gaulois"
+    ]
   },
   {
     "id": "div-3-0001",
@@ -153,7 +185,11 @@
     ],
     "reponse": 2,
     "explication": "8 lignes × 8 colonnes = 64 cases.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89chiquier",
+    "verif": [
+      "64 cases"
+    ]
   },
   {
     "id": "div-3-0002",
@@ -169,7 +205,11 @@
     ],
     "reponse": 2,
     "explication": "Tous les 4 ans, comme les Jeux d'hiver, en décalé de 2 ans.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9",
+    "verif": [
+      "quatre ans"
+    ]
   },
   {
     "id": "div-3-0003",
@@ -185,7 +225,12 @@
     ],
     "reponse": 1,
     "explication": "Beethoven a composé sa 9e symphonie alors qu'il était presque totalement sourd.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
+    "verif": [
+      "Beethoven",
+      "sourd"
+    ]
   },
   {
     "id": "div-3-0004",
@@ -201,7 +246,11 @@
     ],
     "reponse": 1,
     "explication": "La Joconde est exposée au musée du Louvre.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Joconde",
+    "verif": [
+      "Léonard de Vinci"
+    ]
   },
   {
     "id": "div-3-0005",
@@ -211,7 +260,13 @@
     "question": "Au tennis, le point qui suit 15 s'appelle 30.",
     "reponse": true,
     "explication": "On compte 15, 30, puis 40.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "15",
+      "30",
+      "40"
+    ]
   },
   {
     "id": "div-4-0001",
@@ -227,7 +282,11 @@
     ],
     "reponse": 1,
     "explication": "Van Gogh, en 1888, à Arles.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh",
+    "verif": [
+      "oreille"
+    ]
   },
   {
     "id": "div-4-0002",
@@ -243,7 +302,11 @@
     ],
     "reponse": 2,
     "explication": "Un essai vaut 5 points, la transformation en ajoute 2.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Essai_(rugby_%C3%A0_XV)",
+    "verif": [
+      "cinq points"
+    ]
   },
   {
     "id": "div-4-0003",
@@ -259,7 +322,11 @@
     ],
     "reponse": 1,
     "explication": "Steven Spielberg, en 1982.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/E.T.%2C_l'extra-terrestre",
+    "verif": [
+      "Spielberg"
+    ]
   },
   {
     "id": "div-4-0004",
@@ -275,7 +342,11 @@
     ],
     "reponse": 0,
     "explication": "Une chanson des Beatles de 1966.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yellow_Submarine_(chanson)",
+    "verif": [
+      "Beatles"
+    ]
   },
   {
     "id": "div-4-0005",
@@ -285,7 +356,12 @@
     "question": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes en 1896.",
     "reponse": true,
     "explication": "À l'initiative de Pierre de Coubertin.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
+    "verif": [
+      "Athènes",
+      "1896"
+    ]
   },
   {
     "id": "div-5-0001",
@@ -301,7 +377,11 @@
     ],
     "reponse": 1,
     "explication": "Maurice Ravel, en 1928.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bol%C3%A9ro_(Ravel)",
+    "verif": [
+      "Ravel"
+    ]
   },
   {
     "id": "div-5-0002",
@@ -317,7 +397,11 @@
     ],
     "reponse": 1,
     "explication": "François Truffaut, en 1959, un film fondateur de la Nouvelle Vague.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups",
+    "verif": [
+      "Truffaut"
+    ]
   },
   {
     "id": "div-5-0003",
@@ -333,7 +417,12 @@
     ],
     "reponse": 0,
     "explication": "Picasso et Braque ont inventé le cubisme vers 1907-1908.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cubisme",
+    "verif": [
+      "Picasso",
+      "Braque"
+    ]
   },
   {
     "id": "div-5-0004",
@@ -349,7 +438,11 @@
     ],
     "reponse": 2,
     "explication": "Le tango est né à Buenos Aires et Montevideo à la fin du XIXe siècle.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tango",
+    "verif": [
+      "Río de la Plata"
+    ]
   },
   {
     "id": "div-5-0005",
@@ -359,7 +452,11 @@
     "question": "Le Festival de Cannes décerne la Palme d'or.",
     "reponse": true,
     "explication": "C'est la récompense suprême du festival.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palme_d'or",
+    "verif": [
+      "Festival de Cannes"
+    ]
   },
   {
     "id": "div-1-0006",
@@ -375,7 +472,11 @@
     ],
     "reponse": 0,
     "explication": "La guitare a des cordes qu'on pince avec les doigts.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guitare",
+    "verif": [
+      "cordes"
+    ]
   },
   {
     "id": "div-1-0007",
@@ -391,7 +492,12 @@
     ],
     "reponse": 0,
     "explication": "Sous le grand chapiteau du cirque !",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cirque",
+    "verif": [
+      "clown",
+      "acrobate"
+    ]
   },
   {
     "id": "div-2-0006",
@@ -401,7 +507,11 @@
     "question": "Comment s'appelle le meilleur ami d'Astérix ?",
     "reponse": "Obélix",
     "explication": "Obélix est tombé dans la marmite de potion magique quand il était petit.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ob%C3%A9lix",
+    "verif": [
+      "Astérix"
+    ]
   },
   {
     "id": "div-3-0006",
@@ -414,7 +524,11 @@
       "cinq"
     ],
     "explication": "5 joueurs par équipe sur le terrain.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "cinq joueurs"
+    ]
   },
   {
     "id": "div-4-0006",
@@ -424,7 +538,12 @@
     "question": "Dans quel pays sont nés les Jeux olympiques antiques ?",
     "reponse": "Grèce",
     "explication": "À Olympie, en Grèce, dès 776 av. J.-C.",
-    "valide": true
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
+    "verif": [
+      "Grèce",
+      "Olympie"
+    ]
   },
   {
     "id": "div-5-0006",
@@ -437,6 +556,2609 @@
       "Wolfgang Amadeus Mozart"
     ],
     "explication": "Mozart a composé cet opéra en 1791.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e",
+    "verif": [
+      "Mozart"
+    ]
+  },
+  {
+    "id": "div-1-0008",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage de conte dort cent ans ?",
+    "choix": [
+      "La Belle au bois dormant",
+      "Le Petit Poucet",
+      "Boucle d'or"
+    ],
+    "reponse": 0,
+    "explication": "Elle se pique le doigt à un fuseau.",
+    "source": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant",
+    "verif": [
+      "cent ans"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0009",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de nains vivent avec Blanche-Neige ?",
+    "choix": [
+      "7",
+      "3",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "Les sept nains travaillent à la mine.",
+    "source": "https://fr.wikipedia.org/wiki/Blanche-Neige",
+    "verif": [
+      "sept nains"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0010",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que sème le Petit Poucet pour retrouver son chemin ?",
+    "choix": [
+      "Des cailloux blancs",
+      "Des bonbons",
+      "Des feuilles"
+    ],
+    "reponse": 0,
+    "explication": "Puis des miettes de pain, mangées par les oiseaux.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Poucet",
+    "verif": [
+      "cailloux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0011",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Les Trois Petits Cochons », qui souffle sur les maisons ?",
+    "choix": [
+      "Le loup",
+      "Le renard",
+      "L'ours"
+    ],
+    "reponse": 0,
+    "explication": "Seule la maison de briques résiste.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+    "verif": [
+      "loup"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0012",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de petits cochons y a-t-il dans le conte ?",
+    "choix": [
+      "3",
+      "2",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Un en paille, un en bois, un en briques.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+    "verif": [
+      "trois"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0013",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport se joue avec une raquette et une petite balle jaune ?",
+    "choix": [
+      "Le tennis",
+      "Le football",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Au tennis, on frappe la balle au-dessus du filet.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "raquette"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0014",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport doit-on nager ?",
+    "choix": [
+      "La natation",
+      "Le judo",
+      "Le vélo"
+    ],
+    "reponse": 0,
+    "explication": "La natation se pratique dans l'eau.",
+    "source": "https://fr.wikipedia.org/wiki/Natation",
+    "verif": [
+      "nager"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0015",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel instrument fait « boum boum » quand on tape dessus ?",
+    "choix": [
+      "Le tambour",
+      "La flûte",
+      "Le violon"
+    ],
+    "reponse": 0,
+    "explication": "Le tambour est un instrument à percussion.",
+    "source": "https://fr.wikipedia.org/wiki/Tambour",
+    "verif": [
+      "percussion"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0016",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de roues a un vélo ?",
+    "choix": [
+      "2",
+      "3",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Le tricycle en a trois.",
+    "source": "https://fr.wikipedia.org/wiki/Bicyclette",
+    "verif": [
+      "deux roues"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0017",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel jouet tourne sur sa pointe ?",
+    "choix": [
+      "La toupie",
+      "Le ballon",
+      "La poupée"
+    ],
+    "reponse": 0,
+    "explication": "La toupie tourne sur elle-même.",
+    "source": "https://fr.wikipedia.org/wiki/Toupie",
+    "verif": [
+      "tourne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0018",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle fête célèbre-t-on le 25 décembre ?",
+    "choix": [
+      "Noël",
+      "Halloween",
+      "Pâques"
+    ],
+    "reponse": 0,
+    "explication": "Le Père Noël apporte des cadeaux.",
+    "source": "https://fr.wikipedia.org/wiki/No%C3%ABl",
+    "verif": [
+      "25 décembre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0019",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quels œufs cherche-t-on à Pâques ?",
+    "choix": [
+      "Des œufs en chocolat",
+      "Des œufs de dinosaure",
+      "Des œufs en pierre"
+    ],
+    "reponse": 0,
+    "explication": "Les cloches les apportent, dit-on.",
+    "source": "https://fr.wikipedia.org/wiki/%C5%92uf_de_P%C3%A2ques",
+    "verif": [
+      "chocolat"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0020",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui offre les cadeaux à Noël ?",
+    "choix": [
+      "Le Père Noël",
+      "La petite souris",
+      "Le lapin"
+    ],
+    "reponse": 0,
+    "explication": "Il passe par la cheminée.",
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A8re_No%C3%ABl",
+    "verif": [
+      "cadeaux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0021",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce que la petite souris laisse sous l'oreiller ?",
+    "choix": [
+      "Une pièce ou un cadeau",
+      "Une dent",
+      "Un caillou"
+    ],
+    "reponse": 0,
+    "explication": "Elle échange la dent de lait contre une pièce.",
+    "source": "https://fr.wikipedia.org/wiki/Petite_souris",
+    "verif": [
+      "dent"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0022",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de joueurs y a-t-il dans un match de tennis en simple ?",
+    "choix": [
+      "2",
+      "4",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Un contre un.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "simple"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0023",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+    "choix": [
+      "Le vert",
+      "Le rouge",
+      "Le noir"
+    ],
+    "reponse": 0,
+    "explication": "Bleu + jaune = vert.",
+    "source": "https://fr.wikipedia.org/wiki/Vert",
+    "verif": [
+      "jaune"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0024",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?",
+    "choix": [
+      "Le rose",
+      "Le vert",
+      "Le marron"
+    ],
+    "reponse": 0,
+    "explication": "Rouge + blanc = rose.",
+    "source": "https://fr.wikipedia.org/wiki/Rose_(couleur)",
+    "verif": [
+      "blanc"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0025",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel conte une fille rencontre-t-elle trois ours ?",
+    "choix": [
+      "Boucle d'or",
+      "Cendrillon",
+      "Peter Pan"
+    ],
+    "reponse": 0,
+    "explication": "Elle goûte leurs bols de soupe.",
+    "source": "https://fr.wikipedia.org/wiki/Boucle_d'or_et_les_Trois_Ours",
+    "verif": [
+      "ours"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0026",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage ne veut pas grandir ?",
+    "choix": [
+      "Peter Pan",
+      "Pinocchio",
+      "Tintin"
+    ],
+    "reponse": 0,
+    "explication": "Il vit au Pays imaginaire.",
+    "source": "https://fr.wikipedia.org/wiki/Peter_Pan",
+    "verif": [
+      "grandir"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0027",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel instrument se joue en soufflant dedans ?",
+    "choix": [
+      "La flûte",
+      "Le piano",
+      "Le tambour"
+    ],
+    "reponse": 0,
+    "explication": "La flûte est un instrument à vent.",
+    "source": "https://fr.wikipedia.org/wiki/Fl%C3%BBte",
+    "verif": [
+      "vent"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0028",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Au jeu de dominos, combien de cases y a-t-il sur chaque pièce ?",
+    "choix": [
+      "2",
+      "4",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Chaque domino a deux moitiés marquées de points.",
+    "source": "https://fr.wikipedia.org/wiki/Dominos",
+    "verif": [
+      "deux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0029",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait-on avec des crayons de couleur ?",
+    "choix": [
+      "On dessine",
+      "On mange",
+      "On nage"
+    ],
+    "reponse": 0,
+    "explication": "Les crayons servent à dessiner et colorier.",
+    "source": "https://fr.wikipedia.org/wiki/Crayon_de_couleur",
+    "verif": [
+      "dessin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0030",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Babar ?",
+    "choix": [
+      "Un éléphant",
+      "Un lion",
+      "Un ours"
+    ],
+    "reponse": 0,
+    "explication": "Babar est le roi des éléphants.",
+    "source": "https://fr.wikipedia.org/wiki/Babar",
+    "verif": [
+      "éléphant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0031",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui est le meilleur ami de Winnie l'Ourson, un petit cochon ?",
+    "choix": [
+      "Porcinet",
+      "Tigrou",
+      "Bourriquet"
+    ],
+    "reponse": 0,
+    "explication": "Porcinet est un petit cochon rose.",
+    "source": "https://fr.wikipedia.org/wiki/Porcinet",
+    "verif": [
+      "Winnie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0032",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le cirque a souvent une grande tente appelée chapiteau.",
+    "reponse": true,
+    "explication": "Le spectacle a lieu sous le chapiteau.",
+    "source": "https://fr.wikipedia.org/wiki/Chapiteau_(cirque)",
+    "verif": [
+      "cirque"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0033",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de couleurs a un arc-en-ciel traditionnellement ?",
+    "choix": [
+      "7",
+      "3",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Rouge, orange, jaune, vert, bleu, indigo, violet.",
+    "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+    "verif": [
+      "sept couleurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0034",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel ballon est ovale ?",
+    "choix": [
+      "Le ballon de rugby",
+      "Le ballon de football",
+      "Le ballon de basket"
+    ],
+    "reponse": 0,
+    "explication": "Le ballon de rugby est ovale.",
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "ovale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0007",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le chat d'Alice au pays des merveilles qui sourit ?",
+    "choix": [
+      "Le Chat du Cheshire",
+      "Garfield",
+      "Le Chat botté"
+    ],
+    "reponse": 0,
+    "explication": "Il disparaît en laissant son sourire.",
+    "source": "https://fr.wikipedia.org/wiki/Chat_du_Cheshire",
+    "verif": [
+      "sourire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0008",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui est le capitaine du Nautilus chez Jules Verne ?",
+    "choix": [
+      "Le capitaine Nemo",
+      "Le capitaine Haddock",
+      "Le capitaine Crochet"
+    ],
+    "reponse": 0,
+    "explication": "Dans « Vingt mille lieues sous les mers ».",
+    "source": "https://fr.wikipedia.org/wiki/Capitaine_Nemo",
+    "verif": [
+      "Nautilus"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0009",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui est l'ami marin et grincheux de Tintin ?",
+    "choix": [
+      "Le capitaine Haddock",
+      "Le professeur Tournesol",
+      "Dupont"
+    ],
+    "reponse": 0,
+    "explication": "Il est célèbre pour ses jurons.",
+    "source": "https://fr.wikipedia.org/wiki/Capitaine_Haddock",
+    "verif": [
+      "Tintin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0010",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est l'ennemi de Peter Pan qui a un crochet ?",
+    "choix": [
+      "Le capitaine Crochet",
+      "Le capitaine Haddock",
+      "Barbe Noire"
+    ],
+    "reponse": 0,
+    "explication": "Un crocodile lui a mangé la main.",
+    "source": "https://fr.wikipedia.org/wiki/Capitaine_Crochet",
+    "verif": [
+      "crocodile"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0011",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs a une équipe de rugby à XV sur le terrain ?",
+    "choix": [
+      "15",
+      "11",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Le nom l'indique : quinze.",
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "quinze joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0012",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on des paniers ?",
+    "choix": [
+      "Le basket-ball",
+      "Le volley-ball",
+      "Le handball"
+    ],
+    "reponse": 0,
+    "explication": "On marque en lançant le ballon dans le panier.",
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "panier"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0013",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport se pratique sur la glace avec une crosse et un palet ?",
+    "choix": [
+      "Le hockey sur glace",
+      "Le curling",
+      "Le patinage"
+    ],
+    "reponse": 0,
+    "explication": "Le palet est en caoutchouc.",
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+    "verif": [
+      "palet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0014",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de cartes compte un jeu de 52 cartes ?",
+    "choix": [
+      "52",
+      "32",
+      "54"
+    ],
+    "reponse": 0,
+    "explication": "Quatre couleurs de 13 cartes.",
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_cartes",
+    "verif": [
+      "52 cartes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0015",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de pions a chaque joueur au début d'une partie d'échecs ?",
+    "choix": [
+      "8",
+      "10",
+      "16"
+    ],
+    "reponse": 0,
+    "explication": "Huit pions devant les pièces.",
+    "source": "https://fr.wikipedia.org/wiki/Pion_(%C3%A9checs)",
+    "verif": [
+      "huit pions"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0016",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle pièce des échecs se déplace en « L » ?",
+    "choix": [
+      "Le cavalier",
+      "La tour",
+      "Le fou"
+    ],
+    "reponse": 0,
+    "explication": "Deux cases dans un sens, une dans l'autre.",
+    "source": "https://fr.wikipedia.org/wiki/Cavalier_(%C3%A9checs)",
+    "verif": [
+      "L"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0017",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Petit Prince » ?",
+    "choix": [
+      "Antoine de Saint-Exupéry",
+      "Jules Verne",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Publié en 1943.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+    "verif": [
+      "Saint-Exupéry"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0018",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la petite fée de Peter Pan ?",
+    "choix": [
+      "Clochette",
+      "Mélusine",
+      "Maléfique"
+    ],
+    "reponse": 0,
+    "explication": "La fée Clochette.",
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e_Clochette",
+    "verif": [
+      "Peter Pan"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0019",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel cow-boy de BD tire plus vite que son ombre ?",
+    "choix": [
+      "Lucky Luke",
+      "Tintin",
+      "Astérix"
+    ],
+    "reponse": 0,
+    "explication": "Il a remplacé sa cigarette par un brin d'herbe en 1983.",
+    "source": "https://fr.wikipedia.org/wiki/Lucky_Luke",
+    "verif": [
+      "ombre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0020",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quels frères bandits poursuit Lucky Luke ?",
+    "choix": [
+      "Les Dalton",
+      "Les Schtroumpfs",
+      "Les Dupont"
+    ],
+    "reponse": 0,
+    "explication": "Joe, William, Jack et Averell.",
+    "source": "https://fr.wikipedia.org/wiki/Lucky_Luke",
+    "verif": [
+      "Dalton"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0021",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quelle couleur sont les Schtroumpfs ?",
+    "choix": [
+      "Bleus",
+      "Verts",
+      "Rouges"
+    ],
+    "reponse": 0,
+    "explication": "Créés par Peyo en 1958.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Schtroumpfs",
+    "verif": [
+      "bleus"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0022",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel jeu consiste à aligner des pions sur une grille de 3 × 3 ?",
+    "choix": [
+      "Le morpion",
+      "Les échecs",
+      "Le Monopoly"
+    ],
+    "reponse": 0,
+    "explication": "Aussi appelé tic-tac-toe.",
+    "source": "https://fr.wikipedia.org/wiki/Tic-tac-toe",
+    "verif": [
+      "morpion"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0023",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument a 6 cordes en général ?",
+    "choix": [
+      "La guitare",
+      "Le violon",
+      "La harpe"
+    ],
+    "reponse": 0,
+    "explication": "La guitare classique a six cordes.",
+    "source": "https://fr.wikipedia.org/wiki/Guitare",
+    "verif": [
+      "six cordes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0024",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de cordes a un violon ?",
+    "choix": [
+      "4",
+      "6",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Sol, ré, la, mi.",
+    "source": "https://fr.wikipedia.org/wiki/Violon",
+    "verif": [
+      "quatre cordes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0025",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel personnage de Jules Verne fait le tour du monde en 80 jours ?",
+    "choix": [
+      "Phileas Fogg",
+      "Le capitaine Nemo",
+      "Michel Strogoff"
+    ],
+    "reponse": 0,
+    "explication": "Accompagné de Passepartout.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours",
+    "verif": [
+      "Phileas Fogg"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0026",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le judo est un sport né au Japon.",
+    "reponse": true,
+    "explication": "Fondé par Jigoro Kano en 1882.",
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "Japon"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0027",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de points vaut un but au football ?",
+    "choix": [
+      "1",
+      "2",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Chaque but compte pour un point.",
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "but"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0028",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la bande dessinée de Goscinny et Uderzo sur des Gaulois ?",
+    "choix": [
+      "Astérix",
+      "Tintin",
+      "Spirou"
+    ],
+    "reponse": 0,
+    "explication": "Le premier album paraît en 1961.",
+    "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
+    "verif": [
+      "Goscinny"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0029",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui est le créateur de Tintin ?",
+    "choix": [
+      "Hergé",
+      "Uderzo",
+      "Peyo"
+    ],
+    "reponse": 0,
+    "explication": "Hergé, de son vrai nom Georges Remi.",
+    "source": "https://fr.wikipedia.org/wiki/Herg%C3%A9",
+    "verif": [
+      "Georges Remi"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0030",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la couleur du maillot du leader du Tour de France ?",
+    "choix": [
+      "Jaune",
+      "Vert",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "Le maillot jaune.",
+    "source": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+    "verif": [
+      "Tour de France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0031",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de lettres compte l'alphabet français ?",
+    "reponse": "26",
+    "variantes": [
+      "vingt-six"
+    ],
+    "explication": "De A à Z.",
+    "source": "https://fr.wikipedia.org/wiki/Alphabet_fran%C3%A7ais",
+    "verif": [
+      "26"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0032",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le ballet célèbre avec un casse-noisette ?",
+    "choix": [
+      "Casse-Noisette",
+      "Le Lac des cygnes",
+      "Giselle"
+    ],
+    "reponse": 0,
+    "explication": "Composé par Tchaïkovski.",
+    "source": "https://fr.wikipedia.org/wiki/Casse-Noisette",
+    "verif": [
+      "Tchaïkovski"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0033",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs a une équipe de volley-ball sur le terrain ?",
+    "choix": [
+      "6",
+      "5",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs de chaque côté du filet.",
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "six joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0007",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+    "choix": [
+      "Antonio Vivaldi",
+      "Mozart",
+      "Bach",
+      "Beethoven"
+    ],
+    "reponse": 0,
+    "explication": "Quatre concertos pour violon (vers 1725).",
+    "source": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons_(Vivaldi)",
+    "verif": [
+      "Vivaldi"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0008",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a peint « Les Nymphéas » ?",
+    "choix": [
+      "Claude Monet",
+      "Pablo Picasso",
+      "Léonard de Vinci",
+      "Salvador Dalí"
+    ],
+    "reponse": 0,
+    "explication": "Une série inspirée de son jardin de Giverny.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as",
+    "verif": [
+      "Monet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0009",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel musée se trouve « La Joconde » ?",
+    "choix": [
+      "Le Louvre",
+      "Le musée d'Orsay",
+      "Le Prado",
+      "Le British Museum"
+    ],
+    "reponse": 0,
+    "explication": "Au musée du Louvre à Paris.",
+    "source": "https://fr.wikipedia.org/wiki/La_Joconde",
+    "verif": [
+      "Louvre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0010",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a sculpté « Le Penseur » ?",
+    "choix": [
+      "Auguste Rodin",
+      "Michel-Ange",
+      "Camille Claudel",
+      "Bartholdi"
+    ],
+    "reponse": 0,
+    "explication": "Rodin l'a imaginé pour « La Porte de l'Enfer ».",
+    "source": "https://fr.wikipedia.org/wiki/Le_Penseur",
+    "verif": [
+      "Rodin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0011",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peintre néerlandais a peint « La Nuit étoilée » ?",
+    "choix": [
+      "Vincent van Gogh",
+      "Rembrandt",
+      "Vermeer",
+      "Mondrian"
+    ],
+    "reponse": 0,
+    "explication": "Peinte en 1889.",
+    "source": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e",
+    "verif": [
+      "Van Gogh"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0012",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien était un enfant prodige ?",
+    "choix": [
+      "Wolfgang Amadeus Mozart",
+      "Chopin",
+      "Ravel",
+      "Debussy"
+    ],
+    "reponse": 0,
+    "explication": "Il compose dès l'âge de 5 ans.",
+    "source": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "verif": [
+      "prodige"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0013",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays sont nés les Jeux olympiques modernes ?",
+    "choix": [
+      "En Grèce (Athènes, 1896)",
+      "En France",
+      "Aux États-Unis",
+      "En Angleterre"
+    ],
+    "reponse": 0,
+    "explication": "Relancés à l'initiative de Pierre de Coubertin.",
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
+    "verif": [
+      "Athènes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0014",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'anneaux compte le drapeau olympique ?",
+    "choix": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Cinq anneaux entrelacés.",
+    "source": "https://fr.wikipedia.org/wiki/Anneaux_olympiques",
+    "verif": [
+      "cinq anneaux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0015",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel tournoi de tennis se joue sur terre battue à Paris ?",
+    "choix": [
+      "Roland-Garros",
+      "Wimbledon",
+      "L'US Open",
+      "L'Open d'Australie"
+    ],
+    "reponse": 0,
+    "explication": "Il a lieu chaque année fin mai.",
+    "source": "https://fr.wikipedia.org/wiki/Internationaux_de_France_de_tennis",
+    "verif": [
+      "terre battue"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0016",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+    "choix": [
+      "Sur gazon",
+      "Sur terre battue",
+      "Sur dur",
+      "Sur moquette"
+    ],
+    "reponse": 0,
+    "explication": "C'est le plus ancien tournoi de tennis.",
+    "source": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+    "verif": [
+      "gazon"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0017",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays a gagné la Coupe du monde de football 2018 ?",
+    "choix": [
+      "La France",
+      "Le Brésil",
+      "L'Allemagne",
+      "La Croatie"
+    ],
+    "reponse": 0,
+    "explication": "Victoire 4-2 contre la Croatie en finale.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018",
+    "verif": [
+      "France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0018",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays a gagné la Coupe du monde de football 1998 ?",
+    "choix": [
+      "La France",
+      "Le Brésil",
+      "L'Italie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Victoire 3-0 contre le Brésil au Stade de France.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
+    "verif": [
+      "France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0019",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de temps dure un match de football (hors prolongations) ?",
+    "choix": [
+      "90 minutes",
+      "60 minutes",
+      "120 minutes",
+      "45 minutes"
+    ],
+    "reponse": 0,
+    "explication": "Deux mi-temps de 45 minutes.",
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "90 minutes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0020",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros vole aux riches pour donner aux pauvres ?",
+    "choix": [
+      "Robin des Bois",
+      "Zorro",
+      "Arsène Lupin",
+      "D'Artagnan"
+    ],
+    "reponse": 0,
+    "explication": "Il vit dans la forêt de Sherwood.",
+    "source": "https://fr.wikipedia.org/wiki/Robin_des_Bois",
+    "verif": [
+      "Sherwood"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0021",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le prénom du célèbre mousquetaire gascon d'Alexandre Dumas ?",
+    "choix": [
+      "D'Artagnan",
+      "Athos",
+      "Porthos",
+      "Aramis"
+    ],
+    "reponse": 0,
+    "explication": "D'Artagnan rejoint Athos, Porthos et Aramis.",
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires",
+    "verif": [
+      "d'Artagnan"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0022",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de mousquetaires y a-t-il dans le titre du roman de Dumas ?",
+    "choix": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Mais ils sont quatre avec d'Artagnan !",
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires",
+    "verif": [
+      "Dumas"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0023",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel écrivain a créé le détective Sherlock Holmes ?",
+    "choix": [
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Jules Verne",
+      "Maurice Leblanc"
+    ],
+    "reponse": 0,
+    "explication": "Première apparition en 1887.",
+    "source": "https://fr.wikipedia.org/wiki/Sherlock_Holmes",
+    "verif": [
+      "Conan Doyle"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0024",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel gentleman cambrioleur a été créé par Maurice Leblanc ?",
+    "choix": [
+      "Arsène Lupin",
+      "Fantômas",
+      "Rocambole",
+      "Sherlock Holmes"
+    ],
+    "reponse": 0,
+    "explication": "Première aventure en 1905.",
+    "source": "https://fr.wikipedia.org/wiki/Ars%C3%A8ne_Lupin",
+    "verif": [
+      "Maurice Leblanc"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0025",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu de société consiste à acheter des rues et construire des hôtels ?",
+    "choix": [
+      "Le Monopoly",
+      "Le Scrabble",
+      "Le Cluedo",
+      "Les petits chevaux"
+    ],
+    "reponse": 0,
+    "explication": "La rue de la Paix est la plus chère de la version française.",
+    "source": "https://fr.wikipedia.org/wiki/Monopoly",
+    "verif": [
+      "rue de la Paix"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0026",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel jeu forme-t-on des mots avec des lettres sur une grille ?",
+    "choix": [
+      "Le Scrabble",
+      "Le Monopoly",
+      "Le Uno",
+      "Le Risk"
+    ],
+    "reponse": 0,
+    "explication": "Chaque lettre a une valeur en points.",
+    "source": "https://fr.wikipedia.org/wiki/Scrabble",
+    "verif": [
+      "lettres"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0027",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de touches a un piano moderne standard ?",
+    "choix": [
+      "88",
+      "52",
+      "64",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "52 blanches et 36 noires.",
+    "source": "https://fr.wikipedia.org/wiki/Piano",
+    "verif": [
+      "88"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0028",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le marathon mesure environ 42 km.",
+    "reponse": true,
+    "explication": "Exactement 42,195 km.",
+    "source": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+    "verif": [
+      "42,195"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0029",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le nom du sorcier à lunettes créé par J. K. Rowling ?",
+    "reponse": "Harry Potter",
+    "explication": "Le premier tome paraît en 1997.",
+    "source": "https://fr.wikipedia.org/wiki/Harry_Potter",
+    "verif": [
+      "Rowling"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0030",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?",
+    "choix": [
+      "L'escrime",
+      "Le judo",
+      "La boxe",
+      "Le tir à l'arc"
+    ],
+    "reponse": 0,
+    "explication": "Trois armes, trois disciplines.",
+    "source": "https://fr.wikipedia.org/wiki/Escrime",
+    "verif": [
+      "fleuret"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0031",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle danse est originaire d'Autriche et se danse à trois temps ?",
+    "choix": [
+      "La valse",
+      "Le tango",
+      "La salsa",
+      "Le rock"
+    ],
+    "reponse": 0,
+    "explication": "Rendue célèbre par Johann Strauss.",
+    "source": "https://fr.wikipedia.org/wiki/Valse",
+    "verif": [
+      "trois temps"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0032",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros masqué signe d'un Z ?",
+    "choix": [
+      "Zorro",
+      "Batman",
+      "Robin des Bois",
+      "Fantômas"
+    ],
+    "reponse": 0,
+    "explication": "Créé par Johnston McCulley en 1919.",
+    "source": "https://fr.wikipedia.org/wiki/Zorro",
+    "verif": [
+      "Z"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0033",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de joueurs une équipe de handball a-t-elle sur le terrain ?",
+    "choix": [
+      "7",
+      "6",
+      "11",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs de champ et un gardien.",
+    "source": "https://fr.wikipedia.org/wiki/Handball",
+    "verif": [
+      "sept joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0007",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a peint le plafond de la chapelle Sixtine ?",
+    "choix": [
+      "Michel-Ange",
+      "Raphaël",
+      "Léonard de Vinci",
+      "Botticelli"
+    ],
+    "reponse": 0,
+    "explication": "Entre 1508 et 1512.",
+    "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine",
+    "verif": [
+      "Michel-Ange"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0008",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a peint « Guernica » ?",
+    "choix": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Diego Velázquez"
+    ],
+    "reponse": 0,
+    "explication": "En 1937, en réaction au bombardement de la ville.",
+    "source": "https://fr.wikipedia.org/wiki/Guernica_(Picasso)",
+    "verif": [
+      "Picasso"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0009",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel peintre surréaliste a peint des montres molles ?",
+    "choix": [
+      "Salvador Dalí",
+      "René Magritte",
+      "Max Ernst",
+      "Joan Miró"
+    ],
+    "reponse": 0,
+    "explication": "« La Persistance de la mémoire » (1931).",
+    "source": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_m%C3%A9moire",
+    "verif": [
+      "Dalí"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0010",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mouvement de peinture tire son nom d'un tableau de Monet ?",
+    "choix": [
+      "L'impressionnisme",
+      "Le cubisme",
+      "Le fauvisme",
+      "Le surréalisme"
+    ],
+    "reponse": 0,
+    "explication": "« Impression, soleil levant » (1872).",
+    "source": "https://fr.wikipedia.org/wiki/Impressionnisme",
+    "verif": [
+      "Impression, soleil levant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0011",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel compositeur polonais est célèbre pour ses œuvres pour piano ?",
+    "choix": [
+      "Frédéric Chopin",
+      "Franz Liszt",
+      "Robert Schumann",
+      "Edvard Grieg"
+    ],
+    "reponse": 0,
+    "explication": "Il s'installe à Paris en 1831.",
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+    "verif": [
+      "piano"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0012",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a composé « La Marseillaise » ?",
+    "choix": [
+      "Rouget de Lisle",
+      "Hector Berlioz",
+      "Claude Debussy",
+      "Jean-Philippe Rameau"
+    ],
+    "reponse": 0,
+    "explication": "Écrite à Strasbourg en 1792.",
+    "source": "https://fr.wikipedia.org/wiki/La_Marseillaise",
+    "verif": [
+      "Rouget de Lisle"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0013",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit l'opéra « Carmen » ?",
+    "choix": [
+      "Georges Bizet",
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Richard Wagner"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1875 à Paris.",
+    "source": "https://fr.wikipedia.org/wiki/Carmen_(op%C3%A9ra)",
+    "verif": [
+      "Bizet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0014",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel réalisateur a créé la saga « Star Wars » ?",
+    "choix": [
+      "George Lucas",
+      "Steven Spielberg",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "reponse": 0,
+    "explication": "Le premier film sort en 1977.",
+    "source": "https://fr.wikipedia.org/wiki/Star_Wars",
+    "verif": [
+      "George Lucas"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0015",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel film d'animation de 1995 était le premier long métrage entièrement en images de synthèse ?",
+    "choix": [
+      "Toy Story",
+      "Le Roi lion",
+      "Shrek",
+      "Le Monde de Nemo"
+    ],
+    "reponse": 0,
+    "explication": "Produit par Pixar.",
+    "source": "https://fr.wikipedia.org/wiki/Toy_Story",
+    "verif": [
+      "images de synthèse"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0016",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quels frères ont réalisé la première projection publique payante de cinéma en 1895 ?",
+    "choix": [
+      "Les frères Lumière",
+      "Les frères Wright",
+      "Les frères Grimm",
+      "Les frères Marx"
+    ],
+    "reponse": 0,
+    "explication": "Le 28 décembre 1895 à Paris.",
+    "source": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumi%C3%A8re",
+    "verif": [
+      "1895"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0017",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel athlète jamaïcain détient le record du monde du 100 m ?",
+    "choix": [
+      "Usain Bolt",
+      "Carl Lewis",
+      "Asafa Powell",
+      "Yohan Blake"
+    ],
+    "reponse": 0,
+    "explication": "9 s 58 en 2009 à Berlin.",
+    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "verif": [
+      "9 s 58"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0018",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quelle ville ont eu lieu les Jeux olympiques d'été de 2024 ?",
+    "choix": [
+      "Paris",
+      "Los Angeles",
+      "Tokyo",
+      "Londres"
+    ],
+    "reponse": 0,
+    "explication": "Paris a accueilli les Jeux pour la troisième fois.",
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2024",
+    "verif": [
+      "Paris"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0019",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel nageur américain détient le record de médailles d'or olympiques ?",
+    "choix": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Ian Thorpe"
+    ],
+    "reponse": 0,
+    "explication": "23 médailles d'or.",
+    "source": "https://fr.wikipedia.org/wiki/Michael_Phelps",
+    "verif": [
+      "23 d'or"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0020",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on au Tour de France ?",
+    "choix": [
+      "Le cyclisme",
+      "La course à pied",
+      "L'aviron",
+      "La voile"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1903.",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "cyclisme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0021",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de grands tournois forment le « Grand Chelem » au tennis ?",
+    "choix": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Open d'Australie, Roland-Garros, Wimbledon, US Open.",
+    "source": "https://fr.wikipedia.org/wiki/Grand_Chelem_de_tennis",
+    "verif": [
+      "quatre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0022",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel écrivain a créé Gavroche, Cosette et Jean Valjean ?",
+    "choix": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Honoré de Balzac"
+    ],
+    "reponse": 0,
+    "explication": "Dans « Les Misérables » (1862).",
+    "source": "https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables",
+    "verif": [
+      "Jean Valjean"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0023",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Vingt mille lieues sous les mers » ?",
+    "choix": [
+      "Jules Verne",
+      "H. G. Wells",
+      "Alexandre Dumas",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Publié en 1869-1870.",
+    "source": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers",
+    "verif": [
+      "Jules Verne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0024",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu vidéo un plombier moustachu sauve-t-il une princesse ?",
+    "choix": [
+      "Super Mario",
+      "Sonic",
+      "Zelda",
+      "Pac-Man"
+    ],
+    "reponse": 0,
+    "explication": "Mario apparaît en 1981 dans « Donkey Kong ».",
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "plombier"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0025",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé Pokémon avec Game Freak ?",
+    "choix": [
+      "Nintendo",
+      "Sony",
+      "Sega",
+      "Capcom"
+    ],
+    "reponse": 0,
+    "explication": "Les premiers jeux sortent en 1996.",
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "Nintendo"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0026",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel instrument est associé à Jimi Hendrix ?",
+    "choix": [
+      "La guitare électrique",
+      "Le saxophone",
+      "La batterie",
+      "Le piano"
+    ],
+    "reponse": 0,
+    "explication": "Il révolutionne le jeu de guitare dans les années 1960.",
+    "source": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
+    "verif": [
+      "guitariste"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0027",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chanteur était surnommé le « King » du rock'n'roll ?",
+    "choix": [
+      "Elvis Presley",
+      "Michael Jackson",
+      "Johnny Hallyday",
+      "Chuck Berry"
+    ],
+    "reponse": 0,
+    "explication": "Le « King » de Memphis.",
+    "source": "https://fr.wikipedia.org/wiki/Elvis_Presley",
+    "verif": [
+      "King"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0028",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chanteur était surnommé le « roi de la pop » ?",
+    "choix": [
+      "Michael Jackson",
+      "Prince",
+      "Elvis Presley",
+      "Freddie Mercury"
+    ],
+    "reponse": 0,
+    "explication": "Son album « Thriller » (1982) est un record de ventes.",
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jackson",
+    "verif": [
+      "Thriller"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0029",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le Scrabble se joue avec des lettres valant des points.",
+    "reponse": true,
+    "explication": "Les lettres rares valent plus de points.",
+    "source": "https://fr.wikipedia.org/wiki/Scrabble",
+    "verif": [
+      "points"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0030",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel musée parisien est installé dans une ancienne gare ?",
+    "choix": [
+      "Le musée d'Orsay",
+      "Le Louvre",
+      "Le Centre Pompidou",
+      "Le musée Rodin"
+    ],
+    "reponse": 0,
+    "explication": "L'ancienne gare d'Orsay, construite pour 1900.",
+    "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay",
+    "verif": [
+      "gare"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0031",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le nom du festival de cinéma de la Côte d'Azur ?",
+    "reponse": "Cannes",
+    "variantes": [
+      "Festival de Cannes"
+    ],
+    "explication": "Le Festival de Cannes a lieu chaque mois de mai.",
+    "source": "https://fr.wikipedia.org/wiki/Festival_de_Cannes",
+    "verif": [
+      "Cannes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0032",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le rôle du « libéro » au volley-ball ?",
+    "choix": [
+      "Joueur défensif qui ne peut pas attaquer au-dessus du filet",
+      "Capitaine obligatoire",
+      "Arbitre",
+      "Joueur qui sert toujours"
+    ],
+    "reponse": 0,
+    "explication": "Il porte un maillot de couleur différente.",
+    "source": "https://fr.wikipedia.org/wiki/Lib%C3%A9ro_(volley-ball)",
+    "verif": [
+      "défense"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0033",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom de l'épreuve combinant natation, vélo et course à pied ?",
+    "choix": [
+      "Le triathlon",
+      "Le décathlon",
+      "Le pentathlon moderne",
+      "Le biathlon"
+    ],
+    "reponse": 0,
+    "explication": "Au programme olympique depuis 2000.",
+    "source": "https://fr.wikipedia.org/wiki/Triathlon",
+    "verif": [
+      "natation"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0007",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
+    "choix": [
+      "Jean-Sébastien Bach",
+      "Haendel",
+      "Telemann",
+      "Brahms"
+    ],
+    "reponse": 0,
+    "explication": "Six concertos dédiés au margrave de Brandebourg.",
+    "source": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois",
+    "verif": [
+      "Bach"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0008",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Wagner fait partie de « L'Anneau du Nibelung » ?",
+    "choix": [
+      "La Walkyrie",
+      "Tristan et Isolde",
+      "Parsifal",
+      "Lohengrin"
+    ],
+    "reponse": 0,
+    "explication": "La tétralogie comprend L'Or du Rhin, La Walkyrie, Siegfried et Le Crépuscule des dieux.",
+    "source": "https://fr.wikipedia.org/wiki/L'Anneau_du_Nibelung",
+    "verif": [
+      "La Walkyrie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0009",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre flamand a peint « Les Époux Arnolfini » ?",
+    "choix": [
+      "Jan van Eyck",
+      "Pieter Bruegel",
+      "Rubens",
+      "Jérôme Bosch"
+    ],
+    "reponse": 0,
+    "explication": "Peint en 1434.",
+    "source": "https://fr.wikipedia.org/wiki/Les_%C3%89poux_Arnolfini",
+    "verif": [
+      "Van Eyck"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0010",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « Le Radeau de La Méduse » ?",
+    "choix": [
+      "Théodore Géricault",
+      "Eugène Delacroix",
+      "Jacques-Louis David",
+      "Gustave Courbet"
+    ],
+    "reponse": 0,
+    "explication": "Exposé au Salon de 1819.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Radeau_de_La_M%C3%A9duse",
+    "verif": [
+      "Géricault"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0011",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a peint « La Liberté guidant le peuple » ?",
+    "choix": [
+      "Eugène Delacroix",
+      "Géricault",
+      "Courbet",
+      "Manet"
+    ],
+    "reponse": 0,
+    "explication": "Inspiré des Trois Glorieuses de 1830.",
+    "source": "https://fr.wikipedia.org/wiki/La_Libert%C3%A9_guidant_le_peuple",
+    "verif": [
+      "Delacroix"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0012",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « Le Déjeuner sur l'herbe » qui fit scandale en 1863 ?",
+    "choix": [
+      "Édouard Manet",
+      "Claude Monet",
+      "Auguste Renoir",
+      "Edgar Degas"
+    ],
+    "reponse": 0,
+    "explication": "Exposé au Salon des refusés.",
+    "source": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l'herbe",
+    "verif": [
+      "Manet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0013",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu la pyramide du Louvre ?",
+    "choix": [
+      "Ieoh Ming Pei",
+      "Le Corbusier",
+      "Jean Nouvel",
+      "Renzo Piano"
+    ],
+    "reponse": 0,
+    "explication": "Inaugurée en 1989.",
+    "source": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre",
+    "verif": [
+      "Pei"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0014",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur japonais a créé « Le Voyage de Chihiro » ?",
+    "choix": [
+      "Hayao Miyazaki",
+      "Akira Kurosawa",
+      "Isao Takahata",
+      "Makoto Shinkai"
+    ],
+    "reponse": 0,
+    "explication": "Ours d'or 2002 et Oscar 2003.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Voyage_de_Chihiro",
+    "verif": [
+      "Miyazaki"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0015",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de Stanley Kubrick se déroule en partie à bord du Discovery One ?",
+    "choix": [
+      "2001, l'Odyssée de l'espace",
+      "Orange mécanique",
+      "Shining",
+      "Barry Lyndon"
+    ],
+    "reponse": 0,
+    "explication": "Sorti en 1968, avec l'ordinateur HAL 9000.",
+    "source": "https://fr.wikipedia.org/wiki/2001%2C_l'Odyss%C3%A9e_de_l'espace",
+    "verif": [
+      "HAL"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0016",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur a incarné Charlot ?",
+    "choix": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Jacques Tati"
+    ],
+    "reponse": 0,
+    "explication": "Le vagabond au chapeau melon et à la canne.",
+    "source": "https://fr.wikipedia.org/wiki/Charlot",
+    "verif": [
+      "Chaplin"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0017",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef d'orchestre et compositeur a écrit « West Side Story » ?",
+    "choix": [
+      "Leonard Bernstein",
+      "George Gershwin",
+      "Cole Porter",
+      "Irving Berlin"
+    ],
+    "reponse": 0,
+    "explication": "Comédie musicale créée en 1957.",
+    "source": "https://fr.wikipedia.org/wiki/West_Side_Story",
+    "verif": [
+      "Bernstein"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0018",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a reçu le prix Nobel de littérature en 1957 et a écrit « L'Étranger » ?",
+    "choix": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "André Gide",
+      "François Mauriac"
+    ],
+    "reponse": 0,
+    "explication": "« L'Étranger » paraît en 1942.",
+    "source": "https://fr.wikipedia.org/wiki/Albert_Camus",
+    "verif": [
+      "Nobel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0019",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a refusé le prix Nobel de littérature en 1964 ?",
+    "choix": [
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Samuel Beckett",
+      "Louis Aragon"
+    ],
+    "reponse": 0,
+    "explication": "Il refusait les distinctions officielles.",
+    "source": "https://fr.wikipedia.org/wiki/Jean-Paul_Sartre",
+    "verif": [
+      "1964"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0020",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel adversaire a battu le champion d'échecs Garry Kasparov en match en 1997 ?",
+    "choix": [
+      "L'ordinateur Deep Blue d'IBM",
+      "Anatoli Karpov",
+      "Magnus Carlsen",
+      "Bobby Fischer"
+    ],
+    "reponse": 0,
+    "explication": "Première défaite d'un champion du monde face à une machine en match.",
+    "source": "https://fr.wikipedia.org/wiki/Deep_Blue",
+    "verif": [
+      "Kasparov"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0021",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a remporté le plus de Coupes du monde de football masculines ?",
+    "choix": [
+      "Le Brésil",
+      "L'Allemagne",
+      "L'Italie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Cinq titres (1958, 1962, 1970, 1994, 2002).",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_du_Br%C3%A9sil_de_football",
+    "verif": [
+      "cinq"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0022",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de water-polo dans l'eau ?",
+    "choix": [
+      "7",
+      "6",
+      "5",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs et un gardien.",
+    "source": "https://fr.wikipedia.org/wiki/Water-polo",
+    "verif": [
+      "sept"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0023",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course automobile se dispute chaque année dans la Sarthe ?",
+    "choix": [
+      "Les 24 Heures du Mans",
+      "Le Grand Prix de Monaco",
+      "Le rallye Monte-Carlo",
+      "Le Dakar"
+    ],
+    "reponse": 0,
+    "explication": "Créée en 1923.",
+    "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
+    "verif": [
+      "1923"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0024",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chanteur a écrit « La Bohème » (1965) ?",
+    "choix": [
+      "Charles Aznavour",
+      "Jacques Brel",
+      "Georges Brassens",
+      "Serge Gainsbourg"
+    ],
+    "reponse": 0,
+    "explication": "Paroles de Jacques Plante, musique d'Aznavour.",
+    "source": "https://fr.wikipedia.org/wiki/La_Boh%C3%A8me_(chanson)",
+    "verif": [
+      "Aznavour"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0025",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chanteur belge a écrit « Ne me quitte pas » ?",
+    "choix": [
+      "Jacques Brel",
+      "Stromae",
+      "Salvatore Adamo",
+      "Johnny Hallyday"
+    ],
+    "reponse": 0,
+    "explication": "Enregistrée en 1959.",
+    "source": "https://fr.wikipedia.org/wiki/Ne_me_quitte_pas",
+    "verif": [
+      "Brel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0026",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chanteuse est surnommée « la Môme » ?",
+    "choix": [
+      "Édith Piaf",
+      "Barbara",
+      "Dalida",
+      "Juliette Gréco"
+    ],
+    "reponse": 0,
+    "explication": "Interprète de « La Vie en rose ».",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf",
+    "verif": [
+      "Môme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0027",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit la série « À la recherche du temps perdu » ?",
+    "choix": [
+      "Marcel Proust",
+      "André Gide",
+      "Gustave Flaubert",
+      "Stendhal"
+    ],
+    "reponse": 0,
+    "explication": "Sept volumes publiés de 1913 à 1927.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_du_temps_perdu",
+    "verif": [
+      "Proust"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0028",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel compositeur russe a écrit « Le Sacre du printemps » ?",
+    "reponse": "Stravinsky",
+    "variantes": [
+      "Igor Stravinsky",
+      "Stravinski"
+    ],
+    "explication": "Sa création en 1913 à Paris provoqua un scandale.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps",
+    "verif": [
+      "Stravinsky"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0029",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Prix Goncourt récompense des films.",
+    "reponse": false,
+    "explication": "Il récompense une œuvre littéraire, généralement un roman.",
+    "source": "https://fr.wikipedia.org/wiki/Prix_Goncourt",
+    "verif": [
+      "roman"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0030",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Tour de Pise penche à cause d'un sol meuble.",
+    "reponse": true,
+    "explication": "Le terrain argileux s'est tassé dès la construction.",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_Pise",
+    "verif": [
+      "sol"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0031",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel style d'architecture caractérise Notre-Dame de Paris ?",
+    "choix": [
+      "Gothique",
+      "Roman",
+      "Baroque",
+      "Art nouveau"
+    ],
+    "reponse": 0,
+    "explication": "Construite principalement aux XIIe et XIIIe siècles.",
+    "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+    "verif": [
+      "gothique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0032",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel art martial japonais se pratique avec des sabres en bambou ?",
+    "choix": [
+      "Le kendo",
+      "Le karaté",
+      "L'aïkido",
+      "Le sumo"
+    ],
+    "reponse": 0,
+    "explication": "Le sabre de bambou s'appelle le shinai.",
+    "source": "https://fr.wikipedia.org/wiki/Kendo",
+    "verif": [
+      "shinai"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0033",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du trophée de la Coupe du monde de rugby ?",
+    "choix": [
+      "Le trophée Webb-Ellis",
+      "La coupe Davis",
+      "La coupe Stanley",
+      "Le trophée Jules-Rimet"
+    ],
+    "reponse": 0,
+    "explication": "Du nom de William Webb Ellis, inventeur légendaire du rugby.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV",
+    "verif": [
+      "Webb Ellis"
+    ],
     "valide": true
   }
 ]
