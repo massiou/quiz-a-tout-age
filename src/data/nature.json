@@ -360,5 +360,80 @@
     "reponse": true,
     "explication": "Leur danse indique la direction et la distance des fleurs.",
     "valide": true
+  },
+  {
+    "id": "nat-1-0006",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est cet animal ?",
+    "image": "🦒",
+    "choix": [
+      "Une girafe",
+      "Un zèbre",
+      "Un cheval"
+    ],
+    "reponse": 0,
+    "explication": "La girafe a un très long cou pour manger les feuilles en haut des arbres.",
+    "valide": true
+  },
+  {
+    "id": "nat-1-0007",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où vit cet animal ?",
+    "image": "🐸",
+    "choix": [
+      "Près de l'eau",
+      "Dans le désert",
+      "Sur la banquise"
+    ],
+    "reponse": 0,
+    "explication": "La grenouille vit près des mares et des étangs.",
+    "valide": true
+  },
+  {
+    "id": "nat-2-0006",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Comment s'appelle le petit du cheval ?",
+    "reponse": "poulain",
+    "explication": "Le poulain devient un cheval vers 4 ans.",
+    "valide": true
+  },
+  {
+    "id": "nat-3-0006",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Comment appelle-t-on un animal qui mange de tout ?",
+    "reponse": "omnivore",
+    "explication": "Comme l'ours, le cochon… et l'humain.",
+    "valide": true
+  },
+  {
+    "id": "nat-4-0006",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le plus grand mammifère terrestre ?",
+    "reponse": "éléphant",
+    "variantes": [
+      "éléphant d'Afrique"
+    ],
+    "explication": "L'éléphant d'Afrique peut peser plus de 6 tonnes.",
+    "valide": true
+  },
+  {
+    "id": "nat-5-0006",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle le processus par lequel les plantes fabriquent leur nourriture grâce à la lumière ?",
+    "reponse": "photosynthèse",
+    "explication": "Avec la lumière, l'eau et le CO₂, la plante fabrique du sucre et rejette de l'oxygène.",
+    "valide": true
   }
 ]

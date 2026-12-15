@@ -360,5 +360,83 @@
     "reponse": true,
     "explication": "C'est la récompense suprême du festival.",
     "valide": true
+  },
+  {
+    "id": "div-1-0006",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est cet instrument ?",
+    "image": "🎸",
+    "choix": [
+      "Une guitare",
+      "Un piano",
+      "Une flûte"
+    ],
+    "reponse": 0,
+    "explication": "La guitare a des cordes qu'on pince avec les doigts.",
+    "valide": true
+  },
+  {
+    "id": "div-1-0007",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où peut-on voir des clowns et des acrobates ?",
+    "image": "🎪",
+    "choix": [
+      "Au cirque",
+      "À la piscine",
+      "À la bibliothèque"
+    ],
+    "reponse": 0,
+    "explication": "Sous le grand chapiteau du cirque !",
+    "valide": true
+  },
+  {
+    "id": "div-2-0006",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Comment s'appelle le meilleur ami d'Astérix ?",
+    "reponse": "Obélix",
+    "explication": "Obélix est tombé dans la marmite de potion magique quand il était petit.",
+    "valide": true
+  },
+  {
+    "id": "div-3-0006",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?",
+    "reponse": "5",
+    "variantes": [
+      "cinq"
+    ],
+    "explication": "5 joueurs par équipe sur le terrain.",
+    "valide": true
+  },
+  {
+    "id": "div-4-0006",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Dans quel pays sont nés les Jeux olympiques antiques ?",
+    "reponse": "Grèce",
+    "explication": "À Olympie, en Grèce, dès 776 av. J.-C.",
+    "valide": true
+  },
+  {
+    "id": "div-5-0006",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel compositeur autrichien a écrit « La Flûte enchantée » ?",
+    "reponse": "Mozart",
+    "variantes": [
+      "Wolfgang Amadeus Mozart"
+    ],
+    "explication": "Mozart a composé cet opéra en 1791.",
+    "valide": true
   }
 ]

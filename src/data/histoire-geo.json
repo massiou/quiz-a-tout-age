@@ -360,5 +360,80 @@
     "reponse": false,
     "explication": "Il a été signé par Henri IV en 1598 ; Louis XIV l'a révoqué en 1685.",
     "valide": true
+  },
+  {
+    "id": "geo-1-0006",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce que c'est ?",
+    "image": "🏰",
+    "choix": [
+      "Un château fort",
+      "Une école",
+      "Une ferme"
+    ],
+    "reponse": 0,
+    "explication": "Au Moyen Âge, les seigneurs vivaient dans des châteaux forts.",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0007",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Ce drapeau est celui de quel pays ?",
+    "image": "🇫🇷",
+    "choix": [
+      "La France",
+      "L'Italie",
+      "La Belgique"
+    ],
+    "reponse": 0,
+    "explication": "Bleu, blanc, rouge : c'est le drapeau français.",
+    "valide": true
+  },
+  {
+    "id": "geo-2-0006",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quelle est la capitale de l'Italie ?",
+    "reponse": "Rome",
+    "explication": "Rome est la capitale de l'Italie.",
+    "valide": true
+  },
+  {
+    "id": "geo-3-0006",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le plus haut sommet des Alpes ?",
+    "reponse": "Mont Blanc",
+    "explication": "Le mont Blanc culmine à plus de 4 800 m.",
+    "valide": true
+  },
+  {
+    "id": "geo-4-0006",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quelle est la capitale du Japon ?",
+    "reponse": "Tokyo",
+    "variantes": [
+      "Tokio"
+    ],
+    "explication": "Tokyo est la capitale du Japon.",
+    "valide": true
+  },
+  {
+    "id": "geo-5-0006",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+    "reponse": "1492",
+    "explication": "Il a atteint les Antilles le 12 octobre 1492.",
+    "valide": true
   }
 ]

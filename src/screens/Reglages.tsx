@@ -51,17 +51,40 @@ export function Reglages({ reglages, onChange, onLancer, onRetour }: {
         </div>
       </section>
 
-      <label className="flex items-center justify-between gap-4 rounded-2xl bg-white p-4">
-        <span>
-          <span className="block text-lg font-bold">Chrono de 20 secondes</span>
-          <span className="text-sm text-indigo-900/60">À partir du niveau 3 seulement. Les petits ont tout leur temps.</span>
-        </span>
-        <input type="checkbox" checked={reglages.chrono} onChange={(e) => onChange({ ...reglages, chrono: e.target.checked })} className="h-7 w-7 accent-indigo-600" />
-      </label>
+      <Option
+        titre="Chrono de 20 secondes"
+        detail="À partir du niveau 3 seulement. Les petits ont tout leur temps."
+        actif={reglages.chrono}
+        onChange={(v) => onChange({ ...reglages, chrono: v })}
+      />
+      <Option
+        titre="Lecture à voix haute"
+        detail="Lit automatiquement les questions des joueurs de niveau 1. Le bouton 🔊 marche à tous les niveaux."
+        actif={reglages.lectureAuto}
+        onChange={(v) => onChange({ ...reglages, lectureAuto: v })}
+      />
+      <Option
+        titre="Bonus de rapidité"
+        detail="+1 point pour une bonne réponse en moins de 5 secondes. Avantage les grands lecteurs."
+        actif={reglages.bonusRapidite}
+        onChange={(v) => onChange({ ...reglages, bonusRapidite: v })}
+      />
 
       <Bouton onClick={onLancer} disabled={reglages.themes.length === 0} className="mt-auto">
         C'est parti !
       </Bouton>
     </Ecran>
+  )
+}
+
+function Option({ titre, detail, actif, onChange }: { titre: string; detail: string; actif: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <label className="flex items-center justify-between gap-4 rounded-2xl bg-white p-4">
+      <span>
+        <span className="block text-lg font-bold">{titre}</span>
+        <span className="text-sm text-indigo-900/60">{detail}</span>
+      </span>
+      <input type="checkbox" checked={actif} onChange={(e) => onChange(e.target.checked)} className="h-7 w-7 shrink-0 accent-indigo-600" />
+    </label>
   )
 }

@@ -362,5 +362,77 @@
     "reponse": false,
     "explication": "√2 ne peut pas s'écrire sous forme de fraction : il est irrationnel.",
     "valide": true
+  },
+  {
+    "id": "math-1-0006",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de pommes ?",
+    "image": "🍎🍎🍎🍎",
+    "choix": [
+      "3",
+      "4",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "On compte : 1, 2, 3, 4 pommes.",
+    "valide": true
+  },
+  {
+    "id": "math-1-0007",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle cette forme ?",
+    "image": "🔺",
+    "choix": [
+      "Un triangle",
+      "Un carré",
+      "Un rond"
+    ],
+    "reponse": 0,
+    "explication": "Elle a 3 côtés et 3 pointes : c'est un triangle.",
+    "valide": true
+  },
+  {
+    "id": "math-2-0006",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien font 6 + 7 ?",
+    "reponse": "13",
+    "explication": "6 + 7 = 13.",
+    "valide": true
+  },
+  {
+    "id": "math-3-0006",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien font 9 × 8 ?",
+    "reponse": "72",
+    "explication": "9 × 8 = 72.",
+    "valide": true
+  },
+  {
+    "id": "math-4-0006",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien font 15 % de 200 ?",
+    "reponse": "30",
+    "explication": "10 % de 200 = 20, 5 % = 10, donc 15 % = 30.",
+    "valide": true
+  },
+  {
+    "id": "math-5-0006",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut 5! (factorielle de 5) ?",
+    "reponse": "120",
+    "explication": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+    "valide": true
   }
 ]

@@ -1,17 +1,21 @@
+import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
-import { THEMES } from '../themes'
-import { scores } from '../game'
-import type { Joueur, Reponse } from '../types'
+import { NIVEAUX, THEMES } from '../themes'
+import { scores, suggestionNiveau } from '../game'
+import type { Joueur, Niveau, Reponse } from '../types'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
-export function Fin({ joueurs, reponses, record, onRejouer, onAccueil }: {
+export function Fin({ joueurs, reponses, record, onChangerNiveau, onRejouer, onAccueil }: {
   joueurs: Joueur[]
+  onChangerNiveau: (joueurId: string, niveau: Niveau) => void
   reponses: Reponse[]
   record: { nouveau: boolean; meilleur: number | null } | null
   onRejouer: () => void
   onAccueil: () => void
 }) {
+  // Niveaux pendant la partie, pour proposer un changement même après qu'on l'a accepté.
+  const [niveauxJoues] = useState(() => Object.fromEntries(joueurs.map((j) => [j.id, j.niveau])) as Record<string, Niveau>)
   const classement = scores(joueurs, reponses)
   const solo = joueurs.length === 1
   const meilleur = classement[0]?.points ?? 0
@@ -45,7 +49,10 @@ export function Fin({ joueurs, reponses, record, onRejouer, onAccueil }: {
                 {!solo && <span className="w-8 text-2xl">{MEDAILLES[rang] ?? `${rang + 1}.`}</span>}
                 <span className="text-3xl">{s.joueur.avatar}</span>
                 <span className="flex-1 text-xl font-bold">{s.joueur.nom}</span>
-                <span className="text-2xl font-black">{s.points}<span className="text-base font-bold text-indigo-900/50">/{s.total}</span></span>
+                <span className="text-right text-2xl font-black">
+                  {s.bonnes}<span className="text-base font-bold text-indigo-900/50">/{s.total}</span>
+                  {s.bonus > 0 && <span className="block text-sm font-bold text-yellow-600">+{s.bonus} ⚡ = {s.points} pts</span>}
+                </span>
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 {THEMES.filter((t) => s.parTheme[t.id]).map((t) => (
@@ -54,6 +61,13 @@ export function Fin({ joueurs, reponses, record, onRejouer, onAccueil }: {
                   </span>
                 ))}
               </div>
+              <Suggestion
+                avant={niveauxJoues[s.joueur.id]}
+                actuel={s.joueur.niveau}
+                bonnes={s.bonnes}
+                total={s.total}
+                onChoisir={(n) => onChangerNiveau(s.joueur.id, n)}
+              />
             </li>
           )
         })}
@@ -64,5 +78,28 @@ export function Fin({ joueurs, reponses, record, onRejouer, onAccueil }: {
         <Bouton variante="secondaire" onClick={onAccueil}>Accueil</Bouton>
       </div>
     </Ecran>
+  )
+}
+
+function Suggestion({ avant, actuel, bonnes, total, onChoisir }: {
+  avant: Niveau
+  actuel: Niveau
+  bonnes: number
+  total: number
+  onChoisir: (n: Niveau) => void
+}) {
+  const propose = suggestionNiveau(avant, bonnes, total)
+  if (!propose) return null
+  const nom = NIVEAUX[propose - 1].nom
+  if (actuel === propose)
+    return <p className="mt-3 rounded-xl bg-indigo-50 p-3 font-bold text-indigo-700">✓ Niveau {propose} ({nom}) pour la prochaine partie</p>
+  const monte = propose > avant
+  return (
+    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-indigo-50 p-3">
+      <span>{monte ? '🚀 Trop facile ?' : '🙂 Un peu dur ?'} Essaie le niveau {propose} ({nom}).</span>
+      <button onClick={() => onChoisir(propose)} className="rounded-xl bg-indigo-600 px-4 py-2 font-bold text-white">
+        {monte ? 'Monter' : 'Descendre'} au niveau {propose}
+      </button>
+    </div>
   )
 }

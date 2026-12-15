@@ -42,6 +42,7 @@ export function tirerQuestion(
 }
 
 export function preparerTour(joueurId: string, question: Question, rng: Rng = Math.random): Tour {
+  if (question.type === 'saisie') return { joueurId, question, choix: [], bonne: -1 }
   if (question.type === 'vf') {
     return { joueurId, question, choix: ['Vrai', 'Faux'], bonne: question.reponse ? 0 : 1 }
   }
@@ -89,7 +90,48 @@ export function scores(joueurs: readonly Joueur[], reponses: readonly Reponse[])
         t.total++
         if (r.correcte) t.bonnes++
       }
-      return { joueur: j, points: siennes.filter((r) => r.correcte).length, total: siennes.length, parTheme }
+      const bonnes = siennes.filter((r) => r.correcte).length
+      const bonus = siennes.filter((r) => r.correcte && r.bonus).length
+      return { joueur: j, points: bonnes + bonus, bonnes, bonus, total: siennes.length, parTheme }
     })
     .sort((a, b) => b.points - a.points)
+}
+
+const ARTICLES = /^(le|la|les|l|un|une|des|du|de|d)\s+/
+
+/** Met une réponse tapée sous une forme comparable : minuscules, sans accents, ponctuation ni article au début. */
+export function normaliser(texte: string): string {
+  let t = texte
+    .toLowerCase()
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[’']/g, ' ')
+    .replace(/(\d),(\d)/g, '$1.$2')
+    .replace(/[^a-z0-9.]+/g, ' ')
+    .trim()
+  while (ARTICLES.test(t)) t = t.replace(ARTICLES, '')
+  return t.replace(/\.$/, '')
+}
+
+export function verifierSaisie(question: Extract<Question, { type: 'saisie' }>, texte: string): boolean {
+  const tape = normaliser(texte)
+  if (!tape) return false
+  return [question.reponse, ...(question.variantes ?? [])].some((r) => normaliser(r) === tape)
+}
+
+/** Seuil de vitesse pour le bonus de rapidité, en millisecondes. */
+export const BONUS_MS = 5000
+
+/**
+ * Propose un changement de niveau après une partie : au moins 5 réponses,
+ * 80 % de bonnes réponses ou plus → niveau au-dessus, 40 % ou moins → niveau en dessous.
+ */
+export function suggestionNiveau(niveau: Niveau, bonnes: number, total: number): Niveau | null {
+  if (total < 5) return null
+  const taux = bonnes / total
+  if (taux >= 0.8 && niveau < 5) return (niveau + 1) as Niveau
+  if (taux <= 0.4 && niveau > 1) return (niveau - 1) as Niveau
+  return null
 }

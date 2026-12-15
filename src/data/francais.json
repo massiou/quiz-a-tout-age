@@ -360,5 +360,83 @@
     "reponse": false,
     "explication": "« Après que » se construit avec l'indicatif : « après qu'il est parti ».",
     "valide": true
+  },
+  {
+    "id": "fr-1-0006",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Par quelle lettre commence le nom de cet animal ?",
+    "image": "🐱",
+    "choix": [
+      "C",
+      "M",
+      "P"
+    ],
+    "reponse": 0,
+    "explication": "C'est un chat : C comme Chat.",
+    "valide": true
+  },
+  {
+    "id": "fr-1-0007",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle ceci ?",
+    "image": "🌙",
+    "choix": [
+      "La lune",
+      "Le soleil",
+      "Une étoile"
+    ],
+    "reponse": 0,
+    "explication": "C'est un croissant de lune.",
+    "valide": true
+  },
+  {
+    "id": "fr-2-0006",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Écris le pluriel de « un œil ».",
+    "reponse": "yeux",
+    "variantes": [
+      "des yeux"
+    ],
+    "explication": "Un œil, des yeux : c'est un pluriel irrégulier.",
+    "valide": true
+  },
+  {
+    "id": "fr-3-0006",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est l'infinitif du verbe dans « nous finissons » ?",
+    "reponse": "finir",
+    "explication": "Finir est un verbe du 2e groupe.",
+    "valide": true
+  },
+  {
+    "id": "fr-4-0006",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le contraire de « optimiste » ?",
+    "reponse": "pessimiste",
+    "explication": "L'optimiste voit le bon côté, le pessimiste le mauvais.",
+    "valide": true
+  },
+  {
+    "id": "fr-5-0006",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Qui a écrit « Le Petit Prince » ?",
+    "reponse": "Saint-Exupéry",
+    "variantes": [
+      "Antoine de Saint-Exupéry"
+    ],
+    "explication": "Antoine de Saint-Exupéry l'a publié en 1943.",
+    "valide": true
   }
 ]

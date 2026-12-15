@@ -360,5 +360,80 @@
     "reponse": true,
     "explication": "Physique en 1903 et chimie en 1911.",
     "valide": true
+  },
+  {
+    "id": "sci-1-0006",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui tombe de ce nuage ?",
+    "image": "🌧️",
+    "choix": [
+      "De la pluie",
+      "Du sable",
+      "Des feuilles"
+    ],
+    "reponse": 0,
+    "explication": "Les nuages sont faits de petites gouttes d'eau qui tombent en pluie.",
+    "valide": true
+  },
+  {
+    "id": "sci-1-0007",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de fois par jour faut-il se brosser les dents ?",
+    "image": "🦷",
+    "choix": [
+      "Jamais",
+      "Au moins 2 fois",
+      "Une fois par semaine"
+    ],
+    "reponse": 1,
+    "explication": "Matin et soir, pendant 2 minutes.",
+    "valide": true
+  },
+  {
+    "id": "sci-2-0006",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel gaz respirons-nous pour vivre ?",
+    "reponse": "oxygène",
+    "explication": "Nos poumons font passer l'oxygène de l'air dans le sang.",
+    "valide": true
+  },
+  {
+    "id": "sci-3-0006",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "reponse": "Jupiter",
+    "explication": "Jupiter est une géante gazeuse.",
+    "valide": true
+  },
+  {
+    "id": "sci-4-0006",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le symbole chimique du fer ?",
+    "reponse": "Fe",
+    "explication": "Fe vient du latin ferrum.",
+    "valide": true
+  },
+  {
+    "id": "sci-5-0006",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de planètes compte le système solaire ?",
+    "reponse": "8",
+    "variantes": [
+      "huit"
+    ],
+    "explication": "Depuis 2006, Pluton est classée planète naine : il en reste 8.",
+    "valide": true
   }
 ]

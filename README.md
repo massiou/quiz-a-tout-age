@@ -2,6 +2,13 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Nouveautés V2
+
+- Questions à réponse tapée (tolérantes aux accents, majuscules et articles) et questions illustrées au niveau 1.
+- Lecture à voix haute avec la synthèse vocale du navigateur : automatique au niveau 1, bouton 🔊 partout.
+- En fin de partie, proposition de monter ou descendre d'un niveau (≥ 80 % ou ≤ 40 % de bonnes réponses, au moins 5 questions).
+- Bonus de rapidité optionnel (+1 point sous 5 secondes), désactivé par défaut.
+
 ## Lancer
 
 ```bash
@@ -22,5 +29,5 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
 - Usage privé, sans compte ni serveur : rien ne quitte l'appareil.
-- 150 questions de départ (5 par thème et par niveau) rédigées par Claude, à relire ; objectif 1 500.
+- 186 questions de départ (dont 24 à saisir et 12 en images) rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

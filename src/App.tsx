@@ -16,7 +16,7 @@ export default function App() {
   const [ecran, setEcran] = useState<Ecran>('accueil')
   const [joueurs, setJoueurs] = useState<Joueur[]>(chargerJoueurs)
   const [selection, setSelection] = useState<string[]>([])
-  const [reglages, setReglages] = useState<R>({ mode: 'famille', manches: 10, themes: THEMES.map((t) => t.id), chrono: true })
+  const [reglages, setReglages] = useState<R>({ mode: 'famille', manches: 10, themes: THEMES.map((t) => t.id), chrono: true, lectureAuto: true, bonusRapidite: false })
   const [manches, setManches] = useState<Manche[]>([])
   const [partieId, setPartieId] = useState(0)
   const [reponses, setReponses] = useState<Reponse[]>([])
@@ -68,6 +68,13 @@ export default function App() {
     case 'jeu':
       return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={reglages} onFin={terminer} onQuitter={() => setEcran('accueil')} />
     case 'fin':
-      return <Fin joueurs={participants} reponses={reponses} record={record} onRejouer={lancer} onAccueil={() => setEcran('accueil')} />
+      return <Fin
+          joueurs={participants}
+          reponses={reponses}
+          record={record}
+          onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
+          onRejouer={lancer}
+          onAccueil={() => setEcran('accueil')}
+        />
   }
 }
