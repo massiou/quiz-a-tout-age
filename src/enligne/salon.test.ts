@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import {
-  codeValide, creerSalon, deconnecter, lancer, mancheSuivante, mancheTerminee, nouveauCode, rejoindre, rejouer, repondre, vuePour,
-  type EtatSalon,
+  accepter, codeValide, creerSalon, deconnecter, exclure, lancer, mancheSuivante, mancheTerminee, MAX_DEMANDES, nouveauCode, rejoindre, rejouer,
+  repondre, vuePour, type EtatSalon,
 } from './salon'
+import { lireMessageHote, lireMessageInvite } from './messages'
 import { QUESTIONS } from '../data'
 import { THEMES } from '../themes'
 import type { Joueur, Reponse } from '../types'
@@ -12,9 +13,10 @@ const papa: Joueur = { id: 'b', nom: 'Papa', avatar: '🐼', niveau: 5 }
 const tom: Joueur = { id: 'c', nom: 'Tom', avatar: '🐸', niveau: 3 }
 const reglages = { manches: 3, themes: THEMES.map((t) => t.id), chrono: false, lectureAuto: false, bonusRapidite: false }
 
+/** Chaque joueur demande à entrer, puis l'hôte l'accepte avec un jeton. */
 function salonA3(): EtatSalon {
   let e = creerSalon(papa, reglages)
-  for (const j of [lea, tom]) e = rejoindre(e, j) as EtatSalon
+  for (const j of [lea, tom]) e = accepter(rejoindre(e, j) as EtatSalon, j.id, `jeton-${j.id}`)
   return e
 }
 function reponseDe(e: EtatSalon, joueurId: string, correcte = true): Reponse {
@@ -57,7 +59,10 @@ describe('partie à distance', () => {
     e = deconnecter(e, 'c')
     expect(mancheTerminee(e)).toBe(true)
     e = mancheSuivante(e)
-    const retour = rejoindre(e, tom) as EtatSalon
+    // Sans le bon jeton, impossible de prendre la place de Tom.
+    expect(typeof rejoindre(e, tom)).toBe('string')
+    expect(typeof rejoindre(e, tom, 'faux')).toBe('string')
+    const retour = rejoindre(e, tom, 'jeton-c') as EtatSalon
     expect(retour.joueurs.find((j) => j.id === 'c')?.connecte).toBe(true)
     expect(vuePour(retour, 'c').tour).not.toBeNull()
   })
@@ -81,9 +86,83 @@ describe('partie à distance', () => {
     expect(lancer(e, QUESTIONS).partie).toBe(2)
   })
 
-  it('fabrique des codes faciles à dicter', () => {
-    for (let i = 0; i < 50; i++) expect(codeValide(nouveauCode())).toBe(true)
-    expect(codeValide('AB1D')).toBe(false)
-    expect(codeValide('ABOD')).toBe(false)
+  it('fabrique des codes de 6 lettres, faciles à dicter et tous différents', () => {
+    const codes = new Set(Array.from({ length: 200 }, () => nouveauCode()))
+    for (const c of codes) expect(codeValide(c)).toBe(true)
+    expect(codes.size).toBe(200)
+    expect(codeValide('ABCD')).toBe(false)
+    expect(codeValide('AB1DEF')).toBe(false)
+    expect(codeValide('ABODEF')).toBe(false)
+  })
+})
+
+describe('accueil des joueurs par l’hôte', () => {
+  it('met chaque nouveau joueur en attente jusqu’à ce que l’hôte l’accepte', () => {
+    let e = rejoindre(creerSalon(papa, reglages), lea) as EtatSalon
+    expect(e.joueurs.map((j) => j.id)).toEqual(['b'])
+    expect(e.demandes.map((j) => j.id)).toEqual(['a'])
+    expect(vuePour(e, 'b')).not.toHaveProperty('demandes')
+    e = accepter(e, 'a', 'j1')
+    expect(e.joueurs.map((j) => j.id)).toEqual(['b', 'a'])
+    expect(e.demandes).toEqual([])
+    expect(JSON.stringify(vuePour(e, 'a'))).not.toContain('j1')
+  })
+
+  it('ne laisse plus revenir un joueur refusé, ni se faire passer pour l’hôte', () => {
+    let e = rejoindre(creerSalon(papa, reglages), lea) as EtatSalon
+    e = exclure(e, 'a')
+    expect(e.demandes).toEqual([])
+    expect(typeof rejoindre(e, lea)).toBe('string')
+    expect(typeof rejoindre(e, { ...papa, nom: 'Faux papa' })).toBe('string')
+  })
+
+  it('limite le nombre de demandes en attente', () => {
+    let e = creerSalon(papa, reglages)
+    for (let i = 0; i < MAX_DEMANDES; i++) e = rejoindre(e, { ...lea, id: `x${i}` }) as EtatSalon
+    expect(typeof rejoindre(e, { ...lea, id: 'trop' })).toBe('string')
+  })
+
+  it('remplace un pseudo grossier avant même que l’hôte le voie', () => {
+    const e = rejoindre(creerSalon(papa, reglages), { ...lea, nom: 'C0nnard' }) as EtatSalon
+    expect(e.demandes[0].nom).toBe('Joueur mystère')
+  })
+})
+
+describe('messages reçus d’un autre téléphone', () => {
+  it('accepte les messages normaux', () => {
+    expect(lireMessageInvite({ t: 'rejoindre', joueur: lea })).toEqual({ t: 'rejoindre', joueur: lea })
+    const e = lancer(salonA3(), QUESTIONS)
+    const vue = vuePour(e, 'a')
+    expect(lireMessageHote({ t: 'vue', vue })).toEqual({ t: 'vue', vue: { ...vue, reponses: [] } })
+    expect(lireMessageHote({ t: 'attente' })).toEqual({ t: 'attente' })
+  })
+
+  it('ignore les messages mal formés ou piégés', () => {
+    const piegés = [
+      null, 'texte', 42, [], { t: 'inconnu' },
+      { t: 'rejoindre', joueur: { ...lea, niveau: 7 } },
+      { t: 'rejoindre', joueur: { ...lea, avatar: '<script>' } },
+      { t: 'rejoindre', joueur: { ...lea, id: { toString: 1 } } },
+      { t: 'rejoindre', joueur: { ...lea, nom: 'x'.repeat(5000) } },
+      { t: 'reponse', reponse: { joueurId: 'a', questionId: 'q', theme: 'maths', correcte: 'oui' } },
+      { t: 'reponse', reponse: { joueurId: 'a', questionId: 'q', theme: '__proto__', correcte: true } },
+    ]
+    for (const m of piegés) expect(lireMessageInvite(m), JSON.stringify(m)).toBeNull()
+    const vue = vuePour(lancer(salonA3(), QUESTIONS), 'a')
+    const vuesPiegees = [
+      { ...vue, phase: 'piratage' },
+      { ...vue, joueurs: Array.from({ length: 50 }, () => vue.joueurs[0]) },
+      { ...vue, tour: { ...vue.tour, question: { ...vue.tour!.question, source: 'javascript:alert(1)' } } },
+      { ...vue, tour: { ...vue.tour, bonne: 99 } },
+      { ...vue, reglages: { ...vue.reglages, manches: 1e9 } },
+    ]
+    for (const v of vuesPiegees) expect(lireMessageHote({ t: 'vue', vue: v })).toBeNull()
+  })
+
+  it('nettoie les pseudos envoyés par l’hôte', () => {
+    const vue = vuePour(salonA3(), 'a')
+    const v = { ...vue, joueurs: vue.joueurs.map((j) => ({ ...j, nom: 'salope\u202E' })) }
+    const m = lireMessageHote({ t: 'vue', vue: v })
+    expect(m?.t === 'vue' && m.vue.joueurs.every((j) => j.nom === 'Joueur mystère')).toBe(true)
   })
 })

@@ -68,6 +68,11 @@ export function DefiIntro({ defi, jouables, onRelever, onAccueil }: {
           {jouables} questions de niveau {defi.niveau} ({n.nom}, {n.ages}). Tout le monde a les mêmes questions : fais mieux que les autres !
         </p>
       </div>
+      {defi.scoresRetires && (
+        <p className="rounded-2xl bg-orange-100 p-4 text-sm font-bold">
+          Les scores de ce lien ont été modifiés ou viennent d'une ancienne version : ils ne sont pas affichés. Les questions restent les mêmes.
+        </p>
+      )}
       {defi.scores.length > 0 && (
         <section className="flex flex-col gap-2">
           <h2 className="text-lg font-bold">Scores à battre</h2>

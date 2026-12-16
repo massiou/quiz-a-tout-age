@@ -1,4 +1,7 @@
 import { preparerTour, type Rng } from './game'
+import { depuisBase64Url as octetsDepuisBase64Url, egaux, hmacSha256, versBase64Url as octetsVersBase64Url } from './securite/sha256'
+import { pseudoAffichable } from './securite/pseudo'
+import { TOUS_AVATARS } from './securite/sauvegarde'
 import type { Joueur, Niveau, Question, ThemeId, Tour } from './types'
 
 /** Score d'un joueur qui a relevé le défi. */
@@ -16,46 +19,72 @@ export interface Defi {
   chrono: boolean
   bonus: boolean
   scores: ScoreDefi[]
+  /**
+   * Présent quand les scores reçus ont été retirés parce que le lien a été modifié à la main
+   * (ou vient d'une ancienne version sans signature). Jamais mis dans le lien.
+   */
+  scoresRetires?: boolean
 }
 
 const MAX_SCORES = 12
+const MAX_QUESTIONS = 30
+const MAX_CODE = 4000
 
-/** Encode en base64 « URL » (sans + / =) un texte UTF-8. */
-function versBase64Url(texte: string): string {
-  const octets = new TextEncoder().encode(texte)
-  let binaire = ''
-  for (const o of octets) binaire += String.fromCharCode(o)
-  return btoa(binaire).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
-}
-function depuisBase64Url(code: string): string {
-  const b64 = code.replace(/-/g, '+').replace(/_/g, '/')
-  const binaire = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4))
-  return new TextDecoder().decode(Uint8Array.from(binaire, (c) => c.charCodeAt(0)))
-}
+/**
+ * Signature du lien. Le jeu n'a pas de serveur : la clé est donc dans le code de l'appli, et quelqu'un de motivé
+ * qui lit ce code peut fabriquer un faux lien. La signature empêche en revanche de trafiquer un score en modifiant
+ * simplement l'adresse, ce qui suffit entre amis et en famille.
+ */
+const CLE_SIGNATURE = new TextEncoder().encode('quiz-a-tout-age/defi/v1/9f3c2a71e4b8d05c')
+const LONGUEUR_SIGNATURE = 22
 
+const signer = (contenu: string) => octetsVersBase64Url(hmacSha256(CLE_SIGNATURE, new TextEncoder().encode(contenu))).slice(0, LONGUEUR_SIGNATURE)
+
+const versBase64Url = (texte: string) => octetsVersBase64Url(new TextEncoder().encode(texte))
+const depuisBase64Url = (code: string) => new TextDecoder('utf-8', { fatal: true }).decode(octetsDepuisBase64Url(code))
+
+/** Code du défi pour le lien : le contenu, un point, puis la signature. */
 export function encoderDefi(defi: Defi): string {
-  return versBase64Url(JSON.stringify(defi))
+  const { v, niveau, ids, chrono, bonus, scores } = defi
+  const contenu = versBase64Url(JSON.stringify({ v, niveau, ids, chrono, bonus, scores }))
+  return `${contenu}.${signer(contenu)}`
 }
 
-/** Lit un défi ; renvoie null si le code est abîmé ou ne ressemble pas à un défi. */
+const entier = (x: unknown, min: number, max: number): x is number => Number.isInteger(x) && (x as number) >= min && (x as number) <= max
+
+/** Un score reçu, vérifié et nettoyé ; null s'il est impossible (plus de points que de questions, par exemple). */
+function lireScore(s: unknown, nbQuestions: number): ScoreDefi | null {
+  if (typeof s !== 'object' || s === null) return null
+  const { nom, avatar, points, total } = s as Record<string, unknown>
+  if (typeof nom !== 'string' || nom.length > 200 || typeof avatar !== 'string') return null
+  if (!entier(total, 1, nbQuestions) || !entier(points, 0, 2 * total)) return null
+  return { nom: pseudoAffichable(nom), avatar: TOUS_AVATARS.has(avatar) ? avatar : '🙂', points, total }
+}
+
+/**
+ * Lit un défi ; renvoie null si le code est abîmé ou ne ressemble pas à un défi.
+ * Si la signature manque ou ne correspond pas, les questions restent jouables mais les scores sont retirés.
+ */
 export function decoderDefi(code: string): Defi | null {
+  if (code.length > MAX_CODE) return null
   try {
-    const d = JSON.parse(depuisBase64Url(code)) as Defi
+    const [contenu, signature, ...reste] = code.split('.')
+    if (reste.length > 0 || !/^[A-Za-z0-9_-]+$/.test(contenu)) return null
+    const signe = typeof signature === 'string' && egaux(signature, signer(contenu))
+    const d = JSON.parse(depuisBase64Url(contenu)) as Record<string, unknown>
     const ok =
       d?.v === 1 &&
-      [1, 2, 3, 4, 5].includes(d.niveau) &&
-      Array.isArray(d.ids) && d.ids.length > 0 && d.ids.length <= 30 && d.ids.every((id) => typeof id === 'string') &&
-      Array.isArray(d.scores) &&
-      d.scores.every((s) => typeof s?.nom === 'string' && typeof s.avatar === 'string' && Number.isFinite(s.points) && Number.isFinite(s.total))
+      entier(d.niveau, 1, 5) &&
+      Array.isArray(d.ids) && d.ids.length > 0 && d.ids.length <= MAX_QUESTIONS &&
+      d.ids.every((id) => typeof id === 'string' && id.length <= 80) &&
+      Array.isArray(d.scores)
     if (!ok) return null
-    return {
-      v: 1,
-      niveau: d.niveau,
-      ids: d.ids,
-      chrono: !!d.chrono,
-      bonus: !!d.bonus,
-      scores: d.scores.slice(-MAX_SCORES).map((s) => ({ nom: s.nom.slice(0, 16), avatar: s.avatar.slice(0, 8), points: s.points, total: s.total })),
-    }
+    const ids = d.ids as string[]
+    const scores = (d.scores as unknown[]).slice(-MAX_SCORES).map((s) => lireScore(s, ids.length))
+    const valides = scores.filter((s): s is ScoreDefi => s !== null)
+    const defi: Defi = { v: 1, niveau: d.niveau as Niveau, ids, chrono: !!d.chrono, bonus: !!d.bonus, scores: signe ? valides : [] }
+    if (!signe && scores.length > 0) defi.scoresRetires = true
+    return defi
   } catch {
     return null
   }
@@ -64,7 +93,7 @@ export function decoderDefi(code: string): Defi | null {
 /** Ajoute (ou remplace, si le même prénom a déjà joué) le score d'un joueur. */
 export function ajouterScore(defi: Defi, score: ScoreDefi): Defi {
   const autres = defi.scores.filter((s) => s.nom.trim().toLowerCase() !== score.nom.trim().toLowerCase())
-  return { ...defi, scores: [...autres, score].slice(-MAX_SCORES) }
+  return { ...defi, scoresRetires: false, scores: [...autres, score].slice(-MAX_SCORES) }
 }
 
 /** Retrouve les questions du défi dans la banque, dans l'ordre (les questions inconnues sont ignorées). */

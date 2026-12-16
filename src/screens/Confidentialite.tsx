@@ -1,0 +1,78 @@
+import { Ecran } from '../ui/Bouton'
+
+function Bloc({ titre, children }: { titre: string; children: React.ReactNode }) {
+  return (
+    <section className="flex flex-col gap-2 rounded-2xl bg-white p-4 shadow">
+      <h2 className="text-lg font-bold">{titre}</h2>
+      {children}
+    </section>
+  )
+}
+
+/** Page confidentialité, en mots simples, pour les parents. */
+export function Confidentialite({ onRetour }: { onRetour: () => void }) {
+  return (
+    <Ecran titre="Confidentialité" retour={onRetour}>
+      <p className="rounded-2xl bg-green-100 p-4 font-bold">
+        En bref : pas de compte, pas de publicité, pas de pisteur, pas de cookie. Les profils restent sur cet appareil.
+      </p>
+
+      <Bloc titre="Ce qui est gardé sur cet appareil">
+        <ul className="list-disc pl-5">
+          <li>Les joueurs : prénom ou pseudo, avatar, couleur, niveau, et l'âge s'il a été indiqué.</li>
+          <li>L'historique des parties, les records, les badges et la carte de progression.</li>
+          <li>Les questions ajoutées ou corrigées dans l'éditeur.</li>
+          <li>Le code parental, s'il y en a un : seule une empreinte chiffrée est gardée, jamais le code lui-même.</li>
+        </ul>
+        <p>
+          Tout est rangé dans le stockage de ce navigateur. Rien n'est envoyé à un serveur, ni au créateur du jeu, ni à personne d'autre.
+          L'appli marche même sans Internet, une fois ouverte une première fois.
+        </p>
+      </Bloc>
+
+      <Bloc titre="Jouer à distance">
+        <p>
+          Les téléphones des joueurs se relient directement entre eux. Chacun voit le pseudo, l'avatar, le niveau et les points des autres joueurs
+          de la partie, et rien d'autre : ni l'âge, ni l'historique.
+        </p>
+        <p>
+          Pour se trouver grâce au code de partie, les téléphones passent par le service gratuit PeerJS (peerjs.com). Ce service voit le code
+          de la partie et l'adresse IP des téléphones, comme n'importe quel site. Si la liaison directe est impossible, les messages de jeu
+          passent par un relais de PeerJS, chiffrés. Le serveur public de Google (STUN) aide aussi les téléphones à se trouver.
+        </p>
+        <p>L'hôte accepte chaque joueur avant qu'il entre, et les pseudos grossiers sont remplacés. Envoyez le code seulement à des proches.</p>
+      </Bloc>
+
+      <Bloc titre="Défi par lien">
+        <p>
+          Le lien de défi contient les questions, et le pseudo, l'avatar et le score de chaque joueur qui l'a relevé. Toute personne qui reçoit
+          le lien les voit. Rien d'autre n'y est mis.
+        </p>
+      </Bloc>
+
+      <Bloc titre="Hébergement">
+        <p>
+          Le site est hébergé par GitHub Pages. Comme tout hébergeur, GitHub peut garder des journaux techniques des visites (adresse IP, date)
+          pour la sécurité de son service. Le jeu n'y ajoute aucune mesure d'audience.
+        </p>
+      </Bloc>
+
+      <Bloc titre="Effacer ou garder les données">
+        <ul className="list-disc pl-5">
+          <li>Profils › Effacer l'historique d'un joueur.</li>
+          <li>Espace parents › Tout effacer, pour supprimer toutes les données du jeu.</li>
+          <li>Espace parents › Télécharger une sauvegarde, pour les garder ou les changer d'appareil.</li>
+          <li>Vider les données du site dans les réglages du navigateur efface aussi tout.</li>
+        </ul>
+      </Bloc>
+
+      <Bloc titre="Conseils pour les enfants">
+        <ul className="list-disc pl-5">
+          <li>Utiliser un prénom seul ou un surnom, jamais le nom de famille.</li>
+          <li>Ne partager le code d'une partie qu'avec des personnes connues.</li>
+          <li>Choisir un code parental pour éviter qu'un profil soit effacé par erreur.</li>
+        </ul>
+      </Bloc>
+    </Ecran>
+  )
+}

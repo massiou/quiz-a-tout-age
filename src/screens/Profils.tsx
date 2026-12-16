@@ -41,7 +41,12 @@ function progressionAJour(joueurId: string) {
   return progression
 }
 
-export function Profils({ joueurs, onChangerJoueur, onRetour }: { joueurs: Joueur[]; onChangerJoueur: (j: Joueur) => void; onRetour: () => void }) {
+export function Profils({ joueurs, proteger, onChangerJoueur, onRetour }: {
+  joueurs: Joueur[]
+  proteger: (raison: string, action: () => void) => void
+  onChangerJoueur: (j: Joueur) => void
+  onRetour: () => void
+}) {
   const [onglet, setOnglet] = useState<Onglet>('stats')
   const [choisi, setChoisi] = useState<string | null>(joueurs[0]?.id ?? null)
   const [version, setVersion] = useState(0)
@@ -130,10 +135,12 @@ export function Profils({ joueurs, onChangerJoueur, onRetour }: { joueurs: Joueu
                   </ul>
                   <button
                     className="self-start text-sm text-indigo-600 underline"
-                    onClick={() => {
-                      effacerHistorique(joueur.id)
-                      setVersion((v) => v + 1)
-                    }}
+                    onClick={() =>
+                      proteger(`Effacer l'historique de ${joueur.nom} ?`, () => {
+                        effacerHistorique(joueur.id)
+                        setVersion((v) => v + 1)
+                      })
+                    }
                   >
                     Effacer l'historique de {joueur.nom}
                   </button>
@@ -143,7 +150,7 @@ export function Profils({ joueurs, onChangerJoueur, onRetour }: { joueurs: Joueu
           )}
         </>
       )}
-      <p className="text-sm text-indigo-900/50">Les profils et l'historique restent sur cet appareil, rien n'est envoyé sur Internet.</p>
+      <p className="text-sm text-indigo-900/50">Les profils et l'historique restent sur cet appareil, rien n'est envoyé sur Internet. Pour les sauvegarder : Espace parents.</p>
     </Ecran>
   )
 }

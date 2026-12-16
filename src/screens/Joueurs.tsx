@@ -4,6 +4,7 @@ import { AVATARS, NIVEAUX } from '../themes'
 import { niveauPourAge } from '../banque'
 import type { Joueur, Niveau } from '../types'
 import { Avatar } from '../ui/Avatar'
+import { nettoyerPseudo, pseudoGrossier } from '../securite/pseudo'
 
 const MAX = 6
 
@@ -12,6 +13,8 @@ export function Joueurs(props: {
   joueurs: Joueur[]
   selection: string[]
   onChange: (joueurs: Joueur[], selection: string[]) => void
+  /** Demande le code parental (s'il y en a un) avant une action sensible. */
+  proteger: (raison: string, action: () => void) => void
   onSuite: () => void
   onRetour: () => void
 }) {
@@ -21,6 +24,7 @@ export function Joueurs(props: {
   const [avatar, setAvatar] = useState(AVATARS[joueurs.length % AVATARS.length])
   const [niveau, setNiveau] = useState<Niveau>(3)
   const [age, setAge] = useState('')
+  const [refus, setRefus] = useState<string | null>(null)
   const changerAge = (v: string) => {
     setAge(v)
     const n = Number(v)
@@ -28,8 +32,10 @@ export function Joueurs(props: {
   }
 
   const ajouter = () => {
-    const n = nom.trim()
+    const n = nettoyerPseudo(nom)
     if (!n) return
+    if (pseudoGrossier(n)) return setRefus('Ce prénom contient un mot qui n’est pas permis. Choisis-en un autre.')
+    setRefus(null)
     const a = Number(age)
     const j: Joueur = { id: crypto.randomUUID(), nom: n, avatar, niveau, ...(age && a > 0 ? { age: a } : {}) }
     const sel = mode === 'solo' ? [j.id] : selection.length < max ? [...selection, j.id] : selection
@@ -48,7 +54,10 @@ export function Joueurs(props: {
       joueurs.map((j) => (j.id === id ? { ...j, niveau: Math.min(5, Math.max(1, j.niveau + delta)) as Niveau } : j)),
       selection,
     )
-  const supprimer = (id: string) => onChange(joueurs.filter((j) => j.id !== id), selection.filter((s) => s !== id))
+  const supprimer = (id: string) => {
+    const j = joueurs.find((x) => x.id === id)
+    props.proteger(`Supprimer le joueur ${j?.nom ?? ''} ?`, () => onChange(joueurs.filter((j) => j.id !== id), selection.filter((s) => s !== id)))
+  }
 
   const pret = mode === 'solo' ? selection.length === 1 : selection.length >= 2
 
@@ -88,12 +97,14 @@ export function Joueurs(props: {
         <h2 className="text-lg font-bold">Nouveau joueur</h2>
         <input
           value={nom}
-          onChange={(e) => setNom(e.target.value)}
+          onChange={(e) => { setNom(e.target.value); setRefus(null) }}
           onKeyDown={(e) => e.key === 'Enter' && ajouter()}
           placeholder="Prénom"
           maxLength={16}
           className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-xl outline-none focus:border-indigo-500"
         />
+        {refus && <p className="text-sm font-bold text-red-700">{refus}</p>}
+        <p className="text-xs text-indigo-900/60">Un prénom ou un surnom suffit, sans nom de famille.</p>
         <label className="flex items-center gap-3">
           <span className="font-bold">Âge</span>
           <input
