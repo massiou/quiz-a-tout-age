@@ -19,6 +19,12 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 Le défi tient entièrement dans le lien : aucun serveur. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
 
+## Nouveau pack de questions
+
+- 600 questions de plus : 1 596 en tout, soit environ 53 par thème et par niveau (20 nouvelles dans chacune des 30 cases thème × niveau).
+- 1 195 réponses sont désormais vérifiées automatiquement dans l'article Wikipédia cité (413 des 600 nouvelles) ; les autres sont des calculs, des règles de langue ou des évidences.
+- Aucun doublon avec la banque existante (même texte, ou même question avec la même réponse). Les questions n'ont pas encore été relues par un humain.
+
 ## Badges et personnalisation
 
 - 36 badges : généraux (parties, sans-faute, victoires, jours joués…), 3 paliers par thème (bronze, argent, or) et un diplôme par niveau.
