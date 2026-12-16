@@ -2,8 +2,9 @@ import { Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
 import type { Reglages as R, ThemeId } from '../types'
 
-export function Reglages({ reglages, onChange, onLancer, onRetour }: {
+export function Reglages({ reglages, onChange, onLancer, onRetour, libelleLancer = "C'est parti !" }: {
   reglages: R
+  libelleLancer?: string
   onChange: (r: R) => void
   onLancer: () => void
   onRetour: () => void
@@ -71,7 +72,7 @@ export function Reglages({ reglages, onChange, onLancer, onRetour }: {
       />
 
       <Bouton onClick={onLancer} disabled={reglages.themes.length === 0} className="mt-auto">
-        C'est parti !
+        {libelleLancer}
       </Bouton>
     </Ecran>
   )

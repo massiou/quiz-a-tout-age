@@ -7,16 +7,47 @@ import { Fin } from './screens/Fin'
 import { Profils } from './screens/Profils'
 import { Editeur } from './screens/Editeur'
 import { APropos } from './screens/APropos'
+import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
+import { DefiIntro, DefiResultat } from './screens/Defi'
+import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
+import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { THEMES } from './themes'
 import { construirePartie, scores } from './game'
 import { ajouterHistorique, chargerJoueurs, chargerPerso, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso } from './storage'
 import type { Joueur, Reglages as R, Reponse } from './types'
 
-type Ecran = 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos'
+type Ecran =
+  | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos'
+  | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
+/** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
+type Parcours = 'local' | 'enligne' | 'defi'
+type EnLigne = { role: 'hote' } | { role: 'invite'; code: string }
+
+/**
+ * Lit un lien de défi (#defi=…) ou de partie à distance (#salon=CODE).
+ * Le lien de défi est retiré de l'adresse tout de suite ; celui de la partie reste jusqu'à ce qu'on la quitte,
+ * pour pouvoir revenir dans la partie si la page se recharge.
+ */
+function lireLien(): { defi: Defi | null; salon: string | null } {
+  const hash = location.hash
+  const defi = hash.startsWith('#defi=') ? decoderDefi(hash.slice(6)) : null
+  const code = hash.startsWith('#salon=') ? hash.slice(7).toUpperCase() : null
+  const salon = code && codeValide(code) ? code : null
+  if (hash && !salon) effacerLien()
+  return { defi, salon }
+}
+function effacerLien() {
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search)
+}
 
 export default function App() {
-  const [ecran, setEcran] = useState<Ecran>('accueil')
+  const [lien] = useState(lireLien)
+  const [ecran, setEcran] = useState<Ecran>(lien.defi ? 'defi' : lien.salon ? 'joueurs' : 'accueil')
+  const [parcours, setParcours] = useState<Parcours>(lien.defi ? 'defi' : lien.salon ? 'enligne' : 'local')
+  const [enLigne, setEnLigne] = useState<EnLigne | null>(lien.salon ? { role: 'invite', code: lien.salon } : null)
+  const [defi, setDefi] = useState<Defi | null>(lien.defi)
+  const [monScoreDefi, setMonScoreDefi] = useState<ScoreDefi | null>(null)
   const [joueurs, setJoueurs] = useState<Joueur[]>(chargerJoueurs)
   const [selection, setSelection] = useState<string[]>([])
   const [reglages, setReglages] = useState<R>({ mode: 'famille', manches: 10, themes: THEMES.map((t) => t.id), chrono: true, lectureAuto: true, bonusRapidite: false })
@@ -36,27 +67,66 @@ export default function App() {
   function choisirMode(mode: 'famille' | 'solo') {
     setReglages((r) => ({ ...r, mode, manches: mode === 'solo' ? 10 : r.mode === 'solo' ? 10 : r.manches }))
     setSelection(mode === 'solo' ? selection.slice(0, 1) : selection)
+    setParcours('local')
     setEcran('joueurs')
+  }
+  function jouerADistance() {
+    setSelection(selection.slice(0, 1))
+    setParcours('enligne')
+    setEnLigne(null)
+    setEcran('joueurs')
+  }
+  function apresJoueurs() {
+    if (parcours === 'local') setEcran('reglages')
+    else if (parcours === 'defi') lancerDefi()
+    else setEcran(enLigne?.role === 'invite' ? 'enligne' : 'enligne-choix')
+  }
+  function retourAccueil() {
+    effacerLien()
+    setParcours('local')
+    setEnLigne(null)
+    setEcran('accueil')
   }
   function lancer() {
     setManches(construirePartie(banque, participants, reglages))
     setPartieId((n) => n + 1)
     setEcran('jeu')
   }
-  function terminer(rs: Reponse[]) {
-    setReponses(rs)
+  function lancerDefi() {
+    if (!defi || !participants[0]) return
+    setReglages((r) => ({ ...r, mode: 'solo', chrono: defi.chrono, bonusRapidite: defi.bonus }))
+    setManches(toursDuDefi(defi, banque, participants[0]))
+    setPartieId((n) => n + 1)
+    setEcran('jeu')
+  }
+  /** Garde les résultats de la partie dans l'historique de chaque joueur. */
+  function enregistrer(js: Joueur[], rs: Reponse[], mode: 'famille' | 'solo', niveaux?: Record<string, Joueur['niveau']>) {
     const date = new Date().toISOString()
     ajouterHistorique(
-      scores(participants, rs).map((s) => ({
+      scores(js, rs).map((s) => ({
         date,
         joueurId: s.joueur.id,
-        mode: reglages.mode,
-        niveau: s.joueur.niveau,
+        mode,
+        niveau: niveaux?.[s.joueur.id] ?? s.joueur.niveau,
         bonnes: s.bonnes,
         total: s.total,
         parTheme: s.parTheme,
       })),
     )
+  }
+  function terminer(rs: Reponse[]) {
+    setReponses(rs)
+    if (parcours === 'defi' && defi) {
+      const j = participants[0]
+      enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau })
+      const s = scores(participants, rs)[0]
+      const moi = { nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }
+      setDefi(ajouterScore(defi, moi))
+      setMonScoreDefi(moi)
+      setEcran('defi-resultat')
+      return
+    }
+    enregistrer(participants, rs, reglages.mode)
     if (reglages.mode === 'solo') {
       const j = participants[0]
       const points = rs.filter((r) => r.correcte).length
@@ -69,7 +139,7 @@ export default function App() {
 
   switch (ecran) {
     case 'accueil':
-      return <Accueil nbQuestions={banque.length} onJouer={choisirMode} onAller={setEcran} />
+      return <Accueil nbQuestions={banque.length} onJouer={choisirMode} onDistance={jouerADistance} onAller={setEcran} />
     case 'profils':
       return <Profils joueurs={joueurs} onRetour={() => setEcran('accueil')} />
     case 'editeur':
@@ -79,26 +149,83 @@ export default function App() {
     case 'joueurs':
       return (
         <Joueurs
-          mode={reglages.mode}
+          mode={parcours === 'local' ? reglages.mode : 'solo'}
           joueurs={joueurs}
           selection={selection}
           onChange={(j, s) => { setJoueurs(j); setSelection(s) }}
-          onSuite={() => setEcran('reglages')}
-          onRetour={() => setEcran('accueil')}
+          onSuite={apresJoueurs}
+          onRetour={() => (parcours === 'defi' ? setEcran('defi') : retourAccueil())}
         />
       )
     case 'reglages':
-      return <Reglages reglages={reglages} onChange={setReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
+      return parcours === 'enligne' ? (
+        <Reglages
+          reglages={{ ...reglages, mode: 'famille' }}
+          onChange={setReglages}
+          onLancer={() => { setEnLigne({ role: 'hote' }); setEcran('enligne') }}
+          onRetour={() => setEcran('enligne-choix')}
+          libelleLancer="Créer la partie"
+        />
+      ) : (
+        <Reglages reglages={reglages} onChange={setReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
+      )
     case 'jeu':
-      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={reglages} onFin={terminer} onQuitter={() => setEcran('accueil')} />
+      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={reglages} onFin={terminer} onQuitter={retourAccueil} />
+    case 'enligne-choix':
+      return (
+        <ChoixEnLigne
+          joueur={participants[0]}
+          onCreer={() => setEcran('reglages')}
+          onRejoindre={(code) => {
+            history.replaceState(null, '', `#salon=${code}`)
+            setEnLigne({ role: 'invite', code })
+            setEcran('enligne')
+          }}
+          onRetour={() => setEcran('joueurs')}
+        />
+      )
+    case 'enligne': {
+      const moi = participants[0]
+      const finEnLigne = (rs: Reponse[]) => enregistrer([moi], rs, 'famille')
+      return enLigne?.role === 'invite' ? (
+        <SalonInvite joueur={moi} code={enLigne.code} onFin={finEnLigne} onQuitter={retourAccueil} />
+      ) : (
+        <SalonHote joueur={moi} reglages={reglages} banque={banque} onFin={finEnLigne} onQuitter={retourAccueil} />
+      )
+    }
+    case 'defi':
+      return (
+        <DefiIntro
+          defi={defi!}
+          jouables={toursDuDefi(defi!, banque, { id: '', nom: '', avatar: '', niveau: defi!.niveau }).length}
+          onRelever={() => { setParcours('defi'); setSelection(selection.slice(0, 1)); setEcran('joueurs') }}
+          onAccueil={retourAccueil}
+        />
+      )
+    case 'defi-resultat':
+      return <DefiResultat defi={defi!} moi={monScoreDefi!} onAccueil={retourAccueil} />
     case 'fin':
       return <Fin
           joueurs={participants}
           reponses={reponses}
           record={record}
+          defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
           onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
           onRejouer={lancer}
-          onAccueil={() => setEcran('accueil')}
+          onAccueil={retourAccueil}
         />
+  }
+
+  /** Défi construit à partir de la partie solo qu'on vient de jouer. */
+  function defiAEnvoyer(j: Joueur): Defi {
+    const s = scores([j], reponses)[0]
+    return {
+      v: 1,
+      niveau: j.niveau,
+      ids: manches.flatMap((m) => m.tours.map((t) => t.question.id)),
+      chrono: reglages.chrono,
+      bonus: reglages.bonusRapidite,
+      scores: [{ nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }],
+    }
   }
 }
