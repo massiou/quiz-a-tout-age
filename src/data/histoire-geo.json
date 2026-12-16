@@ -3157,5 +3157,1903 @@
       "2022"
     ],
     "valide": true
+  },
+  {
+    "id": "geo-1-0035",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le chef de l'État en France ?",
+    "choix": [
+      "Le président de la République",
+      "Le maire",
+      "Le directeur"
+    ],
+    "reponse": 0,
+    "explication": "Il est élu par les Français pour cinq ans.",
+    "source": "https://fr.wikipedia.org/wiki/Pr%C3%A9sident_de_la_R%C3%A9publique_fran%C3%A7aise",
+    "verif": [
+      "chef de l'État"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0036",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quel continent vivent les lions sauvages ?",
+    "choix": [
+      "L'Afrique",
+      "L'Europe",
+      "L'Antarctique"
+    ],
+    "reponse": 0,
+    "explication": "La plupart des lions vivent dans la savane africaine.",
+    "source": "https://fr.wikipedia.org/wiki/Lion",
+    "verif": [
+      "Afrique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0037",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel pays est voisin de la France ?",
+    "choix": [
+      "L'Espagne",
+      "Le Japon",
+      "Le Brésil"
+    ],
+    "reponse": 0,
+    "explication": "L'Espagne est de l'autre côté des Pyrénées.",
+    "source": "https://fr.wikipedia.org/wiki/France",
+    "verif": [
+      "Espagne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0038",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la célèbre tour de l'horloge de Londres ?",
+    "choix": [
+      "Big Ben",
+      "La tour Eiffel",
+      "La tour de Pise"
+    ],
+    "reponse": 0,
+    "explication": "Big Ben est le nom de sa grosse cloche.",
+    "source": "https://fr.wikipedia.org/wiki/Big_Ben",
+    "verif": [
+      "Londres"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0039",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'utilisaient les hommes préhistoriques pour faire cuire la viande ?",
+    "choix": [
+      "Le feu",
+      "Un four électrique",
+      "Un micro-ondes"
+    ],
+    "reponse": 0,
+    "explication": "Ils ont appris à faire du feu il y a très longtemps.",
+    "source": "https://fr.wikipedia.org/wiki/Ma%C3%AEtrise_du_feu",
+    "verif": [
+      "cuisson"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0040",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve cette statue ?",
+    "image": "🗽",
+    "choix": [
+      "New York",
+      "Paris",
+      "Rome"
+    ],
+    "reponse": 0,
+    "explication": "La statue de la Liberté a été offerte par la France aux États-Unis.",
+    "source": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
+    "verif": [
+      "New York"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0041",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle ce paysage ?",
+    "image": "🏔️",
+    "choix": [
+      "Une montagne",
+      "Une plage",
+      "Un désert"
+    ],
+    "reponse": 0,
+    "explication": "Les montagnes sont très hautes, avec parfois de la neige en haut.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0042",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle une terre entourée d'eau de tous les côtés ?",
+    "image": "🏝️",
+    "choix": [
+      "Une île",
+      "Une montagne",
+      "Une forêt"
+    ],
+    "reponse": 0,
+    "explication": "La Corse est une île.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele",
+    "verif": [
+      "entourée"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0043",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le métier de la personne qui éteint les incendies ?",
+    "choix": [
+      "Pompier",
+      "Boulanger",
+      "Facteur"
+    ],
+    "reponse": 0,
+    "explication": "On les appelle avec le 18 ou le 112.",
+    "source": "https://fr.wikipedia.org/wiki/Sapeur-pompier_en_France",
+    "verif": [
+      "incendies"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0044",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que doit faire un piéton quand le petit bonhomme est rouge ?",
+    "choix": [
+      "Attendre",
+      "Traverser",
+      "Courir"
+    ],
+    "reponse": 0,
+    "explication": "On traverse seulement quand le bonhomme est vert.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0045",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le continent le plus froid, tout couvert de glace ?",
+    "choix": [
+      "L'Antarctique",
+      "L'Afrique",
+      "L'Europe"
+    ],
+    "reponse": 0,
+    "explication": "Le pôle Sud se trouve en Antarctique.",
+    "source": "https://fr.wikipedia.org/wiki/Antarctique",
+    "verif": [
+      "froid"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0046",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelait le fossé rempli d'eau autour d'un château fort ?",
+    "choix": [
+      "Les douves",
+      "La piscine",
+      "Le fleuve"
+    ],
+    "reponse": 0,
+    "explication": "Les douves empêchaient les ennemis de s'approcher des murs.",
+    "source": "https://fr.wikipedia.org/wiki/Douve",
+    "verif": [
+      "château"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0047",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un corps conservé dans des bandelettes, en Égypte ancienne ?",
+    "choix": [
+      "Une momie",
+      "Un fantôme",
+      "Un robot"
+    ],
+    "reponse": 0,
+    "explication": "Les Égyptiens momifiaient les pharaons pour l'éternité.",
+    "source": "https://fr.wikipedia.org/wiki/Momie",
+    "verif": [
+      "bandelettes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0048",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est la mer sur une carte ?",
+    "choix": [
+      "Bleu",
+      "Rouge",
+      "Noir"
+    ],
+    "reponse": 0,
+    "explication": "Sur les cartes, l'eau est presque toujours en bleu.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0049",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de points cardinaux ?",
+    "choix": [
+      "4",
+      "2",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Le nord, le sud, l'est et l'ouest.",
+    "source": "https://fr.wikipedia.org/wiki/Point_cardinal",
+    "verif": [
+      "nord",
+      "sud",
+      "est",
+      "ouest"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0050",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la personne qui dirige un royaume ?",
+    "choix": [
+      "Le roi",
+      "Le maire",
+      "Le facteur"
+    ],
+    "reponse": 0,
+    "explication": "Le roi porte souvent une couronne.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "geo-1-0051",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel drapeau les pirates hissaient-ils sur leur bateau ?",
+    "choix": [
+      "Un drapeau noir à tête de mort",
+      "Un drapeau bleu, blanc, rouge",
+      "Un drapeau vert"
+    ],
+    "reponse": 0,
+    "explication": "On l'appelle le Jolly Roger.",
+    "source": "https://fr.wikipedia.org/wiki/Jolly_Roger",
+    "verif": [
+      "tête de mort"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0052",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "vf",
+    "question": "L'Afrique est un pays.",
+    "reponse": false,
+    "explication": "L'Afrique est un continent, avec plus de 50 pays.",
+    "source": "https://fr.wikipedia.org/wiki/Afrique",
+    "verif": [
+      "continent"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0053",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le Japon est un pays d'Asie.",
+    "reponse": true,
+    "explication": "Le Japon est fait d'îles, à l'est de l'Asie.",
+    "source": "https://fr.wikipedia.org/wiki/Japon",
+    "verif": [
+      "Asie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-1-0054",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Comment s'appelle notre pays, dont la capitale est Paris ?",
+    "reponse": "France",
+    "variantes": [
+      "la France"
+    ],
+    "explication": "Paris est la capitale de la France.",
+    "source": "https://fr.wikipedia.org/wiki/Paris",
+    "verif": [
+      "capitale de la France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0034",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Grèce ?",
+    "choix": [
+      "Athènes",
+      "Rome",
+      "Madrid"
+    ],
+    "reponse": 0,
+    "explication": "Athènes est célèbre pour son Acropole.",
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A8nes",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0035",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Russie ?",
+    "choix": [
+      "Moscou",
+      "Berlin",
+      "Londres"
+    ],
+    "reponse": 0,
+    "explication": "Le Kremlin se trouve à Moscou.",
+    "source": "https://fr.wikipedia.org/wiki/Moscou",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0036",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la capitale des Pays-Bas ?",
+    "choix": [
+      "Amsterdam",
+      "Bruxelles",
+      "Oslo"
+    ],
+    "reponse": 0,
+    "explication": "Amsterdam est connue pour ses canaux.",
+    "source": "https://fr.wikipedia.org/wiki/Amsterdam",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0037",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel fleuve traverse Bordeaux ?",
+    "choix": [
+      "La Garonne",
+      "La Seine",
+      "Le Rhône"
+    ],
+    "reponse": 0,
+    "explication": "Bordeaux est bâtie sur une courbe de la Garonne.",
+    "source": "https://fr.wikipedia.org/wiki/Bordeaux",
+    "verif": [
+      "Garonne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0038",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel fleuve traverse Nantes ?",
+    "choix": [
+      "La Loire",
+      "La Seine",
+      "La Garonne"
+    ],
+    "reponse": 0,
+    "explication": "Nantes se trouve près de l'embouchure de la Loire.",
+    "source": "https://fr.wikipedia.org/wiki/Nantes",
+    "verif": [
+      "Loire"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0039",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle île française se trouve en mer Méditerranée ?",
+    "choix": [
+      "La Corse",
+      "La Martinique",
+      "La Réunion"
+    ],
+    "reponse": 0,
+    "explication": "On la surnomme « l'île de Beauté ».",
+    "source": "https://fr.wikipedia.org/wiki/Corse",
+    "verif": [
+      "Méditerranée"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0040",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel océan se trouve l'île de La Réunion ?",
+    "choix": [
+      "L'océan Indien",
+      "L'océan Atlantique",
+      "L'océan Arctique"
+    ],
+    "reponse": 0,
+    "explication": "La Réunion est à l'est de Madagascar.",
+    "source": "https://fr.wikipedia.org/wiki/La_R%C3%A9union",
+    "verif": [
+      "océan Indien"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0041",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle mer se trouve la Martinique ?",
+    "choix": [
+      "La mer des Caraïbes",
+      "La mer du Nord",
+      "La mer Baltique"
+    ],
+    "reponse": 0,
+    "explication": "La Martinique fait partie des Antilles.",
+    "source": "https://fr.wikipedia.org/wiki/Martinique",
+    "verif": [
+      "Caraïbes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0042",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelaient les soldats de l'armée romaine ?",
+    "choix": [
+      "Les légionnaires",
+      "Les mousquetaires",
+      "Les samouraïs"
+    ],
+    "reponse": 0,
+    "explication": "Ils étaient regroupés en légions.",
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9gion_romaine",
+    "verif": [
+      "légionnaires"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0043",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle langue parlaient les Romains ?",
+    "choix": [
+      "Le latin",
+      "L'anglais",
+      "L'espagnol"
+    ],
+    "reponse": 0,
+    "explication": "Le français vient en grande partie du latin.",
+    "source": "https://fr.wikipedia.org/wiki/Latin",
+    "verif": [
+      "Rome"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0044",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Avec quels animaux Hannibal a-t-il traversé les Alpes ?",
+    "choix": [
+      "Des éléphants",
+      "Des chameaux",
+      "Des ours"
+    ],
+    "reponse": 0,
+    "explication": "En 218 av. J.-C., pour attaquer Rome.",
+    "source": "https://fr.wikipedia.org/wiki/Hannibal_Barca",
+    "verif": [
+      "éléphants"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0045",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle l'écriture des anciens Égyptiens ?",
+    "choix": [
+      "Les hiéroglyphes",
+      "L'alphabet latin",
+      "Le braille"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont de petits dessins qui représentent des mots ou des sons.",
+    "source": "https://fr.wikipedia.org/wiki/Hi%C3%A9roglyphe_%C3%A9gyptien",
+    "verif": [
+      "Égypte"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0046",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelles montagnes se trouvent à la frontière entre la France et l'Italie ?",
+    "choix": [
+      "Les Alpes",
+      "Les Pyrénées",
+      "Le Jura"
+    ],
+    "reponse": 0,
+    "explication": "Le mont Blanc est dans les Alpes.",
+    "source": "https://fr.wikipedia.org/wiki/Alpes",
+    "verif": [
+      "Italie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0047",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la femme au bonnet phrygien qui représente la République française ?",
+    "choix": [
+      "Marianne",
+      "Jeanne",
+      "Joséphine"
+    ],
+    "reponse": 0,
+    "explication": "On voit son buste dans les mairies.",
+    "source": "https://fr.wikipedia.org/wiki/Marianne",
+    "verif": [
+      "bonnet phrygien"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0048",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la devise de la République française ?",
+    "choix": [
+      "Liberté, Égalité, Fraternité",
+      "Travail, Famille, Patrie",
+      "Un pour tous, tous pour un"
+    ],
+    "reponse": 0,
+    "explication": "On peut la lire au fronton des mairies et des écoles.",
+    "source": "https://fr.wikipedia.org/wiki/Libert%C3%A9,_%C3%89galit%C3%A9,_Fraternit%C3%A9",
+    "verif": [
+      "devise"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0049",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est l'hymne national de la France ?",
+    "choix": [
+      "La Marseillaise",
+      "Frère Jacques",
+      "Au clair de la lune"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été composée en 1792.",
+    "source": "https://fr.wikipedia.org/wiki/La_Marseillaise",
+    "verif": [
+      "hymne national"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0050",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Sur quel continent se trouve la Chine ?",
+    "choix": [
+      "L'Asie",
+      "L'Europe",
+      "L'Afrique"
+    ],
+    "reponse": 0,
+    "explication": "La Chine est l'un des plus grands pays d'Asie.",
+    "source": "https://fr.wikipedia.org/wiki/Chine",
+    "verif": [
+      "Asie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0051",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Mont-Saint-Michel se trouve en Normandie.",
+    "reponse": true,
+    "explication": "Il est dans la Manche, tout près de la Bretagne.",
+    "source": "https://fr.wikipedia.org/wiki/Mont-Saint-Michel",
+    "verif": [
+      "Normandie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0052",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "vf",
+    "question": "L'Australie se trouve dans l'hémisphère Nord.",
+    "reponse": false,
+    "explication": "L'Australie est au sud de l'équateur, dans l'hémisphère Sud.",
+    "source": "https://fr.wikipedia.org/wiki/Australie",
+    "verif": [
+      "hémisphère sud"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-2-0053",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quelle est la capitale de l'Égypte ?",
+    "reponse": "Le Caire",
+    "variantes": [
+      "Caire"
+    ],
+    "explication": "Le Caire est au bord du Nil, près des pyramides de Gizeh.",
+    "source": "https://fr.wikipedia.org/wiki/Le_Caire",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0034",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peuple a inventé l'écriture cunéiforme, en Mésopotamie ?",
+    "choix": [
+      "Les Sumériens",
+      "Les Égyptiens",
+      "Les Grecs",
+      "Les Romains"
+    ],
+    "reponse": 0,
+    "explication": "Des signes en forme de clous gravés dans l'argile, vers 3300 av. J.-C.",
+    "source": "https://fr.wikipedia.org/wiki/Cun%C3%A9iforme",
+    "verif": [
+      "Sumer"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0035",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a arrêté une armée venue d'Al-Andalus près de Poitiers en 732 ?",
+    "choix": [
+      "Charles Martel",
+      "Clovis",
+      "Charlemagne",
+      "Pépin le Bref"
+    ],
+    "reponse": 0,
+    "explication": "Charles Martel était le grand-père de Charlemagne.",
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)",
+    "verif": [
+      "Charles Martel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0036",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quel roi associe-t-on la « poule au pot » du dimanche ?",
+    "choix": [
+      "Henri IV",
+      "Louis XIV",
+      "François Ier",
+      "Saint Louis"
+    ],
+    "reponse": 0,
+    "explication": "Il aurait souhaité que chaque paysan puisse en manger le dimanche.",
+    "source": "https://fr.wikipedia.org/wiki/Poule_au_pot",
+    "verif": [
+      "Henri IV"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0037",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel roi de France a fait construire le château de Chambord ?",
+    "choix": [
+      "François Ier",
+      "Louis XIV",
+      "Henri IV",
+      "Saint Louis"
+    ],
+    "reponse": 0,
+    "explication": "Un chef-d'œuvre de la Renaissance, dans la vallée de la Loire.",
+    "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+    "verif": [
+      "François Ier"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0038",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel roi de France est appelé Saint Louis ?",
+    "choix": [
+      "Louis IX",
+      "Louis XIV",
+      "Louis XVI",
+      "Louis XI"
+    ],
+    "reponse": 0,
+    "explication": "Il a régné au XIIIe siècle et a mené deux croisades.",
+    "source": "https://fr.wikipedia.org/wiki/Louis_IX",
+    "verif": [
+      "Saint Louis"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0039",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle reine, épouse de Louis XVI, a été guillotinée en 1793 ?",
+    "choix": [
+      "Marie-Antoinette",
+      "Catherine de Médicis",
+      "Anne d'Autriche",
+      "Joséphine de Beauharnais"
+    ],
+    "reponse": 0,
+    "explication": "Elle était née à Vienne, en Autriche.",
+    "source": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d'Autriche",
+    "verif": [
+      "1793"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0040",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui était la première épouse de Napoléon Ier ?",
+    "choix": [
+      "Joséphine de Beauharnais",
+      "Marie-Louise d'Autriche",
+      "Eugénie de Montijo",
+      "Marie-Antoinette"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été couronnée impératrice en 1804.",
+    "source": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais",
+    "verif": [
+      "Napoléon"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0041",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quelle île Napoléon Ier est-il mort en 1821 ?",
+    "choix": [
+      "Sainte-Hélène",
+      "L'île d'Elbe",
+      "La Corse",
+      "La Réunion"
+    ],
+    "reponse": 0,
+    "explication": "Une île perdue dans l'Atlantique Sud, où les Anglais l'avaient exilé.",
+    "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier",
+    "verif": [
+      "Sainte-Hélène",
+      "1821"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0042",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quelle ville française siège le Parlement européen ?",
+    "choix": [
+      "Strasbourg",
+      "Lyon",
+      "Lille",
+      "Nice"
+    ],
+    "reponse": 0,
+    "explication": "Le Parlement européen se réunit aussi à Bruxelles.",
+    "source": "https://fr.wikipedia.org/wiki/Parlement_europ%C3%A9en",
+    "verif": [
+      "Strasbourg"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0043",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de pays compte l'Union européenne en 2026 ?",
+    "choix": [
+      "27",
+      "25",
+      "28",
+      "30"
+    ],
+    "reponse": 0,
+    "explication": "Ils étaient 28 avant le départ du Royaume-Uni en 2020.",
+    "source": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne",
+    "verif": [
+      "27"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0044",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle ville est surnommée la « capitale des Gaules » ?",
+    "choix": [
+      "Lyon",
+      "Paris",
+      "Marseille",
+      "Toulouse"
+    ],
+    "reponse": 0,
+    "explication": "Lugdunum était la grande ville de la Gaule romaine.",
+    "source": "https://fr.wikipedia.org/wiki/Lyon",
+    "verif": [
+      "capitale des Gaules"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0045",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle ville est surnommée la « Ville rose » ?",
+    "choix": [
+      "Toulouse",
+      "Lyon",
+      "Nice",
+      "Bordeaux"
+    ],
+    "reponse": 0,
+    "explication": "À cause de la couleur de ses briques.",
+    "source": "https://fr.wikipedia.org/wiki/Toulouse",
+    "verif": [
+      "Ville rose"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0046",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel massif ancien, avec de nombreux volcans éteints, occupe le centre de la France ?",
+    "choix": [
+      "Le Massif central",
+      "Les Vosges",
+      "Le Jura",
+      "Les Alpes"
+    ],
+    "reponse": 0,
+    "explication": "Le puy de Dôme et le puy de Sancy en font partie.",
+    "source": "https://fr.wikipedia.org/wiki/Massif_central",
+    "verif": [
+      "volcans"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0047",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel fleuve se jette dans la Manche au Havre ?",
+    "choix": [
+      "La Seine",
+      "La Loire",
+      "La Garonne",
+      "Le Rhône"
+    ],
+    "reponse": 0,
+    "explication": "Après avoir traversé Paris et Rouen.",
+    "source": "https://fr.wikipedia.org/wiki/Seine",
+    "verif": [
+      "Havre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0048",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la capitale de l'Irlande ?",
+    "choix": [
+      "Dublin",
+      "Édimbourg",
+      "Cardiff",
+      "Belfast"
+    ],
+    "reponse": 0,
+    "explication": "Dublin est traversée par la Liffey.",
+    "source": "https://fr.wikipedia.org/wiki/Dublin",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0049",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la capitale de l'Autriche ?",
+    "choix": [
+      "Vienne",
+      "Budapest",
+      "Prague",
+      "Berne"
+    ],
+    "reponse": 0,
+    "explication": "Vienne est traversée par le Danube.",
+    "source": "https://fr.wikipedia.org/wiki/Vienne_(Autriche)",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0050",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quel continent se trouve l'Égypte ?",
+    "choix": [
+      "L'Afrique",
+      "L'Asie",
+      "L'Europe",
+      "L'Amérique"
+    ],
+    "reponse": 0,
+    "explication": "Le Sinaï, à l'est, est en Asie, mais l'Égypte est surtout africaine.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89gypte",
+    "verif": [
+      "Afrique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0051",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle chaîne de montagnes longe toute l'Amérique du Sud ?",
+    "choix": [
+      "La cordillère des Andes",
+      "Les Rocheuses",
+      "L'Himalaya",
+      "L'Atlas"
+    ],
+    "reponse": 0,
+    "explication": "C'est la plus longue chaîne de montagnes continentale.",
+    "source": "https://fr.wikipedia.org/wiki/Andes",
+    "verif": [
+      "Amérique du Sud"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0052",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les Gaulois de Vercingétorix ont gagné la bataille d'Alésia.",
+    "reponse": false,
+    "explication": "En 52 av. J.-C., Jules César a gagné et Vercingétorix s'est rendu.",
+    "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia",
+    "verif": [
+      "César",
+      "Vercingétorix"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-3-0053",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien y a-t-il de départements en France, outre-mer compris ?",
+    "reponse": "101",
+    "variantes": [
+      "cent un"
+    ],
+    "explication": "96 en métropole et 5 en outre-mer.",
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9partement_fran%C3%A7ais",
+    "verif": [
+      "101"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0034",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi a été arrêté à Varennes en 1791 alors qu'il tentait de fuir ?",
+    "choix": [
+      "Louis XVI",
+      "Louis XV",
+      "Louis XVIII",
+      "Charles X"
+    ],
+    "reponse": 0,
+    "explication": "Reconnu en chemin, il a été ramené à Paris.",
+    "source": "https://fr.wikipedia.org/wiki/Fuite_de_Varennes",
+    "verif": [
+      "Varennes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0035",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel révolutionnaire, symbole de la Terreur, a été guillotiné en 1794 ?",
+    "choix": [
+      "Robespierre",
+      "Danton",
+      "Marat",
+      "Mirabeau"
+    ],
+    "reponse": 0,
+    "explication": "Il est exécuté le 10 thermidor an II (28 juillet 1794).",
+    "source": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre",
+    "verif": [
+      "Terreur",
+      "1794"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0036",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel régime succède au Premier Empire en 1814-1815 ?",
+    "choix": [
+      "La Restauration",
+      "La IIe République",
+      "Le Second Empire",
+      "Le Directoire"
+    ],
+    "reponse": 0,
+    "explication": "Les frères de Louis XVI, Louis XVIII puis Charles X, reviennent sur le trône.",
+    "source": "https://fr.wikipedia.org/wiki/Restauration_(histoire_de_France)",
+    "verif": [
+      "1814"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0037",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a été élu président de la République au suffrage universel en 1848 ?",
+    "choix": [
+      "Louis-Napoléon Bonaparte",
+      "Adolphe Thiers",
+      "Alphonse de Lamartine",
+      "Patrice de Mac Mahon"
+    ],
+    "reponse": 0,
+    "explication": "Le neveu de Napoléon Ier, futur Napoléon III.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848",
+    "verif": [
+      "Louis-Napoléon Bonaparte"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0038",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle invention, améliorée par James Watt, a lancé la révolution industrielle ?",
+    "choix": [
+      "La machine à vapeur",
+      "Le moteur électrique",
+      "Le téléphone",
+      "L'avion"
+    ],
+    "reponse": 0,
+    "explication": "Elle a fait tourner usines, trains et bateaux.",
+    "source": "https://fr.wikipedia.org/wiki/James_Watt",
+    "verif": [
+      "machine à vapeur"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0039",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle guerre a opposé le Nord et le Sud des États-Unis de 1861 à 1865 ?",
+    "choix": [
+      "La guerre de Sécession",
+      "La guerre d'Indépendance",
+      "La guerre de Cent Ans",
+      "La guerre de Crimée"
+    ],
+    "reponse": 0,
+    "explication": "Le Nord l'a emporté et l'esclavage a été aboli.",
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_S%C3%A9cession",
+    "verif": [
+      "1861",
+      "1865"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0040",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel président américain a fait abolir l'esclavage aux États-Unis ?",
+    "choix": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Thomas Jefferson",
+      "Franklin Roosevelt"
+    ],
+    "reponse": 0,
+    "explication": "Le 13e amendement a été adopté en 1865.",
+    "source": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
+    "verif": [
+      "esclavage"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0041",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle conférence a réuni Roosevelt, Churchill et Staline en Crimée en 1945 ?",
+    "choix": [
+      "La conférence de Yalta",
+      "La conférence de Potsdam",
+      "La conférence de Munich",
+      "La conférence de Versailles"
+    ],
+    "reponse": 0,
+    "explication": "Ils y ont préparé l'après-guerre.",
+    "source": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Yalta",
+    "verif": [
+      "Crimée"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0042",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle organisation internationale a été créée en 1945 pour maintenir la paix ?",
+    "choix": [
+      "L'ONU",
+      "La SDN",
+      "L'OTAN",
+      "L'Union européenne"
+    ],
+    "reponse": 0,
+    "explication": "Son siège est à New York.",
+    "source": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies",
+    "verif": [
+      "1945"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0043",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a conduit l'Inde à l'indépendance par la non-violence ?",
+    "choix": [
+      "Gandhi",
+      "Nehru",
+      "Nelson Mandela",
+      "Martin Luther King"
+    ],
+    "reponse": 0,
+    "explication": "L'Inde est devenue indépendante en 1947.",
+    "source": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
+    "verif": [
+      "non-violence"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0044",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année l'Algérie est-elle devenue indépendante ?",
+    "choix": [
+      "1962",
+      "1954",
+      "1958",
+      "1945"
+    ],
+    "reponse": 0,
+    "explication": "Après huit ans de guerre et les accords d'Évian.",
+    "source": "https://fr.wikipedia.org/wiki/Guerre_d'Alg%C3%A9rie",
+    "verif": [
+      "1962"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0045",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Brésil ?",
+    "choix": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Buenos Aires"
+    ],
+    "reponse": 0,
+    "explication": "Une ville construite exprès pour être capitale, inaugurée en 1960.",
+    "source": "https://fr.wikipedia.org/wiki/Bras%C3%ADlia",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0046",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Turquie ?",
+    "choix": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "reponse": 0,
+    "explication": "Istanbul est la plus grande ville, mais Ankara est la capitale depuis 1923.",
+    "source": "https://fr.wikipedia.org/wiki/Ankara",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0047",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la capitale de l'Inde ?",
+    "choix": [
+      "New Delhi",
+      "Mumbai",
+      "Calcutta",
+      "Bangalore"
+    ],
+    "reponse": 0,
+    "explication": "New Delhi fait partie de la grande ville de Delhi.",
+    "source": "https://fr.wikipedia.org/wiki/New_Delhi",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0048",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le plus long fleuve d'Europe ?",
+    "choix": [
+      "La Volga",
+      "Le Danube",
+      "Le Rhin",
+      "La Loire"
+    ],
+    "reponse": 0,
+    "explication": "Elle coule en Russie et se jette dans la mer Caspienne.",
+    "source": "https://fr.wikipedia.org/wiki/Volga",
+    "verif": [
+      "Caspienne"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0049",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel désert s'étend sur la Mongolie et le nord de la Chine ?",
+    "choix": [
+      "Le désert de Gobi",
+      "Le Sahara",
+      "Le Kalahari",
+      "L'Atacama"
+    ],
+    "reponse": 0,
+    "explication": "Un désert froid où l'on a trouvé de nombreux fossiles de dinosaures.",
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Gobi",
+    "verif": [
+      "Mongolie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0050",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays est le plus peuplé du monde en 2026 ?",
+    "choix": [
+      "L'Inde",
+      "La Chine",
+      "Les États-Unis",
+      "L'Indonésie"
+    ],
+    "reponse": 0,
+    "explication": "L'Inde a dépassé la Chine en 2023.",
+    "source": "https://fr.wikipedia.org/wiki/Inde",
+    "verif": [
+      "plus peuplé"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0051",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le Danube traverse Vienne et Budapest.",
+    "reponse": true,
+    "explication": "Il traverse aussi Bratislava et Belgrade avant de rejoindre la mer Noire.",
+    "source": "https://fr.wikipedia.org/wiki/Danube",
+    "verif": [
+      "Vienne",
+      "Budapest"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0052",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La Révolution française a commencé sous le règne de Louis XIV.",
+    "reponse": false,
+    "explication": "Elle a commencé en 1789, sous Louis XVI.",
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise",
+    "verif": [
+      "Louis XVI"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-4-0053",
+    "theme": "histoire-geo",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "En quelle année a eu lieu la bataille de Waterloo ?",
+    "reponse": "1815",
+    "explication": "La dernière bataille de Napoléon Ier, en Belgique.",
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo",
+    "verif": [
+      "1815"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0034",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi a remporté la bataille de Bouvines en 1214 ?",
+    "choix": [
+      "Philippe Auguste",
+      "Saint Louis",
+      "Philippe le Bel",
+      "Louis VI le Gros"
+    ],
+    "reponse": 0,
+    "explication": "Une victoire contre l'empereur germanique et ses alliés.",
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines",
+    "verif": [
+      "Philippe Auguste"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0035",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de France a fait arrêter les Templiers en 1307 ?",
+    "choix": [
+      "Philippe le Bel",
+      "Philippe Auguste",
+      "Louis X",
+      "Charles V"
+    ],
+    "reponse": 0,
+    "explication": "Il s'est aussi opposé au pape Boniface VIII.",
+    "source": "https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel",
+    "verif": [
+      "Templiers"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0036",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel massacre de protestants a commencé à Paris le 24 août 1572 ?",
+    "choix": [
+      "La Saint-Barthélemy",
+      "Les Vêpres siciliennes",
+      "La Fronde",
+      "La Journée des Dupes"
+    ],
+    "reponse": 0,
+    "explication": "Un épisode sanglant des guerres de Religion.",
+    "source": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy",
+    "verif": [
+      "1572"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0037",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ministre de Louis XIV a développé les manufactures et la marine ?",
+    "choix": [
+      "Colbert",
+      "Mazarin",
+      "Richelieu",
+      "Fouquet"
+    ],
+    "reponse": 0,
+    "explication": "On a appelé sa politique économique le colbertisme.",
+    "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert",
+    "verif": [
+      "manufactures"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0038",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel texte de 1685 révoque l'édit de Nantes ?",
+    "choix": [
+      "L'édit de Fontainebleau",
+      "L'édit de Villers-Cotterêts",
+      "Le traité d'Utrecht",
+      "La Pragmatique Sanction"
+    ],
+    "reponse": 0,
+    "explication": "Signé par Louis XIV, il pousse de nombreux protestants à l'exil.",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Fontainebleau_(1685)",
+    "verif": [
+      "révocation"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0039",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels traités de 1713 mettent fin à la guerre de Succession d'Espagne ?",
+    "choix": [
+      "Les traités d'Utrecht",
+      "Les traités de Westphalie",
+      "Le traité de Versailles",
+      "Le traité de Vienne"
+    ],
+    "reponse": 0,
+    "explication": "Le petit-fils de Louis XIV garde le trône d'Espagne.",
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_d'Utrecht",
+    "verif": [
+      "1713"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0040",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année a eu lieu la Commune de Paris ?",
+    "choix": [
+      "1871",
+      "1848",
+      "1830",
+      "1870"
+    ],
+    "reponse": 0,
+    "explication": "Elle dure environ deux mois, de mars à mai.",
+    "source": "https://fr.wikipedia.org/wiki/Commune_de_Paris",
+    "verif": [
+      "1871"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0041",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel capitaine a été condamné à tort pour trahison en 1894 ?",
+    "choix": [
+      "Alfred Dreyfus",
+      "Ferdinand Esterhazy",
+      "Hubert Lyautey",
+      "Philippe Pétain"
+    ],
+    "reponse": 0,
+    "explication": "Il est réhabilité en 1906.",
+    "source": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus",
+    "verif": [
+      "1894"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0042",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a publié « J'accuse… ! » en 1898 pour défendre Dreyfus ?",
+    "choix": [
+      "Émile Zola",
+      "Victor Hugo",
+      "Jean Jaurès",
+      "Georges Clemenceau"
+    ],
+    "reponse": 0,
+    "explication": "L'article paraît dans le journal « L'Aurore ».",
+    "source": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus",
+    "verif": [
+      "Zola",
+      "Aurore"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0043",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dirigeant socialiste a été assassiné le 31 juillet 1914 ?",
+    "choix": [
+      "Jean Jaurès",
+      "Léon Blum",
+      "Georges Clemenceau",
+      "Aristide Briand"
+    ],
+    "reponse": 0,
+    "explication": "Il militait contre la guerre, qui éclate quelques jours plus tard.",
+    "source": "https://fr.wikipedia.org/wiki/Jean_Jaur%C3%A8s",
+    "verif": [
+      "1914"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0044",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gouvernement a créé les congés payés en 1936 ?",
+    "choix": [
+      "Le Front populaire",
+      "Le Cartel des gauches",
+      "Le gouvernement de Vichy",
+      "Le Bloc national"
+    ],
+    "reponse": 0,
+    "explication": "Avec Léon Blum à sa tête : deux semaines de vacances payées.",
+    "source": "https://fr.wikipedia.org/wiki/Front_populaire_(France)",
+    "verif": [
+      "congés payés"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0045",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle conférence de 1884-1885 a organisé le partage de l'Afrique entre Européens ?",
+    "choix": [
+      "La conférence de Berlin",
+      "La conférence de Yalta",
+      "Le congrès de Vienne",
+      "La conférence de Paris"
+    ],
+    "reponse": 0,
+    "explication": "Aucun Africain n'y était invité.",
+    "source": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Berlin",
+    "verif": [
+      "Afrique"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0046",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle était la capitale de l'Empire aztèque ?",
+    "choix": [
+      "Tenochtitlan",
+      "Cuzco",
+      "Teotihuacan",
+      "Chichén Itzá"
+    ],
+    "reponse": 0,
+    "explication": "Bâtie sur un lac, à l'emplacement de l'actuelle Mexico.",
+    "source": "https://fr.wikipedia.org/wiki/Tenochtitlan",
+    "verif": [
+      "aztèque"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0047",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel conquistador a renversé l'Empire inca ?",
+    "choix": [
+      "Francisco Pizarro",
+      "Hernán Cortés",
+      "Fernand de Magellan",
+      "Vasco de Gama"
+    ],
+    "reponse": 0,
+    "explication": "Il capture l'empereur Atahualpa en 1532.",
+    "source": "https://fr.wikipedia.org/wiki/Francisco_Pizarro",
+    "verif": [
+      "Inca"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0048",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Nigeria ?",
+    "choix": [
+      "Abuja",
+      "Lagos",
+      "Accra",
+      "Dakar"
+    ],
+    "reponse": 0,
+    "explication": "Abuja a remplacé Lagos en 1991.",
+    "source": "https://fr.wikipedia.org/wiki/Abuja",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0049",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Birmanie (Myanmar) ?",
+    "choix": [
+      "Naypyidaw",
+      "Rangoun",
+      "Mandalay",
+      "Bangkok"
+    ],
+    "reponse": 0,
+    "explication": "Naypyidaw a remplacé Rangoun en 2005-2006.",
+    "source": "https://fr.wikipedia.org/wiki/Naypyidaw",
+    "verif": [
+      "capitale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0050",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit sépare l'Asie de l'Amérique ?",
+    "choix": [
+      "Le détroit de Béring",
+      "Le détroit de Gibraltar",
+      "Le détroit de Magellan",
+      "Le détroit d'Ormuz"
+    ],
+    "reponse": 0,
+    "explication": "Il sépare la Sibérie de l'Alaska.",
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_B%C3%A9ring",
+    "verif": [
+      "Alaska"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0051",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus haut sommet d'Afrique ?",
+    "choix": [
+      "Le Kilimandjaro",
+      "Le mont Kenya",
+      "Le Toubkal",
+      "Le mont Stanley"
+    ],
+    "reponse": 0,
+    "explication": "Un volcan de Tanzanie qui culmine à 5 892 m.",
+    "source": "https://fr.wikipedia.org/wiki/Kilimandjaro",
+    "verif": [
+      "Tanzanie"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0052",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le lac Balaton est le plus vaste lac d'Europe centrale.",
+    "reponse": true,
+    "explication": "Il couvre environ 592 km², à l'ouest de la Hongrie.",
+    "source": "https://fr.wikipedia.org/wiki/Hongrie",
+    "verif": [
+      "Balaton",
+      "Europe centrale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "geo-5-0053",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "En quelle année le Titanic a-t-il coulé ?",
+    "reponse": "1912",
+    "explication": "Le paquebot a heurté un iceberg lors de son premier voyage.",
+    "source": "https://fr.wikipedia.org/wiki/Titanic",
+    "verif": [
+      "1912"
+    ],
+    "valide": true
   }
 ]

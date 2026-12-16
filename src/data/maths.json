@@ -2827,5 +2827,1627 @@
     "explication": "1/2 × 1/2 = 1/4.",
     "source": "calcul",
     "valide": true
+  },
+  {
+    "id": "math-1-0035",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 4 + 2 ?",
+    "choix": [
+      "6",
+      "5",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "4 + 2 = 6.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0036",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 6 − 3 ?",
+    "choix": [
+      "3",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "6 − 3 = 3.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0037",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 2 + 5 ?",
+    "choix": [
+      "7",
+      "6",
+      "8"
+    ],
+    "reponse": 0,
+    "explication": "2 + 5 = 7.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0038",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 9 − 1 ?",
+    "choix": [
+      "8",
+      "7",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "9 − 1 = 8 : c'est le nombre juste avant 9.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0039",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre vient après 12 ?",
+    "choix": [
+      "13",
+      "11",
+      "14"
+    ],
+    "reponse": 0,
+    "explication": "On compte : 11, 12, 13.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0040",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre vient juste avant 5 ?",
+    "choix": [
+      "4",
+      "6",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "On compte : 3, 4, 5.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0041",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de pattes a un chat ?",
+    "choix": [
+      "4",
+      "2",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Le chat marche sur 4 pattes.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "math-1-0042",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de côtés a un rectangle ?",
+    "choix": [
+      "4",
+      "3",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Un rectangle a 4 côtés et 4 angles droits.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0043",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle forme a un ballon de football ?",
+    "choix": [
+      "Une boule",
+      "Un cube",
+      "Un triangle"
+    ],
+    "reponse": 0,
+    "explication": "Un ballon est rond dans tous les sens : c'est une boule.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "math-1-0044",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 5 + 4 ?",
+    "choix": [
+      "9",
+      "8",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "5 + 4 = 9.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0045",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de bananes ?",
+    "image": "🍌🍌🍌",
+    "choix": [
+      "3",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "On compte : 1, 2, 3 bananes.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0046",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il d'étoiles ?",
+    "image": "⭐⭐⭐⭐⭐",
+    "choix": [
+      "5",
+      "4",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "On compte : 1, 2, 3, 4, 5 étoiles.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0047",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Lequel est le plus grand : 14, 41 ou 11 ?",
+    "choix": [
+      "41",
+      "14",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "41, c'est 4 dizaines : plus que 14 et 11.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0048",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "2 + 2 = 5.",
+    "reponse": false,
+    "explication": "2 + 2 = 4, pas 5.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0049",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "10 est plus grand que 9.",
+    "reponse": true,
+    "explication": "10 vient juste après 9 quand on compte.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0050",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien font 3 + 4 ?",
+    "reponse": "7",
+    "variantes": [
+      "sept"
+    ],
+    "explication": "3 + 4 = 7.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0051",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien font 8 − 2 ?",
+    "reponse": "6",
+    "variantes": [
+      "six"
+    ],
+    "explication": "8 − 2 = 6.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0052",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "J'ai 2 billes, on m'en donne 3. Combien en ai-je ?",
+    "choix": [
+      "5",
+      "4",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "2 + 3 = 5 billes.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-1-0053",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de roues a une voiture ?",
+    "choix": [
+      "4",
+      "3",
+      "2"
+    ],
+    "reponse": 0,
+    "explication": "Une voiture a 4 roues (sans compter la roue de secours).",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "math-1-0054",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel jour vient après samedi ?",
+    "choix": [
+      "Dimanche",
+      "Lundi",
+      "Vendredi"
+    ],
+    "reponse": 0,
+    "explication": "Samedi et dimanche, c'est le week-end.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "math-2-0034",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 8 × 3 ?",
+    "choix": [
+      "24",
+      "21",
+      "28"
+    ],
+    "reponse": 0,
+    "explication": "8 × 3 = 24.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0035",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 6 × 9 ?",
+    "choix": [
+      "54",
+      "56",
+      "45"
+    ],
+    "reponse": 0,
+    "explication": "6 × 9 = 54.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0036",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 72 − 29 ?",
+    "choix": [
+      "43",
+      "47",
+      "53"
+    ],
+    "reponse": 0,
+    "explication": "72 − 30 = 42, plus 1 : 43.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0037",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 36 + 47 ?",
+    "choix": [
+      "83",
+      "73",
+      "84"
+    ],
+    "reponse": 0,
+    "explication": "36 + 47 = 83.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0038",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la moitié de 50 ?",
+    "choix": [
+      "25",
+      "20",
+      "30"
+    ],
+    "reponse": 0,
+    "explication": "25 + 25 = 50.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0039",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le double de 24 ?",
+    "choix": [
+      "48",
+      "44",
+      "42"
+    ],
+    "reponse": 0,
+    "explication": "24 + 24 = 48.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0040",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 100 + 250 ?",
+    "choix": [
+      "350",
+      "300",
+      "450"
+    ],
+    "reponse": 0,
+    "explication": "100 + 250 = 350.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0041",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien y a-t-il de jours en juillet ?",
+    "choix": [
+      "31",
+      "30",
+      "28"
+    ],
+    "reponse": 0,
+    "explication": "Juillet a 31 jours, comme août.",
+    "source": "evident",
+    "valide": true
+  },
+  {
+    "id": "math-2-0042",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de mois de l'année ont 31 jours ?",
+    "choix": [
+      "7",
+      "6",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Janvier, mars, mai, juillet, août, octobre et décembre.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0043",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de quarts d'heure y a-t-il dans une heure ?",
+    "choix": [
+      "4",
+      "2",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Un quart d'heure dure 15 minutes : 4 × 15 = 60.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0044",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien d'arêtes a un cube ?",
+    "choix": [
+      "12",
+      "8",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Un cube a 6 faces, 8 sommets et 12 arêtes.",
+    "source": "https://fr.wikipedia.org/wiki/Cube",
+    "verif": [
+      "12 arêtes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-2-0045",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'écrit « deux cent cinq » en chiffres ?",
+    "choix": [
+      "205",
+      "250",
+      "2005"
+    ],
+    "reponse": 0,
+    "explication": "2 centaines, 0 dizaine et 5 unités : 205.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0046",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans 4 682, quel est le chiffre des dizaines ?",
+    "choix": [
+      "8",
+      "6",
+      "2"
+    ],
+    "reponse": 0,
+    "explication": "4 milliers, 6 centaines, 8 dizaines et 2 unités.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0047",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 9 × 9 ?",
+    "choix": [
+      "81",
+      "72",
+      "99"
+    ],
+    "reponse": 0,
+    "explication": "9 × 9 = 81.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0048",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "7 × 8 = 56.",
+    "reponse": true,
+    "explication": "7 × 8 = 56 : « 5, 6, 7, 8 » !",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0049",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "15 est un nombre pair.",
+    "reponse": false,
+    "explication": "15 se termine par 5 : il est impair.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0050",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien font 9 × 4 ?",
+    "reponse": "36",
+    "explication": "9 × 4 = 36.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0051",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien font 50 + 50 ?",
+    "reponse": "100",
+    "variantes": [
+      "cent"
+    ],
+    "explication": "50 + 50 = 100.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0052",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Un bus transporte 40 enfants. 15 descendent. Combien en reste-t-il ?",
+    "choix": [
+      "25",
+      "35",
+      "15"
+    ],
+    "reponse": 0,
+    "explication": "40 − 15 = 25.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-2-0053",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Il est 10 h 30. Quelle heure sera-t-il dans 45 minutes ?",
+    "choix": [
+      "11 h 15",
+      "11 h",
+      "11 h 30"
+    ],
+    "reponse": 0,
+    "explication": "10 h 30 + 30 min = 11 h, puis + 15 min = 11 h 15.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0034",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 7 × 12 ?",
+    "choix": [
+      "84",
+      "72",
+      "96",
+      "74"
+    ],
+    "reponse": 0,
+    "explication": "7 × 12 = 7 × 10 + 7 × 2 = 84.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0035",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 144 ÷ 12 ?",
+    "choix": [
+      "12",
+      "11",
+      "14",
+      "16"
+    ],
+    "reponse": 0,
+    "explication": "12 × 12 = 144.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0036",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 3,2 × 10 ?",
+    "choix": [
+      "32",
+      "0,32",
+      "320",
+      "3,20"
+    ],
+    "reponse": 0,
+    "explication": "Multiplier par 10 décale la virgule d'un rang vers la droite.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0037",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 1,5 + 2,7 ?",
+    "choix": [
+      "4,2",
+      "3,12",
+      "4,12",
+      "3,2"
+    ],
+    "reponse": 0,
+    "explication": "1,5 + 2,7 = 4,2.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0038",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'écrit 3/4 en nombre décimal ?",
+    "choix": [
+      "0,75",
+      "0,34",
+      "0,43",
+      "0,25"
+    ],
+    "reponse": 0,
+    "explication": "3 ÷ 4 = 0,75.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0039",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le plus grand de ces nombres ?",
+    "choix": [
+      "0,8",
+      "0,75",
+      "0,09",
+      "0,712"
+    ],
+    "reponse": 0,
+    "explication": "On compare les dixièmes : 8 dixièmes, c'est le plus grand.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0040",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est l'aire d'un carré de 7 cm de côté ?",
+    "choix": [
+      "49 cm²",
+      "28 cm²",
+      "14 cm²",
+      "21 cm²"
+    ],
+    "reponse": 0,
+    "explication": "7 × 7 = 49 cm².",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0041",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le périmètre d'un triangle équilatéral de 5 cm de côté ?",
+    "choix": [
+      "15 cm",
+      "10 cm",
+      "25 cm",
+      "20 cm"
+    ],
+    "reponse": 0,
+    "explication": "3 côtés égaux : 3 × 5 = 15 cm.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0042",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de centimètres y a-t-il dans 2,5 m ?",
+    "choix": [
+      "250",
+      "25",
+      "2 500",
+      "205"
+    ],
+    "reponse": 0,
+    "explication": "1 m = 100 cm, donc 2,5 m = 250 cm.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0043",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de grammes y a-t-il dans 1,2 kg ?",
+    "choix": [
+      "1 200",
+      "120",
+      "12",
+      "12 000"
+    ],
+    "reponse": 0,
+    "explication": "1 kg = 1 000 g, donc 1,2 kg = 1 200 g.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0044",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de secondes y a-t-il dans un quart d'heure ?",
+    "choix": [
+      "900",
+      "150",
+      "600",
+      "1 500"
+    ],
+    "reponse": 0,
+    "explication": "15 × 60 = 900 secondes.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0045",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel chiffre romain vaut 100 ?",
+    "choix": [
+      "C",
+      "M",
+      "D",
+      "L"
+    ],
+    "reponse": 0,
+    "explication": "C vaut 100, D vaut 500 et M vaut 1 000.",
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine",
+    "verif": [
+      "C",
+      "100"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-3-0046",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien vaut MMXXVI en chiffres arabes ?",
+    "choix": [
+      "2026",
+      "2016",
+      "2024",
+      "1026"
+    ],
+    "reponse": 0,
+    "explication": "MM = 2 000, XX = 20, VI = 6.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0047",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un polygone à 10 côtés ?",
+    "choix": [
+      "Un décagone",
+      "Un dodécagone",
+      "Un octogone",
+      "Un hexagone"
+    ],
+    "reponse": 0,
+    "explication": "« Déca » veut dire dix, comme dans décamètre.",
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9cagone",
+    "verif": [
+      "dix côtés"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-3-0048",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un angle plus grand qu'un angle droit mais plus petit qu'un angle plat ?",
+    "choix": [
+      "Un angle obtus",
+      "Un angle aigu",
+      "Un angle droit",
+      "Un angle nul"
+    ],
+    "reponse": 0,
+    "explication": "Entre 90° et 180°, l'angle est obtus.",
+    "source": "https://fr.wikipedia.org/wiki/Angle",
+    "verif": [
+      "obtus"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-3-0049",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'axes de symétrie a un carré ?",
+    "choix": [
+      "4",
+      "2",
+      "1",
+      "8"
+    ],
+    "reponse": 0,
+    "explication": "Les 2 diagonales et les 2 médianes.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0050",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de faces a un pavé droit ?",
+    "choix": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Comme une boîte à chaussures : 6 faces rectangulaires.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0051",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Un nombre divisible par 9 est toujours divisible par 3.",
+    "reponse": true,
+    "explication": "9 = 3 × 3 : tout multiple de 9 est donc un multiple de 3.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0052",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "0,45 est plus grand que 0,5.",
+    "reponse": false,
+    "explication": "0,5 = 0,50, et 50 centièmes, c'est plus que 45 centièmes.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-3-0053",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien font 25 × 8 ?",
+    "reponse": "200",
+    "explication": "25 × 4 = 100, donc 25 × 8 = 200.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0034",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut 2⁴ × 2³ ?",
+    "choix": [
+      "128",
+      "64",
+      "256",
+      "32"
+    ],
+    "reponse": 0,
+    "explication": "2⁴ × 2³ = 2⁷ = 128.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0035",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut (−2)³ ?",
+    "choix": [
+      "−8",
+      "8",
+      "−6",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "(−2) × (−2) × (−2) = −8.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0036",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut √81 + √16 ?",
+    "choix": [
+      "13",
+      "12",
+      "14",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "√81 = 9 et √16 = 4 : 9 + 4 = 13.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0037",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Résoudre : 5x + 3 = 28. Combien vaut x ?",
+    "choix": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "5x = 25, donc x = 5.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0038",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le PGCD de 24 et 36 ?",
+    "choix": [
+      "12",
+      "6",
+      "4",
+      "72"
+    ],
+    "reponse": 0,
+    "explication": "12 est le plus grand nombre qui divise 24 et 36.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0039",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le plus petit multiple commun de 6 et 8 ?",
+    "choix": [
+      "24",
+      "48",
+      "12",
+      "14"
+    ],
+    "reponse": 0,
+    "explication": "Multiples de 8 : 8, 16, 24… et 24 est aussi un multiple de 6.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0040",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Développe (x + 3)².",
+    "choix": [
+      "x² + 6x + 9",
+      "x² + 9",
+      "x² + 3x + 9",
+      "x² + 6x + 6"
+    ],
+    "reponse": 0,
+    "explication": "(a + b)² = a² + 2ab + b².",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0041",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Factorise x² − 9.",
+    "choix": [
+      "(x − 3)(x + 3)",
+      "(x − 3)²",
+      "(x + 9)(x − 1)",
+      "x(x − 9)"
+    ],
+    "reponse": 0,
+    "explication": "a² − b² = (a − b)(a + b).",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0042",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
+    "choix": [
+      "30 cm²",
+      "60 cm²",
+      "16 cm²",
+      "36 cm²"
+    ],
+    "reponse": 0,
+    "explication": "Base × hauteur ÷ 2 = 10 × 6 ÷ 2 = 30 cm².",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0043",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la médiane de la série 3, 7, 8, 12, 20 ?",
+    "choix": [
+      "8",
+      "10",
+      "7",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "La médiane partage la série rangée en deux moitiés : c'est la 3e valeur sur 5.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0044",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Un prix passe de 50 € à 60 €. De combien a-t-il augmenté ?",
+    "choix": [
+      "20 %",
+      "10 %",
+      "16 %",
+      "25 %"
+    ],
+    "reponse": 0,
+    "explication": "10 € de plus sur 50 €, c'est 10 ÷ 50 = 20 %.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0045",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le volume d'un pavé droit de 2 cm × 3 cm × 5 cm ?",
+    "choix": [
+      "30 cm³",
+      "10 cm³",
+      "60 cm³",
+      "25 cm³"
+    ],
+    "reponse": 0,
+    "explication": "2 × 3 × 5 = 30 cm³.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0046",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Les côtés de l'angle droit d'un triangle rectangle mesurent 6 cm et 8 cm. Combien mesure l'hypoténuse ?",
+    "choix": [
+      "10 cm",
+      "14 cm",
+      "12 cm",
+      "9 cm"
+    ],
+    "reponse": 0,
+    "explication": "6² + 8² = 36 + 64 = 100, et √100 = 10.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0047",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut 10⁻² ?",
+    "choix": [
+      "0,01",
+      "0,1",
+      "−100",
+      "−20"
+    ],
+    "reponse": 0,
+    "explication": "10⁻² = 1/10² = 1/100.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0048",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'écrit 3 400 000 en notation scientifique ?",
+    "choix": [
+      "3,4 × 10⁶",
+      "34 × 10⁵",
+      "3,4 × 10⁵",
+      "0,34 × 10⁷"
+    ],
+    "reponse": 0,
+    "explication": "En notation scientifique, le nombre devant la puissance de 10 est entre 1 et 10.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0049",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien vaut cos(60°) ?",
+    "choix": [
+      "0,5",
+      "√3/2",
+      "1",
+      "0"
+    ],
+    "reponse": 0,
+    "explication": "cos(60°) = 1/2.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0050",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Lequel de ces nombres est premier ?",
+    "choix": [
+      "29",
+      "27",
+      "33",
+      "21"
+    ],
+    "reponse": 0,
+    "explication": "29 n'a que deux diviseurs : 1 et 29. 27 = 3 × 9, 33 = 3 × 11, 21 = 3 × 7.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0051",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La somme des angles d'un quadrilatère vaut 360°.",
+    "reponse": true,
+    "explication": "Une diagonale le coupe en deux triangles : 2 × 180° = 360°.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0052",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Tout nombre pair est divisible par 4.",
+    "reponse": false,
+    "explication": "6 est pair, mais 6 ÷ 4 ne tombe pas juste.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-4-0053",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien vaut 3⁴ ?",
+    "reponse": "81",
+    "explication": "3 × 3 × 3 × 3 = 81.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0034",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de sin(x) ?",
+    "choix": [
+      "cos(x)",
+      "−cos(x)",
+      "−sin(x)",
+      "tan(x)"
+    ],
+    "reponse": 0,
+    "explication": "(sin x)' = cos x.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0035",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de eˣ ?",
+    "choix": [
+      "eˣ",
+      "x·eˣ⁻¹",
+      "ln(x)",
+      "1"
+    ],
+    "reponse": 0,
+    "explication": "La fonction exponentielle est sa propre dérivée.",
+    "source": "https://fr.wikipedia.org/wiki/Fonction_exponentielle",
+    "verif": [
+      "dérivée"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0036",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de ln(x), pour x > 0 ?",
+    "choix": [
+      "1/x",
+      "x",
+      "eˣ",
+      "ln(x)/x"
+    ],
+    "reponse": 0,
+    "explication": "(ln x)' = 1/x.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0037",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de x entre 0 et 1 ?",
+    "choix": [
+      "1/2",
+      "1",
+      "2",
+      "1/3"
+    ],
+    "reponse": 0,
+    "explication": "Une primitive de x est x²/2 : 1/2 − 0 = 1/2.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0038",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 1 + 2 + 4 + 8 + … + 512 ?",
+    "choix": [
+      "1 023",
+      "1 024",
+      "512",
+      "1 022"
+    ],
+    "reponse": 0,
+    "explication": "C'est 2¹⁰ − 1 = 1 023 (somme d'une suite géométrique de raison 2).",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0039",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on choisir 2 objets parmi 5 ?",
+    "choix": [
+      "10",
+      "20",
+      "25",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "C(5, 2) = 5 × 4 ÷ 2 = 10.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0040",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 6! (factorielle de 6) ?",
+    "choix": [
+      "720",
+      "120",
+      "36",
+      "5 040"
+    ],
+    "reponse": 0,
+    "explication": "6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0041",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec deux dés équilibrés, quelle est la probabilité que la somme fasse 7 ?",
+    "choix": [
+      "1/6",
+      "1/12",
+      "7/36",
+      "1/36"
+    ],
+    "reponse": 0,
+    "explication": "6 cas sur 36 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0042",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les solutions de x² − 5x + 6 = 0 ?",
+    "choix": [
+      "2 et 3",
+      "−2 et −3",
+      "1 et 6",
+      "−1 et 6"
+    ],
+    "reponse": 0,
+    "explication": "x² − 5x + 6 = (x − 2)(x − 3).",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0043",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut e^(ln 5) ?",
+    "choix": [
+      "5",
+      "e⁵",
+      "ln 5",
+      "1"
+    ],
+    "reponse": 0,
+    "explication": "Exponentielle et logarithme népérien s'annulent.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0044",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le module du nombre complexe 3 + 4i ?",
+    "choix": [
+      "5",
+      "7",
+      "25",
+      "1"
+    ],
+    "reponse": 0,
+    "explication": "√(3² + 4²) = √25 = 5.",
+    "source": "calcul",
+    "valide": true
+  },
+  {
+    "id": "math-5-0045",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Vers quoi tend (1 + 1/n)ⁿ quand n tend vers l'infini ?",
+    "choix": [
+      "Le nombre e",
+      "1",
+      "L'infini",
+      "0"
+    ],
+    "reponse": 0,
+    "explication": "C'est une définition célèbre du nombre e ≈ 2,718.",
+    "source": "https://fr.wikipedia.org/wiki/E_(nombre)",
+    "verif": [
+      "limite"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0046",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant français a donné son nom au triangle des coefficients binomiaux ?",
+    "choix": [
+      "Blaise Pascal",
+      "Pierre de Fermat",
+      "René Descartes",
+      "Joseph-Louis Lagrange"
+    ],
+    "reponse": 0,
+    "explication": "Pascal l'a étudié en 1654 dans son « Traité du triangle arithmétique ».",
+    "source": "https://fr.wikipedia.org/wiki/Triangle_de_Pascal",
+    "verif": [
+      "Pascal",
+      "binomiaux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0047",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien suisse a donné son nom à la formule e^(iπ) + 1 = 0 ?",
+    "choix": [
+      "Leonhard Euler",
+      "Jacques Bernoulli",
+      "Carl Friedrich Gauss",
+      "Gottfried Leibniz"
+    ],
+    "reponse": 0,
+    "explication": "L'identité d'Euler relie cinq constantes fondamentales.",
+    "source": "https://fr.wikipedia.org/wiki/Identit%C3%A9_d'Euler",
+    "verif": [
+      "Euler"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0048",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a été la première femme à recevoir la médaille Fields, en 2014 ?",
+    "choix": [
+      "Maryam Mirzakhani",
+      "Emmy Noether",
+      "Sophie Germain",
+      "Ada Lovelace"
+    ],
+    "reponse": 0,
+    "explication": "Mathématicienne iranienne, spécialiste des surfaces de Riemann.",
+    "source": "https://fr.wikipedia.org/wiki/Maryam_Mirzakhani",
+    "verif": [
+      "Fields",
+      "2014"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0049",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel problème posé par Hilbert en 1900 n'est toujours pas résolu ?",
+    "choix": [
+      "L'hypothèse de Riemann",
+      "La conjecture de Poincaré",
+      "Le dernier théorème de Fermat",
+      "Le théorème des quatre couleurs"
+    ],
+    "reponse": 0,
+    "explication": "Elle porte sur les zéros de la fonction zêta ; les trois autres ont été démontrés.",
+    "source": "https://fr.wikipedia.org/wiki/Hypoth%C3%A8se_de_Riemann",
+    "verif": [
+      "Hilbert"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0050",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle une droite dont une courbe se rapproche indéfiniment ?",
+    "choix": [
+      "Une asymptote",
+      "Une tangente",
+      "Une médiatrice",
+      "Une bissectrice"
+    ],
+    "reponse": 0,
+    "explication": "Par exemple, la courbe de 1/x se rapproche de l'axe des abscisses.",
+    "source": "https://fr.wikipedia.org/wiki/Asymptote",
+    "verif": [
+      "courbe"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0051",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La série 1 + 1/2 + 1/3 + 1/4 + … a une somme finie.",
+    "reponse": false,
+    "explication": "C'est la série harmonique : elle diverge, sa somme dépasse n'importe quel nombre.",
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9rie_harmonique",
+    "verif": [
+      "diverge"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0052",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le nombre π est irrationnel.",
+    "reponse": true,
+    "explication": "π ne peut pas s'écrire comme une fraction ; Lambert l'a démontré en 1761.",
+    "source": "https://fr.wikipedia.org/wiki/Pi",
+    "verif": [
+      "irrationnel"
+    ],
+    "valide": true
+  },
+  {
+    "id": "math-5-0053",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut 2¹⁰ ?",
+    "reponse": "1024",
+    "variantes": [
+      "1 024"
+    ],
+    "explication": "2¹⁰ = 1 024, soit environ mille : d'où le « kilo » en informatique.",
+    "source": "calcul",
+    "valide": true
   }
 ]
