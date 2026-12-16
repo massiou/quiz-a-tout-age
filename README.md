@@ -2,6 +2,13 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Badges et personnalisation
+
+- 36 badges : généraux (parties, sans-faute, victoires, jours joués…), 3 paliers par thème (bronze, argent, or) et un diplôme par niveau.
+- Carte de progression : jusqu'à 3 étoiles par thème et par niveau (90 étoiles en tout).
+- 18 avatars et 8 couleurs de fond à débloquer avec les badges et les étoiles, à choisir dans Profils › Avatar.
+- Les gains s'affichent en fin de partie. La progression (`quiz.progression`) est gardée même si l'historique est effacé ; pour les joueurs existants, elle est reconstruite depuis leur historique. Règles dans `src/recompenses.ts`.
+
 ## Nouveautés V3
 
 - 996 questions (environ 33 par thème et par niveau), chacune avec sa source.

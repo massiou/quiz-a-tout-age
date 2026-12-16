@@ -3,14 +3,18 @@ import { Bouton, Ecran } from '../ui/Bouton'
 import { NIVEAUX, THEMES } from '../themes'
 import { scores, suggestionNiveau } from '../game'
 import type { Joueur, Niveau, Reponse } from '../types'
+import type { Gains } from '../recompenses'
+import { Avatar } from '../ui/Avatar'
+import { GainsJoueur } from './Collection'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
-export function Fin({ joueurs, reponses, record, onChangerNiveau, onRejouer, onAccueil }: {
+export function Fin({ joueurs, reponses, record, gains, onChangerNiveau, onRejouer, onAccueil }: {
   joueurs: Joueur[]
   onChangerNiveau: (joueurId: string, niveau: Niveau) => void
   reponses: Reponse[]
   record: { nouveau: boolean; meilleur: number | null } | null
+  gains: Record<string, Gains>
   onRejouer: () => void
   onAccueil: () => void
 }) {
@@ -25,7 +29,7 @@ export function Fin({ joueurs, reponses, record, onChangerNiveau, onRejouer, onA
     <Ecran titre={solo ? 'Résultat' : 'Fin de partie'}>
       {solo ? (
         <div className="rounded-3xl bg-white p-6 text-center shadow">
-          <p className="text-6xl">{joueurs[0].avatar}</p>
+          <Avatar joueur={joueurs[0]} taille="lg" />
           <p className="mt-2 text-5xl font-black">{classement[0].points}/{classement[0].total}</p>
           {record?.nouveau ? (
             <p className="mt-2 text-xl font-bold text-green-600">🏆 Nouveau record !</p>
@@ -47,7 +51,7 @@ export function Fin({ joueurs, reponses, record, onChangerNiveau, onRejouer, onA
             <li key={s.joueur.id} className="rounded-2xl bg-white p-4 shadow">
               <div className="flex items-center gap-3">
                 {!solo && <span className="w-8 text-2xl">{MEDAILLES[rang] ?? `${rang + 1}.`}</span>}
-                <span className="text-3xl">{s.joueur.avatar}</span>
+                <Avatar joueur={s.joueur} />
                 <span className="flex-1 text-xl font-bold">{s.joueur.nom}</span>
                 <span className="text-right text-2xl font-black">
                   {s.bonnes}<span className="text-base font-bold text-indigo-900/50">/{s.total}</span>
@@ -61,6 +65,7 @@ export function Fin({ joueurs, reponses, record, onChangerNiveau, onRejouer, onA
                   </span>
                 ))}
               </div>
+              <GainsJoueur gains={gains[s.joueur.id]} />
               <Suggestion
                 avant={niveauxJoues[s.joueur.id]}
                 actuel={s.joueur.niveau}

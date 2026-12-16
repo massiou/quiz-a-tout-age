@@ -1,9 +1,11 @@
 import type { Joueur, Niveau, PartieJouee, Question } from './types'
+import { depuisHistorique, type Progression } from './recompenses'
 
 const CLE_JOUEURS = 'quiz.joueurs'
 const CLE_RECORDS = 'quiz.records'
 const CLE_HISTORIQUE = 'quiz.historique'
 const CLE_PERSO = 'quiz.questionsPerso'
+const CLE_PROGRESSION = 'quiz.progression'
 const MAX_HISTORIQUE = 500
 
 function lire<T>(cle: string, defaut: T): T {
@@ -56,3 +58,12 @@ export interface QuestionsPerso {
 }
 export const chargerPerso = () => lire<QuestionsPerso>(CLE_PERSO, { questions: {}, masquees: [] })
 export const sauverPerso = (p: QuestionsPerso) => ecrire(CLE_PERSO, p)
+
+/** Badges, étoiles et compteurs de chaque joueur, gardés même si l'historique est effacé. */
+export function chargerProgression(joueurId: string): Progression {
+  const toutes = lire<Record<string, Progression>>(CLE_PROGRESSION, {})
+  return toutes[joueurId] ?? depuisHistorique(chargerHistorique().filter((p) => p.joueurId === joueurId))
+}
+export function sauverProgression(joueurId: string, p: Progression) {
+  ecrire(CLE_PROGRESSION, { ...lire<Record<string, Progression>>(CLE_PROGRESSION, {}), [joueurId]: p })
+}
