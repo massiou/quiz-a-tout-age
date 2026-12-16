@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
 import { Reglages } from './screens/Reglages'
@@ -7,6 +7,10 @@ import { Fin } from './screens/Fin'
 import { Profils } from './screens/Profils'
 import { Editeur } from './screens/Editeur'
 import { APropos } from './screens/APropos'
+import { Parents } from './screens/Parents'
+import { Confidentialite } from './screens/Confidentialite'
+import { DemandePin } from './ui/Pin'
+import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
 import { DefiIntro, DefiResultat } from './screens/Defi'
 import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
@@ -19,7 +23,7 @@ import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recomp
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
 
 type Ecran =
-  | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos'
+  | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
   | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
 /** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
 type Parcours = 'local' | 'enligne' | 'defi'
@@ -59,6 +63,21 @@ export default function App() {
   const [perso, setPerso] = useState(chargerPerso)
   const [gains, setGains] = useState<Record<string, Gains>>({})
   const banque = useMemo(() => fusionner(banqueDeBase, perso), [perso])
+  /** Action protégée qui attend le code parental. */
+  const [demandePin, setDemandePin] = useState<{ raison: string; action: () => void } | null>(null)
+  const deverrouilleJusqua = useRef(0)
+
+  /** Lance l'action tout de suite s'il n'y a pas de code parental (ou s'il vient d'être tapé), sinon demande le code. */
+  function proteger(raison: string, action: () => void) {
+    if (!pinActif() || Date.now() < deverrouilleJusqua.current) action()
+    else setDemandePin({ raison, action })
+  }
+  /** Relit les données après une restauration ou une remise à zéro. */
+  function relireDonnees() {
+    setJoueurs(chargerJoueurs())
+    setPerso(chargerPerso())
+    setSelection([])
+  }
 
   useEffect(() => { sauverJoueurs(joueurs) }, [joueurs])
   useEffect(() => { sauverPerso(perso) }, [perso])
@@ -157,11 +176,45 @@ export default function App() {
     setEcran('fin')
   }
 
+  return (
+    <>
+      {ecranCourant()}
+      {demandePin && (
+        <DemandePin
+          raison={demandePin.raison}
+          onAnnuler={() => setDemandePin(null)}
+          onOk={() => {
+            deverrouilleJusqua.current = Date.now() + DUREE_DEVERROUILLAGE_MS
+            const { action } = demandePin
+            setDemandePin(null)
+            action()
+          }}
+        />
+      )}
+    </>
+  )
+
+  function ecranCourant() {
   switch (ecran) {
     case 'accueil':
-      return <Accueil nbQuestions={banque.length} onJouer={choisirMode} onDistance={jouerADistance} onAller={setEcran} />
+      return (
+        <Accueil
+          nbQuestions={banque.length}
+          onJouer={choisirMode}
+          onDistance={jouerADistance}
+          onAller={(e) => {
+            if (e === 'editeur') proteger('L’éditeur de questions est réservé aux parents.', () => setEcran('editeur'))
+            else if (e === 'parents') proteger('Tape le code pour ouvrir l’espace parents.', () => setEcran('parents'))
+            else setEcran(e)
+          }}
+        />
+      )
+    case 'parents':
+      return <Parents onDonneesChangees={relireDonnees} onConfidentialite={() => setEcran('confidentialite')} onRetour={() => setEcran('accueil')} />
+    case 'confidentialite':
+      return <Confidentialite onRetour={() => setEcran('accueil')} />
     case 'profils':
-      return <Profils joueurs={joueurs} onChangerJoueur={(j) => setJoueurs((js) => js.map((x) => (x.id === j.id ? j : x)))} onRetour={() => setEcran('accueil')} />
+      return <Profils joueurs={joueurs} proteger={proteger} onChangerJoueur={(j) => setJoueurs((js) => js.map((x) => (x.id === j.id ? j : x)))} onRetour={() => setEcran('accueil')} />
     case 'editeur':
       return <Editeur base={banqueDeBase} perso={perso} onChange={setPerso} onRetour={() => setEcran('accueil')} />
     case 'apropos':
@@ -172,6 +225,7 @@ export default function App() {
           mode={parcours === 'local' ? reglages.mode : 'solo'}
           joueurs={joueurs}
           selection={selection}
+          proteger={proteger}
           onChange={(j, s) => { setJoueurs(j); setSelection(s) }}
           onSuite={apresJoueurs}
           onRetour={() => (parcours === 'defi' ? setEcran('defi') : retourAccueil())}
@@ -241,6 +295,7 @@ export default function App() {
           onRejouer={lancer}
           onAccueil={retourAccueil}
         />
+  }
   }
 
   /** Défi construit à partir de la partie solo qu'on vient de jouer. */

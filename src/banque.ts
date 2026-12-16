@@ -24,7 +24,8 @@ export function libelleSource(source?: string): { texte: string; url?: string } 
     const titre = decodeURIComponent(source.slice(prefixe.length)).replace(/_/g, ' ')
     return { texte: `Wikipédia : ${titre}`, url: source }
   }
-  return { texte: source, url: /^https?:\/\//.test(source) ? source : undefined }
+  // Seuls les liens https sont cliquables (jamais javascript:, data:…).
+  return { texte: source, url: /^https:\/\//.test(source) ? source : undefined }
 }
 
 /** Niveau conseillé selon l'âge. */

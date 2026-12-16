@@ -3,6 +3,7 @@ import { Bouton, Ecran } from '../ui/Bouton'
 import { NIVEAUX, THEMES, theme } from '../themes'
 import { libelleSource } from '../banque'
 import type { QuestionsPerso } from '../storage'
+import { questionValide } from '../securite/sauvegarde'
 import type { Niveau, Question, ThemeId } from '../types'
 
 const PAGE = 30
@@ -267,11 +268,16 @@ function Echange({ perso, onChange, onRetour }: { perso: QuestionsPerso; onChang
   }
   const importer = (brut: string) => {
     try {
+      if (brut.length > 2_000_000) throw new Error()
       const p = JSON.parse(brut) as QuestionsPerso
-      if (typeof p !== 'object' || !p.questions || !Array.isArray(p.masquees)) throw new Error()
-      const invalides = Object.values(p.questions).filter((q) => erreurs(q).length > 0).length
-      onChange({ questions: { ...perso.questions, ...p.questions }, masquees: [...new Set([...perso.masquees, ...p.masquees])] })
-      setMessage(`Importé ✓ ${Object.keys(p.questions).length} question(s)${invalides ? `, dont ${invalides} incomplète(s) à revoir` : ''}.`)
+      if (typeof p !== 'object' || !p || typeof p.questions !== 'object' || !p.questions || !Array.isArray(p.masquees)) throw new Error()
+      // Seules les questions bien formées sont gardées (champs attendus, tailles raisonnables, liens https).
+      const questions = Object.fromEntries(Object.entries(p.questions).filter(([id, q]) => questionValide(q) && q.id === id)) as QuestionsPerso['questions']
+      const masquees = p.masquees.filter((m): m is string => typeof m === 'string' && m.length <= 80)
+      const ignorees = Object.keys(p.questions).length - Object.keys(questions).length
+      const invalides = Object.values(questions).filter((q) => erreurs(q).length > 0).length
+      onChange({ questions: { ...perso.questions, ...questions }, masquees: [...new Set([...perso.masquees, ...masquees])] })
+      setMessage(`Importé ✓ ${Object.keys(questions).length} question(s)${invalides ? `, dont ${invalides} incomplète(s) à revoir` : ''}${ignorees ? `. ${ignorees} ignorée(s) car mal formée(s)` : ''}.`)
       setTexte('')
     } catch {
       setMessage("Ce texte n'est pas un export valide.")

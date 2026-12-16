@@ -2,9 +2,19 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Sécurité et vie privée
+
+- **Code parental** (« 🔒 Parents ») : un code de 4 à 8 chiffres protège l'espace parents, l'éditeur de questions, la suppression d'un joueur et de son historique. Seule une empreinte PBKDF2 salée est gardée ; après 5 erreurs, attente de 30 s, puis de plus en plus longue. C'est une barrière pour les enfants : vider les données du navigateur l'efface aussi.
+- **Sauvegarde** : l'espace parents télécharge toutes les données (profils, historique, records, badges, questions perso) dans un fichier JSON, et les restaure. Le fichier est vérifié champ par champ ; un fichier abîmé ou trafiqué est refusé sans rien changer. « Tout effacer » remet l'appareil à zéro.
+- **Jeu à distance** : code de 6 lettres tiré avec `crypto.getRandomValues` (≈ 190 millions de codes) ; l'hôte accepte ou refuse chaque joueur, et peut en retirer un ; un joueur accepté reçoit un jeton secret qui seul permet de reprendre sa place après une coupure. Chaque message reçu d'un autre téléphone est vérifié (`src/enligne/messages.ts`) ; un téléphone qui envoie trop de messages, ou des messages mal formés, est déconnecté.
+- **Pseudos** : caractères invisibles et d'inversion retirés, insultes françaises et anglaises bloquées, même écrites avec des chiffres (`src/securite/pseudo.ts`).
+- **Défi par lien** : signé (HMAC-SHA256). Un lien modifié à la main garde ses questions mais perd ses scores. La clé est dans le code de l'appli, faute de serveur : cela empêche la triche facile, pas un tricheur qui lirait le code source.
+- **Site** : politique de sécurité du contenu (CSP) en balise `<meta>` (GitHub Pages ne permet pas d'en-têtes), ajoutée au build : seuls les scripts du site s'exécutent et la page ne se connecte qu'à PeerJS. `Referrer-Policy: no-referrer`. PeerJS est inclus dans le bundle (pas de CDN) : son intégrité est garantie par `package-lock.json` et vérifiée en CI par `npm audit signatures`. `scripts/verifier-build.mjs` bloque le déploiement si la CSP manque, si une ressource externe ou un pisteur apparaît.
+- **Confidentialité** : page en français, accessible depuis l'accueil et l'espace parents.
+
 ## Nouveautés : jouer à distance
 
-- **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 4 lettres ; à chaque manche, tout le monde répond en même temps à une question de son niveau. Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.
+- **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 6 lettres, puis accepte chaque joueur ; à chaque manche, tout le monde répond en même temps à une question de son niveau. Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.
 - **Défi par lien** (« ⚔️ Défier un proche », en fin de partie solo) : envoie la même série de 10 questions avec ton score. Celui qui relève le défi joue les mêmes questions, voit le classement et peut renvoyer le lien avec son score à son tour.
 
 Le défi tient entièrement dans le lien : aucun serveur. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.

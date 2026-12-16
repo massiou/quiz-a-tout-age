@@ -1,13 +1,62 @@
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { loadEnv, type Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
 
-export default defineConfig({
+/**
+ * Politique de sécurité du contenu (CSP), ajoutée dans une balise <meta> car GitHub Pages ne permet pas d'envoyer d'en-têtes.
+ * Seuls les scripts du site lui-même peuvent s'exécuter, et la page ne peut se connecter qu'au service PeerJS du jeu à distance.
+ * Elle n'est ajoutée qu'à la version publiée : le serveur de développement de Vite a besoin de scripts en ligne.
+ */
+export function politiqueSecurite(env: Record<string, string>): string {
+  const hote = env.VITE_PEER_HOST || '0.peerjs.com'
+  const securise = env.VITE_PEER_HOST ? env.VITE_PEER_SECURE !== 'false' : true
+  const port = env.VITE_PEER_HOST && env.VITE_PEER_PORT ? `:${env.VITE_PEER_PORT}` : ''
+  const peer = securise ? `https://${hote}${port} wss://${hote}${port}` : `http://${hote}${port} ws://${hote}${port}`
+  return [
+    "default-src 'self'",
+    "script-src 'self'",
+    // Les largeurs des barres de progression et les couleurs d'avatar sont des styles en ligne posés par React.
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    `connect-src 'self' ${peer}`,
+    "worker-src 'self'",
+    "manifest-src 'self'",
+    "media-src 'none'",
+    "object-src 'none'",
+    "frame-src 'none'",
+    "base-uri 'none'",
+    "form-action 'none'",
+    ...(securise ? ['upgrade-insecure-requests'] : []),
+  ].join('; ')
+}
+
+function securite(env: Record<string, string>): Plugin {
+  return {
+    name: 'quiz-securite',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      // Juste après <meta charset>, avant tout script, pour que la politique s'applique à toute la page.
+      handler: (html) =>
+        html.replace(
+          /(<meta charset="UTF-8" \/>)/,
+          `$1\n    <meta http-equiv="Content-Security-Policy" content="${politiqueSecurite(env)}" />` +
+            // Ne transmet pas l'adresse du jeu (qui peut contenir un défi) aux sites ouverts depuis l'appli, comme Wikipédia.
+            `\n    <meta name="referrer" content="no-referrer" />`,
+        ),
+    },
+  }
+}
+
+export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [
     react(),
     tailwindcss(),
+    securite(loadEnv(mode, process.cwd(), 'VITE_')),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg'],
@@ -25,4 +74,4 @@ export default defineConfig({
     }),
   ],
   test: { environment: 'node' },
-})
+}))

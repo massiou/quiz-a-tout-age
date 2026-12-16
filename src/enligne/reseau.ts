@@ -9,6 +9,8 @@ import { nouveauCode } from './salon'
  */
 
 const PREFIXE = 'quiz-a-tout-age-'
+/** Connexions ouvertes en même temps chez l'hôte (joueurs, demandes en attente et un peu de marge). */
+const MAX_CONNEXIONS = 16
 
 function options(): PeerOptions {
   const env = import.meta.env
@@ -30,7 +32,16 @@ export interface Canal<Entrant, Sortant> {
   fermer: () => void
 }
 
-function canal<E, S>(conn: DataConnection): Canal<E, S> {
+/** Messages par seconde au-delà desquels un téléphone est considéré comme malveillant et déconnecté. */
+const DEBIT_MAX = 20
+/** Messages mal formés tolérés avant de couper (un ou deux peuvent venir d'une autre version de l'appli). */
+const ERREURS_MAX = 5
+
+/**
+ * Enveloppe une connexion : chaque message reçu passe par `lire`, qui le vérifie et le nettoie.
+ * Les messages invalides sont ignorés ; un téléphone qui en envoie trop, ou trop vite, est déconnecté.
+ */
+function canal<E, S>(conn: DataConnection, lire: (x: unknown) => E | null): Canal<E, S> {
   let ferme = false
   const fermetures: (() => void)[] = []
   const fin = () => {
@@ -40,11 +51,33 @@ function canal<E, S>(conn: DataConnection): Canal<E, S> {
   }
   conn.on('close', fin)
   conn.on('error', fin)
+  let fenetre = 0
+  let recus = 0
+  let erreurs = 0
+  const couper = () => {
+    conn.close()
+    fin()
+  }
   return {
     envoyer: (m) => {
       if (conn.open) conn.send(m)
     },
-    surMessage: (f) => conn.on('data', (d) => f(d as E)),
+    surMessage: (f) =>
+      conn.on('data', (d) => {
+        if (ferme) return
+        const maintenant = Date.now()
+        if (maintenant - fenetre > 1000) {
+          fenetre = maintenant
+          recus = 0
+        }
+        if (++recus > DEBIT_MAX) return couper()
+        const m = lire(d)
+        if (m === null) {
+          if (++erreurs > ERREURS_MAX) couper()
+          return
+        }
+        f(m)
+      }),
     surFermeture: (f) => fermetures.push(f),
     fermer: () => {
       conn.close()
@@ -62,12 +95,13 @@ function messageErreur(type: string): string {
 }
 
 /** Ouvre une partie : réserve un code puis accepte les joueurs. Renvoie une fonction qui ferme tout. */
-export function ouvrirSalon<E, S>(h: {
+export function ouvrirSalon<E, S>(lire: (x: unknown) => E | null, h: {
   onPret: (code: string) => void
   onArrivee: (c: Canal<E, S>) => void
   onErreur: (message: string) => void
 }): () => void {
   let peer: Peer | null = null
+  const ouvertes = new Set<DataConnection>()
   let essais = 0
   let detruit = false
   const essayer = () => {
@@ -75,7 +109,17 @@ export function ouvrirSalon<E, S>(h: {
     const p = new Peer(PREFIXE + code, options())
     peer = p
     p.on('open', () => h.onPret(code))
-    p.on('connection', (conn) => conn.on('open', () => h.onArrivee(canal<E, S>(conn))))
+    p.on('connection', (conn) => {
+      // Seul le format d'échange de l'appli est accepté (chaque message est ensuite vérifié par `lire`).
+      if (conn.serialization !== 'binary' || ouvertes.size >= MAX_CONNEXIONS) {
+        conn.close()
+        return
+      }
+      ouvertes.add(conn)
+      conn.on('close', () => ouvertes.delete(conn))
+      conn.on('error', () => ouvertes.delete(conn))
+      conn.on('open', () => h.onArrivee(canal<E, S>(conn, lire)))
+    })
     // Coupure avec le serveur de rencontre : les joueurs déjà là restent connectés, on se réinscrit pour les suivants.
     p.on('disconnected', () => {
       if (!detruit && !p.destroyed) setTimeout(() => !detruit && !p.destroyed && p.reconnect(), 1000)
@@ -96,7 +140,7 @@ export function ouvrirSalon<E, S>(h: {
 }
 
 /** Se connecte à la partie d'un autre téléphone. Renvoie une fonction qui ferme tout. */
-export function rejoindreSalon<E, S>(code: string, h: {
+export function rejoindreSalon<E, S>(code: string, lire: (x: unknown) => E | null, h: {
   onConnecte: (c: Canal<E, S>) => void
   onErreur: (message: string) => void
 }): () => void {
@@ -105,11 +149,11 @@ export function rejoindreSalon<E, S>(code: string, h: {
   const peer = new Peer(options())
   const delai = setTimeout(() => !detruit && h.onErreur('La partie ne répond pas. Vérifie le code ou ta connexion.'), 20000)
   peer.on('open', () => {
-    const conn = peer.connect(PREFIXE + code, { reliable: true })
+    const conn = peer.connect(PREFIXE + code, { reliable: true, serialization: 'binary' })
     conn.on('open', () => {
       clearTimeout(delai)
       connecte = true
-      if (!detruit) h.onConnecte(canal<E, S>(conn))
+      if (!detruit) h.onConnecte(canal<E, S>(conn, lire))
     })
   })
   // Une fois relié à l'hôte, le serveur de rencontre ne sert plus : ses erreurs n'arrêtent pas la partie.

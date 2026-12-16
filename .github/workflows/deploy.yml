@@ -24,8 +24,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Vérifie que chaque paquet installé (dont PeerJS) est bien celui publié et signé par le registre npm.
+      - run: npm audit signatures
       - run: npm test
       - run: npm run build
+      # Politique de sécurité présente, aucune ressource externe, aucun pisteur.
+      - run: node scripts/verifier-build.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

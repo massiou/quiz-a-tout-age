@@ -5,7 +5,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   nbQuestions: number
   onJouer: (mode: 'famille' | 'solo') => void
   onDistance: () => void
-  onAller: (ecran: 'profils' | 'editeur' | 'apropos') => void
+  onAller: (ecran: 'profils' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
 }) {
   return (
     <Ecran>
@@ -32,9 +32,13 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
         <nav className="flex flex-wrap justify-center gap-2">
           <button onClick={() => onAller('profils')} className="rounded-full bg-white px-4 py-2 font-bold shadow">📈 Profils</button>
           <button onClick={() => onAller('editeur')} className="rounded-full bg-white px-4 py-2 font-bold shadow">✏️ Questions</button>
+          <button onClick={() => onAller('parents')} className="rounded-full bg-white px-4 py-2 font-bold shadow">🔒 Parents</button>
           <button onClick={() => onAller('apropos')} className="rounded-full bg-white px-4 py-2 font-bold shadow">ℹ️ À propos</button>
         </nav>
-        <p className="text-sm text-indigo-900/50">{nbQuestions} questions · 6 thèmes · 5 niveaux · sources Wikipédia</p>
+        <p className="text-sm text-indigo-900/50">
+          {nbQuestions} questions · 6 thèmes · 5 niveaux · sources Wikipédia ·{' '}
+          <button onClick={() => onAller('confidentialite')} className="underline">Confidentialité</button>
+        </p>
       </div>
     </Ecran>
   )

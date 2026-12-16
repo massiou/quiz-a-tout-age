@@ -5,10 +5,12 @@ import { THEMES } from '../themes'
 import { scores } from '../game'
 import { partagerLien } from '../defi'
 import {
-  creerSalon, deconnecter, lienSalon, lancer, mancheSuivante, mancheTerminee, rejoindre, rejouer, repondre, vuePour,
-  type EtatSalon, type MessageHote, type MessageInvite, type ReglagesEnLigne, type Vue,
+  accepter, creerSalon, deconnecter, exclure, LONGUEUR_CODE, lienSalon, lancer, mancheSuivante, mancheTerminee, nouveauJeton, rejoindre, rejouer,
+  repondre, vuePour, type EtatSalon, type JoueurEnLigne, type MessageHote, type MessageInvite, type ReglagesEnLigne, type Vue,
 } from '../enligne/salon'
 import { ouvrirSalon, rejoindreSalon, type Canal } from '../enligne/reseau'
+import { lireMessageHote, lireMessageInvite } from '../enligne/messages'
+import { Avatar } from '../ui/Avatar'
 import type { Joueur, Question, Reponse } from '../types'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
@@ -24,6 +26,8 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
   const [etat, setEtat] = useState<EtatSalon>(() => creerSalon(joueur, reglages))
   const etatRef = useRef(etat)
   const canaux = useRef(new Map<string, Canal<MessageInvite, MessageHote>>())
+  /** Téléphones qui attendent que l'hôte accepte leur joueur. */
+  const enAttente = useRef(new Map<string, Canal<MessageInvite, MessageHote>>())
   const [code, setCode] = useState<string | null>(null)
   const [erreur, setErreur] = useState<string | null>(null)
   const [essai, setEssai] = useState(0)
@@ -37,31 +41,46 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
 
   useEffect(() => {
     const liste = canaux.current
-    const fermer = ouvrirSalon<MessageInvite, MessageHote>({
+    const attente = enAttente.current
+    const fermer = ouvrirSalon<MessageInvite, MessageHote>(lireMessageInvite, {
       onPret: setCode,
       onErreur: setErreur,
       onArrivee: (c) => {
         let id: string | null = null
+        // Un téléphone qui ne se présente pas vite est déconnecté.
+        const delai = setTimeout(() => !id && c.fermer(), 10_000)
         c.surMessage((m) => {
           if (m.t === 'rejoindre' && !id) {
-            const res = rejoindre(etatRef.current, m.joueur)
+            const res = rejoindre(etatRef.current, m.joueur, m.jeton)
             if (typeof res === 'string') {
               c.envoyer({ t: 'refus', raison: res })
               setTimeout(() => c.fermer(), 500)
               return
             }
+            clearTimeout(delai)
             id = m.joueur.id
-            liste.get(id)?.fermer()
-            liste.set(id, c)
-            maj(() => res)
-            c.envoyer({ t: 'vue', vue: vuePour(etatRef.current, id) })
-          } else if (m.t === 'reponse' && id && m.reponse.joueurId === id) {
+            if (res.joueurs.some((j) => j.id === id)) {
+              // Retour après une coupure, avec le bon jeton : il reprend sa place.
+              liste.get(id)?.fermer()
+              liste.set(id, c)
+              maj(() => res)
+              c.envoyer({ t: 'vue', vue: vuePour(etatRef.current, id) })
+            } else {
+              attente.get(id)?.fermer()
+              attente.set(id, c)
+              maj(() => res)
+              c.envoyer({ t: 'attente' })
+            }
+          } else if (m.t === 'reponse' && id && liste.get(id) === c && m.reponse.joueurId === id) {
             maj((e) => repondre(e, m.reponse))
           }
         })
         c.surFermeture(() => {
-          if (id && liste.get(id) === c) {
+          clearTimeout(delai)
+          if (!id) return
+          if (liste.get(id) === c || attente.get(id) === c) {
             liste.delete(id)
+            attente.delete(id)
             maj((e) => deconnecter(e, id!))
           }
         })
@@ -70,8 +89,41 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
     return () => {
       fermer()
       liste.clear()
+      attente.clear()
     }
   }, [essai])
+
+  function accueillir(id: string) {
+    const c = enAttente.current.get(id)
+    if (!c) return
+    const jeton = nouveauJeton()
+    maj((e) => accepter(e, id, jeton))
+    if (!etatRef.current.joueurs.some((j) => j.id === id)) return
+    enAttente.current.delete(id)
+    canaux.current.set(id, c)
+    c.envoyer({ t: 'bienvenue', jeton })
+  }
+  function renvoyer(id: string) {
+    const c = enAttente.current.get(id) ?? canaux.current.get(id)
+    enAttente.current.delete(id)
+    canaux.current.delete(id)
+    maj((e) => exclure(e, id))
+    if (c) {
+      c.envoyer({ t: 'refus', raison: "L'hôte n'a pas accepté ta demande." })
+      setTimeout(() => c.fermer(), 500)
+    }
+  }
+
+  // Les demandes encore en attente au lancement de la partie sont refusées.
+  useEffect(() => {
+    for (const [id, c] of enAttente.current) {
+      if (!etat.demandes.some((d) => d.id === id)) {
+        enAttente.current.delete(id)
+        c.envoyer({ t: 'refus', raison: 'La partie a commencé sans toi. Attends la prochaine !' })
+        setTimeout(() => c.fermer(), 500)
+      }
+    }
+  }, [etat.demandes])
 
   // Chaque changement est envoyé à tous les joueurs.
   useEffect(() => {
@@ -92,6 +144,9 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
         </div>
       )}
       peutContinuer={mancheTerminee(etat)}
+      demandes={etat.demandes}
+      onAccepter={accueillir}
+      onRefuser={renvoyer}
       onReponse={(r) => maj((e) => repondre(e, r))}
       onLancer={() => maj((e) => lancer(e, banque))}
       onSuivante={() => maj(mancheSuivante)}
@@ -102,7 +157,24 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
   )
 }
 
-type Statut = { kind: 'connexion' } | { kind: 'connecte' } | { kind: 'perdu' } | { kind: 'erreur'; message: string }
+type Statut = { kind: 'connexion' } | { kind: 'attente' } | { kind: 'connecte' } | { kind: 'perdu' } | { kind: 'erreur'; message: string }
+
+/** Jeton donné par l'hôte, gardé le temps de la session pour revenir dans la partie après une coupure. */
+const cleJeton = (code: string, joueurId: string) => `quiz.jeton.${code}.${joueurId}`
+function lireJeton(code: string, joueurId: string) {
+  try {
+    return sessionStorage.getItem(cleJeton(code, joueurId)) ?? undefined
+  } catch {
+    return undefined
+  }
+}
+function garderJeton(code: string, joueurId: string, jeton: string) {
+  try {
+    sessionStorage.setItem(cleJeton(code, joueurId), jeton)
+  } catch {
+    /* navigation privée : on ne pourra pas revenir après une coupure */
+  }
+}
 
 /** Téléphone qui rejoint la partie d'un autre avec le code. */
 export function SalonInvite({ joueur, code, onFin, onQuitter }: {
@@ -118,14 +190,20 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
 
   useEffect(() => {
     let refuse = false
-    const fermer = rejoindreSalon<MessageHote, MessageInvite>(code, {
+    const fermer = rejoindreSalon<MessageHote, MessageInvite>(code, lireMessageHote, {
       onErreur: (message) => setStatut({ kind: 'erreur', message }),
       onConnecte: (c) => {
         canalRef.current = c
-        setStatut({ kind: 'connecte' })
+        setStatut({ kind: 'connexion' })
         c.surMessage((m) => {
-          if (m.t === 'vue') setVue(m.vue)
-          else if (m.t === 'refus') {
+          if (m.t === 'vue') {
+            setVue(m.vue)
+            setStatut({ kind: 'connecte' })
+          } else if (m.t === 'attente') setStatut({ kind: 'attente' })
+          else if (m.t === 'bienvenue') {
+            garderJeton(code, joueur.id, m.jeton)
+            setStatut({ kind: 'connecte' })
+          } else if (m.t === 'refus') {
             refuse = true
             setStatut({ kind: 'erreur', message: m.raison })
           }
@@ -134,14 +212,16 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
           canalRef.current = null
           if (!refuse) setStatut({ kind: 'perdu' })
         })
-        c.envoyer({ t: 'rejoindre', joueur: { id: joueur.id, nom: joueur.nom, avatar: joueur.avatar, niveau: joueur.niveau } })
+        const jeton = lireJeton(code, joueur.id)
+        const moi: Joueur = { id: joueur.id, nom: joueur.nom, avatar: joueur.avatar, niveau: joueur.niveau, ...(joueur.couleur ? { couleur: joueur.couleur } : {}) }
+        c.envoyer(jeton ? { t: 'rejoindre', joueur: moi, jeton } : { t: 'rejoindre', joueur: moi })
       },
     })
     return () => {
       canalRef.current = null
       fermer()
     }
-  }, [code, joueur.id, joueur.nom, joueur.avatar, joueur.niveau, essai])
+  }, [code, joueur.id, joueur.nom, joueur.avatar, joueur.niveau, joueur.couleur, essai])
 
   const reessayer = <Bouton variante="secondaire" onClick={() => { setStatut({ kind: 'connexion' }); setEssai((n) => n + 1) }}>🔄 Se reconnecter</Bouton>
   let alerte = null
@@ -157,8 +237,12 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
   if (!vue)
     return (
       <Ecran titre="Rejoindre une partie" retour={onQuitter}>
-        <p className="rounded-3xl bg-white p-6 text-center text-2xl font-black tracking-[0.3em] shadow">{code}</p>
-        {alerte ?? <p className="text-center text-lg font-bold text-indigo-900/60 animate-pulse">Connexion en cours…</p>}
+        <p className="rounded-3xl bg-white p-6 text-center text-2xl font-black tracking-[0.2em] shadow">{code}</p>
+        {alerte ?? (
+          <p className="text-center text-lg font-bold text-indigo-900/60 animate-pulse">
+            {statut.kind === 'attente' ? "Demande envoyée ! L'hôte de la partie doit t'accepter…" : 'Connexion en cours…'}
+          </p>
+        )}
       </Ecran>
     )
   return (
@@ -176,13 +260,17 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
   )
 }
 
-function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, onLancer, onSuivante, onRejouer, onFin, onQuitter }: {
+function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [], onAccepter, onRefuser, onReponse, onLancer, onSuivante, onRejouer, onFin, onQuitter }: {
   vue: Vue
   moi: Joueur
   code: string | null
   estHote: boolean
   alerte: React.ReactNode
   peutContinuer: boolean
+  /** Hôte seulement : joueurs qui attendent d'être acceptés. */
+  demandes?: JoueurEnLigne[]
+  onAccepter?: (id: string) => void
+  onRefuser?: (id: string) => void
   onReponse: (r: Reponse) => void
   onLancer?: () => void
   onSuivante?: () => void
@@ -218,10 +306,13 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, o
         {alerte}
         <section className="rounded-3xl bg-white p-5 text-center shadow">
           <p className="text-indigo-900/60">Code de la partie</p>
-          <p className="text-5xl font-black tracking-[0.3em] text-indigo-600">{code ?? '…'}</p>
+          <p className="text-4xl font-black tracking-[0.2em] text-indigo-600 sm:text-5xl">{code ?? '…'}</p>
           {estHote && code && (
             <>
-              <p className="mt-2 text-sm text-indigo-900/60">Les autres joueurs ouvrent le lien, ou choisissent « Jouer à distance » puis tapent ce code.</p>
+              <p className="mt-2 text-sm text-indigo-900/60">
+                Les autres joueurs ouvrent le lien, ou choisissent « Jouer à distance » puis tapent ce code. Tu acceptes chaque joueur avant qu'il entre.
+                Envoie le code seulement aux personnes que tu connais.
+              </p>
               <Bouton
                 variante="secondaire"
                 className="mt-4 w-full"
@@ -237,6 +328,26 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, o
           )}
         </section>
 
+        {estHote && demandes.length > 0 && (
+          <section className="flex flex-col gap-2 rounded-2xl bg-yellow-100 p-3">
+            <h2 className="text-lg font-bold">Qui veut jouer ?</h2>
+            <p className="text-sm text-indigo-900/70">Accepte seulement les joueurs que tu connais.</p>
+            <ul className="flex flex-col gap-2">
+              {demandes.map((j) => (
+                <li key={j.id} className="flex flex-wrap items-center gap-3 rounded-2xl bg-white p-3 shadow">
+                  <Avatar joueur={j} taille="sm" />
+                  <span className="flex-1 text-xl font-bold">{j.nom}</span>
+                  <span className="text-sm text-indigo-900/60">Niveau {j.niveau}</span>
+                  <div className="flex gap-2">
+                    <button onClick={() => onAccepter?.(j.id)} className="rounded-full bg-green-600 px-4 py-2 font-bold text-white">✓ Accepter</button>
+                    <button onClick={() => onRefuser?.(j.id)} className="rounded-full bg-white px-4 py-2 font-bold text-red-700 ring-2 ring-red-200">✕ Refuser</button>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <section className="flex flex-col gap-2">
           <h2 className="text-lg font-bold">Joueurs ({connectes.length})</h2>
           <ul className="flex flex-col gap-2">
@@ -245,6 +356,9 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, o
                 <span className="text-3xl">{j.avatar}</span>
                 <span className="flex-1 text-xl font-bold">{j.nom}{j.id === moi.id && ' (moi)'}</span>
                 <span className="text-sm text-indigo-900/60">Niveau {j.niveau}{j.id === vue.hoteId && ' · hôte'}</span>
+                {estHote && j.id !== vue.hoteId && (
+                  <button aria-label={`Retirer ${j.nom}`} onClick={() => onRefuser?.(j.id)} className="h-9 w-9 rounded-full text-lg text-indigo-900/40">✕</button>
+                )}
               </li>
             ))}
           </ul>
@@ -384,7 +498,7 @@ export function ChoixEnLigne({ joueur, onCreer, onRejoindre, onRetour }: {
   onRetour: () => void
 }) {
   const [code, setCode] = useState('')
-  const propre = code.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4)
+  const propre = code.toUpperCase().replace(/[^A-Z]/g, '').slice(0, LONGUEUR_CODE)
   return (
     <Ecran titre="Jouer à distance" retour={onRetour}>
       <p className="text-indigo-900/70">
@@ -399,7 +513,7 @@ export function ChoixEnLigne({ joueur, onCreer, onRejoindre, onRetour }: {
         className="flex flex-col gap-3 rounded-2xl bg-white/70 p-4"
         onSubmit={(e) => {
           e.preventDefault()
-          if (propre.length === 4) onRejoindre(propre)
+          if (propre.length === LONGUEUR_CODE) onRejoindre(propre)
         }}
       >
         <h2 className="text-lg font-bold">Rejoindre une partie</h2>
@@ -411,9 +525,9 @@ export function ChoixEnLigne({ joueur, onCreer, onRejoindre, onRetour }: {
           autoCapitalize="characters"
           autoComplete="off"
           spellCheck={false}
-          className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-center text-3xl font-black tracking-[0.3em] outline-none focus:border-indigo-500"
+          className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-center text-3xl font-black tracking-[0.2em] outline-none focus:border-indigo-500"
         />
-        <Bouton variante="secondaire" type="submit" disabled={propre.length !== 4}>Rejoindre</Bouton>
+        <Bouton variante="secondaire" type="submit" disabled={propre.length !== LONGUEUR_CODE}>Rejoindre</Bouton>
       </form>
     </Ecran>
   )
