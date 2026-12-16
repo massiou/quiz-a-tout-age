@@ -4,13 +4,17 @@ import { NIVEAUX, THEMES } from '../themes'
 import { scores, suggestionNiveau } from '../game'
 import type { Joueur, Niveau, Reponse } from '../types'
 import type { Gains } from '../recompenses'
+import { texteDefi, type Defi } from '../defi'
+import { BoutonPartageDefi } from './Defi'
 import { Avatar } from '../ui/Avatar'
 import { GainsJoueur } from './Collection'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
-export function Fin({ joueurs, reponses, record, gains, onChangerNiveau, onRejouer, onAccueil }: {
+export function Fin({ joueurs, reponses, record, gains, defi, onChangerNiveau, onRejouer, onAccueil }: {
   joueurs: Joueur[]
+  /** En solo : défi à envoyer à un proche (mêmes questions, score à battre). */
+  defi?: Defi
   onChangerNiveau: (joueurId: string, niveau: Niveau) => void
   reponses: Reponse[]
   record: { nouveau: boolean; meilleur: number | null } | null
@@ -79,7 +83,10 @@ export function Fin({ joueurs, reponses, record, gains, onChangerNiveau, onRejou
       </ul>
 
       <div className="mt-auto flex flex-col gap-3">
-        <Bouton onClick={onRejouer}>🔁 Rejouer</Bouton>
+        {defi && defi.scores[0] && (
+          <BoutonPartageDefi defi={defi} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
+        )}
+        <Bouton variante={defi ? 'secondaire' : 'principal'} onClick={onRejouer}>🔁 Rejouer</Bouton>
         <Bouton variante="secondaire" onClick={onAccueil}>Accueil</Bouton>
       </div>
     </Ecran>

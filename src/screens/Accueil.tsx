@@ -1,9 +1,10 @@
 import { Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
 
-export function Accueil({ nbQuestions, onJouer, onAller }: {
+export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   nbQuestions: number
   onJouer: (mode: 'famille' | 'solo') => void
+  onDistance: () => void
   onAller: (ecran: 'profils' | 'editeur' | 'apropos') => void
 }) {
   return (
@@ -26,6 +27,7 @@ export function Accueil({ nbQuestions, onJouer, onAller }: {
         <div className="flex w-full max-w-sm flex-col gap-4">
           <Bouton onClick={() => onJouer('famille')}>👨‍👩‍👧 Jouer en famille</Bouton>
           <Bouton variante="secondaire" onClick={() => onJouer('solo')}>🙋 Jouer seul</Bouton>
+          <Bouton variante="secondaire" onClick={onDistance}>📱 Jouer à distance</Bouton>
         </div>
         <nav className="flex flex-wrap justify-center gap-2">
           <button onClick={() => onAller('profils')} className="rounded-full bg-white px-4 py-2 font-bold shadow">📈 Profils</button>
