@@ -3,6 +3,7 @@ import { Bouton, Ecran } from '../ui/Bouton'
 import { AVATARS, NIVEAUX } from '../themes'
 import { niveauPourAge } from '../banque'
 import type { Joueur, Niveau } from '../types'
+import { Avatar } from '../ui/Avatar'
 
 const MAX = 6
 
@@ -66,7 +67,7 @@ export function Joueurs(props: {
             return (
               <li key={j.id} className={`flex items-center gap-3 rounded-2xl bg-white p-3 shadow ${actif ? 'ring-4 ring-indigo-500' : 'opacity-70'}`}>
                 <button onClick={() => basculer(j.id)} className="flex flex-1 items-center gap-3 text-left">
-                  <span className="text-4xl">{j.avatar}</span>
+                  <Avatar joueur={j} />
                   <span>
                     <span className="block text-xl font-bold">{j.nom}</span>
                     <span className="text-sm text-indigo-900/60">{j.age ? `${j.age} ans · ` : ''}Niveau {j.niveau} · {nv.nom} ({nv.ages})</span>

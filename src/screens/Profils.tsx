@@ -1,7 +1,10 @@
 import { useMemo, useState } from 'react'
 import { Ecran } from '../ui/Bouton'
 import { NIVEAUX, THEMES } from '../themes'
-import { chargerHistorique, effacerHistorique } from '../storage'
+import { chargerHistorique, chargerProgression, effacerHistorique, sauverProgression } from '../storage'
+import { attribuerBadges } from '../recompenses'
+import { Avatar } from '../ui/Avatar'
+import { CarteProgression, ListeBadges, Personnaliser } from './Collection'
 import type { Joueur, PartieJouee, ThemeId } from '../types'
 
 const pct = (b: number, t: number) => (t ? Math.round((100 * b) / t) : 0)
@@ -22,7 +25,24 @@ export function statistiques(parties: PartieJouee[]) {
   return { parties: parties.length, bonnes, total, parTheme }
 }
 
-export function Profils({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour: () => void }) {
+type Onglet = 'stats' | 'badges' | 'carte' | 'avatar'
+const ONGLETS: { id: Onglet; nom: string }[] = [
+  { id: 'stats', nom: '📈 Stats' },
+  { id: 'badges', nom: '🎖️ Badges' },
+  { id: 'carte', nom: '⭐ Carte' },
+  { id: 'avatar', nom: '🎨 Avatar' },
+]
+
+/** Progression du joueur, avec les badges déjà mérités (utile pour les joueurs créés avant les badges). */
+function progressionAJour(joueurId: string) {
+  const avant = chargerProgression(joueurId)
+  const { progression, nouveaux } = attribuerBadges(avant, new Date().toISOString())
+  if (nouveaux.length > 0) sauverProgression(joueurId, progression)
+  return progression
+}
+
+export function Profils({ joueurs, onChangerJoueur, onRetour }: { joueurs: Joueur[]; onChangerJoueur: (j: Joueur) => void; onRetour: () => void }) {
+  const [onglet, setOnglet] = useState<Onglet>('stats')
   const [choisi, setChoisi] = useState<string | null>(joueurs[0]?.id ?? null)
   const [version, setVersion] = useState(0)
   const historique = useMemo(() => chargerHistorique(), [version])
@@ -30,6 +50,7 @@ export function Profils({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour: ()
   const siennes = historique.filter((p) => p.joueurId === choisi)
   const stats = statistiques(siennes)
   const recentes = [...siennes].reverse().slice(0, 8)
+  const progression = useMemo(() => (choisi ? progressionAJour(choisi) : null), [choisi])
 
   return (
     <Ecran titre="Profils" retour={onRetour}>
@@ -42,14 +63,30 @@ export function Profils({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour: ()
               <button
                 key={j.id}
                 onClick={() => setChoisi(j.id)}
-                className={`rounded-full px-4 py-2 text-lg font-bold shadow ${j.id === choisi ? 'bg-indigo-600 text-white' : 'bg-white'}`}
+                className={`flex items-center gap-2 rounded-full py-1 pr-4 pl-1 text-lg font-bold shadow ${j.id === choisi ? 'bg-indigo-600 text-white' : 'bg-white'}`}
               >
-                {j.avatar} {j.nom}
+                <Avatar joueur={j} taille="sm" /> {j.nom}
               </button>
             ))}
           </div>
 
           {joueur && (
+            <nav className="grid grid-cols-4 gap-1 rounded-2xl bg-white p-1 shadow">
+              {ONGLETS.map((o) => (
+                <button
+                  key={o.id}
+                  onClick={() => setOnglet(o.id)}
+                  className={`rounded-xl px-1 py-2 text-sm font-bold sm:text-base ${onglet === o.id ? 'bg-indigo-600 text-white' : ''}`}
+                >
+                  {o.nom}
+                </button>
+              ))}
+            </nav>
+          )}
+          {joueur && progression && onglet === 'badges' && <ListeBadges progression={progression} />}
+          {joueur && progression && onglet === 'carte' && <CarteProgression progression={progression} />}
+          {joueur && progression && onglet === 'avatar' && <Personnaliser joueur={joueur} progression={progression} onChange={onChangerJoueur} />}
+          {joueur && onglet === 'stats' && (
             <>
               <section className="grid grid-cols-3 gap-3 text-center">
                 <Chiffre valeur={stats.parties} libelle="parties" />
