@@ -24,6 +24,8 @@ export interface Joueur {
   id: string
   nom: string
   avatar: string
+  /** Couleur de fond de l'avatar (id de COULEURS dans recompenses.ts). */
+  couleur?: string
   niveau: Niveau
   /** Âge en années, facultatif : sert à proposer un niveau. */
   age?: number
@@ -38,6 +40,8 @@ export interface PartieJouee {
   bonnes: number
   total: number
   parTheme: Partial<Record<ThemeId, { bonnes: number; total: number }>>
+  /** Partie en famille gagnée (égalités comprises). */
+  gagne?: boolean
 }
 
 export interface Reglages {

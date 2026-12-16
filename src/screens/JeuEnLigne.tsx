@@ -18,7 +18,7 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
   joueur: Joueur
   reglages: ReglagesEnLigne
   banque: readonly Question[]
-  onFin: (reponses: Reponse[]) => void
+  onFin: (reponses: Reponse[], joueurs: Joueur[]) => void
   onQuitter: () => void
 }) {
   const [etat, setEtat] = useState<EtatSalon>(() => creerSalon(joueur, reglages))
@@ -108,7 +108,7 @@ type Statut = { kind: 'connexion' } | { kind: 'connecte' } | { kind: 'perdu' } |
 export function SalonInvite({ joueur, code, onFin, onQuitter }: {
   joueur: Joueur
   code: string
-  onFin: (reponses: Reponse[]) => void
+  onFin: (reponses: Reponse[], joueurs: Joueur[]) => void
   onQuitter: () => void
 }) {
   const [vue, setVue] = useState<Vue | null>(null)
@@ -187,7 +187,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, o
   onLancer?: () => void
   onSuivante?: () => void
   onRejouer?: () => void
-  onFin: (reponses: Reponse[]) => void
+  onFin: (reponses: Reponse[], joueurs: Joueur[]) => void
   onQuitter: () => void
 }) {
   // Questions auxquelles ce téléphone a répondu (pour garder la correction affichée).
@@ -202,7 +202,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, onReponse, o
   useEffect(() => {
     if (vue.phase === 'fin' && finEnregistree.current !== vue.partie) {
       finEnregistree.current = vue.partie
-      onFin(vue.reponses.filter((r) => r.joueurId === moi.id))
+      onFin(vue.reponses, vue.joueurs)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vue.phase, vue.partie])

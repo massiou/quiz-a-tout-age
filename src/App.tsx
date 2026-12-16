@@ -14,8 +14,9 @@ import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { THEMES } from './themes'
 import { construirePartie, scores } from './game'
-import { ajouterHistorique, chargerJoueurs, chargerPerso, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso } from './storage'
-import type { Joueur, Reglages as R, Reponse } from './types'
+import { ajouterHistorique, chargerJoueurs, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
+import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
+import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
 
 type Ecran =
   | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos'
@@ -56,6 +57,7 @@ export default function App() {
   const [reponses, setReponses] = useState<Reponse[]>([])
   const [record, setRecord] = useState<{ nouveau: boolean; meilleur: number | null } | null>(null)
   const [perso, setPerso] = useState(chargerPerso)
+  const [gains, setGains] = useState<Record<string, Gains>>({})
   const banque = useMemo(() => fusionner(banqueDeBase, perso), [perso])
 
   useEffect(() => { sauverJoueurs(joueurs) }, [joueurs])
@@ -100,19 +102,37 @@ export default function App() {
     setEcran('jeu')
   }
   /** Garde les résultats de la partie dans l'historique de chaque joueur. */
-  function enregistrer(js: Joueur[], rs: Reponse[], mode: 'famille' | 'solo', niveaux?: Record<string, Joueur['niveau']>) {
+  function enregistrer(
+    js: Joueur[],
+    rs: Reponse[],
+    mode: 'famille' | 'solo',
+    niveaux?: Record<string, Joueur['niveau']>,
+    /** Partie à distance : le vainqueur se calcule avec les scores de tous les joueurs. */
+    gagne?: (joueurId: string) => boolean,
+  ) {
     const date = new Date().toISOString()
-    ajouterHistorique(
-      scores(js, rs).map((s) => ({
-        date,
-        joueurId: s.joueur.id,
-        mode,
-        niveau: niveaux?.[s.joueur.id] ?? s.joueur.niveau,
-        bonnes: s.bonnes,
-        total: s.total,
-        parTheme: s.parTheme,
-      })),
-    )
+    const classement = scores(js, rs)
+    const meilleur = classement[0]?.points ?? 0
+    const parties: PartieJouee[] = classement.map((s) => ({
+      date,
+      joueurId: s.joueur.id,
+      mode,
+      niveau: niveaux?.[s.joueur.id] ?? s.joueur.niveau,
+      bonnes: s.bonnes,
+      total: s.total,
+      parTheme: s.parTheme,
+      ...(gagne ? { gagne: gagne(s.joueur.id) } : mode === 'famille' && js.length > 1 ? { gagne: meilleur > 0 && s.points === meilleur } : {}),
+    }))
+    // Badges, avatars et couleurs : calculés avant d'ajouter la partie à l'historique.
+    const gagnes: Record<string, Gains> = {}
+    for (const partie of parties) {
+      const avant = chargerProgression(partie.joueurId)
+      const { progression, nouveaux } = attribuerBadges(ajouterPartie(avant, partie), date)
+      sauverProgression(partie.joueurId, progression)
+      gagnes[partie.joueurId] = { badges: nouveaux, ...deblocages(avant, progression) }
+    }
+    setGains(gagnes)
+    ajouterHistorique(parties)
   }
   function terminer(rs: Reponse[]) {
     setReponses(rs)
@@ -141,7 +161,7 @@ export default function App() {
     case 'accueil':
       return <Accueil nbQuestions={banque.length} onJouer={choisirMode} onDistance={jouerADistance} onAller={setEcran} />
     case 'profils':
-      return <Profils joueurs={joueurs} onRetour={() => setEcran('accueil')} />
+      return <Profils joueurs={joueurs} onChangerJoueur={(j) => setJoueurs((js) => js.map((x) => (x.id === j.id ? j : x)))} onRetour={() => setEcran('accueil')} />
     case 'editeur':
       return <Editeur base={banqueDeBase} perso={perso} onChange={setPerso} onRetour={() => setEcran('accueil')} />
     case 'apropos':
@@ -186,7 +206,13 @@ export default function App() {
       )
     case 'enligne': {
       const moi = participants[0]
-      const finEnLigne = (rs: Reponse[]) => enregistrer([moi], rs, 'famille')
+      // Seul mon résultat est gardé sur ce téléphone ; la victoire se compte avec les scores de tous.
+      const finEnLigne = (rs: Reponse[], tous: Joueur[]) => {
+        const classement = scores(tous, rs)
+        const meilleur = classement[0]?.points ?? 0
+        const gagne = (id: string) => tous.length > 1 && meilleur > 0 && classement.find((s) => s.joueur.id === id)?.points === meilleur
+        enregistrer([moi], rs.filter((r) => r.joueurId === moi.id), 'famille', undefined, gagne)
+      }
       return enLigne?.role === 'invite' ? (
         <SalonInvite joueur={moi} code={enLigne.code} onFin={finEnLigne} onQuitter={retourAccueil} />
       ) : (
@@ -210,6 +236,7 @@ export default function App() {
           reponses={reponses}
           record={record}
           defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
+          gains={gains}
           onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
           onRejouer={lancer}
           onAccueil={retourAccueil}

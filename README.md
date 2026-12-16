@@ -9,6 +9,13 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 Le défi tient entièrement dans le lien : aucun serveur. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
 
+## Badges et personnalisation
+
+- 36 badges : généraux (parties, sans-faute, victoires, jours joués…), 3 paliers par thème (bronze, argent, or) et un diplôme par niveau.
+- Carte de progression : jusqu'à 3 étoiles par thème et par niveau (90 étoiles en tout).
+- 18 avatars et 8 couleurs de fond à débloquer avec les badges et les étoiles, à choisir dans Profils › Avatar.
+- Les gains s'affichent en fin de partie. La progression (`quiz.progression`) est gardée même si l'historique est effacé ; pour les joueurs existants, elle est reconstruite depuis leur historique. Règles dans `src/recompenses.ts`.
+
 ## Nouveautés V3
 
 - 996 questions (environ 33 par thème et par niveau), chacune avec sa source.
