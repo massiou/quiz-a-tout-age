@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { QuestionCarte } from '../ui/QuestionCarte'
+import { BoutonQuitter } from '../ui/Quitter'
+import { BoutonSon } from '../ui/BoutonSon'
 import { THEMES } from '../themes'
 import { scores } from '../game'
 import { partagerLien } from '../defi'
@@ -296,7 +298,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
   }, [vue.phase, vue.partie])
 
   const quitter = (
-    <button onClick={onQuitter} className="rounded-full bg-white px-3 py-2 shadow">✕ Quitter</button>
+    <BoutonQuitter onQuitter={onQuitter} message="Tu vas quitter la partie à distance en cours." />
   )
 
   if (vue.phase === 'attente') {
@@ -415,6 +417,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
         {quitter}
         <span>Manche {vue.manche}/{vue.total}</span>
+        <BoutonSon />
       </header>
       {alerte}
 

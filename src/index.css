@@ -14,3 +14,42 @@ button:disabled { cursor: default; }
   from { opacity: 0; transform: scale(0.9); }
   to { opacity: 1; transform: scale(1); }
 }
+.apparition { animation: apparition 0.25s ease-out; }
+
+/* Bonne réponse : le bouton rebondit. Mauvaise : il tremble. */
+@keyframes rebond {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+@keyframes secousse {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+.rebond { animation: rebond 0.4s ease-out; }
+.secousse { animation: secousse 0.4s ease-in-out; }
+
+@keyframes chute {
+  from { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+  to { transform: translateY(110vh) rotate(720deg); opacity: 0.8; }
+}
+.confettis span {
+  position: absolute;
+  top: 0;
+  animation-name: chute;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+/* Barre du chrono : se vide en continu. */
+.barre-chrono { transition: width 1s linear, background-color 0.3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .confettis { display: none; }
+}

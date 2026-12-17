@@ -1,0 +1,52 @@
+import { beforeEach, describe, expect, it } from 'vitest'
+import { chargerReglages, REGLAGES_PAR_DEFAUT, sauverReglages } from './storage'
+import { changerSon, sonActif } from './effets'
+
+// Petit stockage en mémoire pour les tests (Node n'a pas de localStorage).
+class Memoire {
+  private d = new Map<string, string>()
+  getItem(k: string) { return this.d.get(k) ?? null }
+  setItem(k: string, v: string) { this.d.set(k, String(v)) }
+  removeItem(k: string) { this.d.delete(k) }
+  clear() { this.d.clear() }
+}
+
+beforeEach(() => {
+  Object.assign(globalThis, { localStorage: new Memoire() })
+})
+
+describe('réglages gardés', () => {
+  it('donne les réglages par défaut la première fois', () => {
+    expect(chargerReglages()).toEqual(REGLAGES_PAR_DEFAUT)
+  })
+
+  it('retrouve les réglages choisis la dernière fois', () => {
+    sauverReglages({ mode: 'famille', manches: 15, themes: ['maths', 'nature'], chrono: false, lectureAuto: false, bonusRapidite: true })
+    expect(chargerReglages()).toEqual({ manches: 15, themes: ['maths', 'nature'], chrono: false, lectureAuto: false, bonusRapidite: true })
+  })
+
+  it('garde le nombre de manches de la famille quand on règle une partie solo', () => {
+    sauverReglages({ mode: 'famille', manches: 5, themes: ['maths'], chrono: true, lectureAuto: true, bonusRapidite: false })
+    sauverReglages({ mode: 'solo', manches: 10, themes: ['sciences'], chrono: true, lectureAuto: true, bonusRapidite: false })
+    expect(chargerReglages()).toMatchObject({ manches: 5, themes: ['sciences'] })
+  })
+
+  it('remplace les valeurs abîmées par celles par défaut', () => {
+    localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 999, themes: ['piratage', 'maths', 'maths'], chrono: 'oui' }))
+    expect(chargerReglages()).toEqual({ ...REGLAGES_PAR_DEFAUT, themes: ['maths'] })
+    localStorage.setItem('quiz.reglages', '{pas du json')
+    expect(chargerReglages()).toEqual(REGLAGES_PAR_DEFAUT)
+    localStorage.setItem('quiz.reglages', JSON.stringify({ themes: [] }))
+    expect(chargerReglages().themes).toEqual(REGLAGES_PAR_DEFAUT.themes)
+  })
+})
+
+describe('sons', () => {
+  it('sont actifs par défaut et le choix de les couper est gardé', () => {
+    expect(sonActif()).toBe(true)
+    changerSon(false)
+    expect(sonActif()).toBe(false)
+    changerSon(true)
+    expect(sonActif()).toBe(true)
+  })
+})

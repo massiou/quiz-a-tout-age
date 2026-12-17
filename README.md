@@ -2,6 +2,16 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Confort de jeu
+
+- **Passer l'appareil** : à plusieurs sur un même téléphone, un écran « C'est au tour de Léa ! » s'affiche avant chaque question. La question et le chrono ne démarrent qu'au « Je suis prêt », et le joueur suivant ne voit pas la correction du précédent.
+- **Quitter** : une fois la partie commencée, « ✕ Quitter » demande confirmation (aussi en partie à distance).
+- **Sons et vibrations** : bonne réponse, erreur, dernières secondes du chrono, fanfare de fin. Sons fabriqués par le navigateur (Web Audio), aucun fichier ni service externe. Bouton 🔔 / 🔕 pendant la partie, choix gardé sur l'appareil.
+- **Animations** : la bonne réponse rebondit, la mauvaise tremble, confettis pour une victoire (ou au moins la moitié de bonnes réponses en solo). Coupées si l'appareil demande moins d'animations (`prefers-reduced-motion`).
+- **Chrono et avancement en barres** : la barre du chrono se vide (lisible sans savoir lire les nombres), une barre montre l'avancement de la partie.
+- **Revoir ses erreurs** en fin de partie : chaque question ratée avec la bonne réponse, l'explication et la source.
+- **Réglages gardés** : thèmes, nombre de manches et options sont repris à la partie suivante (`quiz.reglages`, effacé par « Tout effacer »).
+
 ## Sécurité et vie privée
 
 - **Code parental** (« 🔒 Parents ») : un code de 4 à 8 chiffres protège l'espace parents, l'éditeur de questions, la suppression d'un joueur et de son historique. Seule une empreinte PBKDF2 salée est gardée ; après 5 erreurs, attente de 30 s, puis de plus en plus longue. C'est une barrière pour les enfants : vider les données du navigateur l'efface aussi.

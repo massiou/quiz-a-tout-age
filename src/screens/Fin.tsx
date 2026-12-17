@@ -1,8 +1,12 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { NIVEAUX, THEMES } from '../themes'
 import { scores, suggestionNiveau } from '../game'
-import type { Joueur, Niveau, Reponse } from '../types'
+import type { Joueur, Niveau, Reponse, Tour } from '../types'
+import { jouer } from '../effets'
+import { Confettis } from '../ui/Confettis'
+import { BoutonSon } from '../ui/BoutonSon'
+import { libelleSource } from '../banque'
 import type { Gains } from '../recompenses'
 import { texteDefi, type Defi } from '../defi'
 import { BoutonPartageDefi } from './Defi'
@@ -11,8 +15,10 @@ import { GainsJoueur } from './Collection'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
-export function Fin({ joueurs, reponses, record, gains, defi, onChangerNiveau, onRejouer, onAccueil }: {
+export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNiveau, onRejouer, onAccueil }: {
   joueurs: Joueur[]
+  /** Questions posées pendant la partie, pour revoir les erreurs. */
+  tours: Tour[]
   /** En solo : défi à envoyer à un proche (mêmes questions, score à battre). */
   defi?: Defi
   onChangerNiveau: (joueurId: string, niveau: Niveau) => void
@@ -28,9 +34,16 @@ export function Fin({ joueurs, reponses, record, gains, defi, onChangerNiveau, o
   const solo = joueurs.length === 1
   const meilleur = classement[0]?.points ?? 0
   const gagnants = classement.filter((s) => s.points === meilleur)
+  // On fête une victoire en famille, ou au moins la moitié de bonnes réponses en solo.
+  const fete = solo ? classement[0].total > 0 && classement[0].bonnes * 2 >= classement[0].total : meilleur > 0
+  useEffect(() => {
+    if (fete) jouer('victoire')
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   return (
     <Ecran titre={solo ? 'Résultat' : 'Fin de partie'}>
+      {fete && <Confettis />}
       {solo ? (
         <div className="rounded-3xl bg-white p-6 text-center shadow">
           <Avatar joueur={joueurs[0]} taille="lg" />
@@ -70,6 +83,11 @@ export function Fin({ joueurs, reponses, record, gains, defi, onChangerNiveau, o
                 ))}
               </div>
               <GainsJoueur gains={gains[s.joueur.id]} />
+              <Erreurs
+                tours={tours.filter((t) => t.joueurId === s.joueur.id)}
+                reponses={reponses.filter((r) => r.joueurId === s.joueur.id)}
+                nom={solo ? null : s.joueur.nom}
+              />
               <Suggestion
                 avant={niveauxJoues[s.joueur.id]}
                 actuel={s.joueur.niveau}
@@ -82,6 +100,7 @@ export function Fin({ joueurs, reponses, record, gains, defi, onChangerNiveau, o
         })}
       </ul>
 
+      <div className="flex justify-end"><BoutonSon /></div>
       <div className="mt-auto flex flex-col gap-3">
         {defi && defi.scores[0] && (
           <BoutonPartageDefi defi={defi} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
@@ -113,5 +132,37 @@ function Suggestion({ avant, actuel, bonnes, total, onChoisir }: {
         {monte ? 'Monter' : 'Descendre'} au niveau {propose}
       </button>
     </div>
+  )
+}
+
+/** Questions ratées par un joueur, avec la bonne réponse et l'explication : pour apprendre de ses erreurs. */
+function Erreurs({ tours, reponses, nom }: { tours: Tour[]; reponses: Reponse[]; nom: string | null }) {
+  const ratees = tours.filter((t) => reponses.some((r) => r.questionId === t.question.id && !r.correcte))
+  if (ratees.length === 0) return null
+  return (
+    <details className="mt-3 rounded-xl bg-red-50 p-3">
+      <summary className="cursor-pointer font-bold text-red-800">
+        📝 Revoir {ratees.length === 1 ? 'l’erreur' : `les ${ratees.length} erreurs`}{nom ? ` de ${nom}` : ''}
+      </summary>
+      <ol className="mt-3 flex flex-col gap-3">
+        {ratees.map((t) => {
+          const q = t.question
+          const bonne = q.type === 'saisie' ? q.reponse : t.choix[t.bonne]
+          const source = libelleSource(q.source)
+          return (
+            <li key={q.id} className="rounded-lg bg-white p-3">
+              <p className="font-bold">{q.image && <span aria-hidden="true">{q.image} </span>}{q.question}</p>
+              <p className="mt-1 font-bold text-green-700">✓ {bonne}</p>
+              <p className="mt-1 text-sm text-indigo-900/80">{q.explication}</p>
+              {source?.url && (
+                <a className="mt-1 inline-block text-xs text-indigo-900/60 underline" href={source.url} target="_blank" rel="noreferrer">
+                  Source : {source.texte}
+                </a>
+              )}
+            </li>
+          )
+        })}
+      </ol>
+    </details>
   )
 }
