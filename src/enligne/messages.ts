@@ -1,6 +1,7 @@
 import { questionValide, TOUS_AVATARS } from '../securite/sauvegarde'
 import { pseudoAffichable } from '../securite/pseudo'
 import { COULEURS } from '../recompenses'
+import { THEME_IDS } from '../themes'
 import { MAX_JOUEURS, type JoueurEnLigne, type MessageHote, type MessageInvite, type ReglagesEnLigne, type Vue } from './salon'
 import type { Joueur, Reponse, ThemeId, Tour } from '../types'
 
@@ -10,7 +11,6 @@ import type { Joueur, Reponse, ThemeId, Tour } from '../types'
  * Les pseudos reçus sont nettoyés et filtrés, même s'ils viennent de l'hôte.
  */
 
-const THEME_IDS: ThemeId[] = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement']
 const ID = /^[A-Za-z0-9_-]{1,64}$/
 const MAX_MANCHES = 30
 

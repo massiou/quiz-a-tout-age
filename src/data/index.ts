@@ -5,7 +5,8 @@ import histoireGeo from './histoire-geo.json'
 import sciences from './sciences.json'
 import nature from './nature.json'
 import divertissement from './divertissement.json'
+import actualite from './actualite.json'
 
 export const QUESTIONS = [
-  ...maths, ...francais, ...histoireGeo, ...sciences, ...nature, ...divertissement,
+  ...maths, ...francais, ...histoireGeo, ...sciences, ...nature, ...divertissement, ...actualite,
 ] as Question[]

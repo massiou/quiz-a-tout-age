@@ -39,6 +39,17 @@ describe('réglages gardés', () => {
     localStorage.setItem('quiz.reglages', JSON.stringify({ themes: [] }))
     expect(chargerReglages().themes).toEqual(REGLAGES_PAR_DEFAUT.themes)
   })
+
+  it("coche le nouveau thème Actualité pour qui jouait avec tous les thèmes, pas pour les autres", () => {
+    const anciens = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement']
+    localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: anciens }))
+    expect(chargerReglages().themes).toEqual([...anciens, 'actualite'])
+    localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['maths', 'nature'] }))
+    expect(chargerReglages().themes).toEqual(['maths', 'nature'])
+    // Une fois le thème connu, le décocher est respecté.
+    sauverReglages({ mode: 'famille', manches: 10, themes: anciens as never, chrono: true, lectureAuto: true, bonusRapidite: false })
+    expect(chargerReglages().themes).toEqual(anciens)
+  })
 })
 
 describe('sons', () => {

@@ -16,10 +16,20 @@ export function dureeChrono(niveau: Niveau, chronoActif: boolean): number | null
   return chronoActif && niveau >= 3 ? 20 : null
 }
 
+/** Une question du jour reste « fraîche » ce nombre de jours, puis ne sort plus qu'en renfort. */
+export const JOURS_ACTUALITE = 30
+
+export function estRecente(q: Question, maintenant = Date.now()): boolean {
+  if (!q.date) return false
+  const age = (maintenant - Date.parse(q.date + 'T00:00:00Z')) / 86_400_000
+  return age >= -1 && age <= JOURS_ACTUALITE
+}
+
 /**
  * Tire une question jamais vue dans la partie, du niveau du joueur et du thème demandé.
  * Si le thème est épuisé à ce niveau, prend une question de ce niveau dans un autre thème autorisé,
  * puis, en dernier recours, autorise les questions déjà vues.
+ * En Actualité, les questions des 30 derniers jours passent avant les plus anciennes.
  */
 export function tirerQuestion(
   banque: readonly Question[],
@@ -31,6 +41,7 @@ export function tirerQuestion(
 ): Question | null {
   const jouables = banque.filter((q) => q.valide && q.niveau === niveau)
   const essais = [
+    themeId === 'actualite' ? jouables.filter((q) => q.theme === themeId && !dejaVues.has(q.id) && estRecente(q)) : [],
     jouables.filter((q) => q.theme === themeId && !dejaVues.has(q.id)),
     jouables.filter((q) => themesAutorises.includes(q.theme) && !dejaVues.has(q.id)),
     jouables.filter((q) => q.theme === themeId),
@@ -67,7 +78,10 @@ export function construirePartie(
   for (let m = 0; m < reglages.manches; m++) {
     // Sac de thèmes : chaque thème sort une fois avant qu'un thème ne se répète.
     if (sac.length === 0) sac = melanger(reglages.themes, rng)
-    const themeId = sac.pop()!
+    // Un thème épuisé pour l'un des joueurs (ex. Actualité, qui grandit chaque jour) cède sa place au suivant du sac.
+    const garni = (t: ThemeId) => joueurs.every((j) => banque.some((q) => q.valide && q.niveau === j.niveau && q.theme === t && !vues.has(q.id)))
+    const i = sac.findLastIndex(garni)
+    const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
     const tours: Tour[] = []
     for (const j of joueurs) {
       const q = tirerQuestion(banque, j.niveau, themeId, reglages.themes, vues, rng)

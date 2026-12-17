@@ -5,6 +5,7 @@
 //   NODE_USE_ENV_PROXY=1 derrière un proxy (Node ≥ 22.21)
 //   node scripts/verifier-sources.mjs            rapport complet
 //   node scripts/verifier-sources.mjs --strict   code de sortie 1 s'il reste des échecs
+//   node scripts/verifier-sources.mjs --fichier actualite.json   un seul fichier de src/data/
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -86,7 +87,9 @@ const article = (titre) => {
 }
 const titreDe = (q) => decodeURIComponent(q.source.slice(PREFIXE.length)).replace(/_/g, ' ')
 
-const questions = readdirSync(DATA).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')))
+const iFichier = process.argv.indexOf('--fichier')
+const fichiers = iFichier > 0 ? [process.argv[iFichier + 1]] : readdirSync(DATA).filter((f) => f.endsWith('.json'))
+const questions = fichiers.flatMap((f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')))
 const res = { ok: [], ko: [], calcul: [], sansSource: [], aRelire: [] }
 await precharger(questions.filter((q) => q.source?.startsWith(PREFIXE)).map(titreDe))
 const file = [...questions]

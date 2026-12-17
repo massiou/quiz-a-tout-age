@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { construirePartie, dureeChrono, preparerTour, scores, tirerQuestion } from './game'
+import { construirePartie, dureeChrono, estRecente, preparerTour, scores, tirerQuestion } from './game'
 import { QUESTIONS } from './data'
 import { THEMES } from './themes'
 import type { Joueur, Reglages } from './types'
@@ -53,7 +53,7 @@ describe('partie en famille', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
   it('fait tourner les thèmes avant d’en répéter un', () => {
-    expect(new Set(partie.slice(0, 6).map((m) => m.theme)).size).toBe(6)
+    expect(new Set(partie.slice(0, tousThemes.length).map((m) => m.theme)).size).toBe(tousThemes.length)
   })
   it('reste dans les thèmes choisis sans répéter de question', () => {
     const p = construirePartie(QUESTIONS, [joueurs[0]], { ...famille, manches: 15, themes: ['maths', 'nature'] })
@@ -144,7 +144,8 @@ describe('V3', () => {
     for (const q of QUESTIONS) {
       expect(q.source, q.id).toMatch(/^(https:\/\/fr\.wikipedia\.org\/wiki\/.+|calcul|langue|evident)$/)
     }
-    for (const t of tousThemes) for (const n of [1, 2, 3, 4, 5]) {
+    // L'Actualité grandit d'une question par niveau et par jour : pas de minimum.
+    for (const t of tousThemes.filter((t) => t !== 'actualite')) for (const n of [1, 2, 3, 4, 5]) {
       expect(QUESTIONS.filter((q) => q.theme === t && q.niveau === n).length).toBeGreaterThanOrEqual(30)
     }
   })
@@ -187,5 +188,28 @@ describe('V3', () => {
       { date: '', joueurId: 'a', mode: 'solo', niveau: 1, bonnes: 1, total: 1, parTheme: { maths: { bonnes: 1, total: 1 } } },
     ])
     expect(s).toMatchObject({ parties: 2, bonnes: 4, total: 6, parTheme: { maths: { bonnes: 3, total: 4 } } })
+  })
+})
+
+describe('actualité', () => {
+  const actu = QUESTIONS.filter((q) => q.theme === 'actualite')
+  it('chaque question du jour a une date et une source Wikipédia vérifiable', () => {
+    for (const q of actu) {
+      expect(q.date).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+      expect(q.source).toMatch(/^https:\/\/fr\.wikipedia\.org\/wiki\//)
+      expect(q.verif?.length).toBeGreaterThan(0)
+    }
+  })
+  it('sert d’abord les questions récentes', () => {
+    const jour = (n: number) => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10)
+    const base = { theme: 'actualite' as const, niveau: 3 as const, type: 'vf' as const, reponse: true, explication: '.', valide: true }
+    const banque = [
+      { ...base, id: 'vieille', question: 'Vieille ?', date: jour(90) },
+      { ...base, id: 'recente', question: 'Récente ?', date: jour(2) },
+    ]
+    expect(estRecente(banque[1])).toBe(true)
+    expect(estRecente(banque[0])).toBe(false)
+    for (let i = 0; i < 20; i++) expect(tirerQuestion(banque, 3, 'actualite', ['actualite'], new Set())?.id).toBe('recente')
+    expect(tirerQuestion(banque, 3, 'actualite', ['actualite'], new Set(['recente']))?.id).toBe('vieille')
   })
 })

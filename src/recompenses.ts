@@ -107,7 +107,7 @@ const GENERAUX: Badge[] = [
   { id: 'champion', emoji: '👑', nom: 'Champion de la maison', description: 'Gagner 10 parties en famille', avance: compteur(10, (p) => p.victoires) },
   { id: 'regulier', emoji: '📅', nom: 'Régulier', description: 'Jouer 3 jours différents', avance: compteur(3, (p) => p.jours) },
   { id: 'fidele', emoji: '🗓️', nom: 'Fidèle', description: 'Jouer 10 jours différents', avance: compteur(10, (p) => p.jours) },
-  { id: 'curieux', emoji: '🧭', nom: 'Curieux', description: 'Une bonne réponse dans chacun des 6 thèmes', avance: compteur(THEMES.length, (p) => THEMES.filter((t) => (p.parTheme[t.id] ?? 0) > 0).length) },
+  { id: 'curieux', emoji: '🧭', nom: 'Curieux', description: `Une bonne réponse dans chacun des ${THEMES.length} thèmes`, avance: compteur(THEMES.length, (p) => THEMES.filter((t) => (p.parTheme[t.id] ?? 0) > 0).length) },
   { id: 'cartographe', emoji: '🗺️', nom: 'Cartographe', description: `Gagner ${ETOILES_MAX / 3} étoiles sur la carte`, avance: compteur(ETOILES_MAX / 3, totalEtoiles) },
 ]
 

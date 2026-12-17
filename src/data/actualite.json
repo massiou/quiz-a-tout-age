@@ -1,0 +1,72 @@
+[
+  {
+    "id": "act-20261217-1",
+    "theme": "actualite",
+    "niveau": 1,
+    "date": "2026-12-17",
+    "type": "qcm",
+    "question": "Noël approche ! Quels animaux tirent le traîneau du Père Noël ?",
+    "choix": ["Les rennes", "Les chevaux", "Les ours"],
+    "reponse": 0,
+    "explication": "Selon la tradition, le traîneau du Père Noël est tiré par des rennes, des animaux des pays froids.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Renne",
+    "verif": ["traîneau", "Père Noël"]
+  },
+  {
+    "id": "act-20261217-2",
+    "theme": "actualite",
+    "niveau": 2,
+    "date": "2026-12-17",
+    "type": "qcm",
+    "question": "Comment s'appelle le renne au nez rouge qui guide le traîneau du Père Noël ?",
+    "choix": ["Rudolphe", "Olaf", "Bambi"],
+    "reponse": 0,
+    "explication": "Rudolphe, le renne au nez rouge, est en tête de l'attelage du Père Noël.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Renne",
+    "verif": ["Rudolphe", "nez rouge"]
+  },
+  {
+    "id": "act-20261217-3",
+    "theme": "actualite",
+    "niveau": 3,
+    "date": "2026-12-17",
+    "type": "qcm",
+    "question": "Le solstice d'hiver arrive vers le 21 décembre. Que se passe-t-il ce jour-là ?",
+    "choix": ["C'est le jour le plus court de l'année", "C'est le jour le plus long de l'année", "Le jour et la nuit durent autant"],
+    "reponse": 0,
+    "explication": "Autour du solstice d'hiver, les jours sont les plus courts de l'année ; ensuite ils rallongent peu à peu. C'est aussi le début de l'hiver astronomique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solstice",
+    "verif": ["solstice d'hiver", "les plus courts"]
+  },
+  {
+    "id": "act-20261217-4",
+    "theme": "actualite",
+    "niveau": 4,
+    "date": "2026-12-17",
+    "type": "qcm",
+    "question": "Début décembre 2026, dans quelle ville se sont déroulés les Championnats du monde de natation en petit bassin ?",
+    "choix": ["Pékin", "Paris", "Sydney", "Budapest"],
+    "reponse": 0,
+    "explication": "La 18e édition s'est tenue du 1er au 6 décembre 2026 à Pékin, au « Water Cube ». La France a fini 3e au tableau des médailles, derrière les États-Unis et l'Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Championnats_du_monde_de_natation_en_petit_bassin_2026",
+    "verif": ["Pékin"]
+  },
+  {
+    "id": "act-20261217-5",
+    "theme": "actualite",
+    "niveau": 5,
+    "date": "2026-12-17",
+    "type": "qcm",
+    "question": "Dans quel pays s'est tenu le 21e sommet du G20, les 14 et 15 décembre 2026 ?",
+    "choix": ["Aux États-Unis", "En Afrique du Sud", "En Inde", "Au Brésil"],
+    "reponse": 0,
+    "explication": "Le sommet du G20 de 2026 a eu lieu à Doral, en Floride, aux États-Unis. Le G20 réunit les dirigeants des grandes économies du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sommet_du_G20_de_2026",
+    "verif": ["Doral", "États-Unis"]
+  }
+]
