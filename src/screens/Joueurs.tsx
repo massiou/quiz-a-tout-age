@@ -62,88 +62,91 @@ export function Joueurs(props: {
   const pret = mode === 'solo' ? selection.length === 1 : selection.length >= 2
 
   return (
-    <Ecran titre={mode === 'solo' ? 'Qui joue ?' : 'Les joueurs'} retour={props.onRetour}>
+    <Ecran large titre={mode === 'solo' ? 'Qui joue ?' : 'Les joueurs'} retour={props.onRetour}>
       <p className="text-indigo-900/70">
         {mode === 'solo' ? 'Choisis ton profil ou crée-le.' : `Touche un joueur pour le faire participer (2 à ${MAX}).`}{' '}
         Ajuste le niveau avec − et +.
       </p>
 
-      {joueurs.length > 0 && (
-        <ul className="flex flex-col gap-3">
-          {joueurs.map((j) => {
-            const actif = selection.includes(j.id)
-            const nv = NIVEAUX[j.niveau - 1]
-            return (
-              <li key={j.id} className={`flex items-center gap-3 rounded-2xl bg-white p-3 shadow ${actif ? 'ring-4 ring-indigo-500' : 'opacity-70'}`}>
-                <button onClick={() => basculer(j.id)} className="flex flex-1 items-center gap-3 text-left">
-                  <Avatar joueur={j} />
-                  <span>
-                    <span className="block text-xl font-bold">{j.nom}</span>
-                    <span className="text-sm text-indigo-900/60">{j.age ? `${j.age} ans · ` : ''}Niveau {j.niveau} · {nv.nom} ({nv.ages})</span>
-                  </span>
-                </button>
-                <div className="flex items-center gap-1">
-                  <button aria-label="Niveau plus facile" onClick={() => changerNiveau(j.id, -1)} disabled={j.niveau === 1} className="h-10 w-10 rounded-full bg-indigo-100 text-xl font-bold disabled:opacity-30">−</button>
-                  <button aria-label="Niveau plus difficile" onClick={() => changerNiveau(j.id, 1)} disabled={j.niveau === 5} className="h-10 w-10 rounded-full bg-indigo-100 text-xl font-bold disabled:opacity-30">+</button>
-                  <button aria-label={`Supprimer ${j.nom}`} onClick={() => supprimer(j.id)} className="h-10 w-10 rounded-full text-lg text-indigo-900/40">✕</button>
-                </div>
-              </li>
-            )
-          })}
-        </ul>
-      )}
+      {/* Sur ordinateur : les joueurs à gauche, le formulaire « Nouveau joueur » à droite. */}
+      <div className="flex flex-col gap-5 lg:grid lg:grid-cols-2 lg:items-start lg:gap-8">
+        {joueurs.length > 0 && (
+          <ul className="flex flex-col gap-3">
+            {joueurs.map((j) => {
+              const actif = selection.includes(j.id)
+              const nv = NIVEAUX[j.niveau - 1]
+              return (
+                <li key={j.id} className={`flex items-center gap-3 rounded-2xl bg-white p-3 shadow ${actif ? 'ring-4 ring-indigo-500' : 'opacity-70'}`}>
+                  <button onClick={() => basculer(j.id)} className="flex flex-1 items-center gap-3 text-left">
+                    <Avatar joueur={j} />
+                    <span>
+                      <span className="block text-xl font-bold">{j.nom}</span>
+                      <span className="text-sm text-indigo-900/60">{j.age ? `${j.age} ans · ` : ''}Niveau {j.niveau} · {nv.nom} ({nv.ages})</span>
+                    </span>
+                  </button>
+                  <div className="flex items-center gap-1">
+                    <button aria-label="Niveau plus facile" onClick={() => changerNiveau(j.id, -1)} disabled={j.niveau === 1} className="h-10 w-10 rounded-full bg-indigo-100 text-xl font-bold disabled:opacity-30">−</button>
+                    <button aria-label="Niveau plus difficile" onClick={() => changerNiveau(j.id, 1)} disabled={j.niveau === 5} className="h-10 w-10 rounded-full bg-indigo-100 text-xl font-bold disabled:opacity-30">+</button>
+                    <button aria-label={`Supprimer ${j.nom}`} onClick={() => supprimer(j.id)} className="h-10 w-10 rounded-full text-lg text-indigo-900/40">✕</button>
+                  </div>
+                </li>
+              )
+            })}
+          </ul>
+        )}
 
-      <section className="flex flex-col gap-3 rounded-2xl bg-white/70 p-4">
-        <h2 className="text-lg font-bold">Nouveau joueur</h2>
-        <input
-          value={nom}
-          onChange={(e) => { setNom(e.target.value); setRefus(null) }}
-          onKeyDown={(e) => e.key === 'Enter' && ajouter()}
-          placeholder="Prénom"
-          maxLength={16}
-          className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-xl outline-none focus:border-indigo-500"
-        />
-        {refus && <p className="text-sm font-bold text-red-700">{refus}</p>}
-        <p className="text-xs text-indigo-900/60">Un prénom ou un surnom suffit, sans nom de famille.</p>
-        <label className="flex items-center gap-3">
-          <span className="font-bold">Âge</span>
+        <section className="flex flex-col gap-3 rounded-2xl bg-white/70 p-4 lg:col-start-2 lg:p-6">
+          <h2 className="text-lg font-bold">Nouveau joueur</h2>
           <input
-            value={age}
-            onChange={(e) => changerAge(e.target.value.replace(/\D/g, ''))}
-            inputMode="numeric"
-            placeholder="ans"
-            maxLength={3}
-            aria-label="Âge"
-            className="w-24 rounded-xl border-2 border-indigo-200 bg-white px-3 py-2 text-xl outline-none focus:border-indigo-500"
+            value={nom}
+            onChange={(e) => { setNom(e.target.value); setRefus(null) }}
+            onKeyDown={(e) => e.key === 'Enter' && ajouter()}
+            placeholder="Prénom"
+            maxLength={16}
+            className="rounded-xl border-2 border-indigo-200 bg-white px-4 py-3 text-xl outline-none focus:border-indigo-500"
           />
-          <span className="text-sm text-indigo-900/60">facultatif, choisit le niveau tout seul</span>
-        </label>
-        <div className="flex flex-wrap gap-2">
-          {AVATARS.map((a) => (
-            <button key={a} onClick={() => setAvatar(a)} className={`h-12 w-12 rounded-xl text-3xl ${a === avatar ? 'bg-indigo-200 ring-2 ring-indigo-500' : 'bg-white'}`}>
-              {a}
-            </button>
-          ))}
-        </div>
-        <div className="grid grid-cols-5 gap-2">
-          {NIVEAUX.map((n) => (
-            <button
-              key={n.niveau}
-              onClick={() => setNiveau(n.niveau)}
-              className={`rounded-xl px-1 py-2 text-center ${n.niveau === niveau ? 'bg-indigo-600 text-white' : 'bg-white'}`}
-            >
-              <span className="block text-lg font-bold">{n.niveau}</span>
-              <span className="block text-xs leading-tight">{n.ages}</span>
-            </button>
-          ))}
-        </div>
-        <p className="text-sm text-indigo-900/60">
-          {NIVEAUX[niveau - 1].nom} : {NIVEAUX[niveau - 1].classe}
-        </p>
-        <Bouton variante="secondaire" onClick={ajouter} disabled={!nom.trim()}>+ Ajouter</Bouton>
-      </section>
+          {refus && <p className="text-sm font-bold text-red-700">{refus}</p>}
+          <p className="text-xs text-indigo-900/60">Un prénom ou un surnom suffit, sans nom de famille.</p>
+          <label className="flex items-center gap-3">
+            <span className="font-bold">Âge</span>
+            <input
+              value={age}
+              onChange={(e) => changerAge(e.target.value.replace(/\D/g, ''))}
+              inputMode="numeric"
+              placeholder="ans"
+              maxLength={3}
+              aria-label="Âge"
+              className="w-24 rounded-xl border-2 border-indigo-200 bg-white px-3 py-2 text-xl outline-none focus:border-indigo-500"
+            />
+            <span className="text-sm text-indigo-900/60">facultatif, choisit le niveau tout seul</span>
+          </label>
+          <div className="flex flex-wrap gap-2">
+            {AVATARS.map((a) => (
+              <button key={a} onClick={() => setAvatar(a)} className={`h-12 w-12 rounded-xl text-3xl ${a === avatar ? 'bg-indigo-200 ring-2 ring-indigo-500' : 'bg-white'}`}>
+                {a}
+              </button>
+            ))}
+          </div>
+          <div className="grid grid-cols-5 gap-2">
+            {NIVEAUX.map((n) => (
+              <button
+                key={n.niveau}
+                onClick={() => setNiveau(n.niveau)}
+                className={`rounded-xl px-1 py-2 text-center ${n.niveau === niveau ? 'bg-indigo-600 text-white' : 'bg-white'}`}
+              >
+                <span className="block text-lg font-bold">{n.niveau}</span>
+                <span className="block text-xs leading-tight">{n.ages}</span>
+              </button>
+            ))}
+          </div>
+          <p className="text-sm text-indigo-900/60">
+            {NIVEAUX[niveau - 1].nom} : {NIVEAUX[niveau - 1].classe}
+          </p>
+          <Bouton variante="secondaire" onClick={ajouter} disabled={!nom.trim()}>+ Ajouter</Bouton>
+        </section>
+      </div>
 
-      <Bouton onClick={props.onSuite} disabled={!pret} className="mt-auto">
+      <Bouton onClick={props.onSuite} disabled={!pret} className="mt-auto lg:self-center lg:w-full lg:max-w-md">
         Continuer
       </Bouton>
     </Ecran>

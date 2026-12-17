@@ -4,6 +4,7 @@ import { NIVEAUX, theme } from '../themes'
 import { BONUS_MS, dureeChrono, verifierSaisie } from '../game'
 import { libelleSource } from '../banque'
 import { jouer } from '../effets'
+import { champDeSaisie } from './clavier'
 import { arreterLecture, lire, texteALire, voixDisponible } from '../voix'
 import type { Joueur, Reglages, Reponse, Tour } from '../types'
 
@@ -55,6 +56,21 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [reste, repondu])
 
+  // Au clavier : 1, 2, 3, 4 (ou A, B, C, D) choisissent une réponse.
+  useEffect(() => {
+    if (q.type === 'saisie' || repondu) return
+    function touche(e: KeyboardEvent) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || champDeSaisie(e.target)) return
+      const index = TOUCHES.findIndex((t) => t.includes(e.key.toLowerCase()))
+      if (index < 0 || index >= tour.choix.length) return
+      e.preventDefault()
+      repondre({ kind: 'bouton', index })
+    }
+    window.addEventListener('keydown', touche)
+    return () => window.removeEventListener('keydown', touche)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [repondu])
+
   function repondre(c: Choix) {
     if (repondu) return
     arreterLecture()
@@ -74,7 +90,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
 
   return (
     <>
-      <div className={`${th.bg} rounded-3xl p-5 text-white shadow-lg`}>
+      <div className={`${th.bg} rounded-3xl p-5 text-white shadow-lg lg:p-6`}>
         <div className="flex items-center justify-between gap-3">
           <span className="text-sm font-bold uppercase tracking-wide opacity-90">{th.emoji} {th.nom}</span>
           {reste !== null && !repondu && (
@@ -112,7 +128,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
       )}
 
       <div className="flex items-start gap-3">
-        <h2 className="flex-1 text-2xl font-extrabold leading-snug sm:text-3xl">{q.question}</h2>
+        <h2 className="flex-1 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">{q.question}</h2>
         {voixDisponible && (
           <button onClick={() => lire(lecture)} aria-label="Lire la question à voix haute" className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white text-2xl shadow">
             🔊
@@ -139,24 +155,38 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
             enterKeyHint="done"
             placeholder="Ta réponse"
             aria-label="Ta réponse"
-            className={`rounded-2xl border-4 bg-white px-4 py-4 text-2xl font-bold outline-none ${
+            className={`rounded-2xl border-4 bg-white px-4 py-4 text-2xl font-bold outline-none lg:py-5 lg:text-3xl ${
               repondu ? (correct ? 'rebond border-green-500' : 'secousse border-red-500') : 'border-indigo-200 focus:border-indigo-500'
             }`}
           />
-          {!repondu && <Bouton type="submit" disabled={!texte.trim()}>Valider</Bouton>}
+          {!repondu && (
+            <Bouton type="submit" disabled={!texte.trim()} className="lg:self-center lg:w-full lg:max-w-md">
+              Valider <span className="hidden text-base font-normal opacity-80 pointer-fine:inline">(Entrée)</span>
+            </Bouton>
+          )}
         </form>
       ) : (
-        <div className={`grid gap-3 ${tour.choix.length === 2 ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
+        <div className={`grid gap-3 lg:gap-4 ${tour.choix.length === 2 ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
           {tour.choix.map((c, i) => {
             const choisi = choix?.kind === 'bouton' && choix.index === i
-            let style = 'bg-white shadow-[0_5px_0_#c7d2fe] active:translate-y-1'
+            let style = 'bg-white shadow-[0_5px_0_#c7d2fe] hover:bg-indigo-50 hover:ring-2 hover:ring-indigo-300 active:translate-y-1'
             if (repondu) {
               if (i === tour.bonne) style = `bg-green-500 text-white shadow-[0_5px_0_#15803d] ${choisi ? 'rebond' : ''}`
               else if (choisi) style = 'secousse bg-red-500 text-white shadow-[0_5px_0_#b91c1c]'
               else style = 'bg-white opacity-50'
             }
             return (
-              <button key={i} disabled={repondu} onClick={() => repondre({ kind: 'bouton', index: i })} className={`min-h-16 rounded-2xl px-4 py-4 text-xl font-bold ${style}`}>
+              <button
+                key={i}
+                disabled={repondu}
+                onClick={() => repondre({ kind: 'bouton', index: i })}
+                aria-keyshortcuts={String(i + 1)}
+                className={`relative min-h-16 rounded-2xl px-4 py-4 text-xl font-bold transition-colors pointer-fine:px-12 lg:min-h-24 lg:text-2xl ${style}`}
+              >
+                {/* Raccourci clavier, montré seulement avec une souris ou un pavé tactile. */}
+                {!repondu && <span aria-hidden className="absolute left-3 top-1/2 hidden h-7 w-7 -translate-y-1/2 place-items-center rounded-lg bg-indigo-100 text-sm font-black text-indigo-700 pointer-fine:grid">
+                  {i + 1}
+                </span>}
                 {c}
               </button>
             )
@@ -165,7 +195,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
       )}
 
       {repondu && (
-        <div role="status" className={`apparition rounded-2xl p-4 ${correct ? 'bg-green-100' : 'bg-red-100'}`}>
+        <div role="status" className={`apparition rounded-2xl p-4 lg:p-6 lg:text-lg ${correct ? 'bg-green-100' : 'bg-red-100'}`}>
           <p className="text-2xl font-black">
             {correct ? '🎉 Bravo !' : choix.kind === 'temps' ? '⏰ Temps écoulé !' : '😅 Raté !'}
             {bonus && <span className="ml-2 rounded-full bg-yellow-300 px-2 py-0.5 text-base">⚡ +1 rapidité</span>}
@@ -182,3 +212,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
     </>
   )
 }
+
+/** Touches qui choisissent la 1re, 2e, 3e ou 4e réponse. */
+const TOUCHES = [['1', 'a', '&'], ['2', 'b', 'é'], ['3', 'c', '"'], ['4', 'd', "'"]]
+
