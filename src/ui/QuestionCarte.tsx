@@ -3,6 +3,7 @@ import { Bouton } from './Bouton'
 import { NIVEAUX, theme } from '../themes'
 import { BONUS_MS, dureeChrono, verifierSaisie } from '../game'
 import { libelleSource } from '../banque'
+import { jouer } from '../effets'
 import { arreterLecture, lire, texteALire, voixDisponible } from '../voix'
 import type { Joueur, Reglages, Reponse, Tour } from '../types'
 
@@ -48,6 +49,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
       repondre({ kind: 'temps' })
       return
     }
+    if (reste <= 5) jouer('tic')
     const id = setTimeout(() => setReste((r) => (r === null ? r : r - 1)), 1000)
     return () => clearTimeout(id)
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -63,6 +65,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
     setChoix(c)
     setCorrect(ok)
     setBonus(rapide)
+    jouer(ok ? 'bonne' : 'mauvaise')
     onReponse({ joueurId: joueur.id, questionId: q.id, theme: q.theme, correcte: ok, bonus: rapide })
   }
 
@@ -84,6 +87,22 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
           </p>
         )}
         <p className="mt-1 text-xs opacity-80">Niveau {q.niveau} · {NIVEAUX[q.niveau - 1].nom}</p>
+        {duree !== null && reste !== null && !repondu && (
+          <div
+            role="progressbar"
+            aria-label="Temps restant"
+            aria-valuemin={0}
+            aria-valuemax={duree}
+            aria-valuenow={reste}
+            aria-valuetext={`${reste} secondes`}
+            className="mt-3 h-3 overflow-hidden rounded-full bg-white/30"
+          >
+            <div
+              className={`barre-chrono h-full rounded-full ${reste <= 5 ? 'bg-red-300' : 'bg-white'}`}
+              style={{ width: `${(Math.max(0, reste - 1) / duree) * 100}%` }}
+            />
+          </div>
+        )}
       </div>
 
       {q.image && (
@@ -121,7 +140,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
             placeholder="Ta réponse"
             aria-label="Ta réponse"
             className={`rounded-2xl border-4 bg-white px-4 py-4 text-2xl font-bold outline-none ${
-              repondu ? (correct ? 'border-green-500' : 'border-red-500') : 'border-indigo-200 focus:border-indigo-500'
+              repondu ? (correct ? 'rebond border-green-500' : 'secousse border-red-500') : 'border-indigo-200 focus:border-indigo-500'
             }`}
           />
           {!repondu && <Bouton type="submit" disabled={!texte.trim()}>Valider</Bouton>}
@@ -132,8 +151,8 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
             const choisi = choix?.kind === 'bouton' && choix.index === i
             let style = 'bg-white shadow-[0_5px_0_#c7d2fe] active:translate-y-1'
             if (repondu) {
-              if (i === tour.bonne) style = 'bg-green-500 text-white shadow-[0_5px_0_#15803d]'
-              else if (choisi) style = 'bg-red-500 text-white shadow-[0_5px_0_#b91c1c]'
+              if (i === tour.bonne) style = `bg-green-500 text-white shadow-[0_5px_0_#15803d] ${choisi ? 'rebond' : ''}`
+              else if (choisi) style = 'secousse bg-red-500 text-white shadow-[0_5px_0_#b91c1c]'
               else style = 'bg-white opacity-50'
             }
             return (
@@ -146,7 +165,7 @@ export function QuestionCarte({ tour, joueur, reglages, afficherNom, onReponse }
       )}
 
       {repondu && (
-        <div className={`rounded-2xl p-4 ${correct ? 'bg-green-100' : 'bg-red-100'}`}>
+        <div role="status" className={`apparition rounded-2xl p-4 ${correct ? 'bg-green-100' : 'bg-red-100'}`}>
           <p className="text-2xl font-black">
             {correct ? '🎉 Bravo !' : choix.kind === 'temps' ? '⏰ Temps écoulé !' : '😅 Raté !'}
             {bonus && <span className="ml-2 rounded-full bg-yellow-300 px-2 py-0.5 text-base">⚡ +1 rapidité</span>}

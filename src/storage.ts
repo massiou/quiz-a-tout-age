@@ -1,4 +1,5 @@
-import type { Joueur, Niveau, PartieJouee, Question } from './types'
+import type { Joueur, Niveau, PartieJouee, Question, Reglages, ThemeId } from './types'
+import { THEMES } from './themes'
 import { depuisHistorique, type Progression } from './recompenses'
 
 const CLE_JOUEURS = 'quiz.joueurs'
@@ -6,6 +7,7 @@ const CLE_RECORDS = 'quiz.records'
 const CLE_HISTORIQUE = 'quiz.historique'
 const CLE_PERSO = 'quiz.questionsPerso'
 const CLE_PROGRESSION = 'quiz.progression'
+const CLE_REGLAGES = 'quiz.reglages'
 const MAX_HISTORIQUE = 500
 
 function lire<T>(cle: string, defaut: T): T {
@@ -66,4 +68,40 @@ export function chargerProgression(joueurId: string): Progression {
 }
 export function sauverProgression(joueurId: string, p: Progression) {
   ecrire(CLE_PROGRESSION, { ...lire<Record<string, Progression>>(CLE_PROGRESSION, {}), [joueurId]: p })
+}
+
+/** Réglages choisis la dernière fois (thèmes, manches en famille, options), gardés sur l'appareil. */
+export type ReglagesGardes = Omit<Reglages, 'mode'>
+export const REGLAGES_PAR_DEFAUT: ReglagesGardes = {
+  manches: 10,
+  themes: THEMES.map((t) => t.id),
+  chrono: true,
+  lectureAuto: true,
+  bonusRapidite: false,
+}
+/** Relit les réglages gardés ; chaque valeur abîmée ou inconnue est remplacée par celle par défaut. */
+export function chargerReglages(): ReglagesGardes {
+  const brut = lire<Record<string, unknown>>(CLE_REGLAGES, {})
+  const d = REGLAGES_PAR_DEFAUT
+  const ids = THEMES.map((t) => t.id as string)
+  const themes = Array.isArray(brut?.themes) ? (brut.themes.filter((t) => ids.includes(t as string)) as ThemeId[]) : []
+  const bool = (v: unknown, defaut: boolean) => (typeof v === 'boolean' ? v : defaut)
+  return {
+    manches: [5, 10, 15].includes(brut?.manches as number) ? (brut.manches as number) : d.manches,
+    themes: themes.length > 0 ? [...new Set(themes)] : d.themes,
+    chrono: bool(brut?.chrono, d.chrono),
+    lectureAuto: bool(brut?.lectureAuto, d.lectureAuto),
+    bonusRapidite: bool(brut?.bonusRapidite, d.bonusRapidite),
+  }
+}
+export function sauverReglages(r: Reglages) {
+  const avant = chargerReglages()
+  ecrire(CLE_REGLAGES, {
+    // En solo, la partie fait toujours 10 questions : on garde le nombre de manches choisi en famille.
+    manches: r.mode === 'famille' ? r.manches : avant.manches,
+    themes: r.themes,
+    chrono: r.chrono,
+    lectureAuto: r.lectureAuto,
+    bonusRapidite: r.bonusRapidite,
+  })
 }

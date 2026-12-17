@@ -16,9 +16,8 @@ import { DefiIntro, DefiResultat } from './screens/Defi'
 import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
-import { THEMES } from './themes'
 import { construirePartie, scores } from './game'
-import { ajouterHistorique, chargerJoueurs, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
+import { ajouterHistorique, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
 import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
 
@@ -55,7 +54,7 @@ export default function App() {
   const [monScoreDefi, setMonScoreDefi] = useState<ScoreDefi | null>(null)
   const [joueurs, setJoueurs] = useState<Joueur[]>(chargerJoueurs)
   const [selection, setSelection] = useState<string[]>([])
-  const [reglages, setReglages] = useState<R>({ mode: 'famille', manches: 10, themes: THEMES.map((t) => t.id), chrono: true, lectureAuto: true, bonusRapidite: false })
+  const [reglages, setReglages] = useState<R>(() => ({ mode: 'famille', ...chargerReglages() }))
   const [manches, setManches] = useState<Manche[]>([])
   const [partieId, setPartieId] = useState(0)
   const [reponses, setReponses] = useState<Reponse[]>([])
@@ -86,7 +85,7 @@ export default function App() {
   const participants = selection.map((id) => joueurs.find((j) => j.id === id)!).filter(Boolean)
 
   function choisirMode(mode: 'famille' | 'solo') {
-    setReglages((r) => ({ ...r, mode, manches: mode === 'solo' ? 10 : r.mode === 'solo' ? 10 : r.manches }))
+    setReglages((r) => ({ ...r, mode, manches: mode === 'solo' ? 10 : r.mode === 'solo' ? chargerReglages().manches : r.manches }))
     setSelection(mode === 'solo' ? selection.slice(0, 1) : selection)
     setParcours('local')
     setEcran('joueurs')
@@ -107,6 +106,11 @@ export default function App() {
     setParcours('local')
     setEnLigne(null)
     setEcran('accueil')
+  }
+  /** Réglages modifiés par le joueur : gardés pour la prochaine fois. */
+  function changerReglages(r: R) {
+    setReglages(r)
+    sauverReglages(r)
   }
   function lancer() {
     setManches(construirePartie(banque, participants, reglages))
@@ -235,13 +239,13 @@ export default function App() {
       return parcours === 'enligne' ? (
         <Reglages
           reglages={{ ...reglages, mode: 'famille' }}
-          onChange={setReglages}
+          onChange={changerReglages}
           onLancer={() => { setEnLigne({ role: 'hote' }); setEcran('enligne') }}
           onRetour={() => setEcran('enligne-choix')}
           libelleLancer="Créer la partie"
         />
       ) : (
-        <Reglages reglages={reglages} onChange={setReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
+        <Reglages reglages={reglages} onChange={changerReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
       )
     case 'jeu':
       return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={reglages} onFin={terminer} onQuitter={retourAccueil} />
@@ -288,6 +292,7 @@ export default function App() {
       return <Fin
           joueurs={participants}
           reponses={reponses}
+          tours={manches.flatMap((m) => m.tours)}
           record={record}
           defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
           gains={gains}

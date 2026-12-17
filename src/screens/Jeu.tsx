@@ -2,6 +2,11 @@ import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { QuestionCarte } from '../ui/QuestionCarte'
 import { scores } from '../game'
+import { NIVEAUX } from '../themes'
+import { jouer } from '../effets'
+import { Avatar } from '../ui/Avatar'
+import { BoutonSon } from '../ui/BoutonSon'
+import { BoutonQuitter } from '../ui/Quitter'
 import type { Joueur, Reglages, Reponse, ThemeId, Tour } from '../types'
 
 export interface Manche { manche: number; theme: ThemeId; tours: Tour[] }
@@ -17,6 +22,8 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
   const [t, setT] = useState(0)
   const [repondu, setRepondu] = useState(false)
   const [reponses, setReponses] = useState<Reponse[]>([])
+  /** À plusieurs sur un appareil : le joueur dont c'est le tour a pris l'appareil et touché « Je suis prêt ». */
+  const [pret, setPret] = useState(false)
 
   const manche = manches[m]
   const tour = manche.tours[t]
@@ -31,19 +38,48 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
       setT(0)
     } else return onFin(reponses)
     setRepondu(false)
+    setPret(false)
   }
 
   const solo = reglages.mode === 'solo'
   const libelleSuivant = dernierTour && derniereManche ? 'Voir les résultats 🏆' : solo || dernierTour ? 'Question suivante' : 'Joueur suivant'
   const prochain = !dernierTour ? joueurs.find((j) => j.id === manche.tours[t + 1].joueurId) : null
+  const passerAppareil = joueurs.length > 1 && !pret
+  // Avancement : questions déjà posées sur toute la partie.
+  const totalTours = manches.reduce((n, x) => n + x.tours.length, 0)
+  const faits = manches.slice(0, m).reduce((n, x) => n + x.tours.length, 0) + t + (repondu ? 1 : 0)
 
   return (
     <Ecran>
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
-        <button onClick={onQuitter} className="rounded-full bg-white px-3 py-2 shadow">✕ Quitter</button>
+        <BoutonQuitter onQuitter={onQuitter} aConfirmer={reponses.length > 0} />
         <span>{solo ? `Question ${m + 1}/${manches.length}` : `Manche ${m + 1}/${manches.length}`}</span>
+        <BoutonSon />
       </header>
+      <div
+        role="progressbar"
+        aria-label="Avancement de la partie"
+        aria-valuemin={0}
+        aria-valuemax={totalTours}
+        aria-valuenow={faits}
+        className="-mt-2 h-2 overflow-hidden rounded-full bg-indigo-100"
+      >
+        <div className="h-full rounded-full bg-indigo-500 transition-[width] duration-500" style={{ width: `${(faits / Math.max(1, totalTours)) * 100}%` }} />
+      </div>
 
+      {passerAppareil ? (
+        <section className="apparition flex flex-1 flex-col items-center justify-center gap-6 rounded-3xl bg-white p-8 text-center shadow">
+          <p className="text-lg font-bold text-indigo-900/60">{t === 0 ? `Manche ${m + 1}` : 'Au suivant !'}</p>
+          <Avatar joueur={joueur} taille="lg" />
+          <h2 className="text-3xl font-black">C'est au tour de {joueur.nom} !</h2>
+          <p className="text-indigo-900/70">
+            Niveau {joueur.niveau} · {NIVEAUX[joueur.niveau - 1].nom}
+            <br />
+            Prends l'appareil, puis touche le bouton quand tu es prêt.
+          </p>
+          <Bouton autoFocus className="w-full max-w-xs" onClick={() => { jouer('pret'); setPret(true) }}>Je suis prêt 👍</Bouton>
+        </section>
+      ) : (
       <QuestionCarte
         key={`${m}-${t}`}
         tour={tour}
@@ -55,6 +91,7 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
           setRepondu(true)
         }}
       />
+      )}
 
       {repondu && (
         <section className="flex flex-col gap-4">

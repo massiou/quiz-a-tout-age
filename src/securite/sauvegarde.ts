@@ -17,6 +17,8 @@ export const CLES = {
   questionsPerso: 'quiz.questionsPerso',
 } as const
 type Cle = keyof typeof CLES
+/** Préférences de l'appareil (réglages, son) : effacées avec le reste, mais pas sauvegardées. */
+const PREFERENCES = ['quiz.reglages', 'quiz.son']
 
 export const TAILLE_MAX = 5 * 1024 * 1024
 const APP = 'quiz-a-tout-age'
@@ -165,7 +167,7 @@ export function restaurer(donnees: Partial<Record<Cle, unknown>>) {
 
 /** Efface toutes les données du jeu sur cet appareil (le code parental est gardé). */
 export function effacerTout() {
-  for (const cle of Object.values(CLES)) localStorage.removeItem(cle)
+  for (const cle of [...Object.values(CLES), ...PREFERENCES]) localStorage.removeItem(cle)
   for (let i = sessionStorage.length - 1; i >= 0; i--) {
     const k = sessionStorage.key(i)
     if (k?.startsWith('quiz.')) sessionStorage.removeItem(k)
