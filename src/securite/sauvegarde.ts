@@ -1,4 +1,4 @@
-import { AVATARS } from '../themes'
+import { AVATARS, THEME_IDS } from '../themes'
 import { AVATARS_A_GAGNER, COULEURS } from '../recompenses'
 import { nettoyerPseudo } from './pseudo'
 import type { Joueur, PartieJouee, Question, ThemeId } from '../types'
@@ -30,7 +30,6 @@ export interface Sauvegarde {
   donnees: Partial<Record<Cle, unknown>>
 }
 
-const THEME_IDS: ThemeId[] = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement']
 export const TOUS_AVATARS = new Set([...AVATARS, ...AVATARS_A_GAGNER.map((a) => a.avatar)])
 const ID = /^[A-Za-z0-9_-]{1,64}$/
 
@@ -97,6 +96,7 @@ export function questionValide(x: unknown): x is Question {
   if (!texte(x.question, 500) || !texte(x.explication, 2000) || typeof x.valide !== 'boolean') return false
   if (x.image != null && !texte(x.image, 40)) return false
   if (x.source != null && !(texte(x.source, 300) && (/^https:\/\//.test(x.source) || !/^[a-z][a-z0-9+.-]*:/i.test(x.source)))) return false
+  if (x.date != null && !(typeof x.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x.date))) return false
   if (x.verif != null && !(Array.isArray(x.verif) && x.verif.every((v) => texte(v, 100)))) return false
   if (x.type === 'qcm') return Array.isArray(x.choix) && x.choix.length >= 2 && x.choix.length <= 6 && x.choix.every((c) => texte(c, 200)) && entier(x.reponse, 0, x.choix.length - 1)
   if (x.type === 'vf') return typeof x.reponse === 'boolean'

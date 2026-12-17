@@ -2,6 +2,13 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Questions du jour
+
+- Nouveau thème **📰 Actualité** : chaque matin, 5 nouvelles questions, une par niveau, publiées automatiquement.
+- Niveaux 1 à 3 : culture de leur âge liée au moment (saisons, fêtes, films et sport pour enfants). Niveaux 4 et 5 : faits d'actualité des derniers jours. Aucun sujet violent ou angoissant.
+- Chaque question est datée, sourcée dans Wikipédia et vérifiée automatiquement avant publication. Les questions des 30 derniers jours sortent en priorité.
+- Règles suivies par la tâche quotidienne : [docs/questions-du-jour.md](docs/questions-du-jour.md).
+
 ## Confort de jeu
 
 - **Passer l'appareil** : à plusieurs sur un même téléphone, un écran « C'est au tour de Léa ! » s'affiche avant chaque question. La question et le chrono ne démarrent qu'au « Je suis prêt », et le joueur suivant ne voit pas la correction du précédent.

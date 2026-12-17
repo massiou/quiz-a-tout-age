@@ -36,7 +36,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
           <button onClick={() => onAller('apropos')} className="rounded-full bg-white px-4 py-2 font-bold shadow">ℹ️ À propos</button>
         </nav>
         <p className="text-sm text-indigo-900/50">
-          {nbQuestions} questions · 6 thèmes · 5 niveaux · sources Wikipédia ·{' '}
+          {nbQuestions} questions · {THEMES.length} thèmes · 5 niveaux · sources Wikipédia ·{' '}
           <button onClick={() => onAller('confidentialite')} className="underline">Confidentialité</button>
         </p>
       </div>

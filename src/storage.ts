@@ -79,12 +79,19 @@ export const REGLAGES_PAR_DEFAUT: ReglagesGardes = {
   lectureAuto: true,
   bonusRapidite: false,
 }
+/** Thèmes qui existaient avant que les réglages ne gardent la liste des thèmes connus. */
+const THEMES_AVANT_ACTUALITE = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement']
 /** Relit les réglages gardés ; chaque valeur abîmée ou inconnue est remplacée par celle par défaut. */
 export function chargerReglages(): ReglagesGardes {
   const brut = lire<Record<string, unknown>>(CLE_REGLAGES, {})
   const d = REGLAGES_PAR_DEFAUT
   const ids = THEMES.map((t) => t.id as string)
   const themes = Array.isArray(brut?.themes) ? (brut.themes.filter((t) => ids.includes(t as string)) as ThemeId[]) : []
+  // Un thème ajouté depuis la dernière partie (ex. Actualité) est coché si tous les thèmes connus l'étaient.
+  const connus = Array.isArray(brut?.themesConnus) ? (brut.themesConnus as string[]) : THEMES_AVANT_ACTUALITE
+  if (connus.every((t) => !ids.includes(t) || themes.includes(t as ThemeId))) {
+    for (const t of ids) if (!connus.includes(t) && !themes.includes(t as ThemeId)) themes.push(t as ThemeId)
+  }
   const bool = (v: unknown, defaut: boolean) => (typeof v === 'boolean' ? v : defaut)
   return {
     manches: [5, 10, 15].includes(brut?.manches as number) ? (brut.manches as number) : d.manches,
@@ -100,6 +107,7 @@ export function sauverReglages(r: Reglages) {
     // En solo, la partie fait toujours 10 questions : on garde le nombre de manches choisi en famille.
     manches: r.mode === 'famille' ? r.manches : avant.manches,
     themes: r.themes,
+    themesConnus: THEMES.map((t) => t.id),
     chrono: r.chrono,
     lectureAuto: r.lectureAuto,
     bonusRapidite: r.bonusRapidite,

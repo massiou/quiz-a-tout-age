@@ -1,4 +1,4 @@
-export type ThemeId = 'maths' | 'francais' | 'histoire-geo' | 'sciences' | 'nature' | 'divertissement'
+export type ThemeId = 'maths' | 'francais' | 'histoire-geo' | 'sciences' | 'nature' | 'divertissement' | 'actualite'
 export type Niveau = 1 | 2 | 3 | 4 | 5
 
 interface QuestionBase {
@@ -12,6 +12,8 @@ interface QuestionBase {
   source?: string
   /** Mots qui doivent figurer dans l'article source (vérification automatique). */
   verif?: string[]
+  /** Questions d'actualité : jour de publication (AAAA-MM-JJ). */
+  date?: string
   valide: boolean
 }
 export interface QuestionQcm extends QuestionBase { type: 'qcm'; choix: string[]; reponse: number }
