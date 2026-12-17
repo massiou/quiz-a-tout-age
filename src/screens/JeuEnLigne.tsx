@@ -413,7 +413,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
   const derniere = vue.manche === vue.total
 
   return (
-    <Ecran>
+    <Ecran large>
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
         {quitter}
         <span>Manche {vue.manche}/{vue.total}</span>

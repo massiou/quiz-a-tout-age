@@ -7,6 +7,7 @@ import { jouer } from '../effets'
 import { Avatar } from '../ui/Avatar'
 import { BoutonSon } from '../ui/BoutonSon'
 import { BoutonQuitter } from '../ui/Quitter'
+import { useToucheSuivant } from '../ui/clavier'
 import type { Joueur, Reglages, Reponse, ThemeId, Tour } from '../types'
 
 export interface Manche { manche: number; theme: ThemeId; tours: Tour[] }
@@ -41,6 +42,8 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
     setPret(false)
   }
 
+  useToucheSuivant(repondu, suivant)
+
   const solo = reglages.mode === 'solo'
   const libelleSuivant = dernierTour && derniereManche ? 'Voir les résultats 🏆' : solo || dernierTour ? 'Question suivante' : 'Joueur suivant'
   const prochain = !dernierTour ? joueurs.find((j) => j.id === manche.tours[t + 1].joueurId) : null
@@ -50,7 +53,7 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
   const faits = manches.slice(0, m).reduce((n, x) => n + x.tours.length, 0) + t + (repondu ? 1 : 0)
 
   return (
-    <Ecran>
+    <Ecran large>
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
         <BoutonQuitter onQuitter={onQuitter} aConfirmer={reponses.length > 0} />
         <span>{solo ? `Question ${m + 1}/${manches.length}` : `Manche ${m + 1}/${manches.length}`}</span>
@@ -105,8 +108,9 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
             </ul>
           )}
 
-          <Bouton onClick={suivant}>
+          <Bouton onClick={suivant} className="lg:self-center lg:w-full lg:max-w-md">
             {libelleSuivant}
+            <span className="hidden text-base font-normal opacity-80 pointer-fine:inline"> (Entrée)</span>
             {prochain && <span className="block text-sm font-normal opacity-80">Passe l'appareil à {prochain.avatar} {prochain.nom}</span>}
           </Bouton>
         </section>

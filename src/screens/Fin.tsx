@@ -42,7 +42,7 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
   }, [])
 
   return (
-    <Ecran titre={solo ? 'Résultat' : 'Fin de partie'}>
+    <Ecran large={!solo} titre={solo ? 'Résultat' : 'Fin de partie'}>
       {fete && <Confettis />}
       {solo ? (
         <div className="rounded-3xl bg-white p-6 text-center shadow">
@@ -61,7 +61,7 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
         </div>
       )}
 
-      <ul className="flex flex-col gap-3">
+      <ul className="flex flex-col gap-3 lg:grid lg:grid-cols-2 lg:items-start lg:gap-4">
         {classement.map((s) => {
           const rang = classement.findIndex((x) => x.points === s.points)
           return (
@@ -101,7 +101,7 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
       </ul>
 
       <div className="flex justify-end"><BoutonSon /></div>
-      <div className="mt-auto flex flex-col gap-3">
+      <div className="mt-auto flex flex-col gap-3 lg:flex-row lg:justify-center lg:gap-4 lg:[&>*]:min-w-64">
         {defi && defi.scores[0] && (
           <BoutonPartageDefi defi={defi} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
         )}
