@@ -4,7 +4,7 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 ## Questions du jour
 
-- Nouveau thème **📰 Actualité** : chaque matin, 5 nouvelles questions, une par niveau, publiées automatiquement.
+- Nouveau thème **📰 Actualité** : chaque matin, 50 nouvelles questions, 10 par niveau, publiées automatiquement.
 - Niveaux 1 à 3 : culture de leur âge liée au moment (saisons, fêtes, films et sport pour enfants). Niveaux 4 et 5 : faits d'actualité des derniers jours. Aucun sujet violent ou angoissant.
 - Chaque question est datée, sourcée dans Wikipédia et vérifiée automatiquement avant publication. Les questions des 30 derniers jours sortent en priorité.
 - Règles suivies par la tâche quotidienne : [docs/questions-du-jour.md](docs/questions-du-jour.md).

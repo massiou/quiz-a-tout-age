@@ -1,12 +1,12 @@
 // Aide pour les questions du jour : liste les faits des derniers jours tirés des pages Wikipédia
 // « Décembre 2026 », « Novembre 2026 »… et les sources déjà utilisées dans src/data/actualite.json.
 //
-//   NODE_USE_ENV_PROXY=1 node scripts/actualite-evenements.mjs [jours=10]
+//   NODE_USE_ENV_PROXY=1 node scripts/actualite-evenements.mjs [jours=30]
 import { readFileSync } from 'node:fs'
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
 const UA = 'QuizVerifier/1.0 (verification de faits pour un quiz educatif; Node.js fetch)'
-const jours = Number(process.argv[2] ?? 10)
+const jours = Number(process.argv[2] ?? 30)
 const maintenant = new Date()
 
 const pages = new Set()
@@ -51,4 +51,4 @@ for (const titre of pages) {
 
 const deja = JSON.parse(readFileSync(new URL('../src/data/actualite.json', import.meta.url), 'utf8'))
 console.log('\n### Déjà utilisé (ne pas reprendre le même fait)')
-for (const q of deja.slice(-60)) console.log(`${q.date} n${q.niveau} ${q.source} — ${q.question}`)
+for (const q of deja.slice(-400)) console.log(`${q.date} n${q.niveau} ${q.source} — ${q.question}`)

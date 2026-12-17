@@ -1,6 +1,6 @@
 # Questions du jour (thème 📰 Actualité)
 
-Chaque matin, une tâche programmée ajoute **5 questions, une par niveau**, à `src/data/actualite.json`, puis les publie directement sur `main` (le site se redéploie tout seul). Cette page est la consigne que suit la tâche ; on peut la modifier pour changer ses règles.
+Chaque matin, une tâche programmée ajoute **50 questions, 10 par niveau**, à `src/data/actualite.json`, puis les publie directement sur `main` (le site se redéploie tout seul). Cette page est la consigne que suit la tâche ; on peut la modifier pour changer ses règles.
 
 ## Ce qu'on pose à chaque niveau
 
@@ -9,8 +9,8 @@ Chaque matin, une tâche programmée ajoute **5 questions, une par niveau**, à 
 | 1 Pousse | 4–6 ans | Culture de leur âge, liée au moment : saison, fête du calendrier, animaux, contes et dessins animés connus. **Pas d'actualité.** |
 | 2 Explorateur | 7–8 ans | Idem, un cran plus dur : fêtes et traditions, saisons, sport ou film pour enfants du moment. |
 | 3 Aventurier | 9–11 ans | Culture de leur âge liée au moment ; un fait d'actualité seulement s'il est joyeux et facile (sport, espace, film pour enfants, record). |
-| 4 Expert | 12–15 ans | Actualité des 10 derniers jours : sport, sciences, espace, culture, environnement, grandes rencontres internationales. |
-| 5 Maître | 16 ans et + | Actualité des 10 derniers jours, y compris politique et international (élections, sommets, nominations). |
+| 4 Expert | 12–15 ans | Actualité des 30 derniers jours : sport, sciences, espace, culture, environnement, grandes rencontres internationales. Pour compléter : éphéméride du jour (page Wikipédia « 18 décembre »…) et culture liée au moment. |
+| 5 Maître | 16 ans et + | Actualité des 30 derniers jours, y compris politique et international (élections, sommets, nominations). Pour compléter : éphéméride du jour et culture liée au moment. |
 
 ## Sujets interdits (tous niveaux)
 
@@ -21,13 +21,14 @@ Morts, attentats, fusillades, guerres et combats, catastrophes avec victimes, ac
 - Faits d'actualité : pages Wikipédia du mois (« Décembre 2026 »…) et articles liés. `NODE_USE_ENV_PROXY=1 node scripts/actualite-evenements.mjs` les liste, avec les questions déjà posées.
 - Culture et saisons : articles Wikipédia classiques (Noël, Solstice, Galette des rois, Renne…).
 - `source` = lien `https://fr.wikipedia.org/wiki/…` ; `verif` = 1 à 3 mots présents dans l'article qui confirment la réponse.
-- Ne pas reposer un fait déjà utilisé (voir la fin de la sortie du script ou `actualite.json`).
+- Ne pas reposer une question déjà posée (voir `actualite.json`). Un même fait peut servir à plusieurs questions si elles demandent des choses différentes (lieu, date, vainqueur…), au plus 3 par fait et par niveau.
+- Varier les sujets dans la journée : pas plus de 3 questions du même sujet par niveau.
 
 ## Format
 
 ```json
 {
-  "id": "act-AAAAMMJJ-N",          // N = niveau
+  "id": "act-AAAAMMJJ-N-K",        // N = niveau, K = 1 à 10
   "theme": "actualite",
   "niveau": N,
   "date": "AAAA-MM-JJ",           // jour de publication
