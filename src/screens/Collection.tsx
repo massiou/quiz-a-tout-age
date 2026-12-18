@@ -37,6 +37,9 @@ export function CarteProgression({ progression }: { progression: Progression }) 
                   {t.emoji} <span className="hidden sm:inline">{t.nom}</span>
                 </th>
                 {NIVEAUX.map((n) => {
+                  if (n.niveau < (t.niveauMin ?? 1)) {
+                    return <td key={n.niveau} title={`${t.nom} : à partir du niveau ${t.niveauMin}`} className="rounded-lg py-1.5 text-sm leading-none text-indigo-900/30">—</td>
+                  }
                   const bonnes = progression.carte[cleCase(t.id, n.niveau)] ?? 0
                   const e = etoilesCase(bonnes)
                   const suivant = PALIERS_ETOILES[e]

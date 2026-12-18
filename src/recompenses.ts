@@ -76,7 +76,8 @@ export function depuisHistorique(parties: readonly PartieJouee[]): Progression {
 /** Bonnes réponses qu'il faut dans une case (thème × niveau) pour 1, 2 et 3 étoiles. */
 export const PALIERS_ETOILES = [3, 10, 25] as const
 export const etoilesCase = (bonnes: number) => PALIERS_ETOILES.filter((s) => bonnes >= s).length
-export const ETOILES_MAX = THEMES.length * NIVEAUX.length * PALIERS_ETOILES.length
+// Les cases d'un thème réservé aux grands (ex. NBA, niveau 5) ne comptent qu'à partir de son niveau.
+export const ETOILES_MAX = THEMES.reduce((s, t) => s + NIVEAUX.filter((n) => n.niveau >= (t.niveauMin ?? 1)).length, 0) * PALIERS_ETOILES.length
 
 export function totalEtoiles(p: Progression): number {
   return Object.values(p.carte).reduce((s, b) => s + etoilesCase(b), 0)

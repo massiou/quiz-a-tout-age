@@ -24,11 +24,11 @@ Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est e
 
 Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
 
-## Thème NBA
+## Thème NBA (16 ans et plus)
 
-- Nouveau thème **🏀 NBA** : 202 questions, de 30 à 60 par niveau (60 au niveau 5).
-- **Pour les petits** : les animaux des équipes (Bulls, Raptors, Hornets…), le panier, le dribble, le dunk. **Pour les grands** : l'histoire de la ligue depuis 1946, les records (100 points de Chamberlain, 11 titres de Bill Russell, triples-doubles), les déménagements de franchises, les Français en NBA (Parker, Gobert, Wembanyama, Risacher).
-- **Questions récentes** : titres du Thunder (2025) et des Knicks (2026), MVP de Shai Gilgeous-Alexander, Wembanyama meilleur défenseur 2026, draft 2026, NBA Cup jusqu'à celle de décembre 2026.
+- Nouveau thème **🏀 NBA** : 206 questions, **toutes de niveau 5**. Le thème est marqué « Niveau 5 seulement » dans les réglages ; en famille, un joueur plus jeune reçoit à la place une question d'un autre thème choisi, et ses cases NBA de la carte des étoiles sont grisées (`niveauMin` dans `src/themes.ts`).
+- **Historique** : naissance de la ligue en 1946, fusion avec l'ABA, franchises déménagées, records (100 points de Chamberlain, 81 de Kobe, 11 titres de Bill Russell, Stockton, triples-doubles), grandes équipes (Celtics des années 1960, Bad Boys, Bulls, Spurs, Warriors), drafts célèbres, Français en NBA.
+- **Récent** : titres du Thunder (2025) et des Knicks (2026), MVP de Shai Gilgeous-Alexander, Wembanyama meilleur défenseur 2026, draft 2026, trophées 2026, NBA Cup jusqu'à celle de décembre 2026.
 - Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`), y compris les statistiques. Les questions n'ont pas encore été relues par un humain.
 - Les joueurs qui avaient coché tous les thèmes retrouvent NBA coché ; les autres gardent leur sélection.
 
