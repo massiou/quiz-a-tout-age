@@ -3700,5 +3700,2018 @@
     "verif": [
       "1993"
     ]
+  },
+  {
+    "id": "spo-1-0030",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi joue-t-on au football ?",
+    "choix": [
+      "Une raquette",
+      "Un ballon",
+      "Un club"
+    ],
+    "reponse": 1,
+    "explication": "On frappe le ballon avec les pieds.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "ballon"
+    ]
+  },
+  {
+    "id": "spo-1-0031",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport se pratique sur la neige avec deux planches ?",
+    "choix": [
+      "Le tennis",
+      "Le surf",
+      "Le ski"
+    ],
+    "reponse": 2,
+    "explication": "On descend les pistes en hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ski",
+    "verif": [
+      "neige"
+    ]
+  },
+  {
+    "id": "spo-1-0032",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au tennis, on frappe la balle avec une raquette.",
+    "reponse": true,
+    "explication": "La balle doit passer au-dessus du filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "raquette"
+    ]
+  },
+  {
+    "id": "spo-1-0033",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle médaille reçoit le gagnant aux Jeux olympiques ?",
+    "choix": [
+      "La médaille d'or",
+      "La médaille de bronze",
+      "La médaille d'argent"
+    ],
+    "reponse": 0,
+    "explication": "Le deuxième reçoit l'argent, le troisième le bronze.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9daille_olympique",
+    "verif": [
+      "or"
+    ]
+  },
+  {
+    "id": "spo-1-0034",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le gardien de but peut prendre le ballon avec les mains dans sa surface.",
+    "reponse": true,
+    "explication": "Les autres joueurs n'ont pas le droit d'utiliser leurs mains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gardien_de_but_(football)",
+    "verif": [
+      "mains"
+    ]
+  },
+  {
+    "id": "spo-1-0035",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quoi glisse-t-on en patinage ?",
+    "choix": [
+      "Le sable",
+      "L'herbe",
+      "La glace"
+    ],
+    "reponse": 2,
+    "explication": "Les patins ont une lame en métal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patinage",
+    "verif": [
+      "glace"
+    ]
+  },
+  {
+    "id": "spo-2-0026",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quelle forme est le ballon de rugby ?",
+    "choix": [
+      "Rond",
+      "Carré",
+      "Ovale"
+    ],
+    "reponse": 2,
+    "explication": "On l'appelle aussi le ballon ovale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "ovale"
+    ]
+  },
+  {
+    "id": "spo-2-0027",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel maillot porte le premier du classement général du Tour de France ?",
+    "choix": [
+      "Le maillot jaune",
+      "Le maillot à pois",
+      "Le maillot vert"
+    ],
+    "reponse": 0,
+    "explication": "Le maillot à pois récompense le meilleur grimpeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+    "verif": [
+      "Tour de France"
+    ]
+  },
+  {
+    "id": "spo-2-0028",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la ligne d'arrivée d'une course ?",
+    "choix": [
+      "Le départ",
+      "Le virage",
+      "L'arrivée"
+    ],
+    "reponse": 2,
+    "explication": "Le premier à franchir la ligne d'arrivée gagne.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "spo-2-0029",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au football, que montre l'arbitre pour expulser un joueur ?",
+    "choix": [
+      "Un carton rouge",
+      "Un carton vert",
+      "Un carton jaune"
+    ],
+    "reponse": 0,
+    "explication": "Le carton jaune est un avertissement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carton_rouge",
+    "verif": [
+      "expuls"
+    ]
+  },
+  {
+    "id": "spo-2-0030",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le skateboard est devenu un sport olympique.",
+    "reponse": true,
+    "explication": "Il a fait son entrée aux Jeux de Tokyo en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skateboard_aux_Jeux_olympiques",
+    "verif": [
+      "Tokyo"
+    ]
+  },
+  {
+    "id": "spo-3-0027",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la mascotte des Jeux olympiques de Paris 2024 ?",
+    "choix": [
+      "Les Coqs",
+      "Les Marianne",
+      "Les Phryges",
+      "Les Gaulois"
+    ],
+    "reponse": 2,
+    "explication": "Elles ont la forme d'un bonnet phrygien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phryges",
+    "verif": [
+      "bonnet phrygien"
+    ]
+  },
+  {
+    "id": "spo-3-0028",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de points vaut un panier marqué de loin, derrière la ligne, au basket ?",
+    "choix": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "reponse": 1,
+    "explication": "Un panier normal vaut 2 points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panier_%C3%A0_trois_points",
+    "verif": [
+      "trois points"
+    ]
+  },
+  {
+    "id": "spo-3-0029",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de temps dure un round de boxe professionnelle masculine ?",
+    "choix": [
+      "1 minute",
+      "3 minutes",
+      "10 minutes",
+      "5 minutes"
+    ],
+    "reponse": 1,
+    "explication": "Les rounds sont séparés par une minute de repos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boxe_anglaise",
+    "verif": [
+      "trois minutes"
+    ]
+  },
+  {
+    "id": "spo-3-0030",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un tatami ?",
+    "choix": [
+      "La natation",
+      "Le cyclisme",
+      "Le tennis",
+      "Le judo"
+    ],
+    "reponse": 3,
+    "explication": "C'est un tapis traditionnel japonais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tatami",
+    "verif": [
+      "judo"
+    ]
+  },
+  {
+    "id": "spo-3-0031",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom du célèbre stade du FC Barcelone ?",
+    "choix": [
+      "Old Trafford",
+      "Santiago Bernabéu",
+      "Le Camp Nou",
+      "San Siro"
+    ],
+    "reponse": 2,
+    "explication": "C'est l'un des plus grands stades d'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camp_Nou",
+    "verif": [
+      "Barcelone"
+    ]
+  },
+  {
+    "id": "spo-3-0032",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Au tennis, comment s'appelle un service gagnant que l'adversaire ne touche pas ?",
+    "choix": [
+      "Un lob",
+      "Un smash",
+      "Un revers",
+      "Un ace"
+    ],
+    "reponse": 3,
+    "explication": "Le mot vient de l'anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ace_(tennis)",
+    "verif": [
+      "service"
+    ]
+  },
+  {
+    "id": "spo-3-0033",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de points faut-il pour gagner un set de tennis de table ?",
+    "choix": [
+      "10",
+      "11",
+      "15",
+      "21"
+    ],
+    "reponse": 1,
+    "explication": "Il faut aussi deux points d'écart.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis_de_table",
+    "verif": [
+      "11 points"
+    ]
+  },
+  {
+    "id": "spo-3-0034",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le judo a été inventé au Japon.",
+    "reponse": true,
+    "explication": "Jigoro Kano l'a créé en 1882.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "Jigoro Kano"
+    ]
+  },
+  {
+    "id": "spo-3-0035",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le surnom de l'équipe de France de rugby ?",
+    "choix": [
+      "Le XV de France",
+      "Les All Blacks",
+      "Les Springboks",
+      "Les Bleus du ballon"
+    ],
+    "reponse": 0,
+    "explication": "Les joueurs portent un maillot bleu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_rugby_%C3%A0_XV",
+    "verif": [
+      "XV de France"
+    ]
+  },
+  {
+    "id": "spo-3-0036",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport s'illustre Teddy Riner ?",
+    "choix": [
+      "Le judo",
+      "La lutte",
+      "Le karaté",
+      "La boxe"
+    ],
+    "reponse": 0,
+    "explication": "Il a remporté plusieurs titres olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+    "verif": [
+      "judo"
+    ]
+  },
+  {
+    "id": "spo-3-0037",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel sport pratique Victor Wembanyama ?",
+    "choix": [
+      "Le football",
+      "Le basket-ball",
+      "Le volley-ball",
+      "Le handball"
+    ],
+    "reponse": 1,
+    "explication": "Il a été choisi en premier lors de la draft NBA 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "NBA"
+    ]
+  },
+  {
+    "id": "spo-3-0038",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de quilles faut-il renverser au bowling ?",
+    "choix": [
+      "10",
+      "9",
+      "6",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Les tomber toutes d'un coup s'appelle un strike.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bowling",
+    "verif": [
+      "dix quilles"
+    ]
+  },
+  {
+    "id": "spo-3-0039",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le sport national du Japon, où deux lutteurs très lourds s'affrontent ?",
+    "reponse": "sumo",
+    "variantes": [
+      "le sumo"
+    ],
+    "explication": "Le combat a lieu dans un cercle appelé dohyō.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sumo",
+    "verif": [
+      "dohyō"
+    ]
+  },
+  {
+    "id": "spo-3-0040",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En escalade, comment appelle-t-on la discipline sur des blocs bas sans corde ?",
+    "choix": [
+      "Le bloc",
+      "La vitesse",
+      "Le rappel",
+      "La difficulté"
+    ],
+    "reponse": 0,
+    "explication": "On grimpe au-dessus d'un tapis épais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bloc_(escalade)"
+  },
+  {
+    "id": "spo-4-0029",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel coureur kényan a été le premier à courir un marathon en moins de 2 heures (hors record officiel) ?",
+    "choix": [
+      "Eliud Kipchoge",
+      "Haile Gebreselassie",
+      "Paul Tergat",
+      "Kenenisa Bekele"
+    ],
+    "reponse": 0,
+    "explication": "Il a couru en 1 h 59 min 40 s à Vienne en 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eliud_Kipchoge",
+    "verif": [
+      "Vienne"
+    ]
+  },
+  {
+    "id": "spo-4-0030",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel club de football a remporté le plus de Ligues des champions ?",
+    "choix": [
+      "L'AC Milan",
+      "Le Real Madrid",
+      "Le FC Barcelone",
+      "Le Bayern Munich"
+    ],
+    "reponse": 1,
+    "explication": "Il en a remporté quinze, dont six depuis 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Real_Madrid_CF",
+    "verif": [
+      "Ligue des champions"
+    ]
+  },
+  {
+    "id": "spo-4-0031",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve le stade de Wembley ?",
+    "choix": [
+      "Liverpool",
+      "Birmingham",
+      "Manchester",
+      "Londres"
+    ],
+    "reponse": 3,
+    "explication": "Il accueille les finales de la Coupe d'Angleterre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stade_de_Wembley",
+    "verif": [
+      "Londres"
+    ]
+  },
+  {
+    "id": "spo-4-0032",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel tennisman suisse a remporté 20 titres du Grand Chelem et 8 Wimbledon ?",
+    "choix": [
+      "Marc Rosset",
+      "Roger Federer",
+      "Martina Hingis",
+      "Stan Wawrinka"
+    ],
+    "reponse": 1,
+    "explication": "Il a pris sa retraite en 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roger_Federer",
+    "verif": [
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "spo-4-0033",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a remporté la Coupe du monde de rugby 2023 ?",
+    "choix": [
+      "La Nouvelle-Zélande",
+      "La France",
+      "L'Afrique du Sud",
+      "L'Irlande"
+    ],
+    "reponse": 2,
+    "explication": "Elle a battu la Nouvelle-Zélande 12-11 en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_2023",
+    "verif": [
+      "Afrique du Sud"
+    ]
+  },
+  {
+    "id": "spo-4-0034",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a organisé la Coupe du monde de rugby 2023 ?",
+    "choix": [
+      "L'Australie",
+      "L'Angleterre",
+      "Le Japon",
+      "La France"
+    ],
+    "reponse": 3,
+    "explication": "La finale s'est jouée au Stade de France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_2023",
+    "verif": [
+      "France"
+    ]
+  },
+  {
+    "id": "spo-4-0035",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de hockey sur glace sur la glace ?",
+    "choix": [
+      "6",
+      "7",
+      "5",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Cinq joueurs et un gardien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+    "verif": [
+      "six"
+    ]
+  },
+  {
+    "id": "spo-4-0036",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année ont eu lieu les premiers Jeux olympiques modernes ?",
+    "choix": [
+      "1896",
+      "1900",
+      "1856",
+      "1924"
+    ],
+    "reponse": 0,
+    "explication": "Ils se sont déroulés à Athènes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
+    "verif": [
+      "1896"
+    ]
+  },
+  {
+    "id": "spo-4-0037",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Au judo, quelle est la couleur de la plus haute ceinture habituelle des experts ?",
+    "choix": [
+      "Blanche",
+      "Noire",
+      "Marron",
+      "Rouge"
+    ],
+    "reponse": 1,
+    "explication": "Les très hauts gradés peuvent porter une ceinture rouge et blanche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "ceinture noire"
+    ]
+  },
+  {
+    "id": "spo-4-0038",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle joueuse française a remporté Roland-Garros en 2000 ?",
+    "choix": [
+      "Marion Bartoli",
+      "Caroline Garcia",
+      "Mary Pierce",
+      "Amélie Mauresmo"
+    ],
+    "reponse": 2,
+    "explication": "Elle a battu Conchita Martínez en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mary_Pierce",
+    "verif": [
+      "2000"
+    ]
+  },
+  {
+    "id": "spo-4-0039",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle tenniswoman française a gagné Wimbledon en 2013 ?",
+    "choix": [
+      "Mary Pierce",
+      "Marion Bartoli",
+      "Amélie Mauresmo",
+      "Kristina Mladenovic"
+    ],
+    "reponse": 1,
+    "explication": "Elle a battu Sabine Lisicki en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marion_Bartoli",
+    "verif": [
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "spo-4-0040",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le Tour de France se termine traditionnellement sur les Champs-Élysées.",
+    "reponse": true,
+    "explication": "Sauf en 2024, où il s'est terminé à Nice à cause des Jeux olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "Champs-Élysées"
+    ]
+  },
+  {
+    "id": "spo-4-0041",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a remporté l'Euro de football 2024 ?",
+    "choix": [
+      "L'Espagne",
+      "L'Angleterre",
+      "La France",
+      "L'Italie"
+    ],
+    "reponse": 0,
+    "explication": "Elle a battu l'Angleterre en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Championnat_d'Europe_de_football_2024",
+    "verif": [
+      "Espagne"
+    ]
+  },
+  {
+    "id": "spo-4-0042",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on une balle ovale et marque-t-on un « touchdown » ?",
+    "choix": [
+      "Le handball",
+      "Le football américain",
+      "Le baseball",
+      "Le rugby"
+    ],
+    "reponse": 1,
+    "explication": "Un touchdown vaut 6 points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football_am%C3%A9ricain",
+    "verif": [
+      "touchdown"
+    ]
+  },
+  {
+    "id": "spo-4-0043",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel athlète suédois détient le record du monde de saut à la perche ?",
+    "choix": [
+      "Renaud Lavillenie",
+      "Armand Duplantis",
+      "Sergueï Bubka",
+      "Sam Kendricks"
+    ],
+    "reponse": 1,
+    "explication": "Il a franchi plus de 6,20 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Armand_Duplantis",
+    "verif": [
+      "perche"
+    ]
+  },
+  {
+    "id": "spo-4-0044",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a gagné le plus de médailles aux Jeux de Paris 2024 ?",
+    "choix": [
+      "La France",
+      "Le Japon",
+      "La Chine",
+      "Les États-Unis"
+    ],
+    "reponse": 3,
+    "explication": "La France a fini cinquième au classement des médailles d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2024",
+    "verif": [
+      "États-Unis"
+    ]
+  },
+  {
+    "id": "spo-4-0045",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on au Vendée Globe ?",
+    "choix": [
+      "L'aviron",
+      "La natation",
+      "Le cyclisme",
+      "La voile"
+    ],
+    "reponse": 3,
+    "explication": "C'est un tour du monde en solitaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+    "verif": [
+      "voile"
+    ]
+  },
+  {
+    "id": "spo-4-0046",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la distance du sprint roi en athlétisme ?",
+    "choix": [
+      "60 mètres",
+      "100 mètres",
+      "200 mètres",
+      "400 mètres"
+    ],
+    "reponse": 1,
+    "explication": "Usain Bolt y détient le record du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/100_m%C3%A8tres_(athl%C3%A9tisme)",
+    "verif": [
+      "Bolt"
+    ]
+  },
+  {
+    "id": "spo-5-0028",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le record du monde du 100 mètres d'Usain Bolt ?",
+    "choix": [
+      "9 s 72",
+      "9 s 69",
+      "9 s 58",
+      "9 s 81"
+    ],
+    "reponse": 2,
+    "explication": "Il l'a établi à Berlin en 2009.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "verif": [
+      "9.58"
+    ]
+  },
+  {
+    "id": "spo-5-0029",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville Usain Bolt a-t-il établi son record du monde du 100 m en 2009 ?",
+    "choix": [
+      "Berlin",
+      "Kingston",
+      "Pékin",
+      "Londres"
+    ],
+    "reponse": 0,
+    "explication": "C'était lors des championnats du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "verif": [
+      "Berlin"
+    ]
+  },
+  {
+    "id": "spo-5-0030",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la hauteur du filet au volley-ball masculin ?",
+    "choix": [
+      "2,43 m",
+      "2,10 m",
+      "2,24 m",
+      "2,60 m"
+    ],
+    "reponse": 0,
+    "explication": "Chez les femmes, il est à 2,24 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "2.43"
+    ]
+  },
+  {
+    "id": "spo-5-0031",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la hauteur réglementaire d'un but de football ?",
+    "choix": [
+      "2,60 m",
+      "2,00 m",
+      "3,00 m",
+      "2,44 m"
+    ],
+    "reponse": 3,
+    "explication": "Il mesure 7,32 m de large.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/But_(football)",
+    "verif": [
+      "2.44"
+    ]
+  },
+  {
+    "id": "spo-5-0032",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien mesure un terrain de basket-ball FIBA en longueur ?",
+    "choix": [
+      "28 m",
+      "36 m",
+      "40 m",
+      "20 m"
+    ],
+    "reponse": 0,
+    "explication": "Il mesure 15 m de large.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terrain_de_basket-ball",
+    "verif": [
+      "28"
+    ]
+  },
+  {
+    "id": "spo-5-0033",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la distance d'un penalty au football ?",
+    "choix": [
+      "9,15 mètres",
+      "11 mètres",
+      "16,5 mètres",
+      "7 mètres"
+    ],
+    "reponse": 1,
+    "explication": "Le point de penalty est à 11 m de la ligne de but.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coup_de_pied_de_r%C3%A9paration",
+    "verif": [
+      "11"
+    ]
+  },
+  {
+    "id": "spo-5-0034",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de temps dure un match de basket NBA (temps réglementaire) ?",
+    "choix": [
+      "60 minutes",
+      "48 minutes",
+      "40 minutes",
+      "90 minutes"
+    ],
+    "reponse": 1,
+    "explication": "Quatre quarts-temps de 12 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/National_Basketball_Association",
+    "verif": [
+      "48"
+    ]
+  },
+  {
+    "id": "spo-5-0035",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le poids du poids lancé par les hommes en athlétisme ?",
+    "choix": [
+      "7,26 kg",
+      "5 kg",
+      "4 kg",
+      "10 kg"
+    ],
+    "reponse": 0,
+    "explication": "Les femmes lancent un poids de 4 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lancer_du_poids",
+    "verif": [
+      "7.26"
+    ]
+  },
+  {
+    "id": "spo-5-0036",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle athlète néerlandaise a remporté le marathon olympique de Paris 2024 ?",
+    "choix": [
+      "Sifan Hassan",
+      "Femke Bol",
+      "Lornah Kiplagat",
+      "Dafne Schippers"
+    ],
+    "reponse": 0,
+    "explication": "Elle a aussi gagné le bronze sur 5 000 m et sur 10 000 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sifan_Hassan",
+    "verif": [
+      "marathon"
+    ]
+  },
+  {
+    "id": "spo-5-0037",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle joueuse polonaise a remporté Roland-Garros en 2020, 2022, 2023 et 2024 ?",
+    "choix": [
+      "Aryna Sabalenka",
+      "Iga Świątek",
+      "Agnieszka Radwańska",
+      "Magda Linette"
+    ],
+    "reponse": 1,
+    "explication": "Elle a été numéro 1 mondiale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek",
+    "verif": [
+      "Roland-Garros"
+    ]
+  },
+  {
+    "id": "spo-5-0038",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur espagnol a remporté Roland-Garros 2024 ?",
+    "choix": [
+      "Alejandro Davidovich Fokina",
+      "Pablo Carreño Busta",
+      "Carlos Alcaraz",
+      "Rafael Nadal"
+    ],
+    "reponse": 2,
+    "explication": "Il a battu Alexander Zverev en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carlos_Alcaraz",
+    "verif": [
+      "2024"
+    ]
+  },
+  {
+    "id": "spo-5-0039",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe de football a remporté la Coupe du monde féminine 2023 ?",
+    "choix": [
+      "L'Angleterre",
+      "Les États-Unis",
+      "L'Espagne",
+      "La Suède"
+    ],
+    "reponse": 2,
+    "explication": "La finale a eu lieu à Sydney.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_f%C3%A9minine_de_football_2023",
+    "verif": [
+      "Espagne"
+    ]
+  },
+  {
+    "id": "spo-5-0040",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a accueilli les Jeux olympiques d'hiver de 1992 ?",
+    "choix": [
+      "Lillehammer",
+      "Albertville",
+      "Grenoble",
+      "Chamonix"
+    ],
+    "reponse": 1,
+    "explication": "La France a organisé trois Jeux d'hiver : Chamonix 1924, Grenoble 1968 et Albertville 1992.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1992",
+    "verif": [
+      "Albertville"
+    ]
+  },
+  {
+    "id": "spo-5-0041",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a accueilli les Jeux olympiques d'hiver de 1968 ?",
+    "choix": [
+      "Albertville",
+      "Chamonix",
+      "Grenoble",
+      "Innsbruck"
+    ],
+    "reponse": 2,
+    "explication": "Jean-Claude Killy y a gagné trois médailles d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1968",
+    "verif": [
+      "Grenoble"
+    ]
+  },
+  {
+    "id": "spo-5-0042",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel skieur français a remporté les trois épreuves alpines aux JO de Grenoble en 1968 ?",
+    "choix": [
+      "Jean-Claude Killy",
+      "Luc Alphand",
+      "Alexis Pinturault",
+      "Guy Périllat"
+    ],
+    "reponse": 0,
+    "explication": "Il a gagné la descente, le slalom et le slalom géant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Claude_Killy",
+    "verif": [
+      "1968"
+    ]
+  },
+  {
+    "id": "spo-5-0043",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel massif français accueillera les Jeux olympiques d'hiver de 2030 ?",
+    "choix": [
+      "Les Alpes françaises",
+      "Les Pyrénées",
+      "Le Jura",
+      "Les Vosges"
+    ],
+    "reponse": 0,
+    "explication": "Les épreuves se partageront entre Auvergne-Rhône-Alpes et Provence-Alpes-Côte d'Azur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_2030",
+    "verif": [
+      "Alpes françaises"
+    ]
+  },
+  {
+    "id": "spo-5-0044",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste slovène a remporté le Tour de France 2024 ?",
+    "choix": [
+      "Remco Evenepoel",
+      "Primož Roglič",
+      "Tadej Pogačar",
+      "Jonas Vingegaard"
+    ],
+    "reponse": 2,
+    "explication": "La même année, il a aussi gagné le Tour d'Italie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tadej_Poga%C4%8Dar",
+    "verif": [
+      "2024"
+    ]
+  },
+  {
+    "id": "spo-5-0045",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste français a gagné le Tour de France cinq fois, de 1978 à 1985 ?",
+    "choix": [
+      "Louison Bobet",
+      "Bernard Hinault",
+      "Laurent Fignon",
+      "Jacques Anquetil"
+    ],
+    "reponse": 1,
+    "explication": "Il était surnommé « le Blaireau ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bernard_Hinault",
+    "verif": [
+      "Blaireau"
+    ]
+  },
+  {
+    "id": "spo-5-0046",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel col pyrénéen est le plus souvent franchi par le Tour de France ?",
+    "choix": [
+      "L'Alpe d'Huez",
+      "Le Galibier",
+      "Le Tourmalet",
+      "L'Aubisque"
+    ],
+    "reponse": 2,
+    "explication": "Il culmine à 2 115 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Col_du_Tourmalet",
+    "verif": [
+      "Tour de France"
+    ]
+  },
+  {
+    "id": "spo-5-0047",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle montée des Alpes est célèbre pour ses 21 virages numérotés ?",
+    "choix": [
+      "La Madeleine",
+      "Le mont Ventoux",
+      "L'Alpe d'Huez",
+      "Le Galibier"
+    ],
+    "reponse": 2,
+    "explication": "Chaque virage porte le nom d'un vainqueur d'étape.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alpe_d'Huez",
+    "verif": [
+      "21 virages"
+    ]
+  },
+  {
+    "id": "spo-5-0048",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote brésilien, triple champion du monde de F1, est mort à Imola en 1994 ?",
+    "choix": [
+      "Emerson Fittipaldi",
+      "Ayrton Senna",
+      "Nelson Piquet",
+      "Rubens Barrichello"
+    ],
+    "reponse": 1,
+    "explication": "Il a remporté 41 Grands Prix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ayrton_Senna",
+    "verif": [
+      "Imola"
+    ]
+  },
+  {
+    "id": "spo-5-0049",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote britannique a remporté sept titres mondiaux de F1 ?",
+    "choix": [
+      "Jackie Stewart",
+      "Lewis Hamilton",
+      "Jenson Button",
+      "Nigel Mansell"
+    ],
+    "reponse": 1,
+    "explication": "Il égale ainsi Michael Schumacher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lewis_Hamilton",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "spo-5-0050",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle écurie de Formule 1 est italienne et rouge ?",
+    "choix": [
+      "Williams",
+      "McLaren",
+      "Ferrari",
+      "Red Bull"
+    ],
+    "reponse": 2,
+    "explication": "Elle est basée à Maranello.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scuderia_Ferrari",
+    "verif": [
+      "Maranello"
+    ]
+  },
+  {
+    "id": "spo-5-0051",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote néerlandais a été champion du monde de F1 de 2021 à 2024 ?",
+    "choix": [
+      "Lando Norris",
+      "Valtteri Bottas",
+      "Max Verstappen",
+      "Charles Leclerc"
+    ],
+    "reponse": 2,
+    "explication": "Il court pour Red Bull.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Max_Verstappen",
+    "verif": [
+      "Red Bull"
+    ]
+  },
+  {
+    "id": "spo-5-0052",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de basket américain a dépassé Kareem Abdul-Jabbar au record de points en NBA en 2023 ?",
+    "choix": [
+      "Kobe Bryant",
+      "Kevin Durant",
+      "Stephen Curry",
+      "LeBron James"
+    ],
+    "reponse": 3,
+    "explication": "Il est le meilleur marqueur de l'histoire de la NBA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/LeBron_James",
+    "verif": [
+      "Abdul-Jabbar"
+    ]
+  },
+  {
+    "id": "spo-5-0053",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Golden State Warriors a révolutionné le tir à trois points ?",
+    "choix": [
+      "Klay Thompson",
+      "Kevin Durant",
+      "Draymond Green",
+      "Stephen Curry"
+    ],
+    "reponse": 3,
+    "explication": "Il détient le record de paniers à trois points en NBA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stephen_Curry",
+    "verif": [
+      "trois points"
+    ]
+  },
+  {
+    "id": "spo-5-0054",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur argentin a marqué « la main de Dieu » en 1986 ?",
+    "choix": [
+      "Mario Kempes",
+      "Lionel Messi",
+      "Gabriel Batistuta",
+      "Diego Maradona"
+    ],
+    "reponse": 3,
+    "explication": "C'était en quart de finale contre l'Angleterre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diego_Maradona",
+    "verif": [
+      "main de Dieu"
+    ]
+  },
+  {
+    "id": "spo-5-0055",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel footballeur brésilien a remporté trois Coupes du monde ?",
+    "choix": [
+      "Ronaldo",
+      "Ronaldinho",
+      "Pelé",
+      "Garrincha"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné en 1958, 1962 et 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pel%C3%A9",
+    "verif": [
+      "1970"
+    ]
+  },
+  {
+    "id": "spo-5-0056",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur français a remporté trois Ballons d'or de suite, de 1983 à 1985 ?",
+    "choix": [
+      "Jean-Pierre Papin",
+      "Michel Platini",
+      "Raymond Kopa",
+      "Zinédine Zidane"
+    ],
+    "reponse": 1,
+    "explication": "Il jouait alors à la Juventus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michel_Platini",
+    "verif": [
+      "Ballon d'or"
+    ]
+  },
+  {
+    "id": "spo-5-0057",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel club français a remporté la Ligue des champions en 1993 ?",
+    "choix": [
+      "L'AS Monaco",
+      "Le Paris Saint-Germain",
+      "L'Olympique lyonnais",
+      "L'Olympique de Marseille"
+    ],
+    "reponse": 3,
+    "explication": "Basile Boli a marqué le but de la victoire contre le Milan AC.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l'UEFA_1992-1993",
+    "verif": [
+      "Boli"
+    ]
+  },
+  {
+    "id": "spo-5-0058",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel club a remporté la Ligue des champions 2025 face à l'Inter Milan ?",
+    "choix": [
+      "Le Real Madrid",
+      "Le FC Barcelone",
+      "Le Paris Saint-Germain",
+      "Le Bayern Munich"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné 5-0 en finale à Munich.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paris_Saint-Germain_Football_Club",
+    "verif": [
+      "2025"
+    ]
+  },
+  {
+    "id": "spo-5-0059",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trophée récompense le champion de France de rugby ?",
+    "choix": [
+      "Le bouclier de Brennus",
+      "La Calcutta Cup",
+      "Le trophée Giuseppe-Garibaldi",
+      "La coupe Webb Ellis"
+    ],
+    "reponse": 0,
+    "explication": "Il a été créé en 1892.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouclier_de_Brennus",
+    "verif": [
+      "1892"
+    ]
+  },
+  {
+    "id": "spo-5-0060",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de rugby néo-zélandais a révolutionné le poste d'ailier dans les années 1990 ?",
+    "choix": [
+      "Sean Fitzpatrick",
+      "Richie McCaw",
+      "Jonah Lomu",
+      "Dan Carter"
+    ],
+    "reponse": 2,
+    "explication": "Il mesurait 1,96 m pour près de 120 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jonah_Lomu",
+    "verif": [
+      "ailier"
+    ]
+  },
+  {
+    "id": "spo-5-0061",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épreuve d'athlétisme fait courir 3 000 m avec des haies et une rivière ?",
+    "choix": [
+      "Le relais 4 × 400 m",
+      "Le 3 000 m steeple",
+      "Le cross-country",
+      "Le 3 000 m haies basses"
+    ],
+    "reponse": 1,
+    "explication": "Les coureurs franchissent 28 barrières et 7 rivières.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/3_000_m%C3%A8tres_steeple",
+    "verif": [
+      "rivière"
+    ]
+  },
+  {
+    "id": "spo-5-0062",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois Teddy Riner a-t-il été champion olympique individuel (jusqu'en 2024) ?",
+    "choix": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "reponse": 2,
+    "explication": "En 2012, 2016 et 2024, chez les plus de 100 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+    "verif": [
+      "2024"
+    ]
+  },
+  {
+    "id": "spo-5-0063",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport la France est-elle championne olympique en 2024 avec Antoine Dupont ?",
+    "choix": [
+      "Le rugby à XV",
+      "Le rugby à sept",
+      "Le rugby à XIII",
+      "Le handball"
+    ],
+    "reponse": 1,
+    "explication": "C'était la première médaille d'or française dans cette discipline.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antoine_Dupont",
+    "verif": [
+      "rugby à sept"
+    ]
+  },
+  {
+    "id": "spo-5-0064",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport a été inventé par James Naismith en 1891 ?",
+    "choix": [
+      "Le volley-ball",
+      "Le football américain",
+      "Le handball",
+      "Le basket-ball"
+    ],
+    "reponse": 3,
+    "explication": "Il l'a imaginé pour occuper ses élèves l'hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Naismith",
+    "verif": [
+      "1891"
+    ]
+  },
+  {
+    "id": "spo-5-0065",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport a été inventé par William Morgan en 1895 ?",
+    "choix": [
+      "Le basket-ball",
+      "Le volley-ball",
+      "Le squash",
+      "Le badminton"
+    ],
+    "reponse": 1,
+    "explication": "Il l'appelait d'abord « mintonette ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "Morgan"
+    ]
+  },
+  {
+    "id": "spo-5-0066",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de golf américain a remporté 15 tournois majeurs ?",
+    "choix": [
+      "Arnold Palmer",
+      "Jack Nicklaus",
+      "Phil Mickelson",
+      "Tiger Woods"
+    ],
+    "reponse": 3,
+    "explication": "Jack Nicklaus en détient 18, le record.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tiger_Woods",
+    "verif": [
+      "15"
+    ]
+  },
+  {
+    "id": "spo-5-0067",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel navigateur français a remporté le Vendée Globe 2016-2017 en un peu plus de 74 jours ?",
+    "choix": [
+      "François Gabart",
+      "Michel Desjoyeaux",
+      "Charlie Dalin",
+      "Armel Le Cléac'h"
+    ],
+    "reponse": 3,
+    "explication": "Ce record a ensuite été battu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Armel_Le_Cl%C3%A9ac'h",
+    "verif": [
+      "Vendée Globe"
+    ]
+  },
+  {
+    "id": "spo-5-0068",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle nageuse américaine a remporté le 800 m nage libre à quatre Jeux olympiques de suite ?",
+    "choix": [
+      "Simone Manuel",
+      "Janet Evans",
+      "Katie Ledecky",
+      "Missy Franklin"
+    ],
+    "reponse": 2,
+    "explication": "De 2012 à 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Katie_Ledecky",
+    "verif": [
+      "800"
+    ]
+  },
+  {
+    "id": "spo-5-0069",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de polo sur le terrain ?",
+    "choix": [
+      "7",
+      "4",
+      "6",
+      "11"
+    ],
+    "reponse": 1,
+    "explication": "Chaque joueur monte un cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polo",
+    "verif": [
+      "quatre"
+    ]
+  },
+  {
+    "id": "spo-5-0070",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle escrimeuse française est surnommée « la Guêpe » ?",
+    "choix": [
+      "Ysaora Thibus",
+      "Manon Brunet",
+      "Astrid Guyart",
+      "Laura Flessel"
+    ],
+    "reponse": 3,
+    "explication": "Elle a été championne olympique d'épée en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laura_Flessel",
+    "verif": [
+      "Guêpe"
+    ]
+  },
+  {
+    "id": "spo-5-0071",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nageur australien était surnommé « la Torpille » ?",
+    "choix": [
+      "Kieren Perkins",
+      "Ian Thorpe",
+      "Mack Horton",
+      "Grant Hackett"
+    ],
+    "reponse": 1,
+    "explication": "Il a remporté cinq titres olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ian_Thorpe",
+    "verif": [
+      "Torpille"
+    ]
+  },
+  {
+    "id": "spo-5-0072",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays est l'escrimeur Áron Szilágyi, triple champion olympique de sabre ?",
+    "choix": [
+      "La Hongrie",
+      "La France",
+      "La Russie",
+      "L'Italie"
+    ],
+    "reponse": 0,
+    "explication": "La Hongrie a une grande tradition au sabre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%81ron_Szil%C3%A1gyi",
+    "verif": [
+      "Hongrie"
+    ]
+  },
+  {
+    "id": "spo-5-0073",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2020, disputés en 2021 ?",
+    "choix": [
+      "Pékin",
+      "Tokyo",
+      "Osaka",
+      "Séoul"
+    ],
+    "reponse": 1,
+    "explication": "Ils ont été reportés à cause du Covid-19.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2020",
+    "verif": [
+      "2021"
+    ]
+  },
+  {
+    "id": "spo-5-0074",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville accueillera les Jeux olympiques d'été de 2028 ?",
+    "choix": [
+      "Madrid",
+      "Los Angeles",
+      "Paris",
+      "Brisbane"
+    ],
+    "reponse": 1,
+    "explication": "Ce sera la troisième fois pour cette ville.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2028",
+    "verif": [
+      "Los Angeles"
+    ]
+  },
+  {
+    "id": "spo-5-0075",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville accueillera les Jeux olympiques d'été de 2032 ?",
+    "choix": [
+      "Berlin",
+      "Los Angeles",
+      "Doha",
+      "Brisbane"
+    ],
+    "reponse": 3,
+    "explication": "Ce sera la troisième fois pour l'Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2032",
+    "verif": [
+      "Brisbane"
+    ]
+  },
+  {
+    "id": "spo-5-0076",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays organise la Coupe du monde de football 2026 avec le Canada et le Mexique ?",
+    "choix": [
+      "Le Costa Rica",
+      "Le Brésil",
+      "L'Argentine",
+      "Les États-Unis"
+    ],
+    "reponse": 3,
+    "explication": "C'est la première avec 48 équipes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2026",
+    "verif": [
+      "48"
+    ]
+  },
+  {
+    "id": "spo-5-0077",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'équipes participent à la Coupe du monde de football 2026 ?",
+    "choix": [
+      "24",
+      "48",
+      "32",
+      "64"
+    ],
+    "reponse": 1,
+    "explication": "Il y en avait 32 de 1998 à 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2026",
+    "verif": [
+      "48"
+    ]
+  },
+  {
+    "id": "spo-5-0078",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du grand chelem de golf qui se joue à Augusta, en Géorgie ?",
+    "choix": [
+      "Le PGA Championship",
+      "Le Masters",
+      "L'US Open",
+      "L'Open britannique"
+    ],
+    "reponse": 1,
+    "explication": "Le vainqueur reçoit une veste verte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Masters_de_golf",
+    "verif": [
+      "veste verte"
+    ]
+  },
+  {
+    "id": "spo-5-0079",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport pratiquait le champion français Tony Estanguet ?",
+    "choix": [
+      "Le canoë",
+      "La natation",
+      "L'aviron",
+      "Le kayak de mer"
+    ],
+    "reponse": 0,
+    "explication": "Il a été triple champion olympique en canoë monoplace (slalom).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Estanguet",
+    "verif": [
+      "canoë"
+    ]
+  },
+  {
+    "id": "spo-5-0080",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a présidé le comité d'organisation des Jeux de Paris 2024 ?",
+    "choix": [
+      "Thierry Henry",
+      "Tony Estanguet",
+      "Teddy Riner",
+      "Marie-José Pérec"
+    ],
+    "reponse": 1,
+    "explication": "Il a été trois fois champion olympique de canoë.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Estanguet",
+    "verif": [
+      "Paris 2024"
+    ]
+  },
+  {
+    "id": "spo-5-0081",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste italien est surnommé « le Pirate » ?",
+    "choix": [
+      "Fausto Coppi",
+      "Vincenzo Nibali",
+      "Gino Bartali",
+      "Marco Pantani"
+    ],
+    "reponse": 3,
+    "explication": "Il a gagné le Giro et le Tour en 1998.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marco_Pantani",
+    "verif": [
+      "Pirate"
+    ]
+  },
+  {
+    "id": "spo-5-0082",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste italien, surnommé « le Campionissimo », a gagné cinq Tours d'Italie ?",
+    "choix": [
+      "Felice Gimondi",
+      "Marco Pantani",
+      "Fausto Coppi",
+      "Gino Bartali"
+    ],
+    "reponse": 2,
+    "explication": "Il a aussi gagné deux Tours de France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fausto_Coppi",
+    "verif": [
+      "Campionissimo"
+    ]
+  },
+  {
+    "id": "spo-5-0083",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course cycliste se termine traditionnellement à Milan ou à Rome et attribue un maillot rose ?",
+    "choix": [
+      "Milan-San Remo",
+      "Le Tour de Suisse",
+      "Le Tour d'Italie",
+      "La Vuelta"
+    ],
+    "reponse": 2,
+    "explication": "Le maillot rose rappelle la couleur du journal La Gazzetta dello Sport.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_d'Italie",
+    "verif": [
+      "maillot rose"
+    ]
+  },
+  {
+    "id": "spo-5-0084",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel maillot porte le leader du Tour d'Espagne ?",
+    "choix": [
+      "Le maillot jaune",
+      "Le maillot vert",
+      "Le maillot rouge",
+      "Le maillot rose"
+    ],
+    "reponse": 2,
+    "explication": "La course s'appelle aussi la Vuelta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_d'Espagne",
+    "verif": [
+      "maillot rouge"
+    ]
+  },
+  {
+    "id": "spo-5-0085",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de temps dure un match de handball (temps réglementaire) ?",
+    "choix": [
+      "90 minutes",
+      "80 minutes",
+      "60 minutes",
+      "40 minutes"
+    ],
+    "reponse": 2,
+    "explication": "Deux mi-temps de 30 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Handball",
+    "verif": [
+      "30 minutes"
+    ]
+  },
+  {
+    "id": "spo-5-0086",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel handballeur français a été élu plusieurs fois meilleur joueur du monde ?",
+    "choix": [
+      "Daniel Narcisse",
+      "Thierry Omeyer",
+      "Nikola Karabatic",
+      "Jérôme Fernandez"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné trois titres olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nikola_Karabatic",
+    "verif": [
+      "meilleur joueur"
+    ]
+  },
+  {
+    "id": "spo-5-0087",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gardien de handball français a été élu meilleur handballeur du monde en 2008 ?",
+    "choix": [
+      "Vincent Gérard",
+      "Thierry Omeyer",
+      "Daniel Narcisse",
+      "Nikola Karabatic"
+    ],
+    "reponse": 1,
+    "explication": "Il a remporté deux titres olympiques avec les Bleus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thierry_Omeyer",
+    "verif": [
+      "2008"
+    ]
   }
 ]

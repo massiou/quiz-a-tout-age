@@ -4997,5 +4997,2021 @@
       "champignons"
     ],
     "valide": true
+  },
+  {
+    "id": "nat-1-0055",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "vf",
+    "question": "La chenille devient un papillon.",
+    "reponse": true,
+    "explication": "Elle se transforme dans une chrysalide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papillon",
+    "verif": [
+      "chenille"
+    ]
+  },
+  {
+    "id": "nat-1-0056",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal fabrique du miel ?",
+    "choix": [
+      "L'abeille",
+      "La mouche",
+      "La fourmi"
+    ],
+    "reponse": 0,
+    "explication": "Les abeilles fabriquent le miel avec le nectar des fleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abeille",
+    "verif": [
+      "miel"
+    ]
+  },
+  {
+    "id": "nat-1-0057",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le lion est un oiseau.",
+    "reponse": false,
+    "explication": "Le lion est un mammifère, un grand félin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lion",
+    "verif": [
+      "mammifère"
+    ]
+  },
+  {
+    "id": "nat-1-0058",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur sont les feuilles des arbres en été ?",
+    "choix": [
+      "Bleues",
+      "Vertes",
+      "Violettes"
+    ],
+    "reponse": 1,
+    "explication": "Elles sont vertes grâce à la chlorophylle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Feuille",
+    "verif": [
+      "vert"
+    ]
+  },
+  {
+    "id": "nat-2-0054",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La baleine est un poisson.",
+    "reponse": false,
+    "explication": "La baleine est un mammifère : elle respire de l'air et allaite ses petits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baleine",
+    "verif": [
+      "mammifère"
+    ]
+  },
+  {
+    "id": "nat-2-0055",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la maison des abeilles ?",
+    "choix": [
+      "Le terrier",
+      "Le nid",
+      "La ruche"
+    ],
+    "reponse": 2,
+    "explication": "Les apiculteurs installent des ruches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruche",
+    "verif": [
+      "abeilles"
+    ]
+  },
+  {
+    "id": "nat-2-0056",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que fait la marmotte pendant l'hiver ?",
+    "choix": [
+      "Elle hiberne",
+      "Elle pond",
+      "Elle migre"
+    ],
+    "reponse": 0,
+    "explication": "Elle dort plusieurs mois dans son terrier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marmotte",
+    "verif": [
+      "hibern"
+    ]
+  },
+  {
+    "id": "nat-2-0057",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel oiseau ne vole pas mais nage très bien ?",
+    "choix": [
+      "Le corbeau",
+      "Le manchot",
+      "Le moineau"
+    ],
+    "reponse": 1,
+    "explication": "Le manchot vit dans l'hémisphère Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manchot",
+    "verif": [
+      "nage"
+    ]
+  },
+  {
+    "id": "nat-3-0054",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal construit des barrages sur les rivières ?",
+    "choix": [
+      "La loutre",
+      "Le rat musqué",
+      "Le castor",
+      "Le ragondin"
+    ],
+    "reponse": 2,
+    "explication": "Le castor ronge les arbres avec ses grandes incisives.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Castor_(genre)",
+    "verif": [
+      "barrage"
+    ]
+  },
+  {
+    "id": "nat-3-0055",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le hérisson mange des insectes et des escargots.",
+    "reponse": true,
+    "explication": "C'est un allié des jardiniers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9risson_commun",
+    "verif": [
+      "escargots"
+    ]
+  },
+  {
+    "id": "nat-3-0056",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un groupe de loups ?",
+    "choix": [
+      "Une meute",
+      "Un essaim",
+      "Un troupeau",
+      "Une harde"
+    ],
+    "reponse": 0,
+    "explication": "La meute est menée par un couple dominant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loup_gris",
+    "verif": [
+      "meute"
+    ]
+  },
+  {
+    "id": "nat-3-0057",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les pieuvres ont huit bras.",
+    "reponse": true,
+    "explication": "Leurs bras sont couverts de ventouses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Octopoda",
+    "verif": [
+      "huit bras"
+    ]
+  },
+  {
+    "id": "nat-3-0058",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "De quoi se nourrit la chenille du ver à soie ?",
+    "choix": [
+      "De feuilles de mûrier",
+      "De pollen",
+      "De feuilles de chêne",
+      "D'herbe"
+    ],
+    "reponse": 0,
+    "explication": "Le ver à soie fabrique un cocon de soie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier",
+    "verif": [
+      "mûrier"
+    ]
+  },
+  {
+    "id": "nat-3-0059",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le plus grand animal de la savane africaine ?",
+    "choix": [
+      "L'hippopotame",
+      "L'éléphant d'Afrique",
+      "Le rhinocéros blanc",
+      "La girafe"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi le plus grand animal terrestre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_savane_d'Afrique",
+    "verif": [
+      "savane"
+    ]
+  },
+  {
+    "id": "nat-3-0060",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Comment appelle-t-on l'oiseau qui creuse les troncs d'arbres avec son bec ?",
+    "reponse": "pic",
+    "variantes": [
+      "le pic",
+      "pivert",
+      "le pivert",
+      "pic-vert"
+    ],
+    "explication": "Il tambourine sur le bois pour trouver des insectes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pic_vert",
+    "verif": [
+      "tambourin"
+    ]
+  },
+  {
+    "id": "nat-4-0054",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la durée de vie d'une abeille ouvrière en été ?",
+    "choix": [
+      "Environ 10 ans",
+      "Environ 1 an",
+      "Environ 3 jours",
+      "Environ 6 semaines"
+    ],
+    "reponse": 3,
+    "explication": "La reine, elle, peut vivre plusieurs années.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abeille_domestique",
+    "verif": [
+      "semaines"
+    ]
+  },
+  {
+    "id": "nat-4-0055",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appellent les petits du sanglier ?",
+    "choix": [
+      "Les marcassins",
+      "Les faons",
+      "Les louveteaux",
+      "Les levrauts"
+    ],
+    "reponse": 0,
+    "explication": "Les marcassins ont un pelage rayé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sanglier",
+    "verif": [
+      "marcassins"
+    ]
+  },
+  {
+    "id": "nat-4-0056",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de temps dure la gestation d'un éléphant ?",
+    "choix": [
+      "Environ 9 mois",
+      "Environ 4 mois",
+      "Environ 22 mois",
+      "Environ 5 ans"
+    ],
+    "reponse": 2,
+    "explication": "C'est la plus longue gestation des mammifères terrestres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+    "verif": [
+      "22 mois"
+    ]
+  },
+  {
+    "id": "nat-4-0057",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel animal marin a une longue dent torsadée et est surnommé la licorne des mers ?",
+    "choix": [
+      "Le narval",
+      "L'espadon",
+      "Le morse",
+      "Le béluga"
+    ],
+    "reponse": 0,
+    "explication": "Cette défense est en fait une dent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Narval",
+    "verif": [
+      "licorne"
+    ]
+  },
+  {
+    "id": "nat-4-0058",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel lézard est le plus grand du monde ?",
+    "choix": [
+      "L'iguane vert",
+      "Le dragon de Komodo",
+      "Le caméléon",
+      "Le varan du Nil"
+    ],
+    "reponse": 1,
+    "explication": "Il vit sur quelques îles d'Indonésie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon_de_Komodo",
+    "verif": [
+      "Indonésie"
+    ]
+  },
+  {
+    "id": "nat-4-0059",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel animal a le plus gros œil du règne animal ?",
+    "choix": [
+      "Le hibou grand-duc",
+      "Le calmar colossal",
+      "L'autruche",
+      "La baleine bleue"
+    ],
+    "reponse": 1,
+    "explication": "Son œil peut mesurer près de 30 cm.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calmar_colossal",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "nat-4-0060",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les éponges de mer sont des animaux.",
+    "reponse": true,
+    "explication": "Ce sont parmi les animaux les plus simples.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Porifera",
+    "verif": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "nat-4-0061",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle fleur suit le Soleil quand elle est jeune ?",
+    "choix": [
+      "La rose",
+      "Le coquelicot",
+      "Le tournesol",
+      "La tulipe"
+    ],
+    "reponse": 2,
+    "explication": "Ce phénomène s'appelle l'héliotropisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tournesol",
+    "verif": [
+      "héliotropisme"
+    ]
+  },
+  {
+    "id": "nat-4-0062",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel animal vit le plus longtemps parmi ceux-ci ?",
+    "choix": [
+      "La tortue géante",
+      "Le chat",
+      "Le chien",
+      "Le cheval"
+    ],
+    "reponse": 0,
+    "explication": "Certaines tortues géantes dépassent 150 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante_des_Seychelles",
+    "verif": [
+      "ans"
+    ]
+  },
+  {
+    "id": "nat-4-0063",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le seul continent sans fourmis indigènes ?",
+    "choix": [
+      "L'Amérique du Sud",
+      "L'Océanie",
+      "L'Antarctique",
+      "L'Europe"
+    ],
+    "reponse": 2,
+    "explication": "Il fait trop froid pour elles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fourmi",
+    "verif": [
+      "Antarctique"
+    ]
+  },
+  {
+    "id": "nat-4-0064",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "De quoi se nourrit principalement la baleine bleue ?",
+    "choix": [
+      "D'algues",
+      "De phoques",
+      "De krill",
+      "De requins"
+    ],
+    "reponse": 2,
+    "explication": "Elle filtre des tonnes de petites crevettes chaque jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baleine_bleue",
+    "verif": [
+      "krill"
+    ]
+  },
+  {
+    "id": "nat-4-0065",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mammifère a le pelage le plus dense ?",
+    "choix": [
+      "L'ours polaire",
+      "Le chinchilla",
+      "La loutre de mer",
+      "Le mouton"
+    ],
+    "reponse": 2,
+    "explication": "Elle n'a pas de graisse et compte sur sa fourrure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Enhydra_lutris",
+    "verif": [
+      "dense"
+    ]
+  },
+  {
+    "id": "nat-4-0066",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La larve de la cigale vit plusieurs années sous terre.",
+    "reponse": true,
+    "explication": "Elle se nourrit de la sève des racines avant de sortir pour sa dernière mue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cigale",
+    "verif": [
+      "larve"
+    ]
+  },
+  {
+    "id": "nat-4-0067",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel poisson remonte les rivières pour aller pondre là où il est né ?",
+    "choix": [
+      "La sardine",
+      "Le requin",
+      "Le saumon",
+      "Le thon"
+    ],
+    "reponse": 2,
+    "explication": "Il retrouve sa rivière grâce à l'odorat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saumon",
+    "verif": [
+      "rivière"
+    ]
+  },
+  {
+    "id": "nat-4-0068",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel serpent est le plus long du monde ?",
+    "choix": [
+      "Le cobra royal",
+      "Le mamba noir",
+      "La vipère",
+      "Le python réticulé"
+    ],
+    "reponse": 3,
+    "explication": "Il peut dépasser 6 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Python_r%C3%A9ticul%C3%A9",
+    "verif": [
+      "plus grande du monde"
+    ]
+  },
+  {
+    "id": "nat-4-0069",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "De quelle plante est fait le papier japonais traditionnel, le washi ?",
+    "choix": [
+      "Du mûrier à papier",
+      "Du bambou",
+      "Du riz",
+      "Du papyrus"
+    ],
+    "reponse": 0,
+    "explication": "Ses fibres sont longues et solides.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Washi",
+    "verif": [
+      "mûrier"
+    ]
+  },
+  {
+    "id": "nat-4-0070",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit du lièvre ?",
+    "choix": [
+      "Le faon",
+      "Le chevreau",
+      "Le levraut",
+      "Le lapereau"
+    ],
+    "reponse": 2,
+    "explication": "La femelle du lièvre est la hase.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Li%C3%A8vre",
+    "verif": [
+      "levraut"
+    ]
+  },
+  {
+    "id": "nat-4-0071",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les oiseaux descendent des dinosaures.",
+    "reponse": true,
+    "explication": "Les oiseaux sont des dinosaures théropodes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aves",
+    "verif": [
+      "dinosaures"
+    ]
+  },
+  {
+    "id": "nat-5-0054",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit mammifère du monde, en masse ?",
+    "choix": [
+      "Le campagnol",
+      "La chauve-souris bourdon",
+      "La souris grise",
+      "La pachyure étrusque"
+    ],
+    "reponse": 3,
+    "explication": "Elle pèse environ 2 grammes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pachyure_%C3%A9trusque",
+    "verif": [
+      "plus petit"
+    ]
+  },
+  {
+    "id": "nat-5-0055",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit oiseau du monde ?",
+    "choix": [
+      "Le colibri d'Elena",
+      "Le troglodyte mignon",
+      "Le roitelet huppé",
+      "Le colibri rubis"
+    ],
+    "reponse": 0,
+    "explication": "Il vit à Cuba et pèse moins de 2 grammes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colibri_d'Elena",
+    "verif": [
+      "Cuba"
+    ]
+  },
+  {
+    "id": "nat-5-0056",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'estomacs (poches) a une vache ?",
+    "choix": [
+      "Deux",
+      "Quatre",
+      "Trois",
+      "Un"
+    ],
+    "reponse": 1,
+    "explication": "Panse, bonnet, feuillet et caillette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruminant",
+    "verif": [
+      "caillette"
+    ]
+  },
+  {
+    "id": "nat-5-0057",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le processus de mâchage répété de la nourriture chez la vache ?",
+    "choix": [
+      "La mastication",
+      "La digestion",
+      "La régurgitation",
+      "La rumination"
+    ],
+    "reponse": 3,
+    "explication": "Les ruminants remâchent l'herbe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rumination",
+    "verif": [
+      "rumination"
+    ]
+  },
+  {
+    "id": "nat-5-0058",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la structure qui permet à un poisson de contrôler sa flottaison ?",
+    "choix": [
+      "La nageoire caudale",
+      "La vessie natatoire",
+      "L'opercule",
+      "La ligne latérale"
+    ],
+    "reponse": 1,
+    "explication": "Elle se remplit ou se vide de gaz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vessie_natatoire",
+    "verif": [
+      "flottabilité"
+    ]
+  },
+  {
+    "id": "nat-5-0059",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organe permet aux poissons de sentir les vibrations de l'eau ?",
+    "choix": [
+      "L'opercule",
+      "La vessie natatoire",
+      "La ligne latérale",
+      "Les branchies"
+    ],
+    "reponse": 2,
+    "explication": "Elle court le long de chaque flanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ligne_lat%C3%A9rale",
+    "verif": [
+      "vibrations"
+    ]
+  },
+  {
+    "id": "nat-5-0060",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'ordre des mammifères qui comprend les baleines et les dauphins ?",
+    "choix": [
+      "Les siréniens",
+      "Les pinnipèdes",
+      "Les proboscidiens",
+      "Les cétacés"
+    ],
+    "reponse": 3,
+    "explication": "Ils descendent d'ancêtres terrestres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cetacea",
+    "verif": [
+      "cétacés"
+    ]
+  },
+  {
+    "id": "nat-5-0061",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel groupe appartiennent le lamantin et le dugong ?",
+    "choix": [
+      "Les cétacés",
+      "Les pinnipèdes",
+      "Les siréniens",
+      "Les rongeurs"
+    ],
+    "reponse": 2,
+    "explication": "Ils seraient à l'origine des légendes de sirènes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sirenia_(mammif%C3%A8re)",
+    "verif": [
+      "lamantin",
+      "dugong"
+    ]
+  },
+  {
+    "id": "nat-5-0062",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le daman, petit mammifère qui ressemble à une marmotte, est un cousin de l'éléphant.",
+    "reponse": true,
+    "explication": "Tous deux font partie du groupe des Afrotheria, comme les lamantins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hyracoidea",
+    "verif": [
+      "éléphant"
+    ]
+  },
+  {
+    "id": "nat-5-0063",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul cervidé dont les femelles portent aussi des bois ?",
+    "choix": [
+      "Le chevreuil",
+      "Le daim",
+      "Le renne",
+      "L'élan"
+    ],
+    "reponse": 2,
+    "explication": "Le renne est appelé caribou en Amérique du Nord.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Renne",
+    "verif": [
+      "femelles"
+    ]
+  },
+  {
+    "id": "nat-5-0064",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la substance qui recouvre les bois du cerf en croissance ?",
+    "choix": [
+      "L'émail",
+      "L'ivoire",
+      "La kératine",
+      "Le velours"
+    ],
+    "reponse": 3,
+    "explication": "Le cerf frotte ses bois pour l'enlever.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bois_(cervid%C3%A9)",
+    "verif": [
+      "velours"
+    ]
+  },
+  {
+    "id": "nat-5-0065",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom scientifique de l'abeille domestique ?",
+    "choix": [
+      "Formica rufa",
+      "Vespa crabro",
+      "Apis mellifera",
+      "Bombus terrestris"
+    ],
+    "reponse": 2,
+    "explication": "Mellifera signifie « qui porte le miel ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abeille_domestique",
+    "verif": [
+      "Apis mellifera"
+    ]
+  },
+  {
+    "id": "nat-5-0066",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la caste des abeilles mâles ?",
+    "choix": [
+      "Les faux-bourdons",
+      "Les ouvrières",
+      "Les nourrices",
+      "Les butineuses"
+    ],
+    "reponse": 0,
+    "explication": "Leur rôle principal est de féconder une reine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Faux-bourdon",
+    "verif": [
+      "mâle"
+    ]
+  },
+  {
+    "id": "nat-5-0067",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi est nourrie une larve d'abeille qui deviendra reine ?",
+    "choix": [
+      "De pollen seulement",
+      "De gelée royale",
+      "De propolis",
+      "De cire"
+    ],
+    "reponse": 1,
+    "explication": "Toutes les larves en reçoivent au début, mais la future reine en reçoit toute sa vie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_royale",
+    "verif": [
+      "reine"
+    ]
+  },
+  {
+    "id": "nat-5-0068",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la résine que les abeilles utilisent pour colmater la ruche ?",
+    "choix": [
+      "La cire",
+      "Le pain d'abeille",
+      "La gelée royale",
+      "La propolis"
+    ],
+    "reponse": 3,
+    "explication": "Elle a des propriétés antiseptiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Propolis",
+    "verif": [
+      "ruche"
+    ]
+  },
+  {
+    "id": "nat-5-0069",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champignon mortel est responsable de la plupart des empoisonnements graves en France ?",
+    "choix": [
+      "La girolle",
+      "L'amanite phalloïde",
+      "Le rosé des prés",
+      "Le cèpe de Bordeaux"
+    ],
+    "reponse": 1,
+    "explication": "Elle détruit le foie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde",
+    "verif": [
+      "mortel"
+    ]
+  },
+  {
+    "id": "nat-5-0070",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la partie souterraine filamenteuse d'un champignon ?",
+    "choix": [
+      "Le chapeau",
+      "Les lamelles",
+      "La volve",
+      "Le mycélium"
+    ],
+    "reponse": 3,
+    "explication": "Le champignon visible n'est que son organe de reproduction.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Myc%C3%A9lium",
+    "verif": [
+      "filaments"
+    ]
+  },
+  {
+    "id": "nat-5-0071",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle l'organisme le plus vaste connu, un champignon de l'Oregon ?",
+    "choix": [
+      "Boletus edulis",
+      "Armillaria ostoyae",
+      "Amanita muscaria",
+      "Tuber melanosporum"
+    ],
+    "reponse": 1,
+    "explication": "Son mycélium couvre près de 9 km².",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Armillaria_ostoyae",
+    "verif": [
+      "Oregon"
+    ]
+  },
+  {
+    "id": "nat-5-0072",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante est la plus rapide à pousser, jusqu'à près d'un mètre par jour ?",
+    "choix": [
+      "Le saule",
+      "Le chêne",
+      "Le bambou",
+      "Le séquoia"
+    ],
+    "reponse": 2,
+    "explication": "Certaines espèces poussent de plusieurs dizaines de centimètres par jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bambou",
+    "verif": [
+      "croissance"
+    ]
+  },
+  {
+    "id": "nat-5-0073",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre est le plus volumineux du monde ?",
+    "choix": [
+      "Le baobab de Madagascar",
+      "Le séquoia géant « General Sherman »",
+      "Le cèdre du Liban",
+      "Le chêne pédonculé"
+    ],
+    "reponse": 1,
+    "explication": "Il pousse en Californie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+    "verif": [
+      "séquoia"
+    ]
+  },
+  {
+    "id": "nat-5-0074",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les petites ouvertures des feuilles par où passent les gaz ?",
+    "choix": [
+      "Les lenticelles",
+      "Les pétioles",
+      "Les stomates",
+      "Les nervures"
+    ],
+    "reponse": 2,
+    "explication": "Elles s'ouvrent et se ferment selon les besoins de la plante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stomate",
+    "verif": [
+      "stomates"
+    ]
+  },
+  {
+    "id": "nat-5-0075",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles plantes produisent des graines nues, sans fruit, comme les conifères ?",
+    "choix": [
+      "Les bryophytes",
+      "Les gymnospermes",
+      "Les angiospermes",
+      "Les ptéridophytes"
+    ],
+    "reponse": 1,
+    "explication": "Gymnosperme signifie « graine nue ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gymnospermes",
+    "verif": [
+      "nu"
+    ]
+  },
+  {
+    "id": "nat-5-0076",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel groupe de plantes appartiennent les mousses ?",
+    "choix": [
+      "Les bryophytes",
+      "Les angiospermes",
+      "Les gymnospermes",
+      "Les ptéridophytes"
+    ],
+    "reponse": 0,
+    "explication": "Elles n'ont pas de vrais vaisseaux pour transporter la sève.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bryophyta",
+    "verif": [
+      "mousses"
+    ]
+  },
+  {
+    "id": "nat-5-0077",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante parasite pousse sur les branches des pommiers et des peupliers ?",
+    "choix": [
+      "Le gui",
+      "La vigne vierge",
+      "Le houx",
+      "Le lierre"
+    ],
+    "reponse": 0,
+    "explication": "Ses baies blanches sont dispersées par les oiseaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gui_(plante)",
+    "verif": [
+      "hémiparasite"
+    ]
+  },
+  {
+    "id": "nat-5-0078",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus grande graine du monde ?",
+    "choix": [
+      "Le coco de mer",
+      "L'avocat",
+      "La graine de baobab",
+      "La noix de coco"
+    ],
+    "reponse": 0,
+    "explication": "Elle peut peser plus de 15 kg et pousse aux Seychelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lodoicea_maldivica",
+    "verif": [
+      "Seychelles"
+    ]
+  },
+  {
+    "id": "nat-5-0079",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre « marcheur » vit les pieds dans l'eau salée des côtes tropicales ?",
+    "choix": [
+      "Le cocotier",
+      "Le palétuvier",
+      "Le baobab",
+      "Le saule pleureur"
+    ],
+    "reponse": 1,
+    "explication": "Il forme la mangrove.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pal%C3%A9tuvier",
+    "verif": [
+      "mangrove"
+    ]
+  },
+  {
+    "id": "nat-5-0080",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand primate du monde ?",
+    "choix": [
+      "Le gorille de l'Est",
+      "Le chimpanzé",
+      "L'orang-outan",
+      "Le babouin"
+    ],
+    "reponse": 0,
+    "explication": "Un mâle peut peser plus de 200 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gorille_de_l'Est",
+    "verif": [
+      "gorille"
+    ]
+  },
+  {
+    "id": "nat-5-0081",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel singe est le plus proche parent de l'être humain avec le chimpanzé ?",
+    "choix": [
+      "Le gibbon",
+      "Le gorille",
+      "Le bonobo",
+      "L'orang-outan"
+    ],
+    "reponse": 2,
+    "explication": "Le bonobo vit uniquement en République démocratique du Congo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bonobo",
+    "verif": [
+      "chimpanzé"
+    ]
+  },
+  {
+    "id": "nat-5-0082",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul grand singe vivant en dehors de l'Afrique ?",
+    "choix": [
+      "Le chimpanzé",
+      "Le bonobo",
+      "Le gorille",
+      "L'orang-outan"
+    ],
+    "reponse": 3,
+    "explication": "Il vit à Bornéo et à Sumatra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orang-outan",
+    "verif": [
+      "Bornéo"
+    ]
+  },
+  {
+    "id": "nat-5-0083",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau peut imiter presque tous les sons, même une tronçonneuse ?",
+    "choix": [
+      "Le geai",
+      "Le perroquet gris",
+      "L'oiseau-lyre",
+      "Le merle noir"
+    ],
+    "reponse": 2,
+    "explication": "Il vit en Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9nure_superbe",
+    "verif": [
+      "imit"
+    ]
+  },
+  {
+    "id": "nat-5-0084",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal a le sang bleu à cause de l'hémocyanine ?",
+    "choix": [
+      "Le requin",
+      "La grenouille",
+      "Le dauphin",
+      "La limule"
+    ],
+    "reponse": 3,
+    "explication": "Son sang est utilisé pour tester les médicaments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limule",
+    "verif": [
+      "bleu"
+    ]
+  },
+  {
+    "id": "nat-5-0085",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel minuscule animal peut survivre dans l'espace et au froid extrême ?",
+    "choix": [
+      "La puce",
+      "Le ver de terre",
+      "Le tardigrade",
+      "La fourmi"
+    ],
+    "reponse": 2,
+    "explication": "On l'appelle aussi « ourson d'eau ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tardigrada",
+    "verif": [
+      "espace"
+    ]
+  },
+  {
+    "id": "nat-5-0086",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle méduse d'Australie, surnommée « guêpe de mer », compte parmi les animaux les plus venimeux ?",
+    "choix": [
+      "Chironex fleckeri",
+      "Aurelia aurita",
+      "Pelagia noctiluca",
+      "Rhizostoma pulmo"
+    ],
+    "reponse": 0,
+    "explication": "Ses tentacules peuvent mesurer 3 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chironex_fleckeri",
+    "verif": [
+      "Australie"
+    ]
+  },
+  {
+    "id": "nat-5-0087",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle grenouille amazonienne aux couleurs vives a une peau très toxique ?",
+    "choix": [
+      "La rainette verte",
+      "La grenouille taureau",
+      "Le crapaud buffle",
+      "La dendrobate"
+    ],
+    "reponse": 3,
+    "explication": "Certains peuples en enduisaient leurs flèches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dendrobatidae",
+    "verif": [
+      "poison"
+    ]
+  },
+  {
+    "id": "nat-5-0088",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand vautour des Andes a une envergure de plus de 3 mètres ?",
+    "choix": [
+      "L'aigle royal",
+      "Le condor des Andes",
+      "Le pygargue à tête blanche",
+      "La harpie féroce"
+    ],
+    "reponse": 1,
+    "explication": "Son envergure dépasse 3 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Condor_des_Andes",
+    "verif": [
+      "envergure"
+    ]
+  },
+  {
+    "id": "nat-5-0089",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du processus par lequel certains animaux produisent de la lumière ?",
+    "choix": [
+      "La phosphorescence",
+      "La bioluminescence",
+      "La photosynthèse",
+      "La fluorescence"
+    ],
+    "reponse": 1,
+    "explication": "Les lucioles et beaucoup d'animaux des abysses en sont capables.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bioluminescence",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "nat-5-0090",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand animal français a été réintroduit dans les Pyrénées à partir de 1996 ?",
+    "choix": [
+      "L'ours brun",
+      "Le loup",
+      "Le bison",
+      "Le lynx"
+    ],
+    "reponse": 0,
+    "explication": "Des ours venus de Slovénie y ont été relâchés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9introduction_de_l'ours_dans_les_Pyr%C3%A9n%C3%A9es",
+    "verif": [
+      "Slovénie"
+    ]
+  },
+  {
+    "id": "nat-5-0091",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rapace d'Europe se nourrit surtout d'os ?",
+    "choix": [
+      "La buse variable",
+      "Le gypaète barbu",
+      "L'épervier",
+      "Le faucon pèlerin"
+    ],
+    "reponse": 1,
+    "explication": "Il lâche les gros os sur des rochers pour les briser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gypa%C3%A8te_barbu",
+    "verif": [
+      "os"
+    ]
+  },
+  {
+    "id": "nat-5-0092",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal pond le plus gros œuf du monde parmi les espèces vivantes ?",
+    "choix": [
+      "Le casoar",
+      "Le manchot empereur",
+      "L'autruche",
+      "L'émeu"
+    ],
+    "reponse": 2,
+    "explication": "Un œuf d'autruche pèse environ 1,5 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Autruche",
+    "verif": [
+      "œuf"
+    ]
+  },
+  {
+    "id": "nat-5-0093",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul mammifère à avoir des écailles ?",
+    "choix": [
+      "Le hérisson",
+      "L'oryctérope",
+      "Le pangolin",
+      "Le tatou"
+    ],
+    "reponse": 2,
+    "explication": "Il se roule en boule pour se protéger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pangolin",
+    "verif": [
+      "écailles"
+    ]
+  },
+  {
+    "id": "nat-5-0094",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère est le plus braconné au monde ?",
+    "choix": [
+      "L'éléphant",
+      "Le rhinocéros",
+      "Le pangolin",
+      "Le tigre"
+    ],
+    "reponse": 2,
+    "explication": "Ses écailles sont recherchées en médecine traditionnelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pangolin",
+    "verif": [
+      "braconn"
+    ]
+  },
+  {
+    "id": "nat-5-0095",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle île abrite les tortues géantes qui ont inspiré Darwin et des iguanes marins ?",
+    "choix": [
+      "Les Galápagos",
+      "Madagascar",
+      "La Réunion",
+      "Hawaï"
+    ],
+    "reponse": 0,
+    "explication": "Elles appartiennent à l'Équateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Gal%C3%A1pagos",
+    "verif": [
+      "iguanes marins"
+    ]
+  },
+  {
+    "id": "nat-5-0096",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les coraux vivent en symbiose avec des algues appelées zooxanthelles.",
+    "reponse": true,
+    "explication": "Ces algues leur fournissent des sucres et leurs couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zooxanthelle",
+    "verif": [
+      "corail"
+    ]
+  },
+  {
+    "id": "nat-5-0097",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal a la plus longue migration parmi les mammifères ?",
+    "choix": [
+      "Le caribou",
+      "Le zèbre",
+      "La baleine à bosse",
+      "Le gnou"
+    ],
+    "reponse": 2,
+    "explication": "Certaines parcourent plus de 8 000 km.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse",
+    "verif": [
+      "migration"
+    ]
+  },
+  {
+    "id": "nat-5-0098",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de temps une cigale américaine (Magicicada) peut-elle passer sous terre ?",
+    "choix": [
+      "17 ans",
+      "50 ans",
+      "3 mois",
+      "1 an"
+    ],
+    "reponse": 0,
+    "explication": "Elles sortent toutes en même temps, par milliards.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magicicada",
+    "verif": [
+      "17 ans"
+    ]
+  },
+  {
+    "id": "nat-4-0072",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel oiseau construit son nid avec de la boue sous les toits des maisons ?",
+    "choix": [
+      "Le moineau",
+      "L'hirondelle",
+      "La pie",
+      "Le pigeon"
+    ],
+    "reponse": 1,
+    "explication": "Elle repart en Afrique chaque automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hirondelle_rustique",
+    "verif": [
+      "boue"
+    ]
+  },
+  {
+    "id": "nat-4-0073",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel rongeur d'Amérique du Sud est le plus gros du monde ?",
+    "choix": [
+      "Le ragondin",
+      "Le capybara",
+      "Le porc-épic",
+      "Le castor"
+    ],
+    "reponse": 1,
+    "explication": "Il peut peser plus de 60 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capybara",
+    "verif": [
+      "rongeur"
+    ]
+  },
+  {
+    "id": "nat-4-0074",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel oiseau dort souvent sur une seule patte ?",
+    "choix": [
+      "La mésange",
+      "Le moineau",
+      "Le flamant rose",
+      "Le pic vert"
+    ],
+    "reponse": 2,
+    "explication": "Sa couleur rose vient des petites crevettes qu'il mange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flamant_rose",
+    "verif": [
+      "patte"
+    ]
+  },
+  {
+    "id": "nat-4-0075",
+    "theme": "nature",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mammifère marin de l'Arctique a de longues défenses ?",
+    "choix": [
+      "Le lamantin",
+      "Le morse",
+      "Le phoque",
+      "L'otarie"
+    ],
+    "reponse": 1,
+    "explication": "Ses défenses l'aident à sortir de l'eau sur la glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Morse_(animal)",
+    "verif": [
+      "défenses"
+    ]
+  },
+  {
+    "id": "nat-5-0099",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand insecte d'Europe, par l'envergure ?",
+    "choix": [
+      "Le machaon",
+      "Le grand paon de nuit",
+      "Le lucane cerf-volant",
+      "La mante religieuse"
+    ],
+    "reponse": 1,
+    "explication": "Ce papillon de nuit dépasse 15 cm d'envergure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_paon_de_nuit",
+    "verif": [
+      "Europe"
+    ]
+  },
+  {
+    "id": "nat-5-0100",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coléoptère européen a des mandibules qui ressemblent à des bois de cerf ?",
+    "choix": [
+      "La coccinelle",
+      "Le lucane cerf-volant",
+      "Le scarabée rhinocéros",
+      "Le hanneton"
+    ],
+    "reponse": 1,
+    "explication": "Ses larves vivent dans le bois mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lucane_cerf-volant",
+    "verif": [
+      "mandibules"
+    ]
+  },
+  {
+    "id": "nat-5-0101",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le comportement de la mante religieuse femelle qui mange parfois le mâle ?",
+    "choix": [
+      "C'est du cannibalisme sexuel",
+      "Du parasitisme",
+      "De la symbiose",
+      "De la parthénogenèse"
+    ],
+    "reponse": 0,
+    "explication": "Cela n'arrive pas à chaque accouplement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mante_religieuse",
+    "verif": [
+      "cannibalisme"
+    ]
+  },
+  {
+    "id": "nat-5-0102",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel insecte sert à fabriquer le colorant rouge appelé carmin ?",
+    "choix": [
+      "Le puceron",
+      "La punaise",
+      "La fourmi",
+      "La cochenille"
+    ],
+    "reponse": 3,
+    "explication": "Le carmin est encore utilisé dans les aliments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cochenille",
+    "verif": [
+      "carmin"
+    ]
+  },
+  {
+    "id": "nat-5-0103",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau européen est capable de faire du « vol sur place » pour repérer les campagnols ?",
+    "choix": [
+      "Le milan royal",
+      "L'épervier",
+      "Le faucon crécerelle",
+      "La buse variable"
+    ],
+    "reponse": 2,
+    "explication": "On dit qu'il « fait le Saint-Esprit ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Faucon_cr%C3%A9cerelle",
+    "verif": [
+      "sur place"
+    ]
+  },
+  {
+    "id": "nat-5-0104",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal est l'emblème du WWF ?",
+    "choix": [
+      "L'ours polaire",
+      "L'éléphant",
+      "Le panda géant",
+      "Le tigre"
+    ],
+    "reponse": 2,
+    "explication": "Le logo a été dessiné en 1961.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fonds_mondial_pour_la_nature",
+    "verif": [
+      "panda"
+    ]
+  },
+  {
+    "id": "nat-5-0105",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle organisation tient la Liste rouge des espèces menacées ?",
+    "choix": [
+      "L'UICN",
+      "L'ONU",
+      "L'Unesco",
+      "Le WWF"
+    ],
+    "reponse": 0,
+    "explication": "Elle classe les espèces de « préoccupation mineure » à « éteinte ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Liste_rouge_de_l'UICN",
+    "verif": [
+      "UICN"
+    ]
+  },
+  {
+    "id": "nat-5-0106",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand félin d'Amérique est le plus grand du continent ?",
+    "choix": [
+      "L'ocelot",
+      "Le jaguar",
+      "Le puma",
+      "Le lynx"
+    ],
+    "reponse": 1,
+    "explication": "Sa morsure est l'une des plus puissantes des félins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jaguar",
+    "verif": [
+      "Amérique"
+    ]
+  },
+  {
+    "id": "nat-5-0107",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus rapide des poissons ?",
+    "choix": [
+      "L'espadon",
+      "Le requin-taupe",
+      "Le thon rouge",
+      "Le voilier"
+    ],
+    "reponse": 3,
+    "explication": "Il dépasserait 100 km/h en pointe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Voilier_(poisson)",
+    "verif": [
+      "rapide"
+    ]
+  },
+  {
+    "id": "nat-5-0108",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson de l'Amazonie, aux dents tranchantes, vit en bancs ?",
+    "choix": [
+      "Le gymnote",
+      "Le piranha",
+      "Le poisson-chat",
+      "L'arapaïma"
+    ],
+    "reponse": 1,
+    "explication": "Sa réputation de mangeur d'hommes est exagérée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piranha",
+    "verif": [
+      "Amazone"
+    ]
+  },
+  {
+    "id": "nat-5-0109",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand poisson d'eau douce d'Amérique du Sud ?",
+    "choix": [
+      "L'esturgeon",
+      "Le silure",
+      "Le piranha",
+      "L'arapaïma"
+    ],
+    "reponse": 3,
+    "explication": "Il respire de l'air en surface.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arapaima_gigas",
+    "verif": [
+      "air"
+    ]
+  },
+  {
+    "id": "nat-5-0110",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson est capable de produire de fortes décharges électriques ?",
+    "choix": [
+      "Le saumon",
+      "Le poisson-clown",
+      "La carpe",
+      "L'anguille électrique"
+    ],
+    "reponse": 3,
+    "explication": "Ses décharges peuvent dépasser 600 volts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Electrophorus_electricus",
+    "verif": [
+      "volts"
+    ]
+  },
+  {
+    "id": "nat-5-0111",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel animal le caviar est-il les œufs ?",
+    "choix": [
+      "De l'esturgeon",
+      "De la morue",
+      "Du thon",
+      "Du saumon"
+    ],
+    "reponse": 0,
+    "explication": "Plusieurs espèces d'esturgeons sont menacées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caviar",
+    "verif": [
+      "esturgeon"
+    ]
+  },
+  {
+    "id": "nat-5-0112",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du plus grand crabe du monde ?",
+    "choix": [
+      "Le crabe-araignée géant du Japon",
+      "Le tourteau",
+      "L'araignée de mer",
+      "Le crabe des cocotiers"
+    ],
+    "reponse": 0,
+    "explication": "Ses pattes peuvent dépasser 3,5 m d'envergure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crabe-araign%C3%A9e_g%C3%A9ant_du_Japon",
+    "verif": [
+      "Japon"
+    ]
+  },
+  {
+    "id": "nat-5-0113",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel crustacé terrestre peut ouvrir des noix de coco ?",
+    "choix": [
+      "Le bernard-l'ermite",
+      "Le homard",
+      "Le crabe des cocotiers",
+      "La langouste"
+    ],
+    "reponse": 2,
+    "explication": "C'est le plus grand arthropode terrestre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crabe_de_cocotier",
+    "verif": [
+      "arthropode"
+    ]
+  },
+  {
+    "id": "nat-5-0114",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau australien a les plus longues plumes de queue en forme de lyre ?",
+    "choix": [
+      "Le paon",
+      "Le faisan",
+      "Le paradisier",
+      "Le ménure"
+    ],
+    "reponse": 3,
+    "explication": "Le mâle parade sur un petit monticule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9nure_superbe",
+    "verif": [
+      "lyre"
+    ]
+  },
+  {
+    "id": "nat-5-0115",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'oiseau national de la Nouvelle-Zélande qui ne vole pas ?",
+    "choix": [
+      "Le moa",
+      "L'émeu",
+      "Le kakapo",
+      "Le kiwi"
+    ],
+    "reponse": 3,
+    "explication": "Les Néo-Zélandais sont surnommés les « Kiwis ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kiwi_(oiseau)",
+    "verif": [
+      "Nouvelle-Zélande"
+    ]
+  },
+  {
+    "id": "nat-5-0116",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel perroquet nocturne de Nouvelle-Zélande ne vole pas et est très menacé ?",
+    "choix": [
+      "Le kiwi",
+      "Le kéa",
+      "Le cacatoès",
+      "Le kakapo"
+    ],
+    "reponse": 3,
+    "explication": "C'est le perroquet le plus lourd du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kakapo",
+    "verif": [
+      "perroquet"
+    ]
+  },
+  {
+    "id": "nat-5-0117",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal disparu en 1936 était surnommé le « tigre de Tasmanie » ?",
+    "choix": [
+      "Le quoll",
+      "Le diable de Tasmanie",
+      "Le dingo",
+      "Le thylacine"
+    ],
+    "reponse": 3,
+    "explication": "C'était un marsupial carnivore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thylacine",
+    "verif": [
+      "1936"
+    ]
+  },
+  {
+    "id": "nat-5-0118",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel marsupial carnivore de Tasmanie pousse des cris effrayants ?",
+    "choix": [
+      "Le wallaby",
+      "Le koala",
+      "Le diable de Tasmanie",
+      "Le wombat"
+    ],
+    "reponse": 2,
+    "explication": "Il est menacé par une tumeur contagieuse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diable_de_Tasmanie",
+    "verif": [
+      "tumeur"
+    ]
+  },
+  {
+    "id": "nat-5-0119",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel marsupial australien fait des crottes en forme de cube ?",
+    "choix": [
+      "Le wombat",
+      "L'opossum",
+      "Le koala",
+      "Le kangourou"
+    ],
+    "reponse": 0,
+    "explication": "Les cubes ne roulent pas et marquent son territoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wombat_commun",
+    "verif": [
+      "cubiques"
+    ]
+  },
+  {
+    "id": "nat-5-0120",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit marsupial d'Australie peut planer d'arbre en arbre ?",
+    "choix": [
+      "Le phalanger volant",
+      "Le wombat",
+      "Le wallaby",
+      "Le koala"
+    ],
+    "reponse": 0,
+    "explication": "Il plane grâce à une membrane entre ses pattes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Petaurus_breviceps",
+    "verif": [
+      "membrane"
+    ]
   }
 ]

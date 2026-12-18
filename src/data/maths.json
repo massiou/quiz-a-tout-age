@@ -6163,5 +6163,1824 @@
     "verif": [
       "imaginaire"
     ]
+  },
+  {
+    "id": "math-1-0073",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 10 − 3 ?",
+    "choix": [
+      "7",
+      "6",
+      "13"
+    ],
+    "reponse": 0,
+    "explication": "10 − 3 = 7.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0074",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre vient juste après 19 ?",
+    "choix": [
+      "20",
+      "18",
+      "21"
+    ],
+    "reponse": 0,
+    "explication": "19 + 1 = 20.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0075",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien de doigts as-tu sur deux mains ?",
+    "reponse": "10",
+    "variantes": [
+      "dix"
+    ],
+    "explication": "5 + 5 = 10.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0076",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Un carré a 4 côtés de la même longueur.",
+    "reponse": true,
+    "explication": "Ses quatre angles sont aussi droits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9",
+    "verif": [
+      "quatre côtés"
+    ]
+  },
+  {
+    "id": "math-1-0077",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 2 + 2 + 2 ?",
+    "choix": [
+      "4",
+      "6",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "C'est aussi 3 fois 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0078",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre est le plus grand : 12 ou 21 ?",
+    "choix": [
+      "21",
+      "12",
+      "Ils sont égaux"
+    ],
+    "reponse": 0,
+    "explication": "21 a 2 dizaines, 12 n'en a qu'une.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0072",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 25 + 25 ?",
+    "choix": [
+      "55",
+      "50",
+      "40"
+    ],
+    "reponse": 1,
+    "explication": "Deux pièces de 25 centimes font 50 centimes.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0073",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 100 − 1 ?",
+    "choix": [
+      "90",
+      "101",
+      "99"
+    ],
+    "reponse": 2,
+    "explication": "100 − 1 = 99.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0074",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La moitié de 20 est 10.",
+    "reponse": true,
+    "explication": "10 + 10 = 20.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0075",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 4 × 5 ?",
+    "choix": [
+      "9",
+      "20",
+      "25"
+    ],
+    "reponse": 1,
+    "explication": "4 fois 5 = 20.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0076",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de sommets a un rectangle ?",
+    "choix": [
+      "4",
+      "6",
+      "2"
+    ],
+    "reponse": 0,
+    "explication": "Un rectangle a 4 sommets et 4 angles droits.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0073",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 7 × 6 ?",
+    "choix": [
+      "42",
+      "49",
+      "36",
+      "48"
+    ],
+    "reponse": 0,
+    "explication": "7 × 6 = 42.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0074",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le quart de 100 ?",
+    "choix": [
+      "50",
+      "20",
+      "25",
+      "4"
+    ],
+    "reponse": 2,
+    "explication": "100 ÷ 4 = 25.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0075",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de secondes y a-t-il dans 2 minutes ?",
+    "reponse": "120",
+    "variantes": [
+      "cent vingt"
+    ],
+    "explication": "2 × 60 = 120.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0076",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 56 ÷ 8 ?",
+    "choix": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "reponse": 0,
+    "explication": "8 × 7 = 56.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0077",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le périmètre d'un carré de 5 cm de côté ?",
+    "choix": [
+      "25 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+    ],
+    "reponse": 3,
+    "explication": "4 × 5 = 20 cm.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0078",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "0,5 est égal à la moitié de 1.",
+    "reponse": true,
+    "explication": "0,5 = 1/2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0079",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 125 + 75 ?",
+    "choix": [
+      "190",
+      "200",
+      "210",
+      "250"
+    ],
+    "reponse": 1,
+    "explication": "125 + 75 = 200.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0080",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un angle de 90° ?",
+    "choix": [
+      "Un angle obtus",
+      "Un angle plat",
+      "Un angle droit",
+      "Un angle aigu"
+    ],
+    "reponse": 2,
+    "explication": "On le trouve aux coins d'un carré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Angle_droit",
+    "verif": [
+      "90"
+    ]
+  },
+  {
+    "id": "math-3-0081",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est l'aire d'un rectangle de 4 cm sur 3 cm ?",
+    "choix": [
+      "24 cm²",
+      "14 cm²",
+      "12 cm²",
+      "7 cm²"
+    ],
+    "reponse": 2,
+    "explication": "Aire = longueur × largeur = 4 × 3.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0082",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'heures y a-t-il dans deux jours ?",
+    "choix": [
+      "72",
+      "24",
+      "48",
+      "36"
+    ],
+    "reponse": 2,
+    "explication": "2 × 24 = 48.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0083",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que vaut le chiffre romain X ?",
+    "choix": [
+      "5",
+      "50",
+      "10",
+      "100"
+    ],
+    "reponse": 2,
+    "explication": "I = 1, V = 5, X = 10.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+  },
+  {
+    "id": "math-3-0084",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien font 3 × 3 × 3 ?",
+    "choix": [
+      "27",
+      "9",
+      "18",
+      "33"
+    ],
+    "reponse": 0,
+    "explication": "3 × 3 = 9, puis 9 × 3 = 27.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0074",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la fraction égale à 0,75 ?",
+    "choix": [
+      "1/4",
+      "7/5",
+      "3/4",
+      "2/3"
+    ],
+    "reponse": 2,
+    "explication": "3 ÷ 4 = 0,75.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0075",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien de côtés a un octogone ?",
+    "reponse": "8",
+    "variantes": [
+      "huit"
+    ],
+    "explication": "Les panneaux « STOP » sont des octogones.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Octogone",
+    "verif": [
+      "huit côtés"
+    ]
+  },
+  {
+    "id": "math-4-0076",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien font 25 % de 80 ?",
+    "choix": [
+      "16",
+      "25",
+      "20",
+      "40"
+    ],
+    "reponse": 2,
+    "explication": "25 % = un quart, et 80 ÷ 4 = 20.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0077",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nombre premier qui suit 7 ?",
+    "choix": [
+      "8",
+      "13",
+      "11",
+      "9"
+    ],
+    "reponse": 2,
+    "explication": "8, 9 et 10 ne sont pas premiers.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0078",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Que vaut le chiffre romain L ?",
+    "choix": [
+      "500",
+      "100",
+      "1 000",
+      "50"
+    ],
+    "reponse": 3,
+    "explication": "L = 50, C = 100, D = 500, M = 1 000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+  },
+  {
+    "id": "math-4-0079",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'écrit 2026 en chiffres romains ?",
+    "choix": [
+      "MMXXIV",
+      "MMXVI",
+      "MCMXXVI",
+      "MMXXVI"
+    ],
+    "reponse": 3,
+    "explication": "MM = 2 000, XX = 20, VI = 6.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0080",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la somme des angles d'un carré ?",
+    "choix": [
+      "90°",
+      "180°",
+      "540°",
+      "360°"
+    ],
+    "reponse": 3,
+    "explication": "4 angles droits : 4 × 90° = 360°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0081",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien font 0,1 × 0,1 ?",
+    "choix": [
+      "0,01",
+      "0,1",
+      "1",
+      "0,2"
+    ],
+    "reponse": 0,
+    "explication": "Un dixième d'un dixième, c'est un centième.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0082",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de secondes y a-t-il dans une heure ?",
+    "choix": [
+      "600",
+      "3 600",
+      "360",
+      "6 000"
+    ],
+    "reponse": 1,
+    "explication": "60 × 60 = 3 600.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0083",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le PGCD de 15 et 25 ?",
+    "choix": [
+      "75",
+      "15",
+      "3",
+      "5"
+    ],
+    "reponse": 3,
+    "explication": "15 = 3 × 5 et 25 = 5 × 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0084",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La diagonale d'un carré est plus longue que son côté.",
+    "reponse": true,
+    "explication": "Elle vaut le côté multiplié par √2, environ 1,41.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9",
+    "verif": [
+      "diagonale"
+    ]
+  },
+  {
+    "id": "math-4-0085",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien font 2³ ?",
+    "reponse": "8",
+    "variantes": [
+      "huit"
+    ],
+    "explication": "2 × 2 × 2 = 8.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0086",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien font 1/2 + 1/4 ?",
+    "choix": [
+      "1/6",
+      "3/4",
+      "2/4",
+      "2/6"
+    ],
+    "reponse": 1,
+    "explication": "1/2 = 2/4, et 2/4 + 1/4 = 3/4.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0087",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la moyenne de 10, 14 et 18 ?",
+    "choix": [
+      "14",
+      "42",
+      "12",
+      "16"
+    ],
+    "reponse": 0,
+    "explication": "(10 + 14 + 18) ÷ 3 = 42 ÷ 3 = 14.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0088",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien d'années compte un siècle ?",
+    "choix": [
+      "50",
+      "1 000",
+      "10",
+      "100"
+    ],
+    "reponse": 3,
+    "explication": "Un millénaire compte 1 000 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Si%C3%A8cle",
+    "verif": [
+      "cent"
+    ]
+  },
+  {
+    "id": "math-4-0089",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Une voiture roule à 90 km/h pendant 2 heures. Quelle distance parcourt-elle ?",
+    "choix": [
+      "45 km",
+      "90 km",
+      "200 km",
+      "180 km"
+    ],
+    "reponse": 3,
+    "explication": "Distance = vitesse × temps = 90 × 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0090",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien d'axes de symétrie a un rectangle (non carré) ?",
+    "choix": [
+      "0",
+      "1",
+      "4",
+      "2"
+    ],
+    "reponse": 3,
+    "explication": "Les deux médiatrices de ses côtés.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0091",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien font 15 × 4 ?",
+    "choix": [
+      "64",
+      "45",
+      "60",
+      "54"
+    ],
+    "reponse": 2,
+    "explication": "15 × 4 = 60.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0092",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la racine carrée de 64 ?",
+    "choix": [
+      "6",
+      "8",
+      "32",
+      "16"
+    ],
+    "reponse": 1,
+    "explication": "8 × 8 = 64.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0074",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 13² ?",
+    "choix": [
+      "139",
+      "196",
+      "156",
+      "169"
+    ],
+    "reponse": 3,
+    "explication": "13 × 13 = 169.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0075",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de cos(x) ?",
+    "choix": [
+      "tan(x)",
+      "−sin(x)",
+      "sin(x)",
+      "−cos(x)"
+    ],
+    "reponse": 1,
+    "explication": "La dérivée de sin est cos, celle de cos est −sin.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0076",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de 1/x ?",
+    "choix": [
+      "ln(x)",
+      "1/x²",
+      "−1/x²",
+      "−1/x"
+    ],
+    "reponse": 2,
+    "explication": "x⁻¹ se dérive en −x⁻².",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0077",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de 2x entre 0 et 3 ?",
+    "choix": [
+      "6",
+      "18",
+      "9",
+      "3"
+    ],
+    "reponse": 2,
+    "explication": "Une primitive est x², et 3² − 0² = 9.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0078",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la limite de sin(x)/x quand x tend vers 0 ?",
+    "choix": [
+      "0",
+      "Elle n'existe pas",
+      "1",
+      "+∞"
+    ],
+    "reponse": 2,
+    "explication": "C'est une limite classique du cours.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0079",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut tan(45°) ?",
+    "choix": [
+      "0",
+      "1/2",
+      "√2",
+      "1"
+    ],
+    "reponse": 3,
+    "explication": "sin(45°) = cos(45°), donc leur quotient vaut 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0080",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut sin(30°) ?",
+    "choix": [
+      "1/2",
+      "√2/2",
+      "1",
+      "√3/2"
+    ],
+    "reponse": 0,
+    "explication": "C'est une valeur remarquable.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0081",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les solutions de x² + x − 6 = 0 ?",
+    "choix": [
+      "1 et −6",
+      "6 et −1",
+      "−2 et 3",
+      "2 et −3"
+    ],
+    "reponse": 3,
+    "explication": "(x − 2)(x + 3) = x² + x − 6.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0082",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut le coefficient binomial « 6 parmi 2 » (choisir 2 parmi 6) ?",
+    "choix": [
+      "30",
+      "15",
+      "12",
+      "36"
+    ],
+    "reponse": 1,
+    "explication": "(6 × 5) ÷ 2 = 15.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0083",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de mains différentes de 5 cartes peut-on tirer dans 52 cartes ?",
+    "choix": [
+      "1 326",
+      "2 598 960",
+      "52 000",
+      "311 875 200"
+    ],
+    "reponse": 1,
+    "explication": "C'est « 5 parmi 52 ».",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0084",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme 1 + 1/2 + 1/4 + 1/8 + … à l'infini ?",
+    "choix": [
+      "1",
+      "+∞",
+      "1,5",
+      "2"
+    ],
+    "reponse": 3,
+    "explication": "C'est une série géométrique de raison 1/2.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9rie_g%C3%A9om%C3%A9trique"
+  },
+  {
+    "id": "math-5-0085",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le reste de la division de 100 par 7 ?",
+    "choix": [
+      "3",
+      "1",
+      "2",
+      "5"
+    ],
+    "reponse": 2,
+    "explication": "7 × 14 = 98, et 100 − 98 = 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0086",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 7! (factorielle de 7) ?",
+    "choix": [
+      "2 520",
+      "40 320",
+      "5 040",
+      "720"
+    ],
+    "reponse": 2,
+    "explication": "6! = 720, et 720 × 7 = 5 040.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0087",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de zéros termine 10! ?",
+    "choix": [
+      "2",
+      "3",
+      "1",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "10! = 3 628 800.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0088",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut le nombre 1111 écrit en binaire, en base 10 ?",
+    "reponse": "15",
+    "variantes": [
+      "quinze"
+    ],
+    "explication": "8 + 4 + 2 + 1 = 15.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0089",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'écrit 255 en hexadécimal ?",
+    "choix": [
+      "FF",
+      "EE",
+      "1FF",
+      "F0"
+    ],
+    "reponse": 0,
+    "explication": "15 × 16 + 15 = 255.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_hexad%C3%A9cimal"
+  },
+  {
+    "id": "math-5-0090",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit nombre parfait, égal à la somme de ses diviseurs propres ?",
+    "choix": [
+      "28",
+      "6",
+      "12",
+      "1"
+    ],
+    "reponse": 1,
+    "explication": "1 + 2 + 3 = 6. Le suivant est 28.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_parfait"
+  },
+  {
+    "id": "math-5-0091",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le volume d'une sphère de rayon r ?",
+    "choix": [
+      "2πr³",
+      "4πr²",
+      "4/3 πr³",
+      "πr²"
+    ],
+    "reponse": 2,
+    "explication": "4πr² est l'aire de sa surface.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sph%C3%A8re",
+    "verif": [
+      "volume"
+    ]
+  },
+  {
+    "id": "math-5-0092",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'aire de la surface d'une sphère de rayon r ?",
+    "choix": [
+      "4/3 πr³",
+      "πr²",
+      "4πr²",
+      "2πr"
+    ],
+    "reponse": 2,
+    "explication": "Archimède l'avait déjà démontré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sph%C3%A8re",
+    "verif": [
+      "aire"
+    ]
+  },
+  {
+    "id": "math-5-0093",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'arêtes a un dodécaèdre régulier ?",
+    "choix": [
+      "20",
+      "60",
+      "30",
+      "12"
+    ],
+    "reponse": 2,
+    "explication": "12 faces pentagonales, 30 arêtes, 20 sommets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dod%C3%A9ca%C3%A8dre_r%C3%A9gulier",
+    "verif": [
+      "30"
+    ]
+  },
+  {
+    "id": "math-5-0094",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle relation relie sommets (S), arêtes (A) et faces (F) d'un polyèdre convexe ?",
+    "choix": [
+      "S − A + F = 2",
+      "S × F = A",
+      "S + A + F = 0",
+      "S + F = A"
+    ],
+    "reponse": 0,
+    "explication": "C'est la formule d'Euler.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caract%C3%A9ristique_d'Euler",
+    "verif": [
+      "Euler"
+    ]
+  },
+  {
+    "id": "math-5-0095",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a démontré en 1882 que π est transcendant ?",
+    "choix": [
+      "Carl Friedrich Gauss",
+      "Georg Cantor",
+      "Ferdinand von Lindemann",
+      "Leonhard Euler"
+    ],
+    "reponse": 2,
+    "explication": "Cela prouve qu'on ne peut pas construire la quadrature du cercle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ferdinand_von_Lindemann",
+    "verif": [
+      "transcendant"
+    ]
+  },
+  {
+    "id": "math-5-0096",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel problème antique consiste à construire un carré de même aire qu'un disque à la règle et au compas ?",
+    "choix": [
+      "La trisection de l'angle",
+      "La duplication du cube",
+      "La quadrature du cercle",
+      "Le problème de Bâle"
+    ],
+    "reponse": 2,
+    "explication": "Lindemann a prouvé en 1882 que c'est impossible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quadrature_du_cercle",
+    "verif": [
+      "1882"
+    ]
+  },
+  {
+    "id": "math-5-0097",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien allemand, surnommé « le prince des mathématiciens », a calculé enfant la somme de 1 à 100 ?",
+    "choix": [
+      "Gottfried Leibniz",
+      "Carl Friedrich Gauss",
+      "David Hilbert",
+      "Bernhard Riemann"
+    ],
+    "reponse": 1,
+    "explication": "L'anecdote dit qu'il a trouvé 5 050 en quelques secondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "verif": [
+      "prince des mathématiciens"
+    ]
+  },
+  {
+    "id": "math-5-0098",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle hypothèse, liée aux zéros d'une fonction, est l'un des problèmes du prix du millénaire ?",
+    "choix": [
+      "L'hypothèse de Riemann",
+      "La conjecture de Fermat",
+      "La conjecture de Kepler",
+      "L'hypothèse du continu"
+    ],
+    "reponse": 0,
+    "explication": "Elle concerne la répartition des nombres premiers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypoth%C3%A8se_de_Riemann",
+    "verif": [
+      "nombres premiers"
+    ]
+  },
+  {
+    "id": "math-5-0099",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de « problèmes du prix du millénaire » ont été proposés par l'institut Clay en 2000 ?",
+    "choix": [
+      "3",
+      "10",
+      "7",
+      "23"
+    ],
+    "reponse": 2,
+    "explication": "Chacun est doté d'un million de dollars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8mes_du_prix_du_mill%C3%A9naire",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "math-5-0100",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de problèmes Hilbert a-t-il présentés en 1900 ?",
+    "choix": [
+      "100",
+      "7",
+      "10",
+      "23"
+    ],
+    "reponse": 3,
+    "explication": "Il les a présentés au congrès international de Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8mes_de_Hilbert",
+    "verif": [
+      "23"
+    ]
+  },
+  {
+    "id": "math-5-0101",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a inventé le calcul différentiel en même temps que Newton ?",
+    "choix": [
+      "Gottfried Wilhelm Leibniz",
+      "René Descartes",
+      "Blaise Pascal",
+      "Pierre de Fermat"
+    ],
+    "reponse": 0,
+    "explication": "Les deux savants se sont disputé la paternité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+    "verif": [
+      "calcul infinitésimal"
+    ]
+  },
+  {
+    "id": "math-5-0102",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a créé la théorie des ensembles et étudié les infinis ?",
+    "choix": [
+      "Bertrand Russell",
+      "Georg Cantor",
+      "Alan Turing",
+      "Kurt Gödel"
+    ],
+    "reponse": 1,
+    "explication": "Il a montré qu'il existe des infinis plus grands que d'autres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georg_Cantor",
+    "verif": [
+      "ensembles"
+    ]
+  },
+  {
+    "id": "math-5-0103",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant français a écrit le « Traité de mécanique céleste » ?",
+    "choix": [
+      "Henri Poincaré",
+      "Pierre-Simon de Laplace",
+      "Évariste Galois",
+      "Joseph Fourier"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi fondé une grande partie du calcul des probabilités.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre-Simon_de_Laplace",
+    "verif": [
+      "Mécanique céleste"
+    ]
+  },
+  {
+    "id": "math-5-0104",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a montré qu'une fonction peut se décomposer en somme de sinus et cosinus ?",
+    "choix": [
+      "Joseph Fourier",
+      "Adrien-Marie Legendre",
+      "Augustin Cauchy",
+      "Joseph-Louis Lagrange"
+    ],
+    "reponse": 0,
+    "explication": "Il travaillait sur la propagation de la chaleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Fourier",
+    "verif": [
+      "chaleur"
+    ]
+  },
+  {
+    "id": "math-5-0105",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien grec a calculé un encadrement de π avec des polygones à 96 côtés ?",
+    "choix": [
+      "Pythagore",
+      "Archimède",
+      "Euclide",
+      "Thalès"
+    ],
+    "reponse": 1,
+    "explication": "Il a trouvé que π est entre 223/71 et 22/7.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Archim%C3%A8de",
+    "verif": [
+      "96"
+    ]
+  },
+  {
+    "id": "math-5-0106",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien persan a donné son nom au mot « algorithme » ?",
+    "choix": [
+      "Avicenne",
+      "Omar Khayyam",
+      "Al-Khwârizmî",
+      "Al-Biruni"
+    ],
+    "reponse": 2,
+    "explication": "Le mot « algèbre » vient aussi d'un de ses livres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Al-Khw%C3%A2rizm%C3%AE",
+    "verif": [
+      "algorithme"
+    ]
+  },
+  {
+    "id": "math-5-0107",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel type est le plus grand nombre premier connu, de la forme 2ⁿ − 1 ?",
+    "choix": [
+      "Un nombre de Fermat",
+      "Un nombre de Catalan",
+      "Un nombre premier de Mersenne",
+      "Un nombre de Carmichael"
+    ],
+    "reponse": 2,
+    "explication": "Le moine Marin Mersenne les a étudiés au XVIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_de_Mersenne_premier",
+    "verif": [
+      "plus grand nombre premier"
+    ]
+  },
+  {
+    "id": "math-5-0108",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut le PPCM de 12 et 18 ?",
+    "choix": [
+      "216",
+      "36",
+      "6",
+      "72"
+    ],
+    "reponse": 1,
+    "explication": "12 = 2² × 3 et 18 = 2 × 3², donc PPCM = 2² × 3² = 36.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0109",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut log₁₀(0,001) ?",
+    "choix": [
+      "3",
+      "−2",
+      "0,001",
+      "−3"
+    ],
+    "reponse": 3,
+    "explication": "0,001 = 10⁻³.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0110",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la valeur de e^0 + ln(e) ?",
+    "choix": [
+      "0",
+      "e",
+      "1",
+      "2"
+    ],
+    "reponse": 3,
+    "explication": "e^0 = 1 et ln(e) = 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0111",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme des angles intérieurs d'un hexagone ?",
+    "choix": [
+      "360°",
+      "540°",
+      "1 080°",
+      "720°"
+    ],
+    "reponse": 3,
+    "explication": "(6 − 2) × 180° = 720°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0112",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la probabilité d'obtenir au moins un « pile » en trois lancers de pièce ?",
+    "choix": [
+      "7/8",
+      "1/2",
+      "1/8",
+      "3/4"
+    ],
+    "reponse": 0,
+    "explication": "1 − (1/2)³ = 7/8.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0113",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance deux dés. Quelle est la somme la plus probable ?",
+    "choix": [
+      "8",
+      "7",
+      "12",
+      "6"
+    ],
+    "reponse": 1,
+    "explication": "Il y a 6 façons sur 36 d'obtenir 7.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0114",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de façons de ranger 5 livres différents sur une étagère ?",
+    "choix": [
+      "60",
+      "5",
+      "120",
+      "25"
+    ],
+    "reponse": 2,
+    "explication": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0115",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut le déterminant de la matrice [[2, 1], [3, 4]] ?",
+    "choix": [
+      "−5",
+      "11",
+      "5",
+      "8"
+    ],
+    "reponse": 2,
+    "explication": "2 × 4 − 1 × 3 = 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0116",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut (1 + i)² ?",
+    "choix": [
+      "0",
+      "2",
+      "2i",
+      "1 + 2i"
+    ],
+    "reponse": 2,
+    "explication": "1 + 2i + i² = 1 + 2i − 1 = 2i.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0117",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La racine carrée de 2 vaut environ 1,414.",
+    "reponse": true,
+    "explication": "√2 ≈ 1,41421.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Racine_carr%C3%A9e_de_deux",
+    "verif": [
+      "1.414"
+    ]
+  },
+  {
+    "id": "math-5-0118",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe obtient-on en coupant un cône par un plan parallèle à sa génératrice ?",
+    "choix": [
+      "Une ellipse",
+      "Une parabole",
+      "Un cercle",
+      "Une hyperbole"
+    ],
+    "reponse": 1,
+    "explication": "Ellipse, parabole et hyperbole sont les coniques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conique",
+    "verif": [
+      "parabole"
+    ]
+  },
+  {
+    "id": "math-5-0119",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le 10e terme de la suite de Fibonacci qui commence par 1, 1 ?",
+    "choix": [
+      "55",
+      "89",
+      "144",
+      "34"
+    ],
+    "reponse": 0,
+    "explication": "1, 1, 2, 3, 5, 8, 13, 21, 34, 55.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0120",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nombre π arrondi à 4 décimales ?",
+    "choix": [
+      "3,1415",
+      "3,1406",
+      "3,1416",
+      "3,1421"
+    ],
+    "reponse": 2,
+    "explication": "π = 3,14159… arrondi donne 3,1416.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pi",
+    "verif": [
+      "3.14159"
+    ]
+  },
+  {
+    "id": "math-5-0121",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 17 × 23 ?",
+    "choix": [
+      "391",
+      "401",
+      "381",
+      "371"
+    ],
+    "reponse": 0,
+    "explication": "17 × 23 = 17 × 20 + 17 × 3 = 340 + 51.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0122",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 999 × 999 ?",
+    "choix": [
+      "1 000 001",
+      "998 999",
+      "998 001",
+      "999 001"
+    ],
+    "reponse": 2,
+    "explication": "(1 000 − 1)² = 1 000 000 − 2 000 + 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0123",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme des nombres impairs de 1 à 19 ?",
+    "choix": [
+      "100",
+      "81",
+      "90",
+      "110"
+    ],
+    "reponse": 0,
+    "explication": "La somme des n premiers impairs vaut n², ici 10² = 100.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0124",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit nombre divisible par 2, 3, 4, 5 et 6 ?",
+    "choix": [
+      "30",
+      "60",
+      "120",
+      "360"
+    ],
+    "reponse": 1,
+    "explication": "C'est le PPCM de ces nombres.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0125",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de nombres premiers y a-t-il entre 1 et 100 ?",
+    "choix": [
+      "30",
+      "25",
+      "21",
+      "20"
+    ],
+    "reponse": 1,
+    "explication": "De 2 à 97.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_premier",
+    "verif": [
+      "25"
+    ]
+  },
+  {
+    "id": "math-5-0126",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut 0,999… (avec des 9 à l'infini) ?",
+    "choix": [
+      "Exactement 1",
+      "Un peu moins que 1",
+      "0,9",
+      "Ce n'est pas un nombre"
+    ],
+    "reponse": 0,
+    "explication": "1/3 = 0,333…, donc 3 × 1/3 = 0,999… = 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0127",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de tan(x) ?",
+    "choix": [
+      "1/cos(x)",
+      "−sin(x)",
+      "1 + tan²(x)",
+      "cos²(x)"
+    ],
+    "reponse": 2,
+    "explication": "Elle s'écrit aussi 1/cos²(x).",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0128",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de cos(x) entre 0 et π/2 ?",
+    "choix": [
+      "−1",
+      "0",
+      "π/2",
+      "1"
+    ],
+    "reponse": 3,
+    "explication": "Une primitive est sin(x), et sin(π/2) − sin(0) = 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0129",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la limite de (1 + 2/n)ⁿ quand n tend vers l'infini ?",
+    "choix": [
+      "+∞",
+      "e²",
+      "e",
+      "2"
+    ],
+    "reponse": 1,
+    "explication": "(1 + x/n)ⁿ tend vers eˣ.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0130",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de diagonales a un octogone ?",
+    "choix": [
+      "20",
+      "28",
+      "24",
+      "16"
+    ],
+    "reponse": 0,
+    "explication": "Un polygone à n côtés a n(n − 3)/2 diagonales : 8 × 5 / 2 = 20.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0131",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de poignées de main échangent 10 personnes si chacune serre la main de toutes les autres une fois ?",
+    "choix": [
+      "45",
+      "50",
+      "90",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "C'est « 2 parmi 10 » = 10 × 9 / 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0132",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le PGCD de 84 et 126 ?",
+    "choix": [
+      "21",
+      "14",
+      "42",
+      "63"
+    ],
+    "reponse": 2,
+    "explication": "84 = 2 × 42 et 126 = 3 × 42.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0133",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut log₃(81) ?",
+    "choix": [
+      "9",
+      "4",
+      "27",
+      "3"
+    ],
+    "reponse": 1,
+    "explication": "3⁴ = 81.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0134",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a démontré en 1931 les théorèmes d'incomplétude ?",
+    "choix": [
+      "Alan Turing",
+      "David Hilbert",
+      "Bertrand Russell",
+      "Kurt Gödel"
+    ],
+    "reponse": 3,
+    "explication": "Toute théorie suffisamment riche contient des énoncés indémontrables.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kurt_G%C3%B6del",
+    "verif": [
+      "incomplétude"
+    ]
+  },
+  {
+    "id": "math-5-0135",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien norvégien a prouvé qu'on ne peut pas résoudre l'équation générale de degré 5 par radicaux ?",
+    "choix": [
+      "Carl Gauss",
+      "Niels Henrik Abel",
+      "Sophus Lie",
+      "Évariste Galois"
+    ],
+    "reponse": 1,
+    "explication": "Un grand prix de mathématiques porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niels_Henrik_Abel",
+    "verif": [
+      "degré"
+    ]
+  },
+  {
+    "id": "math-5-0136",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel théorème, conjecturé en 1852, n'a été démontré qu'en 1976 grâce à un ordinateur ?",
+    "choix": [
+      "Le théorème des quatre couleurs",
+      "La conjecture de Poincaré",
+      "Le théorème de Pythagore",
+      "Le dernier théorème de Fermat"
+    ],
+    "reponse": 0,
+    "explication": "C'est la première grande démonstration assistée par ordinateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_quatre_couleurs",
+    "verif": [
+      "ordinateur"
+    ]
   }
 ]

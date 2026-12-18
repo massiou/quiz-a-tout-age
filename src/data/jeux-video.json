@@ -2857,5 +2857,2017 @@
     "verif": [
       "Rockman"
     ]
+  },
+  {
+    "id": "jv-1-0031",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est Pikachu ?",
+    "choix": [
+      "Bleu",
+      "Jaune",
+      "Vert"
+    ],
+    "reponse": 1,
+    "explication": "Pikachu est un Pokémon de type Électrik.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "jaune"
+    ]
+  },
+  {
+    "id": "jv-1-0032",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Dans Minecraft, le monde est fait de cubes.",
+    "reponse": true,
+    "explication": "Tout est construit avec des blocs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "blocs"
+    ]
+  },
+  {
+    "id": "jv-1-0033",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Sonic ?",
+    "choix": [
+      "Un lapin",
+      "Un chat",
+      "Un hérisson"
+    ],
+    "reponse": 2,
+    "explication": "Sonic est un hérisson bleu très rapide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(personnage)",
+    "verif": [
+      "hérisson"
+    ]
+  },
+  {
+    "id": "jv-1-0034",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Mario Kart, que conduisent les personnages ?",
+    "choix": [
+      "Des bateaux",
+      "Des karts",
+      "Des avions"
+    ],
+    "reponse": 1,
+    "explication": "Ce sont des courses de petites voitures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "kart"
+    ]
+  },
+  {
+    "id": "jv-1-0035",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Pikachu sort d'une Poké Ball.",
+    "reponse": true,
+    "explication": "Les dresseurs gardent leurs Pokémon dans des Poké Balls.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9_Ball",
+    "verif": [
+      "Pokémon"
+    ]
+  },
+  {
+    "id": "jv-2-0031",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le premier Pokémon du Pokédex national ?",
+    "choix": [
+      "Bulbizarre",
+      "Salamèche",
+      "Pikachu"
+    ],
+    "reponse": 0,
+    "explication": "Bulbizarre a un bulbe sur le dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bulbizarre",
+    "verif": [
+      "001"
+    ]
+  },
+  {
+    "id": "jv-2-0032",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, quel outil sert à creuser la pierre ?",
+    "choix": [
+      "La pioche",
+      "La pelle",
+      "Le seau"
+    ],
+    "reponse": 0,
+    "explication": "Une pioche en diamant est la plus solide des premières versions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "pioche"
+    ]
+  },
+  {
+    "id": "jv-2-0033",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Mario, que ramasse-t-on pour gagner des points et des vies ?",
+    "choix": [
+      "Des diamants",
+      "Des pièces",
+      "Des bananes"
+    ],
+    "reponse": 1,
+    "explication": "100 pièces donnent une vie supplémentaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "pièces"
+    ]
+  },
+  {
+    "id": "jv-2-0034",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel gorille de Nintendo adore les bananes ?",
+    "choix": [
+      "Diddy Kong",
+      "King K. Rool",
+      "Donkey Kong"
+    ],
+    "reponse": 2,
+    "explication": "Il porte une cravate rouge avec ses initiales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_(personnage)",
+    "verif": [
+      "banane"
+    ]
+  },
+  {
+    "id": "jv-2-0035",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Mario Kart, quelle carapace poursuit le premier de la course ?",
+    "choix": [
+      "La carapace verte",
+      "La carapace à épines",
+      "La carapace rouge"
+    ],
+    "reponse": 1,
+    "explication": "Cette carapace bleue est redoutée par les joueurs en tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "carapace à épines"
+    ]
+  },
+  {
+    "id": "jv-2-0036",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom du champignon qui aide Mario et porte un chapeau à pois ?",
+    "choix": [
+      "Yoshi",
+      "Boo",
+      "Toad"
+    ],
+    "reponse": 2,
+    "explication": "Toad est au service de la princesse Peach.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toad",
+    "verif": [
+      "Peach"
+    ]
+  },
+  {
+    "id": "jv-2-0037",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le jeu Tetris se joue avec des pièces qui tombent.",
+    "reponse": true,
+    "explication": "Il faut compléter des lignes pour les faire disparaître.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "lignes"
+    ]
+  },
+  {
+    "id": "jv-2-0038",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Comment s'appelle la série de jeux de plateau et de mini-jeux avec Mario et ses amis ?",
+    "reponse": "Mario Party",
+    "explication": "Chaque tour, les joueurs lancent un dé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Party",
+    "verif": [
+      "dé"
+    ]
+  },
+  {
+    "id": "jv-3-0031",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans Minecraft, quel matériau faut-il pour fabriquer un portail vers le Nether ?",
+    "choix": [
+      "Le diamant",
+      "La laine",
+      "L'obsidienne",
+      "L'or"
+    ],
+    "reponse": 2,
+    "explication": "Il faut ensuite l'allumer avec un briquet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "obsidienne"
+    ]
+  },
+  {
+    "id": "jv-3-0032",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le dragon qu'on affronte dans l'End de Minecraft ?",
+    "choix": [
+      "Drogon",
+      "L'Ender Dragon",
+      "Le Wither",
+      "Smaug"
+    ],
+    "reponse": 1,
+    "explication": "Le vaincre fait apparaître le générique de fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Ender Dragon"
+    ]
+  },
+  {
+    "id": "jv-3-0033",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel Pokémon légendaire est la mascotte de « Pokémon Rouge » ?",
+    "choix": [
+      "Pikachu",
+      "Dracaufeu",
+      "Mewtwo",
+      "Tortank"
+    ],
+    "reponse": 1,
+    "explication": "Les mascottes de Rouge et Bleu sont Dracaufeu et Tortank.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Rouge_et_Bleu",
+    "verif": [
+      "Dracaufeu"
+    ]
+  },
+  {
+    "id": "jv-3-0034",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel Pokémon a été créé par des scientifiques à partir de l'ADN de Mew ?",
+    "choix": [
+      "Évoli",
+      "Ronflex",
+      "Mewtwo",
+      "Lucario"
+    ],
+    "reponse": 2,
+    "explication": "Il est l'un des Pokémon les plus puissants de la première génération.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mewtwo",
+    "verif": [
+      "Mew"
+    ]
+  },
+  {
+    "id": "jv-3-0035",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel gros Pokémon dort tout le temps et bloque les routes ?",
+    "choix": [
+      "Grolem",
+      "Ronflex",
+      "Rondoudou",
+      "Lokhlass"
+    ],
+    "reponse": 1,
+    "explication": "Il faut une Pokéflûte pour le réveiller.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ronflex",
+    "verif": [
+      "Pokéflûte"
+    ]
+  },
+  {
+    "id": "jv-3-0036",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans Splatoon, quels personnages peuvent se changer en calmar ?",
+    "choix": [
+      "Les Inklings",
+      "Les Koopas",
+      "Les Kirbys",
+      "Les Toads"
+    ],
+    "reponse": 0,
+    "explication": "Ils peignent le terrain avec de l'encre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Splatoon",
+    "verif": [
+      "Inkling"
+    ]
+  },
+  {
+    "id": "jv-3-0037",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la nouvelle console de Nintendo sortie en 2025 ?",
+    "choix": [
+      "La Wii 2",
+      "La Nintendo Switch 2",
+      "La Game Boy Next",
+      "La Nintendo Ultra"
+    ],
+    "reponse": 1,
+    "explication": "Elle est sortie le 5 juin 2025.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_Switch_2",
+    "verif": [
+      "2025"
+    ]
+  },
+  {
+    "id": "jv-3-0038",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel type de Pokémon est fort contre le type Eau ?",
+    "choix": [
+      "Feu",
+      "Plante",
+      "Roche",
+      "Sol"
+    ],
+    "reponse": 1,
+    "explication": "Les plantes absorbent l'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Type_(Pok%C3%A9mon)",
+    "verif": [
+      "Plante"
+    ]
+  },
+  {
+    "id": "jv-3-0039",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans Fortnite, que construit-on pour se protéger ?",
+    "choix": [
+      "Des fusées",
+      "Des murs et des rampes",
+      "Des voitures",
+      "Des châteaux de sable"
+    ],
+    "reponse": 1,
+    "explication": "Le joueur récolte du bois, de la pierre et du métal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fortnite",
+    "verif": [
+      "construire"
+    ]
+  },
+  {
+    "id": "jv-3-0040",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu de construction en ligne, très populaire chez les enfants, permet de jouer à des millions de jeux créés par les joueurs ?",
+    "choix": [
+      "Terraria",
+      "Roblox",
+      "Minecraft",
+      "Fortnite"
+    ],
+    "reponse": 1,
+    "explication": "Ses mini-jeux s'appellent des « expériences ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roblox"
+  },
+  {
+    "id": "jv-3-0041",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom du compagnon de Link en forme de fée dans « Ocarina of Time » ?",
+    "choix": [
+      "Tatl",
+      "Fay",
+      "Navi",
+      "Midona"
+    ],
+    "reponse": 2,
+    "explication": "Elle crie souvent « Hé ! Écoute ! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+    "verif": [
+      "Navi"
+    ]
+  },
+  {
+    "id": "jv-3-0042",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Mario est apparu pour la première fois dans le jeu Donkey Kong.",
+    "reponse": true,
+    "explication": "Il s'appelait alors « Jumpman ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "Jumpman"
+    ]
+  },
+  {
+    "id": "jv-3-0043",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle équipe de méchants vole les Pokémon dans le dessin animé, avec Jessie et James ?",
+    "choix": [
+      "La Team Aqua",
+      "La Team Magma",
+      "La Team Rocket",
+      "La Team Galaxie"
+    ],
+    "reponse": 2,
+    "explication": "Leur Pokémon Miaouss parle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Team_Rocket",
+    "verif": [
+      "Miaouss"
+    ]
+  },
+  {
+    "id": "jv-4-0031",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 2020 de Nintendo a été un immense succès pendant le confinement, sur une île déserte ?",
+    "choix": [
+      "Super Mario Odyssey",
+      "Pikmin 4",
+      "Splatoon 3",
+      "Animal Crossing: New Horizons"
+    ],
+    "reponse": 3,
+    "explication": "Tom Nook y vend une île à crédit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+    "verif": [
+      "2020"
+    ]
+  },
+  {
+    "id": "jv-4-0032",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans Super Mario Odyssey, quel est le nom de la casquette vivante de Mario ?",
+    "choix": [
+      "Cappy",
+      "Toad",
+      "Navi",
+      "Yoshi"
+    ],
+    "reponse": 0,
+    "explication": "Mario la lance pour contrôler les ennemis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Odyssey",
+    "verif": [
+      "Cappy"
+    ]
+  },
+  {
+    "id": "jv-4-0033",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quelle région se déroulent les premiers jeux Pokémon Rouge et Bleu ?",
+    "choix": [
+      "Hoenn",
+      "Kanto",
+      "Sinnoh",
+      "Johto"
+    ],
+    "reponse": 1,
+    "explication": "Le héros part du Bourg Palette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kanto_(Pok%C3%A9mon)",
+    "verif": [
+      "Bourg Palette"
+    ]
+  },
+  {
+    "id": "jv-4-0034",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle le professeur qui donne le premier Pokémon dans Pokémon Rouge et Bleu ?",
+    "choix": [
+      "Le professeur Chen",
+      "Le professeur Orme",
+      "Le professeur Platane",
+      "Le professeur Sorbier"
+    ],
+    "reponse": 0,
+    "explication": "En anglais, il s'appelle Professor Oak.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Professeur_Chen",
+    "verif": [
+      "Oak"
+    ]
+  },
+  {
+    "id": "jv-4-0035",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 2017 de Nintendo a mis Mario dans un monde réaliste, comme New Donk City ?",
+    "choix": [
+      "Super Mario Odyssey",
+      "Super Mario Sunshine",
+      "Super Mario 3D World",
+      "Super Mario Galaxy"
+    ],
+    "reponse": 0,
+    "explication": "La maire de New Donk City s'appelle Pauline.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Odyssey",
+    "verif": [
+      "Pauline"
+    ]
+  },
+  {
+    "id": "jv-4-0036",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom de la console de jeu portable de Valve, sortie en 2022 ?",
+    "choix": [
+      "Steam Box",
+      "Steam Deck",
+      "Steam Switch",
+      "Valve Index"
+    ],
+    "reponse": 1,
+    "explication": "Elle permet de jouer aux jeux de la plateforme Steam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steam_Deck",
+    "verif": [
+      "Valve"
+    ]
+  },
+  {
+    "id": "jv-4-0037",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu de Nintendo joue-t-on au golf, au tennis ou à la boxe avec une télécommande ?",
+    "choix": [
+      "Switch Sports",
+      "Wii Sports",
+      "Mario Tennis",
+      "Kinect Sports"
+    ],
+    "reponse": 1,
+    "explication": "Il était vendu avec la console Wii.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii_Sports",
+    "verif": [
+      "Wii"
+    ]
+  },
+  {
+    "id": "jv-4-0038",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu incarne-t-on un petit être en laine nommé Yarny ?",
+    "choix": [
+      "Little Big Planet",
+      "Rayman",
+      "Kirby",
+      "Unravel"
+    ],
+    "reponse": 3,
+    "explication": "Il a été créé par un studio suédois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Unravel",
+    "verif": [
+      "Yarny"
+    ]
+  },
+  {
+    "id": "jv-4-0039",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu de Nintendo dirige-t-on de petites créatures végétales pour récolter des fruits ?",
+    "choix": [
+      "Animal Crossing",
+      "Splatoon",
+      "Yoshi's Island",
+      "Pikmin"
+    ],
+    "reponse": 3,
+    "explication": "Le capitaine Olimar les a découvertes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikmin",
+    "verif": [
+      "Olimar"
+    ]
+  },
+  {
+    "id": "jv-4-0040",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle série de jeux met en scène un professeur résolvant des énigmes, avec son apprenti Luke ?",
+    "choix": [
+      "Brain Training",
+      "Detective Pikachu",
+      "Phoenix Wright",
+      "Professeur Layton"
+    ],
+    "reponse": 3,
+    "explication": "Elle est développée par Level-5.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Professeur_Layton",
+    "verif": [
+      "Luke"
+    ]
+  },
+  {
+    "id": "jv-4-0041",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu vidéo propose de construire des parcs d'attractions avec des montagnes russes, depuis 1999 ?",
+    "choix": [
+      "Zoo Tycoon",
+      "RollerCoaster Tycoon",
+      "SimCity",
+      "Theme Hospital"
+    ],
+    "reponse": 1,
+    "explication": "Chris Sawyer l'a développé presque seul.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/RollerCoaster_Tycoon",
+    "verif": [
+      "Chris Sawyer"
+    ]
+  },
+  {
+    "id": "jv-4-0042",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu de 2013 de Nintendo joue-t-on avec des personnages Lego dans un monde de pièces ?",
+    "choix": [
+      "Lego City Undercover",
+      "Lego Star Wars",
+      "Lego Dimensions",
+      "Lego Worlds"
+    ],
+    "reponse": 0,
+    "explication": "On y incarne le policier Chase McCain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lego_City_Undercover",
+    "verif": [
+      "Chase McCain"
+    ]
+  },
+  {
+    "id": "jv-4-0043",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le premier jeu « The Legend of Zelda » est sorti en 1986.",
+    "reponse": true,
+    "explication": "Il est sorti au Japon sur Famicom Disk System.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1986"
+    ]
+  },
+  {
+    "id": "jv-4-0044",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle console de Microsoft est sortie en 2001 ?",
+    "choix": [
+      "La Xbox 360",
+      "La Xbox",
+      "La Xbox One",
+      "La Xbox Series X"
+    ],
+    "reponse": 1,
+    "explication": "Son jeu phare était « Halo ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xbox_(console)",
+    "verif": [
+      "Halo"
+    ]
+  },
+  {
+    "id": "jv-4-0045",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu Pokémon pour téléphone a été lancé en 2016 avec Niantic ?",
+    "choix": [
+      "Pokémon Unite",
+      "Pokémon Sleep",
+      "Pokémon GO",
+      "Pokémon Café"
+    ],
+    "reponse": 2,
+    "explication": "Il utilise la réalité augmentée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_GO",
+    "verif": [
+      "Niantic"
+    ]
+  },
+  {
+    "id": "jv-4-0046",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 2018 de Nintendo réunit tous les combattants de la série dans un même épisode ?",
+    "choix": [
+      "Mario Strikers",
+      "Super Smash Bros. Melee",
+      "Super Smash Bros. Brawl",
+      "Super Smash Bros. Ultimate"
+    ],
+    "reponse": 3,
+    "explication": "Sa devise : « Everyone is here! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+    "verif": [
+      "2018"
+    ]
+  },
+  {
+    "id": "jv-4-0047",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de Pokémon existaient dans la deuxième génération (Or et Argent) au total ?",
+    "choix": [
+      "151",
+      "493",
+      "251",
+      "386"
+    ],
+    "reponse": 2,
+    "explication": "Elle a ajouté 100 nouveaux Pokémon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Or_et_Argent",
+    "verif": [
+      "251"
+    ]
+  },
+  {
+    "id": "jv-5-0031",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom original japonais de Pokémon ?",
+    "choix": [
+      "Capsule Monsters",
+      "Monster Pocket",
+      "Pocket Monsters",
+      "Poké Battle"
+    ],
+    "reponse": 2,
+    "explication": "Pokémon est la contraction de Pocket Monsters.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "Pocket Monsters"
+    ]
+  },
+  {
+    "id": "jv-5-0032",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le premier nom de Mario dans Donkey Kong (1981) ?",
+    "choix": [
+      "Jumpman",
+      "Mr. Video",
+      "Mario Man",
+      "Plumber"
+    ],
+    "reponse": 0,
+    "explication": "Il a été rebaptisé en hommage au propriétaire d'un entrepôt, Mario Segale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "Jumpman"
+    ]
+  },
+  {
+    "id": "jv-5-0033",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de famille de Mario et Luigi selon Nintendo ?",
+    "choix": [
+      "Mushroom",
+      "Mario",
+      "Bros",
+      "Rossi"
+    ],
+    "reponse": 1,
+    "explication": "Leur nom complet serait donc « Mario Mario » et « Luigi Mario ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "Mario Mario"
+    ]
+  },
+  {
+    "id": "jv-5-0034",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle société a créé le jeu « Pac-Man » ?",
+    "choix": [
+      "Taito",
+      "Sega",
+      "Konami",
+      "Namco"
+    ],
+    "reponse": 3,
+    "explication": "Toru Iwatani l'a conçu en 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "Namco"
+    ]
+  },
+  {
+    "id": "jv-5-0035",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur japonais a créé Pac-Man ?",
+    "choix": [
+      "Yu Suzuki",
+      "Shigeru Miyamoto",
+      "Hideo Kojima",
+      "Toru Iwatani"
+    ],
+    "reponse": 3,
+    "explication": "L'idée lui serait venue d'une pizza à laquelle il manquait une part.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "Iwatani"
+    ]
+  },
+  {
+    "id": "jv-5-0036",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu d'arcade de Taito, sorti en 1978, a provoqué une pénurie de pièces de 100 yens selon une légende ?",
+    "choix": [
+      "Galaxian",
+      "Pac-Man",
+      "Asteroids",
+      "Space Invaders"
+    ],
+    "reponse": 3,
+    "explication": "Il a été créé par Tomohiro Nishikado.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Space_Invaders",
+    "verif": [
+      "Nishikado"
+    ]
+  },
+  {
+    "id": "jv-5-0037",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console portable de Sony est sortie en 2004 ?",
+    "choix": [
+      "La PSP",
+      "La PS Vita",
+      "La PocketStation",
+      "La PS One"
+    ],
+    "reponse": 0,
+    "explication": "PSP signifie PlayStation Portable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation_Portable",
+    "verif": [
+      "2004"
+    ]
+  },
+  {
+    "id": "jv-5-0038",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accessoire de la Nintendo 64 faisait vibrer la manette ?",
+    "choix": [
+      "Le Controller Pak",
+      "Le Transfer Pak",
+      "L'Expansion Pak",
+      "Le Rumble Pak"
+    ],
+    "reponse": 3,
+    "explication": "Il est sorti avec « Star Fox 64 ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rumble_Pak",
+    "verif": [
+      "vibr"
+    ]
+  },
+  {
+    "id": "jv-5-0039",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1997 de Square, sur PlayStation, met en scène Cloud et Sephiroth ?",
+    "choix": [
+      "Kingdom Hearts",
+      "Final Fantasy VII",
+      "Final Fantasy X",
+      "Chrono Trigger"
+    ],
+    "reponse": 1,
+    "explication": "Il se déroule dans la ville de Midgar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Final_Fantasy_VII",
+    "verif": [
+      "Sephiroth"
+    ]
+  },
+  {
+    "id": "jv-5-0040",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu d'Hideo Kojima de 1998 met en scène Solid Snake infiltré sur l'île de Shadow Moses ?",
+    "choix": [
+      "Syphon Filter",
+      "Metal Gear Solid",
+      "Death Stranding",
+      "Splinter Cell"
+    ],
+    "reponse": 1,
+    "explication": "C'est un célèbre jeu d'infiltration.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Metal_Gear_Solid",
+    "verif": [
+      "Shadow Moses"
+    ]
+  },
+  {
+    "id": "jv-5-0041",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1996 sur PlayStation a lancé la série « survival horror » de Capcom ?",
+    "choix": [
+      "Alone in the Dark",
+      "Resident Evil",
+      "Silent Hill",
+      "Dino Crisis"
+    ],
+    "reponse": 1,
+    "explication": "Au Japon, il s'appelle « Biohazard ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Resident_Evil_(jeu_vid%C3%A9o,_1996)",
+    "verif": [
+      "Biohazard"
+    ]
+  },
+  {
+    "id": "jv-5-0042",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1991 de Sega a introduit un hérisson pour concurrencer Mario ?",
+    "choix": [
+      "Alex Kidd",
+      "Sonic the Hedgehog",
+      "Ecco the Dolphin",
+      "Ristar"
+    ],
+    "reponse": 1,
+    "explication": "Il est sorti sur Mega Drive.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(jeu_vid%C3%A9o,_1991)",
+    "verif": [
+      "Mega Drive"
+    ]
+  },
+  {
+    "id": "jv-5-0043",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console de Sega, sortie en 1998, a été la première à intégrer un modem pour jouer en ligne ?",
+    "choix": [
+      "La Saturn",
+      "La Mega Drive",
+      "La Master System",
+      "La Dreamcast"
+    ],
+    "reponse": 3,
+    "explication": "C'est la dernière console de salon de Sega.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dreamcast",
+    "verif": [
+      "modem"
+    ]
+  },
+  {
+    "id": "jv-5-0044",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle région Pokémon s'inspire de la France ?",
+    "choix": [
+      "Galar",
+      "Paldea",
+      "Unys",
+      "Kalos"
+    ],
+    "reponse": 3,
+    "explication": "On y trouve Illumis, inspirée de Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_X_et_Y",
+    "verif": [
+      "France"
+    ]
+  },
+  {
+    "id": "jv-5-0045",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle région Pokémon s'inspire du Royaume-Uni ?",
+    "choix": [
+      "Galar",
+      "Kalos",
+      "Alola",
+      "Hoenn"
+    ],
+    "reponse": 0,
+    "explication": "Elle apparaît dans Pokémon Épée et Bouclier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_%C3%89p%C3%A9e_et_Bouclier",
+    "verif": [
+      "Galar"
+    ]
+  },
+  {
+    "id": "jv-5-0046",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle région Pokémon s'inspire d'Hawaï ?",
+    "choix": [
+      "Hoenn",
+      "Paldea",
+      "Johto",
+      "Alola"
+    ],
+    "reponse": 3,
+    "explication": "Elle apparaît dans Pokémon Soleil et Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Soleil_et_Lune",
+    "verif": [
+      "Hawaï"
+    ]
+  },
+  {
+    "id": "jv-5-0047",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Pokémon porte le numéro 025 du Pokédex national ?",
+    "choix": [
+      "Pikachu",
+      "Évoli",
+      "Raichu",
+      "Rondoudou"
+    ],
+    "reponse": 0,
+    "explication": "Raichu est le numéro 026.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "025"
+    ]
+  },
+  {
+    "id": "jv-5-0048",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Pokémon est le numéro 151 de la première génération ?",
+    "choix": [
+      "Artikodin",
+      "Mewtwo",
+      "Dracolosse",
+      "Mew"
+    ],
+    "reponse": 3,
+    "explication": "Il était caché dans le code du jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
+    "verif": [
+      "151"
+    ]
+  },
+  {
+    "id": "jv-5-0049",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les trois oiseaux légendaires de la première génération Pokémon ?",
+    "choix": [
+      "Artikodin, Électhor et Sulfura",
+      "Kyogre, Groudon et Rayquaza",
+      "Raikou, Entei et Suicune",
+      "Ho-Oh, Lugia et Celebi"
+    ],
+    "reponse": 0,
+    "explication": "Ils sont de type Glace, Électrik et Feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Artikodin",
+    "verif": [
+      "Sulfura"
+    ]
+  },
+  {
+    "id": "jv-5-0050",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle suite de « Breath of the Wild » est sortie en 2023 ?",
+    "choix": [
+      "Tears of the Kingdom",
+      "Link's Awakening",
+      "Echoes of Wisdom",
+      "Skyward Sword HD"
+    ],
+    "reponse": 0,
+    "explication": "Link peut y assembler des véhicules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom",
+    "verif": [
+      "2023"
+    ]
+  },
+  {
+    "id": "jv-5-0051",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu Zelda de 2024 la princesse Zelda est-elle enfin l'héroïne jouable ?",
+    "choix": [
+      "Spirit Tracks",
+      "Minish Cap",
+      "Echoes of Wisdom",
+      "Tears of the Kingdom"
+    ],
+    "reponse": 2,
+    "explication": "Elle copie des objets avec un bâton magique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda:_Echoes_of_Wisdom",
+    "verif": [
+      "Zelda"
+    ]
+  },
+  {
+    "id": "jv-5-0052",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2017 aux graphismes de dessin animé des années 1930 est réputé très difficile ?",
+    "choix": [
+      "Shovel Knight",
+      "Celeste",
+      "Hollow Knight",
+      "Cuphead"
+    ],
+    "reponse": 3,
+    "explication": "Les héros sont deux tasses, Cuphead et Mugman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cuphead",
+    "verif": [
+      "Mugman"
+    ]
+  },
+  {
+    "id": "jv-5-0053",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu dérivé de Minecraft, sorti en 2020, propose des aventures dans des donjons ?",
+    "choix": [
+      "Minecraft Dungeons",
+      "Minecraft Earth",
+      "Minecraft Story Mode",
+      "Minecraft Legends"
+    ],
+    "reponse": 0,
+    "explication": "Il a été développé par Mojang Studios.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft_Dungeons",
+    "verif": [
+      "2020"
+    ]
+  },
+  {
+    "id": "jv-5-0054",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a d'abord vendu des cartes à jouer hanafuda ?",
+    "choix": [
+      "Sega",
+      "Bandai",
+      "Sony",
+      "Nintendo"
+    ],
+    "reponse": 3,
+    "explication": "Fusajiro Yamauchi l'a fondée en 1889 à Kyoto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo",
+    "verif": [
+      "hanafuda"
+    ]
+  },
+  {
+    "id": "jv-5-0055",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville japonaise abrite le siège de Nintendo ?",
+    "choix": [
+      "Kyoto",
+      "Osaka",
+      "Tokyo",
+      "Nagoya"
+    ],
+    "reponse": 0,
+    "explication": "L'entreprise y a été fondée en 1889.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo",
+    "verif": [
+      "Kyoto"
+    ]
+  },
+  {
+    "id": "jv-5-0056",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio britannique a créé « Banjo-Kazooie » et « GoldenEye 007 » ?",
+    "choix": [
+      "Codemasters",
+      "Rare",
+      "Team17",
+      "Rockstar"
+    ],
+    "reponse": 1,
+    "explication": "Il appartient aujourd'hui à Microsoft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rare_(entreprise)",
+    "verif": [
+      "Banjo-Kazooie"
+    ]
+  },
+  {
+    "id": "jv-5-0057",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio britannique a créé « Worms » ?",
+    "choix": [
+      "Rare",
+      "Bullfrog",
+      "Psygnosis",
+      "Team17"
+    ],
+    "reponse": 3,
+    "explication": "Des vers de terre s'y affrontent avec des armes loufoques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Worms_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "Team17"
+    ]
+  },
+  {
+    "id": "jv-5-0058",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio créé par Peter Molyneux a sorti « Populous » et « Theme Park » ?",
+    "choix": [
+      "Rare",
+      "Psygnosis",
+      "Lionhead",
+      "Bullfrog Productions"
+    ],
+    "reponse": 3,
+    "explication": "Il a été racheté par Electronic Arts en 1995.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bullfrog_Productions",
+    "verif": [
+      "Populous"
+    ]
+  },
+  {
+    "id": "jv-5-0059",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la fondatrice de Sierra On-Line, autrice de « King's Quest » ?",
+    "choix": [
+      "Roberta Williams",
+      "Jade Raymond",
+      "Carol Shaw",
+      "Brenda Romero"
+    ],
+    "reponse": 0,
+    "explication": "Elle a créé l'un des premiers jeux d'aventure graphiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roberta_Williams",
+    "verif": [
+      "King's Quest"
+    ]
+  },
+  {
+    "id": "jv-5-0060",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le premier jeu de la série « Les Sims », sorti en 2000 ?",
+    "choix": [
+      "Les Sims",
+      "SimLife",
+      "SimCity",
+      "Sims City"
+    ],
+    "reponse": 0,
+    "explication": "Il a été conçu par Will Wright.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Sims_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Will Wright"
+    ]
+  },
+  {
+    "id": "jv-5-0061",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur a créé SimCity et Les Sims ?",
+    "choix": [
+      "John Romero",
+      "Sid Meier",
+      "Will Wright",
+      "Peter Molyneux"
+    ],
+    "reponse": 2,
+    "explication": "Il travaillait chez Maxis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Will_Wright",
+    "verif": [
+      "Maxis"
+    ]
+  },
+  {
+    "id": "jv-5-0062",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ancien Pokémon à fossile est un petit coquillage spiralé ?",
+    "choix": [
+      "Amonita",
+      "Kabuto",
+      "Lilia",
+      "Ptéra"
+    ],
+    "reponse": 0,
+    "explication": "Il évolue en Amonistar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amonita",
+    "verif": [
+      "Amonistar"
+    ]
+  },
+  {
+    "id": "jv-5-0063",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de stratégie de Nintendo met en scène des armées sur une grille, avec Marth et Ike ?",
+    "choix": [
+      "Xenoblade",
+      "Fire Emblem",
+      "Golden Sun",
+      "Advance Wars"
+    ],
+    "reponse": 1,
+    "explication": "La série a débuté en 1990 au Japon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fire_Emblem",
+    "verif": [
+      "Marth"
+    ]
+  },
+  {
+    "id": "jv-5-0064",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la manette sans fil de la Wii ?",
+    "choix": [
+      "Le Joy-Con",
+      "Le DualShock",
+      "Le Nunchuk seul",
+      "La Wiimote"
+    ],
+    "reponse": 3,
+    "explication": "Son nom officiel est « Wii Remote ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wiimote",
+    "verif": [
+      "Wii Remote"
+    ]
+  },
+  {
+    "id": "jv-5-0065",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les deux petites manettes détachables de la Nintendo Switch ?",
+    "choix": [
+      "Les Wiimote",
+      "Les DualSense",
+      "Les Joy-Con",
+      "Les Nunchuk"
+    ],
+    "reponse": 2,
+    "explication": "Elles se fixent sur les côtés de la console.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joy-Con",
+    "verif": [
+      "Switch"
+    ]
+  },
+  {
+    "id": "jv-5-0066",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la manette de la PlayStation 5 ?",
+    "choix": [
+      "La Sixaxis",
+      "La DualShock 4",
+      "La DualSense",
+      "La PS Move"
+    ],
+    "reponse": 2,
+    "explication": "Elle offre des gâchettes adaptatives.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/DualSense",
+    "verif": [
+      "PlayStation 5"
+    ]
+  },
+  {
+    "id": "jv-5-0067",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de rythme de 2018 consiste à trancher des cubes avec deux sabres lumineux en réalité virtuelle ?",
+    "choix": [
+      "Just Dance",
+      "Guitar Hero",
+      "Rock Band",
+      "Beat Saber"
+    ],
+    "reponse": 3,
+    "explication": "Il a été créé par un studio tchèque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beat_Saber",
+    "verif": [
+      "réalité virtuelle"
+    ]
+  },
+  {
+    "id": "jv-5-0068",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle série de jeux de danse d'Ubisoft fait danser les joueurs devant leur écran depuis 2009 ?",
+    "choix": [
+      "Just Dance",
+      "Dance Central",
+      "Pump It Up",
+      "Dance Dance Revolution"
+    ],
+    "reponse": 0,
+    "explication": "Elle est développée en partie à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Just_Dance",
+    "verif": [
+      "Ubisoft"
+    ]
+  },
+  {
+    "id": "jv-5-0069",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2015 propose de créer ses propres niveaux de Mario ?",
+    "choix": [
+      "Super Mario Maker",
+      "Super Mario Run",
+      "Super Mario World",
+      "Mario Paint"
+    ],
+    "reponse": 0,
+    "explication": "Il est sorti sur Wii U.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Maker",
+    "verif": [
+      "Wii U"
+    ]
+  },
+  {
+    "id": "jv-4-0048",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel personnage de Nintendo est un explorateur spatial qui récolte des fruits avec les Pikmin ?",
+    "choix": [
+      "Captain Falcon",
+      "Samus Aran",
+      "Fox McCloud",
+      "Le capitaine Olimar"
+    ],
+    "reponse": 3,
+    "explication": "Son vaisseau s'est écrasé sur une planète inconnue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikmin",
+    "verif": [
+      "Olimar"
+    ]
+  },
+  {
+    "id": "jv-5-0070",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé « Mario + The Lapins Crétins : Kingdom Battle » ?",
+    "choix": [
+      "Nintendo EPD",
+      "Intelligent Systems",
+      "Retro Studios",
+      "Ubisoft"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu, sorti en 2017, a été conçu en partie à Paris et à Milan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_%2B_The_Lapins_Cr%C3%A9tins:_Kingdom_Battle",
+    "verif": [
+      "Ubisoft"
+    ]
+  },
+  {
+    "id": "jv-5-0071",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1985 de Nintendo est vendu avec un pistolet, le Zapper, pour tirer sur des canards ?",
+    "choix": [
+      "Duck Hunt",
+      "Wild Gunman",
+      "Hogan's Alley",
+      "Gumshoe"
+    ],
+    "reponse": 0,
+    "explication": "Un chien ricane quand on rate.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Duck_Hunt",
+    "verif": [
+      "Zapper"
+    ]
+  },
+  {
+    "id": "jv-5-0072",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accessoire en forme de robot accompagnait la NES en 1985 ?",
+    "choix": [
+      "Famicom Disk System",
+      "Power Glove",
+      "R.O.B.",
+      "Zapper"
+    ],
+    "reponse": 2,
+    "explication": "Son nom signifie « Robotic Operating Buddy ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R.O.B.",
+    "verif": [
+      "Robotic Operating Buddy"
+    ]
+  },
+  {
+    "id": "jv-5-0073",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du compositeur des musiques de Super Mario Bros. et de Zelda ?",
+    "choix": [
+      "Yoko Shimomura",
+      "Yuzo Koshiro",
+      "Nobuo Uematsu",
+      "Koji Kondo"
+    ],
+    "reponse": 3,
+    "explication": "Son thème de Super Mario Bros. est l'un des plus connus au monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Koji_Kondo",
+    "verif": [
+      "Super Mario"
+    ]
+  },
+  {
+    "id": "jv-5-0074",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit la plupart des musiques de Final Fantasy ?",
+    "choix": [
+      "Nobuo Uematsu",
+      "Joe Hisaishi",
+      "Hans Zimmer",
+      "Koji Kondo"
+    ],
+    "reponse": 0,
+    "explication": "Ses musiques sont jouées dans des concerts symphoniques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nobuo_Uematsu",
+    "verif": [
+      "Final Fantasy"
+    ]
+  },
+  {
+    "id": "jv-5-0075",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit robot d'Astro Bot a remporté le prix du jeu de l'année aux Game Awards 2024 ?",
+    "choix": [
+      "Claptrap",
+      "Clank",
+      "Astro",
+      "Mega Man"
+    ],
+    "reponse": 2,
+    "explication": "Le jeu est un exclusif PlayStation 5.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Astro_Bot",
+    "verif": [
+      "Game Awards"
+    ]
+  },
+  {
+    "id": "jv-5-0076",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du personnage principal de la série « Kingdom Hearts » ?",
+    "choix": [
+      "Riku",
+      "Cloud",
+      "Roxas",
+      "Sora"
+    ],
+    "reponse": 3,
+    "explication": "Il voyage avec Donald et Dingo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kingdom_Hearts",
+    "verif": [
+      "Sora"
+    ]
+  },
+  {
+    "id": "jv-5-0077",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du royaume où se déroule « Hollow Knight » ?",
+    "choix": [
+      "Hallownest",
+      "Hyrule",
+      "Tamriel",
+      "Gielinor"
+    ],
+    "reponse": 0,
+    "explication": "On y incarne un petit chevalier insecte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hollow_Knight",
+    "verif": [
+      "Hallownest"
+    ]
+  },
+  {
+    "id": "jv-5-0078",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio australien a créé « Hollow Knight » ?",
+    "choix": [
+      "Re-Logic",
+      "Motion Twin",
+      "Supergiant Games",
+      "Team Cherry"
+    ],
+    "reponse": 3,
+    "explication": "La suite s'appelle « Silksong ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hollow_Knight",
+    "verif": [
+      "Team Cherry"
+    ]
+  },
+  {
+    "id": "jv-5-0079",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio bordelais a créé « Dead Cells » ?",
+    "choix": [
+      "Quantic Dream",
+      "Arkane",
+      "Ubisoft",
+      "Motion Twin"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu est sorti en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dead_Cells",
+    "verif": [
+      "Motion Twin"
+    ]
+  },
+  {
+    "id": "jv-5-0080",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio français a développé « Detroit: Become Human » ?",
+    "choix": [
+      "Arkane",
+      "Quantic Dream",
+      "Don't Nod",
+      "Ubisoft"
+    ],
+    "reponse": 1,
+    "explication": "Il est dirigé par David Cage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Detroit:_Become_Human",
+    "verif": [
+      "Quantic Dream"
+    ]
+  },
+  {
+    "id": "jv-5-0081",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio parisien a créé « Life Is Strange » ?",
+    "choix": [
+      "Spiders",
+      "Ubisoft",
+      "Don't Nod",
+      "Quantic Dream"
+    ],
+    "reponse": 2,
+    "explication": "L'héroïne Max peut remonter le temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Life_Is_Strange",
+    "verif": [
+      "Don't Nod"
+    ]
+  },
+  {
+    "id": "jv-5-0082",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio français a créé « Clair Obscur : Expedition 33 », sorti en 2025 ?",
+    "choix": [
+      "Quantic Dream",
+      "Sandfall Interactive",
+      "Don't Nod",
+      "Ubisoft"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu a été développé à Montpellier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clair_Obscur:_Expedition_33",
+    "verif": [
+      "Sandfall"
+    ]
+  },
+  {
+    "id": "jv-5-0083",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2023 du studio Larian a remporté le prix du jeu de l'année aux Game Awards ?",
+    "choix": [
+      "Super Mario Bros. Wonder",
+      "The Legend of Zelda: Tears of the Kingdom",
+      "Baldur's Gate 3",
+      "Alan Wake 2"
+    ],
+    "reponse": 2,
+    "explication": "Larian est un studio belge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baldur's_Gate_3",
+    "verif": [
+      "Larian"
+    ]
+  },
+  {
+    "id": "jv-5-0084",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2023 de Nintendo fait de Mario un éléphant grâce à la Fleur prodige ?",
+    "choix": [
+      "Super Mario 3D World",
+      "Super Mario Odyssey",
+      "Super Mario Bros. Wonder",
+      "Super Mario Maker 2"
+    ],
+    "reponse": 2,
+    "explication": "C'était le premier Mario 2D inédit depuis 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+    "verif": [
+      "éléphant"
+    ]
+  },
+  {
+    "id": "jv-5-0085",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du grand méchant de « Kirby », un pingouin couronné ?",
+    "choix": [
+      "Meta Knight",
+      "Bowser",
+      "Le roi DaDiDou",
+      "Ganon"
+    ],
+    "reponse": 2,
+    "explication": "Il est parfois l'allié de Kirby.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roi_DaDiDou",
+    "verif": [
+      "Kirby"
+    ]
+  },
+  {
+    "id": "jv-5-0086",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chevalier masqué est le rival de Kirby ?",
+    "choix": [
+      "Meta Knight",
+      "Galacta Knight",
+      "Dark Link",
+      "Shadow"
+    ],
+    "reponse": 0,
+    "explication": "Il porte une cape qui se change en ailes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Meta_Knight",
+    "verif": [
+      "Kirby"
+    ]
+  },
+  {
+    "id": "jv-5-0087",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1987 a lancé la série « Final Fantasy » ?",
+    "choix": [
+      "Final Fantasy",
+      "Chrono Trigger",
+      "Dragon Quest",
+      "Secret of Mana"
+    ],
+    "reponse": 0,
+    "explication": "Il est sorti sur Famicom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Final_Fantasy_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1987"
+    ]
+  },
+  {
+    "id": "jv-5-0088",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de rôle de 1986 d'Enix a lancé une série très populaire au Japon ?",
+    "choix": [
+      "Pokémon",
+      "Final Fantasy",
+      "Ys",
+      "Dragon Quest"
+    ],
+    "reponse": 3,
+    "explication": "Ses personnages sont dessinés par Akira Toriyama.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon_Quest_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1986"
+    ]
+  },
+  {
+    "id": "jv-5-0089",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mascotte de Dragon Quest est une goutte bleue souriante ?",
+    "choix": [
+      "Le Gluant (Slime)",
+      "Le Chocobo",
+      "Le Métamorph",
+      "Le Moogle"
+    ],
+    "reponse": 0,
+    "explication": "Il est devenu le symbole de la série.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Slime_(Dragon_Quest)",
+    "verif": [
+      "Dragon Quest"
+    ]
   }
 ]

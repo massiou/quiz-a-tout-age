@@ -4706,5 +4706,2064 @@
     "verif": [
       "Lycomède"
     ]
+  },
+  {
+    "id": "myt-1-0051",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Méduse a des serpents à la place des cheveux.",
+    "reponse": true,
+    "explication": "Son regard change en pierre ceux qui la regardent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9duse_(mythologie)",
+    "verif": [
+      "serpents"
+    ]
+  },
+  {
+    "id": "myt-1-0052",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Thor est le dieu du tonnerre chez les Vikings.",
+    "reponse": true,
+    "explication": "Thor frappe avec son marteau Mjöllnir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "tonnerre"
+    ]
+  },
+  {
+    "id": "myt-1-0053",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le Minotaure a une tête de taureau.",
+    "reponse": true,
+    "explication": "Il vit enfermé dans le Labyrinthe de Crète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minotaure",
+    "verif": [
+      "taureau"
+    ]
+  },
+  {
+    "id": "myt-2-0051",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal est le symbole d'Athéna ?",
+    "choix": [
+      "Le lion",
+      "La chouette",
+      "Le dauphin"
+    ],
+    "reponse": 1,
+    "explication": "La chouette symbolise la sagesse d'Athéna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "chouette"
+    ]
+  },
+  {
+    "id": "myt-2-0052",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu égyptien a une tête de chacal ?",
+    "choix": [
+      "Anubis",
+      "Horus",
+      "Râ"
+    ],
+    "reponse": 0,
+    "explication": "Anubis veille sur les morts et les momies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anubis",
+    "verif": [
+      "chacal"
+    ]
+  },
+  {
+    "id": "myt-2-0053",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le centaure est moitié homme, moitié cheval.",
+    "reponse": true,
+    "explication": "Le plus sage des centaures s'appelle Chiron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Centaure",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "myt-3-0051",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel était le point faible d'Achille ?",
+    "choix": [
+      "L'épaule",
+      "Le talon",
+      "Le genou",
+      "La nuque"
+    ],
+    "reponse": 1,
+    "explication": "Sa mère l'a plongé dans le Styx en le tenant par le talon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille",
+    "verif": [
+      "talon"
+    ]
+  },
+  {
+    "id": "myt-3-0052",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu égyptien est le dieu du Soleil ?",
+    "choix": [
+      "Anubis",
+      "Râ",
+      "Osiris",
+      "Seth"
+    ],
+    "reponse": 1,
+    "explication": "Râ traverse le ciel dans sa barque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A2",
+    "verif": [
+      "soleil"
+    ]
+  },
+  {
+    "id": "myt-3-0053",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Ulysse a mis dix ans à rentrer chez lui après la guerre de Troie.",
+    "reponse": true,
+    "explication": "L'Odyssée raconte ce long voyage de retour vers Ithaque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ulysse",
+    "verif": [
+      "Ithaque"
+    ]
+  },
+  {
+    "id": "myt-3-0054",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom de l'île où vit Ulysse ?",
+    "choix": [
+      "Ithaque",
+      "Rhodes",
+      "Chypre",
+      "Crète"
+    ],
+    "reponse": 0,
+    "explication": "Pénélope l'y attend pendant vingt ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ithaque",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-4-0051",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la grande salle où vont les guerriers morts au combat, chez les Vikings ?",
+    "choix": [
+      "Le Tartare",
+      "Le Valhalla",
+      "Le Hel",
+      "Avalon"
+    ],
+    "reponse": 1,
+    "explication": "Les Valkyries y conduisent les guerriers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valhalla",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-4-0052",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien d'yeux Odin a-t-il ?",
+    "choix": [
+      "Deux",
+      "Huit",
+      "Un",
+      "Trois"
+    ],
+    "reponse": 2,
+    "explication": "Il a donné un œil pour boire à la source de la sagesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odin",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "myt-4-0053",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel serpent géant entoure le monde dans la mythologie nordique ?",
+    "choix": [
+      "Sleipnir",
+      "Jörmungand",
+      "Fenrir",
+      "Nidhögg"
+    ],
+    "reponse": 1,
+    "explication": "Il est l'un des enfants de Loki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
+    "verif": [
+      "Loki"
+    ]
+  },
+  {
+    "id": "myt-4-0054",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de pattes a Sleipnir, le cheval d'Odin ?",
+    "choix": [
+      "Quatre",
+      "Six",
+      "Douze",
+      "Huit"
+    ],
+    "reponse": 3,
+    "explication": "Sleipnir est le plus rapide des chevaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sleipnir",
+    "verif": [
+      "huit"
+    ]
+  },
+  {
+    "id": "myt-4-0055",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle énigme pose le Sphinx à Œdipe ?",
+    "choix": [
+      "Qu'est-ce qui a des dents mais ne mange pas",
+      "Quel est le plus lourd entre un kilo de plumes et un kilo de plomb",
+      "Qui est le père du fils de mon père",
+      "Quel animal marche à quatre pattes le matin, deux le midi et trois le soir"
+    ],
+    "reponse": 3,
+    "explication": "La réponse est l'homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%92dipe",
+    "verif": [
+      "Sphinx",
+      "homme"
+    ]
+  },
+  {
+    "id": "myt-4-0056",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu aztèque est le « serpent à plumes » ?",
+    "choix": [
+      "Huitzilopochtli",
+      "Quetzalcoatl",
+      "Tlaloc",
+      "Tezcatlipoca"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi vénéré par les Toltèques et les Mayas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quetzalcoatl",
+    "verif": [
+      "serpent à plumes"
+    ]
+  },
+  {
+    "id": "myt-4-0057",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le loup Fenrir est un enfant de Loki.",
+    "reponse": true,
+    "explication": "Lors du Ragnarök, il doit dévorer Odin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fenrir",
+    "verif": [
+      "Loki"
+    ]
+  },
+  {
+    "id": "myt-4-0058",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel héros grec a nettoyé les écuries d'Augias en détournant deux fleuves ?",
+    "reponse": "Héraclès",
+    "variantes": [
+      "Hercule",
+      "Heracles"
+    ],
+    "explication": "C'est l'un de ses douze travaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89curies_d'Augias",
+    "verif": [
+      "Héraclès"
+    ]
+  },
+  {
+    "id": "myt-4-0059",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le nom de la fin du monde dans la mythologie nordique ?",
+    "reponse": "Ragnarök",
+    "variantes": [
+      "Ragnarok"
+    ],
+    "explication": "Les dieux et les géants s'y affrontent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
+    "verif": [
+      "Ragnarök"
+    ]
+  },
+  {
+    "id": "myt-5-0051",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a construit le Labyrinthe du roi Minos ?",
+    "choix": [
+      "Dédale",
+      "Thésée",
+      "Talos",
+      "Icare"
+    ],
+    "reponse": 0,
+    "explication": "Il s'est ensuite échappé avec son fils Icare grâce à des ailes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9dale",
+    "verif": [
+      "Labyrinthe"
+    ]
+  },
+  {
+    "id": "myt-5-0052",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant de bronze protégeait l'île de Crète ?",
+    "choix": [
+      "Argos",
+      "Polyphème",
+      "Antée",
+      "Talos"
+    ],
+    "reponse": 3,
+    "explication": "Il faisait trois fois le tour de l'île chaque jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Talos",
+    "verif": [
+      "bronze"
+    ]
+  },
+  {
+    "id": "myt-5-0053",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve des Enfers fait oublier leur vie passée aux âmes qui en boivent ?",
+    "choix": [
+      "Le Styx",
+      "Le Léthé",
+      "L'Achéron",
+      "Le Phlégéthon"
+    ],
+    "reponse": 1,
+    "explication": "Léthé signifie « oubli » en grec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9th%C3%A9",
+    "verif": [
+      "oubli"
+    ]
+  },
+  {
+    "id": "myt-5-0054",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine de Carthage s'est donné la mort après le départ d'Énée ?",
+    "choix": [
+      "Hécube",
+      "Didon",
+      "Pénélope",
+      "Andromaque"
+    ],
+    "reponse": 1,
+    "explication": "Virgile raconte son histoire dans l'Énéide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Didon",
+    "verif": [
+      "Énée"
+    ]
+  },
+  {
+    "id": "myt-5-0055",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le nom du navire de Jason et des Argonautes ?",
+    "reponse": "Argo",
+    "explication": "Il a été construit avec l'aide d'Athéna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Navire_Argo",
+    "verif": [
+      "Jason"
+    ]
+  },
+  {
+    "id": "myt-5-0056",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse grecque de la vengeance punit l'orgueil des hommes ?",
+    "choix": [
+      "Tyché",
+      "Éris",
+      "Nyx",
+      "Némésis"
+    ],
+    "reponse": 3,
+    "explication": "Elle punit la démesure, l'« hybris ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9m%C3%A9sis",
+    "verif": [
+      "vengeance"
+    ]
+  },
+  {
+    "id": "myt-5-0057",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse de la discorde a lancé la pomme d'or « à la plus belle » ?",
+    "choix": [
+      "Némésis",
+      "Até",
+      "Éris",
+      "Héra"
+    ],
+    "reponse": 2,
+    "explication": "Ce geste mène au jugement de Pâris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ris",
+    "verif": [
+      "pomme"
+    ]
+  },
+  {
+    "id": "myt-5-0058",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse a reçu la pomme d'or lors du jugement de Pâris ?",
+    "choix": [
+      "Aphrodite",
+      "Héra",
+      "Artémis",
+      "Athéna"
+    ],
+    "reponse": 0,
+    "explication": "Elle lui avait promis la plus belle femme du monde, Hélène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jugement_de_P%C3%A2ris",
+    "verif": [
+      "Aphrodite",
+      "Hélène"
+    ]
+  },
+  {
+    "id": "myt-5-0059",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de Muses compte la mythologie grecque ?",
+    "reponse": "9",
+    "variantes": [
+      "neuf"
+    ],
+    "explication": "Elles sont les filles de Zeus et de Mnémosyne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muses",
+    "verif": [
+      "Mnémosyne",
+      "neuf"
+    ]
+  },
+  {
+    "id": "myt-5-0060",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant n'était invincible que tant qu'il touchait la Terre, sa mère ?",
+    "choix": [
+      "Antée",
+      "Atlas",
+      "Talos",
+      "Orion"
+    ],
+    "reponse": 0,
+    "explication": "Héraclès l'a vaincu en le soulevant du sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ant%C3%A9e",
+    "verif": [
+      "Gaïa"
+    ]
+  },
+  {
+    "id": "myt-5-0061",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels deux monstres gardent un détroit étroit dans l'Odyssée ?",
+    "choix": [
+      "Échidna et Typhon",
+      "Sphinx et Chimère",
+      "Gorgone et Hydre",
+      "Charybde et Scylla"
+    ],
+    "reponse": 3,
+    "explication": "L'expression « tomber de Charybde en Scylla » vient de là.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charybde",
+    "verif": [
+      "Scylla"
+    ]
+  },
+  {
+    "id": "myt-5-0062",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi grec a sacrifié sa fille Iphigénie pour que les vents se lèvent ?",
+    "choix": [
+      "Agamemnon",
+      "Nestor",
+      "Priam",
+      "Ménélas"
+    ],
+    "reponse": 0,
+    "explication": "Il commandait l'armée grecque devant Troie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iphig%C3%A9nie",
+    "verif": [
+      "Agamemnon"
+    ]
+  },
+  {
+    "id": "myt-5-0063",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le meilleur ami d'Achille, tué par Hector ?",
+    "choix": [
+      "Nestor",
+      "Ajax",
+      "Diomède",
+      "Patrocle"
+    ],
+    "reponse": 3,
+    "explication": "La mort de Patrocle pousse Achille à reprendre le combat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patrocle",
+    "verif": [
+      "Hector"
+    ]
+  },
+  {
+    "id": "myt-5-0064",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les deux corbeaux d'Odin ?",
+    "choix": [
+      "Tanngrisnir et Tanngnjóstr",
+      "Hugin et Munin",
+      "Skoll et Hati",
+      "Geri et Freki"
+    ],
+    "reponse": 1,
+    "explication": "Ils parcourent le monde et lui racontent ce qu'ils voient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-5-0065",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de la pesée du cœur, contre quoi le cœur du mort est-il pesé ?",
+    "choix": [
+      "Une pierre du Nil",
+      "La plume de Maât",
+      "Un lingot d'or",
+      "Un scarabée"
+    ],
+    "reponse": 1,
+    "explication": "Si le cœur est plus lourd, il est dévoré par Ammit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ma%C3%A2t",
+    "verif": [
+      "plume"
+    ]
+  },
+  {
+    "id": "myt-5-0066",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel serpent géant attaque chaque nuit la barque de Râ ?",
+    "choix": [
+      "Jörmungand",
+      "Ouroboros",
+      "Apophis",
+      "Python"
+    ],
+    "reponse": 2,
+    "explication": "Il incarne le chaos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apophis",
+    "verif": [
+      "Râ"
+    ]
+  },
+  {
+    "id": "myt-5-0067",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros de Mésopotamie part à la recherche de l'immortalité ?",
+    "choix": [
+      "Marduk",
+      "Enkidu",
+      "Gilgamesh",
+      "Sargon"
+    ],
+    "reponse": 2,
+    "explication": "L'Épopée de Gilgamesh est l'un des plus anciens récits écrits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gilgamesh",
+    "verif": [
+      "immortalité"
+    ]
+  },
+  {
+    "id": "myt-5-0068",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie hindoue, quel dieu forme la Trimurti avec Brahma et Shiva ?",
+    "choix": [
+      "Ganesh",
+      "Vishnou",
+      "Agni",
+      "Indra"
+    ],
+    "reponse": 1,
+    "explication": "Brahma crée, Vishnou préserve, Shiva détruit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trimurti",
+    "verif": [
+      "Vishnou"
+    ]
+  },
+  {
+    "id": "myt-5-0069",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle île légendaire est la dernière demeure du roi Arthur ?",
+    "reponse": "Avalon",
+    "explication": "La fée Morgane l'y emmène après sa dernière bataille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Avalon",
+    "verif": [
+      "Arthur"
+    ]
+  },
+  {
+    "id": "myt-5-0070",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chevalier de la Table ronde a trouvé le Graal ?",
+    "choix": [
+      "Gauvain",
+      "Keu",
+      "Galaad",
+      "Lancelot"
+    ],
+    "reponse": 2,
+    "explication": "Il est le fils de Lancelot.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Galaad_(l%C3%A9gende_arthurienne)",
+    "verif": [
+      "Graal"
+    ]
+  },
+  {
+    "id": "myt-5-0071",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Prométhée avait un frère nommé Épiméthée qui a épousé Pandore.",
+    "reponse": true,
+    "explication": "Épiméthée signifie « celui qui réfléchit après ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89pim%C3%A9th%C3%A9e",
+    "verif": [
+      "Pandore"
+    ]
+  },
+  {
+    "id": "myt-5-0072",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal a nourri Zeus enfant, caché en Crète ?",
+    "choix": [
+      "L'ourse Callisto",
+      "La biche de Cérynie",
+      "La louve Lupa",
+      "La chèvre Amalthée"
+    ],
+    "reponse": 3,
+    "explication": "Sa corne serait devenue la corne d'abondance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amalth%C3%A9e_(mythologie)",
+    "verif": [
+      "chèvre"
+    ]
+  },
+  {
+    "id": "myt-3-0055",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu grec du Soleil conduit un char de feu dans le ciel ?",
+    "choix": [
+      "Hermès",
+      "Arès",
+      "Héphaïstos",
+      "Hélios"
+    ],
+    "reponse": 3,
+    "explication": "Plus tard, on l'a confondu avec Apollon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9lios",
+    "verif": [
+      "char"
+    ]
+  },
+  {
+    "id": "myt-3-0056",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle déesse grecque de la Lune est la sœur d'Hélios ?",
+    "choix": [
+      "Nyx",
+      "Gaïa",
+      "Séléné",
+      "Éos"
+    ],
+    "reponse": 2,
+    "explication": "Éos, l'Aurore, est leur autre sœur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9l%C3%A9n%C3%A9",
+    "verif": [
+      "Hélios"
+    ]
+  },
+  {
+    "id": "myt-3-0057",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le séjour des âmes heureuses dans les Enfers grecs ?",
+    "choix": [
+      "L'Olympe",
+      "Le Tartare",
+      "Les Champs Élysées",
+      "Le Valhalla"
+    ],
+    "reponse": 2,
+    "explication": "La célèbre avenue parisienne porte ce nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Champs_%C3%89lys%C3%A9es_(mythologie)",
+    "verif": [
+      "Enfers"
+    ]
+  },
+  {
+    "id": "myt-3-0058",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu grec des vents a donné à Ulysse une outre contenant les vents ?",
+    "choix": [
+      "Notos",
+      "Éole",
+      "Zéphyr",
+      "Borée"
+    ],
+    "reponse": 1,
+    "explication": "Les marins l'ont ouverte par curiosité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ole",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-4-0060",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel centaure sage a éduqué Achille, Jason et Asclépios ?",
+    "choix": [
+      "Nessos",
+      "Eurytion",
+      "Chiron",
+      "Pholos"
+    ],
+    "reponse": 2,
+    "explication": "Il était immortel et réputé pour sa sagesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chiron_(mythologie)",
+    "verif": [
+      "Achille"
+    ]
+  },
+  {
+    "id": "myt-4-0061",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu grec de la médecine a pour symbole un bâton avec un serpent ?",
+    "choix": [
+      "Apollon",
+      "Hermès",
+      "Asclépios",
+      "Hygie"
+    ],
+    "reponse": 2,
+    "explication": "Ce bâton est encore le symbole des médecins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ascl%C3%A9pios",
+    "verif": [
+      "serpent"
+    ]
+  },
+  {
+    "id": "myt-4-0062",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse grecque du foyer garde le feu sacré ?",
+    "choix": [
+      "Héra",
+      "Hébé",
+      "Hestia",
+      "Déméter"
+    ],
+    "reponse": 2,
+    "explication": "Les Romains l'appelaient Vesta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hestia",
+    "verif": [
+      "foyer"
+    ]
+  },
+  {
+    "id": "myt-4-0063",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel fils d'Hélios a perdu le contrôle du char du Soleil ?",
+    "choix": [
+      "Hypérion",
+      "Bellérophon",
+      "Icare",
+      "Phaéton"
+    ],
+    "reponse": 3,
+    "explication": "Zeus l'a foudroyé pour sauver la Terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9lios",
+    "verif": [
+      "Phaéton"
+    ]
+  },
+  {
+    "id": "myt-4-0064",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi a donné son nom à la mer Égée en s'y jetant ?",
+    "choix": [
+      "Thésée",
+      "Nestor",
+      "Égée",
+      "Minos"
+    ],
+    "reponse": 2,
+    "explication": "Il croyait que son fils Thésée était mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89g%C3%A9e",
+    "verif": [
+      "mer"
+    ]
+  },
+  {
+    "id": "myt-4-0065",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel brigand étirait ou coupait ses victimes pour qu'elles aient la taille de son lit ?",
+    "choix": [
+      "Sciron",
+      "Cercyon",
+      "Procuste",
+      "Sinis"
+    ],
+    "reponse": 2,
+    "explication": "Thésée lui a fait subir le même sort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Procuste",
+    "verif": [
+      "lit"
+    ]
+  },
+  {
+    "id": "myt-4-0066",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel couple a survécu au déluge grec en lançant des pierres qui devinrent des humains ?",
+    "choix": [
+      "Philémon et Baucis",
+      "Orphée et Eurydice",
+      "Pyrame et Thisbé",
+      "Deucalion et Pyrrha"
+    ],
+    "reponse": 3,
+    "explication": "Les pierres de Deucalion devinrent des hommes, celles de Pyrrha des femmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Deucalion",
+    "verif": [
+      "Pyrrha"
+    ]
+  },
+  {
+    "id": "myt-4-0067",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel devin aveugle de Thèbes révèle la vérité à Œdipe ?",
+    "choix": [
+      "Mopsos",
+      "Tirésias",
+      "Phinée",
+      "Calchas"
+    ],
+    "reponse": 1,
+    "explication": "Il a été homme puis femme, puis de nouveau homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tir%C3%A9sias",
+    "verif": [
+      "aveugle"
+    ]
+  },
+  {
+    "id": "myt-4-0068",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle fille d'Œdipe enterre son frère malgré l'interdiction du roi Créon ?",
+    "choix": [
+      "Iphigénie",
+      "Antigone",
+      "Ismène",
+      "Électre"
+    ],
+    "reponse": 1,
+    "explication": "Sophocle en a fait une tragédie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antigone_(fille_d'%C5%92dipe)",
+    "verif": [
+      "Créon"
+    ]
+  },
+  {
+    "id": "myt-4-0069",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel fils d'Ulysse part à la recherche de son père ?",
+    "choix": [
+      "Astyanax",
+      "Télémaque",
+      "Oreste",
+      "Néoptolème"
+    ],
+    "reponse": 1,
+    "explication": "Ses voyages ouvrent l'Odyssée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9maque",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-4-0070",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse nordique est l'épouse d'Odin ?",
+    "choix": [
+      "Idunn",
+      "Sif",
+      "Freyja",
+      "Frigg"
+    ],
+    "reponse": 3,
+    "explication": "Elle connaît le destin de tous.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frigg",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-4-0071",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu égyptien à tête de bélier façonnait les humains sur un tour de potier ?",
+    "choix": [
+      "Khnoum",
+      "Sobek",
+      "Amon",
+      "Ptah"
+    ],
+    "reponse": 0,
+    "explication": "Il était vénéré à Éléphantine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Khnoum",
+    "verif": [
+      "potier"
+    ]
+  },
+  {
+    "id": "myt-4-0072",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne est souvent représentée en vache ou avec des cornes de vache ?",
+    "choix": [
+      "Hathor",
+      "Maât",
+      "Nout",
+      "Isis"
+    ],
+    "reponse": 0,
+    "explication": "C'est une déesse de l'amour et de la musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hathor",
+    "verif": [
+      "vache"
+    ]
+  },
+  {
+    "id": "myt-4-0073",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi singe chinois voyage vers l'Ouest pour rapporter des textes bouddhiques ?",
+    "choix": [
+      "Nezha",
+      "Erlang Shen",
+      "Sun Wukong",
+      "Pangu"
+    ],
+    "reponse": 2,
+    "explication": "Il est le héros du « Voyage vers l'Ouest ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sun_Wukong",
+    "verif": [
+      "Voyage"
+    ]
+  },
+  {
+    "id": "myt-4-0074",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel demi-dieu polynésien a pêché des îles et ralenti le Soleil ?",
+    "choix": [
+      "Pele",
+      "Maui",
+      "Tangaroa",
+      "Rangi"
+    ],
+    "reponse": 1,
+    "explication": "Il apparaît dans le film « Vaiana ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maui_(mythologie)",
+    "verif": [
+      "Soleil"
+    ]
+  },
+  {
+    "id": "myt-4-0075",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle sorcière des contes slaves vit dans une maison sur des pattes de poule ?",
+    "choix": [
+      "Morgane",
+      "Médée",
+      "Circé",
+      "Baba Yaga"
+    ],
+    "reponse": 3,
+    "explication": "Elle se déplace dans un mortier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baba_Yaga",
+    "verif": [
+      "poule"
+    ]
+  },
+  {
+    "id": "myt-4-0076",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chevalier de la Table ronde est l'amant de la reine Guenièvre ?",
+    "choix": [
+      "Mordred",
+      "Lancelot",
+      "Perceval",
+      "Gauvain"
+    ],
+    "reponse": 1,
+    "explication": "Il a été élevé par la Dame du Lac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lancelot_du_Lac",
+    "verif": [
+      "Guenièvre"
+    ]
+  },
+  {
+    "id": "myt-5-0073",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse grecque de la jeunesse sert le nectar aux dieux ?",
+    "choix": [
+      "Éos",
+      "Iris",
+      "Hébé",
+      "Hestia"
+    ],
+    "reponse": 2,
+    "explication": "Elle épouse Héraclès quand il devient immortel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9b%C3%A9",
+    "verif": [
+      "nectar"
+    ]
+  },
+  {
+    "id": "myt-5-0074",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse grecque de l'Aurore aime le mortel Tithon ?",
+    "choix": [
+      "Séléné",
+      "Éos",
+      "Nyx",
+      "Héméra"
+    ],
+    "reponse": 1,
+    "explication": "Elle obtient pour lui l'immortalité, mais pas la jeunesse éternelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89os",
+    "verif": [
+      "Tithon"
+    ]
+  },
+  {
+    "id": "myt-5-0075",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse grecque des carrefours et de la magie porte des torches ?",
+    "choix": [
+      "Hécate",
+      "Perséphone",
+      "Nyx",
+      "Némésis"
+    ],
+    "reponse": 0,
+    "explication": "Elle est souvent représentée avec trois corps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9cate",
+    "verif": [
+      "magie"
+    ]
+  },
+  {
+    "id": "myt-5-0076",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chasseresse a été vaincue à la course par Hippomène et ses pommes d'or ?",
+    "choix": [
+      "Penthésilée",
+      "Artémis",
+      "Callisto",
+      "Atalante"
+    ],
+    "reponse": 3,
+    "explication": "Il a laissé tomber trois pommes qu'elle s'arrêtait pour ramasser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atalante",
+    "verif": [
+      "pommes d'or"
+    ]
+  },
+  {
+    "id": "myt-5-0077",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels jumeaux, les Dioscures, sont devenus la constellation des Gémeaux ?",
+    "choix": [
+      "Castor et Pollux",
+      "Apollon et Artémis",
+      "Romulus et Rémus",
+      "Hypnos et Thanatos"
+    ],
+    "reponse": 0,
+    "explication": "Pollux a partagé son immortalité avec Castor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dioscures",
+    "verif": [
+      "Gémeaux"
+    ]
+  },
+  {
+    "id": "myt-5-0078",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chasseur a été changé en cerf pour avoir vu Artémis au bain ?",
+    "choix": [
+      "Adonis",
+      "Narcisse",
+      "Orion",
+      "Actéon"
+    ],
+    "reponse": 3,
+    "explication": "Ses propres chiens l'ont dévoré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Act%C3%A9on",
+    "verif": [
+      "cerf"
+    ]
+  },
+  {
+    "id": "myt-5-0079",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine a été changée en rocher qui pleure après la mort de ses quatorze enfants ?",
+    "choix": [
+      "Jocaste",
+      "Hécube",
+      "Léto",
+      "Niobé"
+    ],
+    "reponse": 3,
+    "explication": "Elle s'était vantée d'avoir plus d'enfants que Léto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niob%C3%A9_(fille_de_Tantale)",
+    "verif": [
+      "Léto"
+    ]
+  },
+  {
+    "id": "myt-5-0080",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel satyre a défié Apollon à un concours de musique et a été écorché ?",
+    "choix": [
+      "Pan",
+      "Midas",
+      "Marsyas",
+      "Silène"
+    ],
+    "reponse": 2,
+    "explication": "Il jouait de l'aulos, une flûte double.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marsyas",
+    "verif": [
+      "Apollon"
+    ]
+  },
+  {
+    "id": "myt-5-0081",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vieux couple a accueilli Zeus et Hermès déguisés et a été changé en deux arbres ?",
+    "choix": [
+      "Céyx et Alcyone",
+      "Philémon et Baucis",
+      "Pyrame et Thisbé",
+      "Deucalion et Pyrrha"
+    ],
+    "reponse": 1,
+    "explication": "Ils avaient demandé à mourir ensemble.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phil%C3%A9mon_et_Baucis",
+    "verif": [
+      "Zeus"
+    ]
+  },
+  {
+    "id": "myt-5-0082",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels amants babyloniens, séparés par un mur, ont inspiré « Roméo et Juliette » ?",
+    "choix": [
+      "Héro et Léandre",
+      "Pyrame et Thisbé",
+      "Orphée et Eurydice",
+      "Tristan et Iseut"
+    ],
+    "reponse": 1,
+    "explication": "Ovide raconte leur histoire dans « Les Métamorphoses ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pyrame_et_Thisb%C3%A9",
+    "verif": [
+      "Ovide"
+    ]
+  },
+  {
+    "id": "myt-5-0083",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel prêtre troyen a été étouffé par des serpents pour avoir mis en garde contre le cheval de bois ?",
+    "choix": [
+      "Hélénos",
+      "Calchas",
+      "Laocoon",
+      "Anchise"
+    ],
+    "reponse": 2,
+    "explication": "Une célèbre statue antique, au Vatican, le représente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laocoon",
+    "verif": [
+      "serpents"
+    ]
+  },
+  {
+    "id": "myt-5-0084",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fils d'Agamemnon a vengé son père en tuant sa mère ?",
+    "choix": [
+      "Télémaque",
+      "Oreste",
+      "Néoptolème",
+      "Pylade"
+    ],
+    "reponse": 1,
+    "explication": "Les Érinyes l'ont ensuite poursuivi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oreste",
+    "verif": [
+      "Érinyes"
+    ]
+  },
+  {
+    "id": "myt-5-0085",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle princesse phéacienne a recueilli Ulysse naufragé sur la plage ?",
+    "choix": [
+      "Calypso",
+      "Circé",
+      "Nausicaa",
+      "Arété"
+    ],
+    "reponse": 2,
+    "explication": "Elle lavait le linge avec ses servantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nausicaa",
+    "verif": [
+      "Phéaciens"
+    ]
+  },
+  {
+    "id": "myt-5-0086",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peuple de l'Odyssée mange un fruit qui fait tout oublier ?",
+    "choix": [
+      "Les Phéaciens",
+      "Les Lestrygons",
+      "Les Lotophages",
+      "Les Cimmériens"
+    ],
+    "reponse": 2,
+    "explication": "Les compagnons d'Ulysse ne voulaient plus repartir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lotophages",
+    "verif": [
+      "lotus"
+    ]
+  },
+  {
+    "id": "myt-5-0087",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine des Amazones a été tuée par Achille devant Troie ?",
+    "choix": [
+      "Myrina",
+      "Penthésilée",
+      "Antiope",
+      "Hippolyte"
+    ],
+    "reponse": 1,
+    "explication": "Achille serait tombé amoureux d'elle en la tuant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Penth%C3%A9sil%C3%A9e",
+    "verif": [
+      "Achille"
+    ]
+  },
+  {
+    "id": "myt-5-0088",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel monstre à trois corps, gardien de bœufs rouges, a été tué par Héraclès ?",
+    "choix": [
+      "Cacus",
+      "Ladon",
+      "Typhon",
+      "Géryon"
+    ],
+    "reponse": 3,
+    "explication": "C'est le dixième des douze travaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/G%C3%A9ryon",
+    "verif": [
+      "bœufs"
+    ]
+  },
+  {
+    "id": "myt-5-0089",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles nymphes gardaient le jardin aux pommes d'or, avec le dragon Ladon ?",
+    "choix": [
+      "Les Hespérides",
+      "Les Pléiades",
+      "Les Néréides",
+      "Les Hyades"
+    ],
+    "reponse": 0,
+    "explication": "Héraclès devait rapporter ces pommes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hesp%C3%A9rides",
+    "verif": [
+      "Ladon"
+    ]
+  },
+  {
+    "id": "myt-5-0090",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels oiseaux aux plumes de bronze Héraclès a-t-il chassés avec des crécelles ?",
+    "choix": [
+      "Les Sirènes",
+      "Les Strix",
+      "Les Harpies",
+      "Les oiseaux du lac Stymphale"
+    ],
+    "reponse": 3,
+    "explication": "C'est le sixième de ses travaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oiseaux_du_lac_Stymphale",
+    "verif": [
+      "bronze"
+    ]
+  },
+  {
+    "id": "myt-5-0091",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles créatures ailées à visage de femme volaient la nourriture du roi Phinée ?",
+    "choix": [
+      "Les Gorgones",
+      "Les Grées",
+      "Les Harpies",
+      "Les Sirènes"
+    ],
+    "reponse": 2,
+    "explication": "Les Boréades, fils du vent du Nord, les ont chassées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harpies",
+    "verif": [
+      "Phinée"
+    ]
+  },
+  {
+    "id": "myt-5-0092",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la région la plus profonde des Enfers grecs, prison des Titans ?",
+    "choix": [
+      "Le Tartare",
+      "L'Érèbe",
+      "L'Asphodèle",
+      "Les Champs Élysées"
+    ],
+    "reponse": 0,
+    "explication": "Il est aussi loin sous la Terre que le ciel est au-dessus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tartare_(mythologie)",
+    "verif": [
+      "Titans"
+    ]
+  },
+  {
+    "id": "myt-5-0093",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse nordique garde les pommes qui rendent la jeunesse aux dieux ?",
+    "choix": [
+      "Sif",
+      "Skadi",
+      "Frigg",
+      "Idunn"
+    ],
+    "reponse": 3,
+    "explication": "Sans elles, les dieux vieillissent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Idunn",
+    "verif": [
+      "pommes"
+    ]
+  },
+  {
+    "id": "myt-5-0094",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la lance d'Odin, qui ne manque jamais sa cible ?",
+    "choix": [
+      "Hofund",
+      "Gungnir",
+      "Gram",
+      "Mjöllnir"
+    ],
+    "reponse": 1,
+    "explication": "Elle a été forgée par des nains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gungnir",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-5-0095",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant primordial a été tué par Odin et ses frères pour former le monde ?",
+    "choix": [
+      "Hrungnir",
+      "Thrym",
+      "Ymir",
+      "Surt"
+    ],
+    "reponse": 2,
+    "explication": "Sa chair devint la terre et son sang la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ymir",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-5-0096",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle vache primordiale a nourri le géant Ymir de son lait ?",
+    "choix": [
+      "Audhumla",
+      "Sleipnir",
+      "Heidrun",
+      "Gullinbursti"
+    ],
+    "reponse": 0,
+    "explication": "Elle a libéré Buri en léchant la glace salée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Audhumla",
+    "verif": [
+      "Ymir"
+    ]
+  },
+  {
+    "id": "myt-5-0097",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant de feu doit embraser le monde lors du Ragnarök ?",
+    "choix": [
+      "Ymir",
+      "Loki",
+      "Surt",
+      "Fenrir"
+    ],
+    "reponse": 2,
+    "explication": "Il vient du royaume de Muspellheim.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Surt",
+    "verif": [
+      "Muspellheim"
+    ]
+  },
+  {
+    "id": "myt-5-0098",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse nordique a de longs cheveux d'or, coupés par Loki ?",
+    "choix": [
+      "Idunn",
+      "Sif",
+      "Freyja",
+      "Skadi"
+    ],
+    "reponse": 1,
+    "explication": "Les nains lui ont forgé une chevelure d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sif_(d%C3%A9esse)",
+    "verif": [
+      "Loki"
+    ]
+  },
+  {
+    "id": "myt-5-0099",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu nordique sage a été décapité ; Odin consulte encore sa tête ?",
+    "choix": [
+      "Bragi",
+      "Höd",
+      "Baldr",
+      "Mímir"
+    ],
+    "reponse": 3,
+    "explication": "Sa source garde la sagesse sous Yggdrasil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
+    "verif": [
+      "tête"
+    ]
+  },
+  {
+    "id": "myt-5-0100",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne du ciel avale le Soleil chaque soir et le fait renaître le matin ?",
+    "choix": [
+      "Nephtys",
+      "Isis",
+      "Hathor",
+      "Nout"
+    ],
+    "reponse": 3,
+    "explication": "Son corps étoilé forme la voûte céleste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nout",
+    "verif": [
+      "ciel"
+    ]
+  },
+  {
+    "id": "myt-5-0101",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu égyptien de Memphis est le patron des artisans ?",
+    "choix": [
+      "Khnoum",
+      "Thot",
+      "Bès",
+      "Ptah"
+    ],
+    "reponse": 3,
+    "explication": "Il crée le monde par la parole.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ptah",
+    "verif": [
+      "Memphis"
+    ]
+  },
+  {
+    "id": "myt-5-0102",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pharaon a imposé le culte du disque solaire Aton ?",
+    "choix": [
+      "Ramsès II",
+      "Akhenaton",
+      "Khéops",
+      "Toutânkhamon"
+    ],
+    "reponse": 1,
+    "explication": "Il a fondé une nouvelle capitale, Akhetaton.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Akhenaton",
+    "verif": [
+      "Aton"
+    ]
+  },
+  {
+    "id": "myt-5-0103",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit dieu égyptien à l'aspect grotesque protège les femmes et les enfants ?",
+    "choix": [
+      "Ptah",
+      "Bès",
+      "Khonsou",
+      "Sobek"
+    ],
+    "reponse": 1,
+    "explication": "Il fait fuir les mauvais esprits par sa laideur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A8s",
+    "verif": [
+      "enfants"
+    ]
+  },
+  {
+    "id": "myt-5-0104",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épopée indienne raconte le combat de Rama contre le démon Ravana ?",
+    "choix": [
+      "Le Mahabharata",
+      "Le Ramayana",
+      "La Bhagavad-Gita",
+      "Les Védas"
+    ],
+    "reponse": 1,
+    "explication": "Rama veut délivrer son épouse Sita.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ramayana",
+    "verif": [
+      "Sita"
+    ]
+  },
+  {
+    "id": "myt-5-0105",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse hindoue de la fortune est l'épouse de Vishnou ?",
+    "choix": [
+      "Saraswati",
+      "Parvati",
+      "Durga",
+      "Lakshmi"
+    ],
+    "reponse": 3,
+    "explication": "Elle est souvent assise sur un lotus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lakshmi",
+    "verif": [
+      "Vishnou"
+    ]
+  },
+  {
+    "id": "myt-5-0106",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau géant sert de monture à Vishnou ?",
+    "choix": [
+      "Simurgh",
+      "Phénix",
+      "Jatayu",
+      "Garuda"
+    ],
+    "reponse": 3,
+    "explication": "Il est l'emblème de l'Indonésie et de la Thaïlande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garuda",
+    "verif": [
+      "Vishnou"
+    ]
+  },
+  {
+    "id": "myt-5-0107",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu japonais des tempêtes a tué le serpent à huit têtes Yamata no Orochi ?",
+    "choix": [
+      "Hachiman",
+      "Tsukuyomi",
+      "Raijin",
+      "Susanoo"
+    ],
+    "reponse": 3,
+    "explication": "Il a trouvé l'épée Kusanagi dans sa queue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Susanoo",
+    "verif": [
+      "Orochi"
+    ]
+  },
+  {
+    "id": "myt-5-0108",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu aztèque de la pluie était honoré au sommet du Templo Mayor ?",
+    "choix": [
+      "Tezcatlipoca",
+      "Tlaloc",
+      "Xipe Totec",
+      "Quetzalcoatl"
+    ],
+    "reponse": 1,
+    "explication": "Il partageait le temple avec Huitzilopochtli.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tlaloc",
+    "verif": [
+      "pluie"
+    ]
+  },
+  {
+    "id": "myt-5-0109",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu inca du Soleil était l'ancêtre de l'empereur ?",
+    "choix": [
+      "Supay",
+      "Viracocha",
+      "Inti",
+      "Pachacamac"
+    ],
+    "reponse": 2,
+    "explication": "Sa grande fête s'appelle l'Inti Raymi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inti",
+    "verif": [
+      "Inti Raymi"
+    ]
+  },
+  {
+    "id": "myt-5-0110",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse inca représente la Terre-Mère ?",
+    "choix": [
+      "Mama Cocha",
+      "Pachamama",
+      "Mama Quilla",
+      "Inti"
+    ],
+    "reponse": 1,
+    "explication": "Elle est encore honorée dans les Andes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pachamama",
+    "verif": [
+      "Terre"
+    ]
+  },
+  {
+    "id": "myt-5-0111",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ami de Gilgamesh, d'abord homme sauvage, meurt puni par les dieux ?",
+    "choix": [
+      "Shamash",
+      "Enkidu",
+      "Utnapishtim",
+      "Humbaba"
+    ],
+    "reponse": 1,
+    "explication": "Sa mort pousse Gilgamesh à chercher l'immortalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Enkidu",
+    "verif": [
+      "Gilgamesh"
+    ]
+  },
+  {
+    "id": "myt-5-0112",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel survivant du déluge raconte son histoire à Gilgamesh ?",
+    "choix": [
+      "Utnapishtim",
+      "Ziusudra",
+      "Enkidu",
+      "Atrahasis"
+    ],
+    "reponse": 0,
+    "explication": "Les dieux lui ont donné l'immortalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uta-napishtim",
+    "verif": [
+      "déluge"
+    ]
+  },
+  {
+    "id": "myt-5-0113",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu celte irlandais aux nombreux talents porte une lance redoutable ?",
+    "choix": [
+      "Ogma",
+      "Dagda",
+      "Nuada",
+      "Lug"
+    ],
+    "reponse": 3,
+    "explication": "La ville de Lyon (Lugdunum) lui doit peut-être son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lug_(dieu)",
+    "verif": [
+      "Lugdunum"
+    ]
+  },
+  {
+    "id": "myt-5-0114",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel neveu ou fils d'Arthur le blesse mortellement à la bataille de Camlann ?",
+    "choix": [
+      "Gauvain",
+      "Keu",
+      "Lancelot",
+      "Mordred"
+    ],
+    "reponse": 3,
+    "explication": "Arthur le tue lors du même combat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mordred",
+    "verif": [
+      "Camlann"
+    ]
+  },
+  {
+    "id": "myt-5-0115",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fée, demi-sœur d'Arthur, est souvent son ennemie ?",
+    "choix": [
+      "Iseut",
+      "Morgane",
+      "Guenièvre",
+      "Viviane"
+    ],
+    "reponse": 1,
+    "explication": "Elle l'emmène pourtant à Avalon après sa mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e_Morgane",
+    "verif": [
+      "Arthur"
+    ]
+  },
+  {
+    "id": "myt-5-0116",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chevalier gallois naïf part à la quête du Graal chez Chrétien de Troyes ?",
+    "choix": [
+      "Yvain",
+      "Galaad",
+      "Perceval",
+      "Bohort"
+    ],
+    "reponse": 2,
+    "explication": "Il ne pose pas la question qui aurait guéri le Roi pêcheur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Perceval",
+    "verif": [
+      "Graal"
+    ]
   }
 ]

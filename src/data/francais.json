@@ -4565,5 +4565,1917 @@
       "Chateaubriand"
     ],
     "valide": true
+  },
+  {
+    "id": "fr-1-0055",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle lettre est une voyelle ?",
+    "choix": [
+      "T",
+      "E",
+      "B"
+    ],
+    "reponse": 1,
+    "explication": "Les voyelles sont A, E, I, O, U et Y.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0056",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "« Bonjour » est un mot poli.",
+    "reponse": true,
+    "explication": "On dit bonjour pour saluer quelqu'un.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0054",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un cheval » ?",
+    "choix": [
+      "Des chevaus",
+      "Des chevals",
+      "Des chevaux"
+    ],
+    "reponse": 2,
+    "explication": "Les noms en « -al » font souvent leur pluriel en « -aux ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0055",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « un lion » ?",
+    "choix": [
+      "Une lionne",
+      "Une lione",
+      "Une lionesse"
+    ],
+    "reponse": 0,
+    "explication": "On double le n et on ajoute un e.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0056",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de syllabes y a-t-il dans « papillon » ?",
+    "choix": [
+      "3",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Pa-pi-llon.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0057",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est un nom ?",
+    "choix": [
+      "Manger",
+      "Table",
+      "Joli"
+    ],
+    "reponse": 1,
+    "explication": "Une table est une chose : c'est un nom.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0058",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Une phrase commence par une majuscule et se termine par un point.",
+    "reponse": true,
+    "explication": "Le point peut aussi être d'interrogation ou d'exclamation.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0059",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel signe termine une question ?",
+    "choix": [
+      "Le point d'exclamation",
+      "Le point d'interrogation",
+      "La virgule"
+    ],
+    "reponse": 1,
+    "explication": "Par exemple : « Tu viens ? »",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0060",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel est le pluriel de « un œil » ?",
+    "reponse": "des yeux",
+    "variantes": [
+      "yeux"
+    ],
+    "explication": "C'est un pluriel irrégulier.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0061",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a écrit l'histoire du « Petit Chaperon rouge » publiée en 1697 ?",
+    "choix": [
+      "Jules Verne",
+      "Charles Perrault",
+      "Victor Hugo"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi écrit « Cendrillon » et « Le Chat botté ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Perrault",
+    "verif": [
+      "Chaperon rouge"
+    ]
+  },
+  {
+    "id": "fr-2-0062",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « un roi » ?",
+    "choix": [
+      "Une reine",
+      "Une roite",
+      "Une royale"
+    ],
+    "reponse": 0,
+    "explication": "Le roi et la reine.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0054",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le participe passé du verbe « ouvrir » ?",
+    "choix": [
+      "Ouvré",
+      "Ouvri",
+      "Ouvrit",
+      "Ouvert"
+    ],
+    "reponse": 3,
+    "explication": "On écrit : « J'ai ouvert la porte. »",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0055",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un bijou » ?",
+    "choix": [
+      "Des bijoux",
+      "Des bijoues",
+      "Des bijoud",
+      "Des bijous"
+    ],
+    "reponse": 0,
+    "explication": "Bijou, caillou, chou, genou, hibou, joujou, pou prennent un x.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0056",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Le chien aboie », quel est le sujet ?",
+    "choix": [
+      "Le",
+      "Aboie",
+      "Il n'y en a pas",
+      "Le chien"
+    ],
+    "reponse": 3,
+    "explication": "C'est le chien qui fait l'action d'aboyer.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0057",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Petit Nicolas » ?",
+    "choix": [
+      "René Goscinny",
+      "Roald Dahl",
+      "Daniel Pennac",
+      "Hergé"
+    ],
+    "reponse": 0,
+    "explication": "Les dessins sont de Jean-Jacques Sempé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Nicolas",
+    "verif": [
+      "Goscinny"
+    ]
+  },
+  {
+    "id": "fr-3-0058",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le contraire de « lourd » ?",
+    "choix": [
+      "Léger",
+      "Gros",
+      "Épais",
+      "Solide"
+    ],
+    "reponse": 0,
+    "explication": "Une plume est légère.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0059",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le passage d'un livre qui raconte une partie de l'histoire ?",
+    "choix": [
+      "Un titre",
+      "Une rime",
+      "Une strophe",
+      "Un chapitre"
+    ],
+    "reponse": 3,
+    "explication": "Les romans sont souvent découpés en chapitres.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0060",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'infinitif de « ils font » ?",
+    "choix": [
+      "Fonder",
+      "Faire",
+      "Fondre",
+      "Finir"
+    ],
+    "reponse": 1,
+    "explication": "« Faire » est un verbe du 3e groupe.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0061",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le mot « hiver » est masculin.",
+    "reponse": true,
+    "explication": "On dit « un hiver froid ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0062",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le féminin de « un loup » ?",
+    "choix": [
+      "Une louve",
+      "Une loupette",
+      "Une lousse",
+      "Une loupe"
+    ],
+    "reponse": 0,
+    "explication": "Le petit du loup est le louveteau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loup_gris",
+    "verif": [
+      "louve"
+    ]
+  },
+  {
+    "id": "fr-3-0063",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'écrit le son [o] dans « bateau » ?",
+    "choix": [
+      "ô",
+      "eau",
+      "o",
+      "au"
+    ],
+    "reponse": 1,
+    "explication": "B-a-t-eau.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0064",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un homonyme de « vert » (la couleur) ?",
+    "choix": [
+      "Ver",
+      "Vent",
+      "Vrai",
+      "Veau"
+    ],
+    "reponse": 0,
+    "explication": "Vert, ver, verre, vers et vair se prononcent pareil.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0065",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a écrit les aventures d'Alice au pays des merveilles ?",
+    "choix": [
+      "Jules Verne",
+      "Lewis Carroll",
+      "Charles Dickens",
+      "Hans Christian Andersen"
+    ],
+    "reponse": 1,
+    "explication": "Le livre est paru en 1865.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aventures_d'Alice_au_pays_des_merveilles",
+    "verif": [
+      "Lewis Carroll"
+    ]
+  },
+  {
+    "id": "fr-3-0066",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le pluriel de « un journal » ?",
+    "reponse": "des journaux",
+    "variantes": [
+      "journaux"
+    ],
+    "explication": "Comme cheval, il fait son pluriel en « -aux ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0067",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le temps de « je chantais » ?",
+    "choix": [
+      "L'imparfait",
+      "Le passé composé",
+      "Le futur",
+      "Le présent"
+    ],
+    "reponse": 0,
+    "explication": "La terminaison « -ais » marque l'imparfait.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0068",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Livre de la jungle » ?",
+    "choix": [
+      "Robert Louis Stevenson",
+      "Mark Twain",
+      "Rudyard Kipling",
+      "Jack London"
+    ],
+    "reponse": 2,
+    "explication": "Mowgli y est élevé par des loups.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Livre_de_la_jungle",
+    "verif": [
+      "Kipling"
+    ]
+  },
+  {
+    "id": "fr-4-0054",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « avoir » à la 3e personne du singulier ?",
+    "choix": [
+      "Il avait",
+      "Il aura",
+      "Il eut",
+      "Il eût"
+    ],
+    "reponse": 2,
+    "explication": "« Il eut » sans accent circonflexe au passé simple.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0055",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
+    "choix": [
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Jules Verne",
+      "Hector Malot"
+    ],
+    "reponse": 2,
+    "explication": "Phileas Fogg fait le tour du monde pour un pari.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours",
+    "verif": [
+      "Phileas Fogg"
+    ]
+  },
+  {
+    "id": "fr-4-0056",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Les Trois Mousquetaires » ?",
+    "choix": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Victor Hugo"
+    ],
+    "reponse": 2,
+    "explication": "D'Artagnan rejoint Athos, Porthos et Aramis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires",
+    "verif": [
+      "Dumas"
+    ]
+  },
+  {
+    "id": "fr-4-0057",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « L'Île au trésor » ?",
+    "choix": [
+      "Herman Melville",
+      "Robert Louis Stevenson",
+      "Jonathan Swift",
+      "Daniel Defoe"
+    ],
+    "reponse": 1,
+    "explication": "Le pirate Long John Silver y apparaît.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%8Ele_au_tr%C3%A9sor",
+    "verif": [
+      "Silver"
+    ]
+  },
+  {
+    "id": "fr-4-0058",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Robinson Crusoé » ?",
+    "choix": [
+      "Walter Scott",
+      "Jules Verne",
+      "Jonathan Swift",
+      "Daniel Defoe"
+    ],
+    "reponse": 3,
+    "explication": "Robinson vit 28 ans sur une île déserte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robinson_Cruso%C3%A9",
+    "verif": [
+      "Defoe"
+    ]
+  },
+  {
+    "id": "fr-4-0059",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le subjonctif présent de « être » à la 3e personne du singulier ?",
+    "choix": [
+      "Qu'il soit",
+      "Qu'il serait",
+      "Qu'il est",
+      "Qu'il fût"
+    ],
+    "reponse": 0,
+    "explication": "« Il faut qu'il soit à l'heure. »",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0060",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment appelle-t-on deux mots qui se prononcent pareil mais s'écrivent différemment ?",
+    "choix": [
+      "Des synonymes",
+      "Des homophones",
+      "Des antonymes",
+      "Des paronymes"
+    ],
+    "reponse": 1,
+    "explication": "Exemple : « mer », « mère », « maire ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Homophonie",
+    "verif": [
+      "homophone"
+    ]
+  },
+  {
+    "id": "fr-4-0061",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment appelle-t-on deux mots de sens contraire ?",
+    "choix": [
+      "Des homonymes",
+      "Des synonymes",
+      "Des antonymes",
+      "Des paronymes"
+    ],
+    "reponse": 2,
+    "explication": "« Chaud » et « froid » sont des antonymes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antonymie",
+    "verif": [
+      "antonyme"
+    ]
+  },
+  {
+    "id": "fr-4-0062",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le féminin de « un héros » ?",
+    "choix": [
+      "Une héroïne",
+      "Une héroesse",
+      "Une héraute",
+      "Une hérosse"
+    ],
+    "reponse": 0,
+    "explication": "Héroïne vient du latin heroina.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0063",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la nature du mot « rapidement » ?",
+    "choix": [
+      "Un verbe",
+      "Un adjectif",
+      "Un nom",
+      "Un adverbe"
+    ],
+    "reponse": 3,
+    "explication": "Beaucoup d'adverbes se terminent en « -ment ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0064",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de vers compte un quatrain ?",
+    "choix": [
+      "2",
+      "14",
+      "4",
+      "3"
+    ],
+    "reponse": 2,
+    "explication": "Un tercet compte 3 vers, un sonnet 14.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quatrain",
+    "verif": [
+      "quatre vers"
+    ]
+  },
+  {
+    "id": "fr-4-0065",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Les Aventures de Tom Sawyer » ?",
+    "choix": [
+      "Charles Dickens",
+      "Jack London",
+      "Mark Twain",
+      "Herman Melville"
+    ],
+    "reponse": 2,
+    "explication": "Tom vit au bord du Mississippi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tom_Sawyer",
+    "verif": [
+      "Mark Twain"
+    ]
+  },
+  {
+    "id": "fr-4-0066",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Oliver Twist » ?",
+    "choix": [
+      "Jane Austen",
+      "Charles Dickens",
+      "Oscar Wilde",
+      "Thomas Hardy"
+    ],
+    "reponse": 1,
+    "explication": "Oliver est un orphelin dans le Londres du XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oliver_Twist",
+    "verif": [
+      "Dickens"
+    ]
+  },
+  {
+    "id": "fr-4-0067",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « aller » à la 1re personne du singulier ?",
+    "choix": [
+      "J'allai",
+      "J'irai",
+      "J'allais",
+      "Je suis allé"
+    ],
+    "reponse": 0,
+    "explication": "Les verbes du 1er groupe font « -ai » au passé simple.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0068",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "vf",
+    "question": "« Davantage » et « d'avantage » s'emploient de la même façon.",
+    "reponse": false,
+    "explication": "« Davantage » veut dire « plus » ; « d'avantage » suit un mot comme « pas » (pas d'avantage).",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0069",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Lion » (1958), l'histoire de Patricia et du lion King ?",
+    "choix": [
+      "Henri Bosco",
+      "Joseph Kessel",
+      "Antoine de Saint-Exupéry",
+      "Romain Gary"
+    ],
+    "reponse": 1,
+    "explication": "L'histoire se passe dans une réserve du Kenya.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Lion_(roman)",
+    "verif": [
+      "Kessel"
+    ]
+  },
+  {
+    "id": "fr-4-0070",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit « Le Grand Meaulnes » ?",
+    "choix": [
+      "Marcel Pagnol",
+      "Colette",
+      "Alain-Fournier",
+      "André Gide"
+    ],
+    "reponse": 2,
+    "explication": "C'est son unique roman, paru en 1913.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Grand_Meaulnes",
+    "verif": [
+      "Alain-Fournier"
+    ]
+  },
+  {
+    "id": "fr-4-0071",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un bal » ?",
+    "choix": [
+      "Des baux",
+      "Des bales",
+      "Des bals",
+      "Des baus"
+    ],
+    "reponse": 2,
+    "explication": "Bal, carnaval, chacal, festival, récital, régal font « -als ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0072",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Sans famille » ?",
+    "choix": [
+      "Hector Malot",
+      "Comtesse de Ségur",
+      "Jules Verne",
+      "Victor Hugo"
+    ],
+    "reponse": 0,
+    "explication": "Rémi voyage avec le musicien Vitalis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sans_famille",
+    "verif": [
+      "Malot"
+    ]
+  },
+  {
+    "id": "fr-4-0073",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle comtesse a écrit « Les Malheurs de Sophie » ?",
+    "choix": [
+      "Madame de Sévigné",
+      "George Sand",
+      "La comtesse de Ségur",
+      "Madame de La Fayette"
+    ],
+    "reponse": 2,
+    "explication": "Elle a écrit de nombreux livres pour ses petits-enfants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Malheurs_de_Sophie",
+    "verif": [
+      "Ségur"
+    ]
+  },
+  {
+    "id": "fr-4-0074",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la nature du mot « mais » ?",
+    "choix": [
+      "Un pronom",
+      "Une conjonction de coordination",
+      "Un adverbe",
+      "Une préposition"
+    ],
+    "reponse": 1,
+    "explication": "Mais, ou, et, donc, or, ni, car.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-4-0075",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est l'auteur des « Contes du chat perché » ?",
+    "choix": [
+      "Marcel Pagnol",
+      "Jacques Prévert",
+      "Jean Giono",
+      "Marcel Aymé"
+    ],
+    "reponse": 3,
+    "explication": "Delphine et Marinette y parlent avec les animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Contes_du_chat_perch%C3%A9",
+    "verif": [
+      "Marcel Aymé"
+    ]
+  },
+  {
+    "id": "fr-4-0076",
+    "theme": "francais",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Paroles » (1946) et « Le Cancre » ?",
+    "choix": [
+      "Jacques Prévert",
+      "Paul Éluard",
+      "Guillaume Apollinaire",
+      "Louis Aragon"
+    ],
+    "reponse": 0,
+    "explication": "Ses poèmes sont souvent appris à l'école.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacques_Pr%C3%A9vert",
+    "verif": [
+      "Paroles"
+    ]
+  },
+  {
+    "id": "fr-5-0054",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « croire » à la 3e personne du pluriel ?",
+    "choix": [
+      "Ils crurent",
+      "Ils croyèrent",
+      "Ils croyaient",
+      "Ils croirent"
+    ],
+    "reponse": 0,
+    "explication": "Croire fait « je crus, il crut, ils crurent ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0055",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le subjonctif imparfait de « avoir » à la 3e personne du singulier ?",
+    "choix": [
+      "Qu'il eut",
+      "Qu'il eût",
+      "Qu'il ait",
+      "Qu'il aurait"
+    ],
+    "reponse": 1,
+    "explication": "L'accent circonflexe distingue le subjonctif imparfait du passé simple.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0056",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Je me suis ___ cette question. » (poser)",
+    "choix": [
+      "Posés",
+      "Poser",
+      "Posé",
+      "Posée"
+    ],
+    "reponse": 2,
+    "explication": "Le COD (« cette question ») est placé après : pas d'accord.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0057",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Elles se sont ___ des lettres. » (écrire)",
+    "choix": [
+      "Écrite",
+      "Écrits",
+      "Écrit",
+      "Écrites"
+    ],
+    "reponse": 2,
+    "explication": "Le COD « des lettres » est après le verbe : pas d'accord.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0058",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Les chanteurs que j'ai entendus ___. »",
+    "choix": [
+      "Chanter",
+      "Chanté",
+      "Chantant",
+      "Chantés"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont les chanteurs qui chantent : on accorde « entendus ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0059",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le sens du mot « procrastiner » ?",
+    "choix": [
+      "Parler fort",
+      "Remettre à plus tard",
+      "Se lever tôt",
+      "Travailler trop"
+    ],
+    "reponse": 1,
+    "explication": "Il vient du latin cras, « demain ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Procrastination",
+    "verif": [
+      "demain"
+    ]
+  },
+  {
+    "id": "fr-5-0060",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « sibyllin » ?",
+    "choix": [
+      "Sifflant",
+      "Obscur, difficile à comprendre",
+      "Brillant",
+      "Très rapide"
+    ],
+    "reponse": 1,
+    "explication": "Le mot vient des Sibylles, prophétesses aux oracles énigmatiques.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0061",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « pusillanime » ?",
+    "choix": [
+      "Très généreux",
+      "Très bavard",
+      "Qui manque de courage",
+      "Plein d'humour"
+    ],
+    "reponse": 2,
+    "explication": "Son contraire est « magnanime ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0062",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « ubuesque » ?",
+    "choix": [
+      "Mélancolique",
+      "Très lumineux",
+      "Absurde et grotesque",
+      "Très ancien"
+    ],
+    "reponse": 2,
+    "explication": "Le mot vient d'« Ubu roi », la pièce d'Alfred Jarry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ubu_roi",
+    "verif": [
+      "Jarry"
+    ]
+  },
+  {
+    "id": "fr-5-0063",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un mot ou une phrase qui se lit de la même façon dans les deux sens ?",
+    "choix": [
+      "Un lipogramme",
+      "Un palindrome",
+      "Une anagramme",
+      "Un acrostiche"
+    ],
+    "reponse": 1,
+    "explication": "« Ésope reste ici et se repose. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palindrome",
+    "verif": [
+      "palindrome"
+    ]
+  },
+  {
+    "id": "fr-5-0064",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un texte écrit sans utiliser une lettre précise ?",
+    "choix": [
+      "Un palindrome",
+      "Un calligramme",
+      "Un acrostiche",
+      "Un lipogramme"
+    ],
+    "reponse": 3,
+    "explication": "« La Disparition » de Perec n'utilise jamais la lettre e.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lipogramme",
+    "verif": [
+      "Perec"
+    ]
+  },
+  {
+    "id": "fr-5-0065",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « La Disparition », un roman sans la lettre e ?",
+    "choix": [
+      "Georges Perec",
+      "Boris Vian",
+      "Raymond Queneau",
+      "Italo Calvino"
+    ],
+    "reponse": 0,
+    "explication": "Il faisait partie de l'Oulipo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Disparition_(roman)",
+    "verif": [
+      "Perec"
+    ]
+  },
+  {
+    "id": "fr-5-0066",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a publié « Exercices de style », la même histoire racontée de 99 façons ?",
+    "choix": [
+      "Raymond Queneau",
+      "Georges Perec",
+      "Boris Vian",
+      "Jacques Prévert"
+    ],
+    "reponse": 0,
+    "explication": "Il a cofondé l'Oulipo en 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Exercices_de_style",
+    "verif": [
+      "Queneau"
+    ]
+  },
+  {
+    "id": "fr-5-0067",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle un poème dont les vers dessinent une forme ?",
+    "choix": [
+      "Un calligramme",
+      "Un haïku",
+      "Un rondeau",
+      "Un acrostiche"
+    ],
+    "reponse": 0,
+    "explication": "Apollinaire en a publié un recueil en 1918.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calligramme",
+    "verif": [
+      "Apollinaire"
+    ]
+  },
+  {
+    "id": "fr-5-0068",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de syllabes compte un haïku traditionnel ?",
+    "choix": [
+      "17",
+      "14",
+      "21",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Trois vers de 5, 7 et 5 syllabes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ha%C3%AFku",
+    "verif": [
+      "17"
+    ]
+  },
+  {
+    "id": "fr-5-0069",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « L'Étranger » (1942) ?",
+    "choix": [
+      "Louis-Ferdinand Céline",
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Albert Camus"
+    ],
+    "reponse": 3,
+    "explication": "Le roman commence par « Aujourd'hui, maman est morte. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%89tranger",
+    "verif": [
+      "Camus"
+    ]
+  },
+  {
+    "id": "fr-5-0070",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « La Princesse de Clèves » (1678) ?",
+    "choix": [
+      "Marie de France",
+      "Madame de La Fayette",
+      "Madame de Sévigné",
+      "Madeleine de Scudéry"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'un des premiers romans psychologiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Princesse_de_Cl%C3%A8ves",
+    "verif": [
+      "La Fayette"
+    ]
+  },
+  {
+    "id": "fr-5-0071",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Demain, dès l'aube… » en souvenir de sa fille Léopoldine ?",
+    "choix": [
+      "Alfred de Musset",
+      "Alphonse de Lamartine",
+      "Gérard de Nerval",
+      "Victor Hugo"
+    ],
+    "reponse": 3,
+    "explication": "Le poème fait partie des « Contemplations ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Demain,_d%C3%A8s_l'aube%E2%80%A6",
+    "verif": [
+      "Léopoldine"
+    ]
+  },
+  {
+    "id": "fr-5-0072",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Le Dormeur du val » ?",
+    "choix": [
+      "Charles Baudelaire",
+      "Stéphane Mallarmé",
+      "Arthur Rimbaud",
+      "Paul Verlaine"
+    ],
+    "reponse": 2,
+    "explication": "Il l'a écrit à 16 ans, en 1870.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val",
+    "verif": [
+      "Rimbaud"
+    ]
+  },
+  {
+    "id": "fr-5-0073",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Mignonne, allons voir si la rose » ?",
+    "choix": [
+      "Clément Marot",
+      "François Villon",
+      "Joachim du Bellay",
+      "Pierre de Ronsard"
+    ],
+    "reponse": 3,
+    "explication": "Ce poème est une ode à Cassandre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_de_Ronsard",
+    "verif": [
+      "Mignonne"
+    ]
+  },
+  {
+    "id": "fr-5-0074",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète du XVe siècle a écrit la « Ballade des pendus » ?",
+    "choix": [
+      "Charles d'Orléans",
+      "Rutebeuf",
+      "François Villon",
+      "Clément Marot"
+    ],
+    "reponse": 2,
+    "explication": "Il a lui-même été condamné à mort, puis gracié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Villon",
+    "verif": [
+      "pendus"
+    ]
+  },
+  {
+    "id": "fr-5-0075",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « Les Regrets » et « Heureux qui, comme Ulysse… » ?",
+    "choix": [
+      "Agrippa d'Aubigné",
+      "Pierre de Ronsard",
+      "Joachim du Bellay",
+      "Jean de La Fontaine"
+    ],
+    "reponse": 2,
+    "explication": "Il l'a écrit pendant son séjour à Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joachim_du_Bellay",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "fr-5-0076",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Cyrano de Bergerac » (1897) ?",
+    "choix": [
+      "Edmond Rostand",
+      "Alfred de Vigny",
+      "Victor Hugo",
+      "Georges Feydeau"
+    ],
+    "reponse": 0,
+    "explication": "La pièce est un triomphe dès sa première.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_(Rostand)",
+    "verif": [
+      "Rostand"
+    ]
+  },
+  {
+    "id": "fr-5-0077",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dramaturge a écrit « Rhinocéros » et « La Cantatrice chauve » ?",
+    "choix": [
+      "Jean Anouilh",
+      "Samuel Beckett",
+      "Jean Genet",
+      "Eugène Ionesco"
+    ],
+    "reponse": 3,
+    "explication": "Il est une figure du théâtre de l'absurde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Ionesco",
+    "verif": [
+      "Cantatrice chauve"
+    ]
+  },
+  {
+    "id": "fr-5-0078",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Antigone » en 1944, d'après Sophocle ?",
+    "choix": [
+      "Jean Cocteau",
+      "Jean Giraudoux",
+      "Jean Anouilh",
+      "Albert Camus"
+    ],
+    "reponse": 2,
+    "explication": "La pièce a été jouée sous l'Occupation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antigone_(Anouilh)",
+    "verif": [
+      "Anouilh"
+    ]
+  },
+  {
+    "id": "fr-5-0079",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Les Fourberies de Scapin » ?",
+    "choix": [
+      "Marivaux",
+      "Corneille",
+      "Molière",
+      "Beaumarchais"
+    ],
+    "reponse": 2,
+    "explication": "« Que diable allait-il faire dans cette galère ? »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Fourberies_de_Scapin",
+    "verif": [
+      "galère"
+    ]
+  },
+  {
+    "id": "fr-5-0080",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Le Jeu de l'amour et du hasard » (1730) ?",
+    "choix": [
+      "Racine",
+      "Marivaux",
+      "Molière",
+      "Beaumarchais"
+    ],
+    "reponse": 1,
+    "explication": "Le mot « marivaudage » vient de son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Jeu_de_l'amour_et_du_hasard",
+    "verif": [
+      "Marivaux"
+    ]
+  },
+  {
+    "id": "fr-5-0081",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel auteur a écrit « Le Rouge et le Noir » ?",
+    "reponse": "Stendhal",
+    "explication": "Julien Sorel en est le héros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir",
+    "verif": [
+      "Julien Sorel"
+    ]
+  },
+  {
+    "id": "fr-5-0082",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Thérèse Raquin » (1867) ?",
+    "choix": [
+      "Émile Zola",
+      "Alphonse Daudet",
+      "Gustave Flaubert",
+      "Guy de Maupassant"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un de ses premiers romans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Raquin",
+    "verif": [
+      "Zola"
+    ]
+  },
+  {
+    "id": "fr-5-0083",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Les Mots » (1964), récit de son enfance ?",
+    "choix": [
+      "Jean-Paul Sartre",
+      "Marcel Pagnol",
+      "Albert Camus",
+      "André Gide"
+    ],
+    "reponse": 0,
+    "explication": "Le livre est divisé en deux parties : « Lire » et « Écrire ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Mots",
+    "verif": [
+      "Sartre"
+    ]
+  },
+  {
+    "id": "fr-5-0084",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel romancier a écrit « La Vie devant soi » sous le pseudonyme d'Émile Ajar ?",
+    "choix": [
+      "Michel Tournier",
+      "Romain Gary",
+      "Patrick Modiano",
+      "J. M. G. Le Clézio"
+    ],
+    "reponse": 1,
+    "explication": "Il a ainsi reçu deux fois le prix Goncourt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Romain_Gary",
+    "verif": [
+      "Émile Ajar"
+    ]
+  },
+  {
+    "id": "fr-5-0085",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur français a reçu le prix Nobel de littérature en 2014 ?",
+    "choix": [
+      "Pascal Quignard",
+      "Patrick Modiano",
+      "Michel Houellebecq",
+      "J. M. G. Le Clézio"
+    ],
+    "reponse": 1,
+    "explication": "Ses romans explorent la mémoire et l'Occupation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patrick_Modiano",
+    "verif": [
+      "Nobel"
+    ]
+  },
+  {
+    "id": "fr-5-0086",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style répète un même son voyelle, comme « Tout m'afflige et me nuit et conspire à me nuire » ?",
+    "choix": [
+      "L'assonance",
+      "Le chiasme",
+      "L'allitération",
+      "L'anaphore"
+    ],
+    "reponse": 0,
+    "explication": "L'allitération, elle, répète des consonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Assonance",
+    "verif": [
+      "voyelle"
+    ]
+  },
+  {
+    "id": "fr-5-0087",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style désigne le tout par une partie, comme « une voile » pour un bateau ?",
+    "choix": [
+      "La prétérition",
+      "La litote",
+      "La synecdoque",
+      "L'hyperbole"
+    ],
+    "reponse": 2,
+    "explication": "C'est une forme de métonymie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Synecdoque",
+    "verif": [
+      "voile"
+    ]
+  },
+  {
+    "id": "fr-5-0088",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure consiste à dire qu'on ne va pas parler de quelque chose, tout en en parlant ?",
+    "choix": [
+      "L'antiphrase",
+      "La gradation",
+      "La prétérition",
+      "L'euphémisme"
+    ],
+    "reponse": 2,
+    "explication": "« Je ne vous dirai pas combien il a menti… »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pr%C3%A9t%C3%A9rition"
+  },
+  {
+    "id": "fr-5-0089",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle un vers de 10 syllabes ?",
+    "choix": [
+      "Un décasyllabe",
+      "Un alexandrin",
+      "Un hexasyllabe",
+      "Un octosyllabe"
+    ],
+    "reponse": 0,
+    "explication": "Il était très utilisé au Moyen Âge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9casyllabe",
+    "verif": [
+      "dix syllabes"
+    ]
+  },
+  {
+    "id": "fr-5-0090",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on des rimes disposées ABAB ?",
+    "choix": [
+      "Des rimes croisées",
+      "Des rimes plates",
+      "Des rimes riches",
+      "Des rimes embrassées"
+    ],
+    "reponse": 0,
+    "explication": "Les rimes plates sont AABB, les rimes embrassées ABBA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rime",
+    "verif": [
+      "croisées"
+    ]
+  },
+  {
+    "id": "fr-5-0091",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle langue vient le mot « algèbre » ?",
+    "choix": [
+      "De l'italien",
+      "Du latin",
+      "Du grec",
+      "De l'arabe"
+    ],
+    "reponse": 3,
+    "explication": "Il vient de « al-jabr ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alg%C3%A8bre",
+    "verif": [
+      "arabe"
+    ]
+  },
+  {
+    "id": "fr-5-0092",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle langue viennent les mots « kayak » et « igloo » ?",
+    "choix": [
+      "Du finnois",
+      "Du norvégien",
+      "De l'inuktitut (langue inuit)",
+      "Du russe"
+    ],
+    "reponse": 2,
+    "explication": "Ces mots sont passés au français par l'anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kayak",
+    "verif": [
+      "inuit"
+    ]
+  },
+  {
+    "id": "fr-5-0093",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le sens de l'expression « faire chou blanc » ?",
+    "choix": [
+      "Réussir parfaitement",
+      "Rougir",
+      "Échouer, ne rien obtenir",
+      "Avoir peur"
+    ],
+    "reponse": 2,
+    "explication": "L'expression viendrait du jeu de quilles.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0094",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que veut dire « tirer les marrons du feu » ?",
+    "choix": [
+      "Faire la cuisine",
+      "Se brûler les doigts",
+      "Prendre des risques dont un autre profite",
+      "Gagner beaucoup d'argent"
+    ],
+    "reponse": 2,
+    "explication": "L'expression vient d'une fable de La Fontaine, « Le Singe et le Chat ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0095",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organisme a été créé par le cardinal de Richelieu en 1635 pour veiller sur la langue française ?",
+    "choix": [
+      "L'Académie française",
+      "La Sorbonne",
+      "La Comédie-Française",
+      "Le Collège de France"
+    ],
+    "reponse": 0,
+    "explication": "Ses membres sont surnommés « les Immortels ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
+    "verif": [
+      "Immortels"
+    ]
+  },
+  {
+    "id": "fr-5-0096",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de membres compte l'Académie française ?",
+    "choix": [
+      "40",
+      "50",
+      "20",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "Chacun occupe un « fauteuil » numéroté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
+    "verif": [
+      "40"
+    ]
+  },
+  {
+    "id": "fr-5-0097",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « Bonjour tristesse » à 18 ans, en 1954 ?",
+    "choix": [
+      "Françoise Sagan",
+      "Marguerite Duras",
+      "Simone de Beauvoir",
+      "Colette"
+    ],
+    "reponse": 0,
+    "explication": "Ce roman a été un succès immense.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bonjour_tristesse",
+    "verif": [
+      "Sagan"
+    ]
+  },
+  {
+    "id": "fr-5-0098",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « mourir » à la 3e personne du singulier ?",
+    "choix": [
+      "Il mourra",
+      "Il moura",
+      "Il mourit",
+      "Il mourut"
+    ],
+    "reponse": 3,
+    "explication": "« Il mourra » est le futur.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0099",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le futur de « cueillir » à la 1re personne du singulier ?",
+    "choix": [
+      "Je cueillerai",
+      "Je cueillirai",
+      "Je cueillerais",
+      "Je cueillrai"
+    ],
+    "reponse": 0,
+    "explication": "Cueillir se conjugue au futur comme un verbe en « -er ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0100",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le participe passé du verbe « résoudre » ?",
+    "choix": [
+      "Résolu",
+      "Résous",
+      "Résolvé",
+      "Résoudu"
+    ],
+    "reponse": 0,
+    "explication": "« Le problème est résolu. »",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0101",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le subjonctif présent de « aller » à la 1re personne du pluriel ?",
+    "choix": [
+      "Que nous allions",
+      "Que nous irions",
+      "Que nous allons",
+      "Que nous aillions"
+    ],
+    "reponse": 0,
+    "explication": "« Il faut que nous allions à l'école. »",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0102",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la bonne orthographe de ce mot qui signifie « stupéfait » ?",
+    "choix": [
+      "Abasourdi",
+      "Abassourdi",
+      "Abbasourdi",
+      "Abasourdit"
+    ],
+    "reponse": 0,
+    "explication": "Abasourdi s'écrit avec un seul s entre les deux a.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0103",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces mots est bien orthographié ?",
+    "choix": [
+      "Rémunérassion",
+      "Rémunération",
+      "Rénumération",
+      "Rémmunération"
+    ],
+    "reponse": 1,
+    "explication": "Le mot vient du latin munus, « cadeau ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0104",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « impétrant » ?",
+    "choix": [
+      "Un imposteur",
+      "Un impatient",
+      "Un étranger",
+      "Celui qui a obtenu un diplôme ou un titre"
+    ],
+    "reponse": 3,
+    "explication": "On parle de « la signature de l'impétrant » sur un diplôme.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0105",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « obsolète » ?",
+    "choix": [
+      "Obligatoire",
+      "Très solide",
+      "Dépassé, qui n'est plus utilisé",
+      "Agaçant"
+    ],
+    "reponse": 2,
+    "explication": "Un logiciel obsolète n'est plus mis à jour.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0106",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le sens de l'expression « avoir maille à partir avec quelqu'un » ?",
+    "choix": [
+      "Avoir un différend avec lui",
+      "Partir en voyage",
+      "Partager un repas",
+      "Lui tricoter un pull"
+    ],
+    "reponse": 0,
+    "explication": "La maille était une petite pièce de monnaie difficile à partager.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0107",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le sens de l'expression « tomber de Charybde en Scylla » ?",
+    "choix": [
+      "Aller d'un danger à un autre pire",
+      "Faire naufrage",
+      "Se tromper de chemin",
+      "Tomber amoureux"
+    ],
+    "reponse": 0,
+    "explication": "Elle vient de l'Odyssée d'Homère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charybde_et_Scylla",
+    "verif": [
+      "Charybde"
+    ]
+  },
+  {
+    "id": "fr-5-0108",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Le Spleen de Paris », recueil de poèmes en prose ?",
+    "choix": [
+      "Charles Baudelaire",
+      "Arthur Rimbaud",
+      "Gérard de Nerval",
+      "Paul Verlaine"
+    ],
+    "reponse": 0,
+    "explication": "Il a été publié en 1869, après sa mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Spleen_de_Paris",
+    "verif": [
+      "Baudelaire"
+    ]
+  },
+  {
+    "id": "fr-5-0109",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Les Fêtes galantes » et « Romances sans paroles » ?",
+    "choix": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Victor Hugo",
+      "Stéphane Mallarmé"
+    ],
+    "reponse": 1,
+    "explication": "Il a eu une relation tumultueuse avec Rimbaud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Verlaine",
+    "verif": [
+      "Romances sans paroles"
+    ]
   }
 ]
