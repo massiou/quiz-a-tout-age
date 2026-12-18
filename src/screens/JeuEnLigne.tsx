@@ -46,7 +46,11 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
     const liste = canaux.current
     const attente = enAttente.current
     const fermer = ouvrirSalon<MessageInvite, MessageHote>(lireMessageInvite, {
-      onPret: setCode,
+      onPret: (c) => {
+        setCode(c)
+        // Réinscrit après une coupure (par exemple après un passage par WhatsApp) : tout est rentré dans l'ordre.
+        setErreur(null)
+      },
       onErreur: setErreur,
       onArrivee: (c) => {
         let id: string | null = null
@@ -290,6 +294,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
   // Questions auxquelles ce téléphone a répondu (pour garder la correction affichée).
   const [repondues, setRepondues] = useState<string[]>([])
   const [partage, setPartage] = useState<string | null>(null)
+  const [revenir, setRevenir] = useState(false)
   const hote = vue.joueurs.find((j) => j.id === vue.hoteId)
   const classement = scores(vue.joueurs, vue.reponses)
   const cleTour = vue.tour ? `${vue.partie}-${vue.manche}-${vue.tour.question.id}` : ''
@@ -328,11 +333,17 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
                 onClick={async () => {
                   const r = await partagerLien(lienSalon(code), `Rejoins ma partie de Quiz à tout âge (code ${code}) :`)
                   setPartage(r === 'copie' ? 'Lien copié ! Colle-le dans un message.' : r === 'echec' ? lienSalon(code) : null)
+                  if (r === 'partage' || r === 'copie') setRevenir(true)
                 }}
               >
                 📤 Envoyer le lien
               </Bouton>
               {partage && <p className="mt-2 break-all text-sm font-bold text-indigo-700">{partage}</p>}
+              {revenir && (
+                <p className="mt-2 rounded-xl bg-yellow-100 p-2 text-sm font-bold text-indigo-900">
+                  Après l'envoi, reviens sur cet écran : la partie ne répond aux autres que quand l'appli est ouverte ici.
+                </p>
+              )}
             </>
           )}
         </section>

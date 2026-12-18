@@ -149,15 +149,31 @@ function canal<E, S>(conn: DataConnection, lire: (x: unknown) => E | null): Cana
 }
 
 function messageErreur(type: string): string {
-  if (type === 'peer-unavailable') return 'Aucune partie avec ce code. Vérifie le code ou demande un nouveau lien.'
+  if (type === 'peer-unavailable')
+    return "Partie introuvable. Vérifie le code, et demande à la personne qui l'a créée de rouvrir l'appli sur l'écran de la partie, puis réessaie."
   if (type === 'network' || type === 'server-error' || type === 'socket-error' || type === 'socket-closed')
     return 'Pas de connexion au service de jeu à distance. Vérifie la connexion internet.'
   if (type === 'browser-incompatible') return 'Ce navigateur ne permet pas de jouer à distance.'
   return 'La connexion a échoué. Réessaie dans un instant.'
 }
 
-/** Ouvre une partie : réserve un code puis accepte les joueurs. Renvoie une fonction qui ferme tout. */
+/** Attente avant de se réinscrire au serveur de rencontre : 1 s, puis de plus en plus long, jusqu'à 10 s. */
+export function delaiReinscription(tentative: number): number {
+  return Math.min(1000 * 2 ** tentative, 10000)
+}
+/** Tentatives de réinscription ratées avant de prévenir l'hôte (environ une minute). */
+const TENTATIVES_AVANT_ALERTE = 8
+
+/**
+ * Ouvre une partie : réserve un code puis accepte les joueurs. Renvoie une fonction qui ferme tout.
+ *
+ * Sur téléphone, l'hôte quitte souvent l'appli pour envoyer le lien (WhatsApp, SMS…) : le navigateur passe alors
+ * en arrière-plan et coupe sa liaison avec le serveur de rencontre. Le code de la partie est donc gardé coûte que
+ * coûte : l'appli se réinscrit avec le même code dès qu'elle revient au premier plan, quitte à attendre que le
+ * serveur libère l'ancienne inscription. Sinon le lien déjà envoyé ne mènerait plus nulle part.
+ */
 export function ouvrirSalon<E, S>(lire: (x: unknown) => E | null, h: {
+  /** Le code est réservé (appelé à nouveau, avec le même code, après chaque reconnexion). */
   onPret: (code: string) => void
   onArrivee: (c: Canal<E, S>) => void
   onErreur: (message: string) => void
@@ -166,13 +182,34 @@ export function ouvrirSalon<E, S>(lire: (x: unknown) => E | null, h: {
   const ouvertes = new Set<DataConnection>()
   let essais = 0
   let detruit = false
+  /** Code déjà affiché à l'hôte, et peut-être déjà envoyé : il ne doit plus changer. */
+  let annonce = false
+  let tentatives = 0
+  let minuterie: ReturnType<typeof setTimeout> | undefined
+  const actif = (p: Peer) => !detruit && !p.destroyed && peer === p
+  const reinscrire = (p: Peer, delai: number) => {
+    clearTimeout(minuterie)
+    minuterie = setTimeout(() => {
+      if (actif(p) && p.disconnected) p.reconnect()
+    }, delai)
+  }
+  // De retour dans l'appli : on se réinscrit tout de suite, sans attendre la prochaine tentative.
+  const auRetour = () => {
+    if (document.visibilityState === 'visible' && peer && actif(peer) && peer.disconnected) reinscrire(peer, 0)
+  }
+  document.addEventListener('visibilitychange', auRetour)
+  window.addEventListener('online', auRetour)
   const essayer = async () => {
     const o = await options()
     if (detruit) return
     const code = nouveauCode()
     const p = new Peer(PREFIXE + code, o)
     peer = p
-    p.on('open', () => h.onPret(code))
+    p.on('open', () => {
+      annonce = true
+      tentatives = 0
+      h.onPret(code)
+    })
     p.on('connection', (conn) => {
       // Seul le format d'échange de l'appli est accepté (chaque message est ensuite vérifié par `lire`).
       if (conn.serialization !== 'binary' || ouvertes.size >= MAX_CONNEXIONS) {
@@ -184,12 +221,20 @@ export function ouvrirSalon<E, S>(lire: (x: unknown) => E | null, h: {
       conn.on('error', () => ouvertes.delete(conn))
       conn.on('open', () => h.onArrivee(canal<E, S>(conn, lire)))
     })
-    // Coupure avec le serveur de rencontre : les joueurs déjà là restent connectés, on se réinscrit pour les suivants.
+    // Coupure avec le serveur de rencontre : les joueurs déjà là restent connectés, on se réinscrit avec le même code
+    // pour les suivants. Chaque échec de réinscription provoque une nouvelle coupure, donc un nouvel essai.
     p.on('disconnected', () => {
-      if (!detruit && !p.destroyed) setTimeout(() => !detruit && !p.destroyed && p.reconnect(), 1000)
+      if (actif(p) && annonce) reinscrire(p, delaiReinscription(tentatives++))
     })
     p.on('error', (e) => {
-      if (detruit) return
+      if (!actif(p)) return
+      if (annonce) {
+        // Le code a déjà été donné : on ne le change jamais et on ne coupe pas les joueurs déjà connectés.
+        // « unavailable-id » veut dire que le serveur n'a pas encore libéré l'ancienne inscription : on réessaie.
+        if (tentatives >= TENTATIVES_AVANT_ALERTE && e.type !== 'peer-unavailable')
+          h.onErreur(messageErreur(e.type))
+        return
+      }
       if (e.type === 'unavailable-id' && ++essais < 5) {
         p.destroy()
         void essayer()
@@ -199,6 +244,9 @@ export function ouvrirSalon<E, S>(lire: (x: unknown) => E | null, h: {
   void essayer()
   return () => {
     detruit = true
+    clearTimeout(minuterie)
+    document.removeEventListener('visibilitychange', auRetour)
+    window.removeEventListener('online', auRetour)
     peer?.destroy()
   }
 }
