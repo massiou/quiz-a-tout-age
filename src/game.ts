@@ -95,17 +95,8 @@ export function construirePartie(
 }
 
 /**
- * Niveau unique des questions d'une partie où tout le monde a la même question :
- * la moyenne des niveaux des joueurs, arrondie. Null s'il n'y a aucun joueur.
- */
-export function niveauCommun(joueurs: readonly Joueur[]): Niveau | null {
-  if (joueurs.length === 0) return null
-  return Math.round(joueurs.reduce((s, j) => s + j.niveau, 0) / joueurs.length) as Niveau
-}
-
-/**
- * Comme construirePartie, mais à chaque manche tous les joueurs reçoivent LA MÊME question,
- * avec les choix dans le même ordre (partie à distance).
+ * Partie à distance : comme construirePartie, chaque joueur reçoit une question de SON niveau,
+ * mais les joueurs du même niveau reçoivent LA MÊME question, avec les choix dans le même ordre.
  */
 export function construirePartieCommune(
   banque: readonly Question[],
@@ -114,23 +105,27 @@ export function construirePartieCommune(
   rng: Rng = Math.random,
 ): { manche: number; theme: ThemeId; tours: Tour[] }[] {
   const vues = new Set<string>()
-  const niveau = niveauCommun(joueurs)
+  const niveaux = [...new Set(joueurs.map((j) => j.niveau))]
   const manches: { manche: number; theme: ThemeId; tours: Tour[] }[] = []
-  if (niveau === null) return manches
   let sac: ThemeId[] = []
   for (let m = 0; m < reglages.manches; m++) {
     if (sac.length === 0) sac = melanger(reglages.themes, rng)
-    const garni = (t: ThemeId) => banque.some((q) => q.valide && q.niveau === niveau && q.theme === t && !vues.has(q.id))
+    const garni = (t: ThemeId) => niveaux.every((n) => banque.some((q) => q.valide && q.niveau === n && q.theme === t && !vues.has(q.id)))
     const i = sac.findLastIndex(garni)
     const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
-    const q = tirerQuestion(banque, niveau, themeId, reglages.themes, vues, rng)
-    const tours: Tour[] = []
-    if (q) {
+    const parNiveau = new Map<Niveau, Tour>()
+    for (const n of niveaux) {
+      const q = tirerQuestion(banque, n, themeId, reglages.themes, vues, rng)
+      if (!q) continue
       vues.add(q.id)
-      const modele = preparerTour('', q, rng)
-      for (const j of joueurs) tours.push({ ...modele, joueurId: j.id })
+      parNiveau.set(n, preparerTour('', q, rng))
     }
-    manches.push({ manche: m + 1, theme: q?.theme ?? themeId, tours })
+    const tours: Tour[] = []
+    for (const j of joueurs) {
+      const modele = parNiveau.get(j.niveau)
+      if (modele) tours.push({ ...modele, joueurId: j.id })
+    }
+    manches.push({ manche: m + 1, theme: themeId, tours })
   }
   return manches
 }

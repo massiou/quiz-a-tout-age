@@ -6,8 +6,8 @@ import type { Joueur, Question, Reglages, Reponse, ThemeId, Tour } from '../type
 /**
  * Partie à distance : chaque joueur joue sur son téléphone.
  * Le téléphone de l'hôte garde l'état de la partie (ce fichier) et envoie à chaque joueur sa vue.
- * À chaque manche, tous les joueurs répondent en même temps à la même question.
- * Toutes les questions de la partie ont le même niveau : la moyenne des niveaux des joueurs, arrondie.
+ * À chaque manche, tous les joueurs répondent en même temps, chacun à une question de son niveau :
+ * les joueurs du même niveau ont la même question.
  */
 
 export type JoueurEnLigne = Joueur & { connecte: boolean }
@@ -33,7 +33,7 @@ export interface EtatSalon {
   reponses: Reponse[]
 }
 
-/** Ce qu'un joueur voit de la partie : la question de la manche, et les scores de tout le monde. */
+/** Ce qu'un joueur voit de la partie : sa question à lui, et les scores de tout le monde. */
 export interface Vue {
   phase: Phase
   partie: number

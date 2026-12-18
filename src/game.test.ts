@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { construirePartie, construirePartieCommune, dureeChrono, niveauCommun, estRecente, preparerTour, scores, tirerQuestion } from './game'
+import { construirePartie, construirePartieCommune, dureeChrono,  estRecente, preparerTour, scores, tirerQuestion } from './game'
 import { QUESTIONS } from './data'
 import { THEMES } from './themes'
 import type { Joueur, Reglages } from './types'
@@ -214,25 +214,26 @@ describe('actualité', () => {
   })
 })
 
-describe('partie avec les mêmes questions pour tous', () => {
-  it('prend la moyenne arrondie des niveaux des joueurs', () => {
+describe('partie à distance : mêmes questions pour un même niveau', () => {
+  it('donne la même question aux joueurs du même niveau, et une question de son niveau à chacun', () => {
     const j = (id: string, niveau: 1 | 2 | 3 | 4 | 5) => ({ id, nom: id, avatar: '🦊', niveau })
-    expect(niveauCommun([j('a', 1), j('b', 5)])).toBe(3)
-    expect(niveauCommun([j('a', 1), j('b', 2), j('c', 5)])).toBe(3)
-    expect(niveauCommun([j('a', 4)])).toBe(4)
-    expect(niveauCommun([])).toBeNull()
-  })
-
-  it('donne la même question à chaque joueur à chaque manche', () => {
-    const joueurs = [{ id: 'a', nom: 'A', avatar: '🦊', niveau: 1 as const }, { id: 'b', nom: 'B', avatar: '🐼', niveau: 5 as const }]
+    const joueurs = [j('a', 1), j('b', 5), j('c', 1), j('d', 5), j('e', 3)]
     const p = construirePartieCommune(QUESTIONS, joueurs, { manches: 10, themes: ['maths', 'nature'] })
     expect(p).toHaveLength(10)
+    const vues = new Set<string>()
     for (const m of p) {
-      expect(m.tours.map((t) => t.joueurId)).toEqual(['a', 'b'])
-      expect(m.tours[1].question).toBe(m.tours[0].question)
-      expect(m.tours[1].choix).toEqual(m.tours[0].choix)
+      const t = Object.fromEntries(m.tours.map((x) => [x.joueurId, x]))
+      expect(Object.keys(t).sort()).toEqual(['a', 'b', 'c', 'd', 'e'])
+      for (const x of joueurs) expect(t[x.id].question.niveau).toBe(x.niveau)
+      expect(t.c.question).toBe(t.a.question)
+      expect(t.c.choix).toEqual(t.a.choix)
+      expect(t.d.question).toBe(t.b.question)
+      expect(t.d.choix).toEqual(t.b.choix)
       expect(['maths', 'nature']).toContain(m.theme)
-      expect(m.tours[0].question.niveau).toBe(3)
+      for (const id of new Set(m.tours.map((x) => x.question.id))) {
+        expect(vues.has(id)).toBe(false)
+        vues.add(id)
+      }
     }
   })
 })

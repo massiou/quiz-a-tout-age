@@ -416,7 +416,7 @@ function VueSalon({ vue, moi, code, estHote, alerte, peutContinuer, demandes = [
     <Ecran large>
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
         {quitter}
-        <span>Manche {vue.manche}/{vue.total}{vue.tour && ` · niveau ${vue.tour.question.niveau}`}</span>
+        <span>Manche {vue.manche}/{vue.total}</span>
         <BoutonSon />
       </header>
       {alerte}
@@ -505,7 +505,7 @@ export function ChoixEnLigne({ joueur, onCreer, onRejoindre, onRetour }: {
   return (
     <Ecran titre="Jouer à distance" retour={onRetour}>
       <p className="text-indigo-900/70">
-        Chacun joue sur son téléphone, où qu'il soit, et tout le monde reçoit les mêmes questions. Leur niveau est la moyenne des niveaux des joueurs. Tu joues en tant que {joueur.avatar} <b>{joueur.nom}</b>.
+        Chacun joue sur son téléphone, où qu'il soit, avec des questions de son niveau. Les joueurs du même niveau ont les mêmes questions. Tu joues en tant que {joueur.avatar} <b>{joueur.nom}</b>.
       </p>
       <section className="flex flex-col gap-3 rounded-2xl bg-white/70 p-4">
         <h2 className="text-lg font-bold">Créer une partie</h2>
