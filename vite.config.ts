@@ -14,6 +14,8 @@ export function politiqueSecurite(env: Record<string, string>): string {
   const securise = env.VITE_PEER_HOST ? env.VITE_PEER_SECURE !== 'false' : true
   const port = env.VITE_PEER_HOST && env.VITE_PEER_PORT ? `:${env.VITE_PEER_PORT}` : ''
   const peer = securise ? `https://${hote}${port} wss://${hote}${port}` : `http://${hote}${port} ws://${hote}${port}`
+  // Service qui fournit les identifiants du relais TURN, s'il y en a un (les relais eux-mêmes passent par WebRTC, hors CSP).
+  const relais = env.VITE_TURN_CREDENTIALS_URL ? ` ${new URL(env.VITE_TURN_CREDENTIALS_URL).origin}` : ''
   return [
     "default-src 'self'",
     "script-src 'self'",
@@ -21,7 +23,7 @@ export function politiqueSecurite(env: Record<string, string>): string {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data:",
     "font-src 'self'",
-    `connect-src 'self' ${peer}`,
+    `connect-src 'self' ${peer}${relais}`,
     "worker-src 'self'",
     "manifest-src 'self'",
     "media-src 'none'",

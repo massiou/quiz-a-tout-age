@@ -28,6 +28,12 @@ jobs:
       - run: npm audit signatures
       - run: npm test
       - run: npm run build
+        env:
+          # Relais TURN du jeu à distance (voir README) : sans lui, deux appareils sur des réseaux stricts ne se relient pas.
+          VITE_TURN_URLS: ${{ vars.VITE_TURN_URLS }}
+          VITE_TURN_USERNAME: ${{ secrets.VITE_TURN_USERNAME }}
+          VITE_TURN_CREDENTIAL: ${{ secrets.VITE_TURN_CREDENTIAL }}
+          VITE_TURN_CREDENTIALS_URL: ${{ secrets.VITE_TURN_CREDENTIALS_URL }}
       # Politique de sécurité présente, aucune ressource externe, aucun pisteur.
       - run: node scripts/verifier-build.mjs dist
       - uses: actions/upload-pages-artifact@v3

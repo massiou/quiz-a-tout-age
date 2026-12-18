@@ -36,6 +36,20 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 Le défi tient entièrement dans le lien : aucun serveur. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
 
+### Relais TURN (indispensable entre deux réseaux différents)
+
+Deux appareils sur des réseaux différents (deux maisons, 4G, réseau d'entreprise ou d'école) ne peuvent souvent pas se relier directement : il faut alors un **relais TURN**. Celui que PeerJS fournissait par défaut a été arrêté en 2024, d'où des parties à distance qui restaient bloquées sur « Connexion en cours… ». L'appli utilise maintenant le relais défini au build :
+
+1. Créer un compte gratuit sur [Metered](https://www.metered.ca/tools/openrelay/) (20 Go de relais par mois, largement assez : une partie échange quelques kilo-octets).
+2. Dans le tableau de bord Metered, créer des identifiants TURN, puis dans GitHub › *Settings › Secrets and variables › Actions* :
+   - variable `VITE_TURN_URLS` : `turn:global.relay.metered.ca:80,turn:global.relay.metered.ca:80?transport=tcp,turn:global.relay.metered.ca:443,turns:global.relay.metered.ca:443?transport=tcp` ;
+   - secrets `VITE_TURN_USERNAME` et `VITE_TURN_CREDENTIAL` : l'identifiant et le mot de passe donnés par Metered.
+3. Relancer le déploiement (*Actions › Déploiement GitHub Pages › Run workflow*).
+
+Variante : secret `VITE_TURN_CREDENTIALS_URL` = `https://<app>.metered.live/api/v1/turn/credentials?apiKey=<clé>` ; l'appli y demande les identifiants au lancement (adresse ajoutée automatiquement à la CSP). Tout autre service TURN, ou un serveur coturn à soi, marche de la même façon.
+
+Ces identifiants finissent dans le code de la page (c'est inévitable sans serveur) : n'importe qui pourrait utiliser le quota. Metered permet de plafonner l'usage. Sans relais configuré, le jeu à distance marche toujours sur un même wifi, et un message clair s'affiche quand les deux appareils n'arrivent pas à se relier.
+
 ## Nouveau pack de questions
 
 - 600 questions de plus : 1 596 en tout, soit environ 53 par thème et par niveau (20 nouvelles dans chacune des 30 cases thème × niveau).
