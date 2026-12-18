@@ -71,7 +71,10 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
               personne. Le service la garde pour cela en mémoire 8 heures au plus, puis l'oublie. Seuls des totaux sont gardés.
             </li>
             <li>Ne sont envoyés que la sorte de partie et la largeur de l'écran : jamais un prénom, un âge, un score ou un code de partie.</li>
-            <li>Les chiffres servent uniquement au créateur du jeu, ne sont ni vendus ni croisés avec d'autres sites.</li>
+            <li>
+              Seuls deux totaux sont affichés sur l'accueil : le nombre de quiz joués et le nombre de visiteurs. Le reste sert uniquement au
+              créateur du jeu ; rien n'est vendu ni croisé avec d'autres sites.
+            </li>
             <li>Si le navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »), rien n'est compté.</li>
           </ul>
         </Bloc>
