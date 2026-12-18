@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 import { adresseCompteur } from './compteur'
-import { lireChiffres, lireNombre, urlComptage } from './stats'
+import { lireChiffres, lireNombre, periode, urlComptage } from './stats'
 import { politiqueSecurite } from '../vite.config'
 
 describe('statistiques', () => {
@@ -29,9 +29,9 @@ describe('statistiques', () => {
     const urls: string[] = []
     vi.stubGlobal('fetch', async (u: string) => {
       urls.push(u)
-      if (u.endsWith('/counter/%2F.json')) return new Response('{"count":"40"}')
-      if (u.endsWith('/counter/partie/solo.json')) return new Response('{"count":"7"}')
-      if (u.endsWith('/counter/partie/famille.json')) return new Response('{"count":"1\u202f003"}')
+      if (u.includes('/counter/%2F.json?')) return new Response('{"count":"40"}')
+      if (u.includes('/counter/partie/solo.json?')) return new Response('{"count":"7"}')
+      if (u.includes('/counter/partie/famille.json?')) return new Response('{"count":"1\u202f003"}')
       return new Response('{"count":"0"}', { status: 404 })
     })
     expect(await lireChiffres('https://quiz.goatcounter.com')).toEqual({ visiteurs: 40, parties: 1010 })
@@ -42,5 +42,17 @@ describe('statistiques', () => {
   })
   it('rien sans compteur', async () => {
     expect(await lireChiffres(null)).toBeNull()
+  })
+  it('change de période toutes les 10 minutes pour contourner le cache, sans rien manquer', () => {
+    const midi = Date.UTC(2026, 11, 18, 12, 0)
+    expect(periode(midi)).toEqual({ start: '2026-10-06', end: '2026-12-19' })
+    expect(periode(midi + 5 * 60_000)).toEqual(periode(midi))
+    expect(periode(midi + 10 * 60_000).start).not.toBe(periode(midi).start)
+    // Toujours avant le lancement, toujours après aujourd'hui.
+    for (let m = 0; m < 1440; m += 10) {
+      const p = periode(Date.UTC(2027, 0, 1) + m * 60_000)
+      expect(p.start < '2026-12-18').toBe(true)
+      expect(p.end).toBe('2027-01-02')
+    }
   })
 })

@@ -83,9 +83,26 @@ export function lireNombre(json: unknown): number {
   return Number.isFinite(n) ? n : 0
 }
 
-async function compteur(base: string, chemin: string): Promise<number> {
+/** Premier jour où le site a compté quelque chose : rien n'existe avant. */
+const LANCEMENT = Date.UTC(2026, 11, 18)
+const JOUR = 86_400_000
+const TRANCHE = 10 * 60_000
+
+/**
+ * Période demandée au compteur. GoatCounter garde chaque réponse 4 heures en cache, rangée selon start et end :
+ * on change de clé toutes les 10 minutes en reculant start d'un jour par tranche de 10 minutes (avant le lancement,
+ * il n'y a rien, donc le total ne change pas), et end est fixé à demain pour inclure aujourd'hui.
+ * Les chiffres affichés ont ainsi au plus ~10 minutes de retard au lieu de 4 heures.
+ */
+export function periode(maintenant = Date.now()): { start: string; end: string } {
+  const tranche = Math.floor((maintenant % JOUR) / TRANCHE) // 0 à 143
+  const jour = (t: number) => new Date(t).toISOString().slice(0, 10)
+  return { start: jour(LANCEMENT - (tranche + 1) * JOUR), end: jour(maintenant + JOUR) }
+}
+
+async function compteur(base: string, chemin: string, p: { start: string; end: string }): Promise<number> {
   // Les chemins sont fixes (« / » ou « partie/solo »…) ; « / » seul s'écrit %2F pour former /counter/%2F.json.
-  const r = await fetch(`${base}/counter/${chemin === '/' ? '%2F' : chemin}.json`, {
+  const r = await fetch(`${base}/counter/${chemin === '/' ? '%2F' : chemin}.json?start=${p.start}&end=${p.end}`, {
     credentials: 'omit',
     referrerPolicy: 'no-referrer',
   })
@@ -98,12 +115,13 @@ export type Chiffres = { parties: number; visiteurs: number }
 
 /**
  * Chiffres publics du site : nombre de parties lancées (toutes sortes) et de visiteurs.
- * GoatCounter les met à jour toutes les 4 heures environ. null si les statistiques ne sont pas configurées ou injoignables.
+ * Au plus ~10 minutes de retard (voir periode). null si les statistiques ne sont pas configurées ou injoignables.
  */
 export async function lireChiffres(base = COMPTEUR): Promise<Chiffres | null> {
   if (!base) return null
+  const per = periode()
   try {
-    const [visiteurs, ...parties] = await Promise.all([compteur(base, '/'), ...PARTIES.map((p) => compteur(base, p))])
+    const [visiteurs, ...parties] = await Promise.all([compteur(base, '/', per), ...PARTIES.map((p) => compteur(base, p, per))])
     return { visiteurs, parties: parties.reduce((a, b) => a + b, 0) }
   } catch {
     return null
