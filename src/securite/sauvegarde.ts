@@ -170,6 +170,7 @@ export function restaurer(donnees: Partial<Record<Cle, unknown>>) {
 export function effacerTout() {
   // Les joueurs inscrits au classement en sont retirés (jetons oubliés tout de suite, service prévenu s'il répond).
   for (const id of Object.keys(chargerInscrits())) void retirer(id)
+  localStorage.removeItem('quiz.classement.refus')
   for (const cle of [...Object.values(CLES), ...PREFERENCES]) localStorage.removeItem(cle)
   for (let i = sessionStorage.length - 1; i >= 0; i--) {
     const k = sessionStorage.key(i)

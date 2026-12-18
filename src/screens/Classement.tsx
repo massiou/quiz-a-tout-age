@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Ecran } from '../ui/Bouton'
 import { Avatar } from '../ui/Avatar'
 import { NIVEAUX } from '../themes'
-import { chargerInscrits, erreurPseudo, inscrire, joursRestants, lireClassement, retirer, type Ligne } from '../classement'
+import { chargerInscrits, chargerRefus, erreurPseudo, inscrire, joursRestants, lireClassement, pseudoAuto, retirer, type Ligne } from '../classement'
 import { LONGUEUR_PSEUDO, nettoyerPseudo } from '../securite/pseudo'
 import type { Joueur, Niveau } from '../types'
 
@@ -71,11 +71,9 @@ export function Classement({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour:
         </ol>
       )}
 
-      {Object.keys(inscrits).length === 0 && (
-        <p className="text-center text-sm text-indigo-900/60">
-          Pour apparaître au classement, un parent inscrit le joueur dans 🔒 Parents › Classement.
-        </p>
-      )}
+      <p className="text-center text-sm text-indigo-900/60">
+        Chaque joueur y apparaît dès sa première partie. Pseudo ou retrait : 🔒 Parents › Classement.
+      </p>
     </Ecran>
   )
 }
@@ -83,6 +81,7 @@ export function Classement({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour:
 /** Espace parents : inscrire un joueur au classement avec un pseudo, changer son pseudo, ou l'en retirer. */
 export function ParentsClassement({ joueurs }: { joueurs: Joueur[] }) {
   const [inscrits, setInscrits] = useState(chargerInscrits)
+  const [refus, setRefus] = useState(chargerRefus)
   const [pseudos, setPseudos] = useState<Record<string, string>>({})
   const [message, setMessage] = useState<string | null>(null)
   const [occupe, setOccupe] = useState<string | null>(null)
@@ -91,20 +90,20 @@ export function ParentsClassement({ joueurs }: { joueurs: Joueur[] }) {
     const pseudo = (pseudos[j.id] ?? inscrits[j.id]?.pseudo ?? '').trim()
     const erreur = erreurPseudo(pseudo)
     if (erreur) return setMessage(erreur)
-    if (pseudo.toLowerCase() === j.nom.trim().toLowerCase())
-      return setMessage('Choisis un pseudo différent du prénom : il sera visible par tous les joueurs.')
     setOccupe(j.id)
     const ok = await inscrire(j, pseudo)
     setOccupe(null)
     setInscrits(chargerInscrits())
+    setRefus(chargerRefus())
     setPseudos((p) => Object.fromEntries(Object.entries(p).filter(([id]) => id !== j.id)))
     setMessage(ok ? `✓ ${j.nom} apparaît au classement sous le pseudo « ${nettoyerPseudo(pseudo)} ».` : 'Le classement ne répond pas. Réessaie plus tard.')
   }
   async function enlever(j: Joueur) {
     setOccupe(j.id)
-    const ok = await retirer(j.id)
+    const ok = await retirer(j.id, true)
     setOccupe(null)
     setInscrits(chargerInscrits())
+    setRefus(chargerRefus())
     setMessage(ok ? `✓ ${j.nom} et ses scores sont retirés du classement.` : `${j.nom} n’enverra plus de scores. Ses anciens scores disparaîtront d’eux-mêmes après 8 semaines.`)
   }
 
@@ -112,35 +111,37 @@ export function ParentsClassement({ joueurs }: { joueurs: Joueur[] }) {
     <section className="flex flex-col gap-3 rounded-2xl bg-white p-4 shadow">
       <h2 className="text-lg font-bold">🏆 Classement</h2>
       <p className="text-sm text-indigo-900/70">
-        Un joueur inscrit apparaît au classement de la semaine de son niveau, visible par tous, avec un pseudo et son avatar.
-        Seuls le pseudo, l’avatar, le niveau et les bonnes réponses sont envoyés : jamais le prénom ni l’âge.
+        Chaque joueur apparaît au classement de la semaine de son niveau dès sa première partie, sous son nom, visible par tous.
+        Tu peux lui donner un pseudo à la place, ou le retirer du classement. Seuls le nom ou le pseudo, l’avatar, le niveau
+        et les bonnes réponses sont envoyés : jamais l’âge.
       </p>
       {message && <p className="rounded-xl bg-indigo-100 p-3 text-sm font-bold">{message}</p>}
       {joueurs.length === 0 && <p className="text-sm text-indigo-900/60">Crée d’abord un joueur.</p>}
       <ul className="flex flex-col gap-3">
         {joueurs.map((j) => {
           const i = inscrits[j.id]
-          const valeur = pseudos[j.id] ?? i?.pseudo ?? ''
+          const retire = refus.includes(j.id)
+          const valeur = pseudos[j.id] ?? i?.pseudo ?? (retire ? '' : pseudoAuto(j.nom))
           return (
             <li key={j.id} className="flex flex-col gap-2 rounded-xl bg-indigo-50 p-3">
               <div className="flex items-center gap-2">
                 <Avatar joueur={j} taille="sm" />
                 <span className="flex-1 font-bold">{j.nom}</span>
-                <span className="text-sm">{i ? '✓ Inscrit' : 'Pas inscrit'}</span>
+                <span className="text-sm">{i ? '✓ Au classement' : retire ? 'Retiré' : 'Inscrit à sa 1re partie'}</span>
               </div>
               <form className="flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); void valider(j) }}>
                 <input
                   aria-label={`Pseudo de ${j.nom} au classement`}
-                  placeholder="Pseudo (pas le prénom)"
+                  placeholder="Nom ou pseudo"
                   maxLength={LONGUEUR_PSEUDO}
                   value={valeur}
                   onChange={(e) => setPseudos((p) => ({ ...p, [j.id]: e.target.value }))}
                   className="min-w-0 flex-1 rounded-xl border-2 border-indigo-200 px-3 py-2"
                 />
                 <button type="submit" disabled={occupe === j.id || (!!i && valeur === i.pseudo)} className="rounded-xl bg-indigo-600 px-4 py-2 font-bold text-white disabled:opacity-40">
-                  {i ? 'Changer' : 'Inscrire'}
+                  {i ? 'Changer' : retire ? 'Remettre' : 'Inscrire'}
                 </button>
-                {i && (
+                {(i || !retire) && (
                   <button type="button" disabled={occupe === j.id} onClick={() => void enlever(j)} className="rounded-xl bg-white px-4 py-2 font-bold text-red-700 disabled:opacity-40">
                     Retirer
                   </button>
