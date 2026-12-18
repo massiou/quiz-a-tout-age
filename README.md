@@ -24,6 +24,14 @@ Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est e
 
 Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
 
+## Thème NBA
+
+- Nouveau thème **🏀 NBA** : 202 questions, de 30 à 60 par niveau (60 au niveau 5).
+- **Pour les petits** : les animaux des équipes (Bulls, Raptors, Hornets…), le panier, le dribble, le dunk. **Pour les grands** : l'histoire de la ligue depuis 1946, les records (100 points de Chamberlain, 11 titres de Bill Russell, triples-doubles), les déménagements de franchises, les Français en NBA (Parker, Gobert, Wembanyama, Risacher).
+- **Questions récentes** : titres du Thunder (2025) et des Knicks (2026), MVP de Shai Gilgeous-Alexander, Wembanyama meilleur défenseur 2026, draft 2026, NBA Cup jusqu'à celle de décembre 2026.
+- Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`), y compris les statistiques. Les questions n'ont pas encore été relues par un humain.
+- Les joueurs qui avaient coché tous les thèmes retrouvent NBA coché ; les autres gardent leur sélection.
+
 ## 200 questions de niveau 5 chaque jour
 
 - Chaque jour, une tâche programmée ajoute 200 nouvelles questions de niveau 5, réparties dans les 9 thèmes (22 ou 23 par thème), et les publie sur `main`. Consigne suivie : [docs/niveau5-du-jour.md](docs/niveau5-du-jour.md).

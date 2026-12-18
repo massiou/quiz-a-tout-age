@@ -8,8 +8,9 @@ import divertissement from './divertissement.json'
 import sport from './sport.json'
 import jeuxVideo from './jeux-video.json'
 import mythologie from './mythologie.json'
+import nba from './nba.json'
 import actualite from './actualite.json'
 
 export const QUESTIONS = [
-  ...maths, ...francais, ...histoireGeo, ...sciences, ...nature, ...divertissement, ...sport, ...jeuxVideo, ...mythologie, ...actualite,
+  ...maths, ...francais, ...histoireGeo, ...sciences, ...nature, ...divertissement, ...sport, ...jeuxVideo, ...mythologie, ...nba, ...actualite,
 ] as Question[]

@@ -53,7 +53,8 @@ describe('partie en famille', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
   it('fait tourner les thèmes avant d’en répéter un', () => {
-    expect(new Set(partie.slice(0, tousThemes.length).map((m) => m.theme)).size).toBe(tousThemes.length)
+    const n = Math.min(partie.length, tousThemes.length)
+    expect(new Set(partie.slice(0, n).map((m) => m.theme)).size).toBe(n)
   })
   it('reste dans les thèmes choisis sans répéter de question', () => {
     const p = construirePartie(QUESTIONS, [joueurs[0]], { ...famille, manches: 15, themes: ['maths', 'nature'] })
