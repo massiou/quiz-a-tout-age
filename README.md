@@ -5,10 +5,12 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 ## Classement de la semaine
 
 - **🏆 Classement** sur l'accueil : un classement par niveau (1 à 5), remis à zéro chaque lundi (heure de Paris). Une bonne réponse = 1 point ; le bonus de rapidité, facultatif, ne compte pas. Les 100 premiers sont affichés, plus les joueurs de l'appareil où qu'ils soient.
-- **Sans compte** : un parent inscrit un joueur dans *🔒 Parents › Classement* avec un pseudo (différent du prénom, filtré comme les autres pseudos). L'appareil tire un identifiant et un jeton secret (`quiz.classement`) ; le service n'en garde qu'une empreinte SHA-256. Sans le jeton, impossible d'envoyer un score pour ce joueur ni de le retirer.
+- **16 ans et plus** : seuls les joueurs dont l'âge indiqué est d'au moins 16 ans (ou, sans âge, de niveau 5) apparaissent au classement ; rien n'est envoyé pour les autres, et un joueur inscrit qui ne remplit plus la condition est retiré à sa partie suivante (`ageAutorise` dans `src/classement.ts`).
+- **Sans compte, inscription automatique** : chaque joueur de 16 ans et plus est inscrit à sa première partie, sous son nom (filtré comme les autres pseudos). Dans *🔒 Parents › Classement*, on peut lui donner un pseudo ou le retirer (il n'est alors plus inscrit tout seul, `quiz.classement.refus`). L'appareil tire un identifiant et un jeton secret (`quiz.classement`) ; le service n'en garde qu'une empreinte SHA-256. Sans le jeton, impossible d'envoyer un score pour ce joueur ni de le retirer.
 - **Ce qui compte** : les parties en famille, seul et à distance. Pas les défis par lien, dont les questions sont connues d'avance.
-- **Envoyé** : pseudo, avatar, couleur, et pour chaque partie le niveau et le nombre de bonnes réponses. Jamais le prénom, l'âge ou les questions. Parties effacées après 8 semaines, joueurs absents depuis un an effacés.
+- **Envoyé** : nom ou pseudo, avatar, couleur, et pour chaque partie le niveau et le nombre de bonnes réponses. Jamais le prénom, l'âge ou les questions. Parties effacées après 8 semaines, joueurs absents depuis un an effacés.
 - **Retirer** un joueur (espace parents), le supprimer ou *Tout effacer* l'efface du classement avec ses scores.
+- **Mise à jour** : l'appli se recharge d'elle-même quand une nouvelle version est publiée (`registerSW` dans `src/main.tsx`), au lieu d'attendre la visite suivante.
 - **Limites** : le score est calculé sur l'appareil, donc quelqu'un qui lit le code peut envoyer un faux score. Le service refuse les parties de plus de 15 questions, plus de bonnes réponses que de questions, et plus de 20 parties par heure et par joueur.
 - **Pas de SDK** : l'appli appelle elle-même quatre fonctions SQL (`src/classement.ts`) ; les tables ne sont lisibles ni modifiables directement (`supabase/classement.sql`).
 
@@ -157,6 +159,6 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 ## Choix par défaut pris pour le MVP
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
-- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores) et pour les joueurs inscrits au classement (pseudo, avatar, niveau et bonnes réponses).
+- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores) et pour le classement (nom ou pseudo, avatar, niveau et bonnes réponses).
 - Questions rédigées par Claude et vérifiées dans Wikipédia ; une relecture humaine reste conseillée rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

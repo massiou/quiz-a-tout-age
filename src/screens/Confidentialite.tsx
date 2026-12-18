@@ -28,7 +28,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
         </ul>
         <p>
           Tout est rangé dans le stockage de ce navigateur. Rien n'est envoyé à un serveur, ni au créateur du jeu, ni à personne d'autre
-          {classementActif ? ", sauf pour les joueurs qu'un parent inscrit au classement (voir plus bas)." : '.'}
+          {classementActif ? ', sauf ce qui sert au classement de la semaine (voir plus bas).' : '.'}
           L'appli marche même sans Internet, une fois ouverte une première fois.
         </p>
       </Bloc>
@@ -85,21 +85,22 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       {classementActif && (
         <Bloc titre="Classement de la semaine">
           <p>
-            Un joueur n'apparaît au classement que si un parent l'y inscrit, dans l'espace parents, avec un pseudo. Le classement est
-            visible par tous les joueurs du site, niveau par niveau.
+            Le classement est réservé aux joueurs de 16 ans et plus (selon l'âge indiqué, ou le niveau 5 « 16 ans et + » si l'âge ne
+            l'est pas). Ils y apparaissent dès leur première partie, sous leur nom (ou le pseudo choisi dans l'espace parents).
+            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes.
           </p>
           <ul className="list-disc pl-5">
             <li>
-              Sont envoyés : le pseudo, l'avatar et sa couleur, et pour chaque partie le niveau et le nombre de bonnes réponses. Jamais le
-              prénom, l'âge, les thèmes ou les questions. Il n'y a ni compte, ni e-mail, ni mot de passe.
+              Sont envoyés : le nom ou le pseudo, l'avatar et sa couleur, et pour chaque partie le niveau et le nombre de bonnes réponses.
+              Jamais l'âge, les thèmes ou les questions. Il n'y a ni compte, ni e-mail, ni mot de passe.
             </li>
             <li>
               Ces données sont gardées chez Supabase (supabase.com), un hébergeur de bases de données. Les parties sont effacées après
               8 semaines, et un joueur qui ne joue plus pendant un an est effacé.
             </li>
             <li>
-              Espace parents › Classement › Retirer efface le joueur et tous ses scores. Supprimer le joueur ou tout effacer le retire
-              aussi.
+              Espace parents › Classement : choisir un pseudo à la place du nom, ou Retirer, qui efface le joueur et tous ses scores
+              et ne l'inscrit plus. Supprimer le joueur ou tout effacer le retire aussi.
             </li>
             <li>Comme pour tout service en ligne, l'hébergeur voit l'adresse IP de l'appareil quand il envoie un score.</li>
           </ul>
@@ -117,7 +118,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
 
       <Bloc titre="Conseils pour les enfants">
         <ul className="list-disc pl-5">
-          <li>Utiliser un prénom seul ou un surnom, jamais le nom de famille.</li>
+          <li>Utiliser un prénom seul ou un surnom, jamais le nom de famille{classementActif ? ' : il est visible au classement' : ''}.</li>
           <li>Ne partager le code d'une partie qu'avec des personnes connues.</li>
           <li>Choisir un code parental pour éviter qu'un profil soit effacé par erreur.</li>
         </ul>

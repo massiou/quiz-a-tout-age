@@ -1,12 +1,15 @@
 /**
  * Classement de la semaine, par niveau, sans compte.
  *
- * Un parent inscrit un joueur depuis l'espace parents en lui choisissant un pseudo. L'appareil tire alors un identifiant
- * et un jeton secret, gardés dans le navigateur (quiz.classement) : le jeton seul permet d'envoyer des scores pour ce joueur
- * ou de le retirer du classement. Le service (Supabase, voir supabase/classement.sql) n'en garde qu'une empreinte.
+ * Réservé aux joueurs de 16 ans et plus (âge indiqué, ou niveau 5 « 16 ans et + » si l'âge n'est pas indiqué).
+ * Chacun est inscrit tout seul à sa première partie, sous son nom (nettoyé, remplacé s'il est grossier).
+ * L'appareil tire alors un identifiant et un jeton secret, gardés dans le navigateur (quiz.classement) : le jeton seul permet
+ * d'envoyer des scores pour ce joueur ou de le retirer du classement. Le service (Supabase, voir supabase/classement.sql)
+ * n'en garde qu'une empreinte. Dans l'espace parents, on peut changer le pseudo ou retirer un joueur ; un joueur retiré
+ * n'est plus inscrit tout seul (quiz.classement.refus).
  *
- * Seuls le pseudo, l'avatar, sa couleur, le niveau et le nombre de bonnes réponses sont envoyés : jamais le prénom, l'âge,
- * les thèmes ou les questions. Le service est choisi au build avec VITE_SUPABASE_URL et VITE_SUPABASE_CLE ; sans eux,
+ * Seuls le nom (ou le pseudo choisi), l'avatar, sa couleur, le niveau et le nombre de bonnes réponses sont envoyés :
+ * jamais l'âge, les thèmes ou les questions. Le service est choisi au build avec VITE_SUPABASE_URL et VITE_SUPABASE_CLE ; sans eux,
  * le classement n'existe pas dans cette version du site.
  *
  * Les scores sont calculés sur l'appareil : un tricheur qui lit le code peut envoyer un faux score. Le service limite les dégâts
@@ -16,7 +19,7 @@
 import type { Joueur, Niveau } from './types'
 import { adresseClassement } from './compteur'
 import { aleatoire, versBase64Url } from './securite/sha256'
-import { nettoyerPseudo, pseudoGrossier } from './securite/pseudo'
+import { nettoyerPseudo, pseudoAffichable, pseudoGrossier } from './securite/pseudo'
 
 const SERVICE = adresseClassement(import.meta.env.VITE_SUPABASE_URL)
 const CLE = (import.meta.env.VITE_SUPABASE_CLE as string | undefined)?.trim() ?? ''
@@ -24,6 +27,7 @@ const CLE = (import.meta.env.VITE_SUPABASE_CLE as string | undefined)?.trim() ??
 export const classementActif = SERVICE !== null && CLE !== ''
 
 const CLE_INSCRITS = 'quiz.classement'
+const CLE_REFUS = 'quiz.classement.refus'
 
 /** Inscription d'un joueur de cet appareil au classement. */
 export interface Inscription {
@@ -60,6 +64,37 @@ function sauverInscrits(i: Record<string, Inscription>) {
 }
 export const inscription = (joueurId: string): Inscription | null => chargerInscrits()[joueurId] ?? null
 
+/** Joueurs retirés du classement dans l'espace parents : ils ne sont plus inscrits tout seuls. */
+export function chargerRefus(): string[] {
+  try {
+    const r = JSON.parse(localStorage.getItem(CLE_REFUS) ?? '[]') as unknown
+    return Array.isArray(r) ? r.filter((x): x is string => typeof x === 'string') : []
+  } catch {
+    return []
+  }
+}
+function sauverRefus(ids: string[]) {
+  try {
+    if (ids.length) localStorage.setItem(CLE_REFUS, JSON.stringify([...new Set(ids)]))
+    else localStorage.removeItem(CLE_REFUS)
+  } catch {
+    /* stockage indisponible */
+  }
+}
+
+export const AGE_MIN = 16
+
+/** Le joueur peut apparaître au classement : 16 ans et plus, ou niveau 5 (« 16 ans et + ») si son âge n'est pas indiqué. */
+export function ageAutorise(j: Pick<Joueur, 'age' | 'niveau'>): boolean {
+  return j.age ? j.age >= AGE_MIN : j.niveau === 5
+}
+
+/** Pseudo donné automatiquement : le nom du joueur, nettoyé, ou « Joueur mystère » s'il est trop court ou grossier. */
+export function pseudoAuto(nom: string): string {
+  const p = pseudoAffichable(nom)
+  return Array.from(p).length < 2 ? 'Joueur mystère' : p
+}
+
 /** Vérifie un pseudo pour le classement : null s'il convient, sinon la raison du refus. */
 export function erreurPseudo(pseudo: string): string | null {
   const p = nettoyerPseudo(pseudo)
@@ -95,8 +130,9 @@ const profil = (i: Inscription, j: Pick<Joueur, 'avatar' | 'couleur'>) => ({
   p_couleur: j.couleur ?? null,
 })
 
-/** Inscrit le joueur (ou change son pseudo). Renvoie false si le service refuse ou ne répond pas. */
+/** Inscrit le joueur (ou change son pseudo). Renvoie false s'il a moins de 16 ans, ou si le service refuse ou ne répond pas. */
 export async function inscrire(joueur: Joueur, pseudo: string): Promise<boolean> {
+  if (!ageAutorise(joueur)) return false
   const tous = chargerInscrits()
   const avant = tous[joueur.id]
   const i: Inscription = { id: avant?.id ?? crypto.randomUUID(), jeton: avant?.jeton ?? versBase64Url(aleatoire(32)), pseudo: nettoyerPseudo(pseudo) }
@@ -105,12 +141,18 @@ export async function inscrire(joueur: Joueur, pseudo: string): Promise<boolean>
   } catch {
     return false
   }
-  sauverInscrits({ ...tous, [joueur.id]: i })
+  // Relu après l'attente : en famille, plusieurs joueurs s'inscrivent en même temps.
+  sauverInscrits({ ...chargerInscrits(), [joueur.id]: i })
+  sauverRefus(chargerRefus().filter((id) => id !== joueur.id))
   return true
 }
 
-/** Retire le joueur du classement (et toutes ses parties chez le service). Oublié sur l'appareil même si le service ne répond pas. */
-export async function retirer(joueurId: string): Promise<boolean> {
+/**
+ * Retire le joueur du classement (et toutes ses parties chez le service). Oublié sur l'appareil même si le service ne répond pas.
+ * Avec refuser, il ne sera plus inscrit tout seul à sa prochaine partie (retrait demandé dans l'espace parents).
+ */
+export async function retirer(joueurId: string, refuser = false): Promise<boolean> {
+  if (refuser) sauverRefus([...chargerRefus(), joueurId])
   const tous = chargerInscrits()
   const i = tous[joueurId]
   if (!i) return true
@@ -123,11 +165,23 @@ export async function retirer(joueurId: string): Promise<boolean> {
   }
 }
 
-/** Envoie la partie d'un joueur inscrit (sans rien faire s'il ne l'est pas). Les erreurs sont ignorées : le jeu continue. */
+/**
+ * Envoie la partie d'un joueur, en l'inscrivant d'abord sous son nom s'il ne l'est pas encore
+ * (sauf s'il a été retiré dans l'espace parents). Les erreurs sont ignorées : le jeu continue.
+ */
 export async function envoyerPartie(joueur: Joueur, niveau: Niveau, bonnes: number, total: number): Promise<void> {
-  const i = inscription(joueur.id)
   const pts = pointsClassement(bonnes, total)
-  if (!classementActif || !i || !pts) return
+  if (!classementActif || !pts) return
+  if (!ageAutorise(joueur)) {
+    // Moins de 16 ans (âge ou niveau changé depuis) : retiré s'il était inscrit.
+    if (inscription(joueur.id)) await retirer(joueur.id)
+    return
+  }
+  if (!inscription(joueur.id)) {
+    if (chargerRefus().includes(joueur.id) || !(await inscrire(joueur, pseudoAuto(joueur.nom)))) return
+  }
+  const i = inscription(joueur.id)
+  if (!i) return
   try {
     // Pseudo, avatar et couleur à jour, puis la partie.
     await appeler('classement_inscrire', profil(i, joueur))
