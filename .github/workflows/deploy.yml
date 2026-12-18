@@ -36,6 +36,9 @@ jobs:
           VITE_TURN_CREDENTIALS_URL: ${{ secrets.VITE_TURN_CREDENTIALS_URL }}
           # Statistiques de fréquentation GoatCounter (voir README) : sans cette variable, rien n'est compté.
           VITE_GOATCOUNTER: ${{ vars.VITE_GOATCOUNTER }}
+          # Classement de la semaine (voir README) : sans ces deux variables, le classement n'apparaît pas.
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_CLE: ${{ vars.VITE_SUPABASE_CLE }}
       # Politique de sécurité présente, aucune ressource externe, aucun pisteur.
       - run: node scripts/verifier-build.mjs dist
       - uses: actions/upload-pages-artifact@v3

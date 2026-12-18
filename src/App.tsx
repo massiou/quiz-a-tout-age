@@ -9,6 +9,8 @@ import { Editeur } from './screens/Editeur'
 import { APropos } from './screens/APropos'
 import { Parents } from './screens/Parents'
 import { Confidentialite } from './screens/Confidentialite'
+import { Classement } from './screens/Classement'
+import { envoyerPartie } from './classement'
 import { DemandePin } from './ui/Pin'
 import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
@@ -23,7 +25,7 @@ import { compterPartie } from './stats'
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
 
 type Ecran =
-  | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
+  | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
   | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
 /** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
 type Parcours = 'local' | 'enligne' | 'defi'
@@ -135,6 +137,8 @@ export default function App() {
     niveaux?: Record<string, Joueur['niveau']>,
     /** Partie à distance : le vainqueur se calcule avec les scores de tous les joueurs. */
     gagne?: (joueurId: string) => boolean,
+    /** La partie compte au classement de la semaine (pas un défi, dont les questions sont connues d'avance). */
+    auClassement = true,
   ) {
     const date = new Date().toISOString()
     const classement = scores(js, rs)
@@ -159,12 +163,16 @@ export default function App() {
     }
     setGains(gagnes)
     ajouterHistorique(parties)
+    if (auClassement) for (const p of parties) {
+      const j = js.find((x) => x.id === p.joueurId)
+      if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total)
+    }
   }
   function terminer(rs: Reponse[]) {
     setReponses(rs)
     if (parcours === 'defi' && defi) {
       const j = participants[0]
-      enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau })
+      enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau }, undefined, false)
       const s = scores(participants, rs)[0]
       const moi = { nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }
       setDefi(ajouterScore(defi, moi))
@@ -217,7 +225,9 @@ export default function App() {
         />
       )
     case 'parents':
-      return <Parents onDonneesChangees={relireDonnees} onConfidentialite={() => setEcran('confidentialite')} onRetour={() => setEcran('accueil')} />
+      return <Parents joueurs={joueurs} onDonneesChangees={relireDonnees} onConfidentialite={() => setEcran('confidentialite')} onRetour={() => setEcran('accueil')} />
+    case 'classement':
+      return <Classement joueurs={joueurs} onRetour={() => setEcran('accueil')} />
     case 'confidentialite':
       return <Confidentialite onRetour={() => setEcran('accueil')} />
     case 'profils':

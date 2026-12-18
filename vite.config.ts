@@ -3,12 +3,12 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { loadEnv, type Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
-import { adresseCompteur } from './src/compteur.ts'
+import { adresseClassement, adresseCompteur } from './src/compteur.ts'
 
 /**
  * Politique de sécurité du contenu (CSP), ajoutée dans une balise <meta> car GitHub Pages ne permet pas d'envoyer d'en-têtes.
  * Seuls les scripts du site lui-même peuvent s'exécuter, et la page ne peut se connecter qu'au service PeerJS du jeu à distance
- * (et au compteur de visites GoatCounter, s'il est configuré).
+ * (et au compteur de visites GoatCounter et au service du classement, s'ils sont configurés).
  * Elle n'est ajoutée qu'à la version publiée : le serveur de développement de Vite a besoin de scripts en ligne.
  */
 export function politiqueSecurite(env: Record<string, string>): string {
@@ -21,6 +21,9 @@ export function politiqueSecurite(env: Record<string, string>): string {
   // Compteur de visites GoatCounter, s'il y en a un (voir src/stats.ts) : sans cookie, l'adresse IP n'est pas gardée.
   const compteur = adresseCompteur(env.VITE_GOATCOUNTER)
   const stats = compteur ? ` ${compteur}` : ''
+  // Service du classement de la semaine (Supabase, voir src/classement.ts), s'il y en a un.
+  const service = env.VITE_SUPABASE_CLE ? adresseClassement(env.VITE_SUPABASE_URL) : null
+  const classement = service ? ` ${service}` : ''
   return [
     "default-src 'self'",
     "script-src 'self'",
@@ -28,7 +31,7 @@ export function politiqueSecurite(env: Record<string, string>): string {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data:",
     "font-src 'self'",
-    `connect-src 'self' ${peer}${relais}${stats}`,
+    `connect-src 'self' ${peer}${relais}${stats}${classement}`,
     "worker-src 'self'",
     "manifest-src 'self'",
     "media-src 'none'",

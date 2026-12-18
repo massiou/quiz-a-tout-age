@@ -1,0 +1,178 @@
+/**
+ * Classement de la semaine, par niveau, sans compte.
+ *
+ * Un parent inscrit un joueur depuis l'espace parents en lui choisissant un pseudo. L'appareil tire alors un identifiant
+ * et un jeton secret, gardés dans le navigateur (quiz.classement) : le jeton seul permet d'envoyer des scores pour ce joueur
+ * ou de le retirer du classement. Le service (Supabase, voir supabase/classement.sql) n'en garde qu'une empreinte.
+ *
+ * Seuls le pseudo, l'avatar, sa couleur, le niveau et le nombre de bonnes réponses sont envoyés : jamais le prénom, l'âge,
+ * les thèmes ou les questions. Le service est choisi au build avec VITE_SUPABASE_URL et VITE_SUPABASE_CLE ; sans eux,
+ * le classement n'existe pas dans cette version du site.
+ *
+ * Les scores sont calculés sur l'appareil : un tricheur qui lit le code peut envoyer un faux score. Le service limite les dégâts
+ * (20 parties par heure, 15 questions au plus par partie).
+ */
+
+import type { Joueur, Niveau } from './types'
+import { adresseClassement } from './compteur'
+import { aleatoire, versBase64Url } from './securite/sha256'
+import { nettoyerPseudo, pseudoGrossier } from './securite/pseudo'
+
+const SERVICE = adresseClassement(import.meta.env.VITE_SUPABASE_URL)
+const CLE = (import.meta.env.VITE_SUPABASE_CLE as string | undefined)?.trim() ?? ''
+/** Le classement existe dans cette version du site. */
+export const classementActif = SERVICE !== null && CLE !== ''
+
+const CLE_INSCRITS = 'quiz.classement'
+
+/** Inscription d'un joueur de cet appareil au classement. */
+export interface Inscription {
+  id: string
+  jeton: string
+  pseudo: string
+}
+
+/** Ligne du classement renvoyée par le service. */
+export interface Ligne {
+  rang: number
+  joueur: string
+  pseudo: string
+  avatar: string
+  couleur: string | null
+  points: number
+  parties: number
+}
+
+export function chargerInscrits(): Record<string, Inscription> {
+  try {
+    const brut = JSON.parse(localStorage.getItem(CLE_INSCRITS) ?? '{}') as unknown
+    return typeof brut === 'object' && brut !== null && !Array.isArray(brut) ? (brut as Record<string, Inscription>) : {}
+  } catch {
+    return {}
+  }
+}
+function sauverInscrits(i: Record<string, Inscription>) {
+  try {
+    localStorage.setItem(CLE_INSCRITS, JSON.stringify(i))
+  } catch {
+    /* stockage indisponible */
+  }
+}
+export const inscription = (joueurId: string): Inscription | null => chargerInscrits()[joueurId] ?? null
+
+/** Vérifie un pseudo pour le classement : null s'il convient, sinon la raison du refus. */
+export function erreurPseudo(pseudo: string): string | null {
+  const p = nettoyerPseudo(pseudo)
+  if (Array.from(p).length < 2) return 'Le pseudo doit avoir au moins 2 caractères.'
+  if (pseudoGrossier(p)) return 'Ce pseudo n’est pas accepté. Choisis-en un autre.'
+  return null
+}
+
+/** Nombre de bonnes réponses qu'une partie apporte au classement : le bonus de rapidité, facultatif, n'est pas compté. */
+export function pointsClassement(bonnes: number, total: number): { bonnes: number; total: number } | null {
+  if (!Number.isInteger(bonnes) || !Number.isInteger(total) || total < 1 || total > 15 || bonnes < 0 || bonnes > total) return null
+  return { bonnes, total }
+}
+
+async function appeler<T>(fonction: string, corps: Record<string, unknown>): Promise<T> {
+  if (!SERVICE || !CLE) throw new Error('classement non configuré')
+  const r = await fetch(`${SERVICE}/rest/v1/rpc/${fonction}`, {
+    method: 'POST',
+    headers: { apikey: CLE, 'Content-Type': 'application/json' },
+    body: JSON.stringify(corps),
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+  })
+  if (!r.ok) throw new Error(`classement ${fonction} : ${r.status}`)
+  return (await r.json()) as T
+}
+
+const profil = (i: Inscription, j: Pick<Joueur, 'avatar' | 'couleur'>) => ({
+  p_id: i.id,
+  p_jeton: i.jeton,
+  p_pseudo: i.pseudo,
+  p_avatar: j.avatar,
+  p_couleur: j.couleur ?? null,
+})
+
+/** Inscrit le joueur (ou change son pseudo). Renvoie false si le service refuse ou ne répond pas. */
+export async function inscrire(joueur: Joueur, pseudo: string): Promise<boolean> {
+  const tous = chargerInscrits()
+  const avant = tous[joueur.id]
+  const i: Inscription = { id: avant?.id ?? crypto.randomUUID(), jeton: avant?.jeton ?? versBase64Url(aleatoire(32)), pseudo: nettoyerPseudo(pseudo) }
+  try {
+    if (!(await appeler<boolean>('classement_inscrire', profil(i, joueur)))) return false
+  } catch {
+    return false
+  }
+  sauverInscrits({ ...tous, [joueur.id]: i })
+  return true
+}
+
+/** Retire le joueur du classement (et toutes ses parties chez le service). Oublié sur l'appareil même si le service ne répond pas. */
+export async function retirer(joueurId: string): Promise<boolean> {
+  const tous = chargerInscrits()
+  const i = tous[joueurId]
+  if (!i) return true
+  delete tous[joueurId]
+  sauverInscrits(tous)
+  try {
+    return await appeler<boolean>('classement_retirer', { p_id: i.id, p_jeton: i.jeton })
+  } catch {
+    return false
+  }
+}
+
+/** Envoie la partie d'un joueur inscrit (sans rien faire s'il ne l'est pas). Les erreurs sont ignorées : le jeu continue. */
+export async function envoyerPartie(joueur: Joueur, niveau: Niveau, bonnes: number, total: number): Promise<void> {
+  const i = inscription(joueur.id)
+  const pts = pointsClassement(bonnes, total)
+  if (!classementActif || !i || !pts) return
+  try {
+    // Pseudo, avatar et couleur à jour, puis la partie.
+    await appeler('classement_inscrire', profil(i, joueur))
+    await appeler('classement_envoyer', { p_id: i.id, p_jeton: i.jeton, p_niveau: niveau, p_bonnes: pts.bonnes, p_total: pts.total })
+  } catch {
+    /* hors ligne : la partie ne compte pas au classement */
+  }
+}
+
+/** Lit une ligne renvoyée par le service, en refusant ce qui n'a pas la bonne forme. */
+export function lireLigne(x: unknown): Ligne | null {
+  if (typeof x !== 'object' || x === null) return null
+  const o = x as Record<string, unknown>
+  const nombre = (v: unknown) => (typeof v === 'number' ? v : typeof v === 'string' ? Number(v) : NaN)
+  const rang = nombre(o.rang)
+  const points = nombre(o.points)
+  const parties = nombre(o.parties)
+  if (![rang, points, parties].every(Number.isFinite)) return null
+  if (typeof o.joueur !== 'string' || typeof o.pseudo !== 'string' || typeof o.avatar !== 'string') return null
+  return {
+    rang,
+    joueur: o.joueur,
+    pseudo: nettoyerPseudo(o.pseudo) || 'Joueur mystère',
+    avatar: Array.from(o.avatar).slice(0, 8).join(''),
+    couleur: typeof o.couleur === 'string' ? o.couleur : null,
+    points,
+    parties,
+  }
+}
+
+/** Classement de la semaine pour un niveau (100 premiers + les joueurs de cet appareil). null si le service ne répond pas. */
+export async function lireClassement(niveau: Niveau): Promise<Ligne[] | null> {
+  if (!classementActif) return null
+  const moi = Object.values(chargerInscrits()).map((i) => i.id)
+  try {
+    const r = await appeler<unknown>('classement_semaine', { p_niveau: niveau, p_moi: moi })
+    return Array.isArray(r) ? r.map(lireLigne).filter((l): l is Ligne => l !== null) : null
+  } catch {
+    return null
+  }
+}
+
+/** Jours restants avant le nouveau classement (lundi, heure de Paris). */
+export function joursRestants(maintenant = new Date()): number {
+  const jour = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(maintenant)
+  const index = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(jour)
+  return 7 - index
+}

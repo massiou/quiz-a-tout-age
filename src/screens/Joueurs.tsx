@@ -5,6 +5,7 @@ import { niveauPourAge } from '../banque'
 import type { Joueur, Niveau } from '../types'
 import { Avatar } from '../ui/Avatar'
 import { nettoyerPseudo, pseudoGrossier } from '../securite/pseudo'
+import { retirer } from '../classement'
 
 const MAX = 6
 
@@ -56,7 +57,10 @@ export function Joueurs(props: {
     )
   const supprimer = (id: string) => {
     const j = joueurs.find((x) => x.id === id)
-    props.proteger(`Supprimer le joueur ${j?.nom ?? ''} ?`, () => onChange(joueurs.filter((j) => j.id !== id), selection.filter((s) => s !== id)))
+    props.proteger(`Supprimer le joueur ${j?.nom ?? ''} ?`, () => {
+      void retirer(id) // et du classement, s'il y était inscrit
+      onChange(joueurs.filter((j) => j.id !== id), selection.filter((s) => s !== id))
+    })
   }
 
   const pret = mode === 'solo' ? selection.length === 1 : selection.length >= 2
