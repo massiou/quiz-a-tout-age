@@ -1,6 +1,7 @@
 import { AVATARS, THEME_IDS } from '../themes'
 import { AVATARS_A_GAGNER, COULEURS } from '../recompenses'
 import { nettoyerPseudo } from './pseudo'
+import { chargerInscrits, retirer } from '../classement'
 import type { Joueur, PartieJouee, Question, ThemeId } from '../types'
 
 /**
@@ -167,6 +168,8 @@ export function restaurer(donnees: Partial<Record<Cle, unknown>>) {
 
 /** Efface toutes les données du jeu sur cet appareil (le code parental est gardé). */
 export function effacerTout() {
+  // Les joueurs inscrits au classement en sont retirés (jetons oubliés tout de suite, service prévenu s'il répond).
+  for (const id of Object.keys(chargerInscrits())) void retirer(id)
   for (const cle of [...Object.values(CLES), ...PREFERENCES]) localStorage.removeItem(cle)
   for (let i = sessionStorage.length - 1; i >= 0; i--) {
     const k = sessionStorage.key(i)

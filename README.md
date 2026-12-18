@@ -2,6 +2,26 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Classement de la semaine
+
+- **🏆 Classement** sur l'accueil : un classement par niveau (1 à 5), remis à zéro chaque lundi (heure de Paris). Une bonne réponse = 1 point ; le bonus de rapidité, facultatif, ne compte pas. Les 100 premiers sont affichés, plus les joueurs de l'appareil où qu'ils soient.
+- **Sans compte** : un parent inscrit un joueur dans *🔒 Parents › Classement* avec un pseudo (différent du prénom, filtré comme les autres pseudos). L'appareil tire un identifiant et un jeton secret (`quiz.classement`) ; le service n'en garde qu'une empreinte SHA-256. Sans le jeton, impossible d'envoyer un score pour ce joueur ni de le retirer.
+- **Ce qui compte** : les parties en famille, seul et à distance. Pas les défis par lien, dont les questions sont connues d'avance.
+- **Envoyé** : pseudo, avatar, couleur, et pour chaque partie le niveau et le nombre de bonnes réponses. Jamais le prénom, l'âge ou les questions. Parties effacées après 8 semaines, joueurs absents depuis un an effacés.
+- **Retirer** un joueur (espace parents), le supprimer ou *Tout effacer* l'efface du classement avec ses scores.
+- **Limites** : le score est calculé sur l'appareil, donc quelqu'un qui lit le code peut envoyer un faux score. Le service refuse les parties de plus de 15 questions, plus de bonnes réponses que de questions, et plus de 20 parties par heure et par joueur.
+- **Pas de SDK** : l'appli appelle elle-même quatre fonctions SQL (`src/classement.ts`) ; les tables ne sont lisibles ni modifiables directement (`supabase/classement.sql`).
+
+Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est envoyé) :
+
+1. Créer un projet gratuit sur [supabase.com](https://supabase.com), région Europe (par exemple Paris ou Francfort).
+2. *SQL Editor › New query* : coller `supabase/classement.sql`, puis *Run*.
+3. *Project Settings › API* : copier l'URL du projet et la clé publique (*publishable* ou *anon*, jamais la clé *secret* / *service_role*).
+4. Dans GitHub › *Settings › Secrets and variables › Actions › Variables*, créer `VITE_SUPABASE_URL` et `VITE_SUPABASE_CLE`.
+5. Relancer le déploiement (*Actions › Déploiement GitHub Pages › Run workflow*).
+
+Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
+
 ## Nouveaux thèmes : Sport, Jeux vidéo, Mythologie
 
 - **⚽ Sport** (199 questions) : 145 nouvelles, plus les 54 questions de sport qui étaient rangées dans Divertissement.
@@ -137,6 +157,6 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 ## Choix par défaut pris pour le MVP
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
-- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie) et dans un lien de défi (prénoms et scores).
+- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores) et pour les joueurs inscrits au classement (pseudo, avatar, niveau et bonnes réponses).
 - Questions rédigées par Claude et vérifiées dans Wikipédia ; une relecture humaine reste conseillée rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

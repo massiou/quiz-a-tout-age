@@ -2,6 +2,9 @@ import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { ClavierPin } from '../ui/Pin'
 import { definirPin, pinActif, pinValide, retirerPin } from '../securite/parental'
+import { classementActif } from '../classement'
+import type { Joueur } from '../types'
+import { ParentsClassement } from './Classement'
 import { effacerTout, exporter, nomFichier, restaurer, verifierSauvegarde } from '../securite/sauvegarde'
 
 type Etape = { kind: 'menu' } | { kind: 'pin'; premier?: string } | { kind: 'restaurer'; donnees: Parameters<typeof restaurer>[0]; resume: string } | { kind: 'effacer' }
@@ -10,7 +13,8 @@ type Etape = { kind: 'menu' } | { kind: 'pin'; premier?: string } | { kind: 'res
  * Espace parents : code parental, sauvegarde et restauration des profils, remise à zéro.
  * L'écran lui-même est protégé par le code quand il y en a un (voir App).
  */
-export function Parents({ onDonneesChangees, onConfidentialite, onRetour }: {
+export function Parents({ joueurs, onDonneesChangees, onConfidentialite, onRetour }: {
+  joueurs: Joueur[]
   /** Les données ont été restaurées ou effacées : l'appli doit les relire. */
   onDonneesChangees: () => void
   onConfidentialite: () => void
@@ -112,6 +116,8 @@ export function Parents({ onDonneesChangees, onConfidentialite, onRetour }: {
           <Bouton variante="discret" onClick={() => { retirerPin(); setActif(false); setMessage('Code parental retiré.') }}>Retirer le code</Bouton>
         )}
       </section>
+
+      {classementActif && <ParentsClassement joueurs={joueurs} />}
 
       <section className="flex flex-col gap-3 rounded-2xl bg-white p-4 shadow">
         <h2 className="text-lg font-bold">💾 Sauvegarde</h2>

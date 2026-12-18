@@ -3,12 +3,13 @@ import { THEMES } from '../themes'
 import { Logo } from '../ui/Logo'
 import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
+import { classementActif } from '../classement'
 
 export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   nbQuestions: number
   onJouer: (mode: 'famille' | 'solo') => void
   onDistance: () => void
-  onAller: (ecran: 'profils' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
+  onAller: (ecran: 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
 }) {
   const [chiffres, setChiffres] = useState<Chiffres | null>(null)
   useEffect(() => {
@@ -42,6 +43,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
           </div>
           <nav className="flex flex-wrap justify-center gap-2">
             <button onClick={() => onAller('profils')} className={LIEN}>📈 Profils</button>
+            {classementActif && <button onClick={() => onAller('classement')} className={LIEN}>🏆 Classement</button>}
             <button onClick={() => onAller('editeur')} className={LIEN}>✏️ Questions</button>
             <button onClick={() => onAller('parents')} className={LIEN}>🔒 Parents</button>
             <button onClick={() => onAller('apropos')} className={LIEN}>ℹ️ À propos</button>

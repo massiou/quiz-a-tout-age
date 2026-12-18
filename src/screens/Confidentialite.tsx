@@ -1,5 +1,6 @@
 import { Ecran } from '../ui/Bouton'
 import { statistiquesActives } from '../stats'
+import { classementActif } from '../classement'
 
 function Bloc({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -26,7 +27,8 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
           <li>Le code parental, s'il y en a un : seule une empreinte chiffrée est gardée, jamais le code lui-même.</li>
         </ul>
         <p>
-          Tout est rangé dans le stockage de ce navigateur. Rien n'est envoyé à un serveur, ni au créateur du jeu, ni à personne d'autre.
+          Tout est rangé dans le stockage de ce navigateur. Rien n'est envoyé à un serveur, ni au créateur du jeu, ni à personne d'autre
+          {classementActif ? ", sauf pour les joueurs qu'un parent inscrit au classement (voir plus bas)." : '.'}
           L'appli marche même sans Internet, une fois ouverte une première fois.
         </p>
       </Bloc>
@@ -76,6 +78,30 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
               créateur du jeu ; rien n'est vendu ni croisé avec d'autres sites.
             </li>
             <li>Si le navigateur refuse le suivi avec « Global Privacy Control », rien n'est compté.</li>
+          </ul>
+        </Bloc>
+      )}
+
+      {classementActif && (
+        <Bloc titre="Classement de la semaine">
+          <p>
+            Un joueur n'apparaît au classement que si un parent l'y inscrit, dans l'espace parents, avec un pseudo. Le classement est
+            visible par tous les joueurs du site, niveau par niveau.
+          </p>
+          <ul className="list-disc pl-5">
+            <li>
+              Sont envoyés : le pseudo, l'avatar et sa couleur, et pour chaque partie le niveau et le nombre de bonnes réponses. Jamais le
+              prénom, l'âge, les thèmes ou les questions. Il n'y a ni compte, ni e-mail, ni mot de passe.
+            </li>
+            <li>
+              Ces données sont gardées chez Supabase (supabase.com), un hébergeur de bases de données. Les parties sont effacées après
+              8 semaines, et un joueur qui ne joue plus pendant un an est effacé.
+            </li>
+            <li>
+              Espace parents › Classement › Retirer efface le joueur et tous ses scores. Supprimer le joueur ou tout effacer le retire
+              aussi.
+            </li>
+            <li>Comme pour tout service en ligne, l'hébergeur voit l'adresse IP de l'appareil quand il envoie un score.</li>
           </ul>
         </Bloc>
       )}
