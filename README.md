@@ -38,6 +38,24 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 - **Site** : politique de sécurité du contenu (CSP) en balise `<meta>` (GitHub Pages ne permet pas d'en-têtes), ajoutée au build : seuls les scripts du site s'exécutent et la page ne se connecte qu'à PeerJS. `Referrer-Policy: no-referrer`. PeerJS est inclus dans le bundle (pas de CDN) : son intégrité est garantie par `package-lock.json` et vérifiée en CI par `npm audit signatures`. `scripts/verifier-build.mjs` bloque le déploiement si la CSP manque, si une ressource externe ou un pisteur apparaît.
 - **Confidentialité** : page en français, accessible depuis l'accueil et l'espace parents.
 
+## Statistiques : combien de personnes jouent
+
+Le jeu peut compter les visiteurs et les parties lancées, sans cookie et sans garder d'adresse IP, avec [GoatCounter](https://www.goatcounter.com) (libre, gratuit pour un site non commercial, sans publicité).
+
+- **Ce qui est compté** : l'ouverture du jeu (page `/`), et chaque partie lancée, en *événement* : `partie/famille`, `partie/solo`, `partie/defi`, `partie/distance-hote`, `partie/distance-invite`.
+- **Personnes différentes** : GoatCounter reconnaît un visiteur par son adresse IP et son navigateur, gardés seulement en mémoire 8 heures ([détails](https://www.goatcounter.com/help/sessions)). Le tableau de bord montre donc des *visiteurs* (personnes différentes sur ~8 h) et pas seulement des pages vues. Une même personne qui revient le lendemain compte à nouveau : c'est le prix de ne rien garder sur elle.
+- **Vie privée (RGPD)** : aucune adresse IP ni identifiant enregistré, aucun cookie, rien de stocké sur l'appareil, pas de suivi d'un site à l'autre ; GoatCounter estime qu'un bandeau de consentement [n'est pas nécessaire](https://www.goatcounter.com/help/gdpr). Rien n'est envoyé si le navigateur demande à ne pas être suivi (Do Not Track, Global Privacy Control). La page Confidentialité l'explique aux parents dès que les statistiques sont actives.
+- **Pas de script externe** : l'appli envoie elle-même la requête de comptage (`src/stats.ts`) ; la CSP n'autorise que `https://<code>.goatcounter.com` en connexion, et seulement si le compteur est configuré.
+
+Mise en route :
+
+1. Créer un compte sur [goatcounter.com](https://www.goatcounter.com/signup) en choisissant un code, par exemple `quiz-a-tout-age` (le tableau de bord sera sur `https://quiz-a-tout-age.goatcounter.com`).
+2. Conseillé, dans *Settings › Data collection* : décocher ce qui ne sert pas pour compter les joueurs (référent, région…) : moins de données collectées.
+3. Dans GitHub › *Settings › Secrets and variables › Actions › Variables*, créer la variable `VITE_GOATCOUNTER` avec ce code.
+4. Relancer le déploiement (*Actions › Déploiement GitHub Pages › Run workflow*).
+
+Sans la variable, rien n'est envoyé et la page Confidentialité dit toujours qu'il n'y a aucune mesure d'audience.
+
 ## Nouveautés : jouer à distance
 
 - **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 6 lettres, puis accepte chaque joueur ; à chaque manche, tout le monde répond en même temps à une question de son niveau, et les joueurs du même niveau ont la même question (mêmes choix, dans le même ordre). Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.

@@ -3,10 +3,12 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { loadEnv, type Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
+import { adresseCompteur } from './src/compteur.ts'
 
 /**
  * Politique de sécurité du contenu (CSP), ajoutée dans une balise <meta> car GitHub Pages ne permet pas d'envoyer d'en-têtes.
- * Seuls les scripts du site lui-même peuvent s'exécuter, et la page ne peut se connecter qu'au service PeerJS du jeu à distance.
+ * Seuls les scripts du site lui-même peuvent s'exécuter, et la page ne peut se connecter qu'au service PeerJS du jeu à distance
+ * (et au compteur de visites GoatCounter, s'il est configuré).
  * Elle n'est ajoutée qu'à la version publiée : le serveur de développement de Vite a besoin de scripts en ligne.
  */
 export function politiqueSecurite(env: Record<string, string>): string {
@@ -16,6 +18,9 @@ export function politiqueSecurite(env: Record<string, string>): string {
   const peer = securise ? `https://${hote}${port} wss://${hote}${port}` : `http://${hote}${port} ws://${hote}${port}`
   // Service qui fournit les identifiants du relais TURN, s'il y en a un (les relais eux-mêmes passent par WebRTC, hors CSP).
   const relais = env.VITE_TURN_CREDENTIALS_URL ? ` ${new URL(env.VITE_TURN_CREDENTIALS_URL).origin}` : ''
+  // Compteur de visites GoatCounter, s'il y en a un (voir src/stats.ts) : sans cookie, l'adresse IP n'est pas gardée.
+  const compteur = adresseCompteur(env.VITE_GOATCOUNTER)
+  const stats = compteur ? ` ${compteur}` : ''
   return [
     "default-src 'self'",
     "script-src 'self'",
@@ -23,7 +28,7 @@ export function politiqueSecurite(env: Record<string, string>): string {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data:",
     "font-src 'self'",
-    `connect-src 'self' ${peer}${relais}`,
+    `connect-src 'self' ${peer}${relais}${stats}`,
     "worker-src 'self'",
     "manifest-src 'self'",
     "media-src 'none'",
