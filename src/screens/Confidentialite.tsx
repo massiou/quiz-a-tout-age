@@ -75,7 +75,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
               Seuls deux totaux sont affichés sur l'accueil : le nombre de quiz joués et le nombre de visiteurs. Le reste sert uniquement au
               créateur du jeu ; rien n'est vendu ni croisé avec d'autres sites.
             </li>
-            <li>Si le navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »), rien n'est compté.</li>
+            <li>Si le navigateur refuse le suivi avec « Global Privacy Control », rien n'est compté.</li>
           </ul>
         </Bloc>
       )}

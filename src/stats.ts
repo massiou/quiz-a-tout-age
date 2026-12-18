@@ -10,7 +10,8 @@
  * et on ne peut pas suivre quelqu'un d'un jour à l'autre ni d'un site à l'autre. Pas de script externe : l'appli envoie elle-même une petite requête (comme le pixel sans JavaScript de GoatCounter).
  *
  * Seuls le nom d'une page fixe (« / » ou « partie/famille »…) et la largeur d'écran sont envoyés : jamais un pseudo, un score,
- * un code de partie ou un lien de défi. Le navigateur qui demande à ne pas être suivi (Do Not Track, Global Privacy Control) n'est pas compté.
+ * un code de partie ou un lien de défi. Le navigateur qui refuse le suivi avec Global Privacy Control n'est pas compté.
+ * Do Not Track, abandonné par les navigateurs et souvent activé par défaut, n'est pas pris en compte : rien ne suit la personne.
  */
 
 import { adresseCompteur } from './compteur'
@@ -34,7 +35,7 @@ const TITRES: Record<Evenement, string> = {
 /** Le navigateur demande à ne pas être suivi. */
 function refusSuivi(): boolean {
   const n = navigator as Navigator & { globalPrivacyControl?: boolean }
-  return n.doNotTrack === '1' || n.globalPrivacyControl === true || n.webdriver === true
+  return n.globalPrivacyControl === true || n.webdriver === true
 }
 
 /** Construit l'adresse de comptage (exportée pour les tests). */
