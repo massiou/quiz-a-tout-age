@@ -1,5 +1,6 @@
 import { Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
+import { Logo } from '../ui/Logo'
 
 export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   nbQuestions: number
@@ -12,9 +13,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
       {/* Sur ordinateur : présentation à gauche, boutons de jeu à droite. */}
       <div className="flex flex-1 flex-col items-center justify-center gap-8 text-center lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:text-left">
         <div className="flex flex-col items-center gap-8 lg:items-start">
-          <div className="grid h-28 w-28 place-items-center rounded-[2rem] bg-indigo-600 text-6xl shadow-lg">
-            <span className="grid h-20 w-20 place-items-center rounded-full bg-yellow-400 font-black text-indigo-600">?</span>
-          </div>
+          <Logo className="h-28 w-28 rounded-3xl shadow-lg" />
           <div>
             <h1 className="text-4xl font-black sm:text-5xl">Quiz à tout âge</h1>
             <p className="mt-3 text-lg text-indigo-900/70 lg:text-xl">Petits et grands jouent ensemble : chacun reçoit des questions de son niveau.</p>
