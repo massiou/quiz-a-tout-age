@@ -25,13 +25,26 @@ function reponseDe(e: EtatSalon, joueurId: string, correcte = true): Reponse {
 }
 
 describe('partie à distance', () => {
-  it('donne à chaque joueur une question de son niveau, tous en même temps', () => {
+  it('donne à tous les joueurs la même question, avec les choix dans le même ordre', () => {
     const e = lancer(salonA3(), QUESTIONS)
     expect(e.phase).toBe('question')
     expect(e.manches).toHaveLength(3)
-    for (const j of [lea, papa, tom]) expect(vuePour(e, j.id).tour?.question.niveau).toBe(j.niveau)
+    const tours = [lea, papa, tom].map((j) => vuePour(e, j.id).tour!)
+    for (const t of tours) {
+      expect(t.question.id).toBe(tours[0].question.id)
+      expect(t.choix).toEqual(tours[0].choix)
+      expect(t.bonne).toBe(tours[0].bonne)
+    }
+    expect(tours.map((t) => t.joueurId).sort()).toEqual(['a', 'b', 'c'])
     const themes = new Set([lea, papa, tom].map((j) => vuePour(e, j.id).theme))
     expect(themes.size).toBe(1)
+  })
+
+  it('fait passer le niveau des questions par celui de chaque joueur, sans répéter une question', () => {
+    const e = lancer(salonA3(), QUESTIONS)
+    expect(e.manches.map((m) => m.tours[0].question.niveau)).toEqual([1, 3, 5])
+    const ids = e.manches.map((m) => m.tours[0].question.id)
+    expect(new Set(ids).size).toBe(ids.length)
   })
 
   it('attend que tout le monde ait répondu, une seule réponse par question', () => {

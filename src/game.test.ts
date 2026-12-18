@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { construirePartie, dureeChrono, estRecente, preparerTour, scores, tirerQuestion } from './game'
+import { construirePartie, construirePartieCommune, dureeChrono, niveauxCommuns, estRecente, preparerTour, scores, tirerQuestion } from './game'
 import { QUESTIONS } from './data'
 import { THEMES } from './themes'
 import type { Joueur, Reglages } from './types'
@@ -211,5 +211,25 @@ describe('actualité', () => {
     expect(estRecente(banque[0])).toBe(false)
     for (let i = 0; i < 20; i++) expect(tirerQuestion(banque, 3, 'actualite', ['actualite'], new Set())?.id).toBe('recente')
     expect(tirerQuestion(banque, 3, 'actualite', ['actualite'], new Set(['recente']))?.id).toBe('vieille')
+  })
+})
+
+describe('partie avec les mêmes questions pour tous', () => {
+  it('alterne entre les niveaux des joueurs, du plus facile au plus difficile', () => {
+    const j = (id: string, niveau: 1 | 2 | 3 | 4 | 5) => ({ id, nom: id, avatar: '🦊', niveau })
+    expect(niveauxCommuns([j('a', 4), j('b', 2), j('c', 4)], 5)).toEqual([2, 4, 2, 4, 2])
+    expect(niveauxCommuns([], 3)).toEqual([])
+  })
+
+  it('donne la même question à chaque joueur à chaque manche', () => {
+    const joueurs = [{ id: 'a', nom: 'A', avatar: '🦊', niveau: 1 as const }, { id: 'b', nom: 'B', avatar: '🐼', niveau: 5 as const }]
+    const p = construirePartieCommune(QUESTIONS, joueurs, { manches: 10, themes: ['maths', 'nature'] })
+    expect(p).toHaveLength(10)
+    for (const m of p) {
+      expect(m.tours.map((t) => t.joueurId)).toEqual(['a', 'b'])
+      expect(m.tours[1].question).toBe(m.tours[0].question)
+      expect(m.tours[1].choix).toEqual(m.tours[0].choix)
+      expect(['maths', 'nature']).toContain(m.theme)
+    }
   })
 })
