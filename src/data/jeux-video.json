@@ -1,0 +1,2861 @@
+[
+  {
+    "id": "div-4-0024",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu vidéo un plombier moustachu sauve-t-il une princesse ?",
+    "choix": [
+      "Super Mario",
+      "Sonic",
+      "Zelda",
+      "Pac-Man"
+    ],
+    "reponse": 0,
+    "explication": "Mario apparaît en 1981 dans « Donkey Kong ».",
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "plombier"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0025",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé Pokémon avec Game Freak ?",
+    "choix": [
+      "Nintendo",
+      "Sony",
+      "Sega",
+      "Capcom"
+    ],
+    "reponse": 0,
+    "explication": "Les premiers jeux sortent en 1996.",
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "Nintendo"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0050",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel personnage de jeu vidéo est un rond jaune qui mange des pastilles ?",
+    "choix": [
+      "Pac-Man",
+      "Mario",
+      "Sonic",
+      "Kirby"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1980, il fuit des fantômes dans un labyrinthe.",
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "1980"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0050",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel personnage de jeu vidéo est un hérisson bleu très rapide ?",
+    "choix": [
+      "Sonic",
+      "Mario",
+      "Pikachu",
+      "Crash Bandicoot"
+    ],
+    "reponse": 0,
+    "explication": "Créé par Sega en 1991.",
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(personnage)",
+    "verif": [
+      "hérisson"
+    ],
+    "valide": true
+  },
+  {
+    "id": "jv-1-0001",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle est la couleur de la casquette de Mario ?",
+    "choix": [
+      "Rouge",
+      "Verte",
+      "Jaune"
+    ],
+    "reponse": 0,
+    "explication": "Mario porte une casquette rouge avec un « M ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "casquette"
+    ]
+  },
+  {
+    "id": "jv-1-0002",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le frère de Mario, habillé en vert ?",
+    "choix": [
+      "Luigi",
+      "Wario",
+      "Toad"
+    ],
+    "reponse": 0,
+    "explication": "Luigi est le frère jumeau de Mario.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi",
+    "verif": [
+      "frère"
+    ]
+  },
+  {
+    "id": "jv-1-0003",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel Pokémon jaune fait des éclairs ?",
+    "choix": [
+      "Pikachu",
+      "Salamèche",
+      "Carapuce"
+    ],
+    "reponse": 0,
+    "explication": "Pikachu est un Pokémon de type Électrik.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "Électrik"
+    ]
+  },
+  {
+    "id": "jv-1-0004",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel jeu construit-on avec des blocs carrés ?",
+    "choix": [
+      "Minecraft",
+      "Pac-Man",
+      "Tetris"
+    ],
+    "reponse": 0,
+    "explication": "Dans Minecraft, tout le monde est fait de cubes qu'on peut casser et poser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "blocs"
+    ]
+  },
+  {
+    "id": "jv-1-0005",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est Sonic le hérisson ?",
+    "choix": [
+      "Bleu",
+      "Rouge",
+      "Vert"
+    ],
+    "reponse": 0,
+    "explication": "Sonic est un hérisson bleu qui court très vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(personnage)",
+    "verif": [
+      "bleu"
+    ]
+  },
+  {
+    "id": "jv-1-0006",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage rose et tout rond aspire ses ennemis ?",
+    "choix": [
+      "Kirby",
+      "Yoshi",
+      "Peach"
+    ],
+    "reponse": 0,
+    "explication": "Kirby avale ses ennemis et copie leurs pouvoirs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kirby_(personnage)",
+    "verif": [
+      "aspirer"
+    ]
+  },
+  {
+    "id": "jv-1-0007",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit dinosaure vert ami de Mario ?",
+    "choix": [
+      "Yoshi",
+      "Bowser",
+      "Donkey Kong"
+    ],
+    "reponse": 0,
+    "explication": "Mario monte souvent sur le dos de Yoshi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "dinosaure"
+    ]
+  },
+  {
+    "id": "jv-1-0008",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle princesse Mario doit-il souvent sauver ?",
+    "choix": [
+      "Peach",
+      "Zelda",
+      "Daisy"
+    ],
+    "reponse": 0,
+    "explication": "La princesse Peach est souvent enlevée par Bowser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Peach",
+    "verif": [
+      "Bowser"
+    ]
+  },
+  {
+    "id": "jv-1-0009",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel jeu fait-on la course en kart avec Mario ?",
+    "choix": [
+      "Mario Kart",
+      "Mario Party",
+      "Super Mario Odyssey"
+    ],
+    "reponse": 0,
+    "explication": "Mario Kart est un jeu de course de karts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "karts"
+    ]
+  },
+  {
+    "id": "jv-1-0010",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi tient-on souvent un jeu vidéo dans les mains ?",
+    "choix": [
+      "Une manette",
+      "Une fourchette",
+      "Un pinceau"
+    ],
+    "reponse": 0,
+    "explication": "La manette permet de diriger son personnage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manette_de_jeu",
+    "verif": [
+      "manette"
+    ]
+  },
+  {
+    "id": "jv-1-0011",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel Pokémon de départ ressemble à une petite tortue ?",
+    "choix": [
+      "Carapuce",
+      "Bulbizarre",
+      "Salamèche"
+    ],
+    "reponse": 0,
+    "explication": "Carapuce est une petite tortue de type Eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carapuce",
+    "verif": [
+      "tortue"
+    ]
+  },
+  {
+    "id": "jv-1-0012",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel Pokémon de départ a une flamme au bout de la queue ?",
+    "choix": [
+      "Salamèche",
+      "Carapuce",
+      "Pikachu"
+    ],
+    "reponse": 0,
+    "explication": "Salamèche est un Pokémon de type Feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salam%C3%A8che",
+    "verif": [
+      "flamme"
+    ]
+  },
+  {
+    "id": "jv-1-0013",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Minecraft, quel monstre vert explose quand il s'approche ?",
+    "choix": [
+      "Le creeper",
+      "Le zombie",
+      "Le squelette"
+    ],
+    "reponse": 0,
+    "explication": "Le creeper fait « psss » avant d'exploser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Creeper_(Minecraft)",
+    "verif": [
+      "exploser"
+    ]
+  },
+  {
+    "id": "jv-1-0014",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle forme a Pac-Man ?",
+    "choix": [
+      "Un rond avec une grande bouche",
+      "Un carré",
+      "Une étoile"
+    ],
+    "reponse": 0,
+    "explication": "Pac-Man ressemble à une pizza à laquelle il manque une part.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "rond jaune"
+    ]
+  },
+  {
+    "id": "jv-1-0015",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui sont les ennemis de Pac-Man ?",
+    "choix": [
+      "Des fantômes",
+      "Des dragons",
+      "Des robots"
+    ],
+    "reponse": 0,
+    "explication": "Pac-Man fuit quatre fantômes de couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "fantômes"
+    ]
+  },
+  {
+    "id": "jv-1-0016",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel jeu fait-on tomber des formes pour remplir des lignes ?",
+    "choix": [
+      "Tetris",
+      "Minecraft",
+      "Mario Kart"
+    ],
+    "reponse": 0,
+    "explication": "Une ligne complète disparaît dans Tetris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "lignes"
+    ]
+  },
+  {
+    "id": "jv-1-0017",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel jeu danse-t-on en imitant les mouvements à l'écran ?",
+    "choix": [
+      "Just Dance",
+      "Tetris",
+      "Pokémon"
+    ],
+    "reponse": 0,
+    "explication": "Just Dance fait danser les joueurs devant l'écran.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Just_Dance",
+    "verif": [
+      "danse"
+    ]
+  },
+  {
+    "id": "jv-1-0018",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le gros méchant avec une carapace qui affronte Mario ?",
+    "choix": [
+      "Bowser",
+      "Luigi",
+      "Toad"
+    ],
+    "reponse": 0,
+    "explication": "Bowser est le roi des Koopas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bowser",
+    "verif": [
+      "Koopa"
+    ]
+  },
+  {
+    "id": "jv-1-0019",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, où vit-on ?",
+    "choix": [
+      "Dans un village ou sur une île",
+      "Dans l'espace",
+      "Sous la mer"
+    ],
+    "reponse": 0,
+    "explication": "On s'installe dans un village ou sur une île avec des animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "village"
+    ]
+  },
+  {
+    "id": "jv-1-0020",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Donkey Kong ?",
+    "choix": [
+      "Un gorille",
+      "Un lion",
+      "Un ours"
+    ],
+    "reponse": 0,
+    "explication": "Donkey Kong est un grand gorille qui adore les bananes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_(personnage)",
+    "verif": [
+      "gorille"
+    ]
+  },
+  {
+    "id": "jv-1-0021",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mange Donkey Kong ?",
+    "choix": [
+      "Des bananes",
+      "Des carottes",
+      "Des pizzas"
+    ],
+    "reponse": 0,
+    "explication": "Donkey Kong ramasse des bananes dans ses aventures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_(personnage)",
+    "verif": [
+      "bananes"
+    ]
+  },
+  {
+    "id": "jv-1-0022",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quels animaux un peu fous crient « Bwaaah » dans des jeux Ubisoft ?",
+    "choix": [
+      "Les Lapins crétins",
+      "Les Minions",
+      "Les Schtroumpfs"
+    ],
+    "reponse": 0,
+    "explication": "Les Lapins crétins viennent de la série Rayman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Lapins_Cr%C3%A9tins",
+    "verif": [
+      "Rayman"
+    ]
+  },
+  {
+    "id": "jv-1-0023",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage de jeu vidéo n'a ni bras ni jambes, mais des mains et des pieds qui flottent ?",
+    "choix": [
+      "Rayman",
+      "Mario",
+      "Sonic"
+    ],
+    "reponse": 0,
+    "explication": "Rayman a été créé par le Français Michel Ancel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rayman_(personnage)",
+    "verif": [
+      "Michel Ancel"
+    ]
+  },
+  {
+    "id": "jv-1-0024",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Pikachu est un Pokémon.",
+    "reponse": true,
+    "explication": "C'est même la mascotte de Pokémon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "mascotte"
+    ]
+  },
+  {
+    "id": "jv-1-0025",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Sonic est une tortue.",
+    "reponse": false,
+    "explication": "Sonic est un hérisson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(personnage)",
+    "verif": [
+      "hérisson"
+    ]
+  },
+  {
+    "id": "jv-1-0026",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Mario porte une moustache.",
+    "reponse": true,
+    "explication": "Sa moustache est l'une de ses marques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "moustache"
+    ]
+  },
+  {
+    "id": "jv-1-0027",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Dans Mario Kart, on fait des courses.",
+    "reponse": true,
+    "explication": "Les personnages s'affrontent en karts sur des circuits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "course"
+    ]
+  },
+  {
+    "id": "jv-1-0028",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Quel Pokémon jaune est le compagnon de Sacha ?",
+    "reponse": "Pikachu",
+    "explication": "Pikachu suit Sacha dans le dessin animé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "Sacha"
+    ]
+  },
+  {
+    "id": "jv-1-0029",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle lettre est écrite sur la casquette de Mario ?",
+    "choix": [
+      "M",
+      "L",
+      "W"
+    ],
+    "reponse": 0,
+    "explication": "M comme Mario ; Luigi a un L.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "casquette"
+    ]
+  },
+  {
+    "id": "jv-1-0030",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Minecraft, quel animal donne de la laine ?",
+    "choix": [
+      "Le mouton",
+      "La vache",
+      "Le cochon"
+    ],
+    "reponse": 0,
+    "explication": "On tond les moutons avec des cisailles pour récupérer leur laine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "mouton"
+    ]
+  },
+  {
+    "id": "jv-2-0001",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel métier exerce Mario à l'origine ?",
+    "choix": [
+      "Plombier",
+      "Cuisinier",
+      "Pompier"
+    ],
+    "reponse": 0,
+    "explication": "Mario est présenté comme un plombier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "plombier"
+    ]
+  },
+  {
+    "id": "jv-2-0002",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé Mario ?",
+    "choix": [
+      "Nintendo",
+      "Sony",
+      "Sega"
+    ],
+    "reponse": 0,
+    "explication": "Mario a été créé par Shigeru Miyamoto chez Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "jv-2-0003",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros de la série « The Legend of Zelda » ?",
+    "choix": [
+      "Link",
+      "Zelda",
+      "Ganon"
+    ],
+    "reponse": 0,
+    "explication": "Le héros s'appelle Link ; Zelda est la princesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+    "verif": [
+      "Zelda"
+    ]
+  },
+  {
+    "id": "jv-2-0004",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel objet en forme de boule sert à capturer les Pokémon ?",
+    "choix": [
+      "La Poké Ball",
+      "Le Pokédex",
+      "La Master Box"
+    ],
+    "reponse": 0,
+    "explication": "On lance une Poké Ball pour attraper un Pokémon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9_Ball",
+    "verif": [
+      "capturer"
+    ]
+  },
+  {
+    "id": "jv-2-0005",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom de l'encyclopédie électronique des Pokémon ?",
+    "choix": [
+      "Le Pokédex",
+      "La Poké Ball",
+      "Le Pokéwiki"
+    ],
+    "reponse": 0,
+    "explication": "Le Pokédex enregistre les Pokémon rencontrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9dex",
+    "verif": [
+      "encyclopédie"
+    ]
+  },
+  {
+    "id": "jv-2-0006",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, quelle matière précieuse bleue cherche-t-on sous terre ?",
+    "choix": [
+      "Le diamant",
+      "Le charbon",
+      "La terre"
+    ],
+    "reponse": 0,
+    "explication": "Le diamant sert à fabriquer les meilleurs outils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "diamant"
+    ]
+  },
+  {
+    "id": "jv-2-0007",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Super Mario, que fait grandir Mario ?",
+    "choix": [
+      "Un champignon",
+      "Une banane",
+      "Une carotte"
+    ],
+    "reponse": 0,
+    "explication": "Le Super champignon rend Mario plus grand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario",
+    "verif": [
+      "super champignon"
+    ]
+  },
+  {
+    "id": "jv-2-0008",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle console portable de Nintendo a deux écrans ?",
+    "choix": [
+      "La Nintendo DS",
+      "La Game Boy",
+      "La PlayStation"
+    ],
+    "reponse": 0,
+    "explication": "La Nintendo DS, sortie en 2004, a deux écrans dont un tactile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_DS",
+    "verif": [
+      "deux écrans"
+    ]
+  },
+  {
+    "id": "jv-2-0009",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle console de Nintendo peut se jouer sur la télé ou en mode portable ?",
+    "choix": [
+      "La Nintendo Switch",
+      "La Wii",
+      "La Xbox"
+    ],
+    "reponse": 0,
+    "explication": "La Switch se pose sur un socle ou se tient dans les mains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_Switch",
+    "verif": [
+      "portable"
+    ]
+  },
+  {
+    "id": "jv-2-0010",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom des consoles de Sony ?",
+    "choix": [
+      "PlayStation",
+      "Xbox",
+      "Game Boy"
+    ],
+    "reponse": 0,
+    "explication": "La première PlayStation est sortie en 1994.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation",
+    "verif": [
+      "Sony"
+    ]
+  },
+  {
+    "id": "jv-2-0011",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle entreprise fabrique la Xbox ?",
+    "choix": [
+      "Microsoft",
+      "Nintendo",
+      "Sony"
+    ],
+    "reponse": 0,
+    "explication": "La Xbox est la console de Microsoft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xbox",
+    "verif": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "jv-2-0012",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle console portable de Nintendo est sortie en 1989 avec un écran vert et noir ?",
+    "choix": [
+      "La Game Boy",
+      "La Switch",
+      "La DS"
+    ],
+    "reponse": 0,
+    "explication": "La Game Boy fonctionnait avec des piles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Boy",
+    "verif": [
+      "1989"
+    ]
+  },
+  {
+    "id": "jv-2-0013",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Pokémon, comment appelle-t-on le passage d'un Pokémon à une forme plus forte ?",
+    "choix": [
+      "L'évolution",
+      "La transformation magique",
+      "La croissance"
+    ],
+    "reponse": 0,
+    "explication": "Par exemple, Salamèche évolue en Reptincel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89volution_(Pok%C3%A9mon)",
+    "verif": [
+      "évolution"
+    ]
+  },
+  {
+    "id": "jv-2-0014",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En quoi évolue Pikachu avec une pierre Foudre ?",
+    "choix": [
+      "Raichu",
+      "Pichu",
+      "Electhor"
+    ],
+    "reponse": 0,
+    "explication": "Pikachu devient Raichu au contact d'une pierre Foudre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raichu",
+    "verif": [
+      "pierre Foudre"
+    ]
+  },
+  {
+    "id": "jv-2-0015",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, que fabrique-t-on d'abord pour assembler des objets ?",
+    "choix": [
+      "Un établi",
+      "Un bateau",
+      "Un gâteau"
+    ],
+    "reponse": 0,
+    "explication": "L'établi permet de fabriquer outils et objets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "établi"
+    ]
+  },
+  {
+    "id": "jv-2-0016",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel personnage de Nintendo est un renard pilote d'avion ?",
+    "choix": [
+      "Fox McCloud",
+      "Diddy Kong",
+      "Kirby"
+    ],
+    "reponse": 0,
+    "explication": "Fox McCloud est le héros de Star Fox.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fox_McCloud",
+    "verif": [
+      "renard"
+    ]
+  },
+  {
+    "id": "jv-2-0017",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel jeu les personnages de Nintendo se battent-ils pour faire sortir l'autre de l'arène ?",
+    "choix": [
+      "Super Smash Bros.",
+      "Mario Kart",
+      "Animal Crossing"
+    ],
+    "reponse": 0,
+    "explication": "Dans Smash Bros., on éjecte ses adversaires hors de l'écran.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Smash_Bros.",
+    "verif": [
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "jv-2-0018",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel Pokémon légendaire rose et très rare peut apprendre toutes les capacités ?",
+    "choix": [
+      "Mew",
+      "Rondoudou",
+      "Évoli"
+    ],
+    "reponse": 0,
+    "explication": "Mew est un Pokémon fabuleux de type Psy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
+    "verif": [
+      "Psy"
+    ]
+  },
+  {
+    "id": "jv-2-0019",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel Pokémon rose endort tout le monde en chantant ?",
+    "choix": [
+      "Rondoudou",
+      "Pikachu",
+      "Psykokwak"
+    ],
+    "reponse": 0,
+    "explication": "Rondoudou chante une berceuse qui endort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rondoudou",
+    "verif": [
+      "chant"
+    ]
+  },
+  {
+    "id": "jv-2-0020",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel Pokémon peut évoluer en de nombreuses formes différentes (Aquali, Pyroli, Voltali…) ?",
+    "choix": [
+      "Évoli",
+      "Miaouss",
+      "Ronflex"
+    ],
+    "reponse": 0,
+    "explication": "Évoli a huit évolutions possibles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89voli",
+    "verif": [
+      "évolutions"
+    ]
+  },
+  {
+    "id": "jv-2-0021",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Animal Crossing: New Horizons, quel raton laveur gère les affaires de l'île ?",
+    "choix": [
+      "Tom Nook",
+      "Marie",
+      "Kéké Laglisse"
+    ],
+    "reponse": 0,
+    "explication": "Tom Nook est un tanuki homme d'affaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tom_Nook",
+    "verif": [
+      "tanuki"
+    ]
+  },
+  {
+    "id": "jv-2-0022",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Tetris a été inventé en Russie (alors en Union soviétique).",
+    "reponse": true,
+    "explication": "Alekseï Pajitnov l'a créé à Moscou en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "Pajitnov"
+    ]
+  },
+  {
+    "id": "jv-2-0023",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Link porte un bonnet vert.",
+    "reponse": true,
+    "explication": "Link est connu pour sa tunique et son bonnet verts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+    "verif": [
+      "vêtu de vert"
+    ]
+  },
+  {
+    "id": "jv-2-0024",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Luigi est plus petit que Mario.",
+    "reponse": false,
+    "explication": "Luigi est plus grand et plus mince que son frère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi",
+    "verif": [
+      "grand"
+    ]
+  },
+  {
+    "id": "jv-2-0025",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Minecraft a été vendu à plus de 300 millions d'exemplaires.",
+    "reponse": true,
+    "explication": "C'est le jeu vidéo le plus vendu de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "plus vendu"
+    ]
+  },
+  {
+    "id": "jv-2-0026",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de formes différentes (pièces) compte Tetris ?",
+    "reponse": "7",
+    "variantes": [
+      "sept"
+    ],
+    "explication": "Il y a 7 tétriminos, formés chacun de 4 carrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "jv-2-0027",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quelle princesse donne son nom à la série où joue Link ?",
+    "reponse": "Zelda",
+    "explication": "La série s'appelle « The Legend of Zelda ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Zelda"
+  },
+  {
+    "id": "jv-2-0028",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de fantômes poursuivent Pac-Man ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre"
+    ],
+    "explication": "Blinky, Pinky, Inky et Clyde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "Blinky"
+    ]
+  },
+  {
+    "id": "jv-2-0029",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel jeu les joueurs doivent-ils trouver l'imposteur dans un vaisseau spatial ?",
+    "choix": [
+      "Among Us",
+      "Fortnite",
+      "Minecraft"
+    ],
+    "reponse": 0,
+    "explication": "Dans Among Us, les équipiers cherchent qui est l'imposteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Among_Us",
+    "verif": [
+      "imposteur"
+    ]
+  },
+  {
+    "id": "jv-2-0030",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel jeu de Nintendo propose de cultiver et de décorer son île avec des animaux ?",
+    "choix": [
+      "Animal Crossing",
+      "Metroid",
+      "F-Zero"
+    ],
+    "reponse": 0,
+    "explication": "Animal Crossing est un jeu de vie paisible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "île"
+    ]
+  },
+  {
+    "id": "jv-3-0001",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a créé Mario, Donkey Kong et Zelda ?",
+    "choix": [
+      "Shigeru Miyamoto",
+      "Hideo Kojima",
+      "Satoshi Tajiri",
+      "Michel Ancel"
+    ],
+    "reponse": 0,
+    "explication": "Shigeru Miyamoto est un concepteur de jeux de Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "verif": [
+      "Mario"
+    ]
+  },
+  {
+    "id": "jv-3-0002",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quelle année est sorti le premier jeu Pac-Man ?",
+    "choix": [
+      "1972",
+      "1980",
+      "1990",
+      "2000"
+    ],
+    "reponse": 1,
+    "explication": "Pac-Man est sorti dans les salles d'arcade en 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "1980"
+    ]
+  },
+  {
+    "id": "jv-3-0003",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de Pokémon comptait la toute première génération ?",
+    "choix": [
+      "100",
+      "151",
+      "251",
+      "386"
+    ],
+    "reponse": 1,
+    "explication": "Les jeux Rouge et Vert présentaient 151 Pokémon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Liste_des_Pok%C3%A9mon_de_premi%C3%A8re_g%C3%A9n%C3%A9ration",
+    "verif": [
+      "151"
+    ]
+  },
+  {
+    "id": "jv-3-0004",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le méchant principal de la série The Legend of Zelda ?",
+    "choix": [
+      "Ganon",
+      "Bowser",
+      "Dr Eggman",
+      "Ridley"
+    ],
+    "reponse": 0,
+    "explication": "Ganon, aussi appelé Ganondorf, veut la Triforce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganon",
+    "verif": [
+      "Triforce"
+    ]
+  },
+  {
+    "id": "jv-3-0005",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est l'ennemi juré de Sonic ?",
+    "choix": [
+      "Le Dr Eggman (Robotnik)",
+      "Bowser",
+      "Wario",
+      "Ganon"
+    ],
+    "reponse": 0,
+    "explication": "Le Dr Robotnik, ou Eggman, veut conquérir le monde avec ses robots.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Docteur_Eggman",
+    "verif": [
+      "Robotnik"
+    ]
+  },
+  {
+    "id": "jv-3-0006",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel renard à deux queues est le meilleur ami de Sonic ?",
+    "choix": [
+      "Tails",
+      "Knuckles",
+      "Shadow",
+      "Amy"
+    ],
+    "reponse": 0,
+    "explication": "Tails peut voler en faisant tourner ses deux queues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)",
+    "verif": [
+      "deux queues"
+    ]
+  },
+  {
+    "id": "jv-3-0007",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu de « battle royale » met en scène 100 joueurs qui construisent des abris ?",
+    "choix": [
+      "Fortnite",
+      "Tetris",
+      "Zelda",
+      "FIFA"
+    ],
+    "reponse": 0,
+    "explication": "Fortnite Battle Royale est sorti en 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fortnite",
+    "verif": [
+      "Battle Royale"
+    ]
+  },
+  {
+    "id": "jv-3-0008",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel studio français a créé Rayman et Assassin's Creed ?",
+    "choix": [
+      "Ubisoft",
+      "Nintendo",
+      "Capcom",
+      "Electronic Arts"
+    ],
+    "reponse": 0,
+    "explication": "Ubisoft a été fondé en Bretagne en 1986.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ubisoft",
+    "verif": [
+      "1986"
+    ]
+  },
+  {
+    "id": "jv-3-0009",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le monde de Minecraft où l'on affronte l'Ender Dragon ?",
+    "choix": [
+      "L'End",
+      "Le Nether",
+      "L'Overworld",
+      "Le Paradis"
+    ],
+    "reponse": 0,
+    "explication": "Le dragon de l'Ender attend le joueur dans l'End.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Ender"
+    ]
+  },
+  {
+    "id": "jv-3-0010",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans Minecraft, quelle dimension pleine de lave atteint-on par un portail en obsidienne ?",
+    "choix": [
+      "Le Nether",
+      "L'End",
+      "L'Aether",
+      "Le Vide"
+    ],
+    "reponse": 0,
+    "explication": "Le portail du Nether est construit en obsidienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Nether"
+    ]
+  },
+  {
+    "id": "jv-3-0011",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel objet en forme de triangle est au cœur de la série Zelda ?",
+    "choix": [
+      "La Triforce",
+      "L'Étoile de puissance",
+      "La Master Sword",
+      "La Pierre philosophale"
+    ],
+    "reponse": 0,
+    "explication": "La Triforce est formée de trois triangles d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triforce_(The_Legend_of_Zelda)",
+    "verif": [
+      "triangles"
+    ]
+  },
+  {
+    "id": "jv-3-0012",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle l'épée légendaire de Link ?",
+    "choix": [
+      "La Master Sword",
+      "Excalibur",
+      "Durandal",
+      "Le Buster Sword"
+    ],
+    "reponse": 0,
+    "explication": "On l'appelle aussi l'Épée de légende.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Master_Sword",
+    "verif": [
+      "Link"
+    ]
+  },
+  {
+    "id": "jv-3-0013",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays Pokémon a-t-il été créé ?",
+    "choix": [
+      "Au Japon",
+      "Aux États-Unis",
+      "En Corée du Sud",
+      "En Chine"
+    ],
+    "reponse": 0,
+    "explication": "Pokémon est né au Japon en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "1996"
+    ]
+  },
+  {
+    "id": "jv-3-0014",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu sorti en 2016 permet de chasser des Pokémon dans la rue avec son téléphone ?",
+    "choix": [
+      "Pokémon Go",
+      "Pokémon Rouge",
+      "Pokémon Stadium",
+      "Pokémon Snap"
+    ],
+    "reponse": 0,
+    "explication": "Pokémon Go utilise la réalité augmentée et le GPS.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+    "verif": [
+      "réalité augmentée"
+    ]
+  },
+  {
+    "id": "jv-3-0015",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle console de Nintendo, sortie en 2006, se jouait avec une manette qu'on agite ?",
+    "choix": [
+      "La Wii",
+      "La GameCube",
+      "La Nintendo 64",
+      "La Super Nintendo"
+    ],
+    "reponse": 0,
+    "explication": "La Wiimote détecte les mouvements du joueur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii",
+    "verif": [
+      "Wiimote"
+    ]
+  },
+  {
+    "id": "jv-3-0016",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu de football est édité chaque année par EA Sports (renommé EA Sports FC) ?",
+    "choix": [
+      "FIFA",
+      "Pro Evolution Soccer",
+      "Rocket League",
+      "Football Manager"
+    ],
+    "reponse": 0,
+    "explication": "La série FIFA a été renommée EA Sports FC en 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/FIFA_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "EA Sports"
+    ]
+  },
+  {
+    "id": "jv-3-0017",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel jeu joue-t-on au football avec des voitures ?",
+    "choix": [
+      "Rocket League",
+      "Mario Kart",
+      "Gran Turismo",
+      "Need for Speed"
+    ],
+    "reponse": 0,
+    "explication": "Dans Rocket League, des voitures poussent un énorme ballon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rocket_League",
+    "verif": [
+      "voitures"
+    ]
+  },
+  {
+    "id": "jv-3-0018",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu fait vivre des personnages virtuels dans leur maison, au quotidien ?",
+    "choix": [
+      "Les Sims",
+      "SimCity",
+      "Tetris",
+      "Doom"
+    ],
+    "reponse": 0,
+    "explication": "Les Sims a été créé par Will Wright en 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Sims",
+    "verif": [
+      "Will Wright"
+    ]
+  },
+  {
+    "id": "jv-3-0019",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel jeu bâtit-on et gère-t-on toute une ville ?",
+    "choix": [
+      "SimCity",
+      "Les Sims",
+      "Pac-Man",
+      "Splatoon"
+    ],
+    "reponse": 0,
+    "explication": "SimCity est sorti en 1989.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/SimCity",
+    "verif": [
+      "ville"
+    ]
+  },
+  {
+    "id": "jv-3-0020",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel jeu Nintendo s'affronte-t-on en recouvrant le terrain d'encre ?",
+    "choix": [
+      "Splatoon",
+      "Pikmin",
+      "Metroid",
+      "Kirby"
+    ],
+    "reponse": 0,
+    "explication": "Dans Splatoon, l'équipe qui a encré le plus de terrain gagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Splatoon",
+    "verif": [
+      "encre"
+    ]
+  },
+  {
+    "id": "jv-3-0021",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le premier jeu Super Mario Bros. est sorti en 1985.",
+    "reponse": true,
+    "explication": "Il est sorti sur la NES (Nintendo Entertainment System).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "1985"
+    ]
+  },
+  {
+    "id": "jv-3-0022",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans Pokémon, le type Eau est fort contre le type Feu.",
+    "reponse": true,
+    "explication": "L'eau éteint le feu : les attaques Eau sont super efficaces contre le Feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Type_(Pok%C3%A9mon)",
+    "verif": [
+      "Feu"
+    ]
+  },
+  {
+    "id": "jv-3-0023",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Knuckles est un échidné rouge, ami et parfois rival de Sonic.",
+    "reponse": true,
+    "explication": "Knuckles protège l'Émeraude mère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Knuckles_the_Echidna",
+    "verif": [
+      "échidné"
+    ]
+  },
+  {
+    "id": "jv-3-0024",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Minecraft a été créé par une grande entreprise japonaise.",
+    "reponse": false,
+    "explication": "Il a été créé par le Suédois Markus Persson (« Notch »).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Persson"
+    ]
+  },
+  {
+    "id": "jv-3-0025",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le surnom du créateur de Minecraft, Markus Persson ?",
+    "reponse": "Notch",
+    "explication": "Il a vendu son studio Mojang à Microsoft en 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Markus_Persson",
+    "verif": [
+      "Notch"
+    ]
+  },
+  {
+    "id": "jv-3-0026",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Comment s'appelle le studio suédois qui développe Minecraft ?",
+    "reponse": "Mojang",
+    "variantes": [
+      "Mojang Studios"
+    ],
+    "explication": "Mojang a été racheté par Microsoft en 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mojang_Studios",
+    "verif": [
+      "Minecraft"
+    ]
+  },
+  {
+    "id": "jv-3-0027",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "De combien de carrés est formée chaque pièce de Tetris ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre"
+    ],
+    "explication": "Chaque pièce assemble 4 carrés : « tetra » veut dire quatre en grec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "quatre carrés"
+    ]
+  },
+  {
+    "id": "jv-3-0028",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel fruit les joueurs de Pac-Man ramassent-ils au premier niveau pour gagner des points ?",
+    "choix": [
+      "Une cerise",
+      "Une banane",
+      "Une pomme",
+      "Une fraise"
+    ],
+    "reponse": 0,
+    "explication": "Des fruits bonus apparaissent : la cerise vient en premier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "cerise"
+    ]
+  },
+  {
+    "id": "jv-3-0029",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle série met en scène des Lapins crétins à l'origine dans un jeu Rayman ?",
+    "choix": [
+      "Rayman contre les lapins crétins",
+      "Rayman Origins",
+      "Rayman 2",
+      "Rayman Legends"
+    ],
+    "reponse": 0,
+    "explication": "Les Lapins crétins sont apparus en 2006 dans ce jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rayman_contre_les_lapins_cr%C3%A9tins",
+    "verif": [
+      "2006"
+    ]
+  },
+  {
+    "id": "jv-3-0030",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans Zelda, comment s'appelle le royaume où vit la princesse ?",
+    "choix": [
+      "Hyrule",
+      "Termina",
+      "Koholint",
+      "Kanto"
+    ],
+    "reponse": 0,
+    "explication": "Hyrule est le royaume principal de la série.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hyrule",
+    "verif": [
+      "royaume"
+    ]
+  },
+  {
+    "id": "jv-4-0001",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est considéré comme l'un des tout premiers jeux vidéo commerciaux, sorti en 1972 ?",
+    "choix": [
+      "Pong",
+      "Tetris",
+      "Space Invaders",
+      "Pac-Man"
+    ],
+    "reponse": 0,
+    "explication": "Pong, d'Atari, simule une partie de tennis de table.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pong",
+    "verif": [
+      "1972"
+    ]
+  },
+  {
+    "id": "jv-4-0002",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle entreprise américaine a créé Pong ?",
+    "choix": [
+      "Atari",
+      "Nintendo",
+      "Sega",
+      "Apple"
+    ],
+    "reponse": 0,
+    "explication": "Atari a été fondé par Nolan Bushnell et Ted Dabney.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atari",
+    "verif": [
+      "Bushnell"
+    ]
+  },
+  {
+    "id": "jv-4-0003",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu d'arcade de 1978 défend-on la Terre contre des envahisseurs qui descendent ?",
+    "choix": [
+      "Space Invaders",
+      "Asteroids",
+      "Galaga",
+      "Defender"
+    ],
+    "reponse": 0,
+    "explication": "Space Invaders a été créé par Tomohiro Nishikado chez Taito.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Space_Invaders",
+    "verif": [
+      "Taito"
+    ]
+  },
+  {
+    "id": "jv-4-0004",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui est l'inventeur de Tetris ?",
+    "choix": [
+      "Alekseï Pajitnov",
+      "Shigeru Miyamoto",
+      "Hideo Kojima",
+      "Satoru Iwata"
+    ],
+    "reponse": 0,
+    "explication": "Alekseï Pajitnov l'a programmé à Moscou en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alekse%C3%AF_Pajitnov",
+    "verif": [
+      "Tetris"
+    ]
+  },
+  {
+    "id": "jv-4-0005",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu Mario est-il apparu pour la première fois, sous le nom de Jumpman ?",
+    "choix": [
+      "Donkey Kong",
+      "Super Mario Bros.",
+      "Mario Bros.",
+      "Wrecking Crew"
+    ],
+    "reponse": 0,
+    "explication": "En 1981, il devait sauver une jeune femme d'un gorille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_(jeu_vid%C3%A9o,_1981)",
+    "verif": [
+      "Jumpman"
+    ]
+  },
+  {
+    "id": "jv-4-0006",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle console est la plus vendue de l'histoire ?",
+    "choix": [
+      "La PlayStation 2",
+      "La Wii",
+      "La Game Boy",
+      "La Xbox 360"
+    ],
+    "reponse": 0,
+    "explication": "La PlayStation 2 s'est vendue à plus de 155 millions d'exemplaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation_2",
+    "verif": [
+      "plus vendue"
+    ]
+  },
+  {
+    "id": "jv-4-0007",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la chasseuse de primes héroïne de la série Metroid ?",
+    "choix": [
+      "Samus Aran",
+      "Lara Croft",
+      "Bayonetta",
+      "Peach"
+    ],
+    "reponse": 0,
+    "explication": "Le joueur découvre à la fin du premier Metroid que Samus est une femme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Samus_Aran",
+    "verif": [
+      "Metroid"
+    ]
+  },
+  {
+    "id": "jv-4-0008",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle aventurière archéologue est l'héroïne de Tomb Raider ?",
+    "choix": [
+      "Lara Croft",
+      "Samus Aran",
+      "Jill Valentine",
+      "Aloy"
+    ],
+    "reponse": 0,
+    "explication": "Lara Croft est apparue en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lara_Croft",
+    "verif": [
+      "Tomb Raider"
+    ]
+  },
+  {
+    "id": "jv-4-0009",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle console Sega, sortie à la fin des années 1980, rivalisait avec la Super Nintendo ?",
+    "choix": [
+      "La Mega Drive",
+      "La Dreamcast",
+      "La Saturn",
+      "La Master System"
+    ],
+    "reponse": 0,
+    "explication": "La Mega Drive a popularisé Sonic.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mega_Drive",
+    "verif": [
+      "Sonic"
+    ]
+  },
+  {
+    "id": "jv-4-0010",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 2017 propose d'explorer librement Hyrule, avec Link qui se réveille amnésique ?",
+    "choix": [
+      "Breath of the Wild",
+      "Ocarina of Time",
+      "Twilight Princess",
+      "Skyward Sword"
+    ],
+    "reponse": 0,
+    "explication": "The Legend of Zelda: Breath of the Wild est sorti avec la Switch.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+    "verif": [
+      "2017"
+    ]
+  },
+  {
+    "id": "jv-4-0011",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 1998 sur Nintendo 64 est souvent cité comme l'un des meilleurs jeux de tous les temps ?",
+    "choix": [
+      "The Legend of Zelda: Ocarina of Time",
+      "Super Mario 64",
+      "GoldenEye 007",
+      "Banjo-Kazooie"
+    ],
+    "reponse": 0,
+    "explication": "Ocarina of Time a introduit le ciblage de Link en 3D.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+    "verif": [
+      "1998"
+    ]
+  },
+  {
+    "id": "jv-4-0012",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de 1996 a fait passer Mario en 3D ?",
+    "choix": [
+      "Super Mario 64",
+      "Super Mario World",
+      "Super Mario Sunshine",
+      "Super Mario Galaxy"
+    ],
+    "reponse": 0,
+    "explication": "Super Mario 64 était l'un des premiers jeux de la Nintendo 64.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_64",
+    "verif": [
+      "1996"
+    ]
+  },
+  {
+    "id": "jv-4-0013",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les compétitions professionnelles de jeux vidéo ?",
+    "choix": [
+      "L'e-sport",
+      "Le speedrun",
+      "Le cosplay",
+      "Le retrogaming"
+    ],
+    "reponse": 0,
+    "explication": "L'e-sport remplit des stades avec des tournois de jeux vidéo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sport_%C3%A9lectronique",
+    "verif": [
+      "compétition"
+    ]
+  },
+  {
+    "id": "jv-4-0014",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le fait de finir un jeu le plus vite possible ?",
+    "choix": [
+      "Le speedrun",
+      "Le farming",
+      "Le grinding",
+      "Le modding"
+    ],
+    "reponse": 0,
+    "explication": "Les speedrunners cherchent les chemins les plus rapides, parfois avec des bugs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Speedrun",
+    "verif": [
+      "rapide"
+    ]
+  },
+  {
+    "id": "jv-4-0015",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans les jeux de rôle, que signifie l'abréviation « PV » ?",
+    "choix": [
+      "Points de vie",
+      "Pouvoir volant",
+      "Plein vent",
+      "Personnage vainqueur"
+    ],
+    "reponse": 0,
+    "explication": "Quand les points de vie tombent à zéro, le personnage est vaincu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Point_de_vie",
+    "verif": [
+      "points de vie"
+    ]
+  },
+  {
+    "id": "jv-4-0016",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle entreprise a créé la série Street Fighter et Mega Man ?",
+    "choix": [
+      "Capcom",
+      "Konami",
+      "Namco",
+      "Square Enix"
+    ],
+    "reponse": 0,
+    "explication": "Capcom est un éditeur japonais fondé en 1979.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capcom",
+    "verif": [
+      "Megaman",
+      "Street Fighter"
+    ]
+  },
+  {
+    "id": "jv-4-0017",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle série de Square Enix est célèbre pour ses Chocobos et ses cristaux ?",
+    "choix": [
+      "Final Fantasy",
+      "Dragon Quest",
+      "Kingdom Hearts",
+      "Chrono Trigger"
+    ],
+    "reponse": 0,
+    "explication": "Final Fantasy est née en 1987.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Final_Fantasy",
+    "verif": [
+      "Chocobo"
+    ]
+  },
+  {
+    "id": "jv-4-0018",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel éditeur a publié le premier jeu Rayman en 1995 ?",
+    "choix": [
+      "Ubisoft",
+      "Nintendo",
+      "Sega",
+      "Infogrames"
+    ],
+    "reponse": 0,
+    "explication": "Rayman est sorti en 1995 chez Ubisoft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rayman_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1995"
+    ]
+  },
+  {
+    "id": "jv-4-0019",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu indépendant cultive-t-on une ferme héritée de son grand-père ?",
+    "choix": [
+      "Stardew Valley",
+      "Hollow Knight",
+      "Celeste",
+      "Terraria"
+    ],
+    "reponse": 0,
+    "explication": "Stardew Valley a été créé par une seule personne, Eric Barone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stardew_Valley",
+    "verif": [
+      "Eric Barone"
+    ]
+  },
+  {
+    "id": "jv-4-0020",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu un insecte chevalier explore-t-il le royaume souterrain d'Hallownest ?",
+    "choix": [
+      "Hollow Knight",
+      "Ori",
+      "Cuphead",
+      "Celeste"
+    ],
+    "reponse": 0,
+    "explication": "Hollow Knight est développé par le studio australien Team Cherry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hollow_Knight",
+    "verif": [
+      "Hallownest"
+    ]
+  },
+  {
+    "id": "jv-4-0021",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel jeu de plateforme raconte l'ascension d'une montagne par Madeline ?",
+    "choix": [
+      "Celeste",
+      "Journey",
+      "Limbo",
+      "Inside"
+    ],
+    "reponse": 0,
+    "explication": "Celeste est sorti en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Celeste_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Madeline"
+    ]
+  },
+  {
+    "id": "jv-4-0022",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le studio japonais Game Freak développe les principaux jeux Pokémon.",
+    "reponse": true,
+    "explication": "Game Freak a été fondé par Satoshi Tajiri.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Freak",
+    "verif": [
+      "Tajiri"
+    ]
+  },
+  {
+    "id": "jv-4-0023",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La Nintendo 64 tire son nom de ses 64 boutons.",
+    "reponse": false,
+    "explication": "Le 64 vient de son processeur 64 bits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_64",
+    "verif": [
+      "64 bits"
+    ]
+  },
+  {
+    "id": "jv-4-0024",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le premier jeu Pokémon est sorti sur Game Boy.",
+    "reponse": true,
+    "explication": "Pokémon Rouge et Vert sont sortis en 1996 au Japon sur Game Boy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Rouge_et_Bleu",
+    "verif": [
+      "Game Boy"
+    ]
+  },
+  {
+    "id": "jv-4-0025",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le prénom du créateur de Pokémon, Tajiri ?",
+    "reponse": "Satoshi",
+    "explication": "Satoshi Tajiri adorait collectionner les insectes enfant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satoshi_Tajiri",
+    "verif": [
+      "insectes"
+    ]
+  },
+  {
+    "id": "jv-4-0026",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "En quelle année est sortie la première PlayStation au Japon ?",
+    "reponse": "1994",
+    "explication": "Elle est sortie en décembre 1994 au Japon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation",
+    "verif": [
+      "1994"
+    ]
+  },
+  {
+    "id": "jv-4-0027",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Comment s'appelle le jeu bac à sable concurrent de Minecraft, en 2D, sorti en 2011 ?",
+    "reponse": "Terraria",
+    "explication": "Terraria mélange exploration, construction et combats.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terraria",
+    "verif": [
+      "2011"
+    ]
+  },
+  {
+    "id": "jv-4-0028",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle le rival de Mario, habillé en jaune et violet ?",
+    "choix": [
+      "Wario",
+      "Waluigi",
+      "Toad",
+      "Daisy"
+    ],
+    "reponse": 0,
+    "explication": "Wario est l'anti-Mario, apparu en 1992.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wario",
+    "verif": [
+      "1992"
+    ]
+  },
+  {
+    "id": "jv-4-0029",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel jeu musical joue-t-on de la guitare avec une manette en forme de guitare ?",
+    "choix": [
+      "Guitar Hero",
+      "Just Dance",
+      "SingStar",
+      "Rock Band Lego"
+    ],
+    "reponse": 0,
+    "explication": "Guitar Hero est sorti en 2005.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guitar_Hero",
+    "verif": [
+      "2005"
+    ]
+  },
+  {
+    "id": "jv-4-0030",
+    "theme": "jeux-video",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans Super Mario 3D World, en quoi Mario se transforme-t-il grâce à la super cloche ?",
+    "choix": [
+      "En chat",
+      "En raton laveur",
+      "En grenouille",
+      "En abeille"
+    ],
+    "reponse": 0,
+    "explication": "La super cloche transforme Mario en Mario chat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_3D_World",
+    "verif": [
+      "chat"
+    ]
+  },
+  {
+    "id": "jv-5-0001",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1962, créé au MIT, est l'un des premiers jeux vidéo de l'histoire ?",
+    "choix": [
+      "Spacewar!",
+      "Pong",
+      "Tennis for Two",
+      "OXO"
+    ],
+    "reponse": 0,
+    "explication": "Spacewar! tournait sur un ordinateur PDP-1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spacewar%21",
+    "verif": [
+      "PDP-1"
+    ]
+  },
+  {
+    "id": "jv-5-0002",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien a créé « Tennis for Two » en 1958, sur un oscilloscope ?",
+    "choix": [
+      "William Higinbotham",
+      "Nolan Bushnell",
+      "Ralph Baer",
+      "Steve Russell"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu était présenté aux visiteurs du laboratoire de Brookhaven.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis_for_Two",
+    "verif": [
+      "Higinbotham"
+    ]
+  },
+  {
+    "id": "jv-5-0003",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la première console de salon de l'histoire, sortie en 1972 ?",
+    "choix": [
+      "Magnavox Odyssey",
+      "Atari 2600",
+      "Intellivision",
+      "ColecoVision"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été conçue par Ralph Baer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magnavox_Odyssey",
+    "verif": [
+      "Ralph Baer"
+    ]
+  },
+  {
+    "id": "jv-5-0004",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur est surnommé « le père du jeu vidéo » pour avoir conçu la première console de salon ?",
+    "choix": [
+      "Ralph Baer",
+      "Nolan Bushnell",
+      "Gunpei Yokoi",
+      "John Carmack"
+    ],
+    "reponse": 0,
+    "explication": "Ralph Baer a inventé la « Brown Box », devenue la Magnavox Odyssey.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ralph_Baer",
+    "verif": [
+      "Brown Box"
+    ]
+  },
+  {
+    "id": "jv-5-0005",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur de Nintendo a conçu la Game Boy et les Game & Watch ?",
+    "choix": [
+      "Gunpei Yokoi",
+      "Satoru Iwata",
+      "Shigeru Miyamoto",
+      "Masahiro Sakurai"
+    ],
+    "reponse": 0,
+    "explication": "Gunpei Yokoi prônait la « pensée latérale sur une technologie éprouvée ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gunpei_Yokoi",
+    "verif": [
+      "Game Boy"
+    ]
+  },
+  {
+    "id": "jv-5-0006",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le krach du marché du jeu vidéo américain de 1983 ?",
+    "choix": [
+      "Le krach du jeu vidéo de 1983",
+      "Le bug de l'an 2000",
+      "La guerre des consoles",
+      "L'hiver de l'IA"
+    ],
+    "reponse": 0,
+    "explication": "Trop de jeux de mauvaise qualité ont fait s'effondrer le marché.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krach_du_jeu_vid%C3%A9o_de_1983",
+    "verif": [
+      "1983"
+    ]
+  },
+  {
+    "id": "jv-5-0007",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu Atari de 1982, inspiré d'un film de Spielberg, est associé à ce krach, au point d'être enterré dans le désert ?",
+    "choix": [
+      "E.T. l'extra-terrestre",
+      "Raiders of the Lost Ark",
+      "Jaws",
+      "Pac-Man"
+    ],
+    "reponse": 0,
+    "explication": "Des cartouches ont été retrouvées en 2014 dans une décharge du Nouveau-Mexique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Nouveau-Mexique"
+    ]
+  },
+  {
+    "id": "jv-5-0008",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1993 d'id Software a popularisé le jeu de tir à la première personne ?",
+    "choix": [
+      "Doom",
+      "Quake",
+      "Half-Life",
+      "Wolfenstein 3D"
+    ],
+    "reponse": 0,
+    "explication": "Doom a été créé par John Carmack et John Romero.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Doom_(jeu_vid%C3%A9o,_1993)",
+    "verif": [
+      "Carmack"
+    ]
+  },
+  {
+    "id": "jv-5-0009",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur lyonnais a pris le nom d'Atari en 2003 ?",
+    "choix": [
+      "Infogrames",
+      "Ubisoft",
+      "Cryo",
+      "Delphine Software"
+    ],
+    "reponse": 0,
+    "explication": "Infogrames a pris le nom d'Atari en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atari_SA",
+    "verif": [
+      "Infogrames"
+    ]
+  },
+  {
+    "id": "jv-5-0010",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu français de Delphine Software, sorti en 1991, raconte la fuite d'un scientifique sur une planète extraterrestre ?",
+    "choix": [
+      "Another World",
+      "Flashback",
+      "Alone in the Dark",
+      "Dune"
+    ],
+    "reponse": 0,
+    "explication": "Another World a été créé presque seul par Éric Chahi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Another_World_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Éric Chahi"
+    ]
+  },
+  {
+    "id": "jv-5-0011",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu français de 1992 est considéré comme le premier « survival horror » en 3D ?",
+    "choix": [
+      "Alone in the Dark",
+      "Another World",
+      "Little Big Adventure",
+      "Dune"
+    ],
+    "reponse": 0,
+    "explication": "Il a été créé par Frédérick Raynal chez Infogrames.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alone_in_the_Dark_(jeu_vid%C3%A9o,_1992)",
+    "verif": [
+      "Raynal"
+    ]
+  },
+  {
+    "id": "jv-5-0012",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur japonais est à l'origine de la série Metal Gear ?",
+    "choix": [
+      "Hideo Kojima",
+      "Shigeru Miyamoto",
+      "Hironobu Sakaguchi",
+      "Yuji Naka"
+    ],
+    "reponse": 0,
+    "explication": "Le premier Metal Gear est sorti en 1987.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hideo_Kojima",
+    "verif": [
+      "Metal Gear"
+    ]
+  },
+  {
+    "id": "jv-5-0013",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur a créé la série Final Fantasy ?",
+    "choix": [
+      "Hironobu Sakaguchi",
+      "Yuji Horii",
+      "Tetsuya Nomura",
+      "Akira Toriyama"
+    ],
+    "reponse": 0,
+    "explication": "Le premier Final Fantasy est sorti en 1987.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hironobu_Sakaguchi",
+    "verif": [
+      "Final Fantasy"
+    ]
+  },
+  {
+    "id": "jv-5-0014",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur de Dragon Ball a dessiné les personnages de Dragon Quest ?",
+    "choix": [
+      "Akira Toriyama",
+      "Eiichirō Oda",
+      "Osamu Tezuka",
+      "Hayao Miyazaki"
+    ],
+    "reponse": 0,
+    "explication": "Akira Toriyama a dessiné les monstres et héros de Dragon Quest.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Akira_Toriyama",
+    "verif": [
+      "Dragon Quest"
+    ]
+  },
+  {
+    "id": "jv-5-0015",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle était la console de salon de Nintendo sortie en 2001, au format cube ?",
+    "choix": [
+      "La GameCube",
+      "La Nintendo 64",
+      "La Wii U",
+      "Le Virtual Boy"
+    ],
+    "reponse": 0,
+    "explication": "La GameCube utilisait des mini-DVD.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/GameCube",
+    "verif": [
+      "2001"
+    ]
+  },
+  {
+    "id": "jv-5-0016",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console de Nintendo à affichage rouge et noir, sortie en 1995, a été un échec commercial ?",
+    "choix": [
+      "Le Virtual Boy",
+      "La Game Boy Color",
+      "La Wii U",
+      "Le 64DD"
+    ],
+    "reponse": 0,
+    "explication": "Le Virtual Boy affichait des images en 3D stéréoscopique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Virtual_Boy",
+    "verif": [
+      "1995"
+    ]
+  },
+  {
+    "id": "jv-5-0017",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle a été la dernière console de salon de Sega, arrêtée en 2001 ?",
+    "choix": [
+      "La Dreamcast",
+      "La Saturn",
+      "La Mega Drive",
+      "La Game Gear"
+    ],
+    "reponse": 0,
+    "explication": "Après la Dreamcast, Sega est devenu éditeur de jeux pour les autres consoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dreamcast",
+    "verif": [
+      "2001"
+    ]
+  },
+  {
+    "id": "jv-5-0018",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu de 1985 de Nintendo trouve-t-on le « monde -1 », un bug célèbre ?",
+    "choix": [
+      "Super Mario Bros.",
+      "The Legend of Zelda",
+      "Metroid",
+      "Excitebike"
+    ],
+    "reponse": 0,
+    "explication": "Ce niveau sous-marin infini s'atteint grâce à un bug dans le monde 1-2.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "Minus World"
+    ]
+  },
+  {
+    "id": "jv-5-0019",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de stratégie de Sid Meier propose de faire évoluer une société de la préhistoire à l'ère spatiale ?",
+    "choix": [
+      "Civilization",
+      "Age of Empires",
+      "StarCraft",
+      "Total War"
+    ],
+    "reponse": 0,
+    "explication": "Le premier Civilization est sorti en 1991.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Civilization_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Sid Meier"
+    ]
+  },
+  {
+    "id": "jv-5-0020",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du moteur de jeu développé par Epic Games, utilisé pour Fortnite ?",
+    "choix": [
+      "Unreal Engine",
+      "Unity",
+      "Source",
+      "Frostbite"
+    ],
+    "reponse": 0,
+    "explication": "L'Unreal Engine est apparu en 1998 avec le jeu Unreal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Unreal_Engine",
+    "verif": [
+      "Epic Games"
+    ]
+  },
+  {
+    "id": "jv-5-0021",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel président de Nintendo a dit : « Sur ma carte de visite, je suis président. Dans ma tête, je suis développeur » ?",
+    "choix": [
+      "Satoru Iwata",
+      "Hiroshi Yamauchi",
+      "Shuntaro Furukawa",
+      "Reggie Fils-Aimé"
+    ],
+    "reponse": 0,
+    "explication": "Satoru Iwata a dirigé Nintendo de 2002 à 2015.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satoru_Iwata",
+    "verif": [
+      "2002"
+    ]
+  },
+  {
+    "id": "jv-5-0022",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Nintendo a été fondé au XIXe siècle pour fabriquer des cartes à jouer.",
+    "reponse": true,
+    "explication": "Fondée en 1889, l'entreprise fabriquait des cartes hanafuda.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo",
+    "verif": [
+      "hanafuda"
+    ]
+  },
+  {
+    "id": "jv-5-0023",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le jeu Pong a été créé par Sony.",
+    "reponse": false,
+    "explication": "Pong a été créé par Atari en 1972.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pong",
+    "verif": [
+      "Atari"
+    ]
+  },
+  {
+    "id": "jv-5-0024",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le jeu vidéo est parfois appelé le « dixième art ».",
+    "reponse": true,
+    "explication": "Il est souvent présenté comme le dixième art.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Classification_des_arts",
+    "verif": [
+      "dixième"
+    ]
+  },
+  {
+    "id": "jv-5-0025",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle entreprise a été fondée par Nolan Bushnell et Ted Dabney en 1972 ?",
+    "reponse": "Atari",
+    "explication": "Atari a lancé Pong la même année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atari",
+    "verif": [
+      "Bushnell"
+    ]
+  },
+  {
+    "id": "jv-5-0026",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "En quelle année a été fondé Nintendo ?",
+    "reponse": "1889",
+    "explication": "Nintendo a été fondé à Kyoto par Fusajiro Yamauchi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo",
+    "verif": [
+      "1889"
+    ]
+  },
+  {
+    "id": "jv-5-0027",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle le studio de Michel Ancel qui a développé Beyond Good & Evil ?",
+    "reponse": "Ubisoft Montpellier",
+    "variantes": [
+      "Ubisoft"
+    ],
+    "explication": "Beyond Good & Evil est sorti en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beyond_Good_and_Evil",
+    "verif": [
+      "Ubisoft Montpellier"
+    ]
+  },
+  {
+    "id": "jv-5-0028",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2004 de Blizzard est devenu le jeu de rôle en ligne massivement multijoueur le plus célèbre ?",
+    "choix": [
+      "World of Warcraft",
+      "Diablo II",
+      "EverQuest",
+      "Guild Wars"
+    ],
+    "reponse": 0,
+    "explication": "World of Warcraft a compté plus de 12 millions d'abonnés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/World_of_Warcraft",
+    "verif": [
+      "Blizzard"
+    ]
+  },
+  {
+    "id": "jv-5-0029",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 2017 a remporté le prix du jeu de l'année aux Game Awards, face à Super Mario Odyssey ?",
+    "choix": [
+      "The Legend of Zelda: Breath of the Wild",
+      "Horizon Zero Dawn",
+      "Persona 5",
+      "PlayerUnknown's Battlegrounds"
+    ],
+    "reponse": 0,
+    "explication": "Breath of the Wild a été sacré meilleur jeu de 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Game_Awards_2017",
+    "verif": [
+      "Breath of the Wild"
+    ]
+  },
+  {
+    "id": "jv-5-0030",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage de Capcom est un robot bleu qui récupère les armes de ses ennemis ?",
+    "choix": [
+      "Mega Man",
+      "Astro Boy",
+      "Bomberman",
+      "Robo"
+    ],
+    "reponse": 0,
+    "explication": "Mega Man s'appelle Rockman au Japon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mega_Man_(personnage)",
+    "verif": [
+      "Rockman"
+    ]
+  }
+]

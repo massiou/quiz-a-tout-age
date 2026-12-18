@@ -1,0 +1,3704 @@
+[
+  {
+    "id": "div-1-0001",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un ballon rond et des buts ?",
+    "choix": [
+      "Le football",
+      "Le tennis",
+      "Le judo"
+    ],
+    "reponse": 0,
+    "explication": "Au football, on marque en envoyant le ballon dans le but.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "ballon",
+      "buts"
+    ]
+  },
+  {
+    "id": "div-2-0001",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
+    "choix": [
+      "9",
+      "11",
+      "15"
+    ],
+    "reponse": 1,
+    "explication": "11 joueurs, dont le gardien de but.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "onze joueurs"
+    ]
+  },
+  {
+    "id": "div-2-0004",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle course cycliste traverse la France chaque été ?",
+    "choix": [
+      "Le Tour de France",
+      "Le Dakar",
+      "Les 24 Heures du Mans"
+    ],
+    "reponse": 0,
+    "explication": "Le Tour de France existe depuis 1903.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France"
+  },
+  {
+    "id": "div-3-0002",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+    "choix": [
+      "2 ans",
+      "3 ans",
+      "4 ans",
+      "5 ans"
+    ],
+    "reponse": 2,
+    "explication": "Tous les 4 ans, comme les Jeux d'hiver, en décalé de 2 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9",
+    "verif": [
+      "quatre ans"
+    ]
+  },
+  {
+    "id": "div-3-0005",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Au tennis, le point qui suit 15 s'appelle 30.",
+    "reponse": true,
+    "explication": "On compte 15, 30, puis 40.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "15",
+      "30",
+      "40"
+    ]
+  },
+  {
+    "id": "div-4-0002",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de points vaut un essai au rugby à XV ?",
+    "choix": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "reponse": 2,
+    "explication": "Un essai vaut 5 points, la transformation en ajoute 2.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Essai_(rugby_%C3%A0_XV)",
+    "verif": [
+      "cinq points"
+    ]
+  },
+  {
+    "id": "div-4-0005",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes en 1896.",
+    "reponse": true,
+    "explication": "À l'initiative de Pierre de Coubertin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
+    "verif": [
+      "Athènes",
+      "1896"
+    ]
+  },
+  {
+    "id": "div-3-0006",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?",
+    "reponse": "5",
+    "variantes": [
+      "cinq"
+    ],
+    "explication": "5 joueurs par équipe sur le terrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "cinq joueurs"
+    ]
+  },
+  {
+    "id": "div-4-0006",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Dans quel pays sont nés les Jeux olympiques antiques ?",
+    "reponse": "Grèce",
+    "explication": "À Olympie, en Grèce, dès 776 av. J.-C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
+    "verif": [
+      "Grèce",
+      "Olympie"
+    ]
+  },
+  {
+    "id": "div-1-0013",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport se joue avec une raquette et une petite balle jaune ?",
+    "choix": [
+      "Le tennis",
+      "Le football",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Au tennis, on frappe la balle au-dessus du filet.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "raquette"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0014",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport doit-on nager ?",
+    "choix": [
+      "La natation",
+      "Le judo",
+      "Le vélo"
+    ],
+    "reponse": 0,
+    "explication": "La natation se pratique dans l'eau.",
+    "source": "https://fr.wikipedia.org/wiki/Natation",
+    "verif": [
+      "nager"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0016",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de roues a un vélo ?",
+    "choix": [
+      "2",
+      "3",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Le tricycle en a trois.",
+    "source": "https://fr.wikipedia.org/wiki/Bicyclette",
+    "verif": [
+      "deux roues"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0022",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de joueurs y a-t-il dans un match de tennis en simple ?",
+    "choix": [
+      "2",
+      "4",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Un contre un.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "simple"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0034",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel ballon est ovale ?",
+    "choix": [
+      "Le ballon de rugby",
+      "Le ballon de football",
+      "Le ballon de basket"
+    ],
+    "reponse": 0,
+    "explication": "Le ballon de rugby est ovale.",
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "ovale"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0011",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs a une équipe de rugby à XV sur le terrain ?",
+    "choix": [
+      "15",
+      "11",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Le nom l'indique : quinze.",
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "quinze joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0012",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on des paniers ?",
+    "choix": [
+      "Le basket-ball",
+      "Le volley-ball",
+      "Le handball"
+    ],
+    "reponse": 0,
+    "explication": "On marque en lançant le ballon dans le panier.",
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "panier"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0013",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport se pratique sur la glace avec une crosse et un palet ?",
+    "choix": [
+      "Le hockey sur glace",
+      "Le curling",
+      "Le patinage"
+    ],
+    "reponse": 0,
+    "explication": "Le palet est en caoutchouc.",
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+    "verif": [
+      "palet"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0026",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le judo est un sport né au Japon.",
+    "reponse": true,
+    "explication": "Fondé par Jigoro Kano en 1882.",
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "Japon"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0027",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de points vaut un but au football ?",
+    "choix": [
+      "1",
+      "2",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Chaque but compte pour un point.",
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "but"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0030",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la couleur du maillot du leader du Tour de France ?",
+    "choix": [
+      "Jaune",
+      "Vert",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "Le maillot jaune.",
+    "source": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+    "verif": [
+      "Tour de France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0033",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de joueurs a une équipe de volley-ball sur le terrain ?",
+    "choix": [
+      "6",
+      "5",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs de chaque côté du filet.",
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "six joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0013",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays sont nés les Jeux olympiques modernes ?",
+    "choix": [
+      "En Grèce (Athènes, 1896)",
+      "En France",
+      "Aux États-Unis",
+      "En Angleterre"
+    ],
+    "reponse": 0,
+    "explication": "Relancés à l'initiative de Pierre de Coubertin.",
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
+    "verif": [
+      "Athènes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0014",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'anneaux compte le drapeau olympique ?",
+    "choix": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Cinq anneaux entrelacés.",
+    "source": "https://fr.wikipedia.org/wiki/Anneaux_olympiques",
+    "verif": [
+      "cinq anneaux"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0015",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel tournoi de tennis se joue sur terre battue à Paris ?",
+    "choix": [
+      "Roland-Garros",
+      "Wimbledon",
+      "L'US Open",
+      "L'Open d'Australie"
+    ],
+    "reponse": 0,
+    "explication": "Il a lieu chaque année fin mai.",
+    "source": "https://fr.wikipedia.org/wiki/Internationaux_de_France_de_tennis",
+    "verif": [
+      "terre battue"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0016",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+    "choix": [
+      "Sur gazon",
+      "Sur terre battue",
+      "Sur dur",
+      "Sur moquette"
+    ],
+    "reponse": 0,
+    "explication": "C'est le plus ancien tournoi de tennis.",
+    "source": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+    "verif": [
+      "gazon"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0017",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays a gagné la Coupe du monde de football 2018 ?",
+    "choix": [
+      "La France",
+      "Le Brésil",
+      "L'Allemagne",
+      "La Croatie"
+    ],
+    "reponse": 0,
+    "explication": "Victoire 4-2 contre la Croatie en finale.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018",
+    "verif": [
+      "France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0018",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays a gagné la Coupe du monde de football 1998 ?",
+    "choix": [
+      "La France",
+      "Le Brésil",
+      "L'Italie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Victoire 3-0 contre le Brésil au Stade de France.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
+    "verif": [
+      "France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0019",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de temps dure un match de football (hors prolongations) ?",
+    "choix": [
+      "90 minutes",
+      "60 minutes",
+      "120 minutes",
+      "45 minutes"
+    ],
+    "reponse": 0,
+    "explication": "Deux mi-temps de 45 minutes.",
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "90 minutes"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0028",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le marathon mesure environ 42 km.",
+    "reponse": true,
+    "explication": "Exactement 42,195 km.",
+    "source": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+    "verif": [
+      "42,195"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0030",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?",
+    "choix": [
+      "L'escrime",
+      "Le judo",
+      "La boxe",
+      "Le tir à l'arc"
+    ],
+    "reponse": 0,
+    "explication": "Trois armes, trois disciplines.",
+    "source": "https://fr.wikipedia.org/wiki/Escrime",
+    "verif": [
+      "fleuret"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0033",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de joueurs une équipe de handball a-t-elle sur le terrain ?",
+    "choix": [
+      "7",
+      "6",
+      "11",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs de champ et un gardien.",
+    "source": "https://fr.wikipedia.org/wiki/Handball",
+    "verif": [
+      "sept joueurs"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0017",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel athlète jamaïcain détient le record du monde du 100 m ?",
+    "choix": [
+      "Usain Bolt",
+      "Carl Lewis",
+      "Asafa Powell",
+      "Yohan Blake"
+    ],
+    "reponse": 0,
+    "explication": "9 s 58 en 2009 à Berlin.",
+    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "verif": [
+      "9 s 58"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0018",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quelle ville ont eu lieu les Jeux olympiques d'été de 2024 ?",
+    "choix": [
+      "Paris",
+      "Los Angeles",
+      "Tokyo",
+      "Londres"
+    ],
+    "reponse": 0,
+    "explication": "Paris a accueilli les Jeux pour la troisième fois.",
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2024",
+    "verif": [
+      "Paris"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0019",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel nageur américain détient le record de médailles d'or olympiques ?",
+    "choix": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Ian Thorpe"
+    ],
+    "reponse": 0,
+    "explication": "23 médailles d'or.",
+    "source": "https://fr.wikipedia.org/wiki/Michael_Phelps",
+    "verif": [
+      "23 d'or"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0020",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on au Tour de France ?",
+    "choix": [
+      "Le cyclisme",
+      "La course à pied",
+      "L'aviron",
+      "La voile"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1903.",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "cyclisme"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0021",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de grands tournois forment le « Grand Chelem » au tennis ?",
+    "choix": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Open d'Australie, Roland-Garros, Wimbledon, US Open.",
+    "source": "https://fr.wikipedia.org/wiki/Grand_Chelem_de_tennis",
+    "verif": [
+      "quatre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0032",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le rôle du « libéro » au volley-ball ?",
+    "choix": [
+      "Joueur défensif qui ne peut pas attaquer au-dessus du filet",
+      "Capitaine obligatoire",
+      "Arbitre",
+      "Joueur qui sert toujours"
+    ],
+    "reponse": 0,
+    "explication": "Il porte un maillot de couleur différente.",
+    "source": "https://fr.wikipedia.org/wiki/Lib%C3%A9ro_(volley-ball)",
+    "verif": [
+      "défense"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0033",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom de l'épreuve combinant natation, vélo et course à pied ?",
+    "choix": [
+      "Le triathlon",
+      "Le décathlon",
+      "Le pentathlon moderne",
+      "Le biathlon"
+    ],
+    "reponse": 0,
+    "explication": "Au programme olympique depuis 2000.",
+    "source": "https://fr.wikipedia.org/wiki/Triathlon",
+    "verif": [
+      "natation"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0021",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a remporté le plus de Coupes du monde de football masculines ?",
+    "choix": [
+      "Le Brésil",
+      "L'Allemagne",
+      "L'Italie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Cinq titres (1958, 1962, 1970, 1994, 2002).",
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_du_Br%C3%A9sil_de_football",
+    "verif": [
+      "cinq"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0022",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de water-polo dans l'eau ?",
+    "choix": [
+      "7",
+      "6",
+      "5",
+      "11"
+    ],
+    "reponse": 0,
+    "explication": "Six joueurs et un gardien.",
+    "source": "https://fr.wikipedia.org/wiki/Water-polo",
+    "verif": [
+      "sept"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0023",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course automobile se dispute chaque année dans la Sarthe ?",
+    "choix": [
+      "Les 24 Heures du Mans",
+      "Le Grand Prix de Monaco",
+      "Le rallye Monte-Carlo",
+      "Le Dakar"
+    ],
+    "reponse": 0,
+    "explication": "Créée en 1923.",
+    "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
+    "verif": [
+      "1923"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0032",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel art martial japonais se pratique avec des sabres en bambou ?",
+    "choix": [
+      "Le kendo",
+      "Le karaté",
+      "L'aïkido",
+      "Le sumo"
+    ],
+    "reponse": 0,
+    "explication": "Le sabre de bambou s'appelle le shinai.",
+    "source": "https://fr.wikipedia.org/wiki/Kendo",
+    "verif": [
+      "shinai"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0033",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du trophée de la Coupe du monde de rugby ?",
+    "choix": [
+      "Le trophée Webb-Ellis",
+      "La coupe Davis",
+      "La coupe Stanley",
+      "Le trophée Jules-Rimet"
+    ],
+    "reponse": 0,
+    "explication": "Du nom de William Webb Ellis, inventeur légendaire du rugby.",
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV",
+    "verif": [
+      "Webb Ellis"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0038",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la planche à roulettes ?",
+    "choix": [
+      "Le skateboard",
+      "La trottinette",
+      "Le vélo"
+    ],
+    "reponse": 0,
+    "explication": "On dit aussi « planche à roulettes ».",
+    "source": "https://fr.wikipedia.org/wiki/Skateboard",
+    "verif": [
+      "planche"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0039",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on du slalom sur la neige ?",
+    "choix": [
+      "Le ski",
+      "Le tennis",
+      "Le judo"
+    ],
+    "reponse": 0,
+    "explication": "Le skieur passe entre des portes.",
+    "source": "https://fr.wikipedia.org/wiki/Ski_alpin",
+    "verif": [
+      "slalom"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0050",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quoi glisse-t-on avec ces patins ?",
+    "image": "⛸️",
+    "choix": [
+      "Sur la glace",
+      "Sur le sable",
+      "Dans l'eau"
+    ],
+    "reponse": 0,
+    "explication": "Les patins ont une lame en métal qui glisse sur la glace.",
+    "source": "https://fr.wikipedia.org/wiki/Patinage_sur_glace",
+    "verif": [
+      "glace"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0051",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi joue-t-on au ping-pong ?",
+    "choix": [
+      "Une raquette et une petite balle",
+      "Un ballon de football",
+      "Une crosse"
+    ],
+    "reponse": 0,
+    "explication": "Le vrai nom du ping-pong est le tennis de table.",
+    "source": "https://fr.wikipedia.org/wiki/Tennis_de_table",
+    "verif": [
+      "raquette"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-1-0053",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au football, le gardien de but peut prendre le ballon avec les mains dans sa surface.",
+    "reponse": true,
+    "explication": "C'est le seul joueur qui en a le droit.",
+    "source": "https://fr.wikipedia.org/wiki/Gardien_de_but_(football)",
+    "verif": [
+      "mains"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0042",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au tennis, comment appelle-t-on le coup qui met la balle en jeu ?",
+    "choix": [
+      "Le service",
+      "Le smash",
+      "Le revers"
+    ],
+    "reponse": 0,
+    "explication": "Le joueur a droit à deux essais.",
+    "source": "https://fr.wikipedia.org/wiki/Service_(tennis)",
+    "verif": [
+      "balle"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0043",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport porte-t-on un kimono et une ceinture de couleur ?",
+    "choix": [
+      "Le judo",
+      "Le football",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "La ceinture noire est réservée aux plus forts.",
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "ceinture"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0044",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport consiste à sauter des obstacles à cheval ?",
+    "choix": [
+      "Le saut d'obstacles",
+      "Le rugby",
+      "La boxe"
+    ],
+    "reponse": 0,
+    "explication": "C'est une discipline de l'équitation.",
+    "source": "https://fr.wikipedia.org/wiki/Saut_d'obstacles",
+    "verif": [
+      "cheval"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0045",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au basket, combien vaut un panier marqué de loin, derrière la ligne ?",
+    "choix": [
+      "3 points",
+      "2 points",
+      "1 point"
+    ],
+    "reponse": 0,
+    "explication": "Les autres paniers valent 2 points, les lancers francs 1.",
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "trois points"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-2-0052",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Tour de France se court à pied.",
+    "reponse": false,
+    "explication": "C'est une course cycliste, à vélo.",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "cycliste"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0042",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport frappe-t-on un volant avec une raquette ?",
+    "choix": [
+      "Le badminton",
+      "Le squash",
+      "Le tennis",
+      "Le ping-pong"
+    ],
+    "reponse": 0,
+    "explication": "Le volant est garni de plumes ou de plastique.",
+    "source": "https://fr.wikipedia.org/wiki/Badminton",
+    "verif": [
+      "volant"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0043",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de trous compte un parcours de golf standard ?",
+    "choix": [
+      "18",
+      "9",
+      "12",
+      "24"
+    ],
+    "reponse": 0,
+    "explication": "Les joueurs essaient de faire le moins de coups possible.",
+    "source": "https://fr.wikipedia.org/wiki/Golf",
+    "verif": [
+      "18 trous"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0044",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays le rugby est-il né ?",
+    "choix": [
+      "L'Angleterre",
+      "La France",
+      "La Nouvelle-Zélande",
+      "L'Australie"
+    ],
+    "reponse": 0,
+    "explication": "Il tire son nom de l'école de Rugby, en Angleterre.",
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "Angleterre"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-3-0052",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les Jeux olympiques d'hiver ont lieu la même année que ceux d'été.",
+    "reponse": false,
+    "explication": "Depuis 1994, ils ont lieu deux ans après les Jeux d'été.",
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver",
+    "verif": [
+      "1994"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0046",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel joueur de tennis a remporté Roland-Garros 14 fois ?",
+    "choix": [
+      "Rafael Nadal",
+      "Roger Federer",
+      "Novak Djokovic",
+      "Carlos Alcaraz"
+    ],
+    "reponse": 0,
+    "explication": "On le surnommait le « roi de la terre battue ».",
+    "source": "https://fr.wikipedia.org/wiki/Rafael_Nadal",
+    "verif": [
+      "Roland-Garros"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0047",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel footballeur français a reçu le Ballon d'or en 1998 ?",
+    "choix": [
+      "Zinédine Zidane",
+      "Michel Platini",
+      "Thierry Henry",
+      "Jean-Pierre Papin"
+    ],
+    "reponse": 0,
+    "explication": "L'année où la France a gagné sa première Coupe du monde.",
+    "source": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
+    "verif": [
+      "Ballon d'or",
+      "1998"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0048",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel cycliste a été le premier à gagner cinq fois le Tour de France ?",
+    "choix": [
+      "Jacques Anquetil",
+      "Eddy Merckx",
+      "Bernard Hinault",
+      "Miguel Indurain"
+    ],
+    "reponse": 0,
+    "explication": "Il a gagné en 1957, puis de 1961 à 1964.",
+    "source": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
+    "verif": [
+      "Tour de France"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0049",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel pays le basket-ball a-t-il été inventé ?",
+    "choix": [
+      "Aux États-Unis",
+      "Au Canada",
+      "En France",
+      "En Angleterre"
+    ],
+    "reponse": 0,
+    "explication": "James Naismith l'a inventé en 1891 à Springfield, dans le Massachusetts.",
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "Naismith"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-4-0051",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "L'arrivée du Tour de France a traditionnellement lieu sur les Champs-Élysées.",
+    "reponse": true,
+    "explication": "Depuis 1975, à quelques exceptions près, comme Nice en 2024.",
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "Champs-Élysées"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0050",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle athlète française a gagné le 200 m et le 400 m aux Jeux d'Atlanta en 1996 ?",
+    "choix": [
+      "Marie-José Pérec",
+      "Christine Arron",
+      "Muriel Hurtis",
+      "Eunice Barber"
+    ],
+    "reponse": 0,
+    "explication": "Elle avait déjà gagné le 400 m à Barcelone en 1992.",
+    "source": "https://fr.wikipedia.org/wiki/Marie-Jos%C3%A9_P%C3%A9rec",
+    "verif": [
+      "Atlanta"
+    ],
+    "valide": true
+  },
+  {
+    "id": "div-5-0051",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nageur français a remporté quatre titres olympiques individuels à Paris en 2024 ?",
+    "choix": [
+      "Léon Marchand",
+      "Florent Manaudou",
+      "Yannick Agnel",
+      "Alain Bernard"
+    ],
+    "reponse": 0,
+    "explication": "Il a gagné le 200 m papillon, le 200 m brasse et les deux épreuves de 4 nages.",
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand",
+    "verif": [
+      "2024"
+    ],
+    "valide": true
+  },
+  {
+    "id": "spo-1-0001",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on rouler une boule pour faire tomber des quilles ?",
+    "choix": [
+      "Le bowling",
+      "Le golf",
+      "Le judo"
+    ],
+    "reponse": 0,
+    "explication": "Au bowling, on lance une boule pour renverser 10 quilles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bowling",
+    "verif": [
+      "quilles"
+    ]
+  },
+  {
+    "id": "spo-1-0002",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que met-on sur ses pieds pour faire du ski ?",
+    "choix": [
+      "Des palmes",
+      "Des skis",
+      "Des patins à roulettes"
+    ],
+    "reponse": 1,
+    "explication": "On fixe les skis à ses chaussures pour glisser sur la neige.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ski",
+    "verif": [
+      "neige"
+    ]
+  },
+  {
+    "id": "spo-1-0003",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où nage-t-on à la piscine ?",
+    "choix": [
+      "Dans l'eau",
+      "Dans le sable",
+      "Dans l'herbe"
+    ],
+    "reponse": 0,
+    "explication": "La natation se pratique dans l'eau, à la piscine, à la mer ou au lac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Natation",
+    "verif": [
+      "eau"
+    ]
+  },
+  {
+    "id": "spo-1-0004",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quelle partie du corps tape-t-on surtout dans le ballon au football ?",
+    "choix": [
+      "Les pieds",
+      "Les mains",
+      "Les coudes"
+    ],
+    "reponse": 0,
+    "explication": "Au football, seuls les gardiens peuvent toucher le ballon avec les mains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "pied"
+    ]
+  },
+  {
+    "id": "spo-1-0005",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que gagne le premier d'une course aux Jeux olympiques ?",
+    "choix": [
+      "Une médaille d'or",
+      "Une médaille en chocolat",
+      "Une coupe de glace"
+    ],
+    "reponse": 0,
+    "explication": "Le premier reçoit l'or, le deuxième l'argent et le troisième le bronze.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9daille_olympique",
+    "verif": [
+      "or"
+    ]
+  },
+  {
+    "id": "spo-1-0006",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quoi roule-t-on avec des patins à roulettes ?",
+    "choix": [
+      "Des roues",
+      "Des skis",
+      "Des lames"
+    ],
+    "reponse": 0,
+    "explication": "Les patins à roulettes ont de petites roues sous la chaussure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patin_%C3%A0_roulettes",
+    "verif": [
+      "roues"
+    ]
+  },
+  {
+    "id": "spo-1-0007",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal monte-t-on à l'équitation ?",
+    "choix": [
+      "Le cheval",
+      "La vache",
+      "Le chien"
+    ],
+    "reponse": 0,
+    "explication": "L'équitation, c'est l'art de monter à cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quitation",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "spo-1-0008",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte-t-on sur la tête pour faire du vélo sans danger ?",
+    "choix": [
+      "Un casque",
+      "Une couronne",
+      "Un bonnet de bain"
+    ],
+    "reponse": 0,
+    "explication": "Le casque protège la tête en cas de chute.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casque_de_v%C3%A9lo",
+    "verif": [
+      "casque"
+    ]
+  },
+  {
+    "id": "spo-1-0009",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport saute-t-on dans un grand bac de sable ?",
+    "choix": [
+      "Le saut en longueur",
+      "Le tennis",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Au saut en longueur, on court puis on saute le plus loin possible dans le sable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saut_en_longueur",
+    "verif": [
+      "sable"
+    ]
+  },
+  {
+    "id": "spo-1-0010",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi frappe-t-on la balle au golf ?",
+    "choix": [
+      "Un club",
+      "Une raquette",
+      "Une batte de baseball"
+    ],
+    "reponse": 0,
+    "explication": "Le golfeur frappe la balle avec un club pour l'envoyer dans un trou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golf",
+    "verif": [
+      "club"
+    ]
+  },
+  {
+    "id": "spo-1-0011",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où joue-t-on au hockey sur glace ?",
+    "choix": [
+      "Sur une patinoire",
+      "Dans une piscine",
+      "Sur une plage"
+    ],
+    "reponse": 0,
+    "explication": "Le hockey sur glace se joue sur une patinoire, avec des patins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+    "verif": [
+      "patinoire"
+    ]
+  },
+  {
+    "id": "spo-1-0012",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que lance-t-on au-dessus du filet au volley-ball ?",
+    "choix": [
+      "Un ballon",
+      "Un frisbee",
+      "Une boule"
+    ],
+    "reponse": 0,
+    "explication": "Au volley-ball, deux équipes se renvoient un ballon au-dessus d'un filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "ballon"
+    ]
+  },
+  {
+    "id": "spo-1-0013",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on sur une vague avec une planche ?",
+    "choix": [
+      "Le surf",
+      "Le judo",
+      "Le tennis"
+    ],
+    "reponse": 0,
+    "explication": "Le surfeur glisse sur les vagues debout sur sa planche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Surf",
+    "verif": [
+      "vague"
+    ]
+  },
+  {
+    "id": "spo-1-0014",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le joueur qui garde les buts au football ?",
+    "choix": [
+      "Le gardien",
+      "L'arbitre",
+      "Le capitaine"
+    ],
+    "reponse": 0,
+    "explication": "Le gardien de but empêche le ballon d'entrer dans sa cage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gardien_de_but_(football)",
+    "verif": [
+      "gardien"
+    ]
+  },
+  {
+    "id": "spo-1-0015",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui siffle les fautes pendant un match ?",
+    "choix": [
+      "L'arbitre",
+      "Le gardien",
+      "Le public"
+    ],
+    "reponse": 0,
+    "explication": "L'arbitre fait respecter les règles avec son sifflet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arbitre_(sport)",
+    "verif": [
+      "sifflet"
+    ]
+  },
+  {
+    "id": "spo-1-0016",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport porte-t-on un bonnet et des lunettes dans l'eau ?",
+    "choix": [
+      "La natation",
+      "Le football",
+      "Le ski"
+    ],
+    "reponse": 0,
+    "explication": "Le nageur porte souvent un bonnet et des lunettes de natation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Natation",
+    "verif": [
+      "lunettes"
+    ]
+  },
+  {
+    "id": "spo-1-0017",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on des roulades et des sauts sur un tapis ?",
+    "choix": [
+      "La gymnastique",
+      "Le golf",
+      "La voile"
+    ],
+    "reponse": 0,
+    "explication": "La gymnastique se pratique avec des sauts, des roulades et des agrès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gymnastique",
+    "verif": [
+      "gymnastique"
+    ]
+  },
+  {
+    "id": "spo-1-0018",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel bateau avance grâce au vent dans ses voiles ?",
+    "choix": [
+      "Un voilier",
+      "Un kayak",
+      "Un pédalo"
+    ],
+    "reponse": 0,
+    "explication": "Le voilier est poussé par le vent qui gonfle ses voiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Voilier",
+    "verif": [
+      "vent"
+    ]
+  },
+  {
+    "id": "spo-1-0019",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi rame-t-on dans un kayak ?",
+    "choix": [
+      "Une pagaie",
+      "Un balai",
+      "Une raquette"
+    ],
+    "reponse": 0,
+    "explication": "Le kayakiste avance en tirant sur l'eau avec une pagaie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kayak",
+    "verif": [
+      "pagaie"
+    ]
+  },
+  {
+    "id": "spo-1-0020",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport se joue avec des boules en métal et un petit cochonnet ?",
+    "choix": [
+      "La pétanque",
+      "Le rugby",
+      "Le tennis"
+    ],
+    "reponse": 0,
+    "explication": "À la pétanque, on lance ses boules le plus près possible du cochonnet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9tanque",
+    "verif": [
+      "cochonnet"
+    ]
+  },
+  {
+    "id": "spo-1-0021",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport saute-t-on par-dessus une barre très haute avec une longue perche ?",
+    "choix": [
+      "Le saut à la perche",
+      "La natation",
+      "Le golf"
+    ],
+    "reponse": 0,
+    "explication": "Le perchiste plie sa perche pour passer au-dessus de la barre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saut_%C3%A0_la_perche",
+    "verif": [
+      "perche"
+    ]
+  },
+  {
+    "id": "spo-1-0022",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait un coureur au départ du 100 mètres ?",
+    "choix": [
+      "Il court très vite",
+      "Il nage",
+      "Il dort"
+    ],
+    "reponse": 0,
+    "explication": "Le 100 mètres est une course de vitesse, le sprint.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "spo-1-0023",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au basket, on peut courir en tenant le ballon dans les mains sans le faire rebondir.",
+    "reponse": false,
+    "explication": "Il faut dribbler, c'est-à-dire faire rebondir le ballon, sinon c'est une faute (le marcher).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "dribble"
+    ]
+  },
+  {
+    "id": "spo-1-0024",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "On fait du ski sur la neige.",
+    "reponse": true,
+    "explication": "Le ski se pratique sur la neige, en montagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ski",
+    "verif": [
+      "neige"
+    ]
+  },
+  {
+    "id": "spo-1-0025",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au tennis, il y a un filet au milieu du terrain.",
+    "reponse": true,
+    "explication": "Les joueurs se renvoient la balle par-dessus le filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "filet"
+    ]
+  },
+  {
+    "id": "spo-1-0026",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le judo se pratique avec un ballon.",
+    "reponse": false,
+    "explication": "Au judo, on n'a pas de ballon : on essaie de faire tomber l'adversaire sur le tapis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "tatami"
+    ]
+  },
+  {
+    "id": "spo-1-0027",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien de roues a une trottinette classique ?",
+    "reponse": "2",
+    "variantes": [
+      "deux"
+    ],
+    "explication": "Une trottinette a en général deux roues, une devant et une derrière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trottinette",
+    "verif": [
+      "deux roues"
+    ]
+  },
+  {
+    "id": "spo-1-0028",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Quelle couleur a la médaille du premier ?",
+    "reponse": "or",
+    "variantes": [
+      "d'or"
+    ],
+    "explication": "Le vainqueur reçoit la médaille d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9daille_olympique"
+  },
+  {
+    "id": "spo-1-0029",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien de joueurs y a-t-il dans un match de judo ?",
+    "reponse": "2",
+    "variantes": [
+      "deux"
+    ],
+    "explication": "Au judo, on combat à deux, un contre un.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "spo-2-0001",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on un « strike » en renversant toutes les quilles d'un coup ?",
+    "choix": [
+      "Le bowling",
+      "Le baseball",
+      "Le cricket"
+    ],
+    "reponse": 0,
+    "explication": "Un strike, c'est renverser les 10 quilles avec la première boule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bowling",
+    "verif": [
+      "strike"
+    ]
+  },
+  {
+    "id": "spo-2-0002",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport de combat se pratique avec de gros gants rembourrés ?",
+    "choix": [
+      "La boxe",
+      "Le judo",
+      "L'escrime"
+    ],
+    "reponse": 0,
+    "explication": "Les boxeurs portent des gants pour frapper et se protéger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boxe_anglaise",
+    "verif": [
+      "gants"
+    ]
+  },
+  {
+    "id": "spo-2-0003",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où se déroulent les Jeux olympiques d'hiver ?",
+    "choix": [
+      "À la montagne, sur la neige et la glace",
+      "Dans le désert",
+      "Sur une plage"
+    ],
+    "reponse": 0,
+    "explication": "On y pratique les sports de neige et de glace : ski, patinage, hockey…",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver",
+    "verif": [
+      "neige"
+    ]
+  },
+  {
+    "id": "spo-2-0004",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on sur un tatami ?",
+    "choix": [
+      "Le judo",
+      "Le basket",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Le tatami est le tapis sur lequel combattent les judokas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "tatami"
+    ]
+  },
+  {
+    "id": "spo-2-0005",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le joueur qui court avec le ballon ovale et le pose derrière la ligne ?",
+    "choix": [
+      "Il marque un essai",
+      "Il marque un panier",
+      "Il marque un smash"
+    ],
+    "reponse": 0,
+    "explication": "Au rugby, poser le ballon derrière la ligne d'en-but, c'est marquer un essai.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Essai_(rugby_%C3%A0_XV)",
+    "verif": [
+      "essai"
+    ]
+  },
+  {
+    "id": "spo-2-0006",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle nage avance-t-on sur le dos ?",
+    "choix": [
+      "Le dos crawlé",
+      "La brasse",
+      "Le papillon"
+    ],
+    "reponse": 0,
+    "explication": "Le dos crawlé se nage allongé sur le dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dos_crawl%C3%A9",
+    "verif": [
+      "dos"
+    ]
+  },
+  {
+    "id": "spo-2-0007",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport se pratique en descendant une rivière agitée sur un bateau gonflable ?",
+    "choix": [
+      "Le rafting",
+      "Le curling",
+      "Le squash"
+    ],
+    "reponse": 0,
+    "explication": "Le rafting se fait en équipe sur un raft, en eaux vives.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rafting",
+    "verif": [
+      "eaux vives"
+    ]
+  },
+  {
+    "id": "spo-2-0008",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En gymnastique, sur quoi marche-t-on en équilibre ?",
+    "choix": [
+      "La poutre",
+      "Le trampoline",
+      "Le cheval d'arçons"
+    ],
+    "reponse": 0,
+    "explication": "La poutre est une barre de bois de 10 cm de large.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poutre_(gymnastique)",
+    "verif": [
+      "dix centimètres"
+    ]
+  },
+  {
+    "id": "spo-2-0009",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au football, quelle carte l'arbitre montre-t-il pour exclure un joueur ?",
+    "choix": [
+      "La carte rouge",
+      "La carte verte",
+      "La carte bleue"
+    ],
+    "reponse": 0,
+    "explication": "Le carton rouge exclut le joueur du match ; le jaune est un avertissement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carton_rouge",
+    "verif": [
+      "exclusion"
+    ]
+  },
+  {
+    "id": "spo-2-0010",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport consiste à grimper sur un mur ou une falaise ?",
+    "choix": [
+      "L'escalade",
+      "L'aviron",
+      "La lutte"
+    ],
+    "reponse": 0,
+    "explication": "En escalade, on monte en s'aidant de prises pour les mains et les pieds.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Escalade",
+    "verif": [
+      "prises"
+    ]
+  },
+  {
+    "id": "spo-2-0011",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle course de 42 km porte le nom d'une ville grecque ?",
+    "choix": [
+      "Le marathon",
+      "Le sprint",
+      "Le relais"
+    ],
+    "reponse": 0,
+    "explication": "Le marathon tire son nom de la bataille de Marathon, en Grèce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+    "verif": [
+      "Marathon"
+    ]
+  },
+  {
+    "id": "spo-2-0012",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport passe-t-on un témoin à son coéquipier ?",
+    "choix": [
+      "Le relais",
+      "Le saut en hauteur",
+      "Le lancer du poids"
+    ],
+    "reponse": 0,
+    "explication": "Dans une course de relais, les coureurs se transmettent un témoin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Relais_(athl%C3%A9tisme)",
+    "verif": [
+      "témoin"
+    ]
+  },
+  {
+    "id": "spo-2-0013",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport de glisse se pratique sur la neige avec une seule planche ?",
+    "choix": [
+      "Le snowboard",
+      "Le ski de fond",
+      "La luge"
+    ],
+    "reponse": 0,
+    "explication": "Le snowboard, ou surf des neiges, se pratique les deux pieds sur une planche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snowboard",
+    "verif": [
+      "planche"
+    ]
+  },
+  {
+    "id": "spo-2-0014",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom de l'arme utilisée en escrime avec le sabre et l'épée ?",
+    "choix": [
+      "Le fleuret",
+      "Le bâton",
+      "La lance"
+    ],
+    "reponse": 0,
+    "explication": "Il existe trois armes en escrime : le fleuret, l'épée et le sabre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Escrime",
+    "verif": [
+      "fleuret"
+    ]
+  },
+  {
+    "id": "spo-2-0015",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport fait-on des « smashs » au-dessus du filet ?",
+    "choix": [
+      "Le volley-ball",
+      "Le football",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Le smash est une frappe puissante vers le bas, au volley comme au tennis ou au badminton.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "smash"
+    ]
+  },
+  {
+    "id": "spo-2-0016",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport se joue sur une table avec de petites raquettes ?",
+    "choix": [
+      "Le tennis de table",
+      "Le squash",
+      "Le cricket"
+    ],
+    "reponse": 0,
+    "explication": "Le tennis de table s'appelle aussi ping-pong.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis_de_table",
+    "verif": [
+      "ping-pong"
+    ]
+  },
+  {
+    "id": "spo-2-0017",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle épreuve consiste à lancer une lourde boule de métal le plus loin possible ?",
+    "choix": [
+      "Le lancer du poids",
+      "Le lancer du javelot",
+      "Le saut en longueur"
+    ],
+    "reponse": 0,
+    "explication": "Au lancer du poids, l'athlète pousse une boule de métal depuis son épaule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lancer_du_poids",
+    "verif": [
+      "poids"
+    ]
+  },
+  {
+    "id": "spo-2-0018",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Au handball, on joue surtout avec les mains.",
+    "reponse": true,
+    "explication": "Comme son nom l'indique (hand = main en anglais), on se passe le ballon à la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Handball",
+    "verif": [
+      "main"
+    ]
+  },
+  {
+    "id": "spo-2-0019",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Au tennis, la balle peut rebondir deux fois avant qu'on la renvoie.",
+    "reponse": false,
+    "explication": "Elle ne doit rebondir qu'une seule fois, sinon le point est perdu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "rebond"
+    ]
+  },
+  {
+    "id": "spo-2-0020",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le rugby se joue avec un ballon ovale.",
+    "reponse": true,
+    "explication": "Le ballon de rugby a une forme ovale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "ballon ovale"
+    ]
+  },
+  {
+    "id": "spo-2-0021",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Tour de France se court en une seule journée.",
+    "reponse": false,
+    "explication": "Il dure environ trois semaines, avec une étape par jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "étapes"
+    ]
+  },
+  {
+    "id": "spo-2-0022",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de médailles différentes (or, argent…) donne-t-on sur le podium olympique ?",
+    "reponse": "3",
+    "variantes": [
+      "trois"
+    ],
+    "explication": "Or, argent et bronze : trois médailles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9daille_olympique",
+    "verif": [
+      "bronze"
+    ]
+  },
+  {
+    "id": "spo-2-0023",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de minutes dure une mi-temps au football ?",
+    "reponse": "45",
+    "variantes": [
+      "quarante-cinq"
+    ],
+    "explication": "Un match dure 2 mi-temps de 45 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "45 minutes"
+    ]
+  },
+  {
+    "id": "spo-2-0024",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on à Roland-Garros ?",
+    "choix": [
+      "Le tennis",
+      "Le golf",
+      "Le cyclisme"
+    ],
+    "reponse": 0,
+    "explication": "Roland-Garros est le tournoi de tennis de Paris, joué sur terre battue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Internationaux_de_France_de_tennis",
+    "verif": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "spo-2-0025",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un match nul au football ?",
+    "choix": [
+      "Une égalité",
+      "Un strike",
+      "Un essai"
+    ],
+    "reponse": 0,
+    "explication": "Quand les deux équipes ont le même nombre de buts, c'est un match nul, une égalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Match_nul",
+    "verif": [
+      "égalité"
+    ]
+  },
+  {
+    "id": "spo-3-0001",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de points vaut un panier marqué sur lancer franc au basket ?",
+    "choix": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Un lancer franc réussi vaut 1 point.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lancer_franc",
+    "verif": [
+      "un point"
+    ]
+  },
+  {
+    "id": "spo-3-0002",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la longueur d'un bassin olympique de natation ?",
+    "choix": [
+      "25 m",
+      "33 m",
+      "50 m",
+      "100 m"
+    ],
+    "reponse": 2,
+    "explication": "Les épreuves olympiques se nagent en bassin de 50 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piscine_olympique",
+    "verif": [
+      "50 m"
+    ]
+  },
+  {
+    "id": "spo-3-0003",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport parle-t-on de « jeu, set et match » ?",
+    "choix": [
+      "Le tennis",
+      "Le rugby",
+      "Le golf",
+      "Le hockey"
+    ],
+    "reponse": 0,
+    "explication": "Au tennis, on gagne des jeux, qui forment des sets, qui forment le match.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis",
+    "verif": [
+      "set"
+    ]
+  },
+  {
+    "id": "spo-3-0004",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays organise le Tour de France ?",
+    "choix": [
+      "La France",
+      "L'Italie",
+      "L'Espagne",
+      "La Belgique"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1903, le Tour de France est la plus célèbre course cycliste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "1903"
+    ]
+  },
+  {
+    "id": "spo-3-0005",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le surnom de l'équipe de France de football ?",
+    "choix": [
+      "Les Bleus",
+      "Les All Blacks",
+      "Les Diables rouges",
+      "La Squadra Azzurra"
+    ],
+    "reponse": 0,
+    "explication": "On appelle les joueurs de l'équipe de France « les Bleus », à cause de leur maillot.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football",
+    "verif": [
+      "Bleus"
+    ]
+  },
+  {
+    "id": "spo-3-0006",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle équipe nationale de rugby danse le haka avant ses matchs ?",
+    "choix": [
+      "La Nouvelle-Zélande",
+      "L'Angleterre",
+      "L'Argentine",
+      "L'Italie"
+    ],
+    "reponse": 0,
+    "explication": "Les All Blacks néo-zélandais dansent le haka, une danse maorie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Haka",
+    "verif": [
+      "All Blacks"
+    ]
+  },
+  {
+    "id": "spo-3-0007",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle course à pied fait le tour d'un stade complet ?",
+    "choix": [
+      "Le 400 m",
+      "Le 100 m",
+      "Le 60 m",
+      "Le 10 km"
+    ],
+    "reponse": 0,
+    "explication": "Une piste d'athlétisme mesure 400 m : le 400 m en fait un tour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/400_m%C3%A8tres",
+    "verif": [
+      "tour"
+    ]
+  },
+  {
+    "id": "spo-3-0008",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on une crosse, sur gazon ou sur glace ?",
+    "choix": [
+      "Le hockey",
+      "Le golf",
+      "Le cricket",
+      "Le baseball"
+    ],
+    "reponse": 0,
+    "explication": "Le hockey se joue avec une crosse, sur gazon ou sur glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_gazon",
+    "verif": [
+      "crosse"
+    ]
+  },
+  {
+    "id": "spo-3-0009",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel sport combine ski de fond et tir à la carabine ?",
+    "choix": [
+      "Le biathlon",
+      "Le triathlon",
+      "Le pentathlon",
+      "Le combiné nordique"
+    ],
+    "reponse": 0,
+    "explication": "Le biathlon associe ski de fond et tir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Biathlon",
+    "verif": [
+      "tir"
+    ]
+  },
+  {
+    "id": "spo-3-0010",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un ballon et une batte, avec des bases à toucher ?",
+    "choix": [
+      "Le baseball",
+      "Le golf",
+      "Le badminton",
+      "Le water-polo"
+    ],
+    "reponse": 0,
+    "explication": "Au baseball, le frappeur tape la balle puis court d'une base à l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baseball",
+    "verif": [
+      "batte"
+    ]
+  },
+  {
+    "id": "spo-3-0011",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de rugby à XIII sur le terrain ?",
+    "choix": [
+      "11",
+      "13",
+      "15",
+      "7"
+    ],
+    "reponse": 1,
+    "explication": "Le rugby à XIII se joue à 13 joueurs, le rugby à XV à 15.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XIII",
+    "verif": [
+      "treize joueurs"
+    ]
+  },
+  {
+    "id": "spo-3-0012",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel sport se pratique dans un bassin avec un ballon, à deux équipes de 7 ?",
+    "choix": [
+      "Le water-polo",
+      "Le handball",
+      "Le kayak-polo",
+      "Le volley"
+    ],
+    "reponse": 0,
+    "explication": "Le water-polo se joue dans l'eau, sans toucher le fond.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Water-polo",
+    "verif": [
+      "sept joueurs"
+    ]
+  },
+  {
+    "id": "spo-3-0013",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle compétition oppose chaque année six nations européennes de rugby ?",
+    "choix": [
+      "Le Tournoi des Six Nations",
+      "La Ligue des champions",
+      "La Coupe Davis",
+      "L'Euro"
+    ],
+    "reponse": 0,
+    "explication": "Angleterre, Écosse, France, Irlande, Italie et pays de Galles s'y affrontent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tournoi_des_Six_Nations",
+    "verif": [
+      "Italie"
+    ]
+  },
+  {
+    "id": "spo-3-0014",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel skieur français a remporté de nombreux globes de cristal en ski alpin ?",
+    "choix": [
+      "Alexis Pinturault",
+      "Martin Fourcade",
+      "Teddy Riner",
+      "Tony Parker"
+    ],
+    "reponse": 0,
+    "explication": "Alexis Pinturault a gagné le grand globe de cristal en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexis_Pinturault",
+    "verif": [
+      "globe de cristal"
+    ]
+  },
+  {
+    "id": "spo-3-0015",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel judoka français est plusieurs fois champion olympique et champion du monde ?",
+    "choix": [
+      "Teddy Riner",
+      "Tony Parker",
+      "Kylian Mbappé",
+      "Antoine Dupont"
+    ],
+    "reponse": 0,
+    "explication": "Teddy Riner est l'un des plus grands judokas de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+    "verif": [
+      "judoka"
+    ]
+  },
+  {
+    "id": "spo-3-0016",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport s'est illustré Tony Parker ?",
+    "choix": [
+      "Le basket-ball",
+      "Le tennis",
+      "Le football",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Tony Parker a gagné 4 titres NBA avec les Spurs de San Antonio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Parker",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "spo-3-0017",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le championnat de basket professionnel nord-américain ?",
+    "choix": [
+      "La NBA",
+      "La NFL",
+      "La NHL",
+      "La MLB"
+    ],
+    "reponse": 0,
+    "explication": "La NBA est la ligue de basket des États-Unis et du Canada.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/National_Basketball_Association",
+    "verif": [
+      "basket"
+    ]
+  },
+  {
+    "id": "spo-3-0018",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Au football, une équipe peut faire jouer 12 joueurs en même temps.",
+    "reponse": false,
+    "explication": "Chaque équipe a 11 joueurs sur le terrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football",
+    "verif": [
+      "onze joueurs"
+    ]
+  },
+  {
+    "id": "spo-3-0019",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le premier Tour de France a eu lieu en 1903.",
+    "reponse": true,
+    "explication": "Il a été créé par le journal L'Auto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
+    "verif": [
+      "1903"
+    ]
+  },
+  {
+    "id": "spo-3-0020",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Au golf, le gagnant est celui qui fait le moins de coups.",
+    "reponse": true,
+    "explication": "On cherche à mettre la balle dans chaque trou en un minimum de coups.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golf",
+    "verif": [
+      "coups"
+    ]
+  },
+  {
+    "id": "spo-3-0021",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les Jeux paralympiques sont réservés aux sportifs en situation de handicap.",
+    "reponse": true,
+    "explication": "Ils ont lieu juste après les Jeux olympiques, dans la même ville.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_paralympiques",
+    "verif": [
+      "handicap"
+    ]
+  },
+  {
+    "id": "spo-3-0022",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de points vaut une transformation réussie au rugby à XV ?",
+    "reponse": "2",
+    "variantes": [
+      "deux"
+    ],
+    "explication": "Après un essai (5 points), la transformation rapporte 2 points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "deux points supplémentaires"
+    ]
+  },
+  {
+    "id": "spo-3-0023",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Dans quelle ville se trouve le stade Vélodrome, celui de l'OM ?",
+    "reponse": "Marseille",
+    "explication": "OM veut dire Olympique de Marseille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stade_V%C3%A9lodrome"
+  },
+  {
+    "id": "spo-3-0024",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de sets gagnants faut-il chez les hommes en Grand Chelem au tennis ?",
+    "choix": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "En Grand Chelem, les hommes jouent en 3 sets gagnants (en 5 sets maximum).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Chelem_(tennis)",
+    "verif": [
+      "trois sets gagnants"
+    ]
+  },
+  {
+    "id": "spo-3-0025",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel sport est surnommé « la petite reine » ?",
+    "choix": [
+      "Le cyclisme",
+      "La gymnastique",
+      "L'équitation",
+      "La natation"
+    ],
+    "reponse": 0,
+    "explication": "Le vélo est appelé « la petite reine ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bicyclette",
+    "verif": [
+      "petite reine"
+    ]
+  },
+  {
+    "id": "spo-3-0026",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quelle épreuve d'athlétisme lance-t-on un objet en forme de lance ?",
+    "choix": [
+      "Le javelot",
+      "Le disque",
+      "Le marteau",
+      "Le poids"
+    ],
+    "reponse": 0,
+    "explication": "Le javelot est un long bâton pointu qu'on lance après une course d'élan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lancer_du_javelot",
+    "verif": [
+      "javelot"
+    ]
+  },
+  {
+    "id": "spo-4-0001",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a remporté la Coupe du monde de football 2022 au Qatar ?",
+    "choix": [
+      "L'Argentine",
+      "La France",
+      "Le Brésil",
+      "Le Maroc"
+    ],
+    "reponse": 0,
+    "explication": "L'Argentine de Lionel Messi a battu la France aux tirs au but en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2022",
+    "verif": [
+      "Argentine"
+    ]
+  },
+  {
+    "id": "spo-4-0002",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel joueur a reçu le plus de Ballons d'or ?",
+    "choix": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Johan Cruyff"
+    ],
+    "reponse": 0,
+    "explication": "Lionel Messi a remporté 8 Ballons d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lionel_Messi",
+    "verif": [
+      "Ballon d'or"
+    ]
+  },
+  {
+    "id": "spo-4-0003",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a rénové les Jeux olympiques à la fin du XIXe siècle ?",
+    "choix": [
+      "Pierre de Coubertin",
+      "Jules Rimet",
+      "Henri Desgrange",
+      "Jean Bouin"
+    ],
+    "reponse": 0,
+    "explication": "Pierre de Coubertin a fondé le Comité international olympique en 1894.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin",
+    "verif": [
+      "1894"
+    ]
+  },
+  {
+    "id": "spo-4-0004",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la devise olympique ?",
+    "choix": [
+      "Plus vite, plus haut, plus fort",
+      "Un pour tous, tous pour un",
+      "Liberté, égalité, fraternité",
+      "L'union fait la force"
+    ],
+    "reponse": 0,
+    "explication": "« Citius, altius, fortius » : plus vite, plus haut, plus fort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Devise_olympique",
+    "verif": [
+      "Citius"
+    ]
+  },
+  {
+    "id": "spo-4-0005",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?",
+    "choix": [
+      "1998",
+      "1984",
+      "2006",
+      "2018"
+    ],
+    "reponse": 0,
+    "explication": "La France a battu le Brésil 3-0 en finale, au Stade de France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
+    "verif": [
+      "3-0"
+    ]
+  },
+  {
+    "id": "spo-4-0006",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel joueur de rugby français a été élu meilleur joueur du monde en 2021 ?",
+    "choix": [
+      "Antoine Dupont",
+      "Sébastien Chabal",
+      "Jonny Wilkinson",
+      "Serge Blanco"
+    ],
+    "reponse": 0,
+    "explication": "Le demi de mêlée Antoine Dupont a été élu meilleur joueur World Rugby en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antoine_Dupont",
+    "verif": [
+      "meilleur joueur"
+    ]
+  },
+  {
+    "id": "spo-4-0007",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de kilomètres mesure exactement un marathon ?",
+    "choix": [
+      "40 km",
+      "42,195 km",
+      "45 km",
+      "50 km"
+    ],
+    "reponse": 1,
+    "explication": "La distance officielle est de 42,195 km depuis 1921.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+    "verif": [
+      "42,195"
+    ]
+  },
+  {
+    "id": "spo-4-0008",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel biathlète français a remporté cinq titres olympiques ?",
+    "choix": [
+      "Martin Fourcade",
+      "Jean-Claude Killy",
+      "Raphaël Poirée",
+      "Quentin Fillon Maillet"
+    ],
+    "reponse": 0,
+    "explication": "Martin Fourcade est le Français le plus titré aux Jeux olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martin_Fourcade",
+    "verif": [
+      "biathlète"
+    ]
+  },
+  {
+    "id": "spo-4-0009",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel sport pratiquait Michael Jordan ?",
+    "choix": [
+      "Le basket-ball",
+      "Le baseball",
+      "Le football américain",
+      "Le golf"
+    ],
+    "reponse": 0,
+    "explication": "Michael Jordan a gagné six titres NBA avec les Chicago Bulls.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "Bulls"
+    ]
+  },
+  {
+    "id": "spo-4-0010",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle le sport qui consiste à faire glisser une pierre sur la glace en balayant devant elle ?",
+    "choix": [
+      "Le curling",
+      "Le bobsleigh",
+      "Le skeleton",
+      "Le hockey"
+    ],
+    "reponse": 0,
+    "explication": "Au curling, les joueurs balaient la glace pour guider la pierre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curling",
+    "verif": [
+      "pierre"
+    ]
+  },
+  {
+    "id": "spo-4-0011",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle joueuse de tennis américaine a remporté 23 titres du Grand Chelem en simple ?",
+    "choix": [
+      "Serena Williams",
+      "Venus Williams",
+      "Steffi Graf",
+      "Martina Navrátilová"
+    ],
+    "reponse": 0,
+    "explication": "Serena Williams a gagné 23 tournois du Grand Chelem en simple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Serena_Williams",
+    "verif": [
+      "23"
+    ]
+  },
+  {
+    "id": "spo-4-0012",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel sport décerne-t-on la Coupe Stanley ?",
+    "choix": [
+      "Le hockey sur glace",
+      "Le golf",
+      "Le baseball",
+      "Le tennis"
+    ],
+    "reponse": 0,
+    "explication": "La Coupe Stanley récompense le champion de la LNH (NHL).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_Stanley",
+    "verif": [
+      "hockey"
+    ]
+  },
+  {
+    "id": "spo-4-0013",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "En quelle année la France a-t-elle accueilli les Jeux olympiques d'hiver d'Albertville ?",
+    "choix": [
+      "1968",
+      "1984",
+      "1992",
+      "2002"
+    ],
+    "reponse": 2,
+    "explication": "Les JO d'hiver de 1992 ont eu lieu à Albertville, en Savoie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1992",
+    "verif": [
+      "Albertville"
+    ]
+  },
+  {
+    "id": "spo-4-0014",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "À quelle hauteur se trouve le cercle d'un panier de basket ?",
+    "choix": [
+      "2,50 m",
+      "3,05 m",
+      "3,50 m",
+      "4 m"
+    ],
+    "reponse": 1,
+    "explication": "Le cercle est à 3,05 m du sol, soit 10 pieds.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panier_de_basket-ball",
+    "verif": [
+      "3,05"
+    ]
+  },
+  {
+    "id": "spo-4-0015",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la discipline phare de Simone Biles ?",
+    "choix": [
+      "La gymnastique artistique",
+      "Le plongeon",
+      "La natation synchronisée",
+      "Le patinage artistique"
+    ],
+    "reponse": 0,
+    "explication": "Simone Biles est la gymnaste la plus titrée de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Simone_Biles",
+    "verif": [
+      "gymnaste"
+    ]
+  },
+  {
+    "id": "spo-4-0016",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel cycliste belge, surnommé « le Cannibale », a gagné cinq Tours de France ?",
+    "choix": [
+      "Eddy Merckx",
+      "Bernard Hinault",
+      "Miguel Indurain",
+      "Jacques Anquetil"
+    ],
+    "reponse": 0,
+    "explication": "Eddy Merckx est souvent considéré comme le plus grand cycliste de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eddy_Merckx",
+    "verif": [
+      "Cannibale"
+    ]
+  },
+  {
+    "id": "spo-4-0017",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom du stade de l'équipe de France de rugby et de football à Saint-Denis ?",
+    "choix": [
+      "Le Stade de France",
+      "Le Parc des Princes",
+      "Le Vélodrome",
+      "Le Stade de Gerland"
+    ],
+    "reponse": 0,
+    "explication": "Le Stade de France a été inauguré en 1998.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stade_de_France",
+    "verif": [
+      "Saint-Denis"
+    ]
+  },
+  {
+    "id": "spo-4-0018",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Au tennis, comment dit-on quand le score est de 40-40 ?",
+    "choix": [
+      "Égalité",
+      "Avantage",
+      "Jeu blanc",
+      "Tie-break"
+    ],
+    "reponse": 0,
+    "explication": "À 40-40, il y a égalité ; il faut ensuite deux points d'affilée pour gagner le jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glossaire_du_tennis",
+    "verif": [
+      "égalité"
+    ]
+  },
+  {
+    "id": "spo-4-0019",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quelle ville les premiers Jeux olympiques d'hiver ont-ils eu lieu en 1924 ?",
+    "choix": [
+      "Chamonix",
+      "Saint-Moritz",
+      "Oslo",
+      "Lake Placid"
+    ],
+    "reponse": 0,
+    "explication": "Les premiers Jeux d'hiver se sont tenus à Chamonix, en France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1924",
+    "verif": [
+      "Chamonix"
+    ]
+  },
+  {
+    "id": "spo-4-0020",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel pays a remporté le plus de Coupes du monde de rugby ?",
+    "choix": [
+      "L'Afrique du Sud",
+      "La France",
+      "L'Angleterre",
+      "L'Australie"
+    ],
+    "reponse": 0,
+    "explication": "L'Afrique du Sud compte quatre titres (1995, 2007, 2019, 2023).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV",
+    "verif": [
+      "Afrique du Sud"
+    ]
+  },
+  {
+    "id": "spo-4-0021",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Kylian Mbappé a été champion du monde de football en 2018.",
+    "reponse": true,
+    "explication": "Il a même marqué en finale contre la Croatie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+    "verif": [
+      "2018"
+    ]
+  },
+  {
+    "id": "spo-4-0022",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le tie-break est utilisé au tennis pour départager un set à 6 jeux partout.",
+    "reponse": true,
+    "explication": "À 6-6, on joue un jeu décisif, appelé tie-break.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_d%C3%A9cisif",
+    "verif": [
+      "6-6"
+    ]
+  },
+  {
+    "id": "spo-4-0023",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les Jeux olympiques de Paris 2024 étaient les premiers organisés en France.",
+    "reponse": false,
+    "explication": "Paris avait déjà accueilli les Jeux en 1900 et en 1924.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1924",
+    "verif": [
+      "Paris"
+    ]
+  },
+  {
+    "id": "spo-4-0024",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien de joueurs compte une équipe de baseball sur le terrain en défense ?",
+    "reponse": "9",
+    "variantes": [
+      "neuf"
+    ],
+    "explication": "Une équipe de baseball aligne 9 joueurs en défense.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baseball",
+    "verif": [
+      "neuf joueurs"
+    ]
+  },
+  {
+    "id": "spo-4-0025",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien de points vaut un essai au rugby à XIII ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre"
+    ],
+    "explication": "Au rugby à XIII, l'essai vaut 4 points, contre 5 au rugby à XV.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XIII",
+    "verif": [
+      "4 points"
+    ]
+  },
+  {
+    "id": "spo-4-0026",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2016 ?",
+    "reponse": "Rio de Janeiro",
+    "variantes": [
+      "Rio"
+    ],
+    "explication": "Ce sont les premiers Jeux organisés en Amérique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2016"
+  },
+  {
+    "id": "spo-4-0027",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel sport s'affrontent les équipes du Super Bowl ?",
+    "choix": [
+      "Le football américain",
+      "Le baseball",
+      "Le basket",
+      "Le hockey"
+    ],
+    "reponse": 0,
+    "explication": "Le Super Bowl est la finale du championnat de football américain (NFL).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Bowl",
+    "verif": [
+      "football américain"
+    ]
+  },
+  {
+    "id": "spo-4-0028",
+    "theme": "sport",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle nageuse française a été championne olympique du 400 m nage libre en 2004 ?",
+    "choix": [
+      "Laure Manaudou",
+      "Camille Muffat",
+      "Charlotte Bonnet",
+      "Marie-José Pérec"
+    ],
+    "reponse": 0,
+    "explication": "Laure Manaudou a gagné l'or à Athènes en 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laure_Manaudou",
+    "verif": [
+      "Athènes"
+    ]
+  },
+  {
+    "id": "spo-5-0001",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel athlète américain a remporté quatre médailles d'or aux Jeux de Berlin en 1936 ?",
+    "choix": [
+      "Jesse Owens",
+      "Carl Lewis",
+      "Jim Thorpe",
+      "Bob Beamon"
+    ],
+    "reponse": 0,
+    "explication": "Jesse Owens a gagné le 100 m, le 200 m, la longueur et le relais 4 × 100 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jesse_Owens",
+    "verif": [
+      "Berlin"
+    ]
+  },
+  {
+    "id": "spo-5-0002",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel saut de Bob Beamon aux JO de Mexico en 1968 est resté légendaire ?",
+    "choix": [
+      "8,90 m en longueur",
+      "2,45 m en hauteur",
+      "18 m au triple saut",
+      "6 m à la perche"
+    ],
+    "reponse": 0,
+    "explication": "Il a battu le record du monde de 55 cm d'un coup.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bob_Beamon",
+    "verif": [
+      "8,90"
+    ]
+  },
+  {
+    "id": "spo-5-0003",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle gymnaste roumaine a obtenu le premier 10 parfait aux Jeux olympiques, en 1976 ?",
+    "choix": [
+      "Nadia Comăneci",
+      "Olga Korbut",
+      "Larissa Latynina",
+      "Simona Amânar"
+    ],
+    "reponse": 0,
+    "explication": "Nadia Comăneci avait 14 ans aux Jeux de Montréal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "verif": [
+      "Montréal"
+    ]
+  },
+  {
+    "id": "spo-5-0004",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote allemand partage avec Lewis Hamilton le record de sept titres de champion du monde de Formule 1 ?",
+    "choix": [
+      "Michael Schumacher",
+      "Sebastian Vettel",
+      "Niki Lauda",
+      "Nico Rosberg"
+    ],
+    "reponse": 0,
+    "explication": "Michael Schumacher a remporté 7 titres, dont 5 avec Ferrari.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Schumacher",
+    "verif": [
+      "Ferrari"
+    ]
+  },
+  {
+    "id": "spo-5-0005",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né le jeu de rugby, selon la légende de William Webb Ellis ?",
+    "choix": [
+      "Rugby",
+      "Londres",
+      "Oxford",
+      "Cambridge"
+    ],
+    "reponse": 0,
+    "explication": "Le sport tient son nom de l'école de la ville de Rugby, en Angleterre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/William_Webb_Ellis",
+    "verif": [
+      "Rugby"
+    ]
+  },
+  {
+    "id": "spo-5-0006",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du trophée remis au vainqueur de la Coupe du monde de football jusqu'en 1970 ?",
+    "choix": [
+      "La coupe Jules-Rimet",
+      "La coupe Henri-Delaunay",
+      "La coupe Webb-Ellis",
+      "La coupe Davis"
+    ],
+    "reponse": 0,
+    "explication": "Le Brésil l'a gardée définitivement après son troisième titre, en 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Troph%C3%A9e_de_la_Coupe_du_monde_de_football",
+    "verif": [
+      "Coupe Jules Rimet"
+    ]
+  },
+  {
+    "id": "spo-5-0007",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'épreuves compte le décathlon ?",
+    "choix": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "reponse": 2,
+    "explication": "Le décathlon réunit 10 épreuves sur deux jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9cathlon",
+    "verif": [
+      "dix épreuves"
+    ]
+  },
+  {
+    "id": "spo-5-0008",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de tennis serbe détient le record de titres du Grand Chelem en simple messieurs ?",
+    "choix": [
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Pete Sampras"
+    ],
+    "reponse": 0,
+    "explication": "Novak Djokovic a dépassé les 24 titres en Grand Chelem.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Novak_Djokovic",
+    "verif": [
+      "Grand Chelem"
+    ]
+  },
+  {
+    "id": "spo-5-0009",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course cycliste est surnommée « l'Enfer du Nord » ?",
+    "choix": [
+      "Paris-Roubaix",
+      "Milan-San Remo",
+      "Liège-Bastogne-Liège",
+      "Le Tour des Flandres"
+    ],
+    "reponse": 0,
+    "explication": "Paris-Roubaix est célèbre pour ses secteurs pavés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paris-Roubaix",
+    "verif": [
+      "Enfer du Nord"
+    ]
+  },
+  {
+    "id": "spo-5-0010",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul pays à avoir participé à toutes les phases finales de la Coupe du monde de football ?",
+    "choix": [
+      "Le Brésil",
+      "L'Allemagne",
+      "L'Italie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Le Brésil a disputé toutes les éditions depuis 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_du_Br%C3%A9sil_de_football",
+    "verif": [
+      "toutes"
+    ]
+  },
+  {
+    "id": "spo-5-0011",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coureur marocain détient depuis 1999 le record du monde du 1 500 m ?",
+    "choix": [
+      "Hicham El Guerrouj",
+      "Saïd Aouita",
+      "Nawal El Moutawakel",
+      "Mohamed Farah"
+    ],
+    "reponse": 0,
+    "explication": "Hicham El Guerrouj a couru en 3 min 26 s 00 à Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hicham_El_Guerrouj",
+    "verif": [
+      "1 500"
+    ]
+  },
+  {
+    "id": "spo-5-0012",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on les termes « birdie », « eagle » et « bogey » ?",
+    "choix": [
+      "Le golf",
+      "Le cricket",
+      "Le tennis",
+      "Le bowling"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont des scores par rapport au par d'un trou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golf",
+    "verif": [
+      "birdie"
+    ]
+  },
+  {
+    "id": "spo-5-0013",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle compétition de voile est le plus vieux trophée sportif international encore disputé ?",
+    "choix": [
+      "La Coupe de l'America",
+      "Le Vendée Globe",
+      "La Route du Rhum",
+      "La Transat Jacques-Vabre"
+    ],
+    "reponse": 0,
+    "explication": "La Coupe de l'America existe depuis 1851.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_de_l'America",
+    "verif": [
+      "1851"
+    ]
+  },
+  {
+    "id": "spo-5-0014",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course à la voile se fait en solitaire, sans escale ni assistance, autour du monde ?",
+    "choix": [
+      "Le Vendée Globe",
+      "La Route du Rhum",
+      "La Solitaire du Figaro",
+      "La Volvo Ocean Race"
+    ],
+    "reponse": 0,
+    "explication": "Le Vendée Globe part des Sables-d'Olonne tous les quatre ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+    "verif": [
+      "sans escale"
+    ]
+  },
+  {
+    "id": "spo-5-0015",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de basket français a été élu meilleur débutant (rookie) de la NBA en 2024 ?",
+    "choix": [
+      "Victor Wembanyama",
+      "Rudy Gobert",
+      "Evan Fournier",
+      "Nicolas Batum"
+    ],
+    "reponse": 0,
+    "explication": "Victor Wembanyama joue aux Spurs de San Antonio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "spo-5-0016",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se sont déroulés les premiers Jeux olympiques de la jeunesse d'été, en 2010 ?",
+    "choix": [
+      "Singapour",
+      "Chine",
+      "Grèce",
+      "Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Les premiers JOJ d'été ont eu lieu à Singapour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_la_jeunesse_d'%C3%A9t%C3%A9_de_2010",
+    "verif": [
+      "Singapour"
+    ]
+  },
+  {
+    "id": "spo-5-0017",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur américain s'appelait d'abord Cassius Clay ?",
+    "choix": [
+      "Mohamed Ali",
+      "Joe Frazier",
+      "Mike Tyson",
+      "George Foreman"
+    ],
+    "reponse": 0,
+    "explication": "Il a pris le nom de Mohamed Ali en 1964.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
+    "verif": [
+      "Cassius Clay"
+    ]
+  },
+  {
+    "id": "spo-5-0018",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la durée réglementaire d'un match de rugby à XV ?",
+    "choix": [
+      "70 minutes",
+      "80 minutes",
+      "90 minutes",
+      "60 minutes"
+    ],
+    "reponse": 1,
+    "explication": "Deux mi-temps de 40 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "40 minutes"
+    ]
+  },
+  {
+    "id": "spo-5-0019",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport combine équitation, escrime, natation, course et tir ?",
+    "choix": [
+      "Le pentathlon moderne",
+      "Le décathlon",
+      "L'heptathlon",
+      "Le triathlon"
+    ],
+    "reponse": 0,
+    "explication": "Le pentathlon moderne a été imaginé par Pierre de Coubertin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pentathlon_moderne",
+    "verif": [
+      "escrime"
+    ]
+  },
+  {
+    "id": "spo-5-0020",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle skieuse américaine détient le record de victoires en Coupe du monde de ski alpin ?",
+    "choix": [
+      "Mikaela Shiffrin",
+      "Lindsey Vonn",
+      "Annemarie Moser-Pröll",
+      "Vreni Schneider"
+    ],
+    "reponse": 0,
+    "explication": "Mikaela Shiffrin a dépassé les 90 victoires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mikaela_Shiffrin",
+    "verif": [
+      "victoires"
+    ]
+  },
+  {
+    "id": "spo-5-0021",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Aux Jeux olympiques antiques, les femmes mariées n'avaient pas le droit d'assister aux épreuves.",
+    "reponse": true,
+    "explication": "Elles étaient exclues d'Olympie pendant les Jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
+    "verif": [
+      "femmes"
+    ]
+  },
+  {
+    "id": "spo-5-0022",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Vendée Globe se court en équipage de quatre marins.",
+    "reponse": false,
+    "explication": "C'est une course en solitaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+    "verif": [
+      "solitaire"
+    ]
+  },
+  {
+    "id": "spo-5-0023",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "En Inde, le cricket est une véritable passion nationale.",
+    "reponse": true,
+    "explication": "Le sport national officiel est le hockey sur gazon, mais le cricket est de loin le plus suivi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inde",
+    "verif": [
+      "passion nationale"
+    ]
+  },
+  {
+    "id": "spo-5-0024",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien d'épreuves compte l'heptathlon féminin ?",
+    "reponse": "7",
+    "variantes": [
+      "sept"
+    ],
+    "explication": "L'heptathlon réunit 7 épreuves sur deux jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heptathlon",
+    "verif": [
+      "sept épreuves"
+    ]
+  },
+  {
+    "id": "spo-5-0025",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le nom du tournoi de tennis par équipes nationales masculines créé en 1900 ?",
+    "reponse": "Coupe Davis",
+    "variantes": [
+      "Davis"
+    ],
+    "explication": "Elle porte le nom de Dwight Davis, son fondateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_Davis",
+    "verif": [
+      "1900"
+    ]
+  },
+  {
+    "id": "spo-5-0026",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de cricket ?",
+    "choix": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "reponse": 1,
+    "explication": "Une équipe de cricket compte 11 joueurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cricket",
+    "verif": [
+      "onze joueurs"
+    ]
+  },
+  {
+    "id": "spo-5-0027",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote français a été quatre fois champion du monde de Formule 1 ?",
+    "choix": [
+      "Alain Prost",
+      "Jean Alesi",
+      "René Arnoux",
+      "Pierre Gasly"
+    ],
+    "reponse": 0,
+    "explication": "Alain Prost a été champion en 1985, 1986, 1989 et 1993.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alain_Prost",
+    "verif": [
+      "1993"
+    ]
+  }
+]

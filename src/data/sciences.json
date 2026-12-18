@@ -4969,5 +4969,1835 @@
       "Hg"
     ],
     "valide": true
+  },
+  {
+    "id": "sci-1-0055",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que devient un têtard en grandissant ?",
+    "choix": [
+      "Une grenouille",
+      "Un poisson",
+      "Un lézard"
+    ],
+    "reponse": 0,
+    "explication": "Le têtard perd sa queue et devient grenouille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%AAtard",
+    "verif": [
+      "grenouille"
+    ]
+  },
+  {
+    "id": "sci-1-0056",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet fait de l'ombre quand le Soleil brille ?",
+    "choix": [
+      "Un arbre",
+      "Le vent",
+      "La musique"
+    ],
+    "reponse": 0,
+    "explication": "Un objet qui bloque la lumière fait une ombre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ombre",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-1-0057",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est l'état de l'eau qui sort du robinet ?",
+    "choix": [
+      "Liquide",
+      "Solide",
+      "Gazeux"
+    ],
+    "reponse": 0,
+    "explication": "L'eau du robinet coule : elle est liquide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eau",
+    "verif": [
+      "liquide"
+    ]
+  },
+  {
+    "id": "sci-1-0058",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que voit-on quand il pleut et qu'il y a du soleil en même temps ?",
+    "choix": [
+      "Un arc-en-ciel",
+      "Une étoile filante",
+      "La Lune"
+    ],
+    "reponse": 0,
+    "explication": "La lumière du Soleil traverse les gouttes et se sépare en couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+    "verif": [
+      "gouttes"
+    ]
+  },
+  {
+    "id": "sci-1-0059",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui permet à un avion de voler ?",
+    "choix": [
+      "Ses ailes",
+      "Ses roues",
+      "Ses fenêtres"
+    ],
+    "reponse": 0,
+    "explication": "L'air qui passe sur les ailes porte l'avion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Avion",
+    "verif": [
+      "ailes"
+    ]
+  },
+  {
+    "id": "sci-1-0060",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que met-on dans une voiture électrique pour la faire rouler ?",
+    "choix": [
+      "De l'électricité",
+      "De l'eau",
+      "Du sable"
+    ],
+    "reponse": 0,
+    "explication": "On recharge sa batterie sur une prise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_%C3%A9lectrique",
+    "verif": [
+      "batterie"
+    ]
+  },
+  {
+    "id": "sci-1-0061",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait une graine qu'on plante et qu'on arrose ?",
+    "choix": [
+      "Elle germe et pousse",
+      "Elle fond",
+      "Elle s'envole"
+    ],
+    "reponse": 0,
+    "explication": "La graine germe et donne une petite plante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Germination",
+    "verif": [
+      "graine"
+    ]
+  },
+  {
+    "id": "sci-1-0062",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Pourquoi met-on de la crème solaire ?",
+    "choix": [
+      "Pour protéger sa peau du soleil",
+      "Pour avoir chaud",
+      "Pour sentir bon"
+    ],
+    "reponse": 0,
+    "explication": "Elle protège des coups de soleil causés par les rayons UV.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_solaire",
+    "verif": [
+      "ultraviolets"
+    ]
+  },
+  {
+    "id": "sci-1-0063",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal pond des œufs ?",
+    "choix": [
+      "La poule",
+      "La vache",
+      "Le chien"
+    ],
+    "reponse": 0,
+    "explication": "La poule pond des œufs ; la vache et le chien ont des petits vivants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poule",
+    "verif": [
+      "œufs"
+    ]
+  },
+  {
+    "id": "sci-1-0064",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sens utilise-t-on pour écouter de la musique ?",
+    "choix": [
+      "L'ouïe",
+      "Le goût",
+      "L'odorat"
+    ],
+    "reponse": 0,
+    "explication": "On entend avec ses oreilles : c'est l'ouïe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ou%C3%AFe_(sens)",
+    "verif": [
+      "oreille"
+    ]
+  },
+  {
+    "id": "sci-1-0065",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le plus chaud ?",
+    "choix": [
+      "Une flamme",
+      "Un glaçon",
+      "La neige"
+    ],
+    "reponse": 0,
+    "explication": "Une flamme est très chaude : il ne faut pas la toucher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flamme",
+    "verif": [
+      "chaud"
+    ]
+  },
+  {
+    "id": "sci-1-0066",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui fait tourner une éolienne ?",
+    "choix": [
+      "Le vent",
+      "La pluie",
+      "La neige"
+    ],
+    "reponse": 0,
+    "explication": "Le vent pousse les pales de l'éolienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89olienne",
+    "verif": [
+      "vent"
+    ]
+  },
+  {
+    "id": "sci-1-0067",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quand on souffle sur une bougie, que se passe-t-il ?",
+    "choix": [
+      "Elle s'éteint",
+      "Elle grandit",
+      "Elle change de couleur"
+    ],
+    "reponse": 0,
+    "explication": "Le souffle éloigne la flamme de la mèche.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "sci-1-0068",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait un aimant avec un autre aimant ?",
+    "choix": [
+      "Il peut l'attirer ou le repousser",
+      "Il le fait fondre",
+      "Rien du tout"
+    ],
+    "reponse": 0,
+    "explication": "Deux pôles pareils se repoussent, deux pôles différents s'attirent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aimant",
+    "verif": [
+      "repousse"
+    ]
+  },
+  {
+    "id": "sci-1-0069",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel ordre pousse une plante ?",
+    "choix": [
+      "Graine, pousse, fleur",
+      "Fleur, graine, pousse",
+      "Pousse, fleur, graine"
+    ],
+    "reponse": 0,
+    "explication": "La graine germe, la plante pousse, puis elle fleurit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Germination",
+    "verif": [
+      "graine"
+    ]
+  },
+  {
+    "id": "sci-1-0070",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi un astronaute respire-t-il dans l'espace, hors de la station ?",
+    "choix": [
+      "Avec l'air de son scaphandre",
+      "Il retient sa respiration",
+      "Avec l'air de l'espace"
+    ],
+    "reponse": 0,
+    "explication": "Il n'y a pas d'air dans l'espace : la combinaison en apporte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scaphandre_spatial",
+    "verif": [
+      "oxygène"
+    ]
+  },
+  {
+    "id": "sci-1-0071",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les dinosaures vivaient il y a très longtemps.",
+    "reponse": true,
+    "explication": "Ils ont disparu il y a 66 millions d'années (sauf les oiseaux, leurs descendants).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dinosauria",
+    "verif": [
+      "66 Ma"
+    ]
+  },
+  {
+    "id": "sci-1-0072",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Une pierre flotte sur l'eau.",
+    "reponse": false,
+    "explication": "Une pierre est plus lourde que l'eau qu'elle déplace : elle coule.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "sci-2-0054",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le cycle de vie d'un papillon ?",
+    "choix": [
+      "Œuf, chenille, chrysalide, papillon",
+      "Chenille, œuf, papillon",
+      "Papillon, chrysalide, œuf"
+    ],
+    "reponse": 0,
+    "explication": "La transformation complète s'appelle la métamorphose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papillon",
+    "verif": [
+      "chrysalide"
+    ]
+  },
+  {
+    "id": "sci-2-0055",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel organe nettoie l'air qu'on respire et le réchauffe ?",
+    "choix": [
+      "Le nez",
+      "L'estomac",
+      "Le genou"
+    ],
+    "reponse": 0,
+    "explication": "Les poils et le mucus du nez filtrent l'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nez",
+    "verif": [
+      "air"
+    ]
+  },
+  {
+    "id": "sci-2-0056",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est l'astre qui provoque les marées ?",
+    "choix": [
+      "La Lune",
+      "Mars",
+      "L'étoile Polaire"
+    ],
+    "reponse": 0,
+    "explication": "La Lune attire l'eau des océans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mar%C3%A9e",
+    "verif": [
+      "Lune"
+    ]
+  },
+  {
+    "id": "sci-2-0057",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un fossile ?",
+    "choix": [
+      "Une trace d'être vivant conservée dans la roche",
+      "Une pierre précieuse",
+      "Un outil préhistorique"
+    ],
+    "reponse": 0,
+    "explication": "Coquillages, os ou empreintes peuvent devenir des fossiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fossile",
+    "verif": [
+      "roche"
+    ]
+  },
+  {
+    "id": "sci-2-0058",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel scientifique étudie les dinosaures et les fossiles ?",
+    "choix": [
+      "Le paléontologue",
+      "L'astronome",
+      "Le dentiste"
+    ],
+    "reponse": 0,
+    "explication": "La paléontologie étudie les êtres vivants disparus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pal%C3%A9ontologie",
+    "verif": [
+      "fossiles"
+    ]
+  },
+  {
+    "id": "sci-2-0059",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle l'écran qui reçoit l'image dans un appareil photo numérique ?",
+    "choix": [
+      "Le capteur",
+      "Le flash",
+      "L'objectif"
+    ],
+    "reponse": 0,
+    "explication": "Le capteur transforme la lumière en image numérique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capteur_photographique",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-2-0060",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qu'est-ce qui fait bouger l'aiguille d'une boussole ?",
+    "choix": [
+      "Le champ magnétique de la Terre",
+      "Le vent",
+      "La Lune"
+    ],
+    "reponse": 0,
+    "explication": "L'aiguille aimantée s'oriente vers le nord magnétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boussole",
+    "verif": [
+      "magnétique"
+    ]
+  },
+  {
+    "id": "sci-2-0061",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le principal ingrédient du verre ?",
+    "choix": [
+      "Le sable",
+      "Le bois",
+      "Le lait"
+    ],
+    "reponse": 0,
+    "explication": "Le verre est fabriqué en fondant du sable (silice) à très haute température.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Verre",
+    "verif": [
+      "sable"
+    ]
+  },
+  {
+    "id": "sci-2-0062",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Avec quoi fabrique-t-on le papier ?",
+    "choix": [
+      "Avec du bois",
+      "Avec du sable",
+      "Avec du métal"
+    ],
+    "reponse": 0,
+    "explication": "Le papier est fait de fibres de bois (la pâte à papier).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papier",
+    "verif": [
+      "bois"
+    ]
+  },
+  {
+    "id": "sci-2-0063",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel déchet met-on dans la poubelle de tri pour le recycler ?",
+    "choix": [
+      "Une bouteille en plastique",
+      "Un reste de repas",
+      "Un mouchoir sale"
+    ],
+    "reponse": 0,
+    "explication": "Les bouteilles en plastique se recyclent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Recyclage",
+    "verif": [
+      "plastique"
+    ]
+  },
+  {
+    "id": "sci-2-0064",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que fabrique une ruche ?",
+    "choix": [
+      "Du miel",
+      "Du lait",
+      "Du fromage"
+    ],
+    "reponse": 0,
+    "explication": "Les abeilles transforment le nectar des fleurs en miel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miel",
+    "verif": [
+      "nectar"
+    ]
+  },
+  {
+    "id": "sci-2-0065",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom du vaisseau de la première mission qui a posé des hommes sur la Lune ?",
+    "choix": [
+      "Apollo 11",
+      "Titanic",
+      "Spoutnik"
+    ],
+    "reponse": 0,
+    "explication": "Apollo 11 a aluni en juillet 1969.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apollo_11",
+    "verif": [
+      "1969"
+    ]
+  },
+  {
+    "id": "sci-2-0066",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le premier homme à avoir marché sur la Lune ?",
+    "choix": [
+      "Neil Armstrong",
+      "Thomas Pesquet",
+      "Youri Gagarine"
+    ],
+    "reponse": 0,
+    "explication": "Il a posé le pied sur la Lune le 21 juillet 1969 (heure de Paris).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neil_Armstrong",
+    "verif": [
+      "Lune"
+    ]
+  },
+  {
+    "id": "sci-2-0067",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où se trouve la Station spatiale internationale ?",
+    "choix": [
+      "En orbite autour de la Terre",
+      "Sur la Lune",
+      "Sur Mars"
+    ],
+    "reponse": 0,
+    "explication": "Elle fait le tour de la Terre en environ 90 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
+    "verif": [
+      "orbite"
+    ]
+  },
+  {
+    "id": "sci-2-0068",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "À quoi sert un robot aspirateur ?",
+    "choix": [
+      "À nettoyer le sol tout seul",
+      "À faire la cuisine",
+      "À arroser le jardin"
+    ],
+    "reponse": 0,
+    "explication": "Ses capteurs l'aident à éviter les obstacles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robot_aspirateur",
+    "verif": [
+      "capteurs"
+    ]
+  },
+  {
+    "id": "sci-2-0069",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quelle couleur est la lumière du Soleil, quand on la décompose ?",
+    "choix": [
+      "De toutes les couleurs de l'arc-en-ciel",
+      "Seulement jaune",
+      "Seulement blanche"
+    ],
+    "reponse": 0,
+    "explication": "La lumière blanche contient toutes les couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lumi%C3%A8re",
+    "verif": [
+      "couleurs"
+    ]
+  },
+  {
+    "id": "sci-2-0070",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les chauves-souris se repèrent dans le noir grâce à l'écho de leurs cris.",
+    "reponse": true,
+    "explication": "C'est l'écholocation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89cholocalisation",
+    "verif": [
+      "chauves-souris"
+    ]
+  },
+  {
+    "id": "sci-2-0071",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les plantes vertes fabriquent leur nourriture grâce à la lumière.",
+    "reponse": true,
+    "explication": "C'est la photosynthèse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-2-0072",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le plastique se décompose dans la nature en quelques jours.",
+    "reponse": false,
+    "explication": "Il met des centaines d'années à se dégrader.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pollution_par_le_plastique",
+    "verif": [
+      "dégrade"
+    ]
+  },
+  {
+    "id": "sci-2-0073",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel astronaute français a été commandant de la Station spatiale internationale en 2021 ?",
+    "reponse": "Pesquet",
+    "variantes": [
+      "Thomas Pesquet"
+    ],
+    "explication": "Thomas Pesquet a été le premier Français commandant de l'ISS.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Pesquet",
+    "verif": [
+      "commandant"
+    ]
+  },
+  {
+    "id": "sci-3-0054",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la roche liquide qui sort d'un volcan ?",
+    "choix": [
+      "La lave",
+      "Le granite",
+      "Le calcaire",
+      "Le charbon"
+    ],
+    "reponse": 0,
+    "explication": "Sous terre, on l'appelle le magma.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lave",
+    "verif": [
+      "magma"
+    ]
+  },
+  {
+    "id": "sci-3-0055",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le langage utilisé par les ordinateurs, fait de 0 et de 1 ?",
+    "choix": [
+      "Le binaire",
+      "Le morse",
+      "Le braille",
+      "L'hexagonal"
+    ],
+    "reponse": 0,
+    "explication": "Un bit vaut 0 ou 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire",
+    "verif": [
+      "informatique"
+    ]
+  },
+  {
+    "id": "sci-3-0056",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un bug en informatique ?",
+    "choix": [
+      "Une erreur dans un programme",
+      "Un virus dans le corps",
+      "Un écran cassé",
+      "Un insecte robot"
+    ],
+    "reponse": 0,
+    "explication": "Le mot vient de l'anglais « bug », qui veut dire insecte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bug_(informatique)",
+    "verif": [
+      "erreur"
+    ]
+  },
+  {
+    "id": "sci-3-0057",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel inventeur français a créé l'écriture en relief pour les aveugles ?",
+    "choix": [
+      "Louis Braille",
+      "Louis Pasteur",
+      "Blaise Pascal",
+      "Jules Verne"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a mise au point vers 1825, à 16 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louis_Braille",
+    "verif": [
+      "aveugles"
+    ]
+  },
+  {
+    "id": "sci-3-0058",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels frères français ont inventé le cinématographe en 1895 ?",
+    "choix": [
+      "Les frères Lumière",
+      "Les frères Montgolfier",
+      "Les frères Wright",
+      "Les frères Grimm"
+    ],
+    "reponse": 0,
+    "explication": "La première projection publique payante a eu lieu à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumi%C3%A8re",
+    "verif": [
+      "cinématographe"
+    ]
+  },
+  {
+    "id": "sci-3-0059",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels frères ont fait voler la première montgolfière en 1783 ?",
+    "choix": [
+      "Les frères Montgolfier",
+      "Les frères Lumière",
+      "Les frères Wright",
+      "Les frères Renault"
+    ],
+    "reponse": 0,
+    "explication": "La montgolfière s'élève grâce à l'air chaud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Montgolfier",
+    "verif": [
+      "1783"
+    ]
+  },
+  {
+    "id": "sci-3-0060",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qu'est-ce qui fait monter une montgolfière ?",
+    "choix": [
+      "L'air chaud, plus léger que l'air froid",
+      "Un moteur à hélice",
+      "Des aimants",
+      "Le vent seulement"
+    ],
+    "reponse": 0,
+    "explication": "L'air chauffé est moins dense : il monte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Montgolfi%C3%A8re",
+    "verif": [
+      "air chaud"
+    ]
+  },
+  {
+    "id": "sci-3-0061",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel instrument mesure la quantité de pluie tombée ?",
+    "choix": [
+      "Le pluviomètre",
+      "Le baromètre",
+      "L'anémomètre",
+      "Le sismographe"
+    ],
+    "reponse": 0,
+    "explication": "On mesure la pluie en millimètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pluviom%C3%A8tre",
+    "verif": [
+      "pluie"
+    ]
+  },
+  {
+    "id": "sci-3-0062",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel instrument enregistre les tremblements de terre ?",
+    "choix": [
+      "Le sismographe",
+      "Le thermomètre",
+      "Le pluviomètre",
+      "La boussole"
+    ],
+    "reponse": 0,
+    "explication": "Il trace les vibrations du sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sismom%C3%A8tre",
+    "verif": [
+      "séisme"
+    ]
+  },
+  {
+    "id": "sci-3-0063",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la couche d'air qui entoure la Terre ?",
+    "choix": [
+      "L'atmosphère",
+      "La croûte",
+      "Le manteau",
+      "La biosphère"
+    ],
+    "reponse": 0,
+    "explication": "L'atmosphère nous protège et contient l'air que nous respirons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atmosph%C3%A8re_terrestre",
+    "verif": [
+      "air"
+    ]
+  },
+  {
+    "id": "sci-3-0064",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle couche de l'atmosphère contient l'ozone qui nous protège des UV ?",
+    "choix": [
+      "La stratosphère",
+      "La troposphère",
+      "La mésosphère",
+      "L'exosphère"
+    ],
+    "reponse": 0,
+    "explication": "La couche d'ozone filtre une grande partie des ultraviolets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Couche_d'ozone",
+    "verif": [
+      "stratosphère"
+    ]
+  },
+  {
+    "id": "sci-3-0065",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle roche blanche est faite de restes de coquillages, comme les falaises d'Étretat ?",
+    "choix": [
+      "La craie",
+      "Le granite",
+      "Le basalte",
+      "L'ardoise"
+    ],
+    "reponse": 0,
+    "explication": "La craie est un calcaire formé de minuscules squelettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Craie",
+    "verif": [
+      "calcaire"
+    ]
+  },
+  {
+    "id": "sci-3-0066",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel gaz à effet de serre est produit en brûlant du pétrole ou du charbon ?",
+    "choix": [
+      "Le dioxyde de carbone",
+      "L'oxygène",
+      "L'hélium",
+      "Le néon"
+    ],
+    "reponse": 0,
+    "explication": "Le CO₂ participe au réchauffement climatique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_de_serre",
+    "verif": [
+      "dioxyde de carbone"
+    ]
+  },
+  {
+    "id": "sci-3-0067",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Pourquoi la mer est-elle salée ?",
+    "choix": [
+      "Les rivières y apportent des sels arrachés aux roches",
+      "On y a mis du sel",
+      "Les poissons fabriquent du sel",
+      "La pluie est salée"
+    ],
+    "reponse": 0,
+    "explication": "L'eau s'évapore mais le sel reste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salinit%C3%A9",
+    "verif": [
+      "sels"
+    ]
+  },
+  {
+    "id": "sci-3-0068",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle partie de l'œil laisse entrer la lumière, au centre de l'iris ?",
+    "choix": [
+      "La pupille",
+      "La rétine",
+      "Le cristallin",
+      "La paupière"
+    ],
+    "reponse": 0,
+    "explication": "La pupille grandit dans le noir et rétrécit à la lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pupille",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-3-0069",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le mouvement de la Terre sur elle-même ?",
+    "choix": [
+      "La rotation",
+      "La révolution",
+      "L'éclipse",
+      "La marée"
+    ],
+    "reponse": 0,
+    "explication": "Une rotation dure environ 24 heures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rotation_de_la_Terre",
+    "verif": [
+      "24 heures"
+    ]
+  },
+  {
+    "id": "sci-3-0070",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le cœur est un muscle.",
+    "reponse": true,
+    "explication": "Le muscle cardiaque se contracte environ 70 fois par minute au repos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C5%93ur_humain",
+    "verif": [
+      "muscle creux"
+    ]
+  },
+  {
+    "id": "sci-3-0071",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Internet et le Web sont exactement la même chose.",
+    "reponse": false,
+    "explication": "Internet est le réseau ; le Web est un service qui l'utilise, inventé au CERN en 1989.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/World_Wide_Web",
+    "verif": [
+      "Internet"
+    ]
+  },
+  {
+    "id": "sci-3-0072",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel savant anglais a inventé le Web en 1989 ?",
+    "reponse": "Tim Berners-Lee",
+    "variantes": [
+      "Berners-Lee"
+    ],
+    "explication": "Il travaillait alors au CERN, près de Genève.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+    "verif": [
+      "CERN"
+    ]
+  },
+  {
+    "id": "sci-3-0073",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Comment s'appelle le premier satellite artificiel, lancé en 1957 ?",
+    "reponse": "Spoutnik",
+    "variantes": [
+      "Spoutnik 1",
+      "Sputnik"
+    ],
+    "explication": "Spoutnik 1 a été lancé par l'Union soviétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spoutnik_1",
+    "verif": [
+      "1957"
+    ]
+  },
+  {
+    "id": "sci-4-0054",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom du processus par lequel une étoile massive explose en fin de vie ?",
+    "choix": [
+      "Une supernova",
+      "Une nébuleuse",
+      "Une éclipse",
+      "Une comète"
+    ],
+    "reponse": 0,
+    "explication": "Une supernova peut briller autant qu'une galaxie entière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Supernova",
+    "verif": [
+      "explosion"
+    ]
+  },
+  {
+    "id": "sci-4-0055",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un trou noir ?",
+    "choix": [
+      "Une région d'où même la lumière ne peut s'échapper",
+      "Une étoile éteinte toute noire",
+      "Un trou dans la couche d'ozone",
+      "Une planète sombre"
+    ],
+    "reponse": 0,
+    "explication": "Sa gravité est si forte que rien n'en sort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trou_noir",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-4-0056",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle unité mesure les distances entre les étoiles ?",
+    "choix": [
+      "L'année-lumière",
+      "Le kilomètre-heure",
+      "Le mégawatt",
+      "Le décibel"
+    ],
+    "reponse": 0,
+    "explication": "C'est la distance parcourue par la lumière en un an.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e-lumi%C3%A8re",
+    "verif": [
+      "distance"
+    ]
+  },
+  {
+    "id": "sci-4-0057",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle unité mesure l'intensité d'un son ?",
+    "choix": [
+      "Le décibel",
+      "Le hertz",
+      "Le watt",
+      "Le lux"
+    ],
+    "reponse": 0,
+    "explication": "Au-delà de 85 décibels, le bruit peut abîmer l'oreille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9cibel",
+    "verif": [
+      "son"
+    ]
+  },
+  {
+    "id": "sci-4-0058",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un algorithme ?",
+    "choix": [
+      "Une suite d'instructions pour résoudre un problème",
+      "Une maladie de l'ordinateur",
+      "Un composant électronique",
+      "Une unité de mémoire"
+    ],
+    "reponse": 0,
+    "explication": "Une recette de cuisine est une sorte d'algorithme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Algorithme",
+    "verif": [
+      "instructions"
+    ]
+  },
+  {
+    "id": "sci-4-0059",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien d'octets y a-t-il dans un kilooctet (au sens du Système international) ?",
+    "choix": [
+      "100",
+      "1 000",
+      "1 024",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "Le préfixe kilo signifie 1 000 ; le kibioctet vaut 1 024 octets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Octet",
+    "verif": [
+      "1 000"
+    ]
+  },
+  {
+    "id": "sci-4-0060",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de bits contient un octet ?",
+    "choix": [
+      "4",
+      "8",
+      "16",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Un octet est formé de 8 bits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Octet",
+    "verif": [
+      "8 bits"
+    ]
+  },
+  {
+    "id": "sci-4-0061",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel scientifique a proposé la théorie de l'évolution par la sélection naturelle ?",
+    "choix": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Jean-Baptiste Lamarck",
+      "Louis Pasteur"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a publiée en 1859 dans « L'Origine des espèces ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Darwin",
+    "verif": [
+      "sélection naturelle"
+    ]
+  },
+  {
+    "id": "sci-4-0062",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel moine a découvert les lois de l'hérédité en croisant des petits pois ?",
+    "choix": [
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Claude Bernard"
+    ],
+    "reponse": 0,
+    "explication": "Il est considéré comme le père de la génétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gregor_Mendel",
+    "verif": [
+      "pois"
+    ]
+  },
+  {
+    "id": "sci-4-0063",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la théorie qui décrit la naissance de l'Univers il y a environ 13,8 milliards d'années ?",
+    "choix": [
+      "Le Big Bang",
+      "La relativité restreinte",
+      "La tectonique des plaques",
+      "La mécanique quantique"
+    ],
+    "reponse": 0,
+    "explication": "L'Univers était alors extrêmement chaud et dense.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Big_Bang",
+    "verif": [
+      "13,8"
+    ]
+  },
+  {
+    "id": "sci-4-0064",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle force freine un objet qui glisse sur le sol ?",
+    "choix": [
+      "Le frottement",
+      "La gravité",
+      "La poussée d'Archimède",
+      "Le magnétisme"
+    ],
+    "reponse": 0,
+    "explication": "Les frottements s'opposent au mouvement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frottement",
+    "verif": [
+      "mouvement"
+    ]
+  },
+  {
+    "id": "sci-4-0065",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est l'état de la matière des éclairs et des étoiles, quatrième état après solide, liquide et gaz ?",
+    "choix": [
+      "Le plasma",
+      "Le cristal",
+      "Le gel",
+      "L'aérosol"
+    ],
+    "reponse": 0,
+    "explication": "Le plasma est un gaz très chaud dont les atomes ont perdu des électrons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plasma_(physique)",
+    "verif": [
+      "étoiles"
+    ]
+  },
+  {
+    "id": "sci-4-0066",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle roche volcanique noire forme les orgues de la Chaussée des Géants ?",
+    "choix": [
+      "Le basalte",
+      "Le granite",
+      "Le marbre",
+      "Le grès"
+    ],
+    "reponse": 0,
+    "explication": "Le basalte refroidit parfois en colonnes hexagonales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basalte",
+    "verif": [
+      "colonnes"
+    ]
+  },
+  {
+    "id": "sci-4-0067",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle partie de la cellule végétale lui donne sa forme rigide ?",
+    "choix": [
+      "La paroi",
+      "Le noyau",
+      "La mitochondrie",
+      "Le ribosome"
+    ],
+    "reponse": 0,
+    "explication": "La paroi est faite de cellulose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paroi_v%C3%A9g%C3%A9tale",
+    "verif": [
+      "cellulose"
+    ]
+  },
+  {
+    "id": "sci-4-0068",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel gaz a une odeur d'œuf pourri ?",
+    "choix": [
+      "Le sulfure d'hydrogène",
+      "Le dioxyde de carbone",
+      "L'azote",
+      "L'hélium"
+    ],
+    "reponse": 0,
+    "explication": "On le trouve près des volcans et des marais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sulfure_d'hydrog%C3%A8ne",
+    "verif": [
+      "œuf pourri"
+    ]
+  },
+  {
+    "id": "sci-4-0069",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la science qui étudie le climat et le temps qu'il fait ?",
+    "choix": [
+      "La météorologie (et la climatologie)",
+      "La géologie",
+      "L'astronomie",
+      "L'écologie"
+    ],
+    "reponse": 0,
+    "explication": "La météorologie prévoit le temps des prochains jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie",
+    "verif": [
+      "atmosphère"
+    ]
+  },
+  {
+    "id": "sci-4-0070",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Les antibiotiques soignent les maladies causées par des virus, comme la grippe.",
+    "reponse": false,
+    "explication": "Ils agissent contre les bactéries, pas contre les virus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antibiotique",
+    "verif": [
+      "bactéries"
+    ]
+  },
+  {
+    "id": "sci-4-0071",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "L'eau se dilate quand elle gèle.",
+    "reponse": true,
+    "explication": "C'est pourquoi la glace flotte et qu'une bouteille pleine peut éclater au congélateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glace",
+    "verif": [
+      "flotte"
+    ]
+  },
+  {
+    "id": "sci-4-0072",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le symbole chimique du sel de cuisine (chlorure de sodium) ?",
+    "reponse": "NaCl",
+    "explication": "Na pour sodium, Cl pour chlore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chlorure_de_sodium",
+    "verif": [
+      "NaCl"
+    ]
+  },
+  {
+    "id": "sci-4-0073",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quelle unité mesure la fréquence d'un son ou d'une onde radio ?",
+    "reponse": "hertz",
+    "variantes": [
+      "Hz"
+    ],
+    "explication": "Un hertz correspond à une vibration par seconde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hertz",
+    "verif": [
+      "seconde"
+    ]
+  },
+  {
+    "id": "sci-5-0054",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle technique, primée par un Nobel en 2020, permet de modifier l'ADN comme des « ciseaux moléculaires » ?",
+    "choix": [
+      "CRISPR-Cas9",
+      "La PCR",
+      "Le séquençage Sanger",
+      "L'électrophorèse"
+    ],
+    "reponse": 0,
+    "explication": "Emmanuelle Charpentier et Jennifer Doudna ont reçu le prix Nobel de chimie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/CRISPR",
+    "verif": [
+      "Charpentier"
+    ]
+  },
+  {
+    "id": "sci-5-0055",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle technique, inventée par Kary Mullis, permet de copier des millions de fois un fragment d'ADN ?",
+    "choix": [
+      "La PCR",
+      "CRISPR",
+      "La chromatographie",
+      "La spectroscopie"
+    ],
+    "reponse": 0,
+    "explication": "PCR signifie réaction en chaîne par polymérase.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9action_en_cha%C3%AEne_par_polym%C3%A9rase",
+    "verif": [
+      "Mullis"
+    ]
+  },
+  {
+    "id": "sci-5-0056",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène expliqué par Einstein en 1905 lui a valu le prix Nobel ?",
+    "choix": [
+      "L'effet photoélectrique",
+      "La relativité générale",
+      "Le mouvement brownien",
+      "E = mc²"
+    ],
+    "reponse": 0,
+    "explication": "Le Nobel de 1921 récompense ses travaux sur l'effet photoélectrique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_photo%C3%A9lectrique",
+    "verif": [
+      "Einstein"
+    ]
+  },
+  {
+    "id": "sci-5-0057",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles ondes, prévues par Einstein, ont été détectées pour la première fois en 2015 ?",
+    "choix": [
+      "Les ondes gravitationnelles",
+      "Les ondes radio",
+      "Les rayons gamma",
+      "Les micro-ondes"
+    ],
+    "reponse": 0,
+    "explication": "Elles venaient de la fusion de deux trous noirs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Onde_gravitationnelle",
+    "verif": [
+      "2015"
+    ]
+  },
+  {
+    "id": "sci-5-0058",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le rayonnement « fossile » du Big Bang ?",
+    "choix": [
+      "Le fond diffus cosmologique",
+      "Le vent solaire",
+      "Les rayons cosmiques",
+      "Le rayonnement de Hawking"
+    ],
+    "reponse": 0,
+    "explication": "Il a été découvert par hasard en 1964 par Penzias et Wilson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fond_diffus_cosmologique",
+    "verif": [
+      "Penzias"
+    ]
+  },
+  {
+    "id": "sci-5-0059",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'une exoplanète ?",
+    "choix": [
+      "Une planète tournant autour d'une autre étoile que le Soleil",
+      "Une planète sans atmosphère",
+      "Une lune géante",
+      "Une planète naine"
+    ],
+    "reponse": 0,
+    "explication": "La première autour d'une étoile semblable au Soleil a été découverte en 1995 par Mayor et Queloz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Exoplan%C3%A8te",
+    "verif": [
+      "Mayor"
+    ]
+  },
+  {
+    "id": "sci-5-0060",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien autrichien a imaginé une expérience de pensée avec un chat à la fois mort et vivant ?",
+    "choix": [
+      "Erwin Schrödinger",
+      "Werner Heisenberg",
+      "Wolfgang Pauli",
+      "Ludwig Boltzmann"
+    ],
+    "reponse": 0,
+    "explication": "Il voulait montrer l'étrangeté de la mécanique quantique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chat_de_Schr%C3%B6dinger",
+    "verif": [
+      "Schrödinger"
+    ]
+  },
+  {
+    "id": "sci-5-0061",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la plus petite unité d'information quantique ?",
+    "choix": [
+      "Le qubit",
+      "Le bit",
+      "Le quark",
+      "Le photon"
+    ],
+    "reponse": 0,
+    "explication": "Un qubit peut être dans une superposition de 0 et de 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Qubit",
+    "verif": [
+      "superposition"
+    ]
+  },
+  {
+    "id": "sci-5-0062",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien et informaticien a proposé en 1950 un test pour savoir si une machine peut penser ?",
+    "choix": [
+      "Alan Turing",
+      "John McCarthy",
+      "Marvin Minsky",
+      "Claude Shannon"
+    ],
+    "reponse": 0,
+    "explication": "C'est le test de Turing.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Test_de_Turing",
+    "verif": [
+      "1950"
+    ]
+  },
+  {
+    "id": "sci-5-0063",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particule élémentaire est la plus légère porteuse de charge négative ?",
+    "choix": [
+      "L'électron",
+      "Le neutron",
+      "Le proton",
+      "Le muon"
+    ],
+    "reponse": 0,
+    "explication": "Le muon est un « cousin » de l'électron, environ 200 fois plus lourd.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lectron",
+    "verif": [
+      "charge"
+    ]
+  },
+  {
+    "id": "sci-5-0064",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelles particules sont faits les protons et les neutrons ?",
+    "choix": [
+      "De quarks",
+      "D'électrons",
+      "De photons",
+      "De neutrinos"
+    ],
+    "reponse": 0,
+    "explication": "Chacun contient trois quarks, liés par des gluons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quark",
+    "verif": [
+      "gluons"
+    ]
+  },
+  {
+    "id": "sci-5-0065",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la troisième loi de la thermodynamique ?",
+    "choix": [
+      "On ne peut pas atteindre le zéro absolu",
+      "L'énergie se conserve",
+      "L'entropie d'un système isolé augmente",
+      "Deux corps en équilibre avec un troisième sont en équilibre entre eux"
+    ],
+    "reponse": 0,
+    "explication": "Le zéro absolu est inaccessible en un nombre fini d'étapes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_principe_de_la_thermodynamique",
+    "verif": [
+      "zéro absolu"
+    ]
+  },
+  {
+    "id": "sci-5-0066",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de l'ère géologique actuelle, commencée il y a 66 millions d'années ?",
+    "choix": [
+      "Le Cénozoïque",
+      "Le Mésozoïque",
+      "Le Paléozoïque",
+      "Le Précambrien"
+    ],
+    "reponse": 0,
+    "explication": "Elle a commencé après la disparition des dinosaures non aviens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%A9nozo%C3%AFque",
+    "verif": [
+      "66"
+    ]
+  },
+  {
+    "id": "sci-5-0067",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel scientifique allemand a proposé la dérive des continents en 1912 ?",
+    "choix": [
+      "Alfred Wegener",
+      "Charles Lyell",
+      "James Hutton",
+      "Georges Cuvier"
+    ],
+    "reponse": 0,
+    "explication": "Sa théorie n'a été acceptée qu'avec la tectonique des plaques, dans les années 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alfred_Wegener",
+    "verif": [
+      "continents"
+    ]
+  },
+  {
+    "id": "sci-5-0068",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type de liaison relie les deux brins de la double hélice d'ADN ?",
+    "choix": [
+      "Des liaisons hydrogène",
+      "Des liaisons ioniques",
+      "Des liaisons métalliques",
+      "Des ponts disulfure"
+    ],
+    "reponse": 0,
+    "explication": "Ces liaisons faibles permettent d'ouvrir l'ADN pour le copier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+    "verif": [
+      "liaisons hydrogène"
+    ]
+  },
+  {
+    "id": "sci-5-0069",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organite, présent dans les cellules animales, digère les déchets ?",
+    "choix": [
+      "Le lysosome",
+      "Le chloroplaste",
+      "L'appareil de Golgi",
+      "Le centriole"
+    ],
+    "reponse": 0,
+    "explication": "Il contient des enzymes digestives.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lysosome",
+    "verif": [
+      "enzymes"
+    ]
+  },
+  {
+    "id": "sci-5-0070",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La vitesse de la lumière dans le vide est d'environ 300 000 km/s.",
+    "reponse": true,
+    "explication": "Exactement 299 792 458 m/s.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+    "verif": [
+      "299 792 458"
+    ]
+  },
+  {
+    "id": "sci-5-0071",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les neutrinos ont une charge électrique positive.",
+    "reponse": false,
+    "explication": "Les neutrinos sont électriquement neutres, d'où leur nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neutrino",
+    "verif": [
+      "neutre"
+    ]
+  },
+  {
+    "id": "sci-5-0072",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le symbole chimique du tungstène ?",
+    "reponse": "W",
+    "explication": "W vient de son ancien nom allemand, Wolfram.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tungst%C3%A8ne",
+    "verif": [
+      "Wolfram"
+    ]
+  },
+  {
+    "id": "sci-5-0073",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le numéro atomique de l'oxygène ?",
+    "reponse": "8",
+    "variantes": [
+      "huit"
+    ],
+    "explication": "L'oxygène a 8 protons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne",
+    "verif": [
+      "8"
+    ]
   }
 ]
