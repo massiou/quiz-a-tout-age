@@ -85,8 +85,9 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       {classementActif && (
         <Bloc titre="Classement de la semaine">
           <p>
-            Chaque joueur apparaît au classement dès sa première partie, sous son nom (ou le pseudo choisi dans l'espace parents).
-            Le classement est visible par tous les joueurs du site, niveau par niveau.
+            Le classement est réservé aux joueurs de 16 ans et plus (selon l'âge indiqué, ou le niveau 5 « 16 ans et + » si l'âge ne
+            l'est pas). Ils y apparaissent dès leur première partie, sous leur nom (ou le pseudo choisi dans l'espace parents).
+            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes.
           </p>
           <ul className="list-disc pl-5">
             <li>

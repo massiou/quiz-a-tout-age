@@ -54,3 +54,13 @@ describe('inscription automatique', () => {
     expect(pseudoAuto('c0nn4rd')).toBe('Joueur mystère')
   })
 })
+
+describe('16 ans et plus', () => {
+  it('se fie à l’âge, ou au niveau 5 si l’âge manque', async () => {
+    const { ageAutorise } = await import('./classement')
+    expect(ageAutorise({ age: 16, niveau: 3 })).toBe(true)
+    expect(ageAutorise({ age: 15, niveau: 5 })).toBe(false)
+    expect(ageAutorise({ niveau: 5 })).toBe(true)
+    expect(ageAutorise({ niveau: 4 })).toBe(false)
+  })
+})

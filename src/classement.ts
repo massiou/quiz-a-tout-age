@@ -1,7 +1,8 @@
 /**
  * Classement de la semaine, par niveau, sans compte.
  *
- * Chaque joueur est inscrit tout seul à sa première partie, sous son nom (nettoyé, remplacé s'il est grossier).
+ * Réservé aux joueurs de 16 ans et plus (âge indiqué, ou niveau 5 « 16 ans et + » si l'âge n'est pas indiqué).
+ * Chacun est inscrit tout seul à sa première partie, sous son nom (nettoyé, remplacé s'il est grossier).
  * L'appareil tire alors un identifiant et un jeton secret, gardés dans le navigateur (quiz.classement) : le jeton seul permet
  * d'envoyer des scores pour ce joueur ou de le retirer du classement. Le service (Supabase, voir supabase/classement.sql)
  * n'en garde qu'une empreinte. Dans l'espace parents, on peut changer le pseudo ou retirer un joueur ; un joueur retiré
@@ -81,6 +82,13 @@ function sauverRefus(ids: string[]) {
   }
 }
 
+export const AGE_MIN = 16
+
+/** Le joueur peut apparaître au classement : 16 ans et plus, ou niveau 5 (« 16 ans et + ») si son âge n'est pas indiqué. */
+export function ageAutorise(j: Pick<Joueur, 'age' | 'niveau'>): boolean {
+  return j.age ? j.age >= AGE_MIN : j.niveau === 5
+}
+
 /** Pseudo donné automatiquement : le nom du joueur, nettoyé, ou « Joueur mystère » s'il est trop court ou grossier. */
 export function pseudoAuto(nom: string): string {
   const p = pseudoAffichable(nom)
@@ -122,8 +130,9 @@ const profil = (i: Inscription, j: Pick<Joueur, 'avatar' | 'couleur'>) => ({
   p_couleur: j.couleur ?? null,
 })
 
-/** Inscrit le joueur (ou change son pseudo). Renvoie false si le service refuse ou ne répond pas. */
+/** Inscrit le joueur (ou change son pseudo). Renvoie false s'il a moins de 16 ans, ou si le service refuse ou ne répond pas. */
 export async function inscrire(joueur: Joueur, pseudo: string): Promise<boolean> {
+  if (!ageAutorise(joueur)) return false
   const tous = chargerInscrits()
   const avant = tous[joueur.id]
   const i: Inscription = { id: avant?.id ?? crypto.randomUUID(), jeton: avant?.jeton ?? versBase64Url(aleatoire(32)), pseudo: nettoyerPseudo(pseudo) }
@@ -163,6 +172,11 @@ export async function retirer(joueurId: string, refuser = false): Promise<boolea
 export async function envoyerPartie(joueur: Joueur, niveau: Niveau, bonnes: number, total: number): Promise<void> {
   const pts = pointsClassement(bonnes, total)
   if (!classementActif || !pts) return
+  if (!ageAutorise(joueur)) {
+    // Moins de 16 ans (âge ou niveau changé depuis) : retiré s'il était inscrit.
+    if (inscription(joueur.id)) await retirer(joueur.id)
+    return
+  }
   if (!inscription(joueur.id)) {
     if (chargerRefus().includes(joueur.id) || !(await inscrire(joueur, pseudoAuto(joueur.nom)))) return
   }

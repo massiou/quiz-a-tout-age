@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Ecran } from '../ui/Bouton'
 import { Avatar } from '../ui/Avatar'
 import { NIVEAUX } from '../themes'
-import { chargerInscrits, chargerRefus, erreurPseudo, inscrire, joursRestants, lireClassement, pseudoAuto, retirer, type Ligne } from '../classement'
+import { AGE_MIN, ageAutorise, chargerInscrits, chargerRefus, erreurPseudo, inscrire, joursRestants, lireClassement, pseudoAuto, retirer, type Ligne } from '../classement'
 import { LONGUEUR_PSEUDO, nettoyerPseudo } from '../securite/pseudo'
 import type { Joueur, Niveau } from '../types'
 
@@ -12,7 +12,7 @@ const MEDAILLES = ['🥇', '🥈', '🥉']
 export function Classement({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour: () => void }) {
   const inscrits = chargerInscrits()
   const miens = new Set(Object.values(inscrits).map((i) => i.id))
-  const premier = joueurs.find((j) => inscrits[j.id])?.niveau ?? 3
+  const premier = joueurs.find((j) => inscrits[j.id])?.niveau ?? 5
   const [niveau, setNiveau] = useState<Niveau>(premier)
   const [lignes, setLignes] = useState<Ligne[] | null | 'chargement'>('chargement')
 
@@ -72,7 +72,7 @@ export function Classement({ joueurs, onRetour }: { joueurs: Joueur[]; onRetour:
       )}
 
       <p className="text-center text-sm text-indigo-900/60">
-        Chaque joueur y apparaît dès sa première partie. Pseudo ou retrait : 🔒 Parents › Classement.
+        Réservé aux joueurs de {AGE_MIN} ans et plus, qui y apparaissent dès leur première partie. Pseudo ou retrait : 🔒 Parents › Classement.
       </p>
     </Ecran>
   )
@@ -111,15 +111,23 @@ export function ParentsClassement({ joueurs }: { joueurs: Joueur[] }) {
     <section className="flex flex-col gap-3 rounded-2xl bg-white p-4 shadow">
       <h2 className="text-lg font-bold">🏆 Classement</h2>
       <p className="text-sm text-indigo-900/70">
-        Chaque joueur apparaît au classement de la semaine de son niveau dès sa première partie, sous son nom, visible par tous.
-        Tu peux lui donner un pseudo à la place, ou le retirer du classement. Seuls le nom ou le pseudo, l’avatar, le niveau
-        et les bonnes réponses sont envoyés : jamais l’âge.
+        Réservé aux joueurs de {AGE_MIN} ans et plus (ou de niveau 5 si leur âge n’est pas indiqué). Ils apparaissent au classement
+        de la semaine dès leur première partie, sous leur nom, visible par tous. Tu peux leur donner un pseudo à la place, ou les
+        retirer. Seuls le nom ou le pseudo, l’avatar, le niveau et les bonnes réponses sont envoyés : jamais l’âge.
       </p>
       {message && <p className="rounded-xl bg-indigo-100 p-3 text-sm font-bold">{message}</p>}
       {joueurs.length === 0 && <p className="text-sm text-indigo-900/60">Crée d’abord un joueur.</p>}
       <ul className="flex flex-col gap-3">
         {joueurs.map((j) => {
           const i = inscrits[j.id]
+          if (!ageAutorise(j) && !i)
+            return (
+              <li key={j.id} className="flex items-center gap-2 rounded-xl bg-indigo-50 p-3">
+                <Avatar joueur={j} taille="sm" />
+                <span className="flex-1 font-bold">{j.nom}</span>
+                <span className="text-sm text-indigo-900/60">Moins de {AGE_MIN} ans : pas de classement</span>
+              </li>
+            )
           const retire = refus.includes(j.id)
           const valeur = pseudos[j.id] ?? i?.pseudo ?? (retire ? '' : pseudoAuto(j.nom))
           return (
@@ -138,7 +146,7 @@ export function ParentsClassement({ joueurs }: { joueurs: Joueur[] }) {
                   onChange={(e) => setPseudos((p) => ({ ...p, [j.id]: e.target.value }))}
                   className="min-w-0 flex-1 rounded-xl border-2 border-indigo-200 px-3 py-2"
                 />
-                <button type="submit" disabled={occupe === j.id || (!!i && valeur === i.pseudo)} className="rounded-xl bg-indigo-600 px-4 py-2 font-bold text-white disabled:opacity-40">
+                <button type="submit" disabled={occupe === j.id || !ageAutorise(j) || (!!i && valeur === i.pseudo)} className="rounded-xl bg-indigo-600 px-4 py-2 font-bold text-white disabled:opacity-40">
                   {i ? 'Changer' : retire ? 'Remettre' : 'Inscrire'}
                 </button>
                 {(i || !retire) && (
