@@ -6799,5 +6799,2027 @@
     "verif": [
       "8"
     ]
+  },
+  {
+    "id": "sci-1-0073",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quel sens sent-on les odeurs ?",
+    "choix": [
+      "L'ouïe",
+      "L'odorat",
+      "Le toucher"
+    ],
+    "reponse": 1,
+    "explication": "On sent les odeurs avec le nez.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odorat",
+    "verif": [
+      "nez"
+    ]
+  },
+  {
+    "id": "sci-1-0074",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il à une plante pour pousser ?",
+    "choix": [
+      "De la lumière et de l'eau",
+      "Du sable seulement",
+      "Du chocolat"
+    ],
+    "reponse": 0,
+    "explication": "Les plantes ont besoin de lumière, d'eau et d'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plante",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-1-0075",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet attire le fer ?",
+    "choix": [
+      "Le bois",
+      "Le papier",
+      "L'aimant"
+    ],
+    "reponse": 2,
+    "explication": "Un aimant attire les objets en fer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aimant",
+    "verif": [
+      "fer"
+    ]
+  },
+  {
+    "id": "sci-1-0076",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de dents a un adulte ?",
+    "choix": [
+      "32",
+      "10",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "Un enfant a 20 dents de lait.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dent_(anatomie_humaine)",
+    "verif": [
+      "32"
+    ]
+  },
+  {
+    "id": "sci-1-0077",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "vf",
+    "question": "La Lune tourne autour de la Terre.",
+    "reponse": true,
+    "explication": "Elle en fait le tour en environ 27 jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lune",
+    "verif": [
+      "Terre"
+    ]
+  },
+  {
+    "id": "sci-2-0074",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de couleurs a un arc-en-ciel ?",
+    "choix": [
+      "Trois",
+      "Sept",
+      "Dix"
+    ],
+    "reponse": 1,
+    "explication": "Rouge, orange, jaune, vert, bleu, indigo, violet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "sci-2-0075",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que fabrique la Terre en tournant sur elle-même ?",
+    "choix": [
+      "Le jour et la nuit",
+      "Les marées",
+      "Les saisons"
+    ],
+    "reponse": 0,
+    "explication": "Elle fait un tour en 24 heures environ.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rotation_de_la_Terre",
+    "verif": [
+      "jour"
+    ]
+  },
+  {
+    "id": "sci-2-0076",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les os du squelette sont durs grâce au calcium.",
+    "reponse": true,
+    "explication": "Le lait et le fromage apportent du calcium.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Os",
+    "verif": [
+      "calcium"
+    ]
+  },
+  {
+    "id": "sci-2-0077",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la boule de gaz brûlant au centre du système solaire ?",
+    "choix": [
+      "Le Soleil",
+      "La Lune",
+      "Mars"
+    ],
+    "reponse": 0,
+    "explication": "Toutes les planètes tournent autour du Soleil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
+    "verif": [
+      "Soleil"
+    ]
+  },
+  {
+    "id": "sci-2-0078",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En quel état est l'eau dans un nuage ?",
+    "choix": [
+      "En petites gouttes ou cristaux",
+      "En gros glaçons",
+      "En poudre sèche"
+    ],
+    "reponse": 0,
+    "explication": "Les nuages sont faits de gouttelettes d'eau et de cristaux de glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nuage",
+    "verif": [
+      "gouttelettes"
+    ]
+  },
+  {
+    "id": "sci-3-0074",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'os compte le squelette d'un adulte ?",
+    "choix": [
+      "Environ 1 000",
+      "Environ 206",
+      "Environ 50",
+      "Environ 12"
+    ],
+    "reponse": 1,
+    "explication": "Un bébé en a davantage, certains se soudent en grandissant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Squelette_humain",
+    "verif": [
+      "206"
+    ]
+  },
+  {
+    "id": "sci-3-0075",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel gaz rejetons-nous en expirant ?",
+    "choix": [
+      "L'oxygène",
+      "L'azote pur",
+      "Le dioxyde de carbone",
+      "L'hélium"
+    ],
+    "reponse": 2,
+    "explication": "Les plantes l'utilisent pour la photosynthèse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dioxyde_de_carbone",
+    "verif": [
+      "respiration"
+    ]
+  },
+  {
+    "id": "sci-3-0076",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que mesure un thermomètre ?",
+    "choix": [
+      "La vitesse",
+      "Le poids",
+      "La température",
+      "Le temps"
+    ],
+    "reponse": 2,
+    "explication": "On l'exprime en degrés Celsius en France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thermom%C3%A8tre",
+    "verif": [
+      "température"
+    ]
+  },
+  {
+    "id": "sci-3-0077",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "La Terre fait le tour du Soleil en un an.",
+    "reponse": true,
+    "explication": "Environ 365 jours et 6 heures, d'où les années bissextiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_la_Terre",
+    "verif": [
+      "365"
+    ]
+  },
+  {
+    "id": "sci-3-0078",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que mesure un baromètre ?",
+    "choix": [
+      "La vitesse du vent",
+      "La température",
+      "La pression atmosphérique",
+      "L'humidité"
+    ],
+    "reponse": 2,
+    "explication": "Une pression qui baisse annonce souvent du mauvais temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barom%C3%A8tre",
+    "verif": [
+      "pression"
+    ]
+  },
+  {
+    "id": "sci-3-0079",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les étoiles filantes sont des étoiles qui tombent.",
+    "reponse": false,
+    "explication": "Ce sont des poussières qui brûlent en entrant dans l'atmosphère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89toile_filante",
+    "verif": [
+      "atmosphère"
+    ]
+  },
+  {
+    "id": "sci-3-0080",
+    "theme": "sciences",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle planète tourne « couchée » sur le côté ?",
+    "choix": [
+      "Saturne",
+      "Uranus",
+      "Mars",
+      "Neptune"
+    ],
+    "reponse": 1,
+    "explication": "Son axe de rotation est incliné d'environ 98°.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uranus_(plan%C3%A8te)",
+    "verif": [
+      "98"
+    ]
+  },
+  {
+    "id": "sci-4-0074",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la plus grande lune du système solaire ?",
+    "choix": [
+      "La Lune",
+      "Ganymède",
+      "Titan",
+      "Europe"
+    ],
+    "reponse": 1,
+    "explication": "Elle tourne autour de Jupiter et est plus grande que Mercure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganym%C3%A8de_(lune)",
+    "verif": [
+      "Mercure"
+    ]
+  },
+  {
+    "id": "sci-4-0075",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le métal liquide à température ambiante ?",
+    "choix": [
+      "Le mercure",
+      "L'aluminium",
+      "Le plomb",
+      "L'étain"
+    ],
+    "reponse": 0,
+    "explication": "Il était utilisé dans les vieux thermomètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mercure_(chimie)",
+    "verif": [
+      "liquide"
+    ]
+  },
+  {
+    "id": "sci-4-0076",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+    "choix": [
+      "La vitamine D",
+      "La vitamine C",
+      "La vitamine B12",
+      "La vitamine A"
+    ],
+    "reponse": 0,
+    "explication": "Elle aide à fixer le calcium dans les os.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitamine_D",
+    "verif": [
+      "soleil"
+    ]
+  },
+  {
+    "id": "sci-4-0077",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle maladie est causée par un manque de vitamine C ?",
+    "choix": [
+      "Le diabète",
+      "La grippe",
+      "Le scorbut",
+      "Le rachitisme"
+    ],
+    "reponse": 2,
+    "explication": "Elle touchait les marins privés de fruits frais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scorbut",
+    "verif": [
+      "marins"
+    ]
+  },
+  {
+    "id": "sci-4-0078",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel gaz est utilisé pour gonfler les ballons qui s'envolent ?",
+    "choix": [
+      "L'azote",
+      "Le dioxyde de carbone",
+      "Le méthane",
+      "L'hélium"
+    ],
+    "reponse": 3,
+    "explication": "Il est plus léger que l'air et ne brûle pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9lium",
+    "verif": [
+      "ballon"
+    ]
+  },
+  {
+    "id": "sci-4-0079",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle planète a la plus grande tempête connue, appelée la Grande Tache rouge ?",
+    "choix": [
+      "Jupiter",
+      "Neptune",
+      "Mars",
+      "Saturne"
+    ],
+    "reponse": 0,
+    "explication": "Cette tempête existe depuis au moins 150 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grande_Tache_rouge",
+    "verif": [
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "sci-4-0080",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel physicien italien a inventé la pile électrique en 1800 ?",
+    "choix": [
+      "Enrico Fermi",
+      "Guglielmo Marconi",
+      "Alessandro Volta",
+      "Galilée"
+    ],
+    "reponse": 2,
+    "explication": "L'unité de tension, le volt, porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alessandro_Volta",
+    "verif": [
+      "pile"
+    ]
+  },
+  {
+    "id": "sci-4-0081",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de chambres (cavités) compte le cœur humain ?",
+    "choix": [
+      "Quatre",
+      "Deux",
+      "Trois",
+      "Six"
+    ],
+    "reponse": 0,
+    "explication": "Deux oreillettes et deux ventricules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C5%93ur_humain",
+    "verif": [
+      "ventricules"
+    ]
+  },
+  {
+    "id": "sci-4-0082",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom du satellite artificiel lancé par l'URSS en 1957, le premier de l'histoire ?",
+    "choix": [
+      "Vostok 1",
+      "Spoutnik 1",
+      "Apollo 1",
+      "Explorer 1"
+    ],
+    "reponse": 1,
+    "explication": "Il émettait un simple « bip-bip ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spoutnik_1",
+    "verif": [
+      "1957"
+    ]
+  },
+  {
+    "id": "sci-4-0083",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le cerveau humain contient environ 86 milliards de neurones.",
+    "reponse": true,
+    "explication": "Chaque neurone peut être relié à des milliers d'autres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerveau_humain",
+    "verif": [
+      "86 milliards"
+    ]
+  },
+  {
+    "id": "sci-4-0084",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel groupe sanguin est appelé « donneur universel » ?",
+    "choix": [
+      "B négatif",
+      "O négatif",
+      "AB positif",
+      "A positif"
+    ],
+    "reponse": 1,
+    "explication": "On peut le transfuser à presque tout le monde en urgence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Groupe_sanguin",
+    "verif": [
+      "donneurs universels"
+    ]
+  },
+  {
+    "id": "sci-4-0085",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle couche du Soleil voit-on lors d'une éclipse totale ?",
+    "choix": [
+      "Le noyau",
+      "La photosphère",
+      "La couronne",
+      "La zone radiative"
+    ],
+    "reponse": 2,
+    "explication": "Elle apparaît comme un halo blanc autour de la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Couronne_solaire",
+    "verif": [
+      "éclipse"
+    ]
+  },
+  {
+    "id": "sci-4-0086",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle onde utilise un four à micro-ondes pour chauffer les aliments ?",
+    "choix": [
+      "Des ondes électromagnétiques",
+      "Des ultrasons",
+      "Des rayons X",
+      "Des ondes sonores"
+    ],
+    "reponse": 0,
+    "explication": "Elles agitent les molécules d'eau des aliments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Four_%C3%A0_micro-ondes",
+    "verif": [
+      "eau"
+    ]
+  },
+  {
+    "id": "sci-4-0087",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle unité mesure la quantité de matière en chimie ?",
+    "choix": [
+      "Le joule",
+      "La mole",
+      "Le litre",
+      "Le gramme"
+    ],
+    "reponse": 1,
+    "explication": "Une mole contient environ 6,02 × 10²³ entités.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mole_(unit%C3%A9)",
+    "verif": [
+      "quantité de matière"
+    ]
+  },
+  {
+    "id": "sci-4-0088",
+    "theme": "sciences",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la plus proche étoile du Soleil ?",
+    "choix": [
+      "Proxima du Centaure",
+      "Bételgeuse",
+      "L'étoile Polaire",
+      "Sirius"
+    ],
+    "reponse": 0,
+    "explication": "Elle est à environ 4,2 années-lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Proxima_Centauri",
+    "verif": [
+      "4,2"
+    ]
+  },
+  {
+    "id": "sci-5-0074",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le numéro atomique de l'or ?",
+    "choix": [
+      "26",
+      "92",
+      "79",
+      "47"
+    ],
+    "reponse": 2,
+    "explication": "Son symbole Au vient du latin aurum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Or",
+    "verif": [
+      "79"
+    ]
+  },
+  {
+    "id": "sci-5-0075",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément a le symbole Pb ?",
+    "choix": [
+      "Le phosphore",
+      "Le platine",
+      "Le palladium",
+      "Le plomb"
+    ],
+    "reponse": 3,
+    "explication": "Pb vient du latin plumbum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plomb",
+    "verif": [
+      "plumbum"
+    ]
+  },
+  {
+    "id": "sci-5-0076",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+    "choix": [
+      "Le cuivre",
+      "L'aluminium",
+      "Le fer",
+      "L'or"
+    ],
+    "reponse": 1,
+    "explication": "Il représente environ 8 % de la masse de la croûte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aluminium",
+    "verif": [
+      "croûte terrestre"
+    ]
+  },
+  {
+    "id": "sci-5-0077",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul élément non métallique liquide à température ambiante ?",
+    "choix": [
+      "Le mercure",
+      "L'iode",
+      "Le brome",
+      "Le chlore"
+    ],
+    "reponse": 2,
+    "explication": "Il dégage des vapeurs rouges et toxiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brome",
+    "verif": [
+      "liquide"
+    ]
+  },
+  {
+    "id": "sci-5-0078",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz noble est le plus abondant dans l'atmosphère terrestre ?",
+    "choix": [
+      "L'hélium",
+      "Le krypton",
+      "L'argon",
+      "Le néon"
+    ],
+    "reponse": 2,
+    "explication": "Il représente près de 1 % de l'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argon",
+    "verif": [
+      "atmosphère"
+    ]
+  },
+  {
+    "id": "sci-5-0079",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la formule chimique de l'ozone ?",
+    "choix": [
+      "H2O2",
+      "O3",
+      "CO",
+      "O2"
+    ],
+    "reponse": 1,
+    "explication": "Une molécule d'ozone contient trois atomes d'oxygène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ozone",
+    "verif": [
+      "O3"
+    ]
+  },
+  {
+    "id": "sci-5-0080",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la formule chimique de l'ammoniac ?",
+    "choix": [
+      "NO2",
+      "N2O",
+      "NH3",
+      "CH4"
+    ],
+    "reponse": 2,
+    "explication": "Il sert à fabriquer des engrais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ammoniac",
+    "verif": [
+      "NH3"
+    ]
+  },
+  {
+    "id": "sci-5-0081",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste suédois a créé des prix scientifiques grâce à la fortune de la dynamite ?",
+    "choix": [
+      "Svante Arrhenius",
+      "Alfred Nobel",
+      "Carl von Linné",
+      "Anders Celsius"
+    ],
+    "reponse": 1,
+    "explication": "Les premiers prix Nobel ont été remis en 1901.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alfred_Nobel",
+    "verif": [
+      "dynamite"
+    ]
+  },
+  {
+    "id": "sci-5-0082",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant a proposé en 1913 un modèle d'atome où les électrons occupent des orbites précises ?",
+    "choix": [
+      "J. J. Thomson",
+      "Max Planck",
+      "Niels Bohr",
+      "Ernest Rutherford"
+    ],
+    "reponse": 2,
+    "explication": "Il a reçu le prix Nobel de physique en 1922.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niels_Bohr",
+    "verif": [
+      "1913"
+    ]
+  },
+  {
+    "id": "sci-5-0083",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien a introduit les « quanta » d'énergie en 1900 ?",
+    "choix": [
+      "Max Planck",
+      "Albert Einstein",
+      "Paul Dirac",
+      "Niels Bohr"
+    ],
+    "reponse": 0,
+    "explication": "La constante de Planck porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Max_Planck",
+    "verif": [
+      "quanta"
+    ]
+  },
+  {
+    "id": "sci-5-0084",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particule, prédite par Paul Dirac, est l'antiparticule de l'électron ?",
+    "choix": [
+      "Le neutrino",
+      "Le positron",
+      "Le muon",
+      "Le photon"
+    ],
+    "reponse": 1,
+    "explication": "Elle a été découverte en 1932 par Carl Anderson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Positron",
+    "verif": [
+      "Dirac"
+    ]
+  },
+  {
+    "id": "sci-5-0085",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien a découvert le neutron en 1932 ?",
+    "choix": [
+      "Werner Heisenberg",
+      "Enrico Fermi",
+      "James Chadwick",
+      "Ernest Rutherford"
+    ],
+    "reponse": 2,
+    "explication": "Il a reçu le prix Nobel en 1935.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Chadwick",
+    "verif": [
+      "neutron"
+    ]
+  },
+  {
+    "id": "sci-5-0086",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle physicienne autrichienne a contribué à expliquer la fission nucléaire en 1939 ?",
+    "choix": [
+      "Marie Curie",
+      "Lise Meitner",
+      "Emmy Noether",
+      "Irène Joliot-Curie"
+    ],
+    "reponse": 1,
+    "explication": "L'élément meitnérium porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lise_Meitner",
+    "verif": [
+      "fission"
+    ]
+  },
+  {
+    "id": "sci-5-0087",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité SI de la température ?",
+    "choix": [
+      "Le degré Fahrenheit",
+      "Le joule",
+      "Le kelvin",
+      "Le degré Celsius"
+    ],
+    "reponse": 2,
+    "explication": "0 K correspond au zéro absolu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kelvin",
+    "verif": [
+      "zéro absolu"
+    ]
+  },
+  {
+    "id": "sci-5-0088",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité SI de la pression ?",
+    "choix": [
+      "Le newton",
+      "L'atmosphère",
+      "Le bar",
+      "Le pascal"
+    ],
+    "reponse": 3,
+    "explication": "Un pascal vaut un newton par mètre carré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pascal_(unit%C3%A9)",
+    "verif": [
+      "newton"
+    ]
+  },
+  {
+    "id": "sci-5-0089",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité SI de la charge électrique ?",
+    "choix": [
+      "Le volt",
+      "L'ampère",
+      "Le farad",
+      "Le coulomb"
+    ],
+    "reponse": 3,
+    "explication": "Un coulomb correspond à un ampère pendant une seconde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coulomb_(unit%C3%A9)",
+    "verif": [
+      "ampère"
+    ]
+  },
+  {
+    "id": "sci-5-0090",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité SI du champ magnétique ?",
+    "choix": [
+      "Le henry",
+      "Le gauss",
+      "Le weber",
+      "Le tesla"
+    ],
+    "reponse": 3,
+    "explication": "Elle porte le nom de l'inventeur Nikola Tesla.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tesla_(unit%C3%A9)",
+    "verif": [
+      "Nikola Tesla"
+    ]
+  },
+  {
+    "id": "sci-5-0091",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le principe selon lequel deux électrons d'un atome ne peuvent pas être dans le même état quantique ?",
+    "choix": [
+      "Le principe de Fermat",
+      "Le principe d'incertitude",
+      "Le principe d'exclusion de Pauli",
+      "Le principe d'Archimède"
+    ],
+    "reponse": 2,
+    "explication": "Wolfgang Pauli l'a énoncé en 1925.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Principe_d'exclusion_de_Pauli",
+    "verif": [
+      "Pauli"
+    ]
+  },
+  {
+    "id": "sci-5-0092",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la deuxième loi de Newton ?",
+    "choix": [
+      "P = m × g × h",
+      "U = R × I",
+      "E = mc²",
+      "F = m × a"
+    ],
+    "reponse": 3,
+    "explication": "La force est égale à la masse multipliée par l'accélération.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton",
+    "verif": [
+      "accélération"
+    ]
+  },
+  {
+    "id": "sci-5-0093",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la grandeur qui mesure le désordre d'un système en thermodynamique ?",
+    "choix": [
+      "L'énergie libre",
+      "L'enthalpie",
+      "L'entropie",
+      "La chaleur latente"
+    ],
+    "reponse": 2,
+    "explication": "Selon le deuxième principe, elle ne peut que croître dans un système isolé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Entropie_(thermodynamique)",
+    "verif": [
+      "désordre"
+    ]
+  },
+  {
+    "id": "sci-5-0094",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel effet change la fréquence d'un son quand la source se déplace, comme la sirène d'une ambulance ?",
+    "choix": [
+      "L'effet de serre",
+      "L'effet photoélectrique",
+      "L'effet Joule",
+      "L'effet Doppler"
+    ],
+    "reponse": 3,
+    "explication": "Le son paraît plus aigu quand l'ambulance approche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Doppler",
+    "verif": [
+      "fréquence"
+    ]
+  },
+  {
+    "id": "sci-5-0095",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome a montré en 1929 que l'Univers est en expansion ?",
+    "choix": [
+      "Carl Sagan",
+      "Georges Lemaître",
+      "Edwin Hubble",
+      "Johannes Kepler"
+    ],
+    "reponse": 2,
+    "explication": "Un célèbre télescope spatial porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edwin_Hubble",
+    "verif": [
+      "expansion"
+    ]
+  },
+  {
+    "id": "sci-5-0096",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel prêtre et physicien belge a proposé le premier ce qui deviendra la théorie du Big Bang ?",
+    "choix": [
+      "George Gamow",
+      "Edwin Hubble",
+      "Fred Hoyle",
+      "Georges Lemaître"
+    ],
+    "reponse": 3,
+    "explication": "Il parlait d'« atome primitif ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+    "verif": [
+      "atome primitif"
+    ]
+  },
+  {
+    "id": "sci-5-0097",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome a énoncé trois lois décrivant les orbites elliptiques des planètes ?",
+    "choix": [
+      "Johannes Kepler",
+      "Nicolas Copernic",
+      "Galilée",
+      "Tycho Brahe"
+    ],
+    "reponse": 0,
+    "explication": "Il s'est servi des observations de Tycho Brahe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Johannes_Kepler",
+    "verif": [
+      "elliptique"
+    ]
+  },
+  {
+    "id": "sci-5-0098",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle étoile rouge de la constellation d'Orion est une supergéante ?",
+    "choix": [
+      "Bételgeuse",
+      "Sirius",
+      "Rigel",
+      "Véga"
+    ],
+    "reponse": 0,
+    "explication": "Elle finira sans doute en supernova.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9telgeuse",
+    "verif": [
+      "supergéante rouge"
+    ]
+  },
+  {
+    "id": "sci-5-0099",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la plus proche grande galaxie spirale de la Voie lactée ?",
+    "choix": [
+      "La galaxie d'Andromède",
+      "La galaxie du Sombrero",
+      "La galaxie du Triangle",
+      "Le Grand Nuage de Magellan"
+    ],
+    "reponse": 0,
+    "explication": "Elle est à environ 2,5 millions d'années-lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Galaxie_d'Androm%C3%A8de",
+    "verif": [
+      "millions d'années-lumière"
+    ]
+  },
+  {
+    "id": "sci-5-0100",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le trou noir supermassif au centre de la Voie lactée ?",
+    "choix": [
+      "Sagittarius A*",
+      "M87*",
+      "Cygnus X-1",
+      "Proxima b"
+    ],
+    "reponse": 0,
+    "explication": "Sa première image a été publiée en 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sagittarius_A%2A",
+    "verif": [
+      "trou noir supermassif"
+    ]
+  },
+  {
+    "id": "sci-5-0101",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Saturne possède une atmosphère épaisse et des lacs de méthane ?",
+    "choix": [
+      "Io",
+      "Encelade",
+      "Europe",
+      "Titan"
+    ],
+    "reponse": 3,
+    "explication": "La sonde Huygens s'y est posée en 2005.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Titan_(lune)",
+    "verif": [
+      "méthane"
+    ]
+  },
+  {
+    "id": "sci-5-0102",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Jupiter est la plus volcanique du système solaire ?",
+    "choix": [
+      "Io",
+      "Callisto",
+      "Ganymède",
+      "Europe"
+    ],
+    "reponse": 0,
+    "explication": "Ses volcans sont chauffés par les forces de marée de Jupiter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Io_(lune)",
+    "verif": [
+      "volcan"
+    ]
+  },
+  {
+    "id": "sci-5-0103",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle limite de masse, environ 1,4 masse solaire, porte le nom d'un astrophysicien indien ?",
+    "choix": [
+      "La limite de Chandrasekhar",
+      "La limite d'Eddington",
+      "La limite de Hayflick",
+      "La limite de Roche"
+    ],
+    "reponse": 0,
+    "explication": "Au-delà, une naine blanche s'effondre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limite_de_Chandrasekhar",
+    "verif": [
+      "naine blanche"
+    ]
+  },
+  {
+    "id": "sci-5-0104",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de la région autour d'un trou noir d'où rien ne peut s'échapper ?",
+    "choix": [
+      "La sphère de Hill",
+      "L'horizon des événements",
+      "La singularité",
+      "Le disque d'accrétion"
+    ],
+    "reponse": 1,
+    "explication": "Même la lumière ne peut en ressortir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horizon_des_%C3%A9v%C3%A9nements",
+    "verif": [
+      "lumière"
+    ]
+  },
+  {
+    "id": "sci-5-0105",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mission a ramené les premiers échantillons lunaires vers la Terre en 1969 ?",
+    "choix": [
+      "Apollo 11",
+      "Luna 9",
+      "Apollo 13",
+      "Gemini 4"
+    ],
+    "reponse": 0,
+    "explication": "Environ 21 kg de roches ont été rapportés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apollo_11",
+    "verif": [
+      "échantillons"
+    ]
+  },
+  {
+    "id": "sci-5-0106",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde de la NASA a survolé Pluton en 2015 ?",
+    "choix": [
+      "New Horizons",
+      "Voyager 2",
+      "Cassini",
+      "Juno"
+    ],
+    "reponse": 0,
+    "explication": "Elle a révélé une grande plaine glacée en forme de cœur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/New_Horizons",
+    "verif": [
+      "Pluton"
+    ]
+  },
+  {
+    "id": "sci-5-0107",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde a plongé dans Saturne en 2017 après 13 ans d'étude ?",
+    "choix": [
+      "Pioneer 11",
+      "Galileo",
+      "Juno",
+      "Cassini"
+    ],
+    "reponse": 3,
+    "explication": "La mission s'appelait Cassini-Huygens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cassini-Huygens",
+    "verif": [
+      "Saturne"
+    ]
+  },
+  {
+    "id": "sci-5-0108",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la protéine de structure la plus abondante du corps humain ?",
+    "choix": [
+      "L'insuline",
+      "Le collagène",
+      "La kératine",
+      "L'hémoglobine"
+    ],
+    "reponse": 1,
+    "explication": "Elle se trouve dans la peau, les tendons et les os.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Collag%C3%A8ne",
+    "verif": [
+      "protéine"
+    ]
+  },
+  {
+    "id": "sci-5-0109",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle glande, située dans le cou, produit des hormones qui contiennent de l'iode ?",
+    "choix": [
+      "La surrénale",
+      "Le thymus",
+      "La thyroïde",
+      "L'hypophyse"
+    ],
+    "reponse": 2,
+    "explication": "Elle règle notamment le métabolisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thyro%C3%AFde",
+    "verif": [
+      "iode"
+    ]
+  },
+  {
+    "id": "sci-5-0110",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle hormone, sécrétée par les glandes surrénales, prépare le corps à réagir au danger ?",
+    "choix": [
+      "La thyroxine",
+      "La mélatonine",
+      "L'adrénaline",
+      "L'insuline"
+    ],
+    "reponse": 2,
+    "explication": "Elle accélère le cœur et la respiration.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adr%C3%A9naline",
+    "verif": [
+      "surrénales"
+    ]
+  },
+  {
+    "id": "sci-5-0111",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle hormone règle le cycle veille-sommeil ?",
+    "choix": [
+      "L'insuline",
+      "La testostérone",
+      "La mélatonine",
+      "Le cortisol"
+    ],
+    "reponse": 2,
+    "explication": "Elle est produite par la glande pinéale, surtout la nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9latonine",
+    "verif": [
+      "sommeil"
+    ]
+  },
+  {
+    "id": "sci-5-0112",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin a réalisé la première greffe de cœur humain en 1967 ?",
+    "choix": [
+      "Michael DeBakey",
+      "Alexis Carrel",
+      "Christiaan Barnard",
+      "Jean Dausset"
+    ],
+    "reponse": 2,
+    "explication": "L'opération a eu lieu au Cap, en Afrique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christiaan_Barnard",
+    "verif": [
+      "1967"
+    ]
+  },
+  {
+    "id": "sci-5-0113",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin anglais a mis au point la vaccination contre la variole en 1796 ?",
+    "choix": [
+      "Robert Koch",
+      "Edward Jenner",
+      "Joseph Lister",
+      "Louis Pasteur"
+    ],
+    "reponse": 1,
+    "explication": "Il a utilisé la variole de la vache, d'où le mot « vaccin ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edward_Jenner",
+    "verif": [
+      "variole"
+    ]
+  },
+  {
+    "id": "sci-5-0114",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin allemand a découvert le bacille de la tuberculose en 1882 ?",
+    "choix": [
+      "Paul Ehrlich",
+      "Robert Koch",
+      "Emil von Behring",
+      "Rudolf Virchow"
+    ],
+    "reponse": 1,
+    "explication": "On l'appelle aussi « bacille de Koch ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robert_Koch",
+    "verif": [
+      "tuberculose"
+    ]
+  },
+  {
+    "id": "sci-5-0115",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle scientifique a obtenu le premier cliché de diffraction de l'ADN (photo 51) ?",
+    "choix": [
+      "Dorothy Hodgkin",
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Barbara McClintock"
+    ],
+    "reponse": 1,
+    "explication": "Son travail a été décisif pour découvrir la double hélice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rosalind_Franklin",
+    "verif": [
+      "photo 51"
+    ]
+  },
+  {
+    "id": "sci-5-0116",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la division cellulaire qui produit les gamètes ?",
+    "choix": [
+      "La méiose",
+      "Le bourgeonnement",
+      "La fission",
+      "La mitose"
+    ],
+    "reponse": 0,
+    "explication": "Elle divise par deux le nombre de chromosomes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9iose",
+    "verif": [
+      "gamètes"
+    ]
+  },
+  {
+    "id": "sci-5-0117",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type de molécule est une enzyme ?",
+    "choix": [
+      "Un sucre",
+      "Une protéine",
+      "Un lipide",
+      "Un sel minéral"
+    ],
+    "reponse": 1,
+    "explication": "Les enzymes accélèrent les réactions chimiques du vivant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Enzyme",
+    "verif": [
+      "protéine"
+    ]
+  },
+  {
+    "id": "sci-5-0118",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le composant électronique inventé en 1947 qui est à la base des puces ?",
+    "choix": [
+      "Le condensateur",
+      "La diode",
+      "La résistance",
+      "Le transistor"
+    ],
+    "reponse": 3,
+    "explication": "Une puce moderne en contient des milliards.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Transistor",
+    "verif": [
+      "1947"
+    ]
+  },
+  {
+    "id": "sci-5-0119",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle loi prédit que le nombre de transistors d'une puce double environ tous les deux ans ?",
+    "choix": [
+      "La loi de Moore",
+      "La loi de Murphy",
+      "La loi d'Ohm",
+      "La loi de Hooke"
+    ],
+    "reponse": 0,
+    "explication": "Gordon Moore l'a formulée en 1965.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Moore",
+    "verif": [
+      "transistors"
+    ]
+  },
+  {
+    "id": "sci-5-0120",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle loi physique dit que l'allongement d'un ressort est proportionnel à la force ?",
+    "choix": [
+      "La loi d'Ohm",
+      "La loi de Hooke",
+      "La loi de Snell-Descartes",
+      "La loi de Boyle"
+    ],
+    "reponse": 1,
+    "explication": "Robert Hooke l'a énoncée au XVIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Hooke",
+    "verif": [
+      "ressort"
+    ]
+  },
+  {
+    "id": "sci-5-0121",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle échelle mesure la dureté des minéraux, du talc au diamant ?",
+    "choix": [
+      "L'échelle de Kelvin",
+      "L'échelle de Beaufort",
+      "L'échelle de Mohs",
+      "L'échelle de Richter"
+    ],
+    "reponse": 2,
+    "explication": "Le talc est noté 1 et le diamant 10.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Mohs",
+    "verif": [
+      "talc"
+    ]
+  },
+  {
+    "id": "sci-5-0122",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle échelle classe la force du vent de 0 à 12 ?",
+    "choix": [
+      "L'échelle de Fujita",
+      "L'échelle de Beaufort",
+      "L'échelle de Saffir-Simpson",
+      "L'échelle de Mercalli"
+    ],
+    "reponse": 1,
+    "explication": "Le degré 12 correspond à un ouragan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Beaufort",
+    "verif": [
+      "ouragan"
+    ]
+  },
+  {
+    "id": "sci-5-0123",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le minéral le plus abondant de la croûte continentale, avec le quartz ?",
+    "choix": [
+      "La calcite",
+      "Le gypse",
+      "Le mica",
+      "Le feldspath"
+    ],
+    "reponse": 3,
+    "explication": "Les feldspaths forment environ la moitié de la croûte terrestre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Feldspath",
+    "verif": [
+      "croûte"
+    ]
+  },
+  {
+    "id": "sci-5-0124",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la couche du manteau terrestre, en partie fluide, sur laquelle glissent les plaques ?",
+    "choix": [
+      "La mésosphère",
+      "La lithosphère",
+      "Le noyau externe",
+      "L'asthénosphère"
+    ],
+    "reponse": 3,
+    "explication": "Elle se trouve sous la lithosphère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asth%C3%A9nosph%C3%A8re",
+    "verif": [
+      "lithosphère"
+    ]
+  },
+  {
+    "id": "sci-5-0125",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi est principalement constitué le noyau de la Terre ?",
+    "choix": [
+      "D'or et d'argent",
+      "De carbone",
+      "De silicium",
+      "De fer et de nickel"
+    ],
+    "reponse": 3,
+    "explication": "Le noyau externe est liquide, le noyau interne solide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Noyau_terrestre",
+    "verif": [
+      "nickel"
+    ]
+  },
+  {
+    "id": "sci-5-0126",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le numéro atomique de l'hydrogène ?",
+    "choix": [
+      "2",
+      "1",
+      "0",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "C'est le plus léger des éléments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne",
+    "verif": [
+      "1"
+    ]
+  },
+  {
+    "id": "sci-5-0127",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'éléments chimiques compte le tableau périodique en 2026 ?",
+    "choix": [
+      "118",
+      "150",
+      "92",
+      "103"
+    ],
+    "reponse": 0,
+    "explication": "Le dernier ajouté est l'oganesson (118).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments",
+    "verif": [
+      "118"
+    ]
+  },
+  {
+    "id": "sci-5-0128",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément de numéro 118 porte le nom du physicien Iouri Oganessian ?",
+    "choix": [
+      "Le tennesse",
+      "L'oganesson",
+      "Le livermorium",
+      "Le moscovium"
+    ],
+    "reponse": 1,
+    "explication": "Il a été nommé en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oganesson",
+    "verif": [
+      "Oganessian"
+    ]
+  },
+  {
+    "id": "sci-5-0129",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément porte le nom de Marie Curie et de Pierre Curie ?",
+    "choix": [
+      "Le francium",
+      "Le radium",
+      "Le curium",
+      "Le polonium"
+    ],
+    "reponse": 2,
+    "explication": "Son numéro atomique est 96.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curium",
+    "verif": [
+      "96"
+    ]
+  },
+  {
+    "id": "sci-5-0130",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément a été nommé en l'honneur de la Pologne, pays natal de Marie Curie ?",
+    "choix": [
+      "Le francium",
+      "Le radium",
+      "Le curium",
+      "Le polonium"
+    ],
+    "reponse": 3,
+    "explication": "Les Curie l'ont découvert en 1898.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polonium",
+    "verif": [
+      "Pologne"
+    ]
+  },
+  {
+    "id": "sci-5-0131",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément a été découvert par une Française, Marguerite Perey, en 1939 ?",
+    "choix": [
+      "Le germanium",
+      "Le francium",
+      "Le gallium",
+      "Le polonium"
+    ],
+    "reponse": 1,
+    "explication": "Il porte le nom de la France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Francium",
+    "verif": [
+      "Perey"
+    ]
+  },
+  {
+    "id": "sci-5-0132",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal léger est utilisé dans les batteries des téléphones ?",
+    "choix": [
+      "L'étain",
+      "Le mercure",
+      "Le plomb",
+      "Le lithium"
+    ],
+    "reponse": 3,
+    "explication": "C'est le plus léger des métaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lithium",
+    "verif": [
+      "batteries"
+    ]
+  },
+  {
+    "id": "sci-5-0133",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz est surnommé « gaz hilarant » ?",
+    "choix": [
+      "Le monoxyde de carbone",
+      "L'hélium",
+      "Le méthane",
+      "Le protoxyde d'azote"
+    ],
+    "reponse": 3,
+    "explication": "Sa formule est N2O.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Protoxyde_d'azote",
+    "verif": [
+      "hilarant"
+    ]
+  },
+  {
+    "id": "sci-5-0134",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz incolore et inodore est mortel en cas de mauvaise combustion d'un chauffage ?",
+    "choix": [
+      "Le dioxyde de carbone",
+      "Le monoxyde de carbone",
+      "L'argon",
+      "L'azote"
+    ],
+    "reponse": 1,
+    "explication": "Sa formule est CO.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monoxyde_de_carbone",
+    "verif": [
+      "inodore"
+    ]
+  },
+  {
+    "id": "sci-5-0135",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la formule du glucose ?",
+    "choix": [
+      "CH4",
+      "C12H22O11",
+      "C6H12O6",
+      "C2H5OH"
+    ],
+    "reponse": 2,
+    "explication": "Les plantes le fabriquent par photosynthèse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glucose",
+    "verif": [
+      "C6H12O6"
+    ]
+  },
+  {
+    "id": "sci-5-0136",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle vitamine est aussi appelée acide ascorbique ?",
+    "choix": [
+      "La vitamine A",
+      "La vitamine K",
+      "La vitamine D",
+      "La vitamine C"
+    ],
+    "reponse": 3,
+    "explication": "On la trouve dans les agrumes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitamine_C",
+    "verif": [
+      "acide ascorbique"
+    ]
+  },
+  {
+    "id": "sci-5-0137",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle vitamine est indispensable à la coagulation du sang ?",
+    "choix": [
+      "La vitamine B12",
+      "La vitamine K",
+      "La vitamine C",
+      "La vitamine E"
+    ],
+    "reponse": 1,
+    "explication": "Le K vient de l'allemand « Koagulation ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitamine_K",
+    "verif": [
+      "coagulation"
+    ]
+  },
+  {
+    "id": "sci-5-0138",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les petites structures des poumons où se font les échanges gazeux ?",
+    "choix": [
+      "Les alvéoles pulmonaires",
+      "Les bronches",
+      "Les néphrons",
+      "Les villosités"
+    ],
+    "reponse": 0,
+    "explication": "Leur surface totale est d'environ 100 m².",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alv%C3%A9ole_pulmonaire",
+    "verif": [
+      "gazeux"
+    ]
+  },
+  {
+    "id": "sci-5-0139",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle l'unité de filtration du rein ?",
+    "choix": [
+      "Le glomérule seul",
+      "Le neurone",
+      "L'alvéole",
+      "Le néphron"
+    ],
+    "reponse": 3,
+    "explication": "Chaque rein en contient environ un million.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9phron",
+    "verif": [
+      "rein"
+    ]
+  },
+  {
+    "id": "sci-5-0140",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie de l'œil capte la lumière et contient les cônes et les bâtonnets ?",
+    "choix": [
+      "Le cristallin",
+      "L'iris",
+      "La rétine",
+      "La cornée"
+    ],
+    "reponse": 2,
+    "explication": "Les cônes permettent de voir les couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9tine",
+    "verif": [
+      "bâtonnets"
+    ]
+  },
+  {
+    "id": "sci-5-0141",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trouble de la vision empêche de distinguer certaines couleurs, souvent le rouge et le vert ?",
+    "choix": [
+      "Le daltonisme",
+      "La presbytie",
+      "L'astigmatisme",
+      "La myopie"
+    ],
+    "reponse": 0,
+    "explication": "Il porte le nom du chimiste John Dalton, qui en était atteint.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daltonisme",
+    "verif": [
+      "Dalton"
+    ]
+  },
+  {
+    "id": "sci-5-0142",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel scientifique a proposé en 1803 une théorie atomique moderne ?",
+    "choix": [
+      "Amedeo Avogadro",
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Dmitri Mendeleïev"
+    ],
+    "reponse": 2,
+    "explication": "Il a aussi étudié le daltonisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Dalton",
+    "verif": [
+      "atomique"
+    ]
+  },
+  {
+    "id": "sci-5-0143",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste a identifié l'oxygène et nommé l'hydrogène au XVIIIe siècle ?",
+    "choix": [
+      "Joseph Priestley",
+      "Louis Pasteur",
+      "Henry Cavendish",
+      "Antoine Lavoisier"
+    ],
+    "reponse": 3,
+    "explication": "Il a été guillotiné en 1794.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier",
+    "verif": [
+      "guillotiné"
+    ]
+  },
+  {
+    "id": "sci-5-0144",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le phénomène par lequel un solide passe directement à l'état gazeux ?",
+    "choix": [
+      "La vaporisation",
+      "La condensation",
+      "La sublimation",
+      "La fusion"
+    ],
+    "reponse": 2,
+    "explication": "La glace carbonique se sublime à température ambiante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sublimation_(physique)",
+    "verif": [
+      "gaz"
+    ]
   }
 ]

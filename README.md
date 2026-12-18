@@ -24,6 +24,12 @@ Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est e
 
 Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
 
+## 937 questions de plus, surtout pour les grands
+
+- **Plus de 100 nouvelles questions dans chacun des 9 thèmes** (hors Actualité) : Maths 105, Français 105, Histoire-géo 105, Sciences 103, Nature 104, Divertissement 103, Sport 103, Jeux vidéo 103, Mythologie 106.
+- **Le niveau 5 est favorisé** : 558 des 937 questions (60 %) sont de niveau 5, pour que les adultes et grands ados voient moins souvent les mêmes questions.
+- Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`), sauf les calculs et les règles de langue. Les questions trop proches d'une question existante (même source et même réponse) ont été retirées. Elles n'ont pas encore été relues par un humain.
+
 ## Nouveaux thèmes : Sport, Jeux vidéo, Mythologie
 
 - **⚽ Sport** (199 questions) : 145 nouvelles, plus les 54 questions de sport qui étaient rangées dans Divertissement.

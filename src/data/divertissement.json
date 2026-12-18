@@ -3763,5 +3763,2022 @@
       "Simenon"
     ],
     "valide": true
+  },
+  {
+    "id": "div-1-0055",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est Bob l'éponge ?",
+    "choix": [
+      "Rouge",
+      "Jaune",
+      "Bleu"
+    ],
+    "reponse": 1,
+    "explication": "Il vit dans un ananas sous la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bob_l'%C3%A9ponge",
+    "verif": [
+      "jaune"
+    ]
+  },
+  {
+    "id": "div-1-0056",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi joue-t-on du tambour ?",
+    "choix": [
+      "Un archet",
+      "Une flûte",
+      "Des baguettes"
+    ],
+    "reponse": 2,
+    "explication": "On frappe la peau du tambour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tambour",
+    "verif": [
+      "baguettes"
+    ]
+  },
+  {
+    "id": "div-1-0057",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage de dessin animé est un ourson qui adore le miel ?",
+    "choix": [
+      "Paddington",
+      "Winnie l'ourson",
+      "Baloo"
+    ],
+    "reponse": 1,
+    "explication": "Son ami Porcinet est un petit cochon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Winnie_l'ourson",
+    "verif": [
+      "miel"
+    ]
+  },
+  {
+    "id": "div-1-0058",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le piano a des touches noires et blanches.",
+    "reponse": true,
+    "explication": "On appuie sur les touches pour faire sonner les cordes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piano",
+    "verif": [
+      "touches"
+    ]
+  },
+  {
+    "id": "div-1-0059",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « La Reine des neiges », comment s'appelle le bonhomme de neige ?",
+    "choix": [
+      "Sven",
+      "Olaf",
+      "Kristoff"
+    ],
+    "reponse": 1,
+    "explication": "Olaf rêve de connaître l'été.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges_(film,_2013)",
+    "verif": [
+      "Olaf"
+    ]
+  },
+  {
+    "id": "div-1-0060",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le nom du petit poisson-clown perdu dans un film de Pixar ?",
+    "choix": [
+      "Dory",
+      "Nemo",
+      "Marin"
+    ],
+    "reponse": 1,
+    "explication": "Son père Marin le cherche dans tout l'océan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Monde_de_Nemo",
+    "verif": [
+      "poisson-clown"
+    ]
+  },
+  {
+    "id": "div-1-0061",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel personnage porte un chapeau et une moustache et saute sur des champignons dans un jeu ?",
+    "choix": [
+      "Pikachu",
+      "Mario",
+      "Sonic"
+    ],
+    "reponse": 1,
+    "explication": "Mario est un plombier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
+    "verif": [
+      "plombier"
+    ]
+  },
+  {
+    "id": "div-2-0054",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel ogre vert est le héros d'un film de 2001 ?",
+    "choix": [
+      "Shrek",
+      "Grinch",
+      "Hulk"
+    ],
+    "reponse": 0,
+    "explication": "Son ami est un âne bavard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shrek_(personnage)",
+    "verif": [
+      "ogre"
+    ]
+  },
+  {
+    "id": "div-2-0055",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel personnage de Disney a une lampe magique ?",
+    "choix": [
+      "Aladdin",
+      "Peter Pan",
+      "Pinocchio"
+    ],
+    "reponse": 0,
+    "explication": "Le génie de la lampe exauce trois vœux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aladdin_(film,_1992)",
+    "verif": [
+      "lampe"
+    ]
+  },
+  {
+    "id": "div-2-0056",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de nains accompagnent Blanche-Neige ?",
+    "choix": [
+      "Dix",
+      "Sept",
+      "Cinq"
+    ],
+    "reponse": 1,
+    "explication": "Prof, Grincheux, Joyeux, Dormeur, Simplet, Timide et Atchoum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+    "verif": [
+      "sept nains"
+    ]
+  },
+  {
+    "id": "div-2-0057",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la fée de Peter Pan ?",
+    "choix": [
+      "Mélusine",
+      "La fée Clochette",
+      "Fée Marraine"
+    ],
+    "reponse": 1,
+    "explication": "Elle est minuscule et jalouse de Wendy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e_Clochette",
+    "verif": [
+      "Peter Pan"
+    ]
+  },
+  {
+    "id": "div-2-0058",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Pinocchio a un nez qui s'allonge quand il ment.",
+    "reponse": true,
+    "explication": "Il a été fabriqué par Geppetto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pinocchio",
+    "verif": [
+      "nez"
+    ]
+  },
+  {
+    "id": "div-2-0059",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument joue-t-on avec un archet ?",
+    "choix": [
+      "La batterie",
+      "Le violon",
+      "La flûte"
+    ],
+    "reponse": 1,
+    "explication": "L'archet frotte les cordes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Violon",
+    "verif": [
+      "archet"
+    ]
+  },
+  {
+    "id": "div-2-0060",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le lionceau du « Roi lion » ?",
+    "choix": [
+      "Mufasa",
+      "Simba",
+      "Nala"
+    ],
+    "reponse": 1,
+    "explication": "Son père s'appelle Mufasa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+    "verif": [
+      "Simba"
+    ]
+  },
+  {
+    "id": "div-2-0061",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Comment s'appellent les petits personnages bleus de Peyo ?",
+    "reponse": "Schtroumpfs",
+    "variantes": [
+      "les Schtroumpfs"
+    ],
+    "explication": "Ils vivent dans des champignons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Schtroumpfs",
+    "verif": [
+      "Peyo"
+    ]
+  },
+  {
+    "id": "div-2-0062",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle princesse Disney a de très longs cheveux enfermés dans une tour ?",
+    "choix": [
+      "Ariel",
+      "Cendrillon",
+      "Raiponce"
+    ],
+    "reponse": 2,
+    "explication": "Le film s'appelle « Raiponce » (2010).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raiponce_(film,_2010)",
+    "verif": [
+      "tour"
+    ]
+  },
+  {
+    "id": "div-3-0054",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom du capitaine ami de Tintin ?",
+    "choix": [
+      "Nemo",
+      "Fracasse",
+      "Haddock",
+      "Crochet"
+    ],
+    "reponse": 2,
+    "explication": "Il jure « Mille millions de mille sabords ! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capitaine_Haddock",
+    "verif": [
+      "sabords"
+    ]
+  },
+  {
+    "id": "div-3-0055",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé Gaston Lagaffe ?",
+    "choix": [
+      "Peyo",
+      "André Franquin",
+      "Hergé",
+      "Morris"
+    ],
+    "reponse": 1,
+    "explication": "Gaston travaille au journal de Spirou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaston_Lagaffe",
+    "verif": [
+      "Franquin"
+    ]
+  },
+  {
+    "id": "div-3-0056",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle famille jaune vit à Springfield ?",
+    "choix": [
+      "Les Simpson",
+      "Les Pierrafeu",
+      "Les Indestructibles",
+      "Les Addams"
+    ],
+    "reponse": 0,
+    "explication": "Homer, Marge, Bart, Lisa et Maggie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Simpson",
+    "verif": [
+      "Springfield"
+    ]
+  },
+  {
+    "id": "div-3-0057",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel super-héros a reçu ses pouvoirs après la piqûre d'une araignée ?",
+    "choix": [
+      "Superman",
+      "Batman",
+      "Spider-Man",
+      "Iron Man"
+    ],
+    "reponse": 2,
+    "explication": "Sous le masque se cache le jeune Peter Parker.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spider-Man",
+    "verif": [
+      "araignée"
+    ]
+  },
+  {
+    "id": "div-3-0058",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quelle ville vit Batman ?",
+    "choix": [
+      "Gotham City",
+      "New York",
+      "Metropolis",
+      "Springfield"
+    ],
+    "reponse": 0,
+    "explication": "Batman est le justicier de Gotham.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Batman",
+    "verif": [
+      "Gotham"
+    ]
+  },
+  {
+    "id": "div-3-0059",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel super-héros vient de la planète Krypton ?",
+    "choix": [
+      "Superman",
+      "Aquaman",
+      "Flash",
+      "Thor"
+    ],
+    "reponse": 0,
+    "explication": "Sur Terre, il s'appelle Clark Kent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Superman",
+    "verif": [
+      "Krypton"
+    ]
+  },
+  {
+    "id": "div-3-0060",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle famille d'instruments comprend la trompette et le trombone ?",
+    "choix": [
+      "Les bois",
+      "Les cuivres",
+      "Les percussions",
+      "Les cordes"
+    ],
+    "reponse": 1,
+    "explication": "On souffle dans une embouchure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cuivres",
+    "verif": [
+      "trompette"
+    ]
+  },
+  {
+    "id": "div-3-0061",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel film Pixar se passe dans la tête d'une jeune fille, avec Joie et Tristesse ?",
+    "choix": [
+      "Vice-versa",
+      "Là-haut",
+      "Coco",
+      "Soul"
+    ],
+    "reponse": 0,
+    "explication": "Le titre anglais est « Inside Out ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vice-versa_(film,_2015)",
+    "verif": [
+      "Joie"
+    ]
+  },
+  {
+    "id": "div-3-0062",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jeu de société se joue avec des pions qui avancent autour d'un plateau en forme de croix ?",
+    "choix": [
+      "Les petits chevaux",
+      "Le Scrabble",
+      "Le Monopoly",
+      "Les échecs"
+    ],
+    "reponse": 0,
+    "explication": "Il faut faire un 6 pour sortir un cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_des_petits_chevaux",
+    "verif": [
+      "6"
+    ]
+  },
+  {
+    "id": "div-3-0063",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "vf",
+    "question": "« Le Petit Prince » demande au narrateur de lui dessiner un mouton.",
+    "reponse": true,
+    "explication": "« S'il vous plaît… dessine-moi un mouton ! »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+    "verif": [
+      "mouton"
+    ]
+  },
+  {
+    "id": "div-3-0064",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel magicien est le directeur de Poudlard ?",
+    "choix": [
+      "Voldemort",
+      "Albus Dumbledore",
+      "Severus Rogue",
+      "Hagrid"
+    ],
+    "reponse": 1,
+    "explication": "Il a une longue barbe argentée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Albus_Dumbledore",
+    "verif": [
+      "Poudlard"
+    ]
+  },
+  {
+    "id": "div-3-0065",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel personnage de Pixar est un vieux monsieur qui fait voler sa maison avec des ballons ?",
+    "choix": [
+      "Woody",
+      "Russell",
+      "Remy",
+      "Carl Fredricksen"
+    ],
+    "reponse": 3,
+    "explication": "Le film s'appelle « Là-haut » (2009).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A0-haut_(film,_2009)",
+    "verif": [
+      "ballons"
+    ]
+  },
+  {
+    "id": "div-4-0054",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit et dessiné « Les Aventures de Tintin » au Tibet ?",
+    "choix": [
+      "Edgar P. Jacobs",
+      "Bob de Moor",
+      "Jacques Martin",
+      "Hergé"
+    ],
+    "reponse": 3,
+    "explication": "« Tintin au Tibet » est paru en 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tintin_au_Tibet",
+    "verif": [
+      "Hergé"
+    ]
+  },
+  {
+    "id": "div-4-0055",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a dessiné les premiers albums d'Astérix ?",
+    "choix": [
+      "René Goscinny",
+      "Albert Uderzo",
+      "Jean-Yves Ferri",
+      "Morris"
+    ],
+    "reponse": 1,
+    "explication": "Goscinny en écrivait les scénarios.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Albert_Uderzo",
+    "verif": [
+      "Astérix"
+    ]
+  },
+  {
+    "id": "div-4-0056",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit la musique de « Star Wars » ?",
+    "choix": [
+      "Hans Zimmer",
+      "John Williams",
+      "Danny Elfman",
+      "Ennio Morricone"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi composé celle des « Dents de la mer ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Williams_(compositeur)",
+    "verif": [
+      "Star Wars"
+    ]
+  },
+  {
+    "id": "div-4-0057",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?",
+    "choix": [
+      "Johnny Depp",
+      "Leonardo DiCaprio",
+      "Brad Pitt",
+      "Orlando Bloom"
+    ],
+    "reponse": 0,
+    "explication": "Le premier film date de 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jack_Sparrow",
+    "verif": [
+      "Johnny Depp"
+    ]
+  },
+  {
+    "id": "div-4-0058",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel film de Disney raconte l'histoire d'une famille colombienne magique, les Madrigal ?",
+    "choix": [
+      "Vaiana",
+      "Encanto",
+      "Luca",
+      "Coco"
+    ],
+    "reponse": 1,
+    "explication": "Les chansons sont de Lin-Manuel Miranda.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Encanto_:_La_Fantastique_Famille_Madrigal",
+    "verif": [
+      "Madrigal"
+    ]
+  },
+  {
+    "id": "div-4-0059",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel pays se passe le film Pixar « Coco » ?",
+    "choix": [
+      "Le Brésil",
+      "Le Mexique",
+      "L'Espagne",
+      "L'Argentine"
+    ],
+    "reponse": 1,
+    "explication": "Il se déroule pendant la fête des morts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coco_(film,_2017)",
+    "verif": [
+      "Mexique"
+    ]
+  },
+  {
+    "id": "div-4-0060",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de livres compte la série Harry Potter (romans principaux) ?",
+    "choix": [
+      "8",
+      "7",
+      "5",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Le dernier tome est paru en 2007.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harry_Potter",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "div-4-0061",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel groupe suédois chantait « Mamma Mia » et « Dancing Queen » ?",
+    "choix": [
+      "Roxette",
+      "Ace of Base",
+      "ABBA",
+      "Europe"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné l'Eurovision en 1974 avec « Waterloo ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ABBA",
+    "verif": [
+      "Waterloo"
+    ]
+  },
+  {
+    "id": "div-4-0062",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel instrument jouait Louis Armstrong ?",
+    "choix": [
+      "Le piano",
+      "Le saxophone",
+      "La trompette",
+      "La contrebasse"
+    ],
+    "reponse": 2,
+    "explication": "Il chantait aussi « What a Wonderful World ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louis_Armstrong",
+    "verif": [
+      "trompette"
+    ]
+  },
+  {
+    "id": "div-4-0063",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel réalisateur a tourné « Les Dents de la mer » (1975) ?",
+    "choix": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "George Lucas",
+      "Ridley Scott"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'un des premiers « blockbusters ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer",
+    "verif": [
+      "Spielberg"
+    ]
+  },
+  {
+    "id": "div-4-0064",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel peintre a peint « Impression, soleil levant » ?",
+    "choix": [
+      "Paul Cézanne",
+      "Edgar Degas",
+      "Auguste Renoir",
+      "Claude Monet"
+    ],
+    "reponse": 3,
+    "explication": "Ce tableau a donné son nom à l'impressionnisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant",
+    "verif": [
+      "Monet"
+    ]
+  },
+  {
+    "id": "div-4-0065",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel artiste américain a peint des boîtes de soupe Campbell ?",
+    "choix": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Andy Warhol",
+      "Jackson Pollock"
+    ],
+    "reponse": 2,
+    "explication": "Il est une figure du pop art.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andy_Warhol",
+    "verif": [
+      "Campbell"
+    ]
+  },
+  {
+    "id": "div-4-0066",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Casse-Noisette » ?",
+    "choix": [
+      "Nikolaï Rimski-Korsakov",
+      "Sergueï Prokofiev",
+      "Piotr Ilitch Tchaïkovski",
+      "Igor Stravinsky"
+    ],
+    "reponse": 2,
+    "explication": "Ce ballet est souvent joué à Noël.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casse-Noisette",
+    "verif": [
+      "Tchaïkovski"
+    ]
+  },
+  {
+    "id": "div-4-0067",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Le Beau Danube bleu » ?",
+    "choix": [
+      "Richard Strauss",
+      "Johann Sebastian Bach",
+      "Johann Strauss II",
+      "Franz Schubert"
+    ],
+    "reponse": 2,
+    "explication": "C'est une valse viennoise célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Beau_Danube_bleu",
+    "verif": [
+      "Strauss"
+    ]
+  },
+  {
+    "id": "div-4-0068",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien de joueurs faut-il au minimum pour jouer aux échecs ?",
+    "reponse": "2",
+    "variantes": [
+      "deux"
+    ],
+    "explication": "Un joueur a les blancs, l'autre les noirs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89checs",
+    "verif": [
+      "deux joueurs"
+    ]
+  },
+  {
+    "id": "div-4-0069",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Le Seigneur des anneaux » ?",
+    "choix": [
+      "C. S. Lewis",
+      "J. K. Rowling",
+      "J. R. R. Tolkien",
+      "George R. R. Martin"
+    ],
+    "reponse": 2,
+    "explication": "Il était professeur à Oxford.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux",
+    "verif": [
+      "Tolkien"
+    ]
+  },
+  {
+    "id": "div-4-0070",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom de la ville imaginaire de « La Reine des neiges » ?",
+    "choix": [
+      "Agrabah",
+      "Motunui",
+      "Arendelle",
+      "Corona"
+    ],
+    "reponse": 2,
+    "explication": "Elsa en devient la reine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges_(film,_2013)",
+    "verif": [
+      "Arendelle"
+    ]
+  },
+  {
+    "id": "div-4-0071",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chanteur français a chanté « Le Sud » ?",
+    "choix": [
+      "Nino Ferrer",
+      "Michel Sardou",
+      "Joe Dassin",
+      "Claude François"
+    ],
+    "reponse": 0,
+    "explication": "La chanson est sortie en 1975.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nino_Ferrer",
+    "verif": [
+      "Le Sud"
+    ]
+  },
+  {
+    "id": "div-4-0072",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chanteur français a chanté « Les Champs-Élysées » ?",
+    "choix": [
+      "Serge Gainsbourg",
+      "Johnny Hallyday",
+      "Charles Aznavour",
+      "Joe Dassin"
+    ],
+    "reponse": 3,
+    "explication": "C'est une adaptation d'une chanson anglaise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joe_Dassin",
+    "verif": [
+      "Champs-Élysées"
+    ]
+  },
+  {
+    "id": "div-4-0073",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "vf",
+    "question": "La Statue de la Liberté a été conçue par le sculpteur Bartholdi.",
+    "reponse": true,
+    "explication": "Gustave Eiffel a conçu sa structure intérieure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
+    "verif": [
+      "Bartholdi"
+    ]
+  },
+  {
+    "id": "div-4-0074",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui a écrit les aventures de Bilbo dans « Le Hobbit » ?",
+    "choix": [
+      "Lewis Carroll",
+      "Roald Dahl",
+      "Philip Pullman",
+      "J. R. R. Tolkien"
+    ],
+    "reponse": 3,
+    "explication": "Le livre est paru en 1937.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bilbon_Sacquet",
+    "verif": [
+      "Tolkien"
+    ]
+  },
+  {
+    "id": "div-4-0075",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans quel film un robot nettoie une Terre abandonnée ?",
+    "choix": [
+      "WALL-E",
+      "Le Géant de fer",
+      "Baymax",
+      "Robots"
+    ],
+    "reponse": 0,
+    "explication": "Il tombe amoureux d'EVE.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/WALL-E",
+    "verif": [
+      "EVE"
+    ]
+  },
+  {
+    "id": "div-4-0076",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le pseudonyme du street artiste britannique anonyme connu pour sa « Fille au ballon » ?",
+    "choix": [
+      "JR",
+      "Banksy",
+      "Invader",
+      "Obey"
+    ],
+    "reponse": 1,
+    "explication": "Une de ses œuvres s'est autodétruite juste après une vente aux enchères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Banksy",
+    "verif": [
+      "ballon"
+    ]
+  },
+  {
+    "id": "div-4-0077",
+    "theme": "divertissement",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel peintre belge a écrit « Ceci n'est pas une pipe » sous une pipe ?",
+    "choix": [
+      "René Magritte",
+      "James Ensor",
+      "Hergé",
+      "Paul Delvaux"
+    ],
+    "reponse": 0,
+    "explication": "Le tableau s'appelle « La Trahison des images ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Trahison_des_images",
+    "verif": [
+      "Magritte"
+    ]
+  },
+  {
+    "id": "div-5-0054",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit l'opéra « Les Noces de Figaro » ?",
+    "choix": [
+      "Christoph Willibald Gluck",
+      "Wolfgang Amadeus Mozart",
+      "Giuseppe Verdi",
+      "Gioachino Rossini"
+    ],
+    "reponse": 1,
+    "explication": "Il est inspiré de la pièce de Beaumarchais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Noces_de_Figaro",
+    "verif": [
+      "Mozart"
+    ]
+  },
+  {
+    "id": "div-5-0055",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien a écrit « Le Barbier de Séville » ?",
+    "choix": [
+      "Giacomo Puccini",
+      "Giuseppe Verdi",
+      "Gioachino Rossini",
+      "Vincenzo Bellini"
+    ],
+    "reponse": 2,
+    "explication": "Il l'a composé en quelques semaines, en 1816.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gioachino_Rossini",
+    "verif": [
+      "Barbier"
+    ]
+  },
+  {
+    "id": "div-5-0056",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit l'opéra « Aida » pour l'Égypte ?",
+    "choix": [
+      "Giacomo Puccini",
+      "Richard Wagner",
+      "Georges Bizet",
+      "Giuseppe Verdi"
+    ],
+    "reponse": 3,
+    "explication": "Il a été créé au Caire en 1871.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aida",
+    "verif": [
+      "Caire"
+    ]
+  },
+  {
+    "id": "div-5-0057",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Madame Butterfly » ?",
+    "choix": [
+      "Giacomo Puccini",
+      "Gaetano Donizetti",
+      "Giuseppe Verdi",
+      "Pietro Mascagni"
+    ],
+    "reponse": 0,
+    "explication": "L'opéra se passe à Nagasaki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Madame_Butterfly",
+    "verif": [
+      "Puccini"
+    ]
+  },
+  {
+    "id": "div-5-0058",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur allemand a écrit « Tristan et Isolde » ?",
+    "choix": [
+      "Richard Wagner",
+      "Johannes Brahms",
+      "Richard Strauss",
+      "Robert Schumann"
+    ],
+    "reponse": 0,
+    "explication": "Son premier accord est célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_und_Isolde",
+    "verif": [
+      "Wagner"
+    ]
+  },
+  {
+    "id": "div-5-0059",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur tchèque a écrit la « Symphonie du Nouveau Monde » ?",
+    "choix": [
+      "Leoš Janáček",
+      "Antonín Dvořák",
+      "Gustav Mahler",
+      "Bedřich Smetana"
+    ],
+    "reponse": 1,
+    "explication": "Il l'a composée aux États-Unis en 1893.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Dvo%C5%99%C3%A1k",
+    "verif": [
+      "Nouveau Monde"
+    ]
+  },
+  {
+    "id": "div-5-0060",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Les Planètes » (1916) ?",
+    "choix": [
+      "Gustav Holst",
+      "Benjamin Britten",
+      "Edward Elgar",
+      "Ralph Vaughan Williams"
+    ],
+    "reponse": 0,
+    "explication": "Chaque mouvement décrit une planète, comme Mars ou Jupiter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Plan%C3%A8tes",
+    "verif": [
+      "Holst"
+    ]
+  },
+  {
+    "id": "div-5-0061",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur finlandais a écrit « Finlandia » ?",
+    "choix": [
+      "Carl Nielsen",
+      "Edvard Grieg",
+      "Einojuhani Rautavaara",
+      "Jean Sibelius"
+    ],
+    "reponse": 3,
+    "explication": "C'est un symbole de l'identité finlandaise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Sibelius",
+    "verif": [
+      "Finlandia"
+    ]
+  },
+  {
+    "id": "div-5-0062",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur norvégien a écrit « Peer Gynt » et « Dans l'antre du roi de la montagne » ?",
+    "choix": [
+      "Carl Nielsen",
+      "Jean Sibelius",
+      "Edvard Grieg",
+      "Edvard Munch"
+    ],
+    "reponse": 2,
+    "explication": "C'est une musique de scène pour la pièce d'Ibsen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edvard_Grieg",
+    "verif": [
+      "Peer Gynt"
+    ]
+  },
+  {
+    "id": "div-5-0063",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit « Le Boléro » et « Daphnis et Chloé » ?",
+    "choix": [
+      "Maurice Ravel",
+      "Erik Satie",
+      "Gabriel Fauré",
+      "Claude Debussy"
+    ],
+    "reponse": 0,
+    "explication": "« Daphnis et Chloé » est un ballet créé en 1912.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daphnis_et_Chlo%C3%A9_(Ravel)",
+    "verif": [
+      "Ravel"
+    ]
+  },
+  {
+    "id": "div-5-0064",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Prélude à l'après-midi d'un faune » ?",
+    "choix": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Paul Dukas",
+      "Camille Saint-Saëns"
+    ],
+    "reponse": 1,
+    "explication": "L'œuvre s'inspire d'un poème de Mallarmé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pr%C3%A9lude_%C3%A0_l'apr%C3%A8s-midi_d'un_faune",
+    "verif": [
+      "Debussy"
+    ]
+  },
+  {
+    "id": "div-5-0065",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « L'Apprenti sorcier », rendu célèbre par « Fantasia » ?",
+    "choix": [
+      "Paul Dukas",
+      "Hector Berlioz",
+      "Igor Stravinsky",
+      "Maurice Ravel"
+    ],
+    "reponse": 0,
+    "explication": "Mickey y joue l'apprenti dans le film de 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Apprenti_sorcier_(Dukas)",
+    "verif": [
+      "Fantasia"
+    ]
+  },
+  {
+    "id": "div-5-0066",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit le « Requiem » laissé inachevé à sa mort en 1791 ?",
+    "choix": [
+      "Haydn",
+      "Mozart",
+      "Salieri",
+      "Beethoven"
+    ],
+    "reponse": 1,
+    "explication": "Son élève Süssmayr l'a terminé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Requiem_de_Mozart",
+    "verif": [
+      "Süssmayr"
+    ]
+  },
+  {
+    "id": "div-5-0067",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de symphonies Beethoven a-t-il achevées ?",
+    "choix": [
+      "9",
+      "12",
+      "41",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "La 9e contient l'« Hymne à la joie ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "verif": [
+      "neuf symphonies"
+    ]
+  },
+  {
+    "id": "div-5-0068",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'hymne de l'Union européenne ?",
+    "choix": [
+      "« Le Beau Danube bleu »",
+      "« La Marseillaise »",
+      "L'« Hymne à la joie » de Beethoven",
+      "Le « Canon » de Pachelbel"
+    ],
+    "reponse": 2,
+    "explication": "C'est le final de sa 9e symphonie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hymne_europ%C3%A9en",
+    "verif": [
+      "Beethoven"
+    ]
+  },
+  {
+    "id": "div-5-0069",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre italien a peint « La Cène » à Milan ?",
+    "choix": [
+      "Michel-Ange",
+      "Léonard de Vinci",
+      "Le Caravage",
+      "Raphaël"
+    ],
+    "reponse": 1,
+    "explication": "Elle orne le réfectoire du couvent Santa Maria delle Grazie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_C%C3%A8ne_(L%C3%A9onard_de_Vinci)",
+    "verif": [
+      "Santa Maria delle Grazie"
+    ]
+  },
+  {
+    "id": "div-5-0070",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « L'École d'Athènes » au Vatican ?",
+    "choix": [
+      "Raphaël",
+      "Botticelli",
+      "Titien",
+      "Michel-Ange"
+    ],
+    "reponse": 0,
+    "explication": "Platon et Aristote sont au centre de la fresque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%89cole_d'Ath%C3%A8nes",
+    "verif": [
+      "Raphaël"
+    ]
+  },
+  {
+    "id": "div-5-0071",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre italien est célèbre pour ses jeux d'ombre et de lumière, le « clair-obscur » ?",
+    "choix": [
+      "Le Caravage",
+      "Fra Angelico",
+      "Giotto",
+      "Canaletto"
+    ],
+    "reponse": 0,
+    "explication": "Il a peint « La Vocation de saint Matthieu ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Caravage",
+    "verif": [
+      "clair-obscur"
+    ]
+  },
+  {
+    "id": "div-5-0072",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre néerlandais a peint « La Ronde de nuit » ?",
+    "choix": [
+      "Jan Steen",
+      "Frans Hals",
+      "Vermeer",
+      "Rembrandt"
+    ],
+    "reponse": 3,
+    "explication": "Le tableau est au Rijksmuseum d'Amsterdam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit",
+    "verif": [
+      "Rembrandt"
+    ]
+  },
+  {
+    "id": "div-5-0073",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre espagnol a peint « Tres de mayo » (Le 3 mai 1808) ?",
+    "choix": [
+      "Le Greco",
+      "Joaquín Sorolla",
+      "Francisco de Goya",
+      "Diego Vélasquez"
+    ],
+    "reponse": 2,
+    "explication": "Il montre l'exécution de Madrilènes par les soldats français.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tres_de_mayo",
+    "verif": [
+      "Goya"
+    ]
+  },
+  {
+    "id": "div-5-0074",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre allemand de la Renaissance est célèbre pour ses gravures, comme « Melencolia I » ?",
+    "choix": [
+      "Hans Holbein",
+      "Albrecht Dürer",
+      "Lucas Cranach",
+      "Matthias Grünewald"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi peint un célèbre lièvre à l'aquarelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Albrecht_D%C3%BCrer",
+    "verif": [
+      "Melencolia"
+    ]
+  },
+  {
+    "id": "div-5-0075",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre japonais a réalisé « La Grande Vague de Kanagawa » ?",
+    "choix": [
+      "Hiroshige",
+      "Utamaro",
+      "Hokusai",
+      "Sesshū"
+    ],
+    "reponse": 2,
+    "explication": "C'est une estampe de la série des « Trente-six vues du mont Fuji ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Grande_Vague_de_Kanagawa",
+    "verif": [
+      "Hokusai"
+    ]
+  },
+  {
+    "id": "div-5-0076",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre russe est considéré comme l'un des pionniers de l'art abstrait ?",
+    "choix": [
+      "Vassily Kandinsky",
+      "Kasimir Malevitch",
+      "Ilia Répine",
+      "Marc Chagall"
+    ],
+    "reponse": 0,
+    "explication": "Il a écrit « Du spirituel dans l'art » en 1911.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vassily_Kandinsky",
+    "verif": [
+      "abstrait"
+    ]
+  },
+  {
+    "id": "div-5-0077",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste a peint « Carré blanc sur fond blanc » ?",
+    "choix": [
+      "Piet Mondrian",
+      "Mark Rothko",
+      "Kasimir Malevitch",
+      "Yves Klein"
+    ],
+    "reponse": 2,
+    "explication": "Il a fondé le suprématisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kasimir_Malevitch",
+    "verif": [
+      "suprématisme"
+    ]
+  },
+  {
+    "id": "div-5-0078",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste français a breveté un bleu intense, l'« International Klein Blue » ?",
+    "choix": [
+      "Henri Matisse",
+      "Pierre Soulages",
+      "Fernand Léger",
+      "Yves Klein"
+    ],
+    "reponse": 3,
+    "explication": "Il a peint de nombreux monochromes bleus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yves_Klein",
+    "verif": [
+      "bleu"
+    ]
+  },
+  {
+    "id": "div-5-0079",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre français est surnommé le « peintre du noir » et a inventé l'« outrenoir » ?",
+    "choix": [
+      "Nicolas de Staël",
+      "Yves Klein",
+      "Jean Dubuffet",
+      "Pierre Soulages"
+    ],
+    "reponse": 3,
+    "explication": "Un musée lui est consacré à Rodez.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_Soulages",
+    "verif": [
+      "outrenoir"
+    ]
+  },
+  {
+    "id": "div-5-0080",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste a exposé un urinoir intitulé « Fontaine » en 1917 ?",
+    "choix": [
+      "Man Ray",
+      "Francis Picabia",
+      "Jean Arp",
+      "Marcel Duchamp"
+    ],
+    "reponse": 3,
+    "explication": "C'est un « ready-made ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)",
+    "verif": [
+      "ready-made"
+    ]
+  },
+  {
+    "id": "div-5-0081",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a fondé le fauvisme avec André Derain ?",
+    "choix": [
+      "Georges Braque",
+      "Henri Matisse",
+      "Paul Gauguin",
+      "Raoul Dufy"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi célèbre pour ses papiers découpés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henri_Matisse",
+    "verif": [
+      "fauvisme"
+    ]
+  },
+  {
+    "id": "div-5-0082",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte suisse a conçu la Cité radieuse de Marseille ?",
+    "choix": [
+      "Auguste Perret",
+      "Jean Nouvel",
+      "Renzo Piano",
+      "Le Corbusier"
+    ],
+    "reponse": 3,
+    "explication": "Il a aussi construit la villa Savoye.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Corbusier",
+    "verif": [
+      "Cité radieuse"
+    ]
+  },
+  {
+    "id": "div-5-0083",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels architectes ont conçu le Centre Pompidou à Paris ?",
+    "choix": [
+      "Le Corbusier et Pierre Jeanneret",
+      "Renzo Piano et Richard Rogers",
+      "Ieoh Ming Pei et Norman Foster",
+      "Jean Nouvel et Frank Gehry"
+    ],
+    "reponse": 1,
+    "explication": "Ses tuyaux colorés sont à l'extérieur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Centre_Pompidou",
+    "verif": [
+      "Renzo Piano"
+    ]
+  },
+  {
+    "id": "div-5-0084",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu le musée Guggenheim de Bilbao ?",
+    "choix": [
+      "Frank Gehry",
+      "Zaha Hadid",
+      "Rem Koolhaas",
+      "Frank Lloyd Wright"
+    ],
+    "reponse": 0,
+    "explication": "Il est recouvert de titane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Guggenheim_(Bilbao)",
+    "verif": [
+      "Gehry"
+    ]
+  },
+  {
+    "id": "div-5-0085",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur italien a tourné « La dolce vita » (1960) ?",
+    "choix": [
+      "Sergio Leone",
+      "Luchino Visconti",
+      "Roberto Rossellini",
+      "Federico Fellini"
+    ],
+    "reponse": 3,
+    "explication": "La scène de la fontaine de Trevi est célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_dolce_vita",
+    "verif": [
+      "Fellini"
+    ]
+  },
+  {
+    "id": "div-5-0086",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur a tourné « Le Bon, la Brute et le Truand » ?",
+    "choix": [
+      "Clint Eastwood",
+      "John Ford",
+      "Sergio Leone",
+      "Sam Peckinpah"
+    ],
+    "reponse": 2,
+    "explication": "Ennio Morricone en a composé la musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Bon,_la_Brute_et_le_Truand",
+    "verif": [
+      "Leone"
+    ]
+  },
+  {
+    "id": "div-5-0087",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur suédois a tourné « Le Septième Sceau » (1957) ?",
+    "choix": [
+      "Michael Haneke",
+      "Ingmar Bergman",
+      "Lars von Trier",
+      "Carl Theodor Dreyer"
+    ],
+    "reponse": 1,
+    "explication": "Un chevalier y joue aux échecs avec la Mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Septi%C3%A8me_Sceau",
+    "verif": [
+      "Bergman"
+    ]
+  },
+  {
+    "id": "div-5-0088",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur a tourné « Citizen Kane » (1941) ?",
+    "choix": [
+      "Billy Wilder",
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "John Huston"
+    ],
+    "reponse": 2,
+    "explication": "Le mot « Rosebud » en est l'énigme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Citizen_Kane",
+    "verif": [
+      "Rosebud"
+    ]
+  },
+  {
+    "id": "div-5-0089",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film muet de Fritz Lang (1927) montre une ville futuriste et un robot ?",
+    "choix": [
+      "L'Aurore",
+      "Metropolis",
+      "Nosferatu",
+      "Le Cabinet du docteur Caligari"
+    ],
+    "reponse": 1,
+    "explication": "Il est inscrit au registre Mémoire du monde de l'Unesco.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Metropolis_(film,_1927)",
+    "verif": [
+      "Fritz Lang"
+    ]
+  },
+  {
+    "id": "div-5-0090",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de Bong Joon-ho a été le premier film non anglophone à gagner l'Oscar du meilleur film ?",
+    "choix": [
+      "Mother",
+      "Snowpiercer",
+      "Parasite",
+      "Old Boy"
+    ],
+    "reponse": 2,
+    "explication": "Il avait aussi reçu la Palme d'or en 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parasite_(film,_2019)",
+    "verif": [
+      "Oscar du meilleur film"
+    ]
+  },
+  {
+    "id": "div-5-0091",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film d'animation de Michel Ocelot met en scène un petit garçon africain courageux ?",
+    "choix": [
+      "Les Triplettes de Belleville",
+      "Le Roi et l'Oiseau",
+      "Ernest et Célestine",
+      "Kirikou et la Sorcière"
+    ],
+    "reponse": 3,
+    "explication": "Il est sorti en 1998.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kirikou_et_la_Sorci%C3%A8re",
+    "verif": [
+      "Ocelot"
+    ]
+  },
+  {
+    "id": "div-5-0092",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du studio d'animation de Hayao Miyazaki ?",
+    "choix": [
+      "Toei Animation",
+      "Studio Ghibli",
+      "Pixar",
+      "Madhouse"
+    ],
+    "reponse": 1,
+    "explication": "Totoro est sa mascotte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+    "verif": [
+      "Totoro"
+    ]
+  },
+  {
+    "id": "div-5-0093",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de Miyazaki met en scène un esprit de la forêt géant et doux, avec deux sœurs ?",
+    "choix": [
+      "Ponyo sur la falaise",
+      "Princesse Mononoké",
+      "Le Château ambulant",
+      "Mon voisin Totoro"
+    ],
+    "reponse": 3,
+    "explication": "Il est sorti en 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mon_voisin_Totoro",
+    "verif": [
+      "1988"
+    ]
+  },
+  {
+    "id": "div-5-0094",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur de mangas a créé « Dragon Ball » ?",
+    "choix": [
+      "Eiichiro Oda",
+      "Osamu Tezuka",
+      "Masashi Kishimoto",
+      "Akira Toriyama"
+    ],
+    "reponse": 3,
+    "explication": "Le héros s'appelle Son Goku.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Akira_Toriyama",
+    "verif": [
+      "Dragon Ball"
+    ]
+  },
+  {
+    "id": "div-5-0095",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur japonais, surnommé « le dieu du manga », a créé « Astro, le petit robot » ?",
+    "choix": [
+      "Leiji Matsumoto",
+      "Hayao Miyazaki",
+      "Akira Toriyama",
+      "Osamu Tezuka"
+    ],
+    "reponse": 3,
+    "explication": "Il a profondément influencé la bande dessinée japonaise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Osamu_Tezuka",
+    "verif": [
+      "dieu du manga"
+    ]
+  },
+  {
+    "id": "div-5-0096",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel manga d'Eiichiro Oda suit Monkey D. Luffy et son équipage de pirates ?",
+    "choix": [
+      "Fairy Tail",
+      "Naruto",
+      "One Piece",
+      "Bleach"
+    ],
+    "reponse": 2,
+    "explication": "C'est l'un des mangas les plus vendus de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/One_Piece",
+    "verif": [
+      "Luffy"
+    ]
+  },
+  {
+    "id": "div-5-0097",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville française a lieu chaque année le grand Festival international de la bande dessinée ?",
+    "choix": [
+      "Lyon",
+      "Blois",
+      "Angoulême",
+      "Bordeaux"
+    ],
+    "reponse": 2,
+    "explication": "Le festival d'Angoulême existe depuis 1974.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Festival_international_de_la_bande_dessin%C3%A9e_d'Angoul%C3%AAme",
+    "verif": [
+      "1974"
+    ]
+  },
+  {
+    "id": "div-5-0098",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a créé Blake et Mortimer ?",
+    "choix": [
+      "Hergé",
+      "Jacques Martin",
+      "Edgar P. Jacobs",
+      "Bob de Moor"
+    ],
+    "reponse": 2,
+    "explication": "« La Marque jaune » est leur aventure la plus célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blake_et_Mortimer",
+    "verif": [
+      "Jacobs"
+    ]
+  },
+  {
+    "id": "div-5-0099",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur de bande dessinée a créé Valérian avec Jean-Claude Mézières ?",
+    "choix": [
+      "Enki Bilal",
+      "François Schuiten",
+      "Pierre Christin",
+      "Jean Giraud"
+    ],
+    "reponse": 2,
+    "explication": "Luc Besson en a tiré un film en 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Val%C3%A9rian_et_Laureline",
+    "verif": [
+      "Christin"
+    ]
+  },
+  {
+    "id": "div-5-0100",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur signait aussi « Mœbius » ?",
+    "choix": [
+      "Jean Giraud",
+      "Enki Bilal",
+      "Philippe Druillet",
+      "Jacques Tardi"
+    ],
+    "reponse": 0,
+    "explication": "Il a dessiné « Blueberry ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Giraud",
+    "verif": [
+      "Mœbius"
+    ]
+  },
+  {
+    "id": "div-5-0101",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chanteur français a écrit « Le Poinçonneur des Lilas » ?",
+    "choix": [
+      "Jacques Dutronc",
+      "Georges Brassens",
+      "Boris Vian",
+      "Serge Gainsbourg"
+    ],
+    "reponse": 3,
+    "explication": "La chanson date de 1958.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Poin%C3%A7onneur_des_Lilas",
+    "verif": [
+      "Gainsbourg"
+    ]
+  },
+  {
+    "id": "div-5-0102",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chanteur a écrit « Les Copains d'abord » ?",
+    "choix": [
+      "Georges Brassens",
+      "Léo Ferré",
+      "Georges Moustaki",
+      "Jacques Brel"
+    ],
+    "reponse": 0,
+    "explication": "La chanson figure dans le film « Les Copains » (1964).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Copains_d'abord",
+    "verif": [
+      "Brassens"
+    ]
+  },
+  {
+    "id": "div-5-0103",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel groupe britannique a sorti l'album « The Dark Side of the Moon » (1973) ?",
+    "choix": [
+      "The Rolling Stones",
+      "Pink Floyd",
+      "Led Zeppelin",
+      "The Beatles"
+    ],
+    "reponse": 1,
+    "explication": "Sa pochette montre un prisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+    "verif": [
+      "Pink Floyd"
+    ]
+  },
+  {
+    "id": "div-5-0104",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel duo français d'électro portait des casques de robots ?",
+    "choix": [
+      "Justice",
+      "Air",
+      "Cassius",
+      "Daft Punk"
+    ],
+    "reponse": 3,
+    "explication": "Ils se sont séparés en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daft_Punk",
+    "verif": [
+      "casques"
+    ]
   }
 ]
