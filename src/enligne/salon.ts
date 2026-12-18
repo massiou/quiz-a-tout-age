@@ -1,4 +1,4 @@
-import { construirePartie, type Rng } from '../game'
+import { construirePartieCommune, type Rng } from '../game'
 import { aleatoire, versBase64Url } from '../securite/sha256'
 import { pseudoAffichable } from '../securite/pseudo'
 import type { Joueur, Question, Reglages, Reponse, ThemeId, Tour } from '../types'
@@ -6,7 +6,8 @@ import type { Joueur, Question, Reglages, Reponse, ThemeId, Tour } from '../type
 /**
  * Partie à distance : chaque joueur joue sur son téléphone.
  * Le téléphone de l'hôte garde l'état de la partie (ce fichier) et envoie à chaque joueur sa vue.
- * À chaque manche, tous les joueurs répondent en même temps, chacun à une question de son niveau.
+ * À chaque manche, tous les joueurs répondent en même temps à la même question.
+ * Toutes les questions de la partie ont le même niveau : la moyenne des niveaux des joueurs, arrondie.
  */
 
 export type JoueurEnLigne = Joueur & { connecte: boolean }
@@ -32,7 +33,7 @@ export interface EtatSalon {
   reponses: Reponse[]
 }
 
-/** Ce qu'un joueur voit de la partie : sa question à lui, et les scores de tout le monde. */
+/** Ce qu'un joueur voit de la partie : la question de la manche, et les scores de tout le monde. */
 export interface Vue {
   phase: Phase
   partie: number
@@ -122,7 +123,7 @@ export function deconnecter(etat: EtatSalon, joueurId: string): EtatSalon {
 
 export function lancer(etat: EtatSalon, banque: readonly Question[], rng?: Rng): EtatSalon {
   const joueurs = etat.joueurs.filter((j) => j.connecte)
-  const manches = construirePartie(banque, joueurs, { ...etat.reglages, mode: 'famille' }, rng).filter((m) => m.tours.length > 0)
+  const manches = construirePartieCommune(banque, joueurs, etat.reglages, rng).filter((m) => m.tours.length > 0)
   if (manches.length === 0) return etat
   return { ...etat, phase: 'question', partie: etat.partie + 1, joueurs, demandes: [], manches, index: 0, reponses: [] }
 }

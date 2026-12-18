@@ -94,6 +94,47 @@ export function construirePartie(
   return manches
 }
 
+/**
+ * Niveau unique des questions d'une partie où tout le monde a la même question :
+ * la moyenne des niveaux des joueurs, arrondie. Null s'il n'y a aucun joueur.
+ */
+export function niveauCommun(joueurs: readonly Joueur[]): Niveau | null {
+  if (joueurs.length === 0) return null
+  return Math.round(joueurs.reduce((s, j) => s + j.niveau, 0) / joueurs.length) as Niveau
+}
+
+/**
+ * Comme construirePartie, mais à chaque manche tous les joueurs reçoivent LA MÊME question,
+ * avec les choix dans le même ordre (partie à distance).
+ */
+export function construirePartieCommune(
+  banque: readonly Question[],
+  joueurs: readonly Joueur[],
+  reglages: Pick<Reglages, 'manches' | 'themes'>,
+  rng: Rng = Math.random,
+): { manche: number; theme: ThemeId; tours: Tour[] }[] {
+  const vues = new Set<string>()
+  const niveau = niveauCommun(joueurs)
+  const manches: { manche: number; theme: ThemeId; tours: Tour[] }[] = []
+  if (niveau === null) return manches
+  let sac: ThemeId[] = []
+  for (let m = 0; m < reglages.manches; m++) {
+    if (sac.length === 0) sac = melanger(reglages.themes, rng)
+    const garni = (t: ThemeId) => banque.some((q) => q.valide && q.niveau === niveau && q.theme === t && !vues.has(q.id))
+    const i = sac.findLastIndex(garni)
+    const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
+    const q = tirerQuestion(banque, niveau, themeId, reglages.themes, vues, rng)
+    const tours: Tour[] = []
+    if (q) {
+      vues.add(q.id)
+      const modele = preparerTour('', q, rng)
+      for (const j of joueurs) tours.push({ ...modele, joueurId: j.id })
+    }
+    manches.push({ manche: m + 1, theme: q?.theme ?? themeId, tours })
+  }
+  return manches
+}
+
 export function scores(joueurs: readonly Joueur[], reponses: readonly Reponse[]) {
   return joueurs
     .map((j) => {
