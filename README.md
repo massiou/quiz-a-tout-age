@@ -24,6 +24,11 @@ Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est e
 
 Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
 
+## 200 questions de niveau 5 chaque jour
+
+- Chaque jour, une tâche programmée ajoute 200 nouvelles questions de niveau 5, réparties dans les 9 thèmes (22 ou 23 par thème), et les publie sur `main`. Consigne suivie : [docs/niveau5-du-jour.md](docs/niveau5-du-jour.md).
+- Chaque réponse est vérifiée dans Wikipédia (`npm run verifier`), et `npm run doublons` refuse une question qui reprend une question existante (même texte, ou même source et même réponse).
+
 ## 937 questions de plus, surtout pour les grands
 
 - **Plus de 100 nouvelles questions dans chacun des 9 thèmes** (hors Actualité) : Maths 105, Français 105, Histoire-géo 105, Sciences 103, Nature 104, Divertissement 103, Sport 103, Jeux vidéo 103, Mythologie 106.
