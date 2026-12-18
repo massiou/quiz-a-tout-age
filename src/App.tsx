@@ -19,6 +19,7 @@ import { banqueDeBase, fusionner } from './banque'
 import { construirePartie, scores } from './game'
 import { ajouterHistorique, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
 import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
+import { compterPartie } from './stats'
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
 
 type Ecran =
@@ -116,6 +117,7 @@ export default function App() {
     setManches(construirePartie(banque, participants, reglages))
     setPartieId((n) => n + 1)
     setEcran('jeu')
+    compterPartie(reglages.mode === 'solo' ? 'partie/solo' : 'partie/famille')
   }
   function lancerDefi() {
     if (!defi || !participants[0]) return
@@ -123,6 +125,7 @@ export default function App() {
     setManches(toursDuDefi(defi, banque, participants[0]))
     setPartieId((n) => n + 1)
     setEcran('jeu')
+    compterPartie('partie/defi')
   }
   /** Garde les résultats de la partie dans l'historique de chaque joueur. */
   function enregistrer(

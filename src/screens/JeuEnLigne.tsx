@@ -13,6 +13,7 @@ import {
 import { ouvrirSalon, rejoindreSalon, type Canal } from '../enligne/reseau'
 import { lireMessageHote, lireMessageInvite } from '../enligne/messages'
 import { Avatar } from '../ui/Avatar'
+import { compterPartie } from '../stats'
 import type { Joueur, Question, Reponse } from '../types'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
@@ -150,7 +151,7 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
       onAccepter={accueillir}
       onRefuser={renvoyer}
       onReponse={(r) => maj((e) => repondre(e, r))}
-      onLancer={() => maj((e) => lancer(e, banque))}
+      onLancer={() => { maj((e) => lancer(e, banque)); compterPartie('partie/distance-hote') }}
       onSuivante={() => maj(mancheSuivante)}
       onRejouer={() => maj(rejouer)}
       onFin={onFin}
@@ -189,6 +190,8 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
   const [statut, setStatut] = useState<Statut>({ kind: 'connexion' })
   const [essai, setEssai] = useState(0)
   const canalRef = useRef<Canal<MessageHote, MessageInvite> | null>(null)
+  /** Partie comptée une seule fois, même si le joueur revient après une coupure. */
+  const compte = useRef(false)
 
   useEffect(() => {
     let refuse = false
@@ -204,6 +207,10 @@ export function SalonInvite({ joueur, code, onFin, onQuitter }: {
           } else if (m.t === 'attente') setStatut({ kind: 'attente' })
           else if (m.t === 'bienvenue') {
             garderJeton(code, joueur.id, m.jeton)
+            if (!compte.current) {
+              compte.current = true
+              compterPartie('partie/distance-invite')
+            }
             setStatut({ kind: 'connecte' })
           } else if (m.t === 'refus') {
             refuse = true

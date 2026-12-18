@@ -1,4 +1,5 @@
 import { Ecran } from '../ui/Bouton'
+import { statistiquesActives } from '../stats'
 
 function Bloc({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -53,9 +54,28 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       <Bloc titre="Hébergement">
         <p>
           Le site est hébergé par GitHub Pages. Comme tout hébergeur, GitHub peut garder des journaux techniques des visites (adresse IP, date)
-          pour la sécurité de son service. Le jeu n'y ajoute aucune mesure d'audience.
+          pour la sécurité de son service.{!statistiquesActives && " Le jeu n'y ajoute aucune mesure d'audience."}
         </p>
       </Bloc>
+
+      {statistiquesActives && (
+        <Bloc titre="Statistiques de fréquentation">
+          <p>
+            Pour savoir combien de personnes jouent, le jeu compte les visites et les parties lancées (en famille, seul, défi ou à distance)
+            avec GoatCounter (goatcounter.com), un service de mesure d'audience sans publicité, conçu pour respecter la vie privée.
+          </p>
+          <ul className="list-disc pl-5">
+            <li>Pas de cookie, rien n'est gardé sur l'appareil pour cela.</li>
+            <li>
+              L'adresse IP n'est jamais enregistrée : avec le type de navigateur, elle sert seulement à ne pas compter deux fois la même
+              personne. Le service la garde pour cela en mémoire 8 heures au plus, puis l'oublie. Seuls des totaux sont gardés.
+            </li>
+            <li>Ne sont envoyés que la sorte de partie et la largeur de l'écran : jamais un prénom, un âge, un score ou un code de partie.</li>
+            <li>Les chiffres servent uniquement au créateur du jeu, ne sont ni vendus ni croisés avec d'autres sites.</li>
+            <li>Si le navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »), rien n'est compté.</li>
+          </ul>
+        </Bloc>
+      )}
 
       <Bloc titre="Effacer ou garder les données">
         <ul className="list-disc pl-5">

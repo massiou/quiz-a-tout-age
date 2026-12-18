@@ -34,6 +34,8 @@ jobs:
           VITE_TURN_USERNAME: ${{ secrets.VITE_TURN_USERNAME }}
           VITE_TURN_CREDENTIAL: ${{ secrets.VITE_TURN_CREDENTIAL }}
           VITE_TURN_CREDENTIALS_URL: ${{ secrets.VITE_TURN_CREDENTIALS_URL }}
+          # Statistiques de fréquentation GoatCounter (voir README) : sans cette variable, rien n'est compté.
+          VITE_GOATCOUNTER: ${{ vars.VITE_GOATCOUNTER }}
       # Politique de sécurité présente, aucune ressource externe, aucun pisteur.
       - run: node scripts/verifier-build.mjs dist
       - uses: actions/upload-pages-artifact@v3
