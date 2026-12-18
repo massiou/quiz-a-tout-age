@@ -27,10 +27,15 @@ describe('banque de questions', () => {
       expect(q.explication.length).toBeGreaterThan(0)
     }
   })
-  it('couvre chaque thème à chaque niveau', () => {
-    for (const t of tousThemes) for (const n of [1, 2, 3, 4, 5]) {
-      expect(QUESTIONS.some((q) => q.theme === t && q.niveau === n)).toBe(true)
+  it('couvre chaque thème à chaque niveau prévu', () => {
+    for (const t of THEMES) for (const n of [1, 2, 3, 4, 5]) {
+      expect(QUESTIONS.some((q) => q.theme === t.id && q.niveau === n), `${t.id} niveau ${n}`).toBe(n >= (t.niveauMin ?? 1))
     }
+  })
+  it('a au moins 200 questions NBA, toutes de niveau 5', () => {
+    const nba = QUESTIONS.filter((q) => q.theme === 'nba')
+    expect(nba.length).toBeGreaterThanOrEqual(200)
+    expect(nba.every((q) => q.niveau === 5)).toBe(true)
   })
 })
 
@@ -53,7 +58,8 @@ describe('partie en famille', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
   it('fait tourner les thèmes avant d’en répéter un', () => {
-    expect(new Set(partie.slice(0, tousThemes.length).map((m) => m.theme)).size).toBe(tousThemes.length)
+    const n = Math.min(partie.length, tousThemes.length)
+    expect(new Set(partie.slice(0, n).map((m) => m.theme)).size).toBe(n)
   })
   it('reste dans les thèmes choisis sans répéter de question', () => {
     const p = construirePartie(QUESTIONS, [joueurs[0]], { ...famille, manches: 15, themes: ['maths', 'nature'] })
@@ -61,6 +67,24 @@ describe('partie en famille', () => {
     expect(ids).toHaveLength(15)
     expect(new Set(ids).size).toBe(15)
     expect(p.every((m) => m.tours.every((t) => ['maths', 'nature'].includes(t.question.theme)))).toBe(true)
+  })
+})
+
+describe('thème réservé aux grands (NBA)', () => {
+  it('donne aux plus jeunes une question d’un autre thème choisi', () => {
+    const p = construirePartie(QUESTIONS, joueurs, { ...famille, manches: 5, themes: ['nba', 'nature'] })
+    for (const m of p) {
+      expect(m.tours).toHaveLength(3)
+      for (const t of m.tours) {
+        const j = joueurs.find((x) => x.id === t.joueurId)!
+        expect(t.question.niveau).toBe(j.niveau)
+        if (j.niveau < 5) expect(t.question.theme).toBe('nature')
+      }
+    }
+  })
+  it('pose des questions NBA aux joueurs de niveau 5', () => {
+    const p = construirePartie(QUESTIONS, [joueurs[1]], { ...famille, manches: 10, themes: ['nba'] })
+    expect(p.every((m) => m.tours[0].question.theme === 'nba')).toBe(true)
   })
 })
 
@@ -145,8 +169,8 @@ describe('V3', () => {
       expect(q.source, q.id).toMatch(/^(https:\/\/fr\.wikipedia\.org\/wiki\/.+|calcul|langue|evident)$/)
     }
     // L'Actualité grandit d'une question par niveau et par jour : pas de minimum.
-    for (const t of tousThemes.filter((t) => t !== 'actualite')) for (const n of [1, 2, 3, 4, 5]) {
-      expect(QUESTIONS.filter((q) => q.theme === t && q.niveau === n).length).toBeGreaterThanOrEqual(30)
+    for (const t of THEMES.filter((t) => t.id !== 'actualite')) for (const n of [1, 2, 3, 4, 5].filter((n) => n >= (t.niveauMin ?? 1))) {
+      expect(QUESTIONS.filter((q) => q.theme === t.id && q.niveau === n).length).toBeGreaterThanOrEqual(30)
     }
   })
   it('a des réponses justes aux calculs simples « Combien font a op b ? »', () => {

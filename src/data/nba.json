@@ -1,0 +1,4051 @@
+[
+  {
+    "id": "nba-5-0001",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur était surnommé « Black Mamba » ?",
+    "choix": [
+      "Kobe Bryant",
+      "Tony Parker",
+      "Stephen Curry",
+      "LeBron James"
+    ],
+    "reponse": 0,
+    "explication": "Kobe Bryant a joué toute sa carrière (20 saisons) aux Lakers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "Black Mamba"
+    ]
+  },
+  {
+    "id": "nba-5-0002",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du trophée remis à l'équipe championne de la NBA ?",
+    "choix": [
+      "Le trophée Larry O'Brien",
+      "La coupe Stanley",
+      "Le Ballon d'or",
+      "La coupe Davis"
+    ],
+    "reponse": 0,
+    "explication": "Larry O'Brien était le commissaire (le patron) de la NBA de 1975 à 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trophée_Larry_O'Brien",
+    "verif": [
+      "O'Brien"
+    ]
+  },
+  {
+    "id": "nba-5-0003",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de secondes une équipe a-t-elle pour tirer quand elle a le ballon, en NBA ?",
+    "choix": [
+      "5 secondes",
+      "24 secondes",
+      "60 secondes",
+      "10 secondes"
+    ],
+    "reponse": 1,
+    "explication": "Une horloge, au-dessus du panier, compte les secondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "24 secondes"
+    ]
+  },
+  {
+    "id": "nba-5-0004",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de Denver, né en Serbie, a été trois fois élu meilleur joueur (MVP) de la NBA ?",
+    "choix": [
+      "Tony Parker",
+      "Luka Dončić",
+      "Dirk Nowitzki",
+      "Nikola Jokić"
+    ],
+    "reponse": 3,
+    "explication": "Jokić a été MVP en 2021, 2022 et 2024, et champion en 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nikola_Jokić",
+    "verif": [
+      "Serbie"
+    ]
+  },
+  {
+    "id": "nba-5-0005",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a gagné le titre NBA en 2026, en battant les San Antonio Spurs de Wembanyama ?",
+    "choix": [
+      "Les Boston Celtics",
+      "Les New York Knicks",
+      "Les Los Angeles Lakers",
+      "Le Thunder d'Oklahoma City"
+    ],
+    "reponse": 1,
+    "explication": "C'est le 3e titre des Knicks, après 1970 et 1973.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2026",
+    "verif": [
+      "Knicks"
+    ]
+  },
+  {
+    "id": "nba-5-0006",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trophée défensif Victor Wembanyama a-t-il gagné en 2026 ?",
+    "choix": [
+      "Meilleur entraîneur",
+      "Meilleur sixième homme",
+      "Meilleur débutant",
+      "Meilleur défenseur de la NBA"
+    ],
+    "reponse": 3,
+    "explication": "Il a été élu Defensive Player of the Year de la saison 2025-2026.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Defensive Player of the Year"
+    ]
+  },
+  {
+    "id": "nba-5-0007",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année a été fondée la ligue qui deviendra la NBA ?",
+    "choix": [
+      "1920",
+      "1891",
+      "1946",
+      "1970"
+    ],
+    "reponse": 2,
+    "explication": "La BAA est née en 1946 ; elle prend le nom de NBA en 1949 en absorbant une autre ligue, la NBL.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/National_Basketball_Association",
+    "verif": [
+      "1946"
+    ]
+  },
+  {
+    "id": "nba-5-0008",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a marqué 100 points dans un seul match NBA, en 1962 ?",
+    "choix": [
+      "Kobe Bryant",
+      "Michael Jordan",
+      "Bill Russell",
+      "Wilt Chamberlain"
+    ],
+    "reponse": 3,
+    "explication": "Le 2 mars 1962, contre les Knicks. Ce record n'a jamais été battu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wilt_Chamberlain",
+    "verif": [
+      "100 points"
+    ]
+  },
+  {
+    "id": "nba-5-0009",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de points Kobe Bryant a-t-il marqués en un match contre Toronto, en 2006 ?",
+    "choix": [
+      "81",
+      "61",
+      "71",
+      "100"
+    ],
+    "reponse": 0,
+    "explication": "C'est le 2e plus grand total de l'histoire, derrière les 100 points de Wilt Chamberlain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "81 points"
+    ]
+  },
+  {
+    "id": "nba-5-0010",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel autre sport professionnel Michael Jordan a-t-il pratiqué en 1994, entre deux carrières en NBA ?",
+    "choix": [
+      "Le golf",
+      "Le baseball",
+      "Le football américain",
+      "Le hockey sur glace"
+    ],
+    "reponse": 1,
+    "explication": "Il a joué en ligue mineure avec les Birmingham Barons avant de revenir aux Bulls en 1995.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "baseball"
+    ]
+  },
+  {
+    "id": "nba-5-0011",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français a été élu meilleur joueur des Finales NBA en 2007 ?",
+    "choix": [
+      "Joakim Noah",
+      "Boris Diaw",
+      "Tony Parker",
+      "Rudy Gobert"
+    ],
+    "reponse": 2,
+    "explication": "Il est le premier Européen à recevoir ce trophée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Parker",
+    "verif": [
+      "MVP des Finales"
+    ]
+  },
+  {
+    "id": "nba-5-0012",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français a été élu quatre fois meilleur défenseur de la NBA ?",
+    "choix": [
+      "Nicolas Batum",
+      "Tony Parker",
+      "Rudy Gobert",
+      "Evan Fournier"
+    ],
+    "reponse": 2,
+    "explication": "En 2018, 2019, 2021 et 2024, un record partagé avec Dikembe Mutombo et Ben Wallace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rudy_Gobert",
+    "verif": [
+      "meilleur défenseur"
+    ]
+  },
+  {
+    "id": "nba-5-0013",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a choisi Victor Wembanyama en n° 1 de la draft 2023 ?",
+    "choix": [
+      "Les Houston Rockets",
+      "Les Detroit Pistons",
+      "Les San Antonio Spurs",
+      "Les Charlotte Hornets"
+    ],
+    "reponse": 2,
+    "explication": "Les Spurs, l'équipe de Tony Parker, ont gagné la loterie de la draft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "nba-5-0014",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel club jouait Victor Wembanyama avant de partir en NBA ?",
+    "choix": [
+      "Les Metropolitans 92",
+      "Le Paris Basketball",
+      "L'ASVEL",
+      "Monaco"
+    ],
+    "reponse": 0,
+    "explication": "Avec le club de Boulogne-Levallois, il a été élu meilleur joueur du championnat de France 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "Metropolitans"
+    ]
+  },
+  {
+    "id": "nba-5-0015",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec combien d'équipes différentes LeBron James a-t-il été champion NBA ?",
+    "choix": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "reponse": 2,
+    "explication": "Le Heat de Miami (2012, 2013), les Cavaliers de Cleveland (2016) et les Lakers (2020).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/LeBron_James",
+    "verif": [
+      "Cavaliers"
+    ]
+  },
+  {
+    "id": "nba-5-0016",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel record la saison 2015-2016 des Golden State Warriors a-t-elle battu ?",
+    "choix": [
+      "Le plus grand nombre de victoires en saison régulière (73)",
+      "Le plus de points en un match",
+      "Le plus de titres d'affilée",
+      "Le plus de spectateurs"
+    ],
+    "reponse": 0,
+    "explication": "73 victoires pour 9 défaites, une de plus que les Bulls de 1995-1996… mais ils ont perdu les Finales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Warriors_de_Golden_State",
+    "verif": [
+      "73"
+    ]
+  },
+  {
+    "id": "nba-5-0017",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a gagné le titre NBA 2019, le premier pour une équipe hors des États-Unis ?",
+    "choix": [
+      "Les Montreal Royals",
+      "Les Vancouver Grizzlies",
+      "Les Toronto Raptors",
+      "Les Mexico Aztecs"
+    ],
+    "reponse": 2,
+    "explication": "Avec Kawhi Leonard, élu meilleur joueur des Finales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raptors_de_Toronto",
+    "verif": [
+      "2019"
+    ]
+  },
+  {
+    "id": "nba-5-0018",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année la « Dream Team » américaine, avec Jordan, Magic et Bird, a-t-elle joué les Jeux olympiques ?",
+    "choix": [
+      "1992",
+      "2000",
+      "1984",
+      "1996"
+    ],
+    "reponse": 0,
+    "explication": "Aux JO de Barcelone, les joueurs NBA participent pour la première fois et gagnent l'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dream_Team",
+    "verif": [
+      "1992"
+    ]
+  },
+  {
+    "id": "nba-5-0019",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur est surnommé « Magic » ?",
+    "choix": [
+      "Larry Bird",
+      "Kareem Abdul-Jabbar",
+      "Earvin Johnson",
+      "Michael Jordan"
+    ],
+    "reponse": 2,
+    "explication": "Meneur des Lakers, il a gagné 5 titres dans les années 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magic_Johnson",
+    "verif": [
+      "Earvin"
+    ]
+  },
+  {
+    "id": "nba-5-0020",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle grande rivalité des années 1980 opposait Magic Johnson et Larry Bird ?",
+    "choix": [
+      "Spurs contre Heat",
+      "Pistons contre Jazz",
+      "Lakers contre Celtics",
+      "Bulls contre Knicks"
+    ],
+    "reponse": 2,
+    "explication": "Ils se sont affrontés en Finales en 1984, 1985 et 1987.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Larry_Bird",
+    "verif": [
+      "Lakers"
+    ]
+  },
+  {
+    "id": "nba-5-0021",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a battu en 2023 le record de points en carrière de Kareem Abdul-Jabbar, vieux de 39 ans ?",
+    "choix": [
+      "Michael Jordan",
+      "Karl Malone",
+      "Kobe Bryant",
+      "LeBron James"
+    ],
+    "reponse": 3,
+    "explication": "Le 7 février 2023, contre le Thunder.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+    "verif": [
+      "LeBron James"
+    ]
+  },
+  {
+    "id": "nba-5-0022",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur, dont la silhouette aurait inspiré le logo de la NBA, a joué aux Lakers ?",
+    "choix": [
+      "Jerry West",
+      "Kobe Bryant",
+      "Michael Jordan",
+      "Bill Russell"
+    ],
+    "reponse": 0,
+    "explication": "Le logo, dessiné en 1969, montre un joueur qui dribble.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jerry_West",
+    "verif": [
+      "logo"
+    ]
+  },
+  {
+    "id": "nba-5-0023",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur est le meilleur tireur à 3 points de l'histoire de la NBA ?",
+    "choix": [
+      "Larry Bird",
+      "Reggie Miller",
+      "Ray Allen",
+      "Stephen Curry"
+    ],
+    "reponse": 3,
+    "explication": "Il a dépassé Ray Allen en décembre 2021 et continue d'allonger son record.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panier_à_trois_points",
+    "verif": [
+      "Curry"
+    ]
+  },
+  {
+    "id": "nba-5-0024",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ligue concurrente a fusionné avec la NBA en 1976 ?",
+    "choix": [
+      "La NHL",
+      "La NFL",
+      "L'ABA",
+      "L'Euroligue"
+    ],
+    "reponse": 2,
+    "explication": "Quatre équipes de l'ABA ont rejoint la NBA : Spurs, Nuggets, Pacers et Nets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/American_Basketball_Association",
+    "verif": [
+      "1976"
+    ]
+  },
+  {
+    "id": "nba-5-0025",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur détient le record de triples-doubles en carrière ?",
+    "choix": [
+      "Oscar Robertson",
+      "LeBron James",
+      "Magic Johnson",
+      "Russell Westbrook"
+    ],
+    "reponse": 3,
+    "explication": "Il a dépassé Oscar Robertson en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Russell_Westbrook",
+    "verif": [
+      "triple-double"
+    ]
+  },
+  {
+    "id": "nba-5-0026",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur français a été choisi en n° 1 de la draft NBA 2024 ?",
+    "choix": [
+      "Victor Wembanyama",
+      "Zaccharie Risacher",
+      "Alexandre Sarr",
+      "Bilal Coulibaly"
+    ],
+    "reponse": 1,
+    "explication": "Choisi par les Atlanta Hawks, juste avant un autre Français, Alexandre Sarr.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zaccharie_Risacher",
+    "verif": [
+      "Hawks"
+    ]
+  },
+  {
+    "id": "nba-5-0027",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle salle parisienne la NBA organise-t-elle ses matchs à Paris ?",
+    "choix": [
+      "Roland-Garros",
+      "Le Parc des Princes",
+      "Le Stade de France",
+      "L'Accor Arena (Bercy)"
+    ],
+    "reponse": 3,
+    "explication": "Bucks-Hornets en 2020, Bulls-Pistons en 2023, deux Spurs-Pacers en 2025.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accor_Arena",
+    "verif": [
+      "NBA"
+    ]
+  },
+  {
+    "id": "nba-5-0028",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur, né en Allemagne, a passé ses 21 saisons NBA aux Dallas Mavericks ?",
+    "choix": [
+      "Dennis Schröder",
+      "Pau Gasol",
+      "Dirk Nowitzki",
+      "Tony Parker"
+    ],
+    "reponse": 2,
+    "explication": "Il a mené Dallas au titre en 2011.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dirk_Nowitzki",
+    "verif": [
+      "Mavericks"
+    ]
+  },
+  {
+    "id": "nba-5-0029",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur chinois de 2,29 m a été choisi en n° 1 de la draft 2002 par Houston ?",
+    "choix": [
+      "Wang Zhizhi",
+      "Jeremy Lin",
+      "Yi Jianlian",
+      "Yao Ming"
+    ],
+    "reponse": 3,
+    "explication": "Il a contribué à rendre la NBA très populaire en Chine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yao_Ming",
+    "verif": [
+      "Houston"
+    ]
+  },
+  {
+    "id": "nba-5-0030",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle équipe Nikola Jokić a-t-il gagné le titre 2023 ?",
+    "choix": [
+      "Les Miami Heat",
+      "Les Denver Nuggets",
+      "Les Phoenix Suns",
+      "Les Boston Celtics"
+    ],
+    "reponse": 1,
+    "explication": "Le premier titre de l'histoire des Nuggets, contre le Heat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nikola_Jokić",
+    "verif": [
+      "2023"
+    ]
+  },
+  {
+    "id": "nba-5-0031",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle équipe Giannis Antetokounmpo a-t-il été champion en 2021 ?",
+    "choix": [
+      "Les Chicago Bulls",
+      "Les Brooklyn Nets",
+      "Les Phoenix Suns",
+      "Les Milwaukee Bucks"
+    ],
+    "reponse": 3,
+    "explication": "Il a marqué 50 points lors du match décisif contre Phoenix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giannis_Antetokounmpo",
+    "verif": [
+      "2021"
+    ]
+  },
+  {
+    "id": "nba-5-0032",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 2020, où se sont joués les derniers matchs de la saison NBA, à cause du Covid-19 ?",
+    "choix": [
+      "À Paris",
+      "En Chine",
+      "Dans une « bulle » à Disney World, en Floride",
+      "Sans arbitres"
+    ],
+    "reponse": 2,
+    "explication": "Joueurs et équipes étaient isolés près d'Orlando ; les Lakers ont été champions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2019-2020",
+    "verif": [
+      "Disney"
+    ]
+  },
+  {
+    "id": "nba-5-0033",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de 1,60 m est le plus petit de l'histoire de la NBA ?",
+    "choix": [
+      "Muggsy Bogues",
+      "Allen Iverson",
+      "Spud Webb",
+      "Isaiah Thomas"
+    ],
+    "reponse": 0,
+    "explication": "Il a joué 14 saisons, notamment aux Charlotte Hornets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muggsy_Bogues",
+    "verif": [
+      "1,60"
+    ]
+  },
+  {
+    "id": "nba-5-0034",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle distance du panier se trouve la ligne à 3 points en NBA (dans l'axe) ?",
+    "choix": [
+      "5,50 m",
+      "9,15 m",
+      "6,75 m",
+      "7,23 m"
+    ],
+    "reponse": 3,
+    "explication": "En FIBA (Europe, JO), elle est à 6,75 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panier_à_trois_points",
+    "verif": [
+      "7.23"
+    ]
+  },
+  {
+    "id": "nba-5-0035",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Michael Jordan a terminé sa carrière avec les Washington Wizards.",
+    "reponse": true,
+    "explication": "Il y a joué de 2001 à 2003, après sa deuxième retraite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "Wizards"
+    ]
+  },
+  {
+    "id": "nba-5-0036",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est le meilleur joueur de la saison NBA (MVP) en 2025 et en 2026 ?",
+    "choix": [
+      "Luka Dončić",
+      "Shai Gilgeous-Alexander",
+      "Nikola Jokić",
+      "Victor Wembanyama"
+    ],
+    "reponse": 1,
+    "explication": "Le meneur canadien du Thunder d'Oklahoma City.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+    "verif": [
+      "Gilgeous-Alexander"
+    ]
+  },
+  {
+    "id": "nba-5-0037",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été élu meilleur joueur des Finales NBA 2026 ?",
+    "choix": [
+      "Karl-Anthony Towns",
+      "Jalen Brunson",
+      "Shai Gilgeous-Alexander",
+      "Victor Wembanyama"
+    ],
+    "reponse": 1,
+    "explication": "Le meneur des Knicks a aussi été meilleur marqueur de la série.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2026",
+    "verif": [
+      "Brunson"
+    ]
+  },
+  {
+    "id": "nba-5-0038",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune joueur des Dallas Mavericks a été élu meilleur débutant (rookie) de la saison 2025-2026 ?",
+    "choix": [
+      "Kon Knueppel",
+      "Zaccharie Risacher",
+      "Cooper Flagg",
+      "Victor Wembanyama"
+    ],
+    "reponse": 2,
+    "explication": "Il avait été choisi en n° 1 de la draft 2025.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Cooper Flagg"
+    ]
+  },
+  {
+    "id": "nba-5-0039",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a remporté la NBA Cup en décembre 2026, en battant les Spurs ?",
+    "choix": [
+      "Les Milwaukee Bucks",
+      "Les New York Knicks",
+      "Les Los Angeles Lakers",
+      "Les Boston Celtics"
+    ],
+    "reponse": 3,
+    "explication": "Victoire 94-84 à Indianapolis ; Jayson Tatum a été élu meilleur joueur du tournoi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "Celtics de Boston"
+    ]
+  },
+  {
+    "id": "nba-5-0040",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a gagné la toute première NBA Cup, en 2023 ?",
+    "choix": [
+      "Les Milwaukee Bucks",
+      "Les Los Angeles Lakers",
+      "Les Indiana Pacers",
+      "Les New York Knicks"
+    ],
+    "reponse": 1,
+    "explication": "LeBron James a été élu meilleur joueur de ce tournoi, joué pendant la saison régulière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "Lakers"
+    ]
+  },
+  {
+    "id": "nba-5-0041",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de matchs NBA les Chicago Bulls ont-ils gagnés en saison régulière en 1995-1996 (sur 82) ?",
+    "reponse": "72",
+    "variantes": [
+      "soixante-douze"
+    ],
+    "explication": "72 victoires, 10 défaites : un record battu par les Warriors 20 ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bulls_de_Chicago",
+    "verif": [
+      "72"
+    ]
+  },
+  {
+    "id": "nba-5-0042",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel joueur Shaquille O'Neal a-t-il gagné 3 titres de suite aux Lakers (2000-2002) ?",
+    "choix": [
+      "Kareem Abdul-Jabbar",
+      "Kobe Bryant",
+      "Magic Johnson",
+      "LeBron James"
+    ],
+    "reponse": 1,
+    "explication": "Un duo dominant, entraîné par Phil Jackson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shaquille_O'Neal",
+    "verif": [
+      "Kobe Bryant"
+    ]
+  },
+  {
+    "id": "nba-5-0043",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été le premier choix de la draft 2003, à 18 ans, directement après le lycée ?",
+    "choix": [
+      "Carmelo Anthony",
+      "LeBron James",
+      "Dwyane Wade",
+      "Chris Bosh"
+    ],
+    "reponse": 1,
+    "explication": "Choisi par les Cleveland Cavaliers, l'équipe de sa région (Ohio).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2003_de_la_NBA",
+    "verif": [
+      "LeBron James"
+    ]
+  },
+  {
+    "id": "nba-5-0044",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Tim Duncan a joué toute sa carrière aux San Antonio Spurs.",
+    "reponse": true,
+    "explication": "19 saisons et 5 titres, de 1997 à 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tim_Duncan",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "nba-5-0045",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres NBA Tim Duncan a-t-il gagnés avec les Spurs ?",
+    "choix": [
+      "4",
+      "2",
+      "7",
+      "5"
+    ],
+    "reponse": 3,
+    "explication": "En 1999, 2003, 2005, 2007 et 2014, dont quatre avec Tony Parker.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tim_Duncan",
+    "verif": [
+      "cinq"
+    ]
+  },
+  {
+    "id": "nba-5-0046",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur argentin formait le « Big Three » des Spurs avec Tim Duncan et Tony Parker ?",
+    "choix": [
+      "Manu Ginóbili",
+      "Luis Scola",
+      "Lionel Messi",
+      "Pau Gasol"
+    ],
+    "reponse": 0,
+    "explication": "Il a gagné 4 titres NBA et l'or olympique en 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manu_Ginóbili",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "nba-5-0047",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel entraîneur a dirigé les San Antonio Spurs pendant 29 saisons et 5 titres ?",
+    "choix": [
+      "Gregg Popovich",
+      "Pat Riley",
+      "Phil Jackson",
+      "Steve Kerr"
+    ],
+    "reponse": 0,
+    "explication": "Entraîneur depuis 1996, il a passé la main en 2025.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gregg_Popovich",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "nba-5-0048",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur slovène a été échangé des Mavericks aux Lakers en février 2025, à la surprise générale ?",
+    "choix": [
+      "Giannis Antetokounmpo",
+      "Luka Dončić",
+      "Nikola Jokić",
+      "Goran Dragić"
+    ],
+    "reponse": 1,
+    "explication": "Dallas a reçu Anthony Davis en échange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luka_Dončić",
+    "verif": [
+      "Lakers"
+    ]
+  },
+  {
+    "id": "nba-5-0049",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres NBA Bill Russell a-t-il gagnés comme joueur des Celtics ?",
+    "choix": [
+      "6",
+      "13",
+      "11",
+      "8"
+    ],
+    "reponse": 2,
+    "explication": "Un record absolu, entre 1957 et 1969 ; les deux derniers comme joueur-entraîneur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bill_Russell",
+    "verif": [
+      "11"
+    ]
+  },
+  {
+    "id": "nba-5-0050",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le trophée de meilleur joueur des Finales NBA porte depuis 2009 le nom de…",
+    "choix": [
+      "Kareem Abdul-Jabbar",
+      "Larry O'Brien",
+      "Bill Russell",
+      "Michael Jordan"
+    ],
+    "reponse": 2,
+    "explication": "Bill Russell, 11 fois champion, n'a pourtant jamais reçu ce trophée, créé en 1969.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bill_Russell",
+    "verif": [
+      "MVP des Finales"
+    ]
+  },
+  {
+    "id": "nba-5-0051",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Depuis 2022-2023, le trophée de MVP de la saison régulière porte le nom de…",
+    "choix": [
+      "Maurice Podoloff",
+      "Wilt Chamberlain",
+      "Michael Jordan",
+      "Bill Russell"
+    ],
+    "reponse": 2,
+    "explication": "Auparavant, il portait le nom de Maurice Podoloff, premier commissaire de la ligue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+    "verif": [
+      "Michael Jordan"
+    ]
+  },
+  {
+    "id": "nba-5-0052",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fut le premier commissaire (dirigeant) de la NBA, de 1946 à 1963 ?",
+    "choix": [
+      "David Stern",
+      "Adam Silver",
+      "Larry O'Brien",
+      "Maurice Podoloff"
+    ],
+    "reponse": 3,
+    "explication": "Il a donné son nom au trophée de MVP jusqu'en 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+    "verif": [
+      "Maurice Podoloff"
+    ]
+  },
+  {
+    "id": "nba-5-0053",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui dirige la NBA (commissaire) depuis 2014 ?",
+    "choix": [
+      "Adam Silver",
+      "Larry O'Brien",
+      "David Stern",
+      "Gary Bettman"
+    ],
+    "reponse": 0,
+    "explication": "Il a succédé à David Stern, commissaire pendant 30 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adam_Silver",
+    "verif": [
+      "2014"
+    ]
+  },
+  {
+    "id": "nba-5-0054",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom Kareem Abdul-Jabbar a-t-il commencé sa carrière ?",
+    "choix": [
+      "Cassius Clay",
+      "Bill Walton",
+      "Lew Alcindor",
+      "Wilt Chamberlain"
+    ],
+    "reponse": 2,
+    "explication": "Il a pris le nom de Kareem Abdul-Jabbar en 1971.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+    "verif": [
+      "Lew Alcindor"
+    ]
+  },
+  {
+    "id": "nba-5-0055",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel tir, presque impossible à contrer, était la spécialité de Kareem Abdul-Jabbar ?",
+    "choix": [
+      "Le « fadeaway »",
+      "Le « floater »",
+      "Le « step-back »",
+      "Le « skyhook » (bras roulé)"
+    ],
+    "reponse": 3,
+    "explication": "Un tir en crochet, bras tendu au-dessus de la tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+    "verif": [
+      "skyhook"
+    ]
+  },
+  {
+    "id": "nba-5-0056",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois Kareem Abdul-Jabbar a-t-il été élu MVP de la saison, un record ?",
+    "choix": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "Devant Michael Jordan et Bill Russell (5 chacun).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+    "verif": [
+      "Kareem Abdul-Jabbar"
+    ]
+  },
+  {
+    "id": "nba-5-0057",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur détient le record de passes décisives en carrière en NBA ?",
+    "choix": [
+      "Chris Paul",
+      "John Stockton",
+      "Steve Nash",
+      "Magic Johnson"
+    ],
+    "reponse": 1,
+    "explication": "Plus de 15 800 passes avec le Utah Jazz, de 1984 à 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Stockton",
+    "verif": [
+      "passes décisives"
+    ]
+  },
+  {
+    "id": "nba-5-0058",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur détient le record de rebonds en carrière en NBA ?",
+    "choix": [
+      "Moses Malone",
+      "Bill Russell",
+      "Dennis Rodman",
+      "Wilt Chamberlain"
+    ],
+    "reponse": 3,
+    "explication": "Près de 24 000 rebonds, de 1959 à 1973.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rebond_(basket-ball)",
+    "verif": [
+      "Chamberlain"
+    ]
+  },
+  {
+    "id": "nba-5-0059",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur détient le record de contres en carrière en NBA ?",
+    "choix": [
+      "Kareem Abdul-Jabbar",
+      "Dikembe Mutombo",
+      "Mark Eaton",
+      "Hakeem Olajuwon"
+    ],
+    "reponse": 3,
+    "explication": "Le pivot nigérian des Houston Rockets, champion en 1994 et 1995.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hakeem_Olajuwon",
+    "verif": [
+      "contres"
+    ]
+  },
+  {
+    "id": "nba-5-0060",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays est originaire Hakeem Olajuwon, double champion NBA avec Houston ?",
+    "choix": [
+      "Le Congo",
+      "Le Nigeria",
+      "Le Cameroun",
+      "Le Sénégal"
+    ],
+    "reponse": 1,
+    "explication": "Il est né à Lagos et n'a commencé le basket qu'à 15 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hakeem_Olajuwon",
+    "verif": [
+      "Nigeria"
+    ]
+  },
+  {
+    "id": "nba-5-0061",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Utah Jazz était surnommé « The Mailman » (le facteur) ?",
+    "choix": [
+      "Karl Malone",
+      "Dennis Rodman",
+      "John Stockton",
+      "Moses Malone"
+    ],
+    "reponse": 0,
+    "explication": "Parce qu'il « livrait » toujours, c'est-à-dire marquait.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karl_Malone",
+    "verif": [
+      "Mailman"
+    ]
+  },
+  {
+    "id": "nba-5-0062",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur était surnommé « The Answer » (la réponse) ?",
+    "choix": [
+      "Allen Iverson",
+      "Kevin Garnett",
+      "Vince Carter",
+      "Tracy McGrady"
+    ],
+    "reponse": 0,
+    "explication": "Le petit meneur des Philadelphia 76ers, MVP en 2001.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Allen_Iverson",
+    "verif": [
+      "The Answer"
+    ]
+  },
+  {
+    "id": "nba-5-0063",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a remporté le concours de dunks 2000, resté légendaire ?",
+    "choix": [
+      "Michael Jordan",
+      "Dominique Wilkins",
+      "Vince Carter",
+      "Spud Webb"
+    ],
+    "reponse": 2,
+    "explication": "Alors aux Toronto Raptors, il a enchaîné des dunks jamais vus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vince_Carter",
+    "verif": [
+      "Slam Dunk Contest"
+    ]
+  },
+  {
+    "id": "nba-5-0064",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de 1,70 m a remporté le concours de dunks en 1986 ?",
+    "choix": [
+      "Muggsy Bogues",
+      "Nate Robinson",
+      "Allen Iverson",
+      "Spud Webb"
+    ],
+    "reponse": 3,
+    "explication": "Il a battu son coéquipier d'Atlanta, Dominique Wilkins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spud_Webb",
+    "verif": [
+      "1986"
+    ]
+  },
+  {
+    "id": "nba-5-0065",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelle équipe Kobe Bryant a-t-il marqué 81 points en 2006 ?",
+    "choix": [
+      "Les Boston Celtics",
+      "Les Phoenix Suns",
+      "Les New York Knicks",
+      "Les Toronto Raptors"
+    ],
+    "reponse": 3,
+    "explication": "Le 22 janvier 2006, au Staples Center de Los Angeles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "Raptors"
+    ]
+  },
+  {
+    "id": "nba-5-0066",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels numéros de Kobe Bryant les Lakers ont-ils retirés ?",
+    "choix": [
+      "Le 23 et le 33",
+      "Le 8 et le 24",
+      "Le 3 et le 6",
+      "Le 32 et le 34"
+    ],
+    "reponse": 1,
+    "explication": "Il a porté le 8 de 1996 à 2006, puis le 24 jusqu'en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "24"
+    ]
+  },
+  {
+    "id": "nba-5-0067",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel entraîneur a gagné 11 titres NBA, avec les Bulls puis les Lakers ?",
+    "choix": [
+      "Pat Riley",
+      "Gregg Popovich",
+      "Red Auerbach",
+      "Phil Jackson"
+    ],
+    "reponse": 3,
+    "explication": "6 titres avec Chicago (Jordan) et 5 avec Los Angeles (Shaq et Kobe).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phil_Jackson",
+    "verif": [
+      "11"
+    ]
+  },
+  {
+    "id": "nba-5-0068",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été champion 5 fois comme joueur puis 4 fois comme entraîneur des Warriors ?",
+    "choix": [
+      "Doc Rivers",
+      "Steve Kerr",
+      "Tyronn Lue",
+      "Phil Jackson"
+    ],
+    "reponse": 1,
+    "explication": "Joueur des Bulls et des Spurs, entraîneur des Warriors depuis 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steve_Kerr",
+    "verif": [
+      "Warriors"
+    ]
+  },
+  {
+    "id": "nba-5-0069",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 2016, les Cleveland Cavaliers ont gagné le titre après avoir été menés combien de victoires à une, une première en Finales ?",
+    "choix": [
+      "2-1",
+      "3-0",
+      "3-1",
+      "2-0"
+    ],
+    "reponse": 2,
+    "explication": "Face aux Warriors des 73 victoires, avec LeBron James et Kyrie Irving.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2016",
+    "verif": [
+      "3-1"
+    ]
+  },
+  {
+    "id": "nba-5-0070",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où viennent les Lakers, dont le nom (« lacs ») n'a rien à voir avec Los Angeles ?",
+    "choix": [
+      "De Minneapolis",
+      "De Seattle",
+      "De Chicago",
+      "De Détroit"
+    ],
+    "reponse": 0,
+    "explication": "Le Minnesota est surnommé « le pays des 10 000 lacs » ; l'équipe a déménagé en 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lakers_de_Los_Angeles",
+    "verif": [
+      "Minneapolis"
+    ]
+  },
+  {
+    "id": "nba-5-0071",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le Utah Jazz porte un nom hérité de la ville qu'il a quittée en 1979. Laquelle ?",
+    "choix": [
+      "La Nouvelle-Orléans",
+      "Kansas City",
+      "Memphis",
+      "Chicago"
+    ],
+    "reponse": 0,
+    "explication": "La Nouvelle-Orléans est le berceau du jazz ; Salt Lake City, beaucoup moins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jazz_de_l'Utah",
+    "verif": [
+      "Nouvelle-Orléans"
+    ]
+  },
+  {
+    "id": "nba-5-0072",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom le Thunder d'Oklahoma City jouait-il avant de déménager en 2008 ?",
+    "choix": [
+      "Les Kansas City Kings",
+      "Les Vancouver Grizzlies",
+      "Les Seattle SuperSonics",
+      "Les New Jersey Nets"
+    ],
+    "reponse": 2,
+    "explication": "Les Sonics avaient gagné le titre en 1979 à Seattle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thunder_d'Oklahoma_City",
+    "verif": [
+      "SuperSonics"
+    ]
+  },
+  {
+    "id": "nba-5-0073",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville jouaient les Grizzlies avant de s'installer à Memphis en 2001 ?",
+    "choix": [
+      "Montréal",
+      "Vancouver",
+      "Toronto",
+      "Seattle"
+    ],
+    "reponse": 1,
+    "explication": "Vancouver, au Canada, n'a eu une équipe NBA que de 1995 à 2001.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grizzlies_de_Memphis",
+    "verif": [
+      "Vancouver"
+    ]
+  },
+  {
+    "id": "nba-5-0074",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle franchise a déménagé de New Jersey à Brooklyn en 2012 ?",
+    "choix": [
+      "Les Hornets",
+      "Les Nets",
+      "Les 76ers",
+      "Les Knicks"
+    ],
+    "reponse": 1,
+    "explication": "Ils jouent au Barclays Center, où se tient aussi la draft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nets_de_Brooklyn",
+    "verif": [
+      "2012"
+    ]
+  },
+  {
+    "id": "nba-5-0075",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été le premier à finir une saison en moyenne de triple-double (1961-1962) ?",
+    "choix": [
+      "Jerry West",
+      "Oscar Robertson",
+      "Wilt Chamberlain",
+      "Magic Johnson"
+    ],
+    "reponse": 1,
+    "explication": "Il a fallu attendre 2017 et Russell Westbrook pour revoir ça.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oscar_Robertson",
+    "verif": [
+      "triple-double"
+    ]
+  },
+  {
+    "id": "nba-5-0076",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle saison la NBA a-t-elle adopté la ligne à 3 points ?",
+    "choix": [
+      "1994-1995",
+      "1967-1968",
+      "1979-1980",
+      "1946-1947"
+    ],
+    "reponse": 2,
+    "explication": "Elle existait déjà dans la ligue concurrente, l'ABA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panier_à_trois_points",
+    "verif": [
+      "1979"
+    ]
+  },
+  {
+    "id": "nba-5-0077",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année la NBA a-t-elle introduit l'horloge des 24 secondes ?",
+    "choix": [
+      "1946",
+      "1979",
+      "1954",
+      "1967"
+    ],
+    "reponse": 2,
+    "explication": "Elle a mis fin aux matchs où l'équipe qui menait gardait le ballon sans tirer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "1954"
+    ]
+  },
+  {
+    "id": "nba-5-0078",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été élu MVP de la saison 2016 à l'unanimité, une première ?",
+    "choix": [
+      "Kevin Durant",
+      "Stephen Curry",
+      "LeBron James",
+      "Russell Westbrook"
+    ],
+    "reponse": 1,
+    "explication": "Il avait reçu les 131 votes de première place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+    "verif": [
+      "unanim"
+    ]
+  },
+  {
+    "id": "nba-5-0079",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1984, quel joueur les Bulls ont-ils choisi en 3e position de la draft ?",
+    "choix": [
+      "Michael Jordan",
+      "John Stockton",
+      "Charles Barkley",
+      "Hakeem Olajuwon"
+    ],
+    "reponse": 0,
+    "explication": "Olajuwon (1er) et Sam Bowie (2e) ont été choisis avant lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_1984_de_la_NBA",
+    "verif": [
+      "Michael Jordan"
+    ]
+  },
+  {
+    "id": "nba-5-0080",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été choisi juste avant Michael Jordan, en 2e position de la draft 1984 ?",
+    "choix": [
+      "Sam Bowie",
+      "Charles Barkley",
+      "Hakeem Olajuwon",
+      "John Stockton"
+    ],
+    "reponse": 0,
+    "explication": "Un choix des Portland Trail Blazers resté célèbre comme une erreur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_1984_de_la_NBA",
+    "verif": [
+      "Sam Bowie"
+    ]
+  },
+  {
+    "id": "nba-5-0081",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la moyenne de points par match de Michael Jordan en carrière, la plus haute de l'histoire ?",
+    "choix": [
+      "30,1",
+      "33,5",
+      "25,0",
+      "27,1"
+    ],
+    "reponse": 0,
+    "explication": "Juste devant Wilt Chamberlain (30,07).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "30,1"
+    ]
+  },
+  {
+    "id": "nba-5-0082",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français a été élu meilleur défenseur de la NBA en 2014 avec les Bulls ?",
+    "choix": [
+      "Joakim Noah",
+      "Ian Mahinmi",
+      "Boris Diaw",
+      "Rudy Gobert"
+    ],
+    "reponse": 0,
+    "explication": "Le fils de Yannick Noah a joué pour l'équipe de France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joakim_Noah",
+    "verif": [
+      "2014"
+    ]
+  },
+  {
+    "id": "nba-5-0083",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur français était surnommé « Babac » et a été champion avec les Spurs en 2014 ?",
+    "choix": [
+      "Ronny Turiaf",
+      "Mickaël Piétrus",
+      "Boris Diaw",
+      "Nicolas Batum"
+    ],
+    "reponse": 2,
+    "explication": "Il a été élu meilleure progression de la NBA (Most Improved Player) en 2006.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boris_Diaw",
+    "verif": [
+      "Babac"
+    ]
+  },
+  {
+    "id": "nba-5-0084",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel club français Tony Parker préside-t-il depuis 2014 ?",
+    "choix": [
+      "Le Paris Basketball",
+      "L'ASVEL Lyon-Villeurbanne",
+      "Monaco",
+      "Strasbourg"
+    ],
+    "reponse": 1,
+    "explication": "Il en est devenu l'actionnaire majoritaire, puis le président, alors qu'il jouait encore aux Spurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Parker",
+    "verif": [
+      "ASVEL"
+    ]
+  },
+  {
+    "id": "nba-5-0085",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand joueur de l'histoire de la NBA, avec 2,31 m (à égalité avec Manute Bol) ?",
+    "choix": [
+      "Victor Wembanyama",
+      "Gheorghe Mureșan",
+      "Shawn Bradley",
+      "Yao Ming"
+    ],
+    "reponse": 1,
+    "explication": "Le pivot roumain a joué aux Washington Bullets dans les années 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gheorghe_Mureșan",
+    "verif": [
+      "2,31"
+    ]
+  },
+  {
+    "id": "nba-5-0086",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel meneur a fait 30 passes décisives en un match, en 1990, record NBA ?",
+    "choix": [
+      "Magic Johnson",
+      "John Stockton",
+      "Scott Skiles",
+      "Isiah Thomas"
+    ],
+    "reponse": 2,
+    "explication": "Avec le Magic d'Orlando, contre les Nuggets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scott_Skiles",
+    "verif": [
+      "30 passes"
+    ]
+  },
+  {
+    "id": "nba-5-0087",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Warriors a réussi 14 paniers à 3 points en un match, record NBA (2018) ?",
+    "choix": [
+      "Klay Thompson",
+      "Kevin Durant",
+      "Stephen Curry",
+      "Damian Lillard"
+    ],
+    "reponse": 0,
+    "explication": "Contre les Bulls, en seulement 27 minutes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Klay_Thompson",
+    "verif": [
+      "14"
+    ]
+  },
+  {
+    "id": "nba-5-0088",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a perdu les Finales NBA 2025 contre le Thunder, au bout de 7 matchs ?",
+    "choix": [
+      "Les New York Knicks",
+      "Les Cleveland Cavaliers",
+      "Les Boston Celtics",
+      "Les Indiana Pacers"
+    ],
+    "reponse": 3,
+    "explication": "Les Pacers n'étaient plus allés en Finales depuis 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2025",
+    "verif": [
+      "Pacers"
+    ]
+  },
+  {
+    "id": "nba-5-0089",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avant 2026, en quelles années les New York Knicks avaient-ils été champions ?",
+    "choix": [
+      "1946 et 1951",
+      "1970 et 1973",
+      "1994 et 1999",
+      "1985 et 1999"
+    ],
+    "reponse": 1,
+    "explication": "Le titre de 2026 est leur troisième.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2026",
+    "verif": [
+      "1970",
+      "1973"
+    ]
+  },
+  {
+    "id": "nba-5-0090",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été élu MVP de la NBA Cup 2025, avant de devenir MVP des Finales en 2026 ?",
+    "choix": [
+      "Josh Hart",
+      "Karl-Anthony Towns",
+      "Mikal Bridges",
+      "Jalen Brunson"
+    ],
+    "reponse": 3,
+    "explication": "Les Knicks ont battu les Spurs en finale de la Cup (124-113) puis des Finales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "Brunson"
+    ]
+  },
+  {
+    "id": "nba-5-0091",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a été choisi en n° 1 de la draft 2026, par les Washington Wizards ?",
+    "choix": [
+      "Ace Bailey",
+      "AJ Dybantsa",
+      "Cooper Flagg",
+      "Dylan Harper"
+    ],
+    "reponse": 1,
+    "explication": "L'ailier venait de l'université BYU.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2026_de_la_NBA",
+    "verif": [
+      "Dybantsa"
+    ]
+  },
+  {
+    "id": "nba-5-0092",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été élu MVP de la finale de la conférence Ouest 2026, en éliminant le Thunder ?",
+    "choix": [
+      "Shai Gilgeous-Alexander",
+      "Stephon Castle",
+      "De'Aaron Fox",
+      "Victor Wembanyama"
+    ],
+    "reponse": 3,
+    "explication": "Les Spurs ont gagné le match 7 à Oklahoma City.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Wembanyama"
+    ]
+  },
+  {
+    "id": "nba-5-0093",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a été choisi en n° 1 de la draft 2025, par les Dallas Mavericks ?",
+    "choix": [
+      "Zaccharie Risacher",
+      "AJ Dybantsa",
+      "Cooper Flagg",
+      "Dylan Harper"
+    ],
+    "reponse": 2,
+    "explication": "Le jeune ailier de l'université Duke a été élu meilleur débutant en 2026.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cooper_Flagg",
+    "verif": [
+      "Duke"
+    ]
+  },
+  {
+    "id": "nba-5-0094",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur canadien a été à la fois MVP de la saison, MVP des Finales et champion en 2025 ?",
+    "choix": [
+      "Andrew Wiggins",
+      "Shai Gilgeous-Alexander",
+      "RJ Barrett",
+      "Jamal Murray"
+    ],
+    "reponse": 1,
+    "explication": "Avec le Thunder d'Oklahoma City.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shai_Gilgeous-Alexander",
+    "verif": [
+      "2025"
+    ]
+  },
+  {
+    "id": "nba-5-0095",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français a reçu le Hustle Award 2026, qui récompense l'abnégation sur le terrain ?",
+    "choix": [
+      "Rudy Gobert",
+      "Guerschon Yabusele",
+      "Moussa Diabaté",
+      "Bilal Coulibaly"
+    ],
+    "reponse": 2,
+    "explication": "Il joue aux Charlotte Hornets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Moussa Diabaté"
+    ]
+  },
+  {
+    "id": "nba-5-0096",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français, choisi au 2e tour de la draft 2025, a été élu rookie du mois de mars 2026 ?",
+    "choix": [
+      "Maxime Raynaud",
+      "Nolan Traoré",
+      "Noa Essengue",
+      "Joan Beringer"
+    ],
+    "reponse": 0,
+    "explication": "Le pivot formé à l'université Stanford joue aux Sacramento Kings.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Maxime Raynaud"
+    ]
+  },
+  {
+    "id": "nba-5-0097",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le tournoi joué pendant la saison régulière depuis 2023, dont la finale se joue en décembre ?",
+    "choix": [
+      "La NBA Cup",
+      "La Summer League",
+      "Le Play-in",
+      "Le Final Four"
+    ],
+    "reponse": 0,
+    "explication": "La première édition s'appelait In-Season Tournament ; chaque joueur vainqueur reçoit 500 000 $.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "In-Season Tournament"
+    ]
+  },
+  {
+    "id": "nba-5-0098",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que le « play-in », introduit en 2020-2021 ?",
+    "choix": [
+      "Un mini-tournoi entre les 7e à 10e de chaque conférence",
+      "Le premier tour de la draft",
+      "Un match de gala",
+      "La finale de la NBA Cup"
+    ],
+    "reponse": 0,
+    "explication": "Il décide des deux dernières places en playoffs de chaque conférence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Playoffs_NBA",
+    "verif": [
+      "play-in"
+    ]
+  },
+  {
+    "id": "nba-5-0099",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle franchise NBA a gagné le plus de titres après les Celtics (18) ?",
+    "choix": [
+      "Les Lakers (17)",
+      "Les Spurs (5)",
+      "Les Warriors (7)",
+      "Les Bulls (6)"
+    ],
+    "reponse": 0,
+    "explication": "Les Lakers ont gagné 5 de leurs titres à Minneapolis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lakers_de_Los_Angeles",
+    "verif": [
+      "17"
+    ]
+  },
+  {
+    "id": "nba-5-0100",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année a eu lieu le premier match de saison régulière NBA à Paris ?",
+    "choix": [
+      "2012",
+      "2023",
+      "2020",
+      "1992"
+    ],
+    "reponse": 2,
+    "explication": "Les Bucks de Giannis ont battu les Hornets à l'AccorHotels Arena, en janvier 2020.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accor_Arena",
+    "verif": [
+      "2020"
+    ]
+  },
+  {
+    "id": "nba-5-0101",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur, connu pour ses rebonds et ses cheveux colorés, a gagné 5 titres avec les Pistons et les Bulls ?",
+    "choix": [
+      "Dennis Rodman",
+      "Scottie Pippen",
+      "Charles Barkley",
+      "Ben Wallace"
+    ],
+    "reponse": 0,
+    "explication": "Il a été 7 fois de suite meilleur rebondeur de la ligue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dennis_Rodman",
+    "verif": [
+      "rebond"
+    ]
+  },
+  {
+    "id": "nba-5-0102",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coéquipier de Michael Jordan a gagné avec lui les 6 titres des Bulls ?",
+    "choix": [
+      "Scottie Pippen",
+      "Dennis Rodman",
+      "Steve Kerr",
+      "Horace Grant"
+    ],
+    "reponse": 0,
+    "explication": "Ailier défensif, il fait partie des 50 et des 75 plus grands joueurs de l'histoire de la NBA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scottie_Pippen",
+    "verif": [
+      "Bulls"
+    ]
+  },
+  {
+    "id": "nba-5-0103",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel entraîneur a dirigé les Lakers du « Showtime », avec Magic Johnson, dans les années 1980 ?",
+    "choix": [
+      "Gregg Popovich",
+      "Red Auerbach",
+      "Pat Riley",
+      "Phil Jackson"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné 4 titres avec les Lakers comme entraîneur, puis 1 avec Miami.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pat_Riley",
+    "verif": [
+      "Showtime"
+    ]
+  },
+  {
+    "id": "nba-5-0104",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de points Wilt Chamberlain a-t-il marqués en un match, record NBA toujours en cours ?",
+    "reponse": "100",
+    "variantes": [
+      "cent"
+    ],
+    "explication": "Le 2 mars 1962, avec les Philadelphia Warriors, contre les Knicks.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wilt_Chamberlain",
+    "verif": [
+      "100 points"
+    ]
+  },
+  {
+    "id": "nba-5-0105",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de titres NBA les Boston Celtics comptent-ils, record de la ligue (après 2024) ?",
+    "reponse": "18",
+    "variantes": [
+      "dix-huit"
+    ],
+    "explication": "Le 18e a été gagné en 2024 contre les Dallas Mavericks.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Celtics_de_Boston",
+    "verif": [
+      "18"
+    ]
+  },
+  {
+    "id": "nba-5-0106",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Tony Parker est le premier joueur européen à avoir été élu meilleur joueur des Finales NBA.",
+    "reponse": true,
+    "explication": "C'était en 2007, contre les Cavaliers de LeBron James.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Parker",
+    "verif": [
+      "Européen"
+    ]
+  },
+  {
+    "id": "nba-5-0107",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Bill Russell a reçu le trophée de meilleur joueur des Finales qui porte son nom.",
+    "reponse": false,
+    "explication": "Le trophée a été créé en 1969, l'année de sa retraite… et Jerry West l'a reçu cette année-là.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bill_Russell",
+    "verif": [
+      "MVP des Finales"
+    ]
+  },
+  {
+    "id": "nba-5-0108",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les Raptors sont la seule équipe NBA basée hors des États-Unis.",
+    "reponse": true,
+    "explication": "Depuis le départ des Grizzlies de Vancouver pour Memphis en 2001.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raptors_de_Toronto",
+    "verif": [
+      "Canada"
+    ]
+  },
+  {
+    "id": "nba-5-0109",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Sacramento Kings jouaient-ils avant de s'installer en Californie en 1985 ?",
+    "choix": [
+      "Seattle",
+      "Kansas City",
+      "Saint-Louis",
+      "Buffalo"
+    ],
+    "reponse": 1,
+    "explication": "La franchise est née à Rochester, puis est passée par Cincinnati et Kansas City.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kings_de_Sacramento",
+    "verif": [
+      "Kansas City"
+    ]
+  },
+  {
+    "id": "nba-5-0110",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Hawks ont-ils gagné leur unique titre NBA, en 1958 ?",
+    "choix": [
+      "Tri-Cities",
+      "Saint-Louis",
+      "Atlanta",
+      "Milwaukee"
+    ],
+    "reponse": 1,
+    "explication": "Ils ne se sont installés à Atlanta qu'en 1968.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hawks_d'Atlanta",
+    "verif": [
+      "1958"
+    ]
+  },
+  {
+    "id": "nba-5-0111",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Warriors ont-ils été fondés en 1946 ?",
+    "choix": [
+      "Baltimore",
+      "Oakland",
+      "San Francisco",
+      "Philadelphie"
+    ],
+    "reponse": 3,
+    "explication": "Ils ont déménagé à San Francisco en 1962, puis à Oakland en 1971.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Warriors_de_Golden_State",
+    "verif": [
+      "Philadelphie"
+    ]
+  },
+  {
+    "id": "nba-5-0112",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom les Philadelphia 76ers jouaient-ils avant 1963 ?",
+    "choix": [
+      "Les Rochester Royals",
+      "Les Tri-Cities Blackhawks",
+      "Les Fort Wayne Pistons",
+      "Les Syracuse Nationals"
+    ],
+    "reponse": 3,
+    "explication": "Champions en 1955 à Syracuse, dans l'État de New York.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/76ers_de_Philadelphie",
+    "verif": [
+      "Syracuse"
+    ]
+  },
+  {
+    "id": "nba-5-0113",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Pistons ont-ils été fondés, avant de s'installer à Détroit en 1957 ?",
+    "choix": [
+      "Indianapolis",
+      "Cleveland",
+      "Fort Wayne",
+      "Toledo"
+    ],
+    "reponse": 2,
+    "explication": "Leur fondateur, Fred Zollner, fabriquait… des pistons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pistons_de_Détroit",
+    "verif": [
+      "Fort Wayne"
+    ]
+  },
+  {
+    "id": "nba-5-0114",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Clippers ont-ils été fondés en 1970, sous le nom de Braves ?",
+    "choix": [
+      "Kansas City",
+      "Buffalo",
+      "San Diego",
+      "Seattle"
+    ],
+    "reponse": 1,
+    "explication": "Ils sont passés par San Diego avant d'arriver à Los Angeles en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clippers_de_Los_Angeles",
+    "verif": [
+      "Buffalo"
+    ]
+  },
+  {
+    "id": "nba-5-0115",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom portaient les Washington Wizards avant 1997 ?",
+    "choix": [
+      "Les Senators",
+      "Les Bullets",
+      "Les Capitols",
+      "Les Generals"
+    ],
+    "reponse": 1,
+    "explication": "Le nom a été changé parce qu'il évoquait les armes à feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wizards_de_Washington",
+    "verif": [
+      "Bullets"
+    ]
+  },
+  {
+    "id": "nba-5-0116",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les Houston Rockets jouaient-ils avant 1971 ?",
+    "choix": [
+      "Denver",
+      "Dallas",
+      "San Diego",
+      "Phoenix"
+    ],
+    "reponse": 2,
+    "explication": "Le nom « Rockets » rappelait l'industrie spatiale de San Diego… et colle bien à Houston, ville de la NASA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rockets_de_Houston",
+    "verif": [
+      "San Diego"
+    ]
+  },
+  {
+    "id": "nba-5-0117",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom portaient les Detroit Pistons champions en 1989 et 1990, réputés pour leur défense très dure ?",
+    "choix": [
+      "Les Twin Towers",
+      "Les Splash Brothers",
+      "Les Bad Boys",
+      "Les Showtime"
+    ],
+    "reponse": 2,
+    "explication": "Autour d'Isiah Thomas, Bill Laimbeer et Dennis Rodman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pistons_de_Détroit",
+    "verif": [
+      "Bad Boys"
+    ]
+  },
+  {
+    "id": "nba-5-0118",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres consécutifs les Celtics ont-ils gagnés de 1959 à 1966, record de la NBA ?",
+    "choix": [
+      "11",
+      "8",
+      "5",
+      "6"
+    ],
+    "reponse": 1,
+    "explication": "Une série emmenée par Bill Russell et l'entraîneur Red Auerbach.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Celtics_de_Boston",
+    "verif": [
+      "huit"
+    ]
+  },
+  {
+    "id": "nba-5-0119",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel entraîneur des Celtics allumait un cigare quand il savait le match gagné ?",
+    "choix": [
+      "Phil Jackson",
+      "Pat Riley",
+      "Red Auerbach",
+      "Bill Russell"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné 9 titres comme entraîneur, puis 7 comme dirigeant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Red_Auerbach",
+    "verif": [
+      "cigare"
+    ]
+  },
+  {
+    "id": "nba-5-0120",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur fut, en 1950, le premier Afro-Américain choisi à la draft de la NBA ?",
+    "choix": [
+      "Chuck Cooper",
+      "Earl Lloyd",
+      "Bill Russell",
+      "Nat Clifton"
+    ],
+    "reponse": 0,
+    "explication": "Choisi par les Celtics ; la même année, Earl Lloyd fut le premier à jouer un match.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chuck_Cooper",
+    "verif": [
+      "draft"
+    ]
+  },
+  {
+    "id": "nba-5-0121",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1966, Bill Russell est devenu le premier Afro-Américain à occuper quel poste en NBA ?",
+    "choix": [
+      "Propriétaire",
+      "Arbitre",
+      "Commissaire",
+      "Entraîneur principal"
+    ],
+    "reponse": 3,
+    "explication": "Joueur-entraîneur des Celtics, il a gagné les titres 1968 et 1969.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bill_Russell",
+    "verif": [
+      "entraîneur"
+    ]
+  },
+  {
+    "id": "nba-5-0122",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pivot des Minneapolis Lakers fut la première grande star de la NBA, dans les années 1950 ?",
+    "choix": [
+      "Bob Pettit",
+      "George Mikan",
+      "Dolph Schayes",
+      "Bob Cousy"
+    ],
+    "reponse": 1,
+    "explication": "Il a gagné 5 titres ; la NBA a élargi la raquette pour limiter sa domination.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/George_Mikan",
+    "verif": [
+      "Lakers"
+    ]
+  },
+  {
+    "id": "nba-5-0123",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur était surnommé « Pistol Pete » ?",
+    "choix": [
+      "Pete Sampras",
+      "Pete Chilcutt",
+      "Pete Maravich",
+      "Peja Stojaković"
+    ],
+    "reponse": 2,
+    "explication": "Virtuose du dribble et de la passe, il a joué aux Hawks, au Jazz et aux Celtics.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pete_Maravich",
+    "verif": [
+      "Pistol Pete"
+    ]
+  },
+  {
+    "id": "nba-5-0124",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur était surnommé « Dr. J » ?",
+    "choix": [
+      "Jerry West",
+      "Julius Erving",
+      "James Worthy",
+      "John Stockton"
+    ],
+    "reponse": 1,
+    "explication": "Star de l'ABA puis des 76ers, champion NBA en 1983.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julius_Erving",
+    "verif": [
+      "Dr. J"
+    ]
+  },
+  {
+    "id": "nba-5-0125",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur, MVP en 1993 avec les Phoenix Suns, n'a jamais été champion NBA ?",
+    "choix": [
+      "Charles Barkley",
+      "Patrick Ewing",
+      "Karl Malone",
+      "Reggie Miller"
+    ],
+    "reponse": 0,
+    "explication": "Les Suns ont perdu les Finales 1993 contre les Bulls de Jordan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Barkley",
+    "verif": [
+      "1993"
+    ]
+  },
+  {
+    "id": "nba-5-0126",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelle équipe les Bulls de Jordan ont-ils gagné les Finales NBA en 1997 et 1998 ?",
+    "choix": [
+      "Le Utah Jazz",
+      "Les Phoenix Suns",
+      "Les Los Angeles Lakers",
+      "Les Seattle SuperSonics"
+    ],
+    "reponse": 0,
+    "explication": "Le Jazz de John Stockton et Karl Malone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_1998",
+    "verif": [
+      "Jazz"
+    ]
+  },
+  {
+    "id": "nba-5-0127",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la série documentaire de 2020 sur la dernière saison des Bulls de Jordan (1997-1998) ?",
+    "choix": [
+      "The Last Dance",
+      "Air",
+      "Space Jam",
+      "Hoop Dreams"
+    ],
+    "reponse": 0,
+    "explication": "Diffusée sur ESPN et Netflix, en dix épisodes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Last_Dance_(série)",
+    "verif": [
+      "Bulls"
+    ]
+  },
+  {
+    "id": "nba-5-0128",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par quel message de deux mots Michael Jordan a-t-il annoncé son retour au basket en 1995 ?",
+    "choix": [
+      "« I'm back »",
+      "« Here I am »",
+      "« Just do it »",
+      "« Game on »"
+    ],
+    "reponse": 0,
+    "explication": "Un simple communiqué, après près de deux ans loin des parquets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "I'm back"
+    ]
+  },
+  {
+    "id": "nba-5-0129",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel numéro Michael Jordan portait-il à son retour aux Bulls en mars 1995 ?",
+    "choix": [
+      "12",
+      "23",
+      "45",
+      "9"
+    ],
+    "reponse": 2,
+    "explication": "Il a repris le 23 quelques semaines plus tard, pendant les playoffs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "45"
+    ]
+  },
+  {
+    "id": "nba-5-0130",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle franchise Michael Jordan a-t-il été le propriétaire majoritaire de 2010 à 2023 ?",
+    "choix": [
+      "Orlando Magic",
+      "Chicago Bulls",
+      "Washington Wizards",
+      "Charlotte (Bobcats puis Hornets)"
+    ],
+    "reponse": 3,
+    "explication": "Il était déjà actionnaire depuis 2006.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "Bobcats"
+    ]
+  },
+  {
+    "id": "nba-5-0131",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel court métrage Kobe Bryant a-t-il reçu un Oscar en 2018 ?",
+    "choix": [
+      "Dear Basketball",
+      "Hoop Dreams",
+      "The Last Dance",
+      "Black Mamba"
+    ],
+    "reponse": 0,
+    "explication": "Un film d'animation tiré du poème qu'il avait écrit pour annoncer sa retraite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "Dear Basketball"
+    ]
+  },
+  {
+    "id": "nba-5-0132",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de points Kobe Bryant a-t-il marqués lors du dernier match de sa carrière, en 2016 ?",
+    "choix": [
+      "40",
+      "81",
+      "60",
+      "50"
+    ],
+    "reponse": 2,
+    "explication": "Contre le Utah Jazz, le 13 avril 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "60 points"
+    ]
+  },
+  {
+    "id": "nba-5-0133",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1996, quelle équipe a choisi Kobe Bryant à la draft avant de l'échanger aux Lakers ?",
+    "choix": [
+      "Les Toronto Raptors",
+      "Les Philadelphia 76ers",
+      "Les Charlotte Hornets",
+      "Les New Jersey Nets"
+    ],
+    "reponse": 2,
+    "explication": "Choisi en 13e position, contre le pivot Vlade Divac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+    "verif": [
+      "Hornets"
+    ]
+  },
+  {
+    "id": "nba-5-0134",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelait l'émission télévisée où LeBron James annonça en 2010 son départ pour Miami ?",
+    "choix": [
+      "Inside the NBA",
+      "The Choice",
+      "The Last Dance",
+      "The Decision"
+    ],
+    "reponse": 3,
+    "explication": "Elle avait suscité beaucoup de critiques à Cleveland.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/LeBron_James",
+    "verif": [
+      "The Decision"
+    ]
+  },
+  {
+    "id": "nba-5-0135",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec qui LeBron James forma-t-il le premier duo père-fils de l'histoire de la NBA, en 2024 ?",
+    "choix": [
+      "Son fils Bryce",
+      "Son neveu",
+      "Son fils Bronny",
+      "Son frère"
+    ],
+    "reponse": 2,
+    "explication": "Bronny James a été choisi par les Lakers à la draft 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/LeBron_James",
+    "verif": [
+      "Bronny"
+    ]
+  },
+  {
+    "id": "nba-5-0136",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quels joueurs LeBron James formait-il le « Big Three » du Heat de Miami (2010-2014) ?",
+    "choix": [
+      "Kevin Garnett et Paul Pierce",
+      "Dwyane Wade et Chris Bosh",
+      "Shaquille O'Neal et Alonzo Mourning",
+      "Kyrie Irving et Kevin Love"
+    ],
+    "reponse": 1,
+    "explication": "Ils ont joué quatre Finales d'affilée et gagné en 2012 et 2013.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heat_de_Miami",
+    "verif": [
+      "Bosh"
+    ]
+  },
+  {
+    "id": "nba-5-0137",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trio des Celtics a remporté le titre NBA 2008 ?",
+    "choix": [
+      "Paul Pierce, Kevin Garnett et Ray Allen",
+      "Larry Bird, Kevin McHale et Robert Parish",
+      "Bill Russell, Bob Cousy et John Havlicek",
+      "Jayson Tatum, Jaylen Brown et Al Horford"
+    ],
+    "reponse": 0,
+    "explication": "Leur premier titre depuis 1986, contre les Lakers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Celtics_de_Boston",
+    "verif": [
+      "Garnett"
+    ]
+  },
+  {
+    "id": "nba-5-0138",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Celtics était surnommé « The Truth » ?",
+    "choix": [
+      "Rajon Rondo",
+      "Paul Pierce",
+      "Ray Allen",
+      "Kevin Garnett"
+    ],
+    "reponse": 1,
+    "explication": "Surnom donné par Shaquille O'Neal, MVP des Finales 2008.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Pierce",
+    "verif": [
+      "The Truth"
+    ]
+  },
+  {
+    "id": "nba-5-0139",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelle équipe Dirk Nowitzki a-t-il gagné les Finales NBA 2011 ?",
+    "choix": [
+      "Les Boston Celtics",
+      "Le Heat de Miami",
+      "Le Thunder d'Oklahoma City",
+      "Les Los Angeles Lakers"
+    ],
+    "reponse": 1,
+    "explication": "Le Heat de LeBron James, Dwyane Wade et Chris Bosh.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2011",
+    "verif": [
+      "Heat"
+    ]
+  },
+  {
+    "id": "nba-5-0140",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Spurs a été élu MVP des Finales 2014, à 22 ans ?",
+    "choix": [
+      "Manu Ginóbili",
+      "Kawhi Leonard",
+      "Tim Duncan",
+      "Tony Parker"
+    ],
+    "reponse": 1,
+    "explication": "Il a ensuite gagné un 2e trophée en 2019 avec Toronto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2014",
+    "verif": [
+      "Kawhi Leonard"
+    ]
+  },
+  {
+    "id": "nba-5-0141",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle équipe Kevin Durant est-il parti en 2016 pour rejoindre les Warriors ?",
+    "choix": [
+      "Les Phoenix Suns",
+      "Les Houston Rockets",
+      "Le Thunder d'Oklahoma City",
+      "Les Brooklyn Nets"
+    ],
+    "reponse": 2,
+    "explication": "Il a gagné les titres 2017 et 2018, MVP des Finales les deux fois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kevin_Durant",
+    "verif": [
+      "Thunder"
+    ]
+  },
+  {
+    "id": "nba-5-0142",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelle équipe les États-Unis ont-ils gagné la finale olympique de basket à Paris, en 2024 ?",
+    "choix": [
+      "La France",
+      "Le Canada",
+      "L'Espagne",
+      "La Serbie"
+    ],
+    "reponse": 0,
+    "explication": "98-87 à Bercy, malgré les 26 points de Victor Wembanyama.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball_aux_Jeux_olympiques_d'été_de_2024",
+    "verif": [
+      "France"
+    ]
+  },
+  {
+    "id": "nba-5-0143",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de paniers à 3 points Stephen Curry a-t-il réussis lors de la saison 2015-2016, un record ?",
+    "choix": [
+      "286",
+      "450",
+      "325",
+      "402"
+    ],
+    "reponse": 3,
+    "explication": "Il a battu son propre record de 286, établi la saison précédente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stephen_Curry",
+    "verif": [
+      "402"
+    ]
+  },
+  {
+    "id": "nba-5-0144",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ancien joueur NBA est le père de Stephen Curry ?",
+    "choix": [
+      "Doc Rivers",
+      "Seth Curry",
+      "Bill Curry",
+      "Dell Curry"
+    ],
+    "reponse": 3,
+    "explication": "Dell Curry a joué 10 saisons aux Charlotte Hornets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stephen_Curry",
+    "verif": [
+      "Dell Curry"
+    ]
+  },
+  {
+    "id": "nba-5-0145",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment surnomme-t-on le duo de tireurs Stephen Curry et Klay Thompson ?",
+    "choix": [
+      "Les Bash Brothers",
+      "Les Big Two",
+      "Les Twin Towers",
+      "Les Splash Brothers"
+    ],
+    "reponse": 3,
+    "explication": "« Splash » évoque le bruit du ballon qui entre dans le filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Klay_Thompson",
+    "verif": [
+      "Splash Brothers"
+    ]
+  },
+  {
+    "id": "nba-5-0146",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année Stephen Curry a-t-il été élu MVP des Finales pour la première fois ?",
+    "choix": [
+      "2018",
+      "2015",
+      "2017",
+      "2022"
+    ],
+    "reponse": 3,
+    "explication": "Contre les Celtics, pour le 4e titre de l'ère Curry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2022",
+    "verif": [
+      "Curry"
+    ]
+  },
+  {
+    "id": "nba-5-0147",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur est surnommé « The Beard » (la barbe) ?",
+    "choix": [
+      "Stephen Curry",
+      "James Harden",
+      "Joakim Noah",
+      "Steven Adams"
+    ],
+    "reponse": 1,
+    "explication": "MVP 2018 avec les Houston Rockets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Harden",
+    "verif": [
+      "The Beard"
+    ]
+  },
+  {
+    "id": "nba-5-0148",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de triples-doubles Russell Westbrook a-t-il réussis lors de la saison 2016-2017, record à l'époque ?",
+    "choix": [
+      "25",
+      "50",
+      "31",
+      "42"
+    ],
+    "reponse": 3,
+    "explication": "Il a battu le record d'Oscar Robertson (41) et été élu MVP.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Russell_Westbrook",
+    "verif": [
+      "42"
+    ]
+  },
+  {
+    "id": "nba-5-0149",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 2020, quel joueur a été élu à la fois MVP et meilleur défenseur de la saison ?",
+    "choix": [
+      "Kawhi Leonard",
+      "Giannis Antetokounmpo",
+      "Anthony Davis",
+      "LeBron James"
+    ],
+    "reponse": 1,
+    "explication": "Un doublé réussi avant lui par Michael Jordan (1988) et Hakeem Olajuwon (1994).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giannis_Antetokounmpo",
+    "verif": [
+      "meilleur défenseur"
+    ]
+  },
+  {
+    "id": "nba-5-0150",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel rang de la draft 2014 Nikola Jokić a-t-il été choisi ?",
+    "choix": [
+      "15e",
+      "41e",
+      "1er",
+      "27e"
+    ],
+    "reponse": 1,
+    "explication": "Un 2e tour, annoncé pendant une publicité à la télévision.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nikola_Jokić",
+    "verif": [
+      "41"
+    ]
+  },
+  {
+    "id": "nba-5-0151",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel club européen Luka Dončić a-t-il été élu MVP de l'Euroligue en 2018, à 19 ans ?",
+    "choix": [
+      "Le CSKA Moscou",
+      "Le FC Barcelone",
+      "L'Olimpia Milan",
+      "Le Real Madrid"
+    ],
+    "reponse": 3,
+    "explication": "Il a ensuite été choisi en 3e position de la draft 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luka_Dončić",
+    "verif": [
+      "Real Madrid"
+    ]
+  },
+  {
+    "id": "nba-5-0152",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays est né Joel Embiid, MVP de la NBA en 2023 ?",
+    "choix": [
+      "Le Sénégal",
+      "Le Cameroun",
+      "La Côte d'Ivoire",
+      "Le Nigeria"
+    ],
+    "reponse": 1,
+    "explication": "Il a découvert le basket à 15 ans à Yaoundé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joel_Embiid",
+    "verif": [
+      "Cameroun"
+    ]
+  },
+  {
+    "id": "nba-5-0153",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle équipe nationale Joel Embiid a-t-il joué aux JO de Paris 2024 ?",
+    "choix": [
+      "Le Canada",
+      "La France",
+      "Le Cameroun",
+      "Les États-Unis"
+    ],
+    "reponse": 3,
+    "explication": "Il avait aussi obtenu la nationalité française, mais a choisi Team USA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joel_Embiid",
+    "verif": [
+      "États-Unis"
+    ]
+  },
+  {
+    "id": "nba-5-0154",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel frère de Pau Gasol a été champion NBA avec les Toronto Raptors en 2019 ?",
+    "choix": [
+      "Juan Carlos Navarro",
+      "Willy Hernangómez",
+      "Marc Gasol",
+      "Sergio Rodríguez"
+    ],
+    "reponse": 2,
+    "explication": "Pau avait gagné, lui, les titres 2009 et 2010 avec les Lakers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marc_Gasol",
+    "verif": [
+      "Raptors"
+    ]
+  },
+  {
+    "id": "nba-5-0155",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment a été élu Victor Wembanyama rookie de l'année 2024 ?",
+    "choix": [
+      "Par un vote des joueurs",
+      "Avec une seule voix d'avance",
+      "Ex aequo avec Chet Holmgren",
+      "À l'unanimité"
+    ],
+    "reponse": 3,
+    "explication": "Il a reçu les 99 votes de première place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "unanim"
+    ]
+  },
+  {
+    "id": "nba-5-0156",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle médaille Victor Wembanyama a-t-il gagnée aux JO de Paris 2024 ?",
+    "choix": [
+      "Aucune",
+      "L'or",
+      "Le bronze",
+      "L'argent"
+    ],
+    "reponse": 3,
+    "explication": "La France a perdu la finale contre les États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+    "verif": [
+      "argent"
+    ]
+  },
+  {
+    "id": "nba-5-0157",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom, jeu de mots sur un monument de Paris, porte Rudy Gobert ?",
+    "choix": [
+      "The Notre Dunk",
+      "The Louvre Wall",
+      "The Stifle Tower",
+      "The French Arc"
+    ],
+    "reponse": 2,
+    "explication": "« Stifle » veut dire étouffer : un clin d'œil à la tour Eiffel et à sa défense.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rudy_Gobert",
+    "verif": [
+      "Stifle Tower"
+    ]
+  },
+  {
+    "id": "nba-5-0158",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a choisi le Français Alexandre Sarr en 2e position de la draft 2024 ?",
+    "choix": [
+      "Les Atlanta Hawks",
+      "Les San Antonio Spurs",
+      "Les Houston Rockets",
+      "Les Washington Wizards"
+    ],
+    "reponse": 3,
+    "explication": "Juste après Zaccharie Risacher, choisi par Atlanta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2024_de_la_NBA",
+    "verif": [
+      "Sarr"
+    ]
+  },
+  {
+    "id": "nba-5-0159",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français a été champion NBA avec les Dallas Mavericks en 2011 ?",
+    "choix": [
+      "Mickaël Gelabale",
+      "Boris Diaw",
+      "Nicolas Batum",
+      "Ian Mahinmi"
+    ],
+    "reponse": 3,
+    "explication": "Le pivot a joué ensuite aux Pacers et aux Wizards.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ian_Mahinmi",
+    "verif": [
+      "Mavericks"
+    ]
+  },
+  {
+    "id": "nba-5-0160",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la tactique qui consiste à faire faute exprès sur un mauvais tireur de lancers francs ?",
+    "choix": [
+      "Le « pick and roll »",
+      "Le « box and one »",
+      "Le « Hack-a-Shaq »",
+      "Le « alley-oop »"
+    ],
+    "reponse": 2,
+    "explication": "Le nom vient de Shaquille O'Neal, très maladroit sur la ligne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shaquille_O'Neal",
+    "verif": [
+      "Hack-a-Shaq"
+    ]
+  },
+  {
+    "id": "nba-5-0161",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a été le premier choix de la première loterie de la draft, en 1985 ?",
+    "choix": [
+      "Patrick Ewing",
+      "Karl Malone",
+      "Chris Mullin",
+      "Joe Dumars"
+    ],
+    "reponse": 0,
+    "explication": "Choisi par les Knicks, où il a joué 15 saisons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_1985_de_la_NBA",
+    "verif": [
+      "Ewing"
+    ]
+  },
+  {
+    "id": "nba-5-0162",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pivot les Portland Trail Blazers ont-ils choisi en n° 1 de la draft 2007, devant Kevin Durant ?",
+    "choix": [
+      "Greg Oden",
+      "Joakim Noah",
+      "Andrea Bargnani",
+      "Al Horford"
+    ],
+    "reponse": 0,
+    "explication": "Gêné par les blessures, il n'a joué que 105 matchs en NBA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2007_de_la_NBA",
+    "verif": [
+      "Greg Oden"
+    ]
+  },
+  {
+    "id": "nba-5-0163",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur serbe a été choisi en 2e position de la draft 2003, entre LeBron James et Carmelo Anthony ?",
+    "choix": [
+      "Vlade Divac",
+      "Darko Miličić",
+      "Peja Stojaković",
+      "Nikola Jokić"
+    ],
+    "reponse": 1,
+    "explication": "Choisi par les Pistons, il est resté un des grands « flops » de la draft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2003_de_la_NBA",
+    "verif": [
+      "Darko"
+    ]
+  },
+  {
+    "id": "nba-5-0164",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve le Naismith Basketball Hall of Fame ?",
+    "choix": [
+      "Indianapolis",
+      "New York",
+      "Chicago",
+      "Springfield (Massachusetts)"
+    ],
+    "reponse": 3,
+    "explication": "C'est à Springfield que James Naismith a inventé le basket en 1891.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Naismith_Memorial_Basketball_Hall_of_Fame",
+    "verif": [
+      "Springfield"
+    ]
+  },
+  {
+    "id": "nba-5-0165",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois de suite Larry Bird a-t-il été élu MVP de la saison (1984 à 1986) ?",
+    "choix": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "reponse": 0,
+    "explication": "Seuls Bill Russell et Wilt Chamberlain avaient fait aussi bien avant lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Larry_Bird",
+    "verif": [
+      "1986"
+    ]
+  },
+  {
+    "id": "nba-5-0166",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur était surnommé « Larry Legend » ?",
+    "choix": [
+      "Larry Johnson",
+      "Larry Brown",
+      "Larry Nance",
+      "Larry Bird"
+    ],
+    "reponse": 3,
+    "explication": "L'ailier des Celtics, triple MVP de 1984 à 1986.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Larry_Bird",
+    "verif": [
+      "Larry Legend"
+    ]
+  },
+  {
+    "id": "nba-5-0167",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1980, à quel poste Magic Johnson, encore débutant, a-t-il joué le match du titre à la place de Kareem blessé ?",
+    "choix": [
+      "Meneur",
+      "Ailier",
+      "Arrière",
+      "Pivot"
+    ],
+    "reponse": 3,
+    "explication": "42 points, 15 rebonds et 7 passes : il est élu MVP des Finales à 20 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magic_Johnson",
+    "verif": [
+      "pivot"
+    ]
+  },
+  {
+    "id": "nba-5-0168",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle moyenne de points par match Wilt Chamberlain a-t-il réalisée en 1961-1962, record jamais égalé ?",
+    "choix": [
+      "50,4",
+      "44,8",
+      "60,2",
+      "37,1"
+    ],
+    "reponse": 0,
+    "explication": "La saison même de son match à 100 points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wilt_Chamberlain",
+    "verif": [
+      "50,4"
+    ]
+  },
+  {
+    "id": "nba-5-0169",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel geste Dikembe Mutombo faisait-il après un contre ?",
+    "choix": [
+      "Il agitait le doigt",
+      "Il imitait un avion",
+      "Il saluait le public",
+      "Il faisait le signe de la croix"
+    ],
+    "reponse": 0,
+    "explication": "Le célèbre « finger wag » du pivot congolais, 4 fois meilleur défenseur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dikembe_Mutombo",
+    "verif": [
+      "doigt"
+    ]
+  },
+  {
+    "id": "nba-5-0170",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport Tim Duncan pratiquait-il avant le basket, dans les îles Vierges américaines ?",
+    "choix": [
+      "Le tennis",
+      "Le football",
+      "La natation",
+      "Le baseball"
+    ],
+    "reponse": 2,
+    "explication": "Un ouragan ayant détruit la piscine de Sainte-Croix, il s'est mis au basket.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tim_Duncan",
+    "verif": [
+      "natation"
+    ]
+  },
+  {
+    "id": "nba-5-0171",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel meneur canadien a été élu MVP en 2005 et 2006 avec les Phoenix Suns ?",
+    "choix": [
+      "Steve Nash",
+      "Andrew Wiggins",
+      "Shai Gilgeous-Alexander",
+      "Jamal Murray"
+    ],
+    "reponse": 0,
+    "explication": "Il était le maître à jouer du jeu ultra-rapide de Mike D'Antoni.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steve_Nash",
+    "verif": [
+      "2005"
+    ]
+  },
+  {
+    "id": "nba-5-0172",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur est devenu en 2011, à 22 ans, le plus jeune MVP de l'histoire de la NBA ?",
+    "choix": [
+      "Derrick Rose",
+      "Kevin Durant",
+      "LeBron James",
+      "Giannis Antetokounmpo"
+    ],
+    "reponse": 0,
+    "explication": "Le meneur des Chicago Bulls, natif de Chicago.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Derrick_Rose",
+    "verif": [
+      "plus jeune"
+    ]
+  },
+  {
+    "id": "nba-5-0173",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a marqué 13 points en 33 secondes pour faire gagner Houston contre les Spurs, en 2004 ?",
+    "choix": [
+      "Tracy McGrady",
+      "Vince Carter",
+      "Steve Francis",
+      "Yao Ming"
+    ],
+    "reponse": 0,
+    "explication": "Un des renversements les plus célèbres de l'histoire de la ligue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tracy_McGrady",
+    "verif": [
+      "33 secondes"
+    ]
+  },
+  {
+    "id": "nba-5-0174",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de points Michael Jordan a-t-il marqués en playoffs contre les Celtics en 1986, record pour un match de playoffs ?",
+    "choix": [
+      "61",
+      "70",
+      "55",
+      "63"
+    ],
+    "reponse": 3,
+    "explication": "Larry Bird a dit : « C'était Dieu déguisé en Michael Jordan. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+    "verif": [
+      "63 points"
+    ]
+  },
+  {
+    "id": "nba-5-0175",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Phoenix Suns a marqué 70 points dans un match en 2017, à 20 ans ?",
+    "choix": [
+      "Deandre Ayton",
+      "Devin Booker",
+      "Kevin Durant",
+      "Chris Paul"
+    ],
+    "reponse": 1,
+    "explication": "Le plus jeune joueur à atteindre les 60 points, et même 70.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Devin_Booker_(basket-ball,_1996)",
+    "verif": [
+      "70 points"
+    ]
+  },
+  {
+    "id": "nba-5-0176",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de points Luka Dončić a-t-il marqués contre les Hawks en janvier 2024, l'un des plus gros totaux de l'histoire ?",
+    "choix": [
+      "81",
+      "68",
+      "73",
+      "60"
+    ],
+    "reponse": 2,
+    "explication": "Seuls Wilt Chamberlain et Kobe Bryant ont fait mieux en un match.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luka_Dončić",
+    "verif": [
+      "73"
+    ]
+  },
+  {
+    "id": "nba-5-0177",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Celtics a été élu MVP des Finales 2024 ?",
+    "choix": [
+      "Jaylen Brown",
+      "Jayson Tatum",
+      "Jrue Holiday",
+      "Kristaps Porziņģis"
+    ],
+    "reponse": 0,
+    "explication": "Les Celtics ont battu les Mavericks 4-1 pour leur 18e titre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2024",
+    "verif": [
+      "Jaylen Brown"
+    ]
+  },
+  {
+    "id": "nba-5-0178",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avant 2021, en quelle année les Milwaukee Bucks avaient-ils gagné leur seul titre ?",
+    "choix": [
+      "1971",
+      "2001",
+      "1983",
+      "1957"
+    ],
+    "reponse": 0,
+    "explication": "Avec Kareem Abdul-Jabbar (alors Lew Alcindor) et Oscar Robertson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bucks_de_Milwaukee",
+    "verif": [
+      "1971"
+    ]
+  },
+  {
+    "id": "nba-5-0179",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La saison 2025-2026 était la combientième saison de la NBA ?",
+    "choix": [
+      "82e",
+      "75e",
+      "78e",
+      "80e"
+    ],
+    "reponse": 3,
+    "explication": "La NBA (alors BAA) a joué sa première saison en 1946-1947.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "80e"
+    ]
+  },
+  {
+    "id": "nba-5-0180",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle salle s'est tenu le All-Star Game 2026 ?",
+    "choix": [
+      "L'Intuit Dome d'Inglewood",
+      "L'United Center",
+      "Le Madison Square Garden",
+      "Le Chase Center"
+    ],
+    "reponse": 0,
+    "explication": "La nouvelle salle des Los Angeles Clippers, ouverte en 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Intuit Dome"
+    ]
+  },
+  {
+    "id": "nba-5-0181",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle salle historique de l'Indiana s'est jouée la finale de la NBA Cup 2026 ?",
+    "choix": [
+      "Le Gainbridge Fieldhouse",
+      "Le Madison Square Garden",
+      "Le Hinkle Fieldhouse",
+      "Le Boston Garden"
+    ],
+    "reponse": 2,
+    "explication": "Une salle universitaire mythique, ouverte en 1928, à Indianapolis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "Hinkle Fieldhouse"
+    ]
+  },
+  {
+    "id": "nba-5-0182",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a été commissaire de la NBA pendant 30 ans, de 1984 à 2014 ?",
+    "choix": [
+      "Adam Silver",
+      "Maurice Podoloff",
+      "David Stern",
+      "Larry O'Brien"
+    ],
+    "reponse": 2,
+    "explication": "Il a fait de la NBA une ligue mondiale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/David_Stern",
+    "verif": [
+      "1984"
+    ]
+  },
+  {
+    "id": "nba-5-0183",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle règle permet à une équipe de dépasser le plafond salarial pour garder un de ses propres joueurs ?",
+    "choix": [
+      "La règle Michael Jordan",
+      "L'exception Larry Bird",
+      "La clause Kobe",
+      "La règle Mikan"
+    ],
+    "reponse": 1,
+    "explication": "Elle porte le nom du joueur pour qui les Celtics l'avaient obtenue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/National_Basketball_Association",
+    "verif": [
+      "Larry Bird exception"
+    ]
+  },
+  {
+    "id": "nba-5-0184",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle franchise, créée en 2004, est devenue la 30e équipe de la NBA ?",
+    "choix": [
+      "Les Memphis Grizzlies",
+      "Les Toronto Raptors",
+      "Les Charlotte Bobcats",
+      "Les New Orleans Pelicans"
+    ],
+    "reponse": 2,
+    "explication": "Elle a repris le nom de Hornets en 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hornets_de_Charlotte_(NBA)",
+    "verif": [
+      "Bobcats"
+    ]
+  },
+  {
+    "id": "nba-5-0185",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle offensive, développée par Tex Winter, Phil Jackson utilisait-il aux Bulls et aux Lakers ?",
+    "choix": [
+      "Le « Princeton offense »",
+      "L'attaque en triangle",
+      "Le « Seven Seconds or Less »",
+      "Le « run and gun »"
+    ],
+    "reponse": 1,
+    "explication": "Un système de lectures et de placements, sans meneur fixe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phil_Jackson",
+    "verif": [
+      "triangle"
+    ]
+  },
+  {
+    "id": "nba-5-0186",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom portaient les Clippers de Chris Paul, Blake Griffin et DeAndre Jordan, champions des alley-oops ?",
+    "choix": [
+      "« Lob City »",
+      "« Showtime »",
+      "« Splash City »",
+      "« Bad Boys »"
+    ],
+    "reponse": 0,
+    "explication": "Le surnom est venu de Blake Griffin lui-même, en 2011.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clippers_de_Los_Angeles",
+    "verif": [
+      "Lob City"
+    ]
+  },
+  {
+    "id": "nba-5-0187",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment a-t-on surnommé la reconstruction des 76ers menée par Sam Hinkie à partir de 2013 ?",
+    "choix": [
+      "« The Decision »",
+      "« The Last Dance »",
+      "« Showtime »",
+      "« The Process »"
+    ],
+    "reponse": 3,
+    "explication": "Perdre beaucoup pour obtenir de hauts choix de draft, comme Joel Embiid.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/76ers_de_Philadelphie",
+    "verif": [
+      "Process"
+    ]
+  },
+  {
+    "id": "nba-5-0188",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a joué deux matchs de saison régulière à Paris contre les Spurs de Wembanyama, en janvier 2025 ?",
+    "choix": [
+      "Les Chicago Bulls",
+      "Les Milwaukee Bucks",
+      "Les Detroit Pistons",
+      "Les Indiana Pacers"
+    ],
+    "reponse": 3,
+    "explication": "Les 23 et 25 janvier, à l'Accor Arena.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accor_Arena",
+    "verif": [
+      "Pacers"
+    ]
+  },
+  {
+    "id": "nba-5-0189",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle femme est devenue en 2014 la première assistante coach à plein temps en NBA, aux Spurs ?",
+    "choix": [
+      "Lisa Leslie",
+      "Nancy Lieberman",
+      "Becky Hammon",
+      "Sue Bird"
+    ],
+    "reponse": 2,
+    "explication": "Elle est ensuite devenue entraîneuse en WNBA, championne avec Las Vegas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Becky_Hammon",
+    "verif": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "nba-5-0190",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Pacers a marqué 8 points en 9 secondes contre les Knicks, en playoffs 1995 ?",
+    "choix": [
+      "Mark Jackson",
+      "Rik Smits",
+      "Reggie Miller",
+      "Jalen Rose"
+    ],
+    "reponse": 2,
+    "explication": "Deux paniers à 3 points et deux lancers francs au Madison Square Garden.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Reggie_Miller",
+    "verif": [
+      "8 points"
+    ]
+  },
+  {
+    "id": "nba-5-0191",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 2016, quel joueur des Cavaliers a marqué le tir décisif du match 7 des Finales contre les Warriors ?",
+    "choix": [
+      "Kyrie Irving",
+      "Kevin Love",
+      "LeBron James",
+      "J. R. Smith"
+    ],
+    "reponse": 0,
+    "explication": "Un panier à 3 points à moins d'une minute de la fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kyrie_Irving",
+    "verif": [
+      "2016"
+    ]
+  },
+  {
+    "id": "nba-5-0192",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de Toronto a marqué en 2019 un tir au buzzer qui a rebondi quatre fois sur le cercle, contre les 76ers ?",
+    "choix": [
+      "Pascal Siakam",
+      "Kawhi Leonard",
+      "Fred VanVleet",
+      "Kyle Lowry"
+    ],
+    "reponse": 1,
+    "explication": "Le premier match 7 de l'histoire gagné sur un tir au buzzer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kawhi_Leonard",
+    "verif": [
+      "buzzer"
+    ]
+  },
+  {
+    "id": "nba-5-0193",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de victoires le Thunder d'Oklahoma City a-t-il remportées en saison régulière 2024-2025, avant le titre ?",
+    "choix": [
+      "57",
+      "64",
+      "68",
+      "73"
+    ],
+    "reponse": 2,
+    "explication": "Le meilleur bilan de la ligue, emmené par Shai Gilgeous-Alexander.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thunder_d'Oklahoma_City",
+    "verif": [
+      "68"
+    ]
+  },
+  {
+    "id": "nba-5-0194",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français, numéro 1 de la draft 2023, a été élu en 2026 MVP de la finale de la conférence Ouest ?",
+    "choix": [
+      "Zaccharie Risacher",
+      "Victor Wembanyama",
+      "Bilal Coulibaly",
+      "Rudy Gobert"
+    ],
+    "reponse": 1,
+    "explication": "Les Spurs ont éliminé le Thunder, champion en titre, au match 7.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2026",
+    "verif": [
+      "Wembanyama"
+    ]
+  },
+  {
+    "id": "nba-5-0195",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Celtics a été élu meilleur joueur de la NBA Cup 2026 ?",
+    "choix": [
+      "Jaylen Brown",
+      "Derrick White",
+      "Payton Pritchard",
+      "Jayson Tatum"
+    ],
+    "reponse": 3,
+    "explication": "Victoire 94-84 contre les Spurs, le 11 décembre 2026.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/NBA_Cup",
+    "verif": [
+      "Tatum"
+    ]
+  },
+  {
+    "id": "nba-5-0196",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel entraîneur des Celtics a été élu entraîneur de l'année 2025-2026 ?",
+    "choix": [
+      "Ime Udoka",
+      "Doc Rivers",
+      "Joe Mazzulla",
+      "Brad Stevens"
+    ],
+    "reponse": 2,
+    "explication": "Champion en 2024, il devançait J. B. Bickerstaff et Mitch Johnson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Mazzulla"
+    ]
+  },
+  {
+    "id": "nba-5-0197",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des Spurs a été élu meilleur sixième homme de la saison 2025-2026 ?",
+    "choix": [
+      "Stephon Castle",
+      "Devin Vassell",
+      "Harrison Barnes",
+      "Keldon Johnson"
+    ],
+    "reponse": 3,
+    "explication": "Le trophée récompense le meilleur joueur sorti du banc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saison_NBA_2025-2026",
+    "verif": [
+      "Keldon Johnson"
+    ]
+  },
+  {
+    "id": "nba-5-0198",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 2026, combien de saisons de suite la NBA avait-elle connu un champion différent, record de la ligue ?",
+    "choix": [
+      "8",
+      "10",
+      "6",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Raptors, Lakers, Bucks, Warriors, Nuggets, Celtics, Thunder puis Knicks.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Finales_NBA_2026",
+    "verif": [
+      "huitième année consécutive"
+    ]
+  },
+  {
+    "id": "nba-5-0199",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle salle de Brooklyn s'est tenue la draft NBA 2026 ?",
+    "choix": [
+      "Le Barclays Center",
+      "L'UBS Arena",
+      "Le Prudential Center",
+      "Le Madison Square Garden"
+    ],
+    "reponse": 0,
+    "explication": "Le premier tour s'est joué le 23 juin 2026.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2026_de_la_NBA",
+    "verif": [
+      "Barclays Center"
+    ]
+  },
+  {
+    "id": "nba-5-0200",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle université venait AJ Dybantsa, premier choix de la draft 2026 ?",
+    "choix": [
+      "BYU",
+      "Kentucky",
+      "UCLA",
+      "Duke"
+    ],
+    "reponse": 0,
+    "explication": "Les Cougars de Brigham Young, dans l'Utah.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_2026_de_la_NBA",
+    "verif": [
+      "BYU"
+    ]
+  },
+  {
+    "id": "nba-5-0201",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Vince Carter a remporté le concours de dunks 2000 sous le maillot des Toronto Raptors.",
+    "reponse": true,
+    "explication": "Il était le cousin de son coéquipier Tracy McGrady.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vince_Carter",
+    "verif": [
+      "Raptors"
+    ]
+  },
+  {
+    "id": "nba-5-0202",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Hakeem Olajuwon a été choisi avant Michael Jordan à la draft 1984.",
+    "reponse": true,
+    "explication": "Olajuwon 1er, Sam Bowie 2e, Jordan 3e.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draft_1984_de_la_NBA",
+    "verif": [
+      "Olajuwon"
+    ]
+  },
+  {
+    "id": "nba-5-0203",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les Toronto Raptors ont gagné le titre NBA en 2019 contre les Golden State Warriors.",
+    "reponse": true,
+    "explication": "4 victoires à 2, avec Kawhi Leonard MVP des Finales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raptors_de_Toronto",
+    "verif": [
+      "Warriors"
+    ]
+  },
+  {
+    "id": "nba-5-0204",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Shaquille O'Neal a gagné un titre NBA avec le Heat de Miami.",
+    "reponse": true,
+    "explication": "En 2006, aux côtés de Dwyane Wade.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shaquille_O'Neal",
+    "verif": [
+      "2006"
+    ]
+  },
+  {
+    "id": "nba-5-0205",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Charles Barkley a été champion NBA avec les Houston Rockets.",
+    "reponse": false,
+    "explication": "Il a rejoint Houston en 1996, après les deux titres des Rockets (1994 et 1995).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Barkley",
+    "verif": [
+      "Rockets"
+    ]
+  },
+  {
+    "id": "nba-5-0206",
+    "theme": "nba",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de titres NBA Tony Parker a-t-il gagnés avec les Spurs ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre"
+    ],
+    "explication": "En 2003, 2005, 2007 et 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Parker",
+    "verif": [
+      "2014"
+    ]
+  }
+]

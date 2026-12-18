@@ -46,6 +46,7 @@ export function Reglages({ reglages, onChange, onLancer, onRetour, libelleLancer
               <button key={t.id} onClick={() => basculerTheme(t.id)} className={`rounded-2xl p-4 text-left font-bold transition hover:-translate-y-0.5 ${actif ? `${t.bg} text-white shadow` : 'bg-white text-indigo-900/40'}`}>
                 <span className="block text-3xl">{t.emoji}</span>
                 {t.nom}
+                {t.niveauMin && <span className="block text-xs font-semibold opacity-80">Niveau {t.niveauMin} seulement</span>}
               </button>
             )
           })}

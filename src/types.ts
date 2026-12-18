@@ -1,4 +1,4 @@
-export type ThemeId = 'maths' | 'francais' | 'histoire-geo' | 'sciences' | 'nature' | 'divertissement' | 'sport' | 'jeux-video' | 'mythologie' | 'actualite'
+export type ThemeId = 'maths' | 'francais' | 'histoire-geo' | 'sciences' | 'nature' | 'divertissement' | 'sport' | 'jeux-video' | 'mythologie' | 'nba' | 'actualite'
 export type Niveau = 1 | 2 | 3 | 4 | 5
 
 interface QuestionBase {
