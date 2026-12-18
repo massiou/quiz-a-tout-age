@@ -4449,5 +4449,1719 @@
     "explication": "2¹⁰ = 1 024, soit environ mille : d'où le « kilo » en informatique.",
     "source": "calcul",
     "valide": true
+  },
+  {
+    "id": "math-1-0055",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle forme a un dé à jouer ?",
+    "choix": [
+      "Un cube",
+      "Une boule",
+      "Un cône"
+    ],
+    "reponse": 0,
+    "explication": "Un dé est un petit cube avec 6 faces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cube",
+    "verif": [
+      "dé"
+    ]
+  },
+  {
+    "id": "math-1-0056",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle forme a une balle ?",
+    "choix": [
+      "Une boule (sphère)",
+      "Un cube",
+      "Un triangle"
+    ],
+    "reponse": 0,
+    "explication": "Une balle est ronde dans tous les sens : c'est une sphère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sph%C3%A8re",
+    "verif": [
+      "boule"
+    ]
+  },
+  {
+    "id": "math-1-0057",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi ressemble un cornet de glace ?",
+    "choix": [
+      "Un cône",
+      "Un cube",
+      "Un carré"
+    ],
+    "reponse": 0,
+    "explication": "Le cornet a une pointe en bas et un rond en haut : c'est un cône.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%B4ne_(g%C3%A9om%C3%A9trie)",
+    "verif": [
+      "cône"
+    ]
+  },
+  {
+    "id": "math-1-0058",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet est le plus lourd ?",
+    "choix": [
+      "Un éléphant",
+      "Une souris",
+      "Une plume"
+    ],
+    "reponse": 0,
+    "explication": "Un éléphant pèse plusieurs tonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+    "verif": [
+      "tonnes"
+    ]
+  },
+  {
+    "id": "math-1-0059",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel objet est le plus long ?",
+    "choix": [
+      "Un train",
+      "Un crayon",
+      "Une fourmi"
+    ],
+    "reponse": 0,
+    "explication": "Un train mesure des dizaines de mètres.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "math-1-0060",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle suite continue la série : rouge, bleu, rouge, bleu, rouge… ?",
+    "choix": [
+      "Bleu",
+      "Rouge",
+      "Vert"
+    ],
+    "reponse": 0,
+    "explication": "Les couleurs alternent : après rouge vient bleu.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0061",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre manque : 1, 2, 3, …, 5 ?",
+    "choix": [
+      "4",
+      "6",
+      "0"
+    ],
+    "reponse": 0,
+    "explication": "On compte 1, 2, 3, 4, 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0062",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel nombre manque : 2, 4, 6, …, 10 ?",
+    "choix": [
+      "7",
+      "8",
+      "9"
+    ],
+    "reponse": 1,
+    "explication": "On avance de 2 en 2 : 2, 4, 6, 8, 10.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0063",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de coins a un carré ?",
+    "choix": [
+      "3",
+      "4",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "Un carré a 4 coins, qu'on appelle des sommets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9",
+    "verif": [
+      "quatre"
+    ]
+  },
+  {
+    "id": "math-1-0064",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de côtés a un rond (un cercle) ?",
+    "choix": [
+      "Aucun côté droit",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Un cercle est une ligne courbe : il n'a pas de côté droit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cercle",
+    "verif": [
+      "courbe"
+    ]
+  },
+  {
+    "id": "math-1-0065",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle pièce vaut le plus ?",
+    "choix": [
+      "2 euros",
+      "1 euro",
+      "50 centimes"
+    ],
+    "reponse": 0,
+    "explication": "2 euros, c'est deux fois plus qu'un euro.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0066",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le premier jour de la semaine en France ?",
+    "choix": [
+      "Lundi",
+      "Dimanche",
+      "Mercredi"
+    ],
+    "reponse": 0,
+    "explication": "En France, la semaine commence le lundi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Semaine",
+    "verif": [
+      "lundi"
+    ]
+  },
+  {
+    "id": "math-1-0067",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mois vient après janvier ?",
+    "choix": [
+      "Février",
+      "Mars",
+      "Décembre"
+    ],
+    "reponse": 0,
+    "explication": "Janvier, février, mars…",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9vrier",
+    "verif": [
+      "deuxième mois"
+    ]
+  },
+  {
+    "id": "math-1-0068",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Si je suis devant toi, tu es…",
+    "choix": [
+      "Derrière moi",
+      "Devant moi",
+      "Sur moi"
+    ],
+    "reponse": 0,
+    "explication": "Si je suis devant, l'autre est derrière.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "math-1-0069",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien font 10 + 1 ?",
+    "choix": [
+      "11",
+      "12",
+      "101"
+    ],
+    "reponse": 0,
+    "explication": "Après 10 vient 11.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0070",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle main tient souvent le crayon chez un droitier ?",
+    "choix": [
+      "La main droite",
+      "La main gauche",
+      "Les deux pieds"
+    ],
+    "reponse": 0,
+    "explication": "Un droitier écrit de la main droite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Droitier",
+    "verif": [
+      "droite"
+    ]
+  },
+  {
+    "id": "math-1-0071",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Un triangle a 3 coins.",
+    "reponse": true,
+    "explication": "Un triangle a 3 côtés et 3 coins (sommets).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triangle",
+    "verif": [
+      "trois"
+    ]
+  },
+  {
+    "id": "math-1-0072",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Une boule peut rouler.",
+    "reponse": true,
+    "explication": "Sa forme ronde lui permet de rouler dans tous les sens.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "math-2-0054",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la somme des points des faces opposées d'un dé classique ?",
+    "choix": [
+      "6",
+      "7",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Sur un dé, 1 est opposé à 6, 2 à 5 et 3 à 4 : la somme fait toujours 7.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9",
+    "verif": [
+      "7"
+    ]
+  },
+  {
+    "id": "math-2-0055",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle forme a un panneau STOP ?",
+    "choix": [
+      "Un octogone",
+      "Un hexagone",
+      "Un carré"
+    ],
+    "reponse": 0,
+    "explication": "Le panneau stop a 8 côtés : c'est un octogone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panneau_stop",
+    "verif": [
+      "octogonal"
+    ]
+  },
+  {
+    "id": "math-2-0056",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle forme ont les alvéoles des abeilles ?",
+    "choix": [
+      "Des hexagones",
+      "Des carrés",
+      "Des cercles"
+    ],
+    "reponse": 0,
+    "explication": "Les abeilles construisent des alvéoles à 6 côtés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rayon_de_miel",
+    "verif": [
+      "hexagonales"
+    ]
+  },
+  {
+    "id": "math-2-0057",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de semaines y a-t-il dans une année ?",
+    "choix": [
+      "Environ 52",
+      "Environ 12",
+      "Environ 100"
+    ],
+    "reponse": 0,
+    "explication": "Une année de 365 jours compte 52 semaines et 1 jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Semaine",
+    "verif": [
+      "52"
+    ]
+  },
+  {
+    "id": "math-2-0058",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "J'ai un billet de 10 € et j'achète un livre à 7 €. Combien me rend-on ?",
+    "choix": [
+      "2 €",
+      "3 €",
+      "17 €"
+    ],
+    "reponse": 1,
+    "explication": "10 − 7 = 3.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0059",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel nombre continue la suite : 5, 10, 15, 20, … ?",
+    "choix": [
+      "21",
+      "25",
+      "30"
+    ],
+    "reponse": 1,
+    "explication": "On ajoute 5 à chaque fois.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0060",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel nombre continue la suite : 1, 2, 4, 8, … ?",
+    "choix": [
+      "10",
+      "12",
+      "16"
+    ],
+    "reponse": 2,
+    "explication": "On double à chaque fois : 8 × 2 = 16.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0061",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle heure est-il quand la petite aiguille est sur 3 et la grande sur 12 ?",
+    "choix": [
+      "3 h",
+      "12 h",
+      "12 h 15"
+    ],
+    "reponse": 0,
+    "explication": "La grande aiguille sur 12 indique l'heure pile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horloge",
+    "verif": [
+      "aiguille"
+    ]
+  },
+  {
+    "id": "math-2-0062",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle heure est-il quand la grande aiguille est sur 6, et la petite entre 4 et 5 ?",
+    "choix": [
+      "4 h 30",
+      "6 h 20",
+      "5 h 06"
+    ],
+    "reponse": 0,
+    "explication": "La grande aiguille sur 6 indique la demie.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0063",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 3 fois 3 ?",
+    "choix": [
+      "6",
+      "9",
+      "33"
+    ],
+    "reponse": 1,
+    "explication": "3 × 3 = 9.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0064",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument sert à tracer des traits droits ?",
+    "choix": [
+      "La règle",
+      "Le compas",
+      "La gomme"
+    ],
+    "reponse": 0,
+    "explication": "On trace un segment avec une règle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A8gle_gradu%C3%A9e",
+    "verif": [
+      "droite"
+    ]
+  },
+  {
+    "id": "math-2-0065",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument sert à tracer des cercles ?",
+    "choix": [
+      "Le compas",
+      "L'équerre",
+      "La règle"
+    ],
+    "reponse": 0,
+    "explication": "Le compas a une pointe et une mine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Compas_(g%C3%A9om%C3%A9trie)",
+    "verif": [
+      "cercle"
+    ]
+  },
+  {
+    "id": "math-2-0066",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel instrument sert à tracer un angle droit ?",
+    "choix": [
+      "L'équerre",
+      "Le compas",
+      "Le rapporteur"
+    ],
+    "reponse": 0,
+    "explication": "L'équerre a un angle droit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89querre",
+    "verif": [
+      "angle droit"
+    ]
+  },
+  {
+    "id": "math-2-0067",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de lettres compte le nombre « cent » ?",
+    "choix": [
+      "3",
+      "4",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "C-E-N-T : 4 lettres.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "math-2-0068",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien d'œufs y a-t-il dans une douzaine ?",
+    "choix": [
+      "10",
+      "12",
+      "20"
+    ],
+    "reponse": 1,
+    "explication": "Une douzaine, c'est 12.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Douzaine",
+    "verif": [
+      "douze"
+    ]
+  },
+  {
+    "id": "math-2-0069",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans une course, je double le deuxième. Quelle est ma place ?",
+    "choix": [
+      "Premier",
+      "Deuxième",
+      "Troisième"
+    ],
+    "reponse": 1,
+    "explication": "Je prends sa place : je suis deuxième !",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "math-2-0070",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Un cube a toutes ses faces carrées.",
+    "reponse": true,
+    "explication": "Ses 6 faces sont des carrés identiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cube",
+    "verif": [
+      "carrés"
+    ]
+  },
+  {
+    "id": "math-2-0071",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le nombre 100 a trois chiffres.",
+    "reponse": true,
+    "explication": "1, 0 et 0 : trois chiffres.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0054",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "D'où viennent les chiffres que nous utilisons (0, 1, 2… 9) ?",
+    "choix": [
+      "De l'Inde, transmis par les Arabes",
+      "De Rome",
+      "De la Grèce",
+      "D'Égypte"
+    ],
+    "reponse": 0,
+    "explication": "On les appelle chiffres arabes, mais ils ont été inventés en Inde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chiffres_arabes",
+    "verif": [
+      "Inde"
+    ]
+  },
+  {
+    "id": "math-3-0055",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel chiffre les Romains n'avaient-ils pas ?",
+    "choix": [
+      "Le zéro",
+      "Le un",
+      "Le cinq",
+      "Le dix"
+    ],
+    "reponse": 0,
+    "explication": "La numération romaine ne connaît pas le zéro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine",
+    "verif": [
+      "zéro"
+    ]
+  },
+  {
+    "id": "math-3-0056",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de sommets a un cube ?",
+    "choix": [
+      "6",
+      "8",
+      "12",
+      "4"
+    ],
+    "reponse": 1,
+    "explication": "Un cube a 8 sommets, 12 arêtes et 6 faces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cube",
+    "verif": [
+      "8 sommets"
+    ]
+  },
+  {
+    "id": "math-3-0057",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de faces a une pyramide à base carrée ?",
+    "choix": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "4 triangles et 1 carré : 5 faces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pyramide_%C3%A0_base_carr%C3%A9e",
+    "verif": [
+      "Nombre faces=5"
+    ]
+  },
+  {
+    "id": "math-3-0058",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un nombre qui ne peut être divisé que par 1 et par lui-même ?",
+    "choix": [
+      "Un nombre premier",
+      "Un nombre pair",
+      "Un nombre carré",
+      "Un nombre entier négatif"
+    ],
+    "reponse": 0,
+    "explication": "2, 3, 5, 7, 11… sont des nombres premiers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_premier",
+    "verif": [
+      "diviseurs"
+    ]
+  },
+  {
+    "id": "math-3-0059",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel nombre est le carré de 9 ?",
+    "choix": [
+      "18",
+      "81",
+      "99",
+      "72"
+    ],
+    "reponse": 1,
+    "explication": "9 × 9 = 81.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0060",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Tous les combien d'années revient en général une année bissextile ?",
+    "choix": [
+      "2 ans",
+      "4 ans",
+      "10 ans",
+      "100 ans"
+    ],
+    "reponse": 1,
+    "explication": "Un an sur quatre, février a 29 jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_bissextile",
+    "verif": [
+      "29 février"
+    ]
+  },
+  {
+    "id": "math-3-0061",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de litres y a-t-il dans un mètre cube ?",
+    "choix": [
+      "10",
+      "100",
+      "1 000",
+      "10 000"
+    ],
+    "reponse": 2,
+    "explication": "1 m³ = 1 000 dm³ = 1 000 litres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A8tre_cube",
+    "verif": [
+      "1 000"
+    ]
+  },
+  {
+    "id": "math-3-0062",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle unité mesure une surface ?",
+    "choix": [
+      "Le mètre carré",
+      "Le litre",
+      "Le kilogramme",
+      "Le mètre"
+    ],
+    "reponse": 0,
+    "explication": "Une surface se mesure en m², cm², km²…",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A8tre_carr%C3%A9",
+    "verif": [
+      "aire"
+    ]
+  },
+  {
+    "id": "math-3-0063",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'axes de symétrie a un rectangle (qui n'est pas un carré) ?",
+    "choix": [
+      "1",
+      "2",
+      "4",
+      "0"
+    ],
+    "reponse": 1,
+    "explication": "Deux axes : un horizontal et un vertical.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rectangle",
+    "verif": [
+      "symétrie"
+    ]
+  },
+  {
+    "id": "math-3-0064",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien d'axes de symétrie a un cercle ?",
+    "choix": [
+      "1",
+      "2",
+      "8",
+      "Une infinité"
+    ],
+    "reponse": 3,
+    "explication": "Toute droite passant par le centre est un axe de symétrie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cercle",
+    "verif": [
+      "symétrie"
+    ]
+  },
+  {
+    "id": "math-3-0065",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle lettre a un axe de symétrie vertical ?",
+    "choix": [
+      "A",
+      "F",
+      "G",
+      "R"
+    ],
+    "reponse": 0,
+    "explication": "Le A est pareil à gauche et à droite.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "math-3-0066",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans le jeu du sudoku classique, quels chiffres faut-il placer ?",
+    "choix": [
+      "De 1 à 9",
+      "De 0 à 9",
+      "De 1 à 6",
+      "De 1 à 12"
+    ],
+    "reponse": 0,
+    "explication": "Chaque ligne, colonne et carré contient une fois les chiffres de 1 à 9.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sudoku",
+    "verif": [
+      "1 à 9"
+    ]
+  },
+  {
+    "id": "math-3-0067",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Un escargot monte un mur de 3 m. Il monte de 2 m le jour et redescend de 1 m la nuit. En combien de jours arrive-t-il en haut ?",
+    "choix": [
+      "2 jours",
+      "3 jours",
+      "4 jours",
+      "6 jours"
+    ],
+    "reponse": 0,
+    "explication": "Après le jour 1 et la nuit, il est à 1 m ; le jour 2, il atteint 3 m.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0068",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel nombre sépare les nombres positifs des nombres négatifs ?",
+    "choix": [
+      "0",
+      "1",
+      "−1",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "Zéro est l'origine de la droite graduée : à droite les positifs, à gauche les négatifs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Z%C3%A9ro",
+    "verif": [
+      "sépare les nombres réels"
+    ]
+  },
+  {
+    "id": "math-3-0069",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Un losange a ses quatre côtés de même longueur.",
+    "reponse": true,
+    "explication": "C'est la définition du losange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Losange",
+    "verif": [
+      "quatre côtés"
+    ]
+  },
+  {
+    "id": "math-3-0070",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans un triangle, on peut avoir deux angles droits.",
+    "reponse": false,
+    "explication": "La somme des angles vaut 180° : deux angles droits feraient déjà 180°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0071",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de minutes y a-t-il dans une journée ?",
+    "reponse": "1440",
+    "variantes": [
+      "1 440"
+    ],
+    "explication": "24 × 60 = 1 440 minutes.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-3-0072",
+    "theme": "maths",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Combien de grammes pèse un litre d'eau, environ ?",
+    "reponse": "1000",
+    "variantes": [
+      "1 000",
+      "1 kg"
+    ],
+    "explication": "Un litre d'eau pèse environ 1 kg, soit 1 000 g.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Litre",
+    "verif": [
+      "kilogramme"
+    ]
+  },
+  {
+    "id": "math-4-0054",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nombre binaire qui s'écrit 101 ?",
+    "choix": [
+      "3",
+      "5",
+      "101",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "101 en binaire = 4 + 0 + 1 = 5.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire",
+    "verif": [
+      "binaire"
+    ]
+  },
+  {
+    "id": "math-4-0055",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Avec quels chiffres écrit-on en binaire ?",
+    "choix": [
+      "0 et 1",
+      "0 à 7",
+      "1 et 2",
+      "0 à 9"
+    ],
+    "reponse": 0,
+    "explication": "Le système binaire, utilisé par les ordinateurs, n'utilise que 0 et 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire",
+    "verif": [
+      "0 et 1"
+    ]
+  },
+  {
+    "id": "math-4-0056",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel nombre romain vaut 1 000 ?",
+    "choix": [
+      "M",
+      "C",
+      "D",
+      "L"
+    ],
+    "reponse": 0,
+    "explication": "M vaut 1 000, D 500, C 100 et L 50.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine",
+    "verif": [
+      "1000"
+    ]
+  },
+  {
+    "id": "math-4-0057",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'étendue de la série 4, 9, 2, 15, 7 ?",
+    "choix": [
+      "11",
+      "13",
+      "15",
+      "7"
+    ],
+    "reponse": 1,
+    "explication": "Étendue = plus grande − plus petite valeur = 15 − 2 = 13.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0058",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le mode de la série 3, 5, 5, 7, 8, 5, 3 ?",
+    "choix": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "Le mode est la valeur la plus fréquente : 5 apparaît 3 fois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mode_(statistiques)",
+    "verif": [
+      "la plus représentée"
+    ]
+  },
+  {
+    "id": "math-4-0059",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "On tire une carte dans un jeu de 52 cartes. Quelle est la probabilité de tirer un cœur ?",
+    "choix": [
+      "1/2",
+      "1/4",
+      "1/13",
+      "1/52"
+    ],
+    "reponse": 1,
+    "explication": "Il y a 13 cœurs sur 52 cartes : 13/52 = 1/4.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0060",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien y a-t-il d'as dans un jeu de 52 cartes ?",
+    "choix": [
+      "2",
+      "4",
+      "13",
+      "1"
+    ],
+    "reponse": 1,
+    "explication": "Un as par couleur : pique, cœur, carreau, trèfle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_52_cartes",
+    "verif": [
+      "as"
+    ]
+  },
+  {
+    "id": "math-4-0061",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un nombre palindrome ?",
+    "choix": [
+      "Un nombre qui se lit pareil dans les deux sens",
+      "Un nombre premier",
+      "Un nombre décimal",
+      "Un nombre négatif"
+    ],
+    "reponse": 0,
+    "explication": "121, 1 331 ou 12 321 sont des palindromes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palindrome",
+    "verif": [
+      "sens"
+    ]
+  },
+  {
+    "id": "math-4-0062",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien de faces a un tétraèdre régulier ?",
+    "choix": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "Ses 4 faces sont des triangles équilatéraux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9tra%C3%A8dre",
+    "verif": [
+      "quatre faces"
+    ]
+  },
+  {
+    "id": "math-4-0063",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Combien existe-t-il de solides de Platon (polyèdres réguliers convexes) ?",
+    "choix": [
+      "3",
+      "5",
+      "7",
+      "Une infinité"
+    ],
+    "reponse": 1,
+    "explication": "Tétraèdre, cube, octaèdre, dodécaèdre et icosaèdre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solide_de_Platon",
+    "verif": [
+      "cinq"
+    ]
+  },
+  {
+    "id": "math-4-0064",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est la forme des faces d'un dodécaèdre régulier ?",
+    "choix": [
+      "Des pentagones",
+      "Des triangles",
+      "Des hexagones",
+      "Des carrés"
+    ],
+    "reponse": 0,
+    "explication": "Ses 12 faces sont des pentagones réguliers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dod%C3%A9ca%C3%A8dre",
+    "verif": [
+      "pentagones"
+    ]
+  },
+  {
+    "id": "math-4-0065",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mathématicien de la Renaissance italienne a popularisé la suite 1, 1, 2, 3, 5, 8 en parlant de lapins ?",
+    "choix": [
+      "Fibonacci",
+      "Galilée",
+      "Cardan",
+      "Tartaglia"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a décrite en 1202 dans son Liber abaci.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suite_de_Fibonacci",
+    "verif": [
+      "lapins"
+    ]
+  },
+  {
+    "id": "math-4-0066",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel savant grec a calculé la circonférence de la Terre avec des ombres ?",
+    "choix": [
+      "Ératosthène",
+      "Pythagore",
+      "Thalès",
+      "Archimède"
+    ],
+    "reponse": 0,
+    "explication": "Il a comparé les ombres à Alexandrie et à Syène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ratosth%C3%A8ne",
+    "verif": [
+      "circonférence"
+    ]
+  },
+  {
+    "id": "math-4-0067",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel théorème permet de calculer des longueurs avec des droites parallèles dans un triangle ?",
+    "choix": [
+      "Le théorème de Thalès",
+      "Le théorème de Pythagore",
+      "Le théorème de Fermat",
+      "Le théorème de Gödel"
+    ],
+    "reponse": 0,
+    "explication": "Il relie les rapports de longueurs créés par des parallèles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Thal%C3%A8s",
+    "verif": [
+      "parallèles"
+    ]
+  },
+  {
+    "id": "math-4-0068",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle une figure qui se répète à l'infini à toutes les échelles, comme le flocon de Koch ?",
+    "choix": [
+      "Une fractale",
+      "Une ellipse",
+      "Une parabole",
+      "Un polygone"
+    ],
+    "reponse": 0,
+    "explication": "Le chou romanesco ressemble aussi à une fractale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fractale",
+    "verif": [
+      "Koch"
+    ]
+  },
+  {
+    "id": "math-4-0069",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel mathématicien a inventé le mot « fractale » ?",
+    "choix": [
+      "Benoît Mandelbrot",
+      "Henri Poincaré",
+      "Alan Turing",
+      "Évariste Galois"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a créé en 1974 à partir du latin fractus (brisé).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Mandelbrot",
+    "verif": [
+      "fractale"
+    ]
+  },
+  {
+    "id": "math-4-0070",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le nombre 1 est un nombre premier.",
+    "reponse": false,
+    "explication": "Un nombre premier a exactement deux diviseurs ; 1 n'en a qu'un.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_premier",
+    "verif": [
+      "1 n'est pas"
+    ]
+  },
+  {
+    "id": "math-4-0071",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Un ruban de Möbius n'a qu'une seule face.",
+    "reponse": true,
+    "explication": "En le parcourant, on revient de l'autre côté sans franchir de bord.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruban_de_M%C3%B6bius",
+    "verif": [
+      "une seule face"
+    ]
+  },
+  {
+    "id": "math-4-0072",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Comment écrit-on le nombre 8 en binaire ?",
+    "reponse": "1000",
+    "explication": "8 = 2³, donc 1000 en binaire.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-4-0073",
+    "theme": "maths",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Combien vaut la somme des angles d'un pentagone ?",
+    "reponse": "540",
+    "variantes": [
+      "540°"
+    ],
+    "explication": "(5 − 2) × 180° = 540°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0054",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel problème des ponts de Königsberg a été résolu par Euler en 1736, fondant la théorie des graphes ?",
+    "choix": [
+      "Peut-on traverser chaque pont une seule fois ?",
+      "Combien de ponts faut-il construire ?",
+      "Quel pont est le plus long ?",
+      "Peut-on relier toutes les îles par un seul pont ?"
+    ],
+    "reponse": 0,
+    "explication": "Euler a montré que c'était impossible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_sept_ponts_de_K%C3%B6nigsberg",
+    "verif": [
+      "Euler"
+    ]
+  },
+  {
+    "id": "math-5-0055",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de couleurs suffisent toujours pour colorier une carte sans que deux pays voisins aient la même couleur ?",
+    "choix": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "reponse": 1,
+    "explication": "C'est le théorème des quatre couleurs, démontré en 1976 avec l'aide d'un ordinateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_quatre_couleurs",
+    "verif": [
+      "1976"
+    ]
+  },
+  {
+    "id": "math-5-0056",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien britannique a contribué à casser le code Enigma pendant la Seconde Guerre mondiale ?",
+    "choix": [
+      "Alan Turing",
+      "John von Neumann",
+      "Claude Shannon",
+      "Kurt Gödel"
+    ],
+    "reponse": 0,
+    "explication": "Alan Turing travaillait à Bletchley Park.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alan_Turing",
+    "verif": [
+      "Enigma"
+    ]
+  },
+  {
+    "id": "math-5-0057",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune mathématicien français, mort en duel à 20 ans, a fondé la théorie des groupes ?",
+    "choix": [
+      "Évariste Galois",
+      "Niels Abel",
+      "Blaise Pascal",
+      "Augustin Cauchy"
+    ],
+    "reponse": 0,
+    "explication": "Il est mort en 1832 après avoir écrit ses idées la veille du duel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89variste_Galois",
+    "verif": [
+      "duel"
+    ]
+  },
+  {
+    "id": "math-5-0058",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel logicien a démontré en 1931 qu'une théorie mathématique cohérente contient des énoncés indémontrables ?",
+    "choix": [
+      "Kurt Gödel",
+      "Bertrand Russell",
+      "David Hilbert",
+      "Alan Turing"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont les théorèmes d'incomplétude.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8mes_d'incompl%C3%A9tude_de_G%C3%B6del",
+    "verif": [
+      "1931"
+    ]
+  },
+  {
+    "id": "math-5-0059",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel paradoxe parle d'un barbier qui rase tous ceux qui ne se rasent pas eux-mêmes ?",
+    "choix": [
+      "Le paradoxe de Russell",
+      "Le paradoxe de Zénon",
+      "Le paradoxe de Monty Hall",
+      "Le paradoxe des anniversaires"
+    ],
+    "reponse": 0,
+    "explication": "Il illustre une contradiction de la théorie naïve des ensembles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_du_barbier",
+    "verif": [
+      "Russell"
+    ]
+  },
+  {
+    "id": "math-5-0060",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans un groupe de 23 personnes, quelle est environ la probabilité que deux aient le même jour d'anniversaire ?",
+    "choix": [
+      "Environ 6 %",
+      "Environ 25 %",
+      "Environ 50 %",
+      "Environ 90 %"
+    ],
+    "reponse": 2,
+    "explication": "C'est le paradoxe des anniversaires : un peu plus de 50 % dès 23 personnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires",
+    "verif": [
+      "23"
+    ]
+  },
+  {
+    "id": "math-5-0061",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au jeu de Monty Hall, après qu'une porte perdante a été ouverte, a-t-on intérêt à changer de porte ?",
+    "choix": [
+      "Oui, on gagne 2 fois sur 3",
+      "Non, c'est 1 chance sur 2",
+      "Non, il faut garder sa porte",
+      "Cela dépend de la couleur des portes"
+    ],
+    "reponse": 0,
+    "explication": "Changer de porte fait passer les chances de 1/3 à 2/3.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall",
+    "verif": [
+      "2/3"
+    ]
+  },
+  {
+    "id": "math-5-0062",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel système de chiffrement à clé publique, créé en 1977, porte les initiales de ses trois inventeurs ?",
+    "choix": [
+      "RSA",
+      "AES",
+      "DES",
+      "SHA"
+    ],
+    "reponse": 0,
+    "explication": "Rivest, Shamir et Adleman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chiffrement_RSA",
+    "verif": [
+      "Rivest"
+    ]
+  },
+  {
+    "id": "math-5-0063",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chiffrement simple, attribué à un général romain, décale chaque lettre de l'alphabet ?",
+    "choix": [
+      "Le chiffre de César",
+      "Le chiffre de Vigenère",
+      "Enigma",
+      "Le carré de Polybe"
+    ],
+    "reponse": 0,
+    "explication": "César décalait les lettres de 3 rangs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chiffrement_par_d%C3%A9calage",
+    "verif": [
+      "César"
+    ]
+  },
+  {
+    "id": "math-5-0064",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel philosophe grec a imaginé le paradoxe d'Achille qui ne rattrape jamais la tortue ?",
+    "choix": [
+      "Zénon d'Élée",
+      "Aristote",
+      "Platon",
+      "Démocrite"
+    ],
+    "reponse": 0,
+    "explication": "Il cherchait à montrer que le mouvement est paradoxal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxes_de_Z%C3%A9non",
+    "verif": [
+      "tortue"
+    ]
+  },
+  {
+    "id": "math-5-0065",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle conjecture affirme que tout entier pair supérieur à 2 est la somme de deux nombres premiers ?",
+    "choix": [
+      "La conjecture de Goldbach",
+      "La conjecture de Syracuse",
+      "L'hypothèse de Riemann",
+      "La conjecture de Poincaré"
+    ],
+    "reponse": 0,
+    "explication": "Elle date de 1742 et n'est toujours pas démontrée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conjecture_de_Goldbach",
+    "verif": [
+      "1742"
+    ]
+  },
+  {
+    "id": "math-5-0066",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien russe a démontré la conjecture de Poincaré et refusé la médaille Fields ?",
+    "choix": [
+      "Grigori Perelman",
+      "Andreï Kolmogorov",
+      "Vladimir Arnold",
+      "Maxim Kontsevich"
+    ],
+    "reponse": 0,
+    "explication": "Il a aussi refusé le prix d'un million de dollars de l'institut Clay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grigori_Perelman",
+    "verif": [
+      "Fields"
+    ]
+  },
+  {
+    "id": "math-5-0067",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne a travaillé sur le programme de la machine analytique de Babbage, au XIXe siècle ?",
+    "choix": [
+      "Ada Lovelace",
+      "Sophie Germain",
+      "Emmy Noether",
+      "Hypatie"
+    ],
+    "reponse": 0,
+    "explication": "Elle est considérée comme la première programmeuse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
+    "verif": [
+      "Babbage"
+    ]
+  },
+  {
+    "id": "math-5-0068",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne française a correspondu avec Gauss sous un pseudonyme masculin ?",
+    "choix": [
+      "Sophie Germain",
+      "Émilie du Châtelet",
+      "Ada Lovelace",
+      "Maryam Mirzakhani"
+    ],
+    "reponse": 0,
+    "explication": "Elle signait « Monsieur Le Blanc ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sophie_Germain",
+    "verif": [
+      "Le Blanc"
+    ]
+  },
+  {
+    "id": "math-5-0069",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ensemble est « plus grand » que celui des nombres entiers, selon Cantor ?",
+    "choix": [
+      "L'ensemble des nombres réels",
+      "L'ensemble des nombres pairs",
+      "L'ensemble des fractions",
+      "L'ensemble des nombres premiers"
+    ],
+    "reponse": 0,
+    "explication": "Cantor a montré que les réels ne sont pas dénombrables.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argument_de_la_diagonale_de_Cantor",
+    "verif": [
+      "réels"
+    ]
+  },
+  {
+    "id": "math-5-0070",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Il y a autant de nombres pairs que de nombres entiers naturels.",
+    "reponse": true,
+    "explication": "On peut associer chaque entier n au nombre pair 2n : ces ensembles ont le même cardinal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ensemble_d%C3%A9nombrable",
+    "verif": [
+      "pairs"
+    ]
+  },
+  {
+    "id": "math-5-0071",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La conjecture de Syracuse a été démontrée en 2010.",
+    "reponse": false,
+    "explication": "Elle reste ouverte : on ne sait pas si toute suite finit par atteindre 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conjecture_de_Syracuse",
+    "verif": [
+      "conjecture"
+    ]
+  },
+  {
+    "id": "math-5-0072",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de faces a un icosaèdre régulier ?",
+    "reponse": "20",
+    "variantes": [
+      "vingt"
+    ],
+    "explication": "Ses 20 faces sont des triangles équilatéraux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icosa%C3%A8dre",
+    "verif": [
+      "20"
+    ]
+  },
+  {
+    "id": "math-5-0073",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complétez : le nombre i tel que i² = −1 s'appelle l'unité…",
+    "reponse": "imaginaire",
+    "variantes": [
+      "nombre imaginaire",
+      "imaginaire pur"
+    ],
+    "explication": "On l'appelle l'unité imaginaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_imaginaire",
+    "verif": [
+      "imaginaire"
+    ]
   }
 ]

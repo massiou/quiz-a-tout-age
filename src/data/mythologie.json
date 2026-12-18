@@ -1,0 +1,4710 @@
+[
+  {
+    "id": "myt-1-0001",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel cheval a des ailes dans les légendes grecques ?",
+    "choix": [
+      "Pégase",
+      "Bucéphale",
+      "Jolly Jumper"
+    ],
+    "reponse": 0,
+    "explication": "Pégase est un cheval ailé, né de la Gorgone Méduse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase",
+    "verif": [
+      "ailé"
+    ]
+  },
+  {
+    "id": "myt-1-0002",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui est le roi des dieux grecs ?",
+    "choix": [
+      "Zeus",
+      "Hercule",
+      "Ulysse"
+    ],
+    "reponse": 0,
+    "explication": "Zeus règne sur les dieux depuis le mont Olympe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "roi des dieux"
+    ]
+  },
+  {
+    "id": "myt-1-0003",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que lance Zeus quand il est en colère ?",
+    "choix": [
+      "La foudre",
+      "Des fleurs",
+      "Des bonbons"
+    ],
+    "reponse": 0,
+    "explication": "Zeus est le dieu du ciel et de la foudre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "foudre"
+    ]
+  },
+  {
+    "id": "myt-1-0004",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel héros très fort a accompli douze travaux ?",
+    "choix": [
+      "Hercule",
+      "Ulysse",
+      "Achille"
+    ],
+    "reponse": 0,
+    "explication": "Hercule s'appelle Héraclès chez les Grecs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9racl%C3%A8s",
+    "verif": [
+      "douze travaux"
+    ]
+  },
+  {
+    "id": "myt-1-0005",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel dieu viking tient un gros marteau ?",
+    "choix": [
+      "Thor",
+      "Odin",
+      "Loki"
+    ],
+    "reponse": 0,
+    "explication": "Le marteau de Thor s'appelle Mjöllnir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "marteau"
+    ]
+  },
+  {
+    "id": "myt-1-0006",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal fabuleux a une seule corne sur le front ?",
+    "choix": [
+      "La licorne",
+      "Le dragon",
+      "Le griffon"
+    ],
+    "reponse": 0,
+    "explication": "La licorne ressemble à un cheval avec une corne au milieu du front.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Licorne",
+    "verif": [
+      "corne"
+    ]
+  },
+  {
+    "id": "myt-1-0007",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel monstre crache du feu dans beaucoup de légendes ?",
+    "choix": [
+      "Le dragon",
+      "La sirène",
+      "Le lutin"
+    ],
+    "reponse": 0,
+    "explication": "Le dragon est un grand reptile ailé qui souffle du feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon",
+    "verif": [
+      "feu"
+    ]
+  },
+  {
+    "id": "myt-1-0008",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle créature est moitié femme, moitié poisson ?",
+    "choix": [
+      "La sirène",
+      "La fée",
+      "La sorcière"
+    ],
+    "reponse": 0,
+    "explication": "Dans les contes, les sirènes ont une queue de poisson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sir%C3%A8ne",
+    "verif": [
+      "femme-poisson"
+    ]
+  },
+  {
+    "id": "myt-1-0009",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel oiseau magique renaît de ses cendres ?",
+    "choix": [
+      "Le phénix",
+      "Le pigeon",
+      "Le hibou"
+    ],
+    "reponse": 0,
+    "explication": "Le phénix brûle puis renaît de ses propres cendres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
+    "verif": [
+      "cendres"
+    ]
+  },
+  {
+    "id": "myt-1-0010",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel géant n'a qu'un seul œil au milieu du front ?",
+    "choix": [
+      "Le cyclope",
+      "L'ogre",
+      "Le troll"
+    ],
+    "reponse": 0,
+    "explication": "Ulysse a affronté le cyclope Polyphème.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyclope",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "myt-1-0011",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la montagne où vivent les dieux grecs ?",
+    "choix": [
+      "L'Olympe",
+      "Le mont Blanc",
+      "L'Everest"
+    ],
+    "reponse": 0,
+    "explication": "Le mont Olympe est la plus haute montagne de Grèce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Olympe",
+    "verif": [
+      "dieux"
+    ]
+  },
+  {
+    "id": "myt-1-0012",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le dieu grec de la mer ?",
+    "choix": [
+      "Poséidon",
+      "Zeus",
+      "Apollon"
+    ],
+    "reponse": 0,
+    "explication": "Poséidon tient un trident.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pos%C3%A9idon",
+    "verif": [
+      "mer"
+    ]
+  },
+  {
+    "id": "myt-1-0013",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que tient Poséidon dans sa main ?",
+    "choix": [
+      "Un trident",
+      "Une épée",
+      "Un arc"
+    ],
+    "reponse": 0,
+    "explication": "Le trident est une fourche à trois pointes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pos%C3%A9idon",
+    "verif": [
+      "trident"
+    ]
+  },
+  {
+    "id": "myt-1-0014",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel héros grec était presque invincible, sauf au talon ?",
+    "choix": [
+      "Achille",
+      "Hercule",
+      "Persée"
+    ],
+    "reponse": 0,
+    "explication": "On parle encore du « talon d'Achille » pour un point faible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille",
+    "verif": [
+      "talon"
+    ]
+  },
+  {
+    "id": "myt-1-0015",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel petit dieu ailé lance des flèches pour rendre les gens amoureux ?",
+    "choix": [
+      "Cupidon",
+      "Hermès",
+      "Thor"
+    ],
+    "reponse": 0,
+    "explication": "Cupidon s'appelle Éros chez les Grecs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cupidon",
+    "verif": [
+      "flèches"
+    ]
+  },
+  {
+    "id": "myt-1-0016",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel pays racontait-on les histoires de Zeus et d'Athéna ?",
+    "choix": [
+      "En Grèce",
+      "Au Japon",
+      "Au Brésil"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont les mythes de la Grèce antique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mythologie_grecque",
+    "verif": [
+      "Grèce"
+    ]
+  },
+  {
+    "id": "myt-1-0017",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est le Minotaure à moitié ?",
+    "choix": [
+      "Un taureau",
+      "Un lion",
+      "Un aigle"
+    ],
+    "reponse": 0,
+    "explication": "Le Minotaure a un corps d'homme et une tête de taureau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minotaure",
+    "verif": [
+      "taureau"
+    ]
+  },
+  {
+    "id": "myt-1-0018",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où vivait le Minotaure ?",
+    "choix": [
+      "Dans un labyrinthe",
+      "Dans un arbre",
+      "Dans un igloo"
+    ],
+    "reponse": 0,
+    "explication": "Le Minotaure était enfermé dans le labyrinthe de Crète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minotaure",
+    "verif": [
+      "labyrinthe"
+    ]
+  },
+  {
+    "id": "myt-1-0019",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle femme avait des serpents à la place des cheveux ?",
+    "choix": [
+      "Méduse",
+      "Athéna",
+      "Cendrillon"
+    ],
+    "reponse": 0,
+    "explication": "Le regard de Méduse changeait les gens en pierre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9duse_(mythologie)",
+    "verif": [
+      "serpents"
+    ]
+  },
+  {
+    "id": "myt-1-0020",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "En quoi le regard de Méduse transformait-il les gens ?",
+    "choix": [
+      "En pierre",
+      "En grenouilles",
+      "En chocolat"
+    ],
+    "reponse": 0,
+    "explication": "Celui qui la regardait était pétrifié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9duse_(mythologie)",
+    "verif": [
+      "pierre"
+    ]
+  },
+  {
+    "id": "myt-1-0021",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est le Sphinx d'Égypte à moitié ?",
+    "choix": [
+      "Un lion",
+      "Un chat",
+      "Un cheval"
+    ],
+    "reponse": 0,
+    "explication": "Le grand Sphinx de Gizeh a un corps de lion et une tête d'homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Sphinx_de_Gizeh",
+    "verif": [
+      "lion"
+    ]
+  },
+  {
+    "id": "myt-1-0022",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle créature est moitié homme, moitié cheval ?",
+    "choix": [
+      "Le centaure",
+      "Le minotaure",
+      "Le cyclope"
+    ],
+    "reponse": 0,
+    "explication": "Les centaures ont le haut du corps d'un homme et le bas d'un cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Centaure",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "myt-1-0023",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le dieu égyptien du Soleil ?",
+    "choix": [
+      "Râ",
+      "Thor",
+      "Zeus"
+    ],
+    "reponse": 0,
+    "explication": "Râ traversait le ciel dans une barque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%AA",
+    "verif": [
+      "Soleil"
+    ]
+  },
+  {
+    "id": "myt-1-0024",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le dieu le plus important des Vikings, qui n'a qu'un œil ?",
+    "choix": [
+      "Odin",
+      "Thor",
+      "Freyr"
+    ],
+    "reponse": 0,
+    "explication": "Odin a donné un œil pour boire à la source de la sagesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odin",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "myt-1-0025",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le marteau magique de Thor ?",
+    "choix": [
+      "Mjöllnir",
+      "Excalibur",
+      "Durandal"
+    ],
+    "reponse": 0,
+    "explication": "Mjöllnir revient toujours dans la main de Thor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+    "verif": [
+      "Thor"
+    ]
+  },
+  {
+    "id": "myt-1-0026",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel héros grec a coupé la tête de Méduse ?",
+    "choix": [
+      "Persée",
+      "Hercule",
+      "Ulysse"
+    ],
+    "reponse": 0,
+    "explication": "Persée s'est servi de son bouclier comme miroir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e",
+    "verif": [
+      "Méduse"
+    ]
+  },
+  {
+    "id": "myt-1-0027",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel héros a navigué dix ans pour rentrer chez lui, à Ithaque ?",
+    "choix": [
+      "Ulysse",
+      "Achille",
+      "Thésée"
+    ],
+    "reponse": 0,
+    "explication": "Ses aventures sont racontées dans l'Odyssée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ulysse",
+    "verif": [
+      "Ithaque"
+    ]
+  },
+  {
+    "id": "myt-1-0028",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Cerbère, le gardien des Enfers ?",
+    "choix": [
+      "Un chien à trois têtes",
+      "Un chat à deux queues",
+      "Un serpent à plumes"
+    ],
+    "reponse": 0,
+    "explication": "Cerbère garde la porte du royaume des morts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re",
+    "verif": [
+      "chien"
+    ]
+  },
+  {
+    "id": "myt-1-0029",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle déesse grecque est la déesse de l'amour ?",
+    "choix": [
+      "Aphrodite",
+      "Athéna",
+      "Héra"
+    ],
+    "reponse": 0,
+    "explication": "Aphrodite est née de l'écume de la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aphrodite",
+    "verif": [
+      "amour"
+    ]
+  },
+  {
+    "id": "myt-1-0030",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quoi est faite la toison que cherchent Jason et les Argonautes ?",
+    "choix": [
+      "D'or",
+      "De laine verte",
+      "De papier"
+    ],
+    "reponse": 0,
+    "explication": "C'est la Toison d'or, la peau d'un bélier magique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toison_d'or",
+    "verif": [
+      "bélier"
+    ]
+  },
+  {
+    "id": "myt-1-0031",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel géant des contes veut manger le Petit Poucet et ses frères ?",
+    "choix": [
+      "L'ogre",
+      "Le lutin",
+      "La fée"
+    ],
+    "reponse": 0,
+    "explication": "L'ogre du Petit Poucet veut manger les enfants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ogre",
+    "verif": [
+      "ogre"
+    ]
+  },
+  {
+    "id": "myt-1-0032",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Anubis, le dieu égyptien des morts ?",
+    "choix": [
+      "Un chacal",
+      "Un chat",
+      "Un crocodile"
+    ],
+    "reponse": 0,
+    "explication": "Anubis a une tête de chacal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anubis",
+    "verif": [
+      "chacal"
+    ]
+  },
+  {
+    "id": "myt-1-0033",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel arbre géant relie les mondes chez les Vikings ?",
+    "choix": [
+      "Yggdrasil",
+      "Le baobab",
+      "Le sapin de Noël"
+    ],
+    "reponse": 0,
+    "explication": "Yggdrasil est un immense frêne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yggdrasil",
+    "verif": [
+      "frêne"
+    ]
+  },
+  {
+    "id": "myt-1-0034",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel dieu viking est connu pour ses farces et ses ruses ?",
+    "choix": [
+      "Loki",
+      "Thor",
+      "Odin"
+    ],
+    "reponse": 0,
+    "explication": "Loki change d'apparence et joue des tours aux dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loki",
+    "verif": [
+      "ruse"
+    ]
+  },
+  {
+    "id": "myt-1-0035",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel cheval de bois les Grecs ont-ils utilisé pour entrer dans Troie ?",
+    "choix": [
+      "Le cheval de Troie",
+      "Pégase",
+      "Le cheval à bascule"
+    ],
+    "reponse": 0,
+    "explication": "Des soldats étaient cachés dans le grand cheval de bois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cheval_de_Troie",
+    "verif": [
+      "bois"
+    ]
+  },
+  {
+    "id": "myt-1-0036",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Pégase est un cheval qui vole.",
+    "reponse": true,
+    "explication": "Pégase a des ailes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase",
+    "verif": [
+      "ailé"
+    ]
+  },
+  {
+    "id": "myt-1-0037",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Thor est un dieu grec.",
+    "reponse": false,
+    "explication": "Thor est un dieu de la mythologie nordique (les Vikings).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "nordique"
+    ]
+  },
+  {
+    "id": "myt-1-0038",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le phénix renaît de ses cendres.",
+    "reponse": true,
+    "explication": "C'est un oiseau qui renaît après avoir brûlé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
+    "verif": [
+      "cendres"
+    ]
+  },
+  {
+    "id": "myt-1-0039",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les centaures ont des ailes.",
+    "reponse": false,
+    "explication": "Les centaures ont un corps de cheval, sans ailes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Centaure",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "myt-1-0040",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Hercule était très fort.",
+    "reponse": true,
+    "explication": "Sa force est restée célèbre : on dit d'ailleurs « une force herculéenne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9racl%C3%A8s",
+    "verif": [
+      "force"
+    ]
+  },
+  {
+    "id": "myt-1-0041",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Comment s'appelle le dieu viking du tonnerre ?",
+    "reponse": "Thor",
+    "explication": "C'est lui qui a donné son nom au jeudi en anglais (Thursday).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "tonnerre"
+    ]
+  },
+  {
+    "id": "myt-1-0042",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien de têtes a Cerbère ?",
+    "reponse": "3",
+    "variantes": [
+      "trois"
+    ],
+    "explication": "Cerbère est un chien à trois têtes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re",
+    "verif": [
+      "trois têtes"
+    ]
+  },
+  {
+    "id": "myt-1-0043",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "saisie",
+    "question": "Combien d'yeux a un cyclope ?",
+    "reponse": "1",
+    "variantes": [
+      "un"
+    ],
+    "explication": "Le cyclope n'a qu'un œil, au milieu du front.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyclope",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "myt-1-0044",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel héros grec a tué le Minotaure ?",
+    "choix": [
+      "Thésée",
+      "Ulysse",
+      "Achille"
+    ],
+    "reponse": 0,
+    "explication": "Ariane lui a donné un fil pour ressortir du labyrinthe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9s%C3%A9e",
+    "verif": [
+      "Minotaure"
+    ]
+  },
+  {
+    "id": "myt-1-0045",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le dieu grec du vin et de la fête ?",
+    "choix": [
+      "Dionysos",
+      "Arès",
+      "Hadès"
+    ],
+    "reponse": 0,
+    "explication": "Les Romains l'appelaient Bacchus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dionysos",
+    "verif": [
+      "vin"
+    ]
+  },
+  {
+    "id": "myt-1-0046",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui a donné un fil à Thésée pour sortir du labyrinthe ?",
+    "choix": [
+      "Ariane",
+      "Méduse",
+      "Athéna"
+    ],
+    "reponse": 0,
+    "explication": "C'est le célèbre « fil d'Ariane ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ariane_(mythologie)",
+    "verif": [
+      "fil"
+    ]
+  },
+  {
+    "id": "myt-1-0047",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel dieu grec porte des sandales ailées et apporte les messages ?",
+    "choix": [
+      "Hermès",
+      "Zeus",
+      "Hadès"
+    ],
+    "reponse": 0,
+    "explication": "Hermès est le messager des dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s",
+    "verif": [
+      "messager"
+    ]
+  },
+  {
+    "id": "myt-1-0048",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle déesse grecque est la déesse de la sagesse, avec une chouette ?",
+    "choix": [
+      "Athéna",
+      "Aphrodite",
+      "Déméter"
+    ],
+    "reponse": 0,
+    "explication": "La chouette est le symbole d'Athéna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "chouette"
+    ]
+  },
+  {
+    "id": "myt-1-0049",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal à crinière Hercule a-t-il combattu dans son premier travail ?",
+    "choix": [
+      "Le lion de Némée",
+      "L'ours brun",
+      "Le loup gris"
+    ],
+    "reponse": 0,
+    "explication": "La peau du lion de Némée ne pouvait être percée par aucune arme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lion_de_N%C3%A9m%C3%A9e",
+    "verif": [
+      "Héraclès"
+    ]
+  },
+  {
+    "id": "myt-1-0050",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle chose s'allume dans le ciel quand Thor frappe avec son marteau ?",
+    "choix": [
+      "Les éclairs",
+      "Les étoiles",
+      "L'arc-en-ciel"
+    ],
+    "reponse": 0,
+    "explication": "Pour les Vikings, le tonnerre venait du marteau de Thor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "éclairs"
+    ]
+  },
+  {
+    "id": "myt-2-0001",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu grec règne sur les Enfers, le royaume des morts ?",
+    "choix": [
+      "Hadès",
+      "Arès",
+      "Apollon"
+    ],
+    "reponse": 0,
+    "explication": "Hadès est le frère de Zeus et de Poséidon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Had%C3%A8s",
+    "verif": [
+      "Enfers"
+    ]
+  },
+  {
+    "id": "myt-2-0002",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de travaux Hercule a-t-il dû accomplir ?",
+    "choix": [
+      "7",
+      "12",
+      "20"
+    ],
+    "reponse": 1,
+    "explication": "Ce sont les douze travaux d'Héraclès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Travaux_d'H%C3%A9racl%C3%A8s",
+    "verif": [
+      "douze"
+    ]
+  },
+  {
+    "id": "myt-2-0003",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel serpent à plusieurs têtes repoussaient quand on les coupait ?",
+    "choix": [
+      "L'Hydre de Lerne",
+      "Le basilic",
+      "Le Kraken"
+    ],
+    "reponse": 0,
+    "explication": "Hercule a brûlé les cous de l'Hydre pour l'empêcher de repousser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne",
+    "verif": [
+      "têtes"
+    ]
+  },
+  {
+    "id": "myt-2-0004",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le cyclope qu'Ulysse rend aveugle ?",
+    "choix": [
+      "Polyphème",
+      "Cerbère",
+      "Argos"
+    ],
+    "reponse": 0,
+    "explication": "Ulysse lui dit s'appeler « Personne » pour le piéger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polyph%C3%A8me",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-2-0005",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel nom Ulysse donne-t-il au cyclope pour le tromper ?",
+    "choix": [
+      "Personne",
+      "Tout-le-monde",
+      "Quelqu'un"
+    ],
+    "reponse": 0,
+    "explication": "Quand Polyphème crie « Personne m'attaque ! », ses frères ne viennent pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polyph%C3%A8me",
+    "verif": [
+      "Personne"
+    ]
+  },
+  {
+    "id": "myt-2-0006",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle femme d'Ulysse l'attend pendant vingt ans en tissant une toile ?",
+    "choix": [
+      "Pénélope",
+      "Hélène",
+      "Circé"
+    ],
+    "reponse": 0,
+    "explication": "Pénélope défaisait chaque nuit la toile tissée le jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9n%C3%A9lope",
+    "verif": [
+      "toile"
+    ]
+  },
+  {
+    "id": "myt-2-0007",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle magicienne transforme les compagnons d'Ulysse en cochons ?",
+    "choix": [
+      "Circé",
+      "Calypso",
+      "Médée"
+    ],
+    "reponse": 0,
+    "explication": "Circé vit sur l'île d'Aiaié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Circ%C3%A9",
+    "verif": [
+      "porcs"
+    ]
+  },
+  {
+    "id": "myt-2-0008",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel jeune homme a volé trop près du Soleil avec des ailes de cire ?",
+    "choix": [
+      "Icare",
+      "Persée",
+      "Narcisse"
+    ],
+    "reponse": 0,
+    "explication": "La cire a fondu et Icare est tombé dans la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icare",
+    "verif": [
+      "cire"
+    ]
+  },
+  {
+    "id": "myt-2-0009",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a fabriqué les ailes d'Icare ?",
+    "choix": [
+      "Dédale, son père",
+      "Zeus",
+      "Hermès"
+    ],
+    "reponse": 0,
+    "explication": "Dédale a aussi construit le labyrinthe du Minotaure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9dale",
+    "verif": [
+      "labyrinthe"
+    ]
+  },
+  {
+    "id": "myt-2-0010",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel jeune homme est tombé amoureux de son propre reflet ?",
+    "choix": [
+      "Narcisse",
+      "Icare",
+      "Adonis"
+    ],
+    "reponse": 0,
+    "explication": "Il a donné son nom à la fleur appelée narcisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Narcisse_(mythologie)",
+    "verif": [
+      "reflet"
+    ]
+  },
+  {
+    "id": "myt-2-0011",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle femme a ouvert une boîte (une jarre) qui a libéré tous les malheurs ?",
+    "choix": [
+      "Pandore",
+      "Pénélope",
+      "Hélène"
+    ],
+    "reponse": 0,
+    "explication": "Au fond de la jarre de Pandore, il ne restait que l'espérance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pandore",
+    "verif": [
+      "jarre"
+    ]
+  },
+  {
+    "id": "myt-2-0012",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que restait-il au fond de la boîte de Pandore ?",
+    "choix": [
+      "L'espérance",
+      "Un trésor",
+      "Un serpent"
+    ],
+    "reponse": 0,
+    "explication": "Selon le mythe, l'espérance est restée enfermée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pandore",
+    "verif": [
+      "Espérance"
+    ]
+  },
+  {
+    "id": "myt-2-0013",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel titan a volé le feu aux dieux pour le donner aux hommes ?",
+    "choix": [
+      "Prométhée",
+      "Atlas",
+      "Cronos"
+    ],
+    "reponse": 0,
+    "explication": "Zeus l'a puni en l'enchaînant à un rocher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prom%C3%A9th%C3%A9e",
+    "verif": [
+      "feu"
+    ]
+  },
+  {
+    "id": "myt-2-0014",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel titan porte la voûte du ciel sur ses épaules ?",
+    "choix": [
+      "Atlas",
+      "Prométhée",
+      "Hypérion"
+    ],
+    "reponse": 0,
+    "explication": "Un livre de cartes s'appelle un atlas en son honneur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atlas_(mythologie)",
+    "verif": [
+      "ciel"
+    ]
+  },
+  {
+    "id": "myt-2-0015",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le dieu grec de la guerre ?",
+    "choix": [
+      "Arès",
+      "Apollon",
+      "Hermès"
+    ],
+    "reponse": 0,
+    "explication": "Les Romains l'appelaient Mars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ar%C3%A8s",
+    "verif": [
+      "guerre"
+    ]
+  },
+  {
+    "id": "myt-2-0016",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu grec est le dieu du soleil, de la musique et des arts ?",
+    "choix": [
+      "Apollon",
+      "Hadès",
+      "Héphaïstos"
+    ],
+    "reponse": 0,
+    "explication": "Apollon joue de la lyre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apollon",
+    "verif": [
+      "lyre"
+    ]
+  },
+  {
+    "id": "myt-2-0017",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle déesse est la sœur jumelle d'Apollon, déesse de la chasse ?",
+    "choix": [
+      "Artémis",
+      "Athéna",
+      "Héra"
+    ],
+    "reponse": 0,
+    "explication": "Les Romains l'appelaient Diane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Art%C3%A9mis",
+    "verif": [
+      "chasse"
+    ]
+  },
+  {
+    "id": "myt-2-0018",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu forgeron fabrique les armes des dieux ?",
+    "choix": [
+      "Héphaïstos",
+      "Hermès",
+      "Dionysos"
+    ],
+    "reponse": 0,
+    "explication": "Sa forge serait sous un volcan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9pha%C3%AFstos",
+    "verif": [
+      "forge"
+    ]
+  },
+  {
+    "id": "myt-2-0019",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle déesse est la femme de Zeus ?",
+    "choix": [
+      "Héra",
+      "Athéna",
+      "Aphrodite"
+    ],
+    "reponse": 0,
+    "explication": "Héra est la déesse du mariage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9ra",
+    "verif": [
+      "mariage"
+    ]
+  },
+  {
+    "id": "myt-2-0020",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom romain de Zeus ?",
+    "choix": [
+      "Jupiter",
+      "Mars",
+      "Neptune"
+    ],
+    "reponse": 0,
+    "explication": "La planète Jupiter porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jupiter_(mythologie)",
+    "verif": [
+      "Zeus"
+    ]
+  },
+  {
+    "id": "myt-2-0021",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le nom romain de Poséidon ?",
+    "choix": [
+      "Neptune",
+      "Pluton",
+      "Vulcain"
+    ],
+    "reponse": 0,
+    "explication": "La planète Neptune, bleue comme la mer, porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neptune_(mythologie)",
+    "verif": [
+      "Poséidon"
+    ]
+  },
+  {
+    "id": "myt-2-0022",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle ville a été prise grâce au cheval de bois ?",
+    "choix": [
+      "Troie",
+      "Athènes",
+      "Rome"
+    ],
+    "reponse": 0,
+    "explication": "La guerre de Troie a duré dix ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_Troie",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "myt-2-0023",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelles créatures chantaient pour attirer les marins sur les rochers ?",
+    "choix": [
+      "Les sirènes",
+      "Les nymphes",
+      "Les muses"
+    ],
+    "reponse": 0,
+    "explication": "Ulysse s'est fait attacher au mât pour les écouter sans danger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sir%C3%A8ne_(mythologie_grecque)",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-2-0024",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le bateau de Jason ?",
+    "choix": [
+      "L'Argo",
+      "Le Nautilus",
+      "Le Titanic"
+    ],
+    "reponse": 0,
+    "explication": "Ses marins sont les Argonautes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argo_(mythologie)",
+    "verif": [
+      "Argonautes"
+    ]
+  },
+  {
+    "id": "myt-2-0025",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu égyptien a une tête de faucon ?",
+    "choix": [
+      "Horus",
+      "Anubis",
+      "Bastet"
+    ],
+    "reponse": 0,
+    "explication": "L'œil d'Horus est un symbole de protection.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horus",
+    "verif": [
+      "faucon"
+    ]
+  },
+  {
+    "id": "myt-2-0026",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne a une tête de chat ?",
+    "choix": [
+      "Bastet",
+      "Isis",
+      "Sekhmet"
+    ],
+    "reponse": 0,
+    "explication": "Bastet protège la maison et les femmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bastet",
+    "verif": [
+      "chat"
+    ]
+  },
+  {
+    "id": "myt-2-0027",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où les guerriers vikings morts au combat allaient-ils ?",
+    "choix": [
+      "Au Valhalla",
+      "Au paradis des chats",
+      "Sur l'Olympe"
+    ],
+    "reponse": 0,
+    "explication": "Le Valhalla est le grand palais d'Odin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valhalla",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-2-0028",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelles guerrières choisissent les héros morts pour le Valhalla ?",
+    "choix": [
+      "Les Valkyries",
+      "Les Amazones",
+      "Les Muses"
+    ],
+    "reponse": 0,
+    "explication": "Les Valkyries chevauchent au-dessus des champs de bataille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valkyrie",
+    "verif": [
+      "Valhalla"
+    ]
+  },
+  {
+    "id": "myt-2-0029",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel pont arc-en-ciel relie la Terre au monde des dieux nordiques ?",
+    "choix": [
+      "Bifröst",
+      "Asgard",
+      "Midgard"
+    ],
+    "reponse": 0,
+    "explication": "Bifröst est gardé par le dieu Heimdall.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bifr%C3%B6st",
+    "verif": [
+      "arc-en-ciel"
+    ]
+  },
+  {
+    "id": "myt-2-0030",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le monde des dieux nordiques ?",
+    "choix": [
+      "Asgard",
+      "Midgard",
+      "L'Olympe"
+    ],
+    "reponse": 0,
+    "explication": "Midgard est le monde des humains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asgard",
+    "verif": [
+      "Ases"
+    ]
+  },
+  {
+    "id": "myt-2-0031",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel roi changeait en or tout ce qu'il touchait ?",
+    "choix": [
+      "Midas",
+      "Minos",
+      "Priam"
+    ],
+    "reponse": 0,
+    "explication": "Même sa nourriture devenait de l'or !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Midas",
+    "verif": [
+      "or"
+    ]
+  },
+  {
+    "id": "myt-2-0032",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle créature a un corps de lion et des ailes et une tête d'aigle ?",
+    "choix": [
+      "Le griffon",
+      "La chimère",
+      "Le sphinx"
+    ],
+    "reponse": 0,
+    "explication": "Le griffon garde souvent des trésors.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Griffon",
+    "verif": [
+      "aigle"
+    ]
+  },
+  {
+    "id": "myt-2-0033",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quels êtres de la forêt, amis de Dionysos, ont des pattes de bouc ?",
+    "choix": [
+      "Les satyres",
+      "Les elfes",
+      "Les nains"
+    ],
+    "reponse": 0,
+    "explication": "Le dieu Pan est aussi mi-homme, mi-chèvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satyre",
+    "verif": [
+      "bouc"
+    ]
+  },
+  {
+    "id": "myt-2-0034",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le dieu grec des bergers, mi-homme, mi-bouc, qui joue de la flûte ?",
+    "choix": [
+      "Pan",
+      "Hermès",
+      "Dionysos"
+    ],
+    "reponse": 0,
+    "explication": "Le mot « panique » vient de son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pan_(mythologie)",
+    "verif": [
+      "panique"
+    ]
+  },
+  {
+    "id": "myt-2-0035",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel héros grec a dû rapporter les pommes d'or du jardin des Hespérides ?",
+    "choix": [
+      "Hercule",
+      "Ulysse",
+      "Jason"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un de ses douze travaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jardin_des_Hesp%C3%A9rides",
+    "verif": [
+      "Héraclès"
+    ]
+  },
+  {
+    "id": "myt-2-0036",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Zeus, Poséidon et Hadès sont frères.",
+    "reponse": true,
+    "explication": "Ce sont tous trois des enfants de Cronos et Rhéa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "Cronos"
+    ]
+  },
+  {
+    "id": "myt-2-0037",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Odin a deux corbeaux qui lui racontent ce qui se passe dans le monde.",
+    "reponse": true,
+    "explication": "Ils s'appellent Hugin et Munin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odin",
+    "verif": [
+      "corbeaux"
+    ]
+  },
+  {
+    "id": "myt-2-0038",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Minotaure vivait en Égypte.",
+    "reponse": false,
+    "explication": "Il vivait dans le labyrinthe de Crète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minotaure",
+    "verif": [
+      "Crète"
+    ]
+  },
+  {
+    "id": "myt-2-0039",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le mot « panique » vient du dieu Pan.",
+    "reponse": true,
+    "explication": "Pan pouvait provoquer une peur soudaine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pan_(mythologie)",
+    "verif": [
+      "panique"
+    ]
+  },
+  {
+    "id": "myt-2-0040",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Pégase est né de Méduse.",
+    "reponse": true,
+    "explication": "Il a jailli du cou de Méduse quand Persée lui a coupé la tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase",
+    "verif": [
+      "Méduse"
+    ]
+  },
+  {
+    "id": "myt-2-0041",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Combien de têtes avait l'Hydre de Lerne selon la version la plus courante ?",
+    "reponse": "9",
+    "variantes": [
+      "neuf"
+    ],
+    "explication": "On lui compte souvent neuf têtes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne",
+    "verif": [
+      "neuf"
+    ]
+  },
+  {
+    "id": "myt-2-0042",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Quel est le nom grec d'Hercule ?",
+    "reponse": "Héraclès",
+    "variantes": [
+      "Heracles"
+    ],
+    "explication": "Hercule est son nom romain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9racl%C3%A8s",
+    "verif": [
+      "Hercule"
+    ]
+  },
+  {
+    "id": "myt-2-0043",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "saisie",
+    "question": "Comment s'appelle le chien à trois têtes gardien des Enfers ?",
+    "reponse": "Cerbère",
+    "explication": "Hercule l'a ramené sur Terre lors de son dernier travail.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re",
+    "verif": [
+      "Enfers"
+    ]
+  },
+  {
+    "id": "myt-2-0044",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle reine grecque était si belle que son enlèvement a causé la guerre de Troie ?",
+    "choix": [
+      "Hélène",
+      "Pénélope",
+      "Andromaque"
+    ],
+    "reponse": 0,
+    "explication": "Hélène a été emmenée à Troie par Pâris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_(mythologie)",
+    "verif": [
+      "Pâris"
+    ]
+  },
+  {
+    "id": "myt-2-0045",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel prince troyen a enlevé Hélène ?",
+    "choix": [
+      "Pâris",
+      "Hector",
+      "Énée"
+    ],
+    "reponse": 0,
+    "explication": "Pâris était un fils du roi Priam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A2ris",
+    "verif": [
+      "Hélène"
+    ]
+  },
+  {
+    "id": "myt-2-0046",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le dieu égyptien des morts, souvent représenté en momie verte ?",
+    "choix": [
+      "Osiris",
+      "Horus",
+      "Seth"
+    ],
+    "reponse": 0,
+    "explication": "Osiris règne sur le monde des morts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Osiris",
+    "verif": [
+      "morts"
+    ]
+  },
+  {
+    "id": "myt-2-0047",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle déesse grecque des moissons est la mère de Perséphone ?",
+    "choix": [
+      "Déméter",
+      "Héra",
+      "Hestia"
+    ],
+    "reponse": 0,
+    "explication": "Quand sa fille est aux Enfers, c'est l'hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9m%C3%A9ter",
+    "verif": [
+      "Perséphone"
+    ]
+  },
+  {
+    "id": "myt-2-0048",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel serpent géant entoure le monde des humains chez les Vikings ?",
+    "choix": [
+      "Jörmungand",
+      "Fáfnir",
+      "Níðhöggr"
+    ],
+    "reponse": 0,
+    "explication": "Il est si grand qu'il se mord la queue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J%C3%B6rmungandr",
+    "verif": [
+      "queue"
+    ]
+  },
+  {
+    "id": "myt-2-0049",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans la mythologie grecque, comment s'appellent les neuf déesses des arts ?",
+    "choix": [
+      "Les Muses",
+      "Les Grâces",
+      "Les Parques"
+    ],
+    "reponse": 0,
+    "explication": "Le mot « musique » vient des Muses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muses",
+    "verif": [
+      "neuf"
+    ]
+  },
+  {
+    "id": "myt-2-0050",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel grand loup doit dévorer Odin à la fin du monde viking ?",
+    "choix": [
+      "Fenrir",
+      "Sleipnir",
+      "Ratatosk"
+    ],
+    "reponse": 0,
+    "explication": "Fenrir est un fils de Loki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fenrir",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-3-0001",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom du cheval à huit pattes d'Odin ?",
+    "choix": [
+      "Sleipnir",
+      "Pégase",
+      "Fenrir",
+      "Bucéphale"
+    ],
+    "reponse": 0,
+    "explication": "Sleipnir est le plus rapide des chevaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sleipnir",
+    "verif": [
+      "huit"
+    ]
+  },
+  {
+    "id": "myt-3-0002",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la fin du monde dans la mythologie nordique ?",
+    "choix": [
+      "Le Ragnarök",
+      "L'Apocalypse",
+      "Le Déluge",
+      "L'Armageddon"
+    ],
+    "reponse": 0,
+    "explication": "Pendant le Ragnarök, les dieux affrontent les géants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
+    "verif": [
+      "géants"
+    ]
+  },
+  {
+    "id": "myt-3-0003",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel poète grec a raconté la guerre de Troie et le retour d'Ulysse ?",
+    "choix": [
+      "Homère",
+      "Platon",
+      "Ésope",
+      "Sophocle"
+    ],
+    "reponse": 0,
+    "explication": "On lui attribue l'Iliade et l'Odyssée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hom%C3%A8re",
+    "verif": [
+      "Iliade"
+    ]
+  },
+  {
+    "id": "myt-3-0004",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel livre raconte le long voyage d'Ulysse ?",
+    "choix": [
+      "L'Odyssée",
+      "L'Iliade",
+      "L'Énéide",
+      "Les Métamorphoses"
+    ],
+    "reponse": 0,
+    "explication": "L'Odyssée est attribuée à Homère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odyss%C3%A9e",
+    "verif": [
+      "Homère"
+    ]
+  },
+  {
+    "id": "myt-3-0005",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros troyen, fils d'Aphrodite, est l'ancêtre légendaire des Romains ?",
+    "choix": [
+      "Énée",
+      "Hector",
+      "Pâris",
+      "Priam"
+    ],
+    "reponse": 0,
+    "explication": "Virgile raconte son voyage dans l'Énéide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89n%C3%A9e",
+    "verif": [
+      "Énéide"
+    ]
+  },
+  {
+    "id": "myt-3-0006",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels jumeaux ont, selon la légende, fondé Rome ?",
+    "choix": [
+      "Romulus et Rémus",
+      "Castor et Pollux",
+      "Apollon et Artémis",
+      "Caïn et Abel"
+    ],
+    "reponse": 0,
+    "explication": "Ils auraient été nourris par une louve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Romulus_et_R%C3%A9mus",
+    "verif": [
+      "louve"
+    ]
+  },
+  {
+    "id": "myt-3-0007",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal a nourri Romulus et Rémus ?",
+    "choix": [
+      "Une louve",
+      "Une ourse",
+      "Une chèvre",
+      "Une lionne"
+    ],
+    "reponse": 0,
+    "explication": "La Louve du Capitole est le symbole de Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louve_capitoline",
+    "verif": [
+      "louve"
+    ]
+  },
+  {
+    "id": "myt-3-0008",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros troyen, fils de Priam, est tué par Achille ?",
+    "choix": [
+      "Hector",
+      "Pâris",
+      "Énée",
+      "Patrocle"
+    ],
+    "reponse": 0,
+    "explication": "Achille voulait venger la mort de son ami Patrocle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hector",
+    "verif": [
+      "Achille"
+    ]
+  },
+  {
+    "id": "myt-3-0009",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros a nettoyé les écuries d'Augias en détournant deux fleuves ?",
+    "choix": [
+      "Hercule",
+      "Thésée",
+      "Jason",
+      "Persée"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des douze travaux d'Héraclès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89curies_d'Augias",
+    "verif": [
+      "fleuves"
+    ]
+  },
+  {
+    "id": "myt-3-0010",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Pourquoi le roi Midas avait-il des oreilles d'âne ?",
+    "choix": [
+      "Apollon l'a puni pour avoir préféré la musique de Pan",
+      "Il était né ainsi",
+      "Il avait mangé une pomme magique",
+      "Zeus voulait l'aider à entendre"
+    ],
+    "reponse": 0,
+    "explication": "Midas avait jugé la flûte de Pan meilleure que la lyre d'Apollon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Midas",
+    "verif": [
+      "Apollon"
+    ]
+  },
+  {
+    "id": "myt-3-0011",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel musicien est descendu aux Enfers pour ramener sa femme Eurydice ?",
+    "choix": [
+      "Orphée",
+      "Apollon",
+      "Ulysse",
+      "Thésée"
+    ],
+    "reponse": 0,
+    "explication": "Il ne devait pas se retourner, mais il l'a fait et l'a perdue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orph%C3%A9e",
+    "verif": [
+      "Eurydice"
+    ]
+  },
+  {
+    "id": "myt-3-0012",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel passeur fait traverser le fleuve des Enfers aux morts ?",
+    "choix": [
+      "Charon",
+      "Cerbère",
+      "Hermès",
+      "Minos"
+    ],
+    "reponse": 0,
+    "explication": "On plaçait une pièce dans la bouche des morts pour le payer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charon_(mythologie)",
+    "verif": [
+      "obole"
+    ]
+  },
+  {
+    "id": "myt-3-0013",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le fleuve des Enfers qu'on traverse dans la barque de Charon ?",
+    "choix": [
+      "Le Styx",
+      "Le Nil",
+      "Le Tibre",
+      "La Seine"
+    ],
+    "reponse": 0,
+    "explication": "On cite souvent le Styx ou l'Achéron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Styx",
+    "verif": [
+      "Enfers"
+    ]
+  },
+  {
+    "id": "myt-3-0014",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel fleuve Achille a-t-il été plongé bébé pour devenir invulnérable ?",
+    "choix": [
+      "Le Styx",
+      "Le Nil",
+      "Le Rhin",
+      "Le Tigre"
+    ],
+    "reponse": 0,
+    "explication": "Sa mère Thétis le tenait par le talon, qui n'a pas été touché.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille",
+    "verif": [
+      "Styx"
+    ]
+  },
+  {
+    "id": "myt-3-0015",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros a voyagé avec les Argonautes pour chercher la Toison d'or ?",
+    "choix": [
+      "Jason",
+      "Ulysse",
+      "Persée",
+      "Achille"
+    ],
+    "reponse": 0,
+    "explication": "Jason a été aidé par la magicienne Médée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jason",
+    "verif": [
+      "Toison d'or"
+    ]
+  },
+  {
+    "id": "myt-3-0016",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel monstre avait une tête de lion, un corps de chèvre et une queue de serpent ?",
+    "choix": [
+      "La Chimère",
+      "Le Sphinx",
+      "L'Hydre",
+      "Le griffon"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été vaincue par Bellérophon monté sur Pégase.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_(mythologie)",
+    "verif": [
+      "Bellérophon"
+    ]
+  },
+  {
+    "id": "myt-3-0017",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle énigme posait le Sphinx de Thèbes ?",
+    "choix": [
+      "Qui marche à quatre pattes le matin, à deux le midi et à trois le soir ?",
+      "Qu'est-ce qui est jaune et qui attend ?",
+      "Combien de grains de sable dans la mer ?",
+      "Qui est le plus fort des dieux ?"
+    ],
+    "reponse": 0,
+    "explication": "Œdipe a trouvé la réponse : l'homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sphinx",
+    "verif": [
+      "Œdipe"
+    ]
+  },
+  {
+    "id": "myt-3-0018",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros a résolu l'énigme du Sphinx ?",
+    "choix": [
+      "Œdipe",
+      "Thésée",
+      "Persée",
+      "Jason"
+    ],
+    "reponse": 0,
+    "explication": "La réponse était « l'homme ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%92dipe",
+    "verif": [
+      "Sphinx"
+    ]
+  },
+  {
+    "id": "myt-3-0019",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne, épouse d'Osiris, a reconstitué son corps ?",
+    "choix": [
+      "Isis",
+      "Bastet",
+      "Hathor",
+      "Nout"
+    ],
+    "reponse": 0,
+    "explication": "Isis est la mère d'Horus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Isis",
+    "verif": [
+      "Osiris"
+    ]
+  },
+  {
+    "id": "myt-3-0020",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu égyptien a tué son frère Osiris ?",
+    "choix": [
+      "Seth",
+      "Horus",
+      "Râ",
+      "Thot"
+    ],
+    "reponse": 0,
+    "explication": "Seth est le dieu du désert et du chaos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Seth",
+    "verif": [
+      "Osiris"
+    ]
+  },
+  {
+    "id": "myt-3-0021",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu égyptien à tête d'ibis est le dieu de l'écriture ?",
+    "choix": [
+      "Thot",
+      "Anubis",
+      "Ptah",
+      "Sobek"
+    ],
+    "reponse": 0,
+    "explication": "Thot est aussi le dieu du savoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thot",
+    "verif": [
+      "ibis"
+    ]
+  },
+  {
+    "id": "myt-3-0022",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu égyptien a une tête de crocodile ?",
+    "choix": [
+      "Sobek",
+      "Horus",
+      "Khnoum",
+      "Amon"
+    ],
+    "reponse": 0,
+    "explication": "Sobek était adoré près du Nil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sobek",
+    "verif": [
+      "crocodile"
+    ]
+  },
+  {
+    "id": "myt-3-0023",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quoi pesait-on le cœur des morts dans l'Égypte ancienne ?",
+    "choix": [
+      "Une balance, face à une plume",
+      "Une pierre",
+      "Un œuf d'or",
+      "La main d'Anubis"
+    ],
+    "reponse": 0,
+    "explication": "La plume représentait Maât, la vérité et la justice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ma%C3%A2t",
+    "verif": [
+      "plume"
+    ]
+  },
+  {
+    "id": "myt-3-0024",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu nordique garde le pont Bifröst ?",
+    "choix": [
+      "Heimdall",
+      "Thor",
+      "Baldr",
+      "Tyr"
+    ],
+    "reponse": 0,
+    "explication": "Heimdall sonnera du cor au début du Ragnarök.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heimdall",
+    "verif": [
+      "Bifröst"
+    ]
+  },
+  {
+    "id": "myt-3-0025",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu nordique a perdu une main dans la gueule du loup Fenrir ?",
+    "choix": [
+      "Tyr",
+      "Odin",
+      "Thor",
+      "Loki"
+    ],
+    "reponse": 0,
+    "explication": "Tyr a mis sa main dans la gueule de Fenrir pour qu'il se laisse attacher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%BDr",
+    "verif": [
+      "Fenrir"
+    ]
+  },
+  {
+    "id": "myt-3-0026",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jour de la semaine porte en anglais le nom de Thor ?",
+    "choix": [
+      "Thursday (jeudi)",
+      "Tuesday (mardi)",
+      "Friday (vendredi)",
+      "Sunday (dimanche)"
+    ],
+    "reponse": 0,
+    "explication": "Thursday veut dire « jour de Thor ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "Thursday"
+    ]
+  },
+  {
+    "id": "myt-3-0027",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jour de la semaine porte en français le nom du dieu romain Mars ?",
+    "choix": [
+      "Mardi",
+      "Mercredi",
+      "Jeudi",
+      "Lundi"
+    ],
+    "reponse": 0,
+    "explication": "Mardi vient de « Martis dies », le jour de Mars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mardi",
+    "verif": [
+      "Mars"
+    ]
+  },
+  {
+    "id": "myt-3-0028",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel jour de la semaine porte le nom de Mercure ?",
+    "choix": [
+      "Mercredi",
+      "Mardi",
+      "Vendredi",
+      "Samedi"
+    ],
+    "reponse": 0,
+    "explication": "Mercredi vient de « Mercurii dies ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mercredi",
+    "verif": [
+      "Mercure"
+    ]
+  },
+  {
+    "id": "myt-3-0029",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom romain d'Aphrodite ?",
+    "choix": [
+      "Vénus",
+      "Junon",
+      "Minerve",
+      "Diane"
+    ],
+    "reponse": 0,
+    "explication": "La planète Vénus, très brillante, porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(mythologie)",
+    "verif": [
+      "Aphrodite"
+    ]
+  },
+  {
+    "id": "myt-3-0030",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom romain d'Athéna ?",
+    "choix": [
+      "Minerve",
+      "Vénus",
+      "Junon",
+      "Cérès"
+    ],
+    "reponse": 0,
+    "explication": "Minerve est la déesse de la sagesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minerve",
+    "verif": [
+      "Athéna"
+    ]
+  },
+  {
+    "id": "myt-3-0031",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom romain d'Hermès ?",
+    "choix": [
+      "Mercure",
+      "Mars",
+      "Vulcain",
+      "Saturne"
+    ],
+    "reponse": 0,
+    "explication": "La planète la plus rapide porte le nom du messager des dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mercure_(mythologie)",
+    "verif": [
+      "Hermès"
+    ]
+  },
+  {
+    "id": "myt-3-0032",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le nom romain d'Hadès ?",
+    "choix": [
+      "Pluton",
+      "Saturne",
+      "Janus",
+      "Neptune"
+    ],
+    "reponse": 0,
+    "explication": "Pluton règne sur les Enfers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pluton_(mythologie)",
+    "verif": [
+      "Hadès"
+    ]
+  },
+  {
+    "id": "myt-3-0033",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu romain à deux visages a donné son nom au mois de janvier ?",
+    "choix": [
+      "Janus",
+      "Jupiter",
+      "Junon",
+      "Mars"
+    ],
+    "reponse": 0,
+    "explication": "Janus regarde à la fois le passé et l'avenir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Janus",
+    "verif": [
+      "janvier"
+    ]
+  },
+  {
+    "id": "myt-3-0034",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle princesse de Crète est la fille du roi Minos ?",
+    "choix": [
+      "Ariane",
+      "Médée",
+      "Europe",
+      "Andromaque"
+    ],
+    "reponse": 0,
+    "explication": "Ariane a aidé Thésée avec son fil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ariane_(mythologie)",
+    "verif": [
+      "Minos"
+    ]
+  },
+  {
+    "id": "myt-3-0035",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle princesse a été enlevée par Zeus changé en taureau, et a donné son nom à un continent ?",
+    "choix": [
+      "Europe",
+      "Asie",
+      "Afrique",
+      "Libye"
+    ],
+    "reponse": 0,
+    "explication": "Zeus l'a emmenée en Crète sur son dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Europe_(fille_d'Ag%C3%A9nor)",
+    "verif": [
+      "taureau"
+    ]
+  },
+  {
+    "id": "myt-3-0036",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Hestia est la déesse grecque du foyer.",
+    "reponse": true,
+    "explication": "Elle veille sur le feu de la maison.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hestia",
+    "verif": [
+      "foyer"
+    ]
+  },
+  {
+    "id": "myt-3-0037",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans l'Odyssée, Ulysse se bouche les oreilles avec de la cire pour ne pas entendre les sirènes.",
+    "reponse": false,
+    "explication": "Ce sont ses marins qui ont de la cire ; Ulysse se fait attacher au mât pour les écouter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sir%C3%A8ne_(mythologie_grecque)",
+    "verif": [
+      "mât",
+      "cire"
+    ]
+  },
+  {
+    "id": "myt-3-0038",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le Valhalla est le palais d'Odin.",
+    "reponse": true,
+    "explication": "Il accueille les guerriers morts au combat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valhalla",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-3-0039",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans la mythologie égyptienne, Râ traversait le ciel dans une barque.",
+    "reponse": true,
+    "explication": "La barque solaire de Râ voyageait le jour dans le ciel et la nuit dans le monde souterrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%AA",
+    "verif": [
+      "barque"
+    ]
+  },
+  {
+    "id": "myt-3-0040",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Romulus a fondé Athènes.",
+    "reponse": false,
+    "explication": "Selon la légende, il a fondé Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Romulus_et_R%C3%A9mus",
+    "verif": [
+      "Rome"
+    ]
+  },
+  {
+    "id": "myt-3-0041",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quelle épopée d'Homère raconte la guerre de Troie ?",
+    "reponse": "L'Iliade",
+    "variantes": [
+      "Iliade"
+    ],
+    "explication": "Iliade vient d'Ilion, l'autre nom de Troie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iliade",
+    "verif": [
+      "Troie"
+    ]
+  },
+  {
+    "id": "myt-3-0042",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Quel est le nom romain d'Arès ?",
+    "reponse": "Mars",
+    "explication": "La planète rouge porte le nom du dieu de la guerre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mars_(mythologie)",
+    "verif": [
+      "Arès"
+    ]
+  },
+  {
+    "id": "myt-3-0043",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "saisie",
+    "question": "Comment s'appelle le monde des humains dans la mythologie nordique ?",
+    "reponse": "Midgard",
+    "variantes": [
+      "Midgardr"
+    ],
+    "explication": "Midgard est entouré par le serpent Jörmungand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Midgard",
+    "verif": [
+      "humains"
+    ]
+  },
+  {
+    "id": "myt-3-0044",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros grec a dompté Pégase ?",
+    "choix": [
+      "Bellérophon",
+      "Persée",
+      "Thésée",
+      "Achille"
+    ],
+    "reponse": 0,
+    "explication": "Athéna lui a donné une bride d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bell%C3%A9rophon",
+    "verif": [
+      "Pégase"
+    ]
+  },
+  {
+    "id": "myt-3-0045",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel roi de Crète a fait construire le labyrinthe ?",
+    "choix": [
+      "Minos",
+      "Midas",
+      "Priam",
+      "Agamemnon"
+    ],
+    "reponse": 0,
+    "explication": "Il y a enfermé le Minotaure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minos",
+    "verif": [
+      "labyrinthe"
+    ]
+  },
+  {
+    "id": "myt-3-0046",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle magicienne retient Ulysse sept ans sur son île ?",
+    "choix": [
+      "Calypso",
+      "Circé",
+      "Médée",
+      "Nausicaa"
+    ],
+    "reponse": 0,
+    "explication": "Calypso était une nymphe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calypso",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-3-0047",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel chien d'Ulysse le reconnaît à son retour, après vingt ans ?",
+    "choix": [
+      "Argos",
+      "Cerbère",
+      "Laelaps",
+      "Orthos"
+    ],
+    "reponse": 0,
+    "explication": "Le vieux chien remue la queue puis meurt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argos_(chien_d'Ulysse)",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-3-0048",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel héros grec portait des sandales ailées et un casque d'invisibilité contre Méduse ?",
+    "choix": [
+      "Persée",
+      "Thésée",
+      "Jason",
+      "Ulysse"
+    ],
+    "reponse": 0,
+    "explication": "Les dieux lui avaient prêté ces objets magiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e",
+    "verif": [
+      "sandales"
+    ]
+  },
+  {
+    "id": "myt-3-0049",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle princesse Persée a-t-il sauvée d'un monstre marin ?",
+    "choix": [
+      "Andromède",
+      "Ariane",
+      "Hélène",
+      "Danaé"
+    ],
+    "reponse": 0,
+    "explication": "Andromède était enchaînée à un rocher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Androm%C3%A8de",
+    "verif": [
+      "Persée"
+    ]
+  },
+  {
+    "id": "myt-3-0050",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dieu égyptien a une tête de bélier et était adoré à Thèbes ?",
+    "choix": [
+      "Amon",
+      "Anubis",
+      "Bès",
+      "Atoum"
+    ],
+    "reponse": 0,
+    "explication": "Amon a été associé à Râ sous le nom d'Amon-Râ.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amon",
+    "verif": [
+      "bélier"
+    ]
+  },
+  {
+    "id": "myt-4-0001",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel titan, père de Zeus, dévorait ses enfants ?",
+    "choix": [
+      "Cronos",
+      "Ouranos",
+      "Atlas",
+      "Hypérion"
+    ],
+    "reponse": 0,
+    "explication": "Rhéa a sauvé Zeus en donnant à Cronos une pierre emmaillotée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cronos",
+    "verif": [
+      "Rhéa"
+    ]
+  },
+  {
+    "id": "myt-4-0002",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel est le nom romain de Cronos ?",
+    "choix": [
+      "Saturne",
+      "Jupiter",
+      "Uranus",
+      "Janus"
+    ],
+    "reponse": 0,
+    "explication": "La planète aux anneaux porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saturne_(mythologie)",
+    "verif": [
+      "Cronos"
+    ]
+  },
+  {
+    "id": "myt-4-0003",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle est l'arme de Persée contre Méduse, en plus de son épée ?",
+    "choix": [
+      "Un bouclier poli comme un miroir",
+      "Un arc d'argent",
+      "Une lance de feu",
+      "Un filet magique"
+    ],
+    "reponse": 0,
+    "explication": "Il regardait Méduse dans le reflet pour ne pas être pétrifié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e",
+    "verif": [
+      "bouclier"
+    ]
+  },
+  {
+    "id": "myt-4-0004",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi grec a dirigé l'armée des Achéens pendant la guerre de Troie ?",
+    "choix": [
+      "Agamemnon",
+      "Ménélas",
+      "Priam",
+      "Nestor"
+    ],
+    "reponse": 0,
+    "explication": "Agamemnon était roi de Mycènes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Agamemnon",
+    "verif": [
+      "Mycènes"
+    ]
+  },
+  {
+    "id": "myt-4-0005",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel était le roi de Troie pendant la guerre ?",
+    "choix": [
+      "Priam",
+      "Hector",
+      "Agamemnon",
+      "Minos"
+    ],
+    "reponse": 0,
+    "explication": "Priam était le père d'Hector et de Pâris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Priam",
+    "verif": [
+      "Troie"
+    ]
+  },
+  {
+    "id": "myt-4-0006",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle prophétesse troyenne disait la vérité sans jamais être crue ?",
+    "choix": [
+      "Cassandre",
+      "Andromaque",
+      "Hécube",
+      "La Pythie"
+    ],
+    "reponse": 0,
+    "explication": "Apollon l'avait condamnée à ne pas être crue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cassandre",
+    "verif": [
+      "Apollon"
+    ]
+  },
+  {
+    "id": "myt-4-0007",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi est condamné à pousser un rocher jusqu'en haut d'une colline, éternellement ?",
+    "choix": [
+      "Sisyphe",
+      "Tantale",
+      "Ixion",
+      "Prométhée"
+    ],
+    "reponse": 0,
+    "explication": "Le rocher redescend toujours avant d'arriver en haut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sisyphe",
+    "verif": [
+      "rocher"
+    ]
+  },
+  {
+    "id": "myt-4-0008",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi, puni aux Enfers, ne peut jamais boire ni manger ce qui est à portée de main ?",
+    "choix": [
+      "Tantale",
+      "Sisyphe",
+      "Midas",
+      "Minos"
+    ],
+    "reponse": 0,
+    "explication": "Il a donné le « supplice de Tantale ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tantale",
+    "verif": [
+      "supplice"
+    ]
+  },
+  {
+    "id": "myt-4-0009",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel oiseau dévorait chaque jour le foie de Prométhée ?",
+    "choix": [
+      "Un aigle",
+      "Un corbeau",
+      "Un vautour noir",
+      "Un hibou"
+    ],
+    "reponse": 0,
+    "explication": "Le foie repoussait chaque nuit ; Héraclès a libéré Prométhée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prom%C3%A9th%C3%A9e",
+    "verif": [
+      "aigle"
+    ]
+  },
+  {
+    "id": "myt-4-0010",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle sorcière, épouse de Jason, venait de Colchide ?",
+    "choix": [
+      "Médée",
+      "Circé",
+      "Calypso",
+      "Hécate"
+    ],
+    "reponse": 0,
+    "explication": "Médée a aidé Jason à prendre la Toison d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9d%C3%A9e",
+    "verif": [
+      "Colchide"
+    ]
+  },
+  {
+    "id": "myt-4-0011",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel oracle célèbre de la Grèce était consacré à Apollon ?",
+    "choix": [
+      "L'oracle de Delphes",
+      "L'oracle d'Olympie",
+      "L'oracle de Sparte",
+      "L'oracle de Rome"
+    ],
+    "reponse": 0,
+    "explication": "La Pythie y rendait les prophéties d'Apollon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oracle_de_Delphes",
+    "verif": [
+      "Pythie"
+    ]
+  },
+  {
+    "id": "myt-4-0012",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle devise était gravée au temple de Delphes ?",
+    "choix": [
+      "Connais-toi toi-même",
+      "Je pense donc je suis",
+      "Carpe diem",
+      "Veni, vidi, vici"
+    ],
+    "reponse": 0,
+    "explication": "« Gnothi seauton » : connais-toi toi-même.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Connais-toi_toi-m%C3%AAme",
+    "verif": [
+      "Delphes"
+    ]
+  },
+  {
+    "id": "myt-4-0013",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Qui sont les trois Moires (les Parques chez les Romains) ?",
+    "choix": [
+      "Les déesses du destin qui filent la vie",
+      "Les gardiennes des Enfers",
+      "Les filles de Poséidon",
+      "Les servantes d'Aphrodite"
+    ],
+    "reponse": 0,
+    "explication": "L'une file, l'autre déroule, la dernière coupe le fil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moires",
+    "verif": [
+      "destin"
+    ]
+  },
+  {
+    "id": "myt-4-0014",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse grecque est la déesse de la victoire, souvent représentée ailée ?",
+    "choix": [
+      "Niké",
+      "Iris",
+      "Éos",
+      "Tyché"
+    ],
+    "reponse": 0,
+    "explication": "Une célèbre statue, la Victoire de Samothrace, la représente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nik%C3%A9",
+    "verif": [
+      "victoire"
+    ]
+  },
+  {
+    "id": "myt-4-0015",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse grecque est la messagère représentée par l'arc-en-ciel ?",
+    "choix": [
+      "Iris",
+      "Niké",
+      "Héra",
+      "Éos"
+    ],
+    "reponse": 0,
+    "explication": "Iris a donné son nom à la partie colorée de l'œil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iris_(mythologie)",
+    "verif": [
+      "arc-en-ciel"
+    ]
+  },
+  {
+    "id": "myt-4-0016",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu nordique, aimé de tous, est tué par une flèche de gui ?",
+    "choix": [
+      "Baldr",
+      "Freyr",
+      "Heimdall",
+      "Njörd"
+    ],
+    "reponse": 0,
+    "explication": "Loki a fait lancer le gui par l'aveugle Höd.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baldr",
+    "verif": [
+      "gui"
+    ]
+  },
+  {
+    "id": "myt-4-0017",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse nordique de l'amour a un char tiré par des chats ?",
+    "choix": [
+      "Freyja",
+      "Frigg",
+      "Hel",
+      "Sif"
+    ],
+    "reponse": 0,
+    "explication": "Le vendredi (Friday) porte peut-être son nom ou celui de Frigg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Freyja",
+    "verif": [
+      "chats"
+    ]
+  },
+  {
+    "id": "myt-4-0018",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse règne sur le royaume des morts chez les Vikings ?",
+    "choix": [
+      "Hel",
+      "Freyja",
+      "Frigg",
+      "Skadi"
+    ],
+    "reponse": 0,
+    "explication": "Hel est une fille de Loki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
+    "verif": [
+      "Loki"
+    ]
+  },
+  {
+    "id": "myt-4-0019",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appellent les recueils islandais qui racontent la mythologie nordique ?",
+    "choix": [
+      "Les Eddas",
+      "Les Védas",
+      "Les Sagas de Rome",
+      "Les Mabinogion"
+    ],
+    "reponse": 0,
+    "explication": "L'Edda poétique et l'Edda de Snorri Sturluson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edda",
+    "verif": [
+      "Snorri"
+    ]
+  },
+  {
+    "id": "myt-4-0020",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu de la mythologie hindoue a une tête d'éléphant ?",
+    "choix": [
+      "Ganesh",
+      "Shiva",
+      "Vishnou",
+      "Krishna"
+    ],
+    "reponse": 0,
+    "explication": "Ganesh est le dieu qui lève les obstacles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganesh",
+    "verif": [
+      "éléphant"
+    ]
+  },
+  {
+    "id": "myt-4-0021",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu hindou est souvent représenté dansant dans un cercle de flammes ?",
+    "choix": [
+      "Shiva",
+      "Brahma",
+      "Vishnou",
+      "Indra"
+    ],
+    "reponse": 0,
+    "explication": "Shiva Nataraja est le roi de la danse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shiva",
+    "verif": [
+      "Nataraja"
+    ]
+  },
+  {
+    "id": "myt-4-0022",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu aztèque est représenté en serpent à plumes ?",
+    "choix": [
+      "Quetzalcóatl",
+      "Huitzilopochtli",
+      "Tlaloc",
+      "Tezcatlipoca"
+    ],
+    "reponse": 0,
+    "explication": "Son nom signifie « serpent à plumes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quetzalc%C3%B3atl",
+    "verif": [
+      "serpent à plumes"
+    ]
+  },
+  {
+    "id": "myt-4-0023",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel roi de la mythologie mésopotamienne cherche l'immortalité dans la plus ancienne épopée connue ?",
+    "choix": [
+      "Gilgamesh",
+      "Hammurabi",
+      "Sargon",
+      "Nabuchodonosor"
+    ],
+    "reponse": 0,
+    "explication": "L'Épopée de Gilgamesh a plus de 4 000 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89pop%C3%A9e_de_Gilgamesh",
+    "verif": [
+      "immortalité"
+    ]
+  },
+  {
+    "id": "myt-4-0024",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse japonaise du soleil s'est cachée dans une grotte, plongeant le monde dans le noir ?",
+    "choix": [
+      "Amaterasu",
+      "Izanami",
+      "Inari",
+      "Benzaiten"
+    ],
+    "reponse": 0,
+    "explication": "Les dieux l'ont fait sortir en organisant une fête devant la grotte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amaterasu",
+    "verif": [
+      "grotte"
+    ]
+  },
+  {
+    "id": "myt-4-0025",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel héros celte irlandais est connu sous le nom de « chien de Culann » ?",
+    "choix": [
+      "Cúchulainn",
+      "Fionn mac Cumhaill",
+      "Merlin",
+      "Arthur"
+    ],
+    "reponse": 0,
+    "explication": "Il a tué le chien de garde du forgeron Culann et a pris sa place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%BAchulainn",
+    "verif": [
+      "Culann"
+    ]
+  },
+  {
+    "id": "myt-4-0026",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Zeus est né sur l'île de Crète, selon la tradition la plus répandue.",
+    "reponse": true,
+    "explication": "Sa mère Rhéa l'aurait caché dans une grotte de Crète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "Crète"
+    ]
+  },
+  {
+    "id": "myt-4-0027",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Achille est mort tué par une flèche de Pâris au talon.",
+    "reponse": true,
+    "explication": "Apollon aurait guidé la flèche de Pâris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille",
+    "verif": [
+      "Pâris"
+    ]
+  },
+  {
+    "id": "myt-4-0028",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Thor est le père d'Odin.",
+    "reponse": false,
+    "explication": "C'est l'inverse : Odin est le père de Thor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "Odin"
+    ]
+  },
+  {
+    "id": "myt-4-0029",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Dans la mythologie grecque, Gaïa est la Terre-mère.",
+    "reponse": true,
+    "explication": "Gaïa est la Terre personnifiée, mère des Titans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ga%C3%AFa",
+    "verif": [
+      "Terre"
+    ]
+  },
+  {
+    "id": "myt-4-0030",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "vf",
+    "question": "Le dieu romain Vulcain correspond à l'Héphaïstos grec.",
+    "reponse": true,
+    "explication": "Le mot « volcan » vient de Vulcain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vulcain_(mythologie)",
+    "verif": [
+      "Héphaïstos"
+    ]
+  },
+  {
+    "id": "myt-4-0031",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le nom de l'épopée de Virgile qui raconte le voyage d'Énée ?",
+    "reponse": "L'Énéide",
+    "variantes": [
+      "Eneide",
+      "Énéide"
+    ],
+    "explication": "Virgile l'a écrite sous l'empereur Auguste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89n%C3%A9ide",
+    "verif": [
+      "Virgile"
+    ]
+  },
+  {
+    "id": "myt-4-0032",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Comment s'appelle la femme d'Hadès, reine des Enfers ?",
+    "reponse": "Perséphone",
+    "variantes": [
+      "Proserpine"
+    ],
+    "explication": "Elle passe une partie de l'année aux Enfers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9phone",
+    "verif": [
+      "Hadès"
+    ]
+  },
+  {
+    "id": "myt-4-0033",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "saisie",
+    "question": "Quel est le nom du dieu grec du sommeil ?",
+    "reponse": "Hypnos",
+    "explication": "Il a donné le mot « hypnose ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypnos",
+    "verif": [
+      "sommeil"
+    ]
+  },
+  {
+    "id": "myt-4-0034",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu grec des rêves a donné son nom à la morphine ?",
+    "choix": [
+      "Morphée",
+      "Hypnos",
+      "Thanatos",
+      "Éros"
+    ],
+    "reponse": 0,
+    "explication": "« Être dans les bras de Morphée », c'est dormir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Morph%C3%A9e",
+    "verif": [
+      "rêves"
+    ]
+  },
+  {
+    "id": "myt-4-0035",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu grec personnifie la mort ?",
+    "choix": [
+      "Thanatos",
+      "Hadès",
+      "Charon",
+      "Hypnos"
+    ],
+    "reponse": 0,
+    "explication": "Thanatos est le frère jumeau d'Hypnos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thanatos",
+    "verif": [
+      "Hypnos"
+    ]
+  },
+  {
+    "id": "myt-4-0036",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quels géants aux cent bras ont aidé Zeus contre les Titans ?",
+    "choix": [
+      "Les Hécatonchires",
+      "Les Cyclopes",
+      "Les Géants",
+      "Les Gorgones"
+    ],
+    "reponse": 0,
+    "explication": "Ils ont cinquante têtes et cent bras.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9catonchires",
+    "verif": [
+      "cent"
+    ]
+  },
+  {
+    "id": "myt-4-0037",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Comment s'appelle la guerre entre les dieux de l'Olympe et les Titans ?",
+    "choix": [
+      "La Titanomachie",
+      "La Gigantomachie",
+      "La guerre de Troie",
+      "Le Ragnarök"
+    ],
+    "reponse": 0,
+    "explication": "Elle a duré dix ans et s'est terminée par la victoire de Zeus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Titanomachie",
+    "verif": [
+      "Titans"
+    ]
+  },
+  {
+    "id": "myt-4-0038",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle nourriture rend les dieux grecs immortels ?",
+    "choix": [
+      "L'ambroisie",
+      "Le nectar de fleurs",
+      "Le miel d'or",
+      "Les pommes d'argent"
+    ],
+    "reponse": 0,
+    "explication": "Avec le nectar, l'ambroisie est la nourriture des dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ambroisie_(mythologie)",
+    "verif": [
+      "immortalité"
+    ]
+  },
+  {
+    "id": "myt-4-0039",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel monstre marin dévore les marins dans le détroit, face au tourbillon Charybde ?",
+    "choix": [
+      "Scylla",
+      "Le Kraken",
+      "Léviathan",
+      "Cétos"
+    ],
+    "reponse": 0,
+    "explication": "« Tomber de Charybde en Scylla » : aller de mal en pis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scylla",
+    "verif": [
+      "Charybde"
+    ]
+  },
+  {
+    "id": "myt-4-0040",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel héros grec a affronté le géant Antée en le soulevant du sol ?",
+    "choix": [
+      "Héraclès",
+      "Thésée",
+      "Persée",
+      "Ajax"
+    ],
+    "reponse": 0,
+    "explication": "Antée reprenait des forces en touchant la terre, sa mère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ant%C3%A9e",
+    "verif": [
+      "Héraclès"
+    ]
+  },
+  {
+    "id": "myt-4-0041",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle constellation porte le nom du cheval ailé des Grecs ?",
+    "choix": [
+      "Pégase",
+      "Orion",
+      "Persée",
+      "Andromède"
+    ],
+    "reponse": 0,
+    "explication": "Le « grand carré de Pégase » est visible en automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase_(constellation)",
+    "verif": [
+      "carré"
+    ]
+  },
+  {
+    "id": "myt-4-0042",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel chasseur géant, changé en constellation, est poursuivi par le Scorpion ?",
+    "choix": [
+      "Orion",
+      "Persée",
+      "Hercule",
+      "Céphée"
+    ],
+    "reponse": 0,
+    "explication": "Orion et le Scorpion ne sont jamais visibles en même temps dans le ciel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orion_(mythologie)",
+    "verif": [
+      "scorpion"
+    ]
+  },
+  {
+    "id": "myt-4-0043",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel peuple légendaire de femmes guerrières combattait aux côtés de Troie ?",
+    "choix": [
+      "Les Amazones",
+      "Les Ménades",
+      "Les Valkyries",
+      "Les Néréides"
+    ],
+    "reponse": 0,
+    "explication": "Leur reine Penthésilée a été tuée par Achille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amazones",
+    "verif": [
+      "Penthésilée"
+    ]
+  },
+  {
+    "id": "myt-4-0044",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle épouse de Zeus était chargée de surveiller la vache Io avec un géant aux cent yeux ?",
+    "choix": [
+      "Héra",
+      "Léto",
+      "Métis",
+      "Thémis"
+    ],
+    "reponse": 0,
+    "explication": "Héra a placé Argos aux cent yeux près d'Io ; ses yeux ornent la queue du paon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argos_(Panopt%C3%A8s)",
+    "verif": [
+      "Héra"
+    ]
+  },
+  {
+    "id": "myt-4-0045",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel dieu égyptien à tête de scarabée représente le soleil du matin ?",
+    "choix": [
+      "Khépri",
+      "Khnoum",
+      "Atoum",
+      "Ptah"
+    ],
+    "reponse": 0,
+    "explication": "Le scarabée poussant sa boule rappelait le soleil qui avance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kh%C3%A9pri",
+    "verif": [
+      "scarabée"
+    ]
+  },
+  {
+    "id": "myt-4-0046",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne, à tête de lionne, était redoutée pour sa colère ?",
+    "choix": [
+      "Sekhmet",
+      "Bastet",
+      "Hathor",
+      "Nephthys"
+    ],
+    "reponse": 0,
+    "explication": "Sekhmet est la déesse de la guerre et des épidémies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sekhmet",
+    "verif": [
+      "lionne"
+    ]
+  },
+  {
+    "id": "myt-4-0047",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quelle boisson donne le don de poésie chez les Vikings ?",
+    "choix": [
+      "L'hydromel poétique",
+      "La bière d'Asgard",
+      "Le lait de Heidrun",
+      "Le vin d'Odin"
+    ],
+    "reponse": 0,
+    "explication": "Odin l'a volé au géant Suttung.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hydromel_po%C3%A9tique",
+    "verif": [
+      "poète"
+    ]
+  },
+  {
+    "id": "myt-4-0048",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel nain célèbre de la mythologie nordique a forgé le marteau de Thor avec son frère ?",
+    "choix": [
+      "Sindri (ou Eitri)",
+      "Alberich",
+      "Andvari",
+      "Regin"
+    ],
+    "reponse": 0,
+    "explication": "Brokk et Sindri ont fabriqué Mjöllnir lors d'un pari avec Loki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+    "verif": [
+      "Brokk"
+    ]
+  },
+  {
+    "id": "myt-4-0049",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Dans la légende arthurienne, comment s'appelle l'épée tirée du rocher ?",
+    "choix": [
+      "Excalibur",
+      "Durandal",
+      "Joyeuse",
+      "Gram"
+    ],
+    "reponse": 0,
+    "explication": "Selon certaines versions, elle lui est donnée par la Dame du Lac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Excalibur",
+    "verif": [
+      "Dame du Lac"
+    ]
+  },
+  {
+    "id": "myt-4-0050",
+    "theme": "mythologie",
+    "niveau": 4,
+    "type": "qcm",
+    "question": "Quel enchanteur est le conseiller du roi Arthur ?",
+    "choix": [
+      "Merlin",
+      "Gandalf",
+      "Morgane",
+      "Lancelot"
+    ],
+    "reponse": 0,
+    "explication": "Merlin est un personnage des légendes celtes et bretonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Merlin",
+    "verif": [
+      "Arthur"
+    ]
+  },
+  {
+    "id": "myt-5-0001",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon Hésiode, quelle entité primordiale apparaît en tout premier ?",
+    "choix": [
+      "Chaos",
+      "Gaïa",
+      "Ouranos",
+      "Nyx"
+    ],
+    "reponse": 0,
+    "explication": "Dans la Théogonie, « au commencement fut Chaos ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chaos_(mythologie)",
+    "verif": [
+      "Hésiode"
+    ]
+  },
+  {
+    "id": "myt-5-0002",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poème d'Hésiode raconte la naissance des dieux ?",
+    "choix": [
+      "La Théogonie",
+      "Les Travaux et les Jours",
+      "Les Métamorphoses",
+      "Les Argonautiques"
+    ],
+    "reponse": 0,
+    "explication": "Théogonie signifie « naissance des dieux ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9ogonie",
+    "verif": [
+      "Hésiode"
+    ]
+  },
+  {
+    "id": "myt-5-0003",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète latin a écrit « Les Métamorphoses », recueil de mythes de transformations ?",
+    "choix": [
+      "Ovide",
+      "Virgile",
+      "Horace",
+      "Lucrèce"
+    ],
+    "reponse": 0,
+    "explication": "Ovide y raconte plus de 250 mythes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_M%C3%A9tamorphoses",
+    "verif": [
+      "Ovide"
+    ]
+  },
+  {
+    "id": "myt-5-0004",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel titan a mutilé son père Ouranos avec une faucille ?",
+    "choix": [
+      "Cronos",
+      "Japet",
+      "Océan",
+      "Hypérion"
+    ],
+    "reponse": 0,
+    "explication": "Aphrodite serait née de l'écume produite à cette occasion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouranos",
+    "verif": [
+      "faucille"
+    ]
+  },
+  {
+    "id": "myt-5-0005",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Titanide est la mère des Muses, avec Zeus ?",
+    "choix": [
+      "Mnémosyne",
+      "Thémis",
+      "Téthys",
+      "Phœbé"
+    ],
+    "reponse": 0,
+    "explication": "Mnémosyne est la mémoire personnifiée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mn%C3%A9mosyne",
+    "verif": [
+      "Muses"
+    ]
+  },
+  {
+    "id": "myt-5-0006",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Muse préside à l'histoire ?",
+    "choix": [
+      "Clio",
+      "Calliope",
+      "Uranie",
+      "Terpsichore"
+    ],
+    "reponse": 0,
+    "explication": "Clio est souvent représentée avec un rouleau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clio",
+    "verif": [
+      "histoire"
+    ]
+  },
+  {
+    "id": "myt-5-0007",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Muse préside à la danse ?",
+    "choix": [
+      "Terpsichore",
+      "Thalie",
+      "Euterpe",
+      "Érato"
+    ],
+    "reponse": 0,
+    "explication": "Le mot « terpsichorien » désigne ce qui touche à la danse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terpsichore",
+    "verif": [
+      "danse"
+    ]
+  },
+  {
+    "id": "myt-5-0008",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Muse préside à l'astronomie ?",
+    "choix": [
+      "Uranie",
+      "Clio",
+      "Melpomène",
+      "Polymnie"
+    ],
+    "reponse": 0,
+    "explication": "Uranie tient un globe céleste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uranie",
+    "verif": [
+      "astronomie"
+    ]
+  },
+  {
+    "id": "myt-5-0009",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi d'Argos est le grand-père de Persée, tué par accident comme l'oracle l'avait prédit ?",
+    "choix": [
+      "Acrisios",
+      "Polydecte",
+      "Céphée",
+      "Proétos"
+    ],
+    "reponse": 0,
+    "explication": "Persée l'a tué en lançant un disque lors de jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acrisios",
+    "verif": [
+      "disque"
+    ]
+  },
+  {
+    "id": "myt-5-0010",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle princesse Zeus a-t-il approchée sous la forme d'une pluie d'or ?",
+    "choix": [
+      "Danaé",
+      "Léda",
+      "Europe",
+      "Alcmène"
+    ],
+    "reponse": 0,
+    "explication": "De cette union est né Persée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dana%C3%A9",
+    "verif": [
+      "pluie d'or"
+    ]
+  },
+  {
+    "id": "myt-5-0011",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme Zeus a-t-il séduit Léda ?",
+    "choix": [
+      "Un cygne",
+      "Un taureau",
+      "Un aigle",
+      "Une pluie d'or"
+    ],
+    "reponse": 0,
+    "explication": "Léda est la mère d'Hélène, de Clytemnestre, de Castor et de Pollux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9da",
+    "verif": [
+      "cygne"
+    ]
+  },
+  {
+    "id": "myt-5-0012",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune Troyen Zeus a-t-il enlevé pour en faire l'échanson des dieux ?",
+    "choix": [
+      "Ganymède",
+      "Hyacinthe",
+      "Adonis",
+      "Endymion"
+    ],
+    "reponse": 0,
+    "explication": "Zeus l'a enlevé sous la forme d'un aigle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganym%C3%A8de",
+    "verif": [
+      "échanson"
+    ]
+  },
+  {
+    "id": "myt-5-0013",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune homme aimé d'Apollon a été changé en fleur après sa mort ?",
+    "choix": [
+      "Hyacinthe",
+      "Narcisse",
+      "Adonis",
+      "Attis"
+    ],
+    "reponse": 0,
+    "explication": "La jacinthe porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hyacinthe",
+    "verif": [
+      "Apollon"
+    ]
+  },
+  {
+    "id": "myt-5-0014",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle nymphe, fuyant Apollon, a été changée en laurier ?",
+    "choix": [
+      "Daphné",
+      "Écho",
+      "Syrinx",
+      "Aréthuse"
+    ],
+    "reponse": 0,
+    "explication": "Le laurier est devenu l'arbre sacré d'Apollon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daphn%C3%A9_(nymphe)",
+    "verif": [
+      "laurier"
+    ]
+  },
+  {
+    "id": "myt-5-0015",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle nymphe condamnée par Héra ne pouvait que répéter les derniers mots entendus ?",
+    "choix": [
+      "Écho",
+      "Daphné",
+      "Calypso",
+      "Eurydice"
+    ],
+    "reponse": 0,
+    "explication": "Elle aimait Narcisse, qui l'a repoussée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89cho_(mythologie)",
+    "verif": [
+      "Narcisse"
+    ]
+  },
+  {
+    "id": "myt-5-0016",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur chypriote est tombé amoureux de sa statue, rendue vivante par Aphrodite ?",
+    "choix": [
+      "Pygmalion",
+      "Dédale",
+      "Phidias",
+      "Praxitèle"
+    ],
+    "reponse": 0,
+    "explication": "La statue est souvent nommée Galatée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pygmalion",
+    "verif": [
+      "Galatée"
+    ]
+  },
+  {
+    "id": "myt-5-0017",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle tisseuse a été changée en araignée par Athéna ?",
+    "choix": [
+      "Arachné",
+      "Pénélope",
+      "Philomèle",
+      "Procné"
+    ],
+    "reponse": 0,
+    "explication": "Elle avait défié la déesse au tissage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arachn%C3%A9",
+    "verif": [
+      "araignée"
+    ]
+  },
+  {
+    "id": "myt-5-0018",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi des Lapithes a été attaché pour l'éternité à une roue enflammée ?",
+    "choix": [
+      "Ixion",
+      "Tantale",
+      "Sisyphe",
+      "Salmonée"
+    ],
+    "reponse": 0,
+    "explication": "Il avait osé courtiser Héra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ixion",
+    "verif": [
+      "roue"
+    ]
+  },
+  {
+    "id": "myt-5-0019",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les filles de Danaos, condamnées à remplir un tonneau percé ?",
+    "choix": [
+      "Les Danaïdes",
+      "Les Néréides",
+      "Les Pléiades",
+      "Les Hespérides"
+    ],
+    "reponse": 0,
+    "explication": "On parle encore du « tonneau des Danaïdes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dana%C3%AFdes",
+    "verif": [
+      "tonneau"
+    ]
+  },
+  {
+    "id": "myt-5-0020",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sept sœurs, filles d'Atlas, sont devenues un amas d'étoiles ?",
+    "choix": [
+      "Les Pléiades",
+      "Les Hyades",
+      "Les Hespérides",
+      "Les Grées"
+    ],
+    "reponse": 0,
+    "explication": "L'amas des Pléiades est visible à l'œil nu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pl%C3%A9iades_(mythologie)",
+    "verif": [
+      "Atlas"
+    ]
+  },
+  {
+    "id": "myt-5-0021",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles trois sœurs ne partageaient qu'un œil et une dent ?",
+    "choix": [
+      "Les Grées",
+      "Les Gorgones",
+      "Les Moires",
+      "Les Érinyes"
+    ],
+    "reponse": 0,
+    "explication": "Persée leur a volé l'œil pour obtenir des informations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gr%C3%A9es",
+    "verif": [
+      "œil"
+    ]
+  },
+  {
+    "id": "myt-5-0022",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles déesses de la vengeance poursuivaient les criminels, comme Oreste ?",
+    "choix": [
+      "Les Érinyes",
+      "Les Moires",
+      "Les Charites",
+      "Les Heures"
+    ],
+    "reponse": 0,
+    "explication": "Les Romains les appelaient les Furies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89rinyes",
+    "verif": [
+      "Furies"
+    ]
+  },
+  {
+    "id": "myt-5-0023",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur tragique grec a écrit l'Orestie ?",
+    "choix": [
+      "Eschyle",
+      "Sophocle",
+      "Euripide",
+      "Aristophane"
+    ],
+    "reponse": 0,
+    "explication": "La trilogie date de 458 av. J.-C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Orestie",
+    "verif": [
+      "Eschyle"
+    ]
+  },
+  {
+    "id": "myt-5-0024",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine a tué Agamemnon à son retour de Troie ?",
+    "choix": [
+      "Clytemnestre",
+      "Électre",
+      "Iphigénie",
+      "Hécube"
+    ],
+    "reponse": 0,
+    "explication": "Elle voulait venger le sacrifice de sa fille Iphigénie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clytemnestre",
+    "verif": [
+      "Agamemnon"
+    ]
+  },
+  {
+    "id": "myt-5-0025",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fille d'Agamemnon devait être sacrifiée pour obtenir des vents favorables ?",
+    "choix": [
+      "Iphigénie",
+      "Électre",
+      "Chrysothémis",
+      "Cassandre"
+    ],
+    "reponse": 0,
+    "explication": "Selon certaines versions, Artémis l'a remplacée par une biche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iphig%C3%A9nie",
+    "verif": [
+      "Artémis"
+    ]
+  },
+  {
+    "id": "myt-5-0026",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros grec, roi de Salamine, s'est suicidé après n'avoir pas reçu les armes d'Achille ?",
+    "choix": [
+      "Ajax",
+      "Diomède",
+      "Ulysse",
+      "Philoctète"
+    ],
+    "reponse": 0,
+    "explication": "Les armes d'Achille ont été attribuées à Ulysse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ajax_le_Grand",
+    "verif": [
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-5-0027",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom du navire des morts, fait d'ongles, dans la mythologie nordique ?",
+    "choix": [
+      "Naglfar",
+      "Skidbladnir",
+      "Hringhorni",
+      "Ellida"
+    ],
+    "reponse": 0,
+    "explication": "Il doit transporter les ennemis des dieux au Ragnarök.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Naglfar",
+    "verif": [
+      "ongles"
+    ]
+  },
+  {
+    "id": "myt-5-0028",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel bateau magique du dieu Freyr peut se plier dans une poche ?",
+    "choix": [
+      "Skidbladnir",
+      "Naglfar",
+      "Hringhorni",
+      "Argo"
+    ],
+    "reponse": 0,
+    "explication": "Il a été fabriqué par les nains, fils d'Ivaldi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skidbladnir",
+    "verif": [
+      "Freyr"
+    ]
+  },
+  {
+    "id": "myt-5-0029",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écureuil court le long d'Yggdrasil en portant des insultes ?",
+    "choix": [
+      "Ratatosk",
+      "Heidrun",
+      "Eikthyrnir",
+      "Vedrfölnir"
+    ],
+    "reponse": 0,
+    "explication": "Il fait le messager entre l'aigle du sommet et le dragon des racines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ratatosk",
+    "verif": [
+      "écureuil"
+    ]
+  },
+  {
+    "id": "myt-5-0030",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dragon ronge les racines d'Yggdrasil ?",
+    "choix": [
+      "Níðhöggr",
+      "Fáfnir",
+      "Jörmungand",
+      "Garm"
+    ],
+    "reponse": 0,
+    "explication": "Il se nourrit aussi des cadavres des criminels.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%AD%C3%B0h%C3%B6ggr",
+    "verif": [
+      "racines"
+    ]
+  },
+  {
+    "id": "myt-5-0031",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros de la mythologie nordique a tué le dragon Fáfnir ?",
+    "choix": [
+      "Sigurd",
+      "Beowulf",
+      "Ragnar",
+      "Starkad"
+    ],
+    "reponse": 0,
+    "explication": "Il s'appelle Siegfried dans la tradition germanique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A1fnir",
+    "verif": [
+      "Sigurd"
+    ]
+  },
+  {
+    "id": "myt-5-0032",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poème anglo-saxon raconte le combat d'un héros contre le monstre Grendel ?",
+    "choix": [
+      "Beowulf",
+      "La Chanson de Roland",
+      "Le Kalevala",
+      "Les Nibelungen"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des plus anciens textes en vieil anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beowulf",
+    "verif": [
+      "Grendel"
+    ]
+  },
+  {
+    "id": "myt-5-0033",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épopée nationale finlandaise a été compilée par Elias Lönnrot ?",
+    "choix": [
+      "Le Kalevala",
+      "L'Edda",
+      "Beowulf",
+      "Le Mahabharata"
+    ],
+    "reponse": 0,
+    "explication": "Le Kalevala a été publié au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kalevala",
+    "verif": [
+      "Lönnrot"
+    ]
+  },
+  {
+    "id": "myt-5-0034",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épopée indienne contient la Bhagavad-Gita ?",
+    "choix": [
+      "Le Mahabharata",
+      "Le Ramayana",
+      "Les Védas",
+      "Les Upanishads"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des plus longs poèmes du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mahabharata",
+    "verif": [
+      "Bhagavad-Gita"
+    ]
+  },
+  {
+    "id": "myt-5-0035",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le Ramayana, quel roi-démon enlève Sita ?",
+    "choix": [
+      "Ravana",
+      "Hanuman",
+      "Indra",
+      "Kali"
+    ],
+    "reponse": 0,
+    "explication": "Rama la délivre avec l'aide d'Hanuman, le dieu-singe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ravana",
+    "verif": [
+      "Sita"
+    ]
+  },
+  {
+    "id": "myt-5-0036",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu-singe aide Rama à délivrer Sita ?",
+    "choix": [
+      "Hanuman",
+      "Ganesh",
+      "Garuda",
+      "Vayu"
+    ],
+    "reponse": 0,
+    "explication": "Hanuman est un symbole de force et de dévotion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hanuman",
+    "verif": [
+      "Rama"
+    ]
+  },
+  {
+    "id": "myt-5-0037",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel couple divin a créé l'archipel du Japon en remuant l'océan avec une lance ?",
+    "choix": [
+      "Izanagi et Izanami",
+      "Amaterasu et Susanoo",
+      "Raijin et Fujin",
+      "Inari et Ebisu"
+    ],
+    "reponse": 0,
+    "explication": "Les gouttes tombées de la lance ont formé les îles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Izanagi",
+    "verif": [
+      "Izanami"
+    ]
+  },
+  {
+    "id": "myt-5-0038",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu aztèque de la guerre et du soleil était le protecteur de Tenochtitlan ?",
+    "choix": [
+      "Huitzilopochtli",
+      "Quetzalcóatl",
+      "Tlaloc",
+      "Xipe Totec"
+    ],
+    "reponse": 0,
+    "explication": "Son nom signifie « colibri de gauche ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huitzilopochtli",
+    "verif": [
+      "colibri"
+    ]
+  },
+  {
+    "id": "myt-5-0039",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel livre sacré maya raconte la création du monde et les aventures des jumeaux héroïques ?",
+    "choix": [
+      "Le Popol Vuh",
+      "Le Codex de Dresde",
+      "Le Chilam Balam",
+      "Le Codex Mendoza"
+    ],
+    "reponse": 0,
+    "explication": "Les jumeaux s'appellent Hunahpu et Xbalanque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Popol_Vuh",
+    "verif": [
+      "Hunahpu"
+    ]
+  },
+  {
+    "id": "myt-5-0040",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu mésopotamien a vaincu Tiamat dans l'Enuma Elish ?",
+    "choix": [
+      "Marduk",
+      "Enlil",
+      "Anu",
+      "Ea"
+    ],
+    "reponse": 0,
+    "explication": "Il fait du corps de Tiamat le ciel et la terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marduk",
+    "verif": [
+      "Tiamat"
+    ]
+  },
+  {
+    "id": "myt-5-0041",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la Théogonie, Aphrodite est née de l'écume de la mer.",
+    "reponse": true,
+    "explication": "Son nom serait lié au mot grec « aphros », l'écume.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aphrodite",
+    "verif": [
+      "écume"
+    ]
+  },
+  {
+    "id": "myt-5-0042",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Selon Homère, la guerre de Troie a duré trois ans.",
+    "reponse": false,
+    "explication": "Elle a duré dix ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_Troie",
+    "verif": [
+      "dix ans"
+    ]
+  },
+  {
+    "id": "myt-5-0043",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mot « atlas » pour un livre de cartes vient du titan Atlas.",
+    "reponse": true,
+    "explication": "Mercator a illustré son recueil de cartes avec le titan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atlas_(livre)",
+    "verif": [
+      "Mercator"
+    ]
+  },
+  {
+    "id": "myt-5-0044",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie nordique, Odin s'est pendu neuf jours à Yggdrasil pour découvrir les runes.",
+    "reponse": true,
+    "explication": "Il s'est sacrifié à lui-même pour obtenir le savoir des runes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odin",
+    "verif": [
+      "runes"
+    ]
+  },
+  {
+    "id": "myt-5-0045",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Thot est la déesse égyptienne de la vérité et de l'ordre du monde.",
+    "reponse": false,
+    "explication": "C'est Maât ; Thot est le dieu de l'écriture et du savoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ma%C3%A2t",
+    "verif": [
+      "vérité"
+    ]
+  },
+  {
+    "id": "myt-5-0046",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle Muse préside à la poésie épique ?",
+    "reponse": "Calliope",
+    "explication": "Calliope est la mère d'Orphée selon certaines traditions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calliope",
+    "verif": [
+      "épique"
+    ]
+  },
+  {
+    "id": "myt-5-0047",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel dieu grec est la personnification du ciel, père des Titans ?",
+    "reponse": "Ouranos",
+    "variantes": [
+      "Uranus"
+    ],
+    "explication": "Ouranos est l'époux de Gaïa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouranos",
+    "verif": [
+      "Gaïa"
+    ]
+  },
+  {
+    "id": "myt-5-0048",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle la mère de Zeus ?",
+    "reponse": "Rhéa",
+    "variantes": [
+      "Rhea"
+    ],
+    "explication": "Rhéa a sauvé Zeus de Cronos en le cachant en Crète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rh%C3%A9a",
+    "verif": [
+      "Zeus"
+    ]
+  },
+  {
+    "id": "myt-5-0049",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le surnom de la déesse Athéna, qui a donné son nom au Parthénon ?",
+    "choix": [
+      "Parthénos (la vierge)",
+      "Polias (de la cité)",
+      "Promachos (qui combat en avant)",
+      "Niké (la victoire)"
+    ],
+    "reponse": 0,
+    "explication": "Le Parthénon est le temple d'Athéna Parthénos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parth%C3%A9non",
+    "verif": [
+      "Parthénos"
+    ]
+  },
+  {
+    "id": "myt-5-0050",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros grec était déguisé en fille à la cour de Lycomède pour éviter la guerre de Troie ?",
+    "choix": [
+      "Achille",
+      "Ulysse",
+      "Patrocle",
+      "Néoptolème"
+    ],
+    "reponse": 0,
+    "explication": "Ulysse l'a démasqué grâce à une ruse avec des armes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille",
+    "verif": [
+      "Lycomède"
+    ]
+  }
+]

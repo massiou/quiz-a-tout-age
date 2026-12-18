@@ -2,6 +2,15 @@
 
 Jeu de questions-réponses de culture générale où petits et grands jouent ensemble : chaque joueur reçoit des questions de son niveau (1 à 5), dans le même thème, et chaque bonne réponse vaut 1 point.
 
+## Nouveaux thèmes : Sport, Jeux vidéo, Mythologie
+
+- **⚽ Sport** (199 questions) : 145 nouvelles, plus les 54 questions de sport qui étaient rangées dans Divertissement.
+- **🎮 Jeux vidéo** (154 questions) : 150 nouvelles, plus les 4 de Divertissement. Uniquement des jeux adaptés aux enfants (Mario, Pokémon, Minecraft, Zelda…) et l'histoire du jeu vidéo pour les grands.
+- **🏛️ Mythologie** (250 questions, 50 par niveau) : grecque et romaine surtout, mais aussi nordique, égyptienne, hindoue, japonaise, aztèque, maya, mésopotamienne, celte et arthurienne.
+- **Maths** et **Sciences** : 95 et 98 questions de plus, sur d'autres sujets que le calcul (formes et solides, logique, binaire, statistiques, probabilités, histoire des maths, grands problèmes ; inventions, informatique, Terre et climat, espace, physique moderne, génétique).
+- Chaque réponse est vérifiée automatiquement dans l'article Wikipédia cité (`npm run verifier`). Les questions n'ont pas encore été relues par un humain.
+- Les joueurs qui avaient coché tous les thèmes retrouvent les trois nouveaux cochés ; les autres gardent leur sélection.
+
 ## Questions du jour
 
 - Nouveau thème **📰 Actualité** : chaque matin, 50 nouvelles questions, 10 par niveau, publiées automatiquement.

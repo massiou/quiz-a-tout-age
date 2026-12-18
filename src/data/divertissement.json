@@ -1,25 +1,5 @@
 [
   {
-    "id": "div-1-0001",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Dans quel sport utilise-t-on un ballon rond et des buts ?",
-    "choix": [
-      "Le football",
-      "Le tennis",
-      "Le judo"
-    ],
-    "reponse": 0,
-    "explication": "Au football, on marque en envoyant le ballon dans le but.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Football",
-    "verif": [
-      "ballon",
-      "buts"
-    ]
-  },
-  {
     "id": "div-1-0002",
     "theme": "divertissement",
     "niveau": 1,
@@ -88,25 +68,6 @@
     ]
   },
   {
-    "id": "div-2-0001",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
-    "choix": [
-      "9",
-      "11",
-      "15"
-    ],
-    "reponse": 1,
-    "explication": "11 joueurs, dont le gardien de but.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Football",
-    "verif": [
-      "onze joueurs"
-    ]
-  },
-  {
     "id": "div-2-0002",
     "theme": "divertissement",
     "niveau": 2,
@@ -142,22 +103,6 @@
     "source": "https://fr.wikipedia.org/wiki/Milou"
   },
   {
-    "id": "div-2-0004",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Quelle course cycliste traverse la France chaque été ?",
-    "choix": [
-      "Le Tour de France",
-      "Le Dakar",
-      "Les 24 Heures du Mans"
-    ],
-    "reponse": 0,
-    "explication": "Le Tour de France existe depuis 1903.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Tour_de_France"
-  },
-  {
     "id": "div-2-0005",
     "theme": "divertissement",
     "niveau": 2,
@@ -189,26 +134,6 @@
     "source": "https://fr.wikipedia.org/wiki/%C3%89chiquier",
     "verif": [
       "64 cases"
-    ]
-  },
-  {
-    "id": "div-3-0002",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
-    "choix": [
-      "2 ans",
-      "3 ans",
-      "4 ans",
-      "5 ans"
-    ],
-    "reponse": 2,
-    "explication": "Tous les 4 ans, comme les Jeux d'hiver, en décalé de 2 ans.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9",
-    "verif": [
-      "quatre ans"
     ]
   },
   {
@@ -253,22 +178,6 @@
     ]
   },
   {
-    "id": "div-3-0005",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "vf",
-    "question": "Au tennis, le point qui suit 15 s'appelle 30.",
-    "reponse": true,
-    "explication": "On compte 15, 30, puis 40.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Tennis",
-    "verif": [
-      "15",
-      "30",
-      "40"
-    ]
-  },
-  {
     "id": "div-4-0001",
     "theme": "divertissement",
     "niveau": 4,
@@ -286,26 +195,6 @@
     "source": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh",
     "verif": [
       "oreille"
-    ]
-  },
-  {
-    "id": "div-4-0002",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Combien de points vaut un essai au rugby à XV ?",
-    "choix": [
-      "3",
-      "4",
-      "5",
-      "7"
-    ],
-    "reponse": 2,
-    "explication": "Un essai vaut 5 points, la transformation en ajoute 2.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Essai_(rugby_%C3%A0_XV)",
-    "verif": [
-      "cinq points"
     ]
   },
   {
@@ -346,21 +235,6 @@
     "source": "https://fr.wikipedia.org/wiki/Yellow_Submarine_(chanson)",
     "verif": [
       "Beatles"
-    ]
-  },
-  {
-    "id": "div-4-0005",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "vf",
-    "question": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes en 1896.",
-    "reponse": true,
-    "explication": "À l'initiative de Pierre de Coubertin.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
-    "verif": [
-      "Athènes",
-      "1896"
     ]
   },
   {
@@ -514,38 +388,6 @@
     ]
   },
   {
-    "id": "div-3-0006",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "saisie",
-    "question": "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?",
-    "reponse": "5",
-    "variantes": [
-      "cinq"
-    ],
-    "explication": "5 joueurs par équipe sur le terrain.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
-    "verif": [
-      "cinq joueurs"
-    ]
-  },
-  {
-    "id": "div-4-0006",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "saisie",
-    "question": "Dans quel pays sont nés les Jeux olympiques antiques ?",
-    "reponse": "Grèce",
-    "explication": "À Olympie, en Grèce, dès 776 av. J.-C.",
-    "valide": true,
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
-    "verif": [
-      "Grèce",
-      "Olympie"
-    ]
-  },
-  {
     "id": "div-5-0006",
     "theme": "divertissement",
     "niveau": 5,
@@ -658,44 +500,6 @@
     "valide": true
   },
   {
-    "id": "div-1-0013",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Quel sport se joue avec une raquette et une petite balle jaune ?",
-    "choix": [
-      "Le tennis",
-      "Le football",
-      "La natation"
-    ],
-    "reponse": 0,
-    "explication": "Au tennis, on frappe la balle au-dessus du filet.",
-    "source": "https://fr.wikipedia.org/wiki/Tennis",
-    "verif": [
-      "raquette"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0014",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Dans quel sport doit-on nager ?",
-    "choix": [
-      "La natation",
-      "Le judo",
-      "Le vélo"
-    ],
-    "reponse": 0,
-    "explication": "La natation se pratique dans l'eau.",
-    "source": "https://fr.wikipedia.org/wiki/Natation",
-    "verif": [
-      "nager"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-1-0015",
     "theme": "divertissement",
     "niveau": 1,
@@ -711,25 +515,6 @@
     "source": "https://fr.wikipedia.org/wiki/Tambour",
     "verif": [
       "percussion"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0016",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Combien de roues a un vélo ?",
-    "choix": [
-      "2",
-      "3",
-      "4"
-    ],
-    "reponse": 0,
-    "explication": "Le tricycle en a trois.",
-    "source": "https://fr.wikipedia.org/wiki/Bicyclette",
-    "verif": [
-      "deux roues"
     ],
     "valide": true
   },
@@ -825,25 +610,6 @@
     "source": "https://fr.wikipedia.org/wiki/Petite_souris",
     "verif": [
       "dent"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0022",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Combien de joueurs y a-t-il dans un match de tennis en simple ?",
-    "choix": [
-      "2",
-      "4",
-      "11"
-    ],
-    "reponse": 0,
-    "explication": "Un contre un.",
-    "source": "https://fr.wikipedia.org/wiki/Tennis",
-    "verif": [
-      "simple"
     ],
     "valide": true
   },
@@ -1052,25 +818,6 @@
     "valide": true
   },
   {
-    "id": "div-1-0034",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Quel ballon est ovale ?",
-    "choix": [
-      "Le ballon de rugby",
-      "Le ballon de football",
-      "Le ballon de basket"
-    ],
-    "reponse": 0,
-    "explication": "Le ballon de rugby est ovale.",
-    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
-    "verif": [
-      "ovale"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-2-0007",
     "theme": "divertissement",
     "niveau": 2,
@@ -1143,63 +890,6 @@
     "source": "https://fr.wikipedia.org/wiki/Capitaine_Crochet",
     "verif": [
       "crocodile"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0011",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Combien de joueurs a une équipe de rugby à XV sur le terrain ?",
-    "choix": [
-      "15",
-      "11",
-      "7"
-    ],
-    "reponse": 0,
-    "explication": "Le nom l'indique : quinze.",
-    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
-    "verif": [
-      "quinze joueurs"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0012",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Dans quel sport fait-on des paniers ?",
-    "choix": [
-      "Le basket-ball",
-      "Le volley-ball",
-      "Le handball"
-    ],
-    "reponse": 0,
-    "explication": "On marque en lançant le ballon dans le panier.",
-    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
-    "verif": [
-      "panier"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0013",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Quel sport se pratique sur la glace avec une crosse et un palet ?",
-    "choix": [
-      "Le hockey sur glace",
-      "Le curling",
-      "Le patinage"
-    ],
-    "reponse": 0,
-    "explication": "Le palet est en caoutchouc.",
-    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
-    "verif": [
-      "palet"
     ],
     "valide": true
   },
@@ -1432,39 +1122,6 @@
     "valide": true
   },
   {
-    "id": "div-2-0026",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "vf",
-    "question": "Le judo est un sport né au Japon.",
-    "reponse": true,
-    "explication": "Fondé par Jigoro Kano en 1882.",
-    "source": "https://fr.wikipedia.org/wiki/Judo",
-    "verif": [
-      "Japon"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0027",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Combien de points vaut un but au football ?",
-    "choix": [
-      "1",
-      "2",
-      "3"
-    ],
-    "reponse": 0,
-    "explication": "Chaque but compte pour un point.",
-    "source": "https://fr.wikipedia.org/wiki/Football",
-    "verif": [
-      "but"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-2-0028",
     "theme": "divertissement",
     "niveau": 2,
@@ -1503,25 +1160,6 @@
     "valide": true
   },
   {
-    "id": "div-2-0030",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Quelle est la couleur du maillot du leader du Tour de France ?",
-    "choix": [
-      "Jaune",
-      "Vert",
-      "Rouge"
-    ],
-    "reponse": 0,
-    "explication": "Le maillot jaune.",
-    "source": "https://fr.wikipedia.org/wiki/Maillot_jaune",
-    "verif": [
-      "Tour de France"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-2-0031",
     "theme": "divertissement",
     "niveau": 2,
@@ -1554,25 +1192,6 @@
     "source": "https://fr.wikipedia.org/wiki/Casse-Noisette",
     "verif": [
       "Tchaïkovski"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0033",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Combien de joueurs a une équipe de volley-ball sur le terrain ?",
-    "choix": [
-      "6",
-      "5",
-      "11"
-    ],
-    "reponse": 0,
-    "explication": "Six joueurs de chaque côté du filet.",
-    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
-    "verif": [
-      "six joueurs"
     ],
     "valide": true
   },
@@ -1693,146 +1312,6 @@
     "source": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
     "verif": [
       "prodige"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0013",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Dans quel pays sont nés les Jeux olympiques modernes ?",
-    "choix": [
-      "En Grèce (Athènes, 1896)",
-      "En France",
-      "Aux États-Unis",
-      "En Angleterre"
-    ],
-    "reponse": 0,
-    "explication": "Relancés à l'initiative de Pierre de Coubertin.",
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1896",
-    "verif": [
-      "Athènes"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0014",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Combien d'anneaux compte le drapeau olympique ?",
-    "choix": [
-      "5",
-      "4",
-      "6",
-      "7"
-    ],
-    "reponse": 0,
-    "explication": "Cinq anneaux entrelacés.",
-    "source": "https://fr.wikipedia.org/wiki/Anneaux_olympiques",
-    "verif": [
-      "cinq anneaux"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0015",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Quel tournoi de tennis se joue sur terre battue à Paris ?",
-    "choix": [
-      "Roland-Garros",
-      "Wimbledon",
-      "L'US Open",
-      "L'Open d'Australie"
-    ],
-    "reponse": 0,
-    "explication": "Il a lieu chaque année fin mai.",
-    "source": "https://fr.wikipedia.org/wiki/Internationaux_de_France_de_tennis",
-    "verif": [
-      "terre battue"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0016",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
-    "choix": [
-      "Sur gazon",
-      "Sur terre battue",
-      "Sur dur",
-      "Sur moquette"
-    ],
-    "reponse": 0,
-    "explication": "C'est le plus ancien tournoi de tennis.",
-    "source": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
-    "verif": [
-      "gazon"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0017",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Quel pays a gagné la Coupe du monde de football 2018 ?",
-    "choix": [
-      "La France",
-      "Le Brésil",
-      "L'Allemagne",
-      "La Croatie"
-    ],
-    "reponse": 0,
-    "explication": "Victoire 4-2 contre la Croatie en finale.",
-    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018",
-    "verif": [
-      "France"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0018",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Quel pays a gagné la Coupe du monde de football 1998 ?",
-    "choix": [
-      "La France",
-      "Le Brésil",
-      "L'Italie",
-      "L'Argentine"
-    ],
-    "reponse": 0,
-    "explication": "Victoire 3-0 contre le Brésil au Stade de France.",
-    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
-    "verif": [
-      "France"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0019",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Combien de temps dure un match de football (hors prolongations) ?",
-    "choix": [
-      "90 minutes",
-      "60 minutes",
-      "120 minutes",
-      "45 minutes"
-    ],
-    "reponse": 0,
-    "explication": "Deux mi-temps de 45 minutes.",
-    "source": "https://fr.wikipedia.org/wiki/Football",
-    "verif": [
-      "90 minutes"
     ],
     "valide": true
   },
@@ -1997,20 +1476,6 @@
     "valide": true
   },
   {
-    "id": "div-3-0028",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "vf",
-    "question": "Le marathon mesure environ 42 km.",
-    "reponse": true,
-    "explication": "Exactement 42,195 km.",
-    "source": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
-    "verif": [
-      "42,195"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-3-0029",
     "theme": "divertissement",
     "niveau": 3,
@@ -2021,26 +1486,6 @@
     "source": "https://fr.wikipedia.org/wiki/Harry_Potter",
     "verif": [
       "Rowling"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0030",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?",
-    "choix": [
-      "L'escrime",
-      "Le judo",
-      "La boxe",
-      "Le tir à l'arc"
-    ],
-    "reponse": 0,
-    "explication": "Trois armes, trois disciplines.",
-    "source": "https://fr.wikipedia.org/wiki/Escrime",
-    "verif": [
-      "fleuret"
     ],
     "valide": true
   },
@@ -2081,26 +1526,6 @@
     "source": "https://fr.wikipedia.org/wiki/Zorro",
     "verif": [
       "Z"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0033",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Combien de joueurs une équipe de handball a-t-elle sur le terrain ?",
-    "choix": [
-      "7",
-      "6",
-      "11",
-      "5"
-    ],
-    "reponse": 0,
-    "explication": "Six joueurs de champ et un gardien.",
-    "source": "https://fr.wikipedia.org/wiki/Handball",
-    "verif": [
-      "sept joueurs"
     ],
     "valide": true
   },
@@ -2305,106 +1730,6 @@
     "valide": true
   },
   {
-    "id": "div-4-0017",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel athlète jamaïcain détient le record du monde du 100 m ?",
-    "choix": [
-      "Usain Bolt",
-      "Carl Lewis",
-      "Asafa Powell",
-      "Yohan Blake"
-    ],
-    "reponse": 0,
-    "explication": "9 s 58 en 2009 à Berlin.",
-    "source": "https://fr.wikipedia.org/wiki/Usain_Bolt",
-    "verif": [
-      "9 s 58"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0018",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Dans quelle ville ont eu lieu les Jeux olympiques d'été de 2024 ?",
-    "choix": [
-      "Paris",
-      "Los Angeles",
-      "Tokyo",
-      "Londres"
-    ],
-    "reponse": 0,
-    "explication": "Paris a accueilli les Jeux pour la troisième fois.",
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_2024",
-    "verif": [
-      "Paris"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0019",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel nageur américain détient le record de médailles d'or olympiques ?",
-    "choix": [
-      "Michael Phelps",
-      "Mark Spitz",
-      "Ryan Lochte",
-      "Ian Thorpe"
-    ],
-    "reponse": 0,
-    "explication": "23 médailles d'or.",
-    "source": "https://fr.wikipedia.org/wiki/Michael_Phelps",
-    "verif": [
-      "23 d'or"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0020",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel sport pratique-t-on au Tour de France ?",
-    "choix": [
-      "Le cyclisme",
-      "La course à pied",
-      "L'aviron",
-      "La voile"
-    ],
-    "reponse": 0,
-    "explication": "Créé en 1903.",
-    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
-    "verif": [
-      "cyclisme"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0021",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Combien de grands tournois forment le « Grand Chelem » au tennis ?",
-    "choix": [
-      "4",
-      "3",
-      "5",
-      "6"
-    ],
-    "reponse": 0,
-    "explication": "Open d'Australie, Roland-Garros, Wimbledon, US Open.",
-    "source": "https://fr.wikipedia.org/wiki/Grand_Chelem_de_tennis",
-    "verif": [
-      "quatre"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-4-0022",
     "theme": "divertissement",
     "niveau": 4,
@@ -2441,46 +1766,6 @@
     "source": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers",
     "verif": [
       "Jules Verne"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0024",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Dans quel jeu vidéo un plombier moustachu sauve-t-il une princesse ?",
-    "choix": [
-      "Super Mario",
-      "Sonic",
-      "Zelda",
-      "Pac-Man"
-    ],
-    "reponse": 0,
-    "explication": "Mario apparaît en 1981 dans « Donkey Kong ».",
-    "source": "https://fr.wikipedia.org/wiki/Mario_(personnage)",
-    "verif": [
-      "plombier"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0025",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quelle entreprise japonaise a créé Pokémon avec Game Freak ?",
-    "choix": [
-      "Nintendo",
-      "Sony",
-      "Sega",
-      "Capcom"
-    ],
-    "reponse": 0,
-    "explication": "Les premiers jeux sortent en 1996.",
-    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
-    "verif": [
-      "Nintendo"
     ],
     "valide": true
   },
@@ -2592,46 +1877,6 @@
     "source": "https://fr.wikipedia.org/wiki/Festival_de_Cannes",
     "verif": [
       "Cannes"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0032",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel est le rôle du « libéro » au volley-ball ?",
-    "choix": [
-      "Joueur défensif qui ne peut pas attaquer au-dessus du filet",
-      "Capitaine obligatoire",
-      "Arbitre",
-      "Joueur qui sert toujours"
-    ],
-    "reponse": 0,
-    "explication": "Il porte un maillot de couleur différente.",
-    "source": "https://fr.wikipedia.org/wiki/Lib%C3%A9ro_(volley-ball)",
-    "verif": [
-      "défense"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0033",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel est le nom de l'épreuve combinant natation, vélo et course à pied ?",
-    "choix": [
-      "Le triathlon",
-      "Le décathlon",
-      "Le pentathlon moderne",
-      "Le biathlon"
-    ],
-    "reponse": 0,
-    "explication": "Au programme olympique depuis 2000.",
-    "source": "https://fr.wikipedia.org/wiki/Triathlon",
-    "verif": [
-      "natation"
     ],
     "valide": true
   },
@@ -2916,66 +2161,6 @@
     "valide": true
   },
   {
-    "id": "div-5-0021",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quel pays a remporté le plus de Coupes du monde de football masculines ?",
-    "choix": [
-      "Le Brésil",
-      "L'Allemagne",
-      "L'Italie",
-      "L'Argentine"
-    ],
-    "reponse": 0,
-    "explication": "Cinq titres (1958, 1962, 1970, 1994, 2002).",
-    "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_du_Br%C3%A9sil_de_football",
-    "verif": [
-      "cinq"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-5-0022",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Combien de joueurs compte une équipe de water-polo dans l'eau ?",
-    "choix": [
-      "7",
-      "6",
-      "5",
-      "11"
-    ],
-    "reponse": 0,
-    "explication": "Six joueurs et un gardien.",
-    "source": "https://fr.wikipedia.org/wiki/Water-polo",
-    "verif": [
-      "sept"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-5-0023",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quelle course automobile se dispute chaque année dans la Sarthe ?",
-    "choix": [
-      "Les 24 Heures du Mans",
-      "Le Grand Prix de Monaco",
-      "Le rallye Monte-Carlo",
-      "Le Dakar"
-    ],
-    "reponse": 0,
-    "explication": "Créée en 1923.",
-    "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
-    "verif": [
-      "1923"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-5-0024",
     "theme": "divertissement",
     "niveau": 5,
@@ -3122,46 +2307,6 @@
     "valide": true
   },
   {
-    "id": "div-5-0032",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quel art martial japonais se pratique avec des sabres en bambou ?",
-    "choix": [
-      "Le kendo",
-      "Le karaté",
-      "L'aïkido",
-      "Le sumo"
-    ],
-    "reponse": 0,
-    "explication": "Le sabre de bambou s'appelle le shinai.",
-    "source": "https://fr.wikipedia.org/wiki/Kendo",
-    "verif": [
-      "shinai"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-5-0033",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quel est le nom du trophée de la Coupe du monde de rugby ?",
-    "choix": [
-      "Le trophée Webb-Ellis",
-      "La coupe Davis",
-      "La coupe Stanley",
-      "Le trophée Jules-Rimet"
-    ],
-    "reponse": 0,
-    "explication": "Du nom de William Webb Ellis, inventeur légendaire du rugby.",
-    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV",
-    "verif": [
-      "Webb Ellis"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-1-0035",
     "theme": "divertissement",
     "niveau": 1,
@@ -3212,44 +2357,6 @@
     "source": "https://fr.wikipedia.org/wiki/Archet_(musique)",
     "verif": [
       "violon"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0038",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Comment s'appelle la planche à roulettes ?",
-    "choix": [
-      "Le skateboard",
-      "La trottinette",
-      "Le vélo"
-    ],
-    "reponse": 0,
-    "explication": "On dit aussi « planche à roulettes ».",
-    "source": "https://fr.wikipedia.org/wiki/Skateboard",
-    "verif": [
-      "planche"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0039",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Dans quel sport fait-on du slalom sur la neige ?",
-    "choix": [
-      "Le ski",
-      "Le tennis",
-      "Le judo"
-    ],
-    "reponse": 0,
-    "explication": "Le skieur passe entre des portes.",
-    "source": "https://fr.wikipedia.org/wiki/Ski_alpin",
-    "verif": [
-      "slalom"
     ],
     "valide": true
   },
@@ -3436,45 +2543,6 @@
     "valide": true
   },
   {
-    "id": "div-1-0050",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Sur quoi glisse-t-on avec ces patins ?",
-    "image": "⛸️",
-    "choix": [
-      "Sur la glace",
-      "Sur le sable",
-      "Dans l'eau"
-    ],
-    "reponse": 0,
-    "explication": "Les patins ont une lame en métal qui glisse sur la glace.",
-    "source": "https://fr.wikipedia.org/wiki/Patinage_sur_glace",
-    "verif": [
-      "glace"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0051",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "qcm",
-    "question": "Avec quoi joue-t-on au ping-pong ?",
-    "choix": [
-      "Une raquette et une petite balle",
-      "Un ballon de football",
-      "Une crosse"
-    ],
-    "reponse": 0,
-    "explication": "Le vrai nom du ping-pong est le tennis de table.",
-    "source": "https://fr.wikipedia.org/wiki/Tennis_de_table",
-    "verif": [
-      "raquette"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-1-0052",
     "theme": "divertissement",
     "niveau": 1,
@@ -3485,20 +2553,6 @@
     "source": "https://fr.wikipedia.org/wiki/Le_Petit_Poucet",
     "verif": [
       "ogre"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-1-0053",
-    "theme": "divertissement",
-    "niveau": 1,
-    "type": "vf",
-    "question": "Au football, le gardien de but peut prendre le ballon avec les mains dans sa surface.",
-    "reponse": true,
-    "explication": "C'est le seul joueur qui en a le droit.",
-    "source": "https://fr.wikipedia.org/wiki/Gardien_de_but_(football)",
-    "verif": [
-      "mains"
     ],
     "valide": true
   },
@@ -3673,82 +2727,6 @@
     "valide": true
   },
   {
-    "id": "div-2-0042",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Au tennis, comment appelle-t-on le coup qui met la balle en jeu ?",
-    "choix": [
-      "Le service",
-      "Le smash",
-      "Le revers"
-    ],
-    "reponse": 0,
-    "explication": "Le joueur a droit à deux essais.",
-    "source": "https://fr.wikipedia.org/wiki/Service_(tennis)",
-    "verif": [
-      "balle"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0043",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Dans quel sport porte-t-on un kimono et une ceinture de couleur ?",
-    "choix": [
-      "Le judo",
-      "Le football",
-      "La natation"
-    ],
-    "reponse": 0,
-    "explication": "La ceinture noire est réservée aux plus forts.",
-    "source": "https://fr.wikipedia.org/wiki/Judo",
-    "verif": [
-      "ceinture"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0044",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Quel sport consiste à sauter des obstacles à cheval ?",
-    "choix": [
-      "Le saut d'obstacles",
-      "Le rugby",
-      "La boxe"
-    ],
-    "reponse": 0,
-    "explication": "C'est une discipline de l'équitation.",
-    "source": "https://fr.wikipedia.org/wiki/Saut_d'obstacles",
-    "verif": [
-      "cheval"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0045",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "qcm",
-    "question": "Au basket, combien vaut un panier marqué de loin, derrière la ligne ?",
-    "choix": [
-      "3 points",
-      "2 points",
-      "1 point"
-    ],
-    "reponse": 0,
-    "explication": "Les autres paniers valent 2 points, les lancers francs 1.",
-    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
-    "verif": [
-      "trois points"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-2-0046",
     "theme": "divertissement",
     "niveau": 2,
@@ -3854,20 +2832,6 @@
     "source": "https://fr.wikipedia.org/wiki/Ob%C3%A9lix",
     "verif": [
       "menhirs"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-2-0052",
-    "theme": "divertissement",
-    "niveau": 2,
-    "type": "vf",
-    "question": "Le Tour de France se court à pied.",
-    "reponse": false,
-    "explication": "C'est une course cycliste, à vélo.",
-    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
-    "verif": [
-      "cycliste"
     ],
     "valide": true
   },
@@ -4046,66 +3010,6 @@
     "valide": true
   },
   {
-    "id": "div-3-0042",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Dans quel sport frappe-t-on un volant avec une raquette ?",
-    "choix": [
-      "Le badminton",
-      "Le squash",
-      "Le tennis",
-      "Le ping-pong"
-    ],
-    "reponse": 0,
-    "explication": "Le volant est garni de plumes ou de plastique.",
-    "source": "https://fr.wikipedia.org/wiki/Badminton",
-    "verif": [
-      "volant"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0043",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Combien de trous compte un parcours de golf standard ?",
-    "choix": [
-      "18",
-      "9",
-      "12",
-      "24"
-    ],
-    "reponse": 0,
-    "explication": "Les joueurs essaient de faire le moins de coups possible.",
-    "source": "https://fr.wikipedia.org/wiki/Golf",
-    "verif": [
-      "18 trous"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0044",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Dans quel pays le rugby est-il né ?",
-    "choix": [
-      "L'Angleterre",
-      "La France",
-      "La Nouvelle-Zélande",
-      "L'Australie"
-    ],
-    "reponse": 0,
-    "explication": "Il tire son nom de l'école de Rugby, en Angleterre.",
-    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
-    "verif": [
-      "Angleterre"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-3-0045",
     "theme": "divertissement",
     "niveau": 3,
@@ -4206,26 +3110,6 @@
     "valide": true
   },
   {
-    "id": "div-3-0050",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "qcm",
-    "question": "Quel personnage de jeu vidéo est un rond jaune qui mange des pastilles ?",
-    "choix": [
-      "Pac-Man",
-      "Mario",
-      "Sonic",
-      "Kirby"
-    ],
-    "reponse": 0,
-    "explication": "Créé en 1980, il fuit des fantômes dans un labyrinthe.",
-    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
-    "verif": [
-      "1980"
-    ],
-    "valide": true
-  },
-  {
     "id": "div-3-0051",
     "theme": "divertissement",
     "niveau": 3,
@@ -4236,20 +3120,6 @@
     "source": "https://fr.wikipedia.org/wiki/Violoncelle",
     "verif": [
       "violon"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-3-0052",
-    "theme": "divertissement",
-    "niveau": 3,
-    "type": "vf",
-    "question": "Les Jeux olympiques d'hiver ont lieu la même année que ceux d'été.",
-    "reponse": false,
-    "explication": "Depuis 1994, ils ont lieu deux ans après les Jeux d'été.",
-    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver",
-    "verif": [
-      "1994"
     ],
     "valide": true
   },
@@ -4508,121 +3378,6 @@
     "source": "https://fr.wikipedia.org/wiki/Peter_Jackson",
     "verif": [
       "Seigneur des anneaux"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0046",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel joueur de tennis a remporté Roland-Garros 14 fois ?",
-    "choix": [
-      "Rafael Nadal",
-      "Roger Federer",
-      "Novak Djokovic",
-      "Carlos Alcaraz"
-    ],
-    "reponse": 0,
-    "explication": "On le surnommait le « roi de la terre battue ».",
-    "source": "https://fr.wikipedia.org/wiki/Rafael_Nadal",
-    "verif": [
-      "Roland-Garros"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0047",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel footballeur français a reçu le Ballon d'or en 1998 ?",
-    "choix": [
-      "Zinédine Zidane",
-      "Michel Platini",
-      "Thierry Henry",
-      "Jean-Pierre Papin"
-    ],
-    "reponse": 0,
-    "explication": "L'année où la France a gagné sa première Coupe du monde.",
-    "source": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
-    "verif": [
-      "Ballon d'or",
-      "1998"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0048",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel cycliste a été le premier à gagner cinq fois le Tour de France ?",
-    "choix": [
-      "Jacques Anquetil",
-      "Eddy Merckx",
-      "Bernard Hinault",
-      "Miguel Indurain"
-    ],
-    "reponse": 0,
-    "explication": "Il a gagné en 1957, puis de 1961 à 1964.",
-    "source": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
-    "verif": [
-      "Tour de France"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0049",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Dans quel pays le basket-ball a-t-il été inventé ?",
-    "choix": [
-      "Aux États-Unis",
-      "Au Canada",
-      "En France",
-      "En Angleterre"
-    ],
-    "reponse": 0,
-    "explication": "James Naismith l'a inventé en 1891 à Springfield, dans le Massachusetts.",
-    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
-    "verif": [
-      "Naismith"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0050",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "qcm",
-    "question": "Quel personnage de jeu vidéo est un hérisson bleu très rapide ?",
-    "choix": [
-      "Sonic",
-      "Mario",
-      "Pikachu",
-      "Crash Bandicoot"
-    ],
-    "reponse": 0,
-    "explication": "Créé par Sega en 1991.",
-    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(personnage)",
-    "verif": [
-      "hérisson"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-4-0051",
-    "theme": "divertissement",
-    "niveau": 4,
-    "type": "vf",
-    "question": "L'arrivée du Tour de France a traditionnellement lieu sur les Champs-Élysées.",
-    "reponse": true,
-    "explication": "Depuis 1975, à quelques exceptions près, comme Nice en 2024.",
-    "source": "https://fr.wikipedia.org/wiki/Tour_de_France",
-    "verif": [
-      "Champs-Élysées"
     ],
     "valide": true
   },
@@ -4975,46 +3730,6 @@
     "source": "https://fr.wikipedia.org/wiki/Magnus_Carlsen",
     "verif": [
       "2013"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-5-0050",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quelle athlète française a gagné le 200 m et le 400 m aux Jeux d'Atlanta en 1996 ?",
-    "choix": [
-      "Marie-José Pérec",
-      "Christine Arron",
-      "Muriel Hurtis",
-      "Eunice Barber"
-    ],
-    "reponse": 0,
-    "explication": "Elle avait déjà gagné le 400 m à Barcelone en 1992.",
-    "source": "https://fr.wikipedia.org/wiki/Marie-Jos%C3%A9_P%C3%A9rec",
-    "verif": [
-      "Atlanta"
-    ],
-    "valide": true
-  },
-  {
-    "id": "div-5-0051",
-    "theme": "divertissement",
-    "niveau": 5,
-    "type": "qcm",
-    "question": "Quel nageur français a remporté quatre titres olympiques individuels à Paris en 2024 ?",
-    "choix": [
-      "Léon Marchand",
-      "Florent Manaudou",
-      "Yannick Agnel",
-      "Alain Bernard"
-    ],
-    "reponse": 0,
-    "explication": "Il a gagné le 200 m papillon, le 200 m brasse et les deux épreuves de 4 nages.",
-    "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand",
-    "verif": [
-      "2024"
     ],
     "valide": true
   },
