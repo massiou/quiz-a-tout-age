@@ -1,6 +1,8 @@
 import { Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
 import { Logo } from '../ui/Logo'
+import { useEffect, useState } from 'react'
+import { lireChiffres, type Chiffres } from '../stats'
 
 export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   nbQuestions: number
@@ -8,6 +10,12 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
   onDistance: () => void
   onAller: (ecran: 'profils' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
 }) {
+  const [chiffres, setChiffres] = useState<Chiffres | null>(null)
+  useEffect(() => {
+    let actif = true
+    void lireChiffres().then((c) => actif && setChiffres(c))
+    return () => { actif = false }
+  }, [])
   return (
     <Ecran large>
       {/* Sur ordinateur : présentation à gauche, boutons de jeu à droite. */}
@@ -38,6 +46,12 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
             <button onClick={() => onAller('parents')} className={LIEN}>🔒 Parents</button>
             <button onClick={() => onAller('apropos')} className={LIEN}>ℹ️ À propos</button>
           </nav>
+          {chiffres && chiffres.parties + chiffres.visiteurs > 0 && (
+            <p className="text-center font-bold text-indigo-900/70">
+              🎲 {nombre(chiffres.parties)} {chiffres.parties > 1 ? 'quiz joués' : 'quiz joué'} · 👀 {nombre(chiffres.visiteurs)}{' '}
+              {chiffres.visiteurs > 1 ? 'visiteurs' : 'visiteur'}
+            </p>
+          )}
           <p className="text-center text-sm text-indigo-900/50">
             {nbQuestions} questions · {THEMES.length} thèmes · 5 niveaux · sources Wikipédia ·{' '}
             <button onClick={() => onAller('confidentialite')} className="underline">Confidentialité</button>
@@ -47,5 +61,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
     </Ecran>
   )
 }
+
+const nombre = (n: number) => n.toLocaleString('fr-FR')
 
 const LIEN = 'rounded-full bg-white px-4 py-2 font-bold shadow transition hover:bg-indigo-50'

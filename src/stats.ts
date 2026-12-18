@@ -40,7 +40,11 @@ function refusSuivi(): boolean {
 /** Construit l'adresse de comptage (exportée pour les tests). */
 export function urlComptage(base: string, chemin: string, titre: string, evenement: boolean, largeurEcran?: number): string {
   const p = new URLSearchParams({ p: chemin, t: titre })
-  if (evenement) p.set('e', 'true')
+  // Une partie est comptée à chaque fois (ns : hors « session »), une visite une seule fois par personne sur 8 heures.
+  if (evenement) {
+    p.set('e', 'true')
+    p.set('ns', 'true')
+  }
   if (largeurEcran) p.set('s', String(largeurEcran))
   return `${base}/count?${p}`
 }
@@ -68,4 +72,40 @@ export function compterVisite() {
 /** Compte une partie lancée. */
 export function compterPartie(e: Evenement) {
   envoyer(e, TITRES[e], true)
+}
+
+const PARTIES = Object.keys(TITRES) as Evenement[]
+
+/** Lit un compteur public GoatCounter : {"count":"1 234"} (nombre écrit avec des espaces), 0 s'il n'existe pas encore. */
+export function lireNombre(json: unknown): number {
+  const c = typeof json === 'object' && json !== null ? (json as Record<string, unknown>).count : undefined
+  const n = typeof c === 'string' ? Number(c.replace(/\D/g, '')) : typeof c === 'number' ? c : 0
+  return Number.isFinite(n) ? n : 0
+}
+
+async function compteur(base: string, chemin: string): Promise<number> {
+  // Les chemins sont fixes (« / » ou « partie/solo »…) ; « / » seul s'écrit %2F pour former /counter/%2F.json.
+  const r = await fetch(`${base}/counter/${chemin === '/' ? '%2F' : chemin}.json`, {
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+  })
+  if (r.status === 404) return 0 // rien de compté encore pour ce chemin
+  if (!r.ok) throw new Error(`compteur ${chemin} : ${r.status}`)
+  return lireNombre(await r.json())
+}
+
+export type Chiffres = { parties: number; visiteurs: number }
+
+/**
+ * Chiffres publics du site : nombre de parties lancées (toutes sortes) et de visiteurs.
+ * GoatCounter les met à jour toutes les 4 heures environ. null si les statistiques ne sont pas configurées ou injoignables.
+ */
+export async function lireChiffres(base = COMPTEUR): Promise<Chiffres | null> {
+  if (!base) return null
+  try {
+    const [visiteurs, ...parties] = await Promise.all([compteur(base, '/'), ...PARTIES.map((p) => compteur(base, p))])
+    return { visiteurs, parties: parties.reduce((a, b) => a + b, 0) }
+  } catch {
+    return null
+  }
 }
