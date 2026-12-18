@@ -40,9 +40,9 @@ describe('partie à distance', () => {
     expect(themes.size).toBe(1)
   })
 
-  it('fait passer le niveau des questions par celui de chaque joueur, sans répéter une question', () => {
+  it('garde un seul niveau pour toute la partie, sans répéter une question', () => {
     const e = lancer(salonA3(), QUESTIONS)
-    expect(e.manches.map((m) => m.tours[0].question.niveau)).toEqual([1, 3, 5])
+    expect(e.manches.map((m) => m.tours[0].question.niveau)).toEqual([3, 3, 3])
     const ids = e.manches.map((m) => m.tours[0].question.id)
     expect(new Set(ids).size).toBe(ids.length)
   })

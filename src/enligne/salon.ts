@@ -7,7 +7,7 @@ import type { Joueur, Question, Reglages, Reponse, ThemeId, Tour } from '../type
  * Partie à distance : chaque joueur joue sur son téléphone.
  * Le téléphone de l'hôte garde l'état de la partie (ce fichier) et envoie à chaque joueur sa vue.
  * À chaque manche, tous les joueurs répondent en même temps à la même question.
- * Le niveau de la question change à chaque manche pour passer par le niveau de chaque joueur.
+ * Toutes les questions de la partie ont le même niveau : la moyenne des niveaux des joueurs, arrondie.
  */
 
 export type JoueurEnLigne = Joueur & { connecte: boolean }

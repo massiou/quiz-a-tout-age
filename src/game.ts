@@ -95,14 +95,12 @@ export function construirePartie(
 }
 
 /**
- * Niveau de la question commune de chaque manche, pour une partie où tout le monde a la même question.
- * Les niveaux des joueurs passent chacun leur tour, du plus facile au plus difficile :
- * chacun tombe régulièrement sur une question à sa portée.
+ * Niveau unique des questions d'une partie où tout le monde a la même question :
+ * la moyenne des niveaux des joueurs, arrondie. Null s'il n'y a aucun joueur.
  */
-export function niveauxCommuns(joueurs: readonly Joueur[], manches: number): Niveau[] {
-  const niveaux = [...new Set(joueurs.map((j) => j.niveau))].sort((a, b) => a - b)
-  if (niveaux.length === 0) return []
-  return Array.from({ length: manches }, (_, m) => niveaux[m % niveaux.length])
+export function niveauCommun(joueurs: readonly Joueur[]): Niveau | null {
+  if (joueurs.length === 0) return null
+  return Math.round(joueurs.reduce((s, j) => s + j.niveau, 0) / joueurs.length) as Niveau
 }
 
 /**
@@ -116,11 +114,11 @@ export function construirePartieCommune(
   rng: Rng = Math.random,
 ): { manche: number; theme: ThemeId; tours: Tour[] }[] {
   const vues = new Set<string>()
-  const niveaux = niveauxCommuns(joueurs, reglages.manches)
-  const manches = []
+  const niveau = niveauCommun(joueurs)
+  const manches: { manche: number; theme: ThemeId; tours: Tour[] }[] = []
+  if (niveau === null) return manches
   let sac: ThemeId[] = []
-  for (let m = 0; m < niveaux.length; m++) {
-    const niveau = niveaux[m]
+  for (let m = 0; m < reglages.manches; m++) {
     if (sac.length === 0) sac = melanger(reglages.themes, rng)
     const garni = (t: ThemeId) => banque.some((q) => q.valide && q.niveau === niveau && q.theme === t && !vues.has(q.id))
     const i = sac.findLastIndex(garni)
