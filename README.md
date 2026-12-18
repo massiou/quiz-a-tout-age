@@ -40,7 +40,7 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 ## Nouveautés : jouer à distance
 
-- **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 6 lettres, puis accepte chaque joueur ; à chaque manche, tout le monde répond en même temps à la même question (mêmes choix, dans le même ordre). Toute la partie a un seul niveau, la moyenne arrondie des niveaux des joueurs, affiché en haut de l'écran. Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.
+- **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 6 lettres, puis accepte chaque joueur ; à chaque manche, tout le monde répond en même temps à une question de son niveau, et les joueurs du même niveau ont la même question (mêmes choix, dans le même ordre). Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.
 - **Défi par lien** (« ⚔️ Défier un proche », en fin de partie solo) : envoie la même série de 10 questions avec ton score. Celui qui relève le défi joue les mêmes questions, voit le classement et peut renvoyer le lien avec son score à son tour.
 
 Le défi tient entièrement dans le lien : aucun serveur. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.

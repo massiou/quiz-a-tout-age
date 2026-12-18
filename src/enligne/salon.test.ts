@@ -25,26 +25,28 @@ function reponseDe(e: EtatSalon, joueurId: string, correcte = true): Reponse {
 }
 
 describe('partie à distance', () => {
-  it('donne à tous les joueurs la même question, avec les choix dans le même ordre', () => {
+  it('donne à chaque joueur une question de son niveau, tous en même temps', () => {
     const e = lancer(salonA3(), QUESTIONS)
     expect(e.phase).toBe('question')
     expect(e.manches).toHaveLength(3)
-    const tours = [lea, papa, tom].map((j) => vuePour(e, j.id).tour!)
-    for (const t of tours) {
-      expect(t.question.id).toBe(tours[0].question.id)
-      expect(t.choix).toEqual(tours[0].choix)
-      expect(t.bonne).toBe(tours[0].bonne)
-    }
-    expect(tours.map((t) => t.joueurId).sort()).toEqual(['a', 'b', 'c'])
+    for (const j of [lea, papa, tom]) expect(vuePour(e, j.id).tour?.question.niveau).toBe(j.niveau)
     const themes = new Set([lea, papa, tom].map((j) => vuePour(e, j.id).theme))
     expect(themes.size).toBe(1)
   })
 
-  it('garde un seul niveau pour toute la partie, sans répéter une question', () => {
-    const e = lancer(salonA3(), QUESTIONS)
-    expect(e.manches.map((m) => m.tours[0].question.niveau)).toEqual([3, 3, 3])
-    const ids = e.manches.map((m) => m.tours[0].question.id)
-    expect(new Set(ids).size).toBe(ids.length)
+  it('donne la même question, choix dans le même ordre, aux joueurs du même niveau', () => {
+    const zoe: Joueur = { id: 'd', nom: 'Zoé', avatar: '🐧', niveau: 1 }
+    let s = salonA3()
+    s = accepter(rejoindre(s, zoe) as EtatSalon, zoe.id, 'jeton-d')
+    const e = lancer(s, QUESTIONS)
+    const [a, d] = [vuePour(e, 'a').tour!, vuePour(e, 'd').tour!]
+    expect(d.question.id).toBe(a.question.id)
+    expect(d.choix).toEqual(a.choix)
+    expect(d.bonne).toBe(a.bonne)
+    expect(vuePour(e, 'c').tour!.question.id).not.toBe(a.question.id)
+    // Chacun répond pour lui : la réponse de Léa ne compte pas pour Zoé.
+    const e2 = repondre(e, reponseDe(e, 'a'))
+    expect(vuePour(e2, 'd').ontRepondu).toEqual(['a'])
   })
 
   it('attend que tout le monde ait répondu, une seule réponse par question', () => {
