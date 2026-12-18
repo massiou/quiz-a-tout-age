@@ -137,8 +137,6 @@ export default function App() {
     niveaux?: Record<string, Joueur['niveau']>,
     /** Partie à distance : le vainqueur se calcule avec les scores de tous les joueurs. */
     gagne?: (joueurId: string) => boolean,
-    /** La partie compte au classement de la semaine (pas un défi, dont les questions sont connues d'avance). */
-    auClassement = true,
   ) {
     const date = new Date().toISOString()
     const classement = scores(js, rs)
@@ -163,7 +161,8 @@ export default function App() {
     }
     setGains(gagnes)
     ajouterHistorique(parties)
-    if (auClassement) for (const p of parties) {
+    // Toutes les parties comptent au classement de la semaine, défis compris.
+    for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
       if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total)
     }
@@ -172,7 +171,7 @@ export default function App() {
     setReponses(rs)
     if (parcours === 'defi' && defi) {
       const j = participants[0]
-      enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau }, undefined, false)
+      enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau })
       const s = scores(participants, rs)[0]
       const moi = { nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }
       setDefi(ajouterScore(defi, moi))
