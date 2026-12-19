@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { construirePartie, construirePartieCommune, dureeChrono,  estRecente, preparerTour, scores, tirerQuestion } from './game'
+import { choisir, construirePartie, construirePartieCommune, dureeChrono,  estRecente, preparerTour, scores, tirerQuestion, type Memoire } from './game'
 import { QUESTIONS } from './data'
 import { THEMES } from './themes'
 import type { Joueur, Reglages } from './types'
@@ -259,5 +259,34 @@ describe('partie à distance : mêmes questions pour un même niveau', () => {
         vues.add(id)
       }
     }
+  })
+})
+
+describe('variété d\'une partie à l\'autre', () => {
+  const solo: Reglages = { ...famille, mode: 'solo' }
+  const ids = (p: ReturnType<typeof construirePartie>) => p.flatMap((m) => m.tours.map((t) => t.question.id))
+
+  it('ne repose pas une question des parties précédentes tant qu\'il en reste de nouvelles', () => {
+    const lea = [joueurs[0]]
+    const vues: string[] = []
+    // 10 parties de 10 questions au niveau 1 : la banque en a bien plus de 100, aucune ne doit revenir.
+    for (let i = 0; i < 10; i++) {
+      const memoire: Memoire = new Map(vues.map((q, rang) => [q, rang]))
+      const posees = ids(construirePartie(QUESTIONS, lea, solo, Math.random, { a: memoire }))
+      expect(posees.filter((q) => memoire.has(q))).toEqual([])
+      vues.push(...posees)
+    }
+    expect(new Set(vues).size).toBe(100)
+  })
+  it('quand tout a été posé, reprend les questions posées il y a le plus longtemps', () => {
+    const qs = QUESTIONS.filter((q) => q.niveau === 1 && q.theme === 'maths').slice(0, 10)
+    const memoire: Memoire = new Map(qs.map((q, rang) => [q.id, rang]))
+    for (let i = 0; i < 50; i++) expect(qs.slice(0, 5)).toContain(choisir(qs, memoire, Math.random))
+  })
+  it('en ligne, évite les questions déjà vues par les joueurs du même niveau', () => {
+    const niveau3 = QUESTIONS.filter((q) => q.niveau === 3 && q.theme === 'maths')
+    const memoire: Memoire = new Map(niveau3.slice(1).map((q, rang) => [q.id, rang]))
+    const p = construirePartieCommune(QUESTIONS, [joueurs[2]], { manches: 1, themes: ['maths'] }, Math.random, { c: memoire })
+    expect(p[0].tours[0].question.id).toBe(niveau3[0].id)
   })
 })
