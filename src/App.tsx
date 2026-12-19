@@ -168,7 +168,7 @@ export default function App() {
     // Toutes les parties comptent au classement de la semaine, défis compris.
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
-      if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total)
+      if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total, p.parTheme)
     }
   }
   function terminer(rs: Reponse[]) {

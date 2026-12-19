@@ -91,8 +91,8 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
           </p>
           <ul className="list-disc pl-5">
             <li>
-              Sont envoyés : le nom ou le pseudo, l'avatar et sa couleur, et pour chaque partie le niveau et le nombre de bonnes réponses.
-              Jamais l'âge, les thèmes ou les questions. Il n'y a ni compte, ni e-mail, ni mot de passe.
+              Sont envoyés : le nom ou le pseudo, l'avatar et sa couleur, et pour chaque partie le niveau et, pour chaque thème joué,
+              le nombre de questions et de bonnes réponses. Jamais l'âge ni les questions elles-mêmes. Il n'y a ni compte, ni e-mail, ni mot de passe.
             </li>
             <li>
               Ces données sont gardées chez Supabase (supabase.com), un hébergeur de bases de données. Les parties sont effacées après
