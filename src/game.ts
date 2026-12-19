@@ -26,10 +26,41 @@ export function estRecente(q: Question, maintenant = Date.now()): boolean {
 }
 
 /**
+ * Questions déjà posées à un joueur lors des parties précédentes : id → rang (plus grand = plus récent).
+ * Sert à éviter qu'une même question revienne d'une partie à l'autre.
+ */
+export type Memoire = ReadonlyMap<string, number>
+
+/**
+ * Choisit au hasard parmi les candidates, en évitant celles que la mémoire connaît :
+ * d'abord une question jamais posée au joueur, sinon une parmi la moitié posée il y a le plus longtemps.
+ */
+export function choisir(candidates: readonly Question[], memoire: Memoire | undefined, rng: Rng): Question {
+  let pool: readonly Question[] = candidates
+  if (memoire && memoire.size > 0) {
+    const jamais = candidates.filter((q) => !memoire.has(q.id))
+    if (jamais.length > 0) pool = jamais
+    else {
+      const anciennes = [...candidates].sort((a, b) => memoire.get(a.id)! - memoire.get(b.id)!)
+      pool = anciennes.slice(0, Math.ceil(anciennes.length / 2))
+    }
+  }
+  return pool[Math.floor(rng() * pool.length)]
+}
+
+/** Réunit les mémoires de plusieurs joueurs (en ligne, les joueurs d'un même niveau ont la même question). */
+export function fusionnerMemoires(memoires: readonly (Memoire | undefined)[]): Memoire {
+  const m = new Map<string, number>()
+  for (const x of memoires) for (const [id, rang] of x ?? []) m.set(id, Math.max(m.get(id) ?? -Infinity, rang))
+  return m
+}
+
+/**
  * Tire une question jamais vue dans la partie, du niveau du joueur et du thème demandé.
  * Si le thème est épuisé à ce niveau, prend une question de ce niveau dans un autre thème autorisé,
  * puis, en dernier recours, autorise les questions déjà vues.
  * En Actualité, les questions des 30 derniers jours passent avant les plus anciennes.
+ * Avec une mémoire, les questions déjà posées au joueur lors des parties précédentes ne reviennent qu'en dernier.
  */
 export function tirerQuestion(
   banque: readonly Question[],
@@ -38,6 +69,7 @@ export function tirerQuestion(
   themesAutorises: readonly ThemeId[],
   dejaVues: ReadonlySet<string>,
   rng: Rng = Math.random,
+  memoire?: Memoire,
 ): Question | null {
   const jouables = banque.filter((q) => q.valide && q.niveau === niveau)
   const essais = [
@@ -49,7 +81,7 @@ export function tirerQuestion(
   ]
   const candidates = essais.find((l) => l.length > 0)
   if (!candidates) return null
-  return candidates[Math.floor(rng() * candidates.length)]
+  return choisir(candidates, memoire, rng)
 }
 
 export function preparerTour(joueurId: string, question: Question, rng: Rng = Math.random): Tour {
@@ -65,12 +97,14 @@ export function preparerTour(joueurId: string, question: Question, rng: Rng = Ma
  * Construit toute la partie à l'avance.
  * Famille : à chaque manche, un thème est tiré et chaque joueur reçoit une question de SON niveau dans ce thème.
  * Solo : chaque manche a son propre thème (tiré parmi les thèmes choisis).
+ * `memoires` (par id de joueur) écarte les questions posées lors des parties précédentes.
  */
 export function construirePartie(
   banque: readonly Question[],
   joueurs: readonly Joueur[],
   reglages: Reglages,
   rng: Rng = Math.random,
+  memoires: Readonly<Record<string, Memoire>> = {},
 ): { manche: number; theme: ThemeId; tours: Tour[] }[] {
   const vues = new Set<string>()
   const manches = []
@@ -84,7 +118,7 @@ export function construirePartie(
     const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
     const tours: Tour[] = []
     for (const j of joueurs) {
-      const q = tirerQuestion(banque, j.niveau, themeId, reglages.themes, vues, rng)
+      const q = tirerQuestion(banque, j.niveau, themeId, reglages.themes, vues, rng, memoires[j.id])
       if (!q) continue
       vues.add(q.id)
       tours.push(preparerTour(j.id, q, rng))
@@ -103,9 +137,11 @@ export function construirePartieCommune(
   joueurs: readonly Joueur[],
   reglages: Pick<Reglages, 'manches' | 'themes'>,
   rng: Rng = Math.random,
+  memoires: Readonly<Record<string, Memoire>> = {},
 ): { manche: number; theme: ThemeId; tours: Tour[] }[] {
   const vues = new Set<string>()
   const niveaux = [...new Set(joueurs.map((j) => j.niveau))]
+  const memoireDuNiveau = new Map(niveaux.map((n) => [n, fusionnerMemoires(joueurs.filter((j) => j.niveau === n).map((j) => memoires[j.id]))]))
   const manches: { manche: number; theme: ThemeId; tours: Tour[] }[] = []
   let sac: ThemeId[] = []
   for (let m = 0; m < reglages.manches; m++) {
@@ -115,7 +151,7 @@ export function construirePartieCommune(
     const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
     const parNiveau = new Map<Niveau, Tour>()
     for (const n of niveaux) {
-      const q = tirerQuestion(banque, n, themeId, reglages.themes, vues, rng)
+      const q = tirerQuestion(banque, n, themeId, reglages.themes, vues, rng, memoireDuNiveau.get(n))
       if (!q) continue
       vues.add(q.id)
       parNiveau.set(n, preparerTour('', q, rng))

@@ -19,7 +19,7 @@ import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } fro
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { construirePartie, scores } from './game'
-import { ajouterHistorique, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
+import { ajouterHistorique, chargerMemoires, retenirQuestions, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
 import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
 import { compterPartie } from './stats'
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
@@ -116,7 +116,7 @@ export default function App() {
     sauverReglages(r)
   }
   function lancer() {
-    setManches(construirePartie(banque, participants, reglages))
+    setManches(construirePartie(banque, participants, reglages, Math.random, chargerMemoires(participants.map((j) => j.id))))
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie(reglages.mode === 'solo' ? 'partie/solo' : 'partie/famille')
@@ -161,6 +161,10 @@ export default function App() {
     }
     setGains(gagnes)
     ajouterHistorique(parties)
+    // Questions posées : retenues pour ne pas revenir trop vite dans les parties suivantes.
+    const posees: Record<string, string[]> = {}
+    for (const r of rs) (posees[r.joueurId] ??= []).push(r.questionId)
+    retenirQuestions(posees)
     // Toutes les parties comptent au classement de la semaine, défis compris.
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)

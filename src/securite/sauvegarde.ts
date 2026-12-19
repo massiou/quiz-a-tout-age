@@ -18,8 +18,8 @@ export const CLES = {
   questionsPerso: 'quiz.questionsPerso',
 } as const
 type Cle = keyof typeof CLES
-/** Préférences de l'appareil (réglages, son) : effacées avec le reste, mais pas sauvegardées. */
-const PREFERENCES = ['quiz.reglages', 'quiz.son']
+/** Préférences de l'appareil (réglages, son, questions déjà posées) : effacées avec le reste, mais pas sauvegardées. */
+const PREFERENCES = ['quiz.reglages', 'quiz.son', 'quiz.questionsVues']
 
 export const TAILLE_MAX = 5 * 1024 * 1024
 const APP = 'quiz-a-tout-age'

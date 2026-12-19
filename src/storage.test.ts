@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { chargerReglages, REGLAGES_PAR_DEFAUT, sauverReglages } from './storage'
+import { chargerMemoires, chargerReglages, effacerHistorique, MAX_QUESTIONS_VUES, REGLAGES_PAR_DEFAUT, retenirQuestions, sauverReglages } from './storage'
 import { changerSon, sonActif } from './effets'
 
 // Petit stockage en mémoire pour les tests (Node n'a pas de localStorage).
@@ -75,5 +75,28 @@ describe('sons', () => {
     expect(sonActif()).toBe(false)
     changerSon(true)
     expect(sonActif()).toBe(true)
+  })
+})
+
+describe('questions déjà posées', () => {
+  it('retient les questions de chaque joueur, la plus récente en dernier', () => {
+    retenirQuestions({ a: ['q1', 'q2'], b: ['q3'] })
+    retenirQuestions({ a: ['q3', 'q1'] })
+    const m = chargerMemoires(['a', 'b', 'z'])
+    expect([...m.a.keys()]).toEqual(['q2', 'q3', 'q1'])
+    expect([...m.b.keys()]).toEqual(['q3'])
+    expect(m.z.size).toBe(0)
+  })
+  it('oublie les plus anciennes au-delà de la limite', () => {
+    retenirQuestions({ a: Array.from({ length: MAX_QUESTIONS_VUES + 5 }, (_, i) => `q${i}`) })
+    const m = chargerMemoires(['a']).a
+    expect(m.size).toBe(MAX_QUESTIONS_VUES)
+    expect(m.has('q0')).toBe(false)
+  })
+  it('est effacée avec l\'historique du joueur', () => {
+    retenirQuestions({ a: ['q1'], b: ['q2'] })
+    effacerHistorique('a')
+    expect(chargerMemoires(['a']).a.size).toBe(0)
+    expect(chargerMemoires(['b']).b.size).toBe(1)
   })
 })

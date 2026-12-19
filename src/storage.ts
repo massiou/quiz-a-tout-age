@@ -1,6 +1,7 @@
 import type { Joueur, Niveau, PartieJouee, Question, Reglages, ThemeId } from './types'
 import { THEMES } from './themes'
 import { depuisHistorique, type Progression } from './recompenses'
+import type { Memoire } from './game'
 
 const CLE_JOUEURS = 'quiz.joueurs'
 const CLE_RECORDS = 'quiz.records'
@@ -9,6 +10,9 @@ const CLE_PERSO = 'quiz.questionsPerso'
 const CLE_PROGRESSION = 'quiz.progression'
 const CLE_REGLAGES = 'quiz.reglages'
 const MAX_HISTORIQUE = 500
+export const CLE_QUESTIONS_VUES = 'quiz.questionsVues'
+/** Nombre de questions posées gardées en mémoire pour chaque joueur (les plus anciennes sont oubliées). */
+export const MAX_QUESTIONS_VUES = 2000
 
 function lire<T>(cle: string, defaut: T): T {
   try {
@@ -49,6 +53,37 @@ export function ajouterHistorique(parties: PartieJouee[]) {
 }
 export function effacerHistorique(joueurId: string) {
   ecrire(CLE_HISTORIQUE, chargerHistorique().filter((p) => p.joueurId !== joueurId))
+  const vues = lireVues()
+  if (joueurId in vues) {
+    delete vues[joueurId]
+    ecrire(CLE_QUESTIONS_VUES, vues)
+  }
+}
+
+/** Ids des questions déjà posées à chaque joueur, de la plus ancienne à la plus récente. */
+const lireVues = () => lire<Record<string, string[]>>(CLE_QUESTIONS_VUES, {})
+
+/** Mémoire des questions posées à ces joueurs, pour ne pas les reposer trop tôt. */
+export function chargerMemoires(joueurIds: readonly string[]): Record<string, Memoire> {
+  const vues = lireVues()
+  const memoires: Record<string, Memoire> = {}
+  for (const id of joueurIds) {
+    const liste = Array.isArray(vues[id]) ? vues[id] : []
+    memoires[id] = new Map(liste.map((q, rang) => [q, rang]))
+  }
+  return memoires
+}
+
+/** Ajoute les questions qui viennent d'être posées (id de joueur → ids de questions, dans l'ordre). */
+export function retenirQuestions(parJoueur: Readonly<Record<string, readonly string[]>>) {
+  const vues = lireVues()
+  for (const [joueurId, ids] of Object.entries(parJoueur)) {
+    if (ids.length === 0) continue
+    const nouvelles = new Set(ids)
+    const avant = (Array.isArray(vues[joueurId]) ? vues[joueurId] : []).filter((q) => !nouvelles.has(q))
+    vues[joueurId] = [...avant, ...nouvelles].slice(-MAX_QUESTIONS_VUES)
+  }
+  ecrire(CLE_QUESTIONS_VUES, vues)
 }
 
 /** Questions ajoutées ou corrigées dans l'éditeur, gardées sur cet appareil. */

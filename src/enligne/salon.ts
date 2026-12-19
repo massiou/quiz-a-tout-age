@@ -1,4 +1,4 @@
-import { construirePartieCommune, type Rng } from '../game'
+import { construirePartieCommune, type Memoire, type Rng } from '../game'
 import { aleatoire, versBase64Url } from '../securite/sha256'
 import { pseudoAffichable } from '../securite/pseudo'
 import type { Joueur, Question, Reglages, Reponse, ThemeId, Tour } from '../types'
@@ -121,9 +121,9 @@ export function deconnecter(etat: EtatSalon, joueurId: string): EtatSalon {
   return { ...etat, demandes, joueurs: etat.joueurs.map((j) => (j.id === joueurId ? { ...j, connecte: false } : j)) }
 }
 
-export function lancer(etat: EtatSalon, banque: readonly Question[], rng?: Rng): EtatSalon {
+export function lancer(etat: EtatSalon, banque: readonly Question[], rng?: Rng, memoires?: Readonly<Record<string, Memoire>>): EtatSalon {
   const joueurs = etat.joueurs.filter((j) => j.connecte)
-  const manches = construirePartieCommune(banque, joueurs, etat.reglages, rng).filter((m) => m.tours.length > 0)
+  const manches = construirePartieCommune(banque, joueurs, etat.reglages, rng, memoires).filter((m) => m.tours.length > 0)
   if (manches.length === 0) return etat
   return { ...etat, phase: 'question', partie: etat.partie + 1, joueurs, demandes: [], manches, index: 0, reponses: [] }
 }

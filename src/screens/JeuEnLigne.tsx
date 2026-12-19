@@ -14,6 +14,7 @@ import { ouvrirSalon, rejoindreSalon, type Canal } from '../enligne/reseau'
 import { lireMessageHote, lireMessageInvite } from '../enligne/messages'
 import { Avatar } from '../ui/Avatar'
 import { compterPartie } from '../stats'
+import { chargerMemoires } from '../storage'
 import type { Joueur, Question, Reponse } from '../types'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
@@ -155,7 +156,7 @@ export function SalonHote({ joueur, reglages, banque, onFin, onQuitter }: {
       onAccepter={accueillir}
       onRefuser={renvoyer}
       onReponse={(r) => maj((e) => repondre(e, r))}
-      onLancer={() => { maj((e) => lancer(e, banque)); compterPartie('partie/distance-hote') }}
+      onLancer={() => { maj((e) => lancer(e, banque, Math.random, chargerMemoires([joueur.id]))); compterPartie('partie/distance-hote') }}
       onSuivante={() => maj(mancheSuivante)}
       onRejouer={() => maj(rejouer)}
       onFin={onFin}
