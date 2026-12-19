@@ -268,3 +268,22 @@ export function joursRestants(maintenant = new Date()): number {
   const index = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(jour)
   return 7 - index
 }
+
+/** Sorte de partie pour les statistiques anonymes. */
+export type Sorte = 'famille' | 'solo' | 'defi' | 'distance'
+
+/**
+ * Statistiques anonymes, pour tous les joueurs quel que soit leur âge (page admin) : le niveau, la sorte de partie et,
+ * pour chaque thème, le nombre de questions et de bonnes réponses. Ni nom, ni identifiant de joueur ou d'appareil.
+ * Les erreurs sont ignorées : le jeu continue.
+ */
+export async function envoyerStats(niveau: Niveau, sorte: Sorte, parTheme: PartieJouee['parTheme']): Promise<void> {
+  const themes = detailThemes(parTheme)
+  const total = themes.reduce((s, t) => s + t.total, 0)
+  if (!classementActif || themes.length === 0 || total > 15) return
+  try {
+    await appeler('stats_envoyer', { p_niveau: niveau, p_sorte: sorte, p_themes: themes })
+  } catch {
+    /* hors ligne, ou service pas encore mis à jour */
+  }
+}

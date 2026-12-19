@@ -160,9 +160,55 @@ language sql stable security definer set search_path = '' as $$
   limit 120
 $$;
 
+-- Statistiques anonymes de toutes les parties, tous âges (page admin) : ni nom, ni identifiant de joueur ou d'appareil.
+-- Une ligne par joueur et par thème joué ; gardées un an.
+create table if not exists public.stats_parties (
+  id bigint generated always as identity primary key,
+  partie uuid not null,
+  jouee_le timestamptz not null default now(),
+  niveau smallint not null check (niveau between 1 and 5),
+  sorte text not null check (sorte in ('famille', 'solo', 'defi', 'distance')),
+  theme text not null check (theme ~ '^[a-z-]{1,20}$'),
+  bonnes smallint not null check (bonnes >= 0),
+  total smallint not null check (total between 1 and 15 and bonnes <= total)
+);
+create index if not exists stats_parties_jouee on public.stats_parties (jouee_le);
+alter table public.stats_parties enable row level security;
+revoke all on public.stats_parties from anon, authenticated;
+
+-- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout).
+-- Sans identifiant, pas de limite par joueur : au plus 600 résultats par minute pour tout le site.
+create or replace function public.stats_envoyer(p_niveau int, p_sorte text, p_themes jsonb)
+returns boolean language plpgsql security definer set search_path = '' as $$
+declare
+  v_valide boolean;
+begin
+  if p_niveau not between 1 and 5 or p_sorte not in ('famille', 'solo', 'defi', 'distance') then return false; end if;
+  if jsonb_typeof(p_themes) <> 'array' or jsonb_array_length(p_themes) not between 1 and 15 then return false; end if;
+  select bool_and(case when jsonb_typeof(t) = 'object'
+                        and coalesce(t->>'theme', '') ~ '^[a-z-]{1,20}$'
+                        and coalesce(t->>'bonnes', '') ~ '^[0-9]{1,2}$'
+                        and coalesce(t->>'total', '') ~ '^[0-9]{1,2}$'
+                   then (t->>'total')::int between 1 and 15 and (t->>'bonnes')::int <= (t->>'total')::int
+                   else false end)
+         and count(distinct t->>'theme') = count(*)
+    into v_valide
+    from jsonb_array_elements(p_themes) t;
+  if not coalesce(v_valide, false) then return false; end if;
+  if (select sum((t->>'total')::int) from jsonb_array_elements(p_themes) t) > 15 then return false; end if;
+  if (select count(distinct partie) from public.stats_parties where jouee_le > now() - interval '1 minute') >= 600 then return false; end if;
+  insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total)
+  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int
+  from jsonb_array_elements(p_themes) t, (select gen_random_uuid() as id) v;
+  if random() < 0.01 then
+    delete from public.stats_parties where jouee_le < now() - interval '1 year';
+  end if;
+  return true;
+end $$;
+
 revoke all on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text) from public;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb) from public;
 grant execute on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text) to anon;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb) to anon;

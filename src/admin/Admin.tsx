@@ -163,32 +163,35 @@ function TableauDeBord() {
 
   return (
     <>
-      <Carte titre="Cette semaine">
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <Chiffre valeur={resume.parties_semaine} legende="parties" />
-          <Chiffre valeur={resume.actifs_semaine} legende="joueurs actifs" />
-          <Chiffre valeur={resume.questions_semaine} legende="questions" />
-          <Chiffre valeur={pourcent(resume.bonnes_semaine, resume.questions_semaine)} legende="de bonnes réponses" />
-        </div>
-        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <Chiffre valeur={resume.joueurs} legende="inscrits au classement" />
-          <Chiffre valeur={resume.nouveaux_7j} legende="nouveaux en 7 jours" />
-          <Chiffre valeur={resume.parties_8_semaines} legende="parties en 8 semaines" />
-          <Chiffre valeur={resume.bannis} legende="bannis" />
+      <Carte titre="Cette semaine, tous les joueurs">
+        <div className="grid grid-cols-3 gap-3">
+          <Chiffre valeur={resume.tous_parties_semaine ?? '–'} legende="parties (une par joueur)" />
+          <Chiffre valeur={resume.tous_questions_semaine ?? '–'} legende="questions" />
+          <Chiffre valeur={resume.tous_questions_semaine ? pourcent(resume.tous_bonnes_semaine ?? 0, resume.tous_questions_semaine) : '–'} legende="de bonnes réponses" />
         </div>
         <p className="mt-3 text-sm text-indigo-900/60">
-          Seuls les joueurs de 16 ans et plus inscrits au classement sont comptés ici. Les parties de tous les joueurs sont dans « Visites ».
+          Statistiques anonymes de tous les âges{resume.tous_depuis ? `, comptées depuis le ${dateCourte(resume.tous_depuis)}` : ' : rien de reçu pour l’instant'}.
+          Une partie en famille à trois compte pour trois.
         </p>
       </Carte>
 
-      <Carte titre="Parties par jour (28 jours)">
+      <Carte titre="Classement (16 ans et plus)">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <Chiffre valeur={resume.actifs_semaine} legende="joueurs actifs cette semaine" />
+          <Chiffre valeur={resume.parties_semaine} legende="parties cette semaine" />
+          <Chiffre valeur={resume.joueurs} legende="inscrits" />
+          <Chiffre valeur={resume.nouveaux_7j} legende="nouveaux en 7 jours" />
+        </div>
+      </Carte>
+
+      <Carte titre="Parties par jour, tous les joueurs (28 jours)">
         <div className="flex h-40 items-end gap-0.5" role="img" aria-label="Parties jouées chaque jour sur les 28 derniers jours">
           {serie.map((j) => (
             <div key={j.jour} className="group relative flex h-full flex-1 flex-col justify-end">
               <div
                 className={`rounded-t ${j.jour === aujourdhui ? 'bg-indigo-700' : 'bg-indigo-400'}`}
                 style={{ height: `${(j.parties / max) * 100}%`, minHeight: j.parties ? 2 : 0 }}
-                title={`${jourCourt(j.jour)} : ${j.parties} parties, ${j.joueurs} joueurs, ${pourcent(j.bonnes, j.questions)}`}
+                title={`${jourCourt(j.jour)} : ${j.parties} parties (tous âges), ${pourcent(j.bonnes, j.questions)}, ${j.joueurs} joueurs du classement`}
               />
             </div>
           ))}
@@ -201,7 +204,7 @@ function TableauDeBord() {
       </Carte>
 
       <div className="grid gap-5 lg:grid-cols-2">
-        <Carte titre="Niveaux joués (semaine)">
+        <Carte titre="Niveaux joués, tous les joueurs (semaine)">
           {niveaux.length === 0 && <p>Aucune partie cette semaine.</p>}
           <ul className="flex flex-col gap-2">
             {niveaux.map((n) => (
@@ -212,7 +215,7 @@ function TableauDeBord() {
             ))}
           </ul>
         </Carte>
-        <Carte titre="Thèmes joués (semaine)">
+        <Carte titre="Thèmes joués, tous les joueurs (semaine)">
           {themes.length === 0 && <p>Aucune partie cette semaine.</p>}
           <ul className="flex flex-col gap-2">
             {themes.map((t) => (
@@ -245,7 +248,7 @@ function Difficultes() {
   const couleur = (t: number) => (t < 0.4 ? 'bg-red-500' : t < 0.6 ? 'bg-orange-400' : t < 0.8 ? 'bg-yellow-400' : 'bg-green-500')
 
   return (
-    <Carte titre="Réussite par niveau et par thème (8 semaines)">
+    <Carte titre="Réussite par niveau et par thème, tous les joueurs (8 semaines)">
       <p className="mb-3 text-sm text-indigo-900/70">
         Du plus raté au plus réussi. Un taux très bas à un niveau signale des questions trop dures pour cet âge.
         Le service ne connaît que le nombre de bonnes réponses par thème, pas les questions elles-mêmes (rien n’est envoyé à leur sujet).
@@ -263,7 +266,7 @@ function Difficultes() {
           <li key={`${d.niveau}-${d.theme}`}>
             <div className="flex flex-wrap justify-between gap-x-3 text-sm">
               <b>Niv. {d.niveau} · {nomTheme(d.theme)}</b>
-              <span>{pourcent(d.bonnes, d.questions)} de {d.questions} questions · {d.joueurs} joueur{d.joueurs > 1 ? 's' : ''}</span>
+              <span>{pourcent(d.bonnes, d.questions)} de {d.questions} questions · {d.joueurs} partie{d.joueurs > 1 ? 's' : ''}</span>
             </div>
             <Barre part={d.taux} couleur={couleur(d.taux)} />
           </li>
