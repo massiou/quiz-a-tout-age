@@ -77,9 +77,51 @@ async function auth(chemin: string, corps: Record<string, unknown>): Promise<unk
   return texte ? (JSON.parse(texte) as unknown) : null
 }
 
-/** Envoie le code de connexion. Le compte doit déjà exister dans Supabase (aucun compte n'est créé ici). */
-export async function demanderCode(email: string): Promise<void> {
-  await auth('otp', { email: email.trim().toLowerCase(), create_user: false })
+/**
+ * Envoie l'e-mail de connexion (lien « Sign in », et code si le modèle d'e-mail contient {{ .Token }}).
+ * Le lien ramène sur cette page (redirect_to), si son adresse est dans Authentication › URL Configuration › Redirect URLs ;
+ * sinon il ramène sur le Site URL, c'est-à-dire l'accueil du jeu, qui renvoie ici (voir src/main.tsx).
+ * Le compte doit déjà exister dans Supabase (aucun compte n'est créé ici).
+ */
+export async function demanderCode(email: string, retour = `${location.origin}${location.pathname}`): Promise<void> {
+  await auth(`otp?redirect_to=${encodeURIComponent(retour)}`, { email: email.trim().toLowerCase(), create_user: false })
+}
+
+/** E-mail contenu dans un jeton d'accès (JWT), '' s'il est illisible. */
+export function emailDuJeton(jeton: string): string {
+  try {
+    const charge = jeton.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')
+    const o = JSON.parse(atob(charge.padEnd(Math.ceil(charge.length / 4) * 4, '='))) as Record<string, unknown>
+    return typeof o.email === 'string' ? o.email : ''
+  } catch {
+    return ''
+  }
+}
+
+/**
+ * Lit le retour du lien de connexion dans le fragment de l'adresse (#access_token=…&refresh_token=…&expires_in=…),
+ * ou l'erreur (#error_description=…). null s'il n'y a ni l'un ni l'autre.
+ */
+export function lireRetourLien(fragment: string, maintenant = Date.now()): Session | { erreur: string } | null {
+  const p = new URLSearchParams(fragment.replace(/^#/, ''))
+  const erreur = p.get('error_description') ?? p.get('error')
+  if (erreur) return { erreur }
+  const acces = p.get('access_token')
+  const renouvellement = p.get('refresh_token')
+  if (!acces || !renouvellement) return null
+  const s = lireSession({ access_token: acces, refresh_token: renouvellement, expires_in: Number(p.get('expires_in')) || 3600 }, maintenant)
+  if (s) s.email = emailDuJeton(acces)
+  return s
+}
+
+/** Ouvre la session à partir du lien de l'e-mail, et retire les jetons de l'adresse. Renvoie l'erreur éventuelle. */
+export function accepterLien(): string | null {
+  const r = lireRetourLien(location.hash)
+  if (!r) return null
+  history.replaceState(null, '', location.pathname + location.search)
+  if ('erreur' in r) return r.erreur
+  sauverSession(r)
+  return null
 }
 
 /** Vérifie le code reçu et ouvre la session. */

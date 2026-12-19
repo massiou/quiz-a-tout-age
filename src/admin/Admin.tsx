@@ -8,7 +8,7 @@ import { erreurPseudo } from '../classement'
 import { LONGUEUR_PSEUDO, nettoyerPseudo } from '../securite/pseudo'
 import type { Question } from '../types'
 import {
-  admin, chargerSession, deconnecter, demanderCode, ErreurService, serviceActif, verifierCode,
+  accepterLien, admin, chargerSession, deconnecter, demanderCode, ErreurService, serviceActif, verifierCode,
   type Banni, type Jour, type JoueurAdmin, type Resume, type Reussite,
 } from './service'
 import { actualiteParJour, banque, decaler, jourParis, parNiveau, parTheme, plusDifficiles, pourcent } from './calculs'
@@ -61,12 +61,12 @@ function Barre({ part, couleur = 'bg-indigo-500' }: { part: number; couleur?: st
 
 // ---------------------------------------------------------------- Connexion
 
-function Connexion({ onConnecte }: { onConnecte: () => void }) {
+function Connexion({ onConnecte, erreurLien }: { onConnecte: () => void; erreurLien: string | null }) {
   const [email, setEmail] = useState('')
   const [code, setCode] = useState('')
   const [etape, setEtape] = useState<'email' | 'code'>('email')
   const [occupe, setOccupe] = useState(false)
-  const [erreur, setErreur] = useState<string | null>(null)
+  const [erreur, setErreur] = useState<string | null>(erreurLien ? `Lien refusé : ${erreurLien.slice(0, 200)}` : null)
 
   async function envoyer(e: React.FormEvent) {
     e.preventDefault()
@@ -107,13 +107,16 @@ function Connexion({ onConnecte }: { onConnecte: () => void }) {
               className="rounded-xl border-2 border-indigo-200 px-3 py-2 font-normal"
             />
           </label>
-          <Bouton disabled={occupe || !email}>Recevoir un code</Bouton>
+          <Bouton disabled={occupe || !email}>Recevoir le lien de connexion</Bouton>
         </form>
       ) : (
         <form onSubmit={verifier} className="flex flex-col gap-3">
-          <p>Un code a été envoyé à <b>{email}</b>.</p>
+          <p>
+            Un e-mail a été envoyé à <b>{email}</b>. Touchez « Sign in » dans l’e-mail, sur cet appareil : vous reviendrez ici connecté.
+            Si l’e-mail contient un code, vous pouvez aussi le taper ici.
+          </p>
           <label className="flex flex-col gap-1 font-bold">
-            Code reçu
+            Code reçu (facultatif)
             <input
               inputMode="numeric" autoComplete="one-time-code" required value={code} onChange={(e) => setCode(e.target.value)}
               className="rounded-xl border-2 border-indigo-200 px-3 py-2 text-2xl tracking-widest"
@@ -544,6 +547,9 @@ const ONGLETS = [
 ] as const
 type Onglet = (typeof ONGLETS)[number]['id']
 
+// Retour du lien de l'e-mail : la session est ouverte avant le premier affichage.
+const erreurLien = accepterLien()
+
 export function Admin() {
   const [connecte, setConnecte] = useState(() => chargerSession() !== null)
   const [statut, setStatut] = useState<'verif' | 'ok' | 'refuse' | string>('verif')
@@ -579,7 +585,7 @@ export function Admin() {
       {!serviceActif ? (
         <Carte><p>Le service Supabase n’est pas configuré dans cette version du site (VITE_SUPABASE_URL et VITE_SUPABASE_CLE).</p></Carte>
       ) : !connecte ? (
-        <Connexion onConnecte={() => { setStatut('verif'); setConnecte(true) }} />
+        <Connexion erreurLien={erreurLien} onConnecte={() => { setStatut('verif'); setConnecte(true) }} />
       ) : statut === 'verif' ? (
         <p>Vérification…</p>
       ) : statut === 'refuse' ? (

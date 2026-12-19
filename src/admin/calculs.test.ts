@@ -47,3 +47,20 @@ describe('page admin', () => {
     expect(nombres({ a: '12', b: 'x' }, ['a'])).toEqual({ a: 12, b: 'x' })
   })
 })
+
+describe('lien de connexion', async () => {
+  const { lireRetourLien, emailDuJeton } = await import('./service')
+  const charge = btoa(JSON.stringify({ email: 'moi@x.fr', sub: 'u' })).replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_')
+  const jwt = `e30.${charge}.sig`
+  it('lit les jetons du fragment', () => {
+    expect(emailDuJeton(jwt)).toBe('moi@x.fr')
+    expect(lireRetourLien(`#access_token=${jwt}&expires_in=3600&refresh_token=r&token_type=bearer&type=magiclink`, 0)).toEqual({
+      acces: jwt, renouvellement: 'r', expire: 3_600_000, email: 'moi@x.fr',
+    })
+  })
+  it('lit une erreur ou rien', () => {
+    expect(lireRetourLien('#error=access_denied&error_description=Email+link+is+invalid+or+has+expired')).toEqual({ erreur: 'Email link is invalid or has expired' })
+    expect(lireRetourLien('')).toBeNull()
+    expect(emailDuJeton('pas un jeton')).toBe('')
+  })
+})
