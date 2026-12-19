@@ -188,6 +188,11 @@ export interface Resume {
   bonnes_semaine: number
   parties_8_semaines: number
   bannis: number
+  /** Tous les joueurs (statistiques anonymes). Absents si admin.sql n'a pas été relancé. */
+  tous_parties_semaine?: number
+  tous_questions_semaine?: number
+  tous_bonnes_semaine?: number
+  tous_depuis?: string | null
 }
 export interface Jour { jour: string; parties: number; joueurs: number; questions: number; bonnes: number }
 export interface Reussite { niveau: number; theme: string | null; joueurs: number; parties: number; questions: number; bonnes: number }

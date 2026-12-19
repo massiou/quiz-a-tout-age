@@ -10,7 +10,7 @@ import { APropos } from './screens/APropos'
 import { Parents } from './screens/Parents'
 import { Confidentialite } from './screens/Confidentialite'
 import { Classement } from './screens/Classement'
-import { envoyerPartie } from './classement'
+import { envoyerPartie, envoyerStats } from './classement'
 import { DemandePin } from './ui/Pin'
 import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
@@ -166,9 +166,12 @@ export default function App() {
     for (const r of rs) (posees[r.joueurId] ??= []).push(r.questionId)
     retenirQuestions(posees)
     // Toutes les parties comptent au classement de la semaine, défis compris.
+    // Statistiques anonymes : chaque joueur, tous âges.
+    const sorte = parcours === 'defi' ? 'defi' : parcours === 'enligne' ? 'distance' : mode
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
       if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total, p.parTheme)
+      void envoyerStats(p.niveau, sorte, p.parTheme)
     }
   }
   function terminer(rs: Reponse[]) {

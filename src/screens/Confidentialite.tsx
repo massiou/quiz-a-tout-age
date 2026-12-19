@@ -28,7 +28,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
         </ul>
         <p>
           Tout est rangé dans le stockage de ce navigateur. Rien n'est envoyé à un serveur, ni au créateur du jeu, ni à personne d'autre
-          {classementActif ? ', sauf ce qui sert au classement de la semaine (voir plus bas).' : '.'}
+          {classementActif ? ', sauf ce qui sert au classement de la semaine et aux statistiques de jeu anonymes (voir plus bas).' : '.'}
           L'appli marche même sans Internet, une fois ouverte une première fois.
         </p>
       </Bloc>
@@ -83,11 +83,22 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       )}
 
       {classementActif && (
+        <Bloc titre="Statistiques de jeu anonymes">
+          <p>
+            À la fin de chaque partie, pour chaque joueur quel que soit son âge, le jeu envoie le niveau, la sorte de partie (en famille,
+            solo, défi, à distance) et, pour chaque thème, le nombre de questions et de bonnes réponses. Ni nom, ni âge, ni identifiant
+            du joueur ou de l'appareil, ni les questions elles-mêmes : on ne peut pas savoir qui a joué. Elles servent au créateur du jeu
+            à voir quels niveaux et thèmes sont joués, et lesquels sont trop durs. Gardées un an chez Supabase.
+          </p>
+        </Bloc>
+      )}
+
+      {classementActif && (
         <Bloc titre="Classement de la semaine">
           <p>
             Le classement est réservé aux joueurs de 16 ans et plus (selon l'âge indiqué, ou le niveau 5 « 16 ans et + » si l'âge ne
             l'est pas). Ils y apparaissent dès leur première partie, sous leur nom (ou le pseudo choisi dans l'espace parents).
-            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes.
+            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes, à part les statistiques anonymes ci-dessous.
           </p>
           <ul className="list-disc pl-5">
             <li>

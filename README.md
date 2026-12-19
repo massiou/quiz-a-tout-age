@@ -33,7 +33,7 @@ Un projet Supabase gratuit se met en pause après une semaine sans aucune requê
 - **🛡️ Joueurs** : tous les inscrits, avec recherche et tri ; imposer un pseudo (l'appareil ne peut plus le changer), effacer les parties de la semaine (score suspect), bannir (retiré avec ses scores, et son identifiant ne peut plus s'inscrire) ou lever un bannissement.
 - **👀 Visites** : visiteurs et parties comptés par GoatCounter (tous les joueurs, pas seulement les 16 ans et plus), et lien vers son tableau de bord.
 - **📰 Questions** : questions d'actualité du jour, des 7 derniers jours et à venir, avec la réponse et la source ; nombre de questions de la banque par thème et par niveau.
-- Les statistiques ne portent que sur les joueurs inscrits au classement (16 ans et plus), et les parties sont effacées après 8 semaines.
+- **Tous les joueurs, tous âges** : à la fin de chaque partie, le jeu envoie pour chaque joueur des statistiques anonymes (niveau, sorte de partie, questions et bonnes réponses par thème ; ni nom ni identifiant, `stats_envoyer` dans `supabase/classement.sql`, gardées un an). Le tableau de bord et l'onglet Réussite les utilisent ; l'onglet Joueurs ne liste que les inscrits au classement (16 ans et plus).
 
 Mise en route (une fois) :
 

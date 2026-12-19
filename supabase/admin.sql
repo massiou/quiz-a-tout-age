@@ -42,35 +42,50 @@ begin
     'questions_semaine', (select coalesce(sum(total), 0) from public.classement_parties where semaine = lundi),
     'bonnes_semaine', (select coalesce(sum(bonnes), 0) from public.classement_parties where semaine = lundi),
     'parties_8_semaines', (select count(distinct partie) from public.classement_parties),
-    'bannis', (select count(*) from public.classement_bannis)
+    'bannis', (select count(*) from public.classement_bannis),
+    -- Tous les joueurs, tous âges (statistiques anonymes) : une partie = le résultat d'un joueur.
+    'tous_parties_semaine', (select count(distinct partie) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
+    'tous_questions_semaine', (select coalesce(sum(total), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
+    'tous_bonnes_semaine', (select coalesce(sum(bonnes), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
+    'tous_depuis', (select min(jouee_le) from public.stats_parties)
   ) into r;
   return r;
 end $$;
 
--- Parties jouées par jour (heure de Paris), sur les p_jours derniers jours (56 au plus : les parties sont effacées après 8 semaines).
+-- Parties jouées par jour (heure de Paris), tous joueurs (statistiques anonymes), sur les p_jours derniers jours (366 au plus).
+-- joueurs : joueurs du classement (16 ans et plus) ce jour-là, les seuls qu'on peut distinguer.
+drop function if exists public.admin_par_jour(int);
 create or replace function public.admin_par_jour(p_jours int default 28)
 returns table (jour date, parties bigint, joueurs bigint, questions bigint, bonnes bigint)
 language plpgsql stable security definer set search_path = '' as $$
+declare
+  debut timestamptz := now() - make_interval(days => least(greatest(p_jours, 1), 366));
 begin
   perform public.admin_verifier();
   return query
-    select (p.jouee_le at time zone 'Europe/Paris')::date as jour, count(distinct p.partie), count(distinct p.joueur),
-           sum(p.total)::bigint, sum(p.bonnes)::bigint
-    from public.classement_parties p
-    where p.jouee_le > now() - make_interval(days => least(greatest(p_jours, 1), 56))
-    group by 1 order by 1;
+    with s as (
+      select (p.jouee_le at time zone 'Europe/Paris')::date as jour, count(distinct p.partie) as parties,
+             sum(p.total)::bigint as questions, sum(p.bonnes)::bigint as bonnes
+      from public.stats_parties p where p.jouee_le > debut group by 1
+    ), c as (
+      select (p.jouee_le at time zone 'Europe/Paris')::date as jour, count(distinct p.joueur) as joueurs
+      from public.classement_parties p where p.jouee_le > debut group by 1
+    )
+    select coalesce(s.jour, c.jour), coalesce(s.parties, 0), coalesce(c.joueurs, 0), coalesce(s.questions, 0), coalesce(s.bonnes, 0)
+    from s full join c on c.jour = s.jour order by 1;
 end $$;
 
--- Réussite par niveau et par thème sur les p_semaines dernières semaines (theme vide : anciennes parties sans détail).
+-- Réussite par niveau et par thème, tous joueurs (statistiques anonymes), sur les p_semaines dernières semaines (52 au plus).
+-- La semaine en cours compte depuis lundi (heure de Paris). joueurs : parties distinctes (le nombre de joueurs n'est pas connu).
 create or replace function public.admin_reussite(p_semaines int default 8)
 returns table (niveau smallint, theme text, joueurs bigint, parties bigint, questions bigint, bonnes bigint)
 language plpgsql stable security definer set search_path = '' as $$
 begin
   perform public.admin_verifier();
   return query
-    select p.niveau, p.theme, count(distinct p.joueur), count(distinct p.partie), sum(p.total)::bigint, sum(p.bonnes)::bigint
-    from public.classement_parties p
-    where p.semaine > public.classement_lundi() - 7 * least(greatest(p_semaines, 1), 8)
+    select p.niveau, p.theme, count(distinct p.partie), count(distinct p.partie), sum(p.total)::bigint, sum(p.bonnes)::bigint
+    from public.stats_parties p
+    where (p.jouee_le at time zone 'Europe/Paris')::date >= public.classement_lundi() - 7 * (least(greatest(p_semaines, 1), 52) - 1)
     group by 1, 2 order by 1, 2;
 end $$;
 
