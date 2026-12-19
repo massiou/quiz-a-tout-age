@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { adresseClassement } from './compteur'
-import { erreurPseudo, joursRestants, lireLigne, pointsClassement } from './classement'
+import { detailThemes, erreurPseudo, joursRestants, lireLigne, pointsClassement, scoreLisse } from './classement'
 import { politiqueSecurite } from '../vite.config'
 
 describe('classement', () => {
@@ -34,7 +34,10 @@ describe('classement', () => {
 
   it('lit les lignes du service et rejette celles mal formées', () => {
     const l = lireLigne({ rang: 1, joueur: 'a', pseudo: 'Renard\u202e', avatar: '🦊', couleur: 'soleil', points: '42', parties: 5 })
-    expect(l).toEqual({ rang: 1, joueur: 'a', pseudo: 'Renard', avatar: '🦊', couleur: 'soleil', points: 42, parties: 5 })
+    expect(l).toEqual({ rang: 1, joueur: 'a', pseudo: 'Renard', avatar: '🦊', couleur: 'soleil', points: 42, total: null, parties: 5 })
+    // Service à jour : nombre de questions, et rang vide pour un joueur de l'appareil pas encore classé.
+    expect(lireLigne({ rang: null, joueur: 'a', pseudo: 'b', avatar: 'c', points: '9', total: '12', parties: 2 })).toMatchObject({ rang: null, points: 9, total: 12 })
+    expect(lireLigne({ rang: 1, joueur: 'a', pseudo: 'b', avatar: 'c', points: 1, total: 'x', parties: 1 })).toBeNull()
     expect(lireLigne({ rang: 'x', joueur: 'a', pseudo: 'b', avatar: 'c', points: 1, parties: 1 })).toBeNull()
     expect(lireLigne(null)).toBeNull()
   })
@@ -62,5 +65,20 @@ describe('16 ans et plus', () => {
     expect(ageAutorise({ age: 15, niveau: 5 })).toBe(false)
     expect(ageAutorise({ niveau: 5 })).toBe(true)
     expect(ageAutorise({ niveau: 4 })).toBe(false)
+  })
+})
+
+describe('classement au taux de réussite', () => {
+  it('ne laisse pas un petit nombre de questions passer devant un gros', () => {
+    expect(scoreLisse(3, 3)).toBeLessThan(scoreLisse(92, 100))
+    expect(scoreLisse(18, 20)).toBeLessThan(scoreLisse(88, 100))
+    // Jouer plus avec un mauvais taux ne fait pas monter.
+    expect(scoreLisse(150, 300)).toBeLessThan(scoreLisse(40, 50))
+  })
+  it('envoie le détail par thème, sans les thèmes vides', () => {
+    expect(detailThemes({ maths: { bonnes: 3, total: 4 }, sport: { bonnes: 0, total: 0 }, nature: { bonnes: 1, total: 1 } })).toEqual([
+      { theme: 'maths', bonnes: 3, total: 4 },
+      { theme: 'nature', bonnes: 1, total: 1 },
+    ])
   })
 })

@@ -4,7 +4,7 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 
 ## Classement de la semaine
 
-- **🏆 Classement** sur l'accueil : un classement par niveau (1 à 5), remis à zéro chaque lundi (heure de Paris). Une bonne réponse = 1 point ; le bonus de rapidité, facultatif, ne compte pas. Les 100 premiers sont affichés, plus les joueurs de l'appareil où qu'ils soient.
+- **🏆 Classement** sur l'accueil : un classement par niveau (1 à 5), remis à zéro chaque lundi (heure de Paris). Classé au taux de bonnes réponses, lissé pour ceux qui ont peu joué (score = (bonnes + 5) / (questions + 10)), dès 20 questions dans la semaine ; un onglet par thème (dès 10 questions dans ce thème). Le bonus de rapidité, facultatif, ne compte pas. Les 100 premiers sont affichés, plus les joueurs de l'appareil où qu'ils soient.
 - **16 ans et plus** : seuls les joueurs dont l'âge indiqué est d'au moins 16 ans (ou, sans âge, de niveau 5) apparaissent au classement ; rien n'est envoyé pour les autres, et un joueur inscrit qui ne remplit plus la condition est retiré à sa partie suivante (`ageAutorise` dans `src/classement.ts`).
 - **Sans compte, inscription automatique** : chaque joueur de 16 ans et plus est inscrit à sa première partie, sous son nom (filtré comme les autres pseudos). Dans *🔒 Parents › Classement*, on peut lui donner un pseudo ou le retirer (il n'est alors plus inscrit tout seul, `quiz.classement.refus`). L'appareil tire un identifiant et un jeton secret (`quiz.classement`) ; le service n'en garde qu'une empreinte SHA-256. Sans le jeton, impossible d'envoyer un score pour ce joueur ni de le retirer.
 - **Ce qui compte** : toutes les parties, en famille, seul, à distance et les défis par lien (au niveau du défi).
@@ -17,7 +17,7 @@ Jeu de questions-réponses de culture générale où petits et grands jouent ens
 Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est envoyé) :
 
 1. Créer un projet gratuit sur [supabase.com](https://supabase.com), région Europe (par exemple Paris ou Francfort).
-2. *SQL Editor › New query* : coller `supabase/classement.sql`, puis *Run*.
+2. *SQL Editor › New query* : coller `supabase/classement.sql`, puis *Run*. À relancer après chaque modification de ce fichier : il met la base à jour sans rien perdre.
 3. *Project Settings › API* : copier l'URL du projet et la clé publique (*publishable* ou *anon*, jamais la clé *secret* / *service_role*).
 4. Dans GitHub › *Settings › Secrets and variables › Actions › Variables*, créer `VITE_SUPABASE_URL` et `VITE_SUPABASE_CLE`.
 5. Relancer le déploiement (*Actions › Déploiement GitHub Pages › Run workflow*).

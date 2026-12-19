@@ -8,15 +8,18 @@
  * n'en garde qu'une empreinte. Dans l'espace parents, on peut changer le pseudo ou retirer un joueur ; un joueur retiré
  * n'est plus inscrit tout seul (quiz.classement.refus).
  *
- * Seuls le nom (ou le pseudo choisi), l'avatar, sa couleur, le niveau et le nombre de bonnes réponses sont envoyés :
- * jamais l'âge, les thèmes ou les questions. Le service est choisi au build avec VITE_SUPABASE_URL et VITE_SUPABASE_CLE ; sans eux,
+ * Seuls le nom (ou le pseudo choisi), l'avatar, sa couleur, le niveau et les bonnes réponses par thème sont envoyés :
+ * jamais l'âge ni les questions.
+ *
+ * Le classement compte le taux de réussite, pas le nombre de parties : score = (bonnes + 5) / (questions + 10), comme si chacun
+ * partait de 10 questions réussies à moitié. Il faut 20 questions dans la semaine pour être classé (10 dans un onglet de thème). Le service est choisi au build avec VITE_SUPABASE_URL et VITE_SUPABASE_CLE ; sans eux,
  * le classement n'existe pas dans cette version du site.
  *
  * Les scores sont calculés sur l'appareil : un tricheur qui lit le code peut envoyer un faux score. Le service limite les dégâts
  * (20 parties par heure, 15 questions au plus par partie).
  */
 
-import type { Joueur, Niveau } from './types'
+import type { Joueur, Niveau, PartieJouee, ThemeId } from './types'
 import { adresseClassement } from './compteur'
 import { aleatoire, versBase64Url } from './securite/sha256'
 import { nettoyerPseudo, pseudoAffichable, pseudoGrossier } from './securite/pseudo'
@@ -36,15 +39,33 @@ export interface Inscription {
   pseudo: string
 }
 
+/** Questions qu'il faut avoir jouées dans la semaine pour être classé (au général, puis dans un thème). */
+export const MIN_QUESTIONS = 20
+export const MIN_QUESTIONS_THEME = 10
+
 /** Ligne du classement renvoyée par le service. */
 export interface Ligne {
-  rang: number
+  /** null : joueur de cet appareil, pas encore classé (trop peu de questions). */
+  rang: number | null
   joueur: string
   pseudo: string
   avatar: string
   couleur: string | null
+  /** Bonnes réponses de la semaine. */
   points: number
+  /** Questions jouées dans la semaine (null : service pas encore mis à jour, qui ne le renvoie pas). */
+  total: number | null
   parties: number
+}
+
+/** Même calcul que le service : taux de réussite corrigé pour ceux qui ont peu joué. */
+export const scoreLisse = (bonnes: number, total: number) => (bonnes + 5) / (total + 10)
+
+/** Détail par thème d'une partie, au format attendu par le service (thèmes sans question retirés). */
+export function detailThemes(parTheme: PartieJouee['parTheme']): { theme: ThemeId; bonnes: number; total: number }[] {
+  return (Object.entries(parTheme) as [ThemeId, { bonnes: number; total: number }][])
+    .filter(([, t]) => t && t.total > 0)
+    .map(([theme, t]) => ({ theme, bonnes: t.bonnes, total: t.total }))
 }
 
 export function chargerInscrits(): Record<string, Inscription> {
@@ -169,7 +190,13 @@ export async function retirer(joueurId: string, refuser = false): Promise<boolea
  * Envoie la partie d'un joueur, en l'inscrivant d'abord sous son nom s'il ne l'est pas encore
  * (sauf s'il a été retiré dans l'espace parents). Les erreurs sont ignorées : le jeu continue.
  */
-export async function envoyerPartie(joueur: Joueur, niveau: Niveau, bonnes: number, total: number): Promise<void> {
+export async function envoyerPartie(
+  joueur: Joueur,
+  niveau: Niveau,
+  bonnes: number,
+  total: number,
+  parTheme: PartieJouee['parTheme'] = {},
+): Promise<void> {
   const pts = pointsClassement(bonnes, total)
   if (!classementActif || !pts) return
   if (!ageAutorise(joueur)) {
@@ -185,7 +212,13 @@ export async function envoyerPartie(joueur: Joueur, niveau: Niveau, bonnes: numb
   try {
     // Pseudo, avatar et couleur à jour, puis la partie.
     await appeler('classement_inscrire', profil(i, joueur))
-    await appeler('classement_envoyer', { p_id: i.id, p_jeton: i.jeton, p_niveau: niveau, p_bonnes: pts.bonnes, p_total: pts.total })
+    const partie = { p_id: i.id, p_jeton: i.jeton, p_niveau: niveau, p_bonnes: pts.bonnes, p_total: pts.total }
+    try {
+      await appeler('classement_envoyer', { ...partie, p_themes: detailThemes(parTheme) })
+    } catch {
+      // Service pas encore mis à jour (sans les thèmes) : la partie est envoyée comme avant.
+      await appeler('classement_envoyer', partie)
+    }
   } catch {
     /* hors ligne : la partie ne compte pas au classement */
   }
@@ -196,10 +229,11 @@ export function lireLigne(x: unknown): Ligne | null {
   if (typeof x !== 'object' || x === null) return null
   const o = x as Record<string, unknown>
   const nombre = (v: unknown) => (typeof v === 'number' ? v : typeof v === 'string' ? Number(v) : NaN)
-  const rang = nombre(o.rang)
+  const rang = o.rang === null ? null : nombre(o.rang)
   const points = nombre(o.points)
+  const total = o.total === undefined || o.total === null ? null : nombre(o.total)
   const parties = nombre(o.parties)
-  if (![rang, points, parties].every(Number.isFinite)) return null
+  if (![rang ?? 0, points, total ?? 0, parties].every(Number.isFinite)) return null
   if (typeof o.joueur !== 'string' || typeof o.pseudo !== 'string' || typeof o.avatar !== 'string') return null
   return {
     rang,
@@ -208,16 +242,20 @@ export function lireLigne(x: unknown): Ligne | null {
     avatar: Array.from(o.avatar).slice(0, 8).join(''),
     couleur: typeof o.couleur === 'string' ? o.couleur : null,
     points,
+    total,
     parties,
   }
 }
 
-/** Classement de la semaine pour un niveau (100 premiers + les joueurs de cet appareil). null si le service ne répond pas. */
-export async function lireClassement(niveau: Niveau): Promise<Ligne[] | null> {
+/**
+ * Classement de la semaine pour un niveau, et pour un thème s'il est donné (100 premiers + les joueurs de cet appareil).
+ * null si le service ne répond pas.
+ */
+export async function lireClassement(niveau: Niveau, theme: ThemeId | null = null): Promise<Ligne[] | null> {
   if (!classementActif) return null
   const moi = Object.values(chargerInscrits()).map((i) => i.id)
   try {
-    const r = await appeler<unknown>('classement_semaine', { p_niveau: niveau, p_moi: moi })
+    const r = await appeler<unknown>('classement_semaine', { p_niveau: niveau, p_moi: moi, ...(theme ? { p_theme: theme } : {}) })
     return Array.isArray(r) ? r.map(lireLigne).filter((l): l is Ligne => l !== null) : null
   } catch {
     return null

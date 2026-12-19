@@ -24,7 +24,11 @@ create table if not exists public.classement_parties (
   total smallint not null check (total between 1 and 15 and bonnes <= total),
   jouee_le timestamptz not null default now()
 );
+-- Une partie est découpée en une ligne par thème joué (même identifiant de partie). Les anciennes lignes n'ont pas de thème.
+alter table public.classement_parties add column if not exists partie uuid not null default gen_random_uuid();
+alter table public.classement_parties add column if not exists theme text check (theme ~ '^[a-z-]{1,20}$');
 create index if not exists classement_parties_semaine on public.classement_parties (semaine, niveau, joueur);
+create index if not exists classement_parties_theme on public.classement_parties (semaine, niveau, theme, joueur);
 create index if not exists classement_parties_joueur on public.classement_parties (joueur, jouee_le);
 
 -- Aucune lecture ni écriture directe depuis le site : seulement par les fonctions.
@@ -52,19 +56,45 @@ begin
   return found;
 end $$;
 
--- Ajoute une partie au classement de la semaine.
-create or replace function public.classement_envoyer(p_id uuid, p_jeton text, p_niveau int, p_bonnes int, p_total int)
+-- Ajoute une partie au classement de la semaine, avec le détail par thème (p_themes : [{"theme", "bonnes", "total"}, …]).
+-- Si le détail est absent ou ne correspond pas aux totaux, la partie est gardée sans thème.
+create or replace function public.classement_envoyer(p_id uuid, p_jeton text, p_niveau int, p_bonnes int, p_total int, p_themes jsonb)
 returns boolean language plpgsql security definer set search_path = '' as $$
+declare
+  v_partie uuid := gen_random_uuid();
+  v_semaine date := public.classement_lundi();
+  v_valide boolean := false;
 begin
   if not exists (select 1 from public.classement_joueurs where id = p_id and jeton = sha256(convert_to(p_jeton, 'UTF8'))) then
     return false;
   end if;
+  if p_total not between 1 and 15 or p_bonnes not between 0 and p_total then return false; end if;
   -- Au plus 20 parties par heure et par joueur.
-  if (select count(*) from public.classement_parties where joueur = p_id and jouee_le > now() - interval '1 hour') >= 20 then
+  if (select count(distinct partie) from public.classement_parties where joueur = p_id and jouee_le > now() - interval '1 hour') >= 20 then
     return false;
   end if;
-  insert into public.classement_parties (joueur, semaine, niveau, bonnes, total)
-  values (p_id, public.classement_lundi(), p_niveau, p_bonnes, p_total);
+  if jsonb_typeof(p_themes) = 'array' and jsonb_array_length(p_themes) between 1 and 15 then
+    -- Chaque valeur est vérifiée avant d'être lue comme un nombre (CASE : jamais de conversion d'une valeur abîmée).
+    select bool_and(case when jsonb_typeof(t) = 'object'
+                          and coalesce(t->>'theme', '') ~ '^[a-z-]{1,20}$'
+                          and coalesce(t->>'bonnes', '') ~ '^[0-9]{1,2}$'
+                          and coalesce(t->>'total', '') ~ '^[0-9]{1,2}$'
+                     then (t->>'total')::int >= 1 and (t->>'bonnes')::int <= (t->>'total')::int
+                     else false end)
+           and coalesce(sum(case when coalesce(t->>'bonnes', '') ~ '^[0-9]{1,2}$' then (t->>'bonnes')::int end), -1) = p_bonnes
+           and coalesce(sum(case when coalesce(t->>'total', '') ~ '^[0-9]{1,2}$' then (t->>'total')::int end), -1) = p_total
+           and count(distinct t->>'theme') = count(*)
+      into v_valide
+      from jsonb_array_elements(p_themes) t;
+  end if;
+  if coalesce(v_valide, false) then
+    insert into public.classement_parties (joueur, semaine, niveau, bonnes, total, partie, theme)
+    select p_id, v_semaine, p_niveau, (t->>'bonnes')::int, (t->>'total')::int, v_partie, t->>'theme'
+    from jsonb_array_elements(p_themes) t;
+  else
+    insert into public.classement_parties (joueur, semaine, niveau, bonnes, total, partie)
+    values (p_id, v_semaine, p_niveau, p_bonnes, p_total, v_partie);
+  end if;
   update public.classement_joueurs set vu_le = now() where id = p_id;
   -- Ménage, de temps en temps : parties de plus de 8 semaines, joueurs absents depuis un an.
   if random() < 0.02 then
@@ -74,6 +104,12 @@ begin
   return true;
 end $$;
 
+-- Ancienne version du site (encore en cache sur certains téléphones) : la partie est gardée sans thème.
+create or replace function public.classement_envoyer(p_id uuid, p_jeton text, p_niveau int, p_bonnes int, p_total int)
+returns boolean language sql security definer set search_path = '' as $$
+  select public.classement_envoyer(p_id, p_jeton, p_niveau, p_bonnes, p_total, null::jsonb)
+$$;
+
 -- Retire le joueur et toutes ses parties du classement.
 create or replace function public.classement_retirer(p_id uuid, p_jeton text)
 returns boolean language plpgsql security definer set search_path = '' as $$
@@ -82,24 +118,38 @@ begin
   return found;
 end $$;
 
--- Classement de la semaine pour un niveau : les 100 premiers, plus les joueurs demandés (ceux de l'appareil) où qu'ils soient.
-create or replace function public.classement_semaine(p_niveau int, p_moi uuid[] default '{}')
-returns table (rang bigint, joueur uuid, pseudo text, avatar text, couleur text, points bigint, parties bigint)
+-- Classement de la semaine pour un niveau, et pour un thème si p_theme est donné.
+-- Il compte le taux de réussite, pas le nombre de parties : score = (bonnes + 5) / (questions + 10), comme si chacun
+-- partait de 10 questions réussies à moitié. Un 3 sur 3 ne passe donc pas devant un 92 sur 100.
+-- Il faut au moins 20 questions dans la semaine pour être classé (10 dans un thème). Renvoie les 100 premiers,
+-- plus les joueurs demandés (ceux de l'appareil) où qu'ils soient, avec un rang vide s'ils ne sont pas encore classés.
+drop function if exists public.classement_semaine(int, uuid[]);
+create or replace function public.classement_semaine(p_niveau int, p_moi uuid[] default '{}', p_theme text default null)
+returns table (rang bigint, joueur uuid, pseudo text, avatar text, couleur text, points bigint, total bigint, parties bigint, score numeric)
 language sql stable security definer set search_path = '' as $$
   with totaux as (
-    select p.joueur, sum(p.bonnes) as points, count(*) as parties, max(p.jouee_le) as derniere
+    select p.joueur, sum(p.bonnes) as points, sum(p.total) as total, count(distinct p.partie) as parties, max(p.jouee_le) as derniere
     from public.classement_parties p
-    where p.semaine = public.classement_lundi() and p.niveau = p_niveau
+    where p.semaine = public.classement_lundi() and p.niveau = p_niveau and (p_theme is null or p.theme = p_theme)
     group by p.joueur
+  ), notes as (
+    select t.*, round((t.points + 5)::numeric / (t.total + 10), 4) as score,
+           t.total >= case when p_theme is null then 20 else 10 end as classe
+    from totaux t
   ), classes as (
-    select rank() over (order by t.points desc) as rang, t.joueur, j.pseudo, j.avatar, j.couleur, t.points, t.parties, t.derniere
-    from totaux t join public.classement_joueurs j on j.id = t.joueur
+    select case when n.classe then rank() over (partition by n.classe order by n.score desc) end as rang,
+           n.joueur, j.pseudo, j.avatar, j.couleur, n.points, n.total, n.parties, n.score, n.derniere
+    from notes n join public.classement_joueurs j on j.id = n.joueur
   )
-  select rang, joueur, pseudo, avatar, couleur, points, parties from classes
+  select rang, joueur, pseudo, avatar, couleur, points, total, parties, score from classes
   where rang <= 100 or joueur = any (coalesce(p_moi, '{}'))
-  order by rang, derniere
+  order by rang nulls last, score desc, derniere
   limit 120
 $$;
 
-revoke all on function public.classement_inscrire, public.classement_envoyer, public.classement_retirer, public.classement_semaine from public;
-grant execute on function public.classement_inscrire, public.classement_envoyer, public.classement_retirer, public.classement_semaine to anon;
+revoke all on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
+  public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
+  public.classement_semaine(int, uuid[], text) from public;
+grant execute on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
+  public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
+  public.classement_semaine(int, uuid[], text) to anon;
