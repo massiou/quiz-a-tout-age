@@ -20,6 +20,8 @@ import { adresseCompteur } from './compteur'
 const COMPTEUR = adresseCompteur(import.meta.env.VITE_GOATCOUNTER)
 /** Les statistiques sont actives dans cette version du site (pour la page Confidentialité). */
 export const statistiquesActives = COMPTEUR !== null
+/** Tableau de bord GoatCounter (page admin), null sans statistiques. */
+export const tableauStatistiques = COMPTEUR
 
 /** Ce que l'appli compte : l'ouverture du jeu, et chaque partie lancée selon sa sorte. */
 export type Evenement = 'partie/famille' | 'partie/solo' | 'partie/defi' | 'partie/distance-hote' | 'partie/distance-invite'
