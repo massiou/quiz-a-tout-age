@@ -24,6 +24,25 @@ Mise en route (sans ces variables, le classement n'apparaît pas et rien n'est e
 
 Un projet Supabase gratuit se met en pause après une semaine sans aucune requête : le classement ne répond plus jusqu'à ce qu'on le relance depuis le tableau de bord. L'offre payante (25 $/mois) n'a pas cette limite.
 
+## Page admin
+
+- **Adresse** : `admin.html` (par exemple `https://quiz.matthieu-velay.com/admin.html`), sans lien depuis le jeu et non indexée.
+- **Réservée à l'admin par la base** : connexion par un code reçu par e-mail (Supabase Auth). Chaque fonction de `supabase/admin.sql` vérifie que l'adresse connectée est dans la table `admin_comptes` ; tout autre compte n'obtient rien, même en appelant le service directement.
+- **📊 Tableau de bord** : parties, joueurs actifs, questions et taux de réussite de la semaine, inscrits, nouveaux, bannis, parties par jour sur 28 jours, niveaux et thèmes joués.
+- **🎯 Réussite** : couples niveau × thème du plus raté au plus réussi sur 8 semaines, pour repérer les questions trop dures. Par thème seulement : le service ne reçoit rien sur les questions elles-mêmes.
+- **🛡️ Joueurs** : tous les inscrits, avec recherche et tri ; imposer un pseudo (l'appareil ne peut plus le changer), effacer les parties de la semaine (score suspect), bannir (retiré avec ses scores, et son identifiant ne peut plus s'inscrire) ou lever un bannissement.
+- **👀 Visites** : visiteurs et parties comptés par GoatCounter (tous les joueurs, pas seulement les 16 ans et plus), et lien vers son tableau de bord.
+- **📰 Questions** : questions d'actualité du jour, des 7 derniers jours et à venir, avec la réponse et la source ; nombre de questions de la banque par thème et par niveau.
+- Les statistiques ne portent que sur les joueurs inscrits au classement (16 ans et plus), et les parties sont effacées après 8 semaines.
+
+Mise en route (une fois) :
+
+1. *SQL Editor* : relancer `supabase/classement.sql`, puis coller et lancer `supabase/admin.sql`.
+2. Toujours dans le SQL Editor, s'ajouter comme admin : `insert into public.admin_comptes (email) values ('votre@adresse.fr');` (en minuscules).
+3. *Authentication › Users › Add user › Send invitation* (ou *Create new user*) avec la même adresse : la page ne crée jamais de compte.
+4. *Authentication › Sign In / Providers* : laisser *Email* activé et désactiver *Allow new users to sign up*, pour que personne d'autre ne puisse créer de compte.
+5. *Authentication › Emails › Magic Link* : ajouter `{{ .Token }}` dans le modèle pour que l'e-mail contienne le code à taper (la page n'utilise pas le lien).
+
 ## Thème NBA (16 ans et plus)
 
 - Nouveau thème **🏀 NBA** : 206 questions, **toutes de niveau 5**. Le thème est marqué « Niveau 5 seulement » dans les réglages ; en famille, un joueur plus jeune reçoit à la place une question d'un autre thème choisi, et ses cases NBA de la carte des étoiles sont grisées (`niveauMin` dans `src/themes.ts`).

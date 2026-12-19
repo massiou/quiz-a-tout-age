@@ -1,0 +1,49 @@
+import { describe, expect, it } from 'vitest'
+import type { Question } from '../types'
+import { actualiteParJour, banque, decaler, jourParis, parNiveau, parTheme, plusDifficiles } from './calculs'
+import { lireSession, nombres } from './service'
+
+const r = (niveau: number, theme: string | null, questions: number, bonnes: number) => ({ niveau, theme, joueurs: 1, parties: 1, questions, bonnes })
+
+describe('page admin', () => {
+  it('jour de Paris et décalage', () => {
+    expect(jourParis(new Date('2026-12-19T23:30:00Z'))).toBe('2026-12-20')
+    expect(decaler('2026-12-31', 1)).toBe('2027-01-01')
+    expect(decaler('2026-03-01', -1)).toBe('2026-02-28')
+  })
+
+  it('classe les thèmes du plus raté au plus réussi, sans les petits échantillons ni les parties sans thème', () => {
+    const l = plusDifficiles([r(5, 'nba', 40, 10), r(3, 'maths', 30, 27), r(2, 'nature', 5, 0), r(5, null, 100, 10)], 20)
+    expect(l.map((d) => d.theme)).toEqual(['nba', 'maths'])
+    expect(l[0].taux).toBe(0.25)
+  })
+
+  it('regroupe par niveau et par thème', () => {
+    const l = [r(5, 'nba', 10, 5), r(5, 'maths', 20, 10), r(3, 'maths', 10, 10), r(1, null, 4, 4)]
+    expect(parNiveau(l)).toEqual([{ niveau: 1, questions: 4, bonnes: 4 }, { niveau: 3, questions: 10, bonnes: 10 }, { niveau: 5, questions: 30, bonnes: 15 }])
+    expect(parTheme(l)).toEqual([{ theme: 'maths', questions: 30, bonnes: 20 }, { theme: 'nba', questions: 10, bonnes: 5 }])
+  })
+
+  it('liste les questions du jour et compte la banque', () => {
+    const q = (id: string, theme: string, niveau: number, date?: string, valide = true) =>
+      ({ id, theme, niveau, date, valide, type: 'vf', reponse: true, question: id, explication: '' }) as Question
+    const qs = [q('a', 'actualite', 2, '2026-12-19'), q('b', 'actualite', 1, '2026-12-19'), q('c', 'actualite', 1, '2026-12-01'), q('d', 'maths', 5), q('e', 'maths', 5, undefined, false)]
+    const jours = actualiteParJour(qs, '2026-12-13', '9999-12-31')
+    expect(jours).toHaveLength(1)
+    expect(jours[0].questions.map((x) => x.id)).toEqual(['b', 'a'])
+    expect(banque(qs).get('maths')).toEqual([0, 0, 0, 0, 1])
+    expect(banque(qs).get('actualite')).toEqual([2, 1, 0, 0, 0])
+  })
+
+  it('lit une session Supabase Auth', () => {
+    expect(lireSession({ access_token: 'a', refresh_token: 'b', expires_in: 3600, user: { email: 'x@y.fr' } }, 1000)).toEqual({
+      acces: 'a', renouvellement: 'b', expire: 3_601_000, email: 'x@y.fr',
+    })
+    expect(lireSession({ access_token: 'a' })).toBeNull()
+    expect(lireSession(null)).toBeNull()
+  })
+
+  it('convertit les nombres renvoyés en chaînes', () => {
+    expect(nombres({ a: '12', b: 'x' }, ['a'])).toEqual({ a: 12, b: 'x' })
+  })
+})

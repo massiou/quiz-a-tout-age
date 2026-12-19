@@ -5,19 +5,22 @@ import { join } from 'node:path'
 
 const dossier = process.argv[2] ?? 'dist'
 const erreurs = []
-const html = readFileSync(join(dossier, 'index.html'), 'utf8')
-
-const csp = html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)"/)?.[1]
-if (!csp) erreurs.push('index.html : pas de politique de sécurité (CSP).')
-else {
-  if (!/script-src 'self'(;|$)/.test(csp)) erreurs.push(`CSP : script-src doit être limité à 'self' (${csp}).`)
-  if (/unsafe-eval/.test(csp)) erreurs.push('CSP : unsafe-eval est interdit.')
-  if (html.indexOf('Content-Security-Policy') > html.indexOf('<script')) erreurs.push('CSP : la balise doit venir avant le premier script.')
+// Chaque page publiée (le jeu et la page admin) doit avoir sa CSP et aucune ressource externe.
+for (const page of readdirSync(dossier).filter((f) => f.endsWith('.html'))) {
+  const html = readFileSync(join(dossier, page), 'utf8')
+  const csp = html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)"/)?.[1]
+  if (!csp) erreurs.push(`${page} : pas de politique de sécurité (CSP).`)
+  else {
+    if (!/script-src 'self'(;|$)/.test(csp)) erreurs.push(`${page} : script-src doit être limité à 'self' (${csp}).`)
+    if (/unsafe-eval/.test(csp)) erreurs.push(`${page} : unsafe-eval est interdit.`)
+    if (html.indexOf('Content-Security-Policy') > html.indexOf('<script')) erreurs.push(`${page} : la balise CSP doit venir avant le premier script.`)
+  }
+  for (const [, attr, url] of html.matchAll(/<(?:script|link|iframe|img)[^>]*\s(src|href)="([^"]+)"/g)) {
+    if (/^(https?:)?\/\//.test(url)) erreurs.push(`${page} : ressource externe interdite (${attr}=${url}).`)
+  }
+  if (/<script(?![^>]*\ssrc=)[^>]*>\s*\S/.test(html)) erreurs.push(`${page} : script en ligne interdit par la CSP.`)
 }
-for (const [, attr, url] of html.matchAll(/<(?:script|link|iframe|img)[^>]*\s(src|href)="([^"]+)"/g)) {
-  if (/^(https?:)?\/\//.test(url)) erreurs.push(`index.html : ressource externe interdite (${attr}=${url}).`)
-}
-if (/<script(?![^>]*\ssrc=)[^>]*>\s*\S/.test(html)) erreurs.push('index.html : script en ligne interdit par la CSP.')
+if (!readdirSync(dossier).includes('index.html')) erreurs.push('index.html manquant.')
 
 const PISTEURS = [
   'google-analytics.com', 'googletagmanager.com', 'doubleclick.net', 'facebook.net', 'connect.facebook', 'hotjar', 'segment.io', 'mixpanel',

@@ -31,27 +31,40 @@ create index if not exists classement_parties_semaine on public.classement_parti
 create index if not exists classement_parties_theme on public.classement_parties (semaine, niveau, theme, joueur);
 create index if not exists classement_parties_joueur on public.classement_parties (joueur, jouee_le);
 
+-- Modération (page admin, voir supabase/admin.sql) : pseudo imposé par l'admin, que l'appareil ne peut plus changer,
+-- et joueurs bannis, qui ne peuvent plus s'inscrire ni envoyer de partie avec cet identifiant.
+alter table public.classement_joueurs add column if not exists pseudo_impose boolean not null default false;
+create table if not exists public.classement_bannis (
+  id uuid primary key,
+  pseudo text not null,
+  banni_le timestamptz not null default now()
+);
+
 -- Aucune lecture ni écriture directe depuis le site : seulement par les fonctions.
 alter table public.classement_joueurs enable row level security;
 alter table public.classement_parties enable row level security;
-revoke all on public.classement_joueurs, public.classement_parties from anon, authenticated;
+alter table public.classement_bannis enable row level security;
+revoke all on public.classement_joueurs, public.classement_parties, public.classement_bannis from anon, authenticated;
 
 create or replace function public.classement_lundi() returns date
 language sql stable set search_path = '' as $$
   select date_trunc('week', now() at time zone 'Europe/Paris')::date
 $$;
 
--- Inscrit le joueur (ou met à jour son pseudo et son avatar si le jeton est le bon).
+-- Inscrit le joueur (ou met à jour son pseudo et son avatar si le jeton est le bon). Refusé s'il est banni ;
+-- son pseudo ne change pas si l'admin l'a imposé.
 create or replace function public.classement_inscrire(p_id uuid, p_jeton text, p_pseudo text, p_avatar text, p_couleur text)
 returns boolean language plpgsql security definer set search_path = '' as $$
 declare
   empreinte bytea := sha256(convert_to(p_jeton, 'UTF8'));
 begin
   if char_length(p_jeton) < 32 then return false; end if;
+  if exists (select 1 from public.classement_bannis where id = p_id) then return false; end if;
   insert into public.classement_joueurs (id, jeton, pseudo, avatar, couleur)
   values (p_id, empreinte, p_pseudo, p_avatar, p_couleur)
   on conflict (id) do update
-    set pseudo = excluded.pseudo, avatar = excluded.avatar, couleur = excluded.couleur, vu_le = now()
+    set pseudo = case when public.classement_joueurs.pseudo_impose then public.classement_joueurs.pseudo else excluded.pseudo end,
+        avatar = excluded.avatar, couleur = excluded.couleur, vu_le = now()
     where public.classement_joueurs.jeton = empreinte;
   return found;
 end $$;

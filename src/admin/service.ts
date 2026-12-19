@@ -1,0 +1,194 @@
+/**
+ * Accès admin au service du classement (Supabase), sans SDK.
+ *
+ * Connexion par code à usage unique envoyé par e-mail (Supabase Auth, /auth/v1/otp puis /auth/v1/verify).
+ * Seules les adresses ajoutées dans public.admin_comptes (voir supabase/admin.sql) obtiennent des données :
+ * la vérification est faite par la base, pas par cette page.
+ * La session (jeton d'accès d'une heure et jeton de renouvellement) est gardée dans le navigateur (quiz.admin.session).
+ */
+
+import { adresseClassement } from '../compteur'
+
+const SERVICE = adresseClassement(import.meta.env.VITE_SUPABASE_URL)
+const CLE = (import.meta.env.VITE_SUPABASE_CLE as string | undefined)?.trim() ?? ''
+export const serviceActif = SERVICE !== null && CLE !== ''
+
+const CLE_SESSION = 'quiz.admin.session'
+
+export interface Session {
+  acces: string
+  renouvellement: string
+  /** Fin de validité du jeton d'accès (ms depuis 1970). */
+  expire: number
+  email: string
+}
+
+export class ErreurService extends Error {
+  readonly statut: number
+  constructor(message: string, statut: number) {
+    super(message)
+    this.statut = statut
+  }
+}
+
+/** Lit la réponse de /auth/v1/verify ou /auth/v1/token, null si elle n'a pas la bonne forme. */
+export function lireSession(x: unknown, maintenant = Date.now()): Session | null {
+  if (typeof x !== 'object' || x === null) return null
+  const o = x as Record<string, unknown>
+  const user = (typeof o.user === 'object' && o.user !== null ? o.user : {}) as Record<string, unknown>
+  if (typeof o.access_token !== 'string' || typeof o.refresh_token !== 'string') return null
+  const duree = typeof o.expires_in === 'number' && o.expires_in > 0 ? o.expires_in : 3600
+  return {
+    acces: o.access_token,
+    renouvellement: o.refresh_token,
+    expire: maintenant + duree * 1000,
+    email: typeof user.email === 'string' ? user.email : '',
+  }
+}
+
+export function chargerSession(): Session | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(CLE_SESSION) ?? 'null') as Session | null
+    return s && typeof s.acces === 'string' && typeof s.renouvellement === 'string' && typeof s.expire === 'number' ? s : null
+  } catch {
+    return null
+  }
+}
+function sauverSession(s: Session | null) {
+  try {
+    if (s) localStorage.setItem(CLE_SESSION, JSON.stringify(s))
+    else localStorage.removeItem(CLE_SESSION)
+  } catch {
+    /* stockage indisponible : la session ne survit pas au rechargement */
+  }
+}
+
+async function auth(chemin: string, corps: Record<string, unknown>): Promise<unknown> {
+  if (!SERVICE || !CLE) throw new ErreurService('service non configuré', 0)
+  const r = await fetch(`${SERVICE}/auth/v1/${chemin}`, {
+    method: 'POST',
+    headers: { apikey: CLE, 'Content-Type': 'application/json' },
+    body: JSON.stringify(corps),
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+  })
+  const texte = await r.text()
+  if (!r.ok) throw new ErreurService(texte || `erreur ${r.status}`, r.status)
+  return texte ? (JSON.parse(texte) as unknown) : null
+}
+
+/** Envoie le code de connexion. Le compte doit déjà exister dans Supabase (aucun compte n'est créé ici). */
+export async function demanderCode(email: string): Promise<void> {
+  await auth('otp', { email: email.trim().toLowerCase(), create_user: false })
+}
+
+/** Vérifie le code reçu et ouvre la session. */
+export async function verifierCode(email: string, code: string): Promise<Session> {
+  const s = lireSession(await auth('verify', { type: 'email', email: email.trim().toLowerCase(), token: code.replace(/\s/g, '') }))
+  if (!s) throw new ErreurService('réponse inattendue du service', 0)
+  sauverSession(s)
+  return s
+}
+
+export function deconnecter() {
+  const s = chargerSession()
+  sauverSession(null)
+  if (s && SERVICE && CLE) {
+    void fetch(`${SERVICE}/auth/v1/logout`, {
+      method: 'POST',
+      headers: { apikey: CLE, Authorization: `Bearer ${s.acces}` },
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer',
+    }).catch(() => {})
+  }
+}
+
+/** Jeton d'accès valable, renouvelé s'il expire dans moins d'une minute. Lève une erreur 401 si la session est perdue. */
+async function jeton(): Promise<string> {
+  const s = chargerSession()
+  if (!s) throw new ErreurService('non connecté', 401)
+  if (s.expire - Date.now() > 60_000) return s.acces
+  try {
+    const neuve = lireSession(await auth('token?grant_type=refresh_token', { refresh_token: s.renouvellement }))
+    if (!neuve) throw new Error('session')
+    if (!neuve.email) neuve.email = s.email
+    sauverSession(neuve)
+    return neuve.acces
+  } catch {
+    sauverSession(null)
+    throw new ErreurService('session expirée', 401)
+  }
+}
+
+/** Appelle une fonction admin de la base. */
+export async function rpc<T>(fonction: string, corps: Record<string, unknown> = {}): Promise<T> {
+  if (!SERVICE || !CLE) throw new ErreurService('service non configuré', 0)
+  const r = await fetch(`${SERVICE}/rest/v1/rpc/${fonction}`, {
+    method: 'POST',
+    headers: { apikey: CLE, Authorization: `Bearer ${await jeton()}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(corps),
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+  })
+  const texte = await r.text()
+  if (!r.ok) throw new ErreurService(texte || `erreur ${r.status}`, r.status)
+  return (texte ? JSON.parse(texte) : null) as T
+}
+
+// --- Données renvoyées par supabase/admin.sql ---
+
+export interface Resume {
+  joueurs: number
+  nouveaux_7j: number
+  actifs_semaine: number
+  parties_semaine: number
+  questions_semaine: number
+  bonnes_semaine: number
+  parties_8_semaines: number
+  bannis: number
+}
+export interface Jour { jour: string; parties: number; joueurs: number; questions: number; bonnes: number }
+export interface Reussite { niveau: number; theme: string | null; joueurs: number; parties: number; questions: number; bonnes: number }
+export interface JoueurAdmin {
+  id: string
+  pseudo: string
+  avatar: string
+  couleur: string | null
+  pseudo_impose: boolean
+  cree_le: string
+  vu_le: string
+  parties_semaine: number
+  questions_semaine: number
+  bonnes_semaine: number
+  parties: number
+  questions: number
+  bonnes: number
+}
+export interface Banni { id: string; pseudo: string; banni_le: string }
+
+/** PostgREST renvoie les bigint comme des nombres ; on force quand même la conversion (au cas où ce sont des chaînes). */
+export function nombres<T extends object>(ligne: T, champs: (keyof T)[]): T {
+  const copie = { ...ligne }
+  for (const c of champs) copie[c] = Number(copie[c]) as T[keyof T]
+  return copie
+}
+
+export const admin = {
+  ok: () => rpc<boolean>('admin_ok'),
+  resume: () => rpc<Resume>('admin_resume'),
+  parJour: (jours = 28) =>
+    rpc<Jour[]>('admin_par_jour', { p_jours: jours }).then((l) => l.map((j) => nombres(j, ['parties', 'joueurs', 'questions', 'bonnes']))),
+  reussite: (semaines = 8) =>
+    rpc<Reussite[]>('admin_reussite', { p_semaines: semaines }).then((l) =>
+      l.map((r) => nombres(r, ['niveau', 'joueurs', 'parties', 'questions', 'bonnes'])),
+    ),
+  joueurs: () =>
+    rpc<JoueurAdmin[]>('admin_joueurs').then((l) =>
+      l.map((j) => nombres(j, ['parties_semaine', 'questions_semaine', 'bonnes_semaine', 'parties', 'questions', 'bonnes'])),
+    ),
+  bannis: () => rpc<Banni[]>('admin_bannis'),
+  renommer: (id: string, pseudo: string) => rpc<boolean>('admin_renommer', { p_id: id, p_pseudo: pseudo }),
+  effacerSemaine: (id: string) => rpc<number>('admin_effacer_semaine', { p_id: id }),
+  bannir: (id: string) => rpc<boolean>('admin_bannir', { p_id: id }),
+  debannir: (id: string) => rpc<boolean>('admin_debannir', { p_id: id }),
+}

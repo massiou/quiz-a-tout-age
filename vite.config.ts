@@ -78,12 +78,16 @@ function securite(env: Record<string, string>): Plugin {
 export default defineConfig(({ mode }) => ({
   base: './',
   define: { __VERSION__: JSON.stringify(numeroVersion()) },
+  // Deux pages : le jeu, et la page admin (admin.html, réservée à l'admin par la base, voir supabase/admin.sql).
+  build: { rollupOptions: { input: { main: 'index.html', admin: 'admin.html' } } },
   plugins: [
     react(),
     tailwindcss(),
     securite(loadEnv(mode, process.cwd(), 'VITE_')),
     VitePWA({
       registerType: 'autoUpdate',
+      // La page admin n'est jamais remplacée par le jeu hors ligne.
+      workbox: { navigateFallbackDenylist: [/admin\.html$/] },
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Quiz à tout âge',
