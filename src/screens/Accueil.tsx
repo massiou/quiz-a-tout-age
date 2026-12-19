@@ -1,4 +1,5 @@
 import { Bouton, Ecran } from '../ui/Bouton'
+import { VERSION } from '../version'
 import { THEMES } from '../themes'
 import { Logo } from '../ui/Logo'
 import { useEffect, useState } from 'react'
@@ -58,6 +59,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
             {nbQuestions} questions · {THEMES.length} thèmes · 5 niveaux · sources Wikipédia ·{' '}
             <button onClick={() => onAller('confidentialite')} className="underline">Confidentialité</button>
           </p>
+          <p className="text-center text-xs text-indigo-900/40">Version {VERSION}</p>
         </div>
       </div>
     </Ecran>

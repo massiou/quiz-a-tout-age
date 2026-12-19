@@ -1,6 +1,7 @@
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { execFileSync } from 'node:child_process'
 import { loadEnv, type Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
 import { adresseClassement, adresseCompteur } from './src/compteur.ts'
@@ -43,6 +44,19 @@ export function politiqueSecurite(env: Record<string, string>): string {
   ].join('; ')
 }
 
+/**
+ * Numéro de version affiché sur l'accueil : date du dernier commit et son identifiant court (ex. 2026.12.19 · 88279bd).
+ * Le site est publié à chaque commit sur main, donc ce numéro dit exactement quelle version tourne.
+ */
+export function numeroVersion(): string {
+  try {
+    const [date, hash] = execFileSync('git', ['log', '-1', '--format=%cs|%h'], { encoding: 'utf8' }).trim().split('|')
+    return `${date.replaceAll('-', '.')} · ${hash}`
+  } catch {
+    return 'dev'
+  }
+}
+
 function securite(env: Record<string, string>): Plugin {
   return {
     name: 'quiz-securite',
@@ -63,6 +77,7 @@ function securite(env: Record<string, string>): Plugin {
 
 export default defineConfig(({ mode }) => ({
   base: './',
+  define: { __VERSION__: JSON.stringify(numeroVersion()) },
   plugins: [
     react(),
     tailwindcss(),
