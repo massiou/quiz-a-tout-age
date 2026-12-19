@@ -27,7 +27,7 @@ Un projet Supabase gratuit se met en pause après une semaine sans aucune requê
 ## Page admin
 
 - **Adresse** : `admin.html` (par exemple `https://quiz.matthieu-velay.com/admin.html`), sans lien depuis le jeu et non indexée.
-- **Réservée à l'admin par la base** : connexion par un code reçu par e-mail (Supabase Auth). Chaque fonction de `supabase/admin.sql` vérifie que l'adresse connectée est dans la table `admin_comptes` ; tout autre compte n'obtient rien, même en appelant le service directement.
+- **Réservée à l'admin par la base** : connexion par un lien (ou un code) reçu par e-mail (Supabase Auth). Chaque fonction de `supabase/admin.sql` vérifie que l'adresse connectée est dans la table `admin_comptes` ; tout autre compte n'obtient rien, même en appelant le service directement.
 - **📊 Tableau de bord** : parties, joueurs actifs, questions et taux de réussite de la semaine, inscrits, nouveaux, bannis, parties par jour sur 28 jours, niveaux et thèmes joués.
 - **🎯 Réussite** : couples niveau × thème du plus raté au plus réussi sur 8 semaines, pour repérer les questions trop dures. Par thème seulement : le service ne reçoit rien sur les questions elles-mêmes.
 - **🛡️ Joueurs** : tous les inscrits, avec recherche et tri ; imposer un pseudo (l'appareil ne peut plus le changer), effacer les parties de la semaine (score suspect), bannir (retiré avec ses scores, et son identifiant ne peut plus s'inscrire) ou lever un bannissement.
@@ -41,7 +41,7 @@ Mise en route (une fois) :
 2. Toujours dans le SQL Editor, s'ajouter comme admin : `insert into public.admin_comptes (email) values ('votre@adresse.fr');` (en minuscules).
 3. *Authentication › Users › Add user › Send invitation* (ou *Create new user*) avec la même adresse : la page ne crée jamais de compte.
 4. *Authentication › Sign In / Providers* : laisser *Email* activé et désactiver *Allow new users to sign up*, pour que personne d'autre ne puisse créer de compte.
-5. *Authentication › Emails › Magic Link* : ajouter `{{ .Token }}` dans le modèle pour que l'e-mail contienne le code à taper (la page n'utilise pas le lien).
+5. *Authentication › URL Configuration* : *Site URL* = l'adresse du jeu (`https://quiz.matthieu-velay.com`), et ajouter `https://quiz.matthieu-velay.com/admin.html` dans *Redirect URLs*. On se connecte en touchant « Sign in » dans l'e-mail, sur l'appareil où la page admin est ouverte. Facultatif, si le projet a son propre serveur d'envoi (SMTP) : ajouter `{{ .Token }}` au modèle *Magic Link* pour recevoir aussi un code à taper.
 
 ## Thème NBA (16 ans et plus)
 
