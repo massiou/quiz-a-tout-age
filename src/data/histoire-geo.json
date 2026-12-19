@@ -7124,5 +7124,451 @@
     "verif": [
       "Voltaire"
     ]
+  },
+  {
+    "id": "geo-5-0119",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1494 partage les terres nouvellement découvertes entre l'Espagne et le Portugal ?",
+    "choix": [
+      "Le traité de Tordesillas",
+      "Le traité des Pyrénées",
+      "Le traité de Madrid",
+      "Le traité de Cateau-Cambrésis"
+    ],
+    "reponse": 0,
+    "explication": "La ligne de partage explique pourquoi on parle portugais au Brésil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tordesillas",
+    "verif": [
+      "1494"
+    ]
+  },
+  {
+    "id": "geo-5-0120",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1659 met fin à la guerre franco-espagnole et prévoit le mariage de Louis XIV avec l'infante Marie-Thérèse ?",
+    "choix": [
+      "Le traité d'Aix-la-Chapelle",
+      "Le traité de Ryswick",
+      "Le traité de Nimègue",
+      "Le traité des Pyrénées"
+    ],
+    "reponse": 3,
+    "explication": "Il fut signé sur l'île des Faisans, au milieu de la Bidassoa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_des_Pyr%C3%A9n%C3%A9es",
+    "verif": [
+      "Marie-Thérèse"
+    ]
+  },
+  {
+    "id": "geo-5-0121",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle dynastie chinoise la Cité interdite de Pékin a-t-elle été construite ?",
+    "choix": [
+      "Les Han",
+      "Les Song",
+      "Les Ming",
+      "Les Tang"
+    ],
+    "reponse": 2,
+    "explication": "Elle fut bâtie de 1406 à 1420 sous l'empereur Yongle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cit%C3%A9_interdite",
+    "verif": [
+      "Ming"
+    ]
+  },
+  {
+    "id": "geo-5-0122",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain de l'Empire du Mali est célèbre pour son fastueux pèlerinage à La Mecque en 1324 ?",
+    "choix": [
+      "Mansa Moussa",
+      "Soundiata Keïta",
+      "Askia Mohammed",
+      "Sonni Ali Ber"
+    ],
+    "reponse": 0,
+    "explication": "Il aurait distribué tant d'or au Caire que son cours en fut durablement déprécié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mansa_Moussa",
+    "verif": [
+      "1324"
+    ]
+  },
+  {
+    "id": "geo-5-0123",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel royaume antique d'Éthiopie est célèbre pour ses grandes stèles de pierre ?",
+    "choix": [
+      "Le royaume d'Aksoum",
+      "Carthage",
+      "Le royaume de Kouch",
+      "Le royaume du Kongo"
+    ],
+    "reponse": 0,
+    "explication": "Aksoum fut l'un des premiers États à adopter le christianisme, au IVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Royaume_d'Aksoum",
+    "verif": [
+      "stèles"
+    ]
+  },
+  {
+    "id": "geo-5-0124",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel temple, bâti au XIIe siècle par l'Empire khmer, figure sur le drapeau du Cambodge ?",
+    "choix": [
+      "Angkor Vat",
+      "Borobudur",
+      "Wat Arun",
+      "Prambanan"
+    ],
+    "reponse": 0,
+    "explication": "C'est le plus grand monument religieux du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+    "verif": [
+      "drapeau"
+    ]
+  },
+  {
+    "id": "geo-5-0125",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année débute l'ère Meiji, qui ouvre la modernisation du Japon ?",
+    "choix": [
+      "1889",
+      "1853",
+      "1905",
+      "1868"
+    ],
+    "reponse": 3,
+    "explication": "L'empereur Mutsuhito reprend alors le pouvoir aux shoguns.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%88re_Meiji",
+    "verif": [
+      "1868"
+    ]
+  },
+  {
+    "id": "geo-5-0126",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays d'Amérique du Sud porte le nom de Simón Bolívar ?",
+    "choix": [
+      "L'Équateur",
+      "La Bolivie",
+      "Le Venezuela",
+      "La Colombie"
+    ],
+    "reponse": 1,
+    "explication": "Bolívar, le « Libérateur », a mené l'indépendance de plusieurs colonies espagnoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "verif": [
+      "Bolivie"
+    ]
+  },
+  {
+    "id": "geo-5-0127",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ancien esclave a dirigé la révolution de Saint-Domingue, future Haïti, à la fin du XVIIIe siècle ?",
+    "choix": [
+      "Simón Bolívar",
+      "Louis Delgrès",
+      "Toussaint Louverture",
+      "Victor Schœlcher"
+    ],
+    "reponse": 2,
+    "explication": "Arrêté sur ordre de Bonaparte, il meurt en 1803 au fort de Joux, dans le Jura.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toussaint_Louverture",
+    "verif": [
+      "Saint-Domingue"
+    ]
+  },
+  {
+    "id": "geo-5-0128",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine fut l'épouse du roi de France Louis VII, puis du roi d'Angleterre Henri II ?",
+    "choix": [
+      "Aliénor d'Aquitaine",
+      "Blanche de Castille",
+      "Anne de Bretagne",
+      "Isabelle de France"
+    ],
+    "reponse": 0,
+    "explication": "Son remariage fit passer l'Aquitaine sous l'influence des Plantagenêts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d'Aquitaine",
+    "verif": [
+      "Henri II"
+    ]
+  },
+  {
+    "id": "geo-5-0129",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Anne de Bretagne a été deux fois reine de France.",
+    "reponse": true,
+    "explication": "Elle épousa successivement Charles VIII puis Louis XII.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anne_de_Bretagne",
+    "verif": [
+      "Charles VIII",
+      "Louis XII"
+    ]
+  },
+  {
+    "id": "geo-5-0130",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve traverse Bagdad ?",
+    "choix": [
+      "L'Oronte",
+      "L'Euphrate",
+      "Le Jourdain",
+      "Le Tigre"
+    ],
+    "reponse": 3,
+    "explication": "Le Tigre et l'Euphrate encadrent la Mésopotamie, « le pays entre les fleuves ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tigre_(fleuve)",
+    "verif": [
+      "Bagdad"
+    ]
+  },
+  {
+    "id": "geo-5-0131",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Kirghizistan ?",
+    "choix": [
+      "Tachkent",
+      "Achgabat",
+      "Bichkek",
+      "Douchanbé"
+    ],
+    "reponse": 2,
+    "explication": "La ville s'est appelée Frounze à l'époque soviétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bichkek",
+    "verif": [
+      "Kirghizistan"
+    ]
+  },
+  {
+    "id": "geo-5-0132",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale de Malte ?",
+    "choix": [
+      "Victoria",
+      "Sliema",
+      "Mdina",
+      "La Valette"
+    ],
+    "reponse": 3,
+    "explication": "Elle porte le nom du grand maître des Hospitaliers Jean de Valette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Valette",
+    "verif": [
+      "Malte"
+    ]
+  },
+  {
+    "id": "geo-5-0133",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit sépare la Corse de la Sardaigne ?",
+    "choix": [
+      "Les bouches de Bonifacio",
+      "Le canal d'Otrante",
+      "Le canal de Sicile",
+      "Le détroit de Messine"
+    ],
+    "reponse": 0,
+    "explication": "Large d'une douzaine de kilomètres, il est réputé pour ses vents et ses courants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouches_de_Bonifacio",
+    "verif": [
+      "Sardaigne"
+    ]
+  },
+  {
+    "id": "geo-5-0134",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit relie la mer Rouge au golfe d'Aden ?",
+    "choix": [
+      "Le détroit d'Ormuz",
+      "Le détroit de Malacca",
+      "Le détroit de Tiran",
+      "Bab-el-Mandeb"
+    ],
+    "reponse": 3,
+    "explication": "Son nom arabe signifie « la porte des lamentations ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bab-el-Mandeb",
+    "verif": [
+      "Aden"
+    ]
+  },
+  {
+    "id": "geo-5-0135",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le point culminant de l'Amérique du Sud ?",
+    "choix": [
+      "Le Chimborazo",
+      "Le Huascarán",
+      "L'Ojos del Salado",
+      "L'Aconcagua"
+    ],
+    "reponse": 3,
+    "explication": "Ce sommet argentin des Andes approche les 7 000 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aconcagua",
+    "verif": [
+      "Argentine"
+    ]
+  },
+  {
+    "id": "geo-5-0136",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus grande île de la Méditerranée ?",
+    "choix": [
+      "La Sardaigne",
+      "Chypre",
+      "La Sicile",
+      "La Corse"
+    ],
+    "reponse": 2,
+    "explication": "Elle est dominée par l'Etna, le plus haut volcan actif d'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sicile",
+    "verif": [
+      "Méditerranée"
+    ]
+  },
+  {
+    "id": "geo-5-0137",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De quel pays Tbilissi est-elle la capitale ?",
+    "reponse": "Géorgie",
+    "variantes": [
+      "la Géorgie"
+    ],
+    "explication": "La ville est traversée par la Koura, au pied du Caucase.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tbilissi",
+    "verif": [
+      "Géorgie"
+    ]
+  },
+  {
+    "id": "geo-5-0138",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle bataille navale de 1571 oppose la Sainte Ligue à l'Empire ottoman ?",
+    "choix": [
+      "La bataille d'Aboukir",
+      "La bataille de Lépante",
+      "La bataille de Navarin",
+      "La bataille de Préveza"
+    ],
+    "reponse": 1,
+    "explication": "Cervantès, l'auteur de Don Quichotte, y fut blessé à la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_L%C3%A9pante",
+    "verif": [
+      "1571"
+    ]
+  },
+  {
+    "id": "geo-5-0139",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle révolution met fin à la dictature au Portugal en 1974 ?",
+    "choix": [
+      "La révolution orange",
+      "La révolution des Roses",
+      "La révolution de Velours",
+      "La révolution des Œillets"
+    ],
+    "reponse": 3,
+    "explication": "Les soldats portaient des œillets rouges au bout de leurs fusils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_des_%C5%92illets",
+    "verif": [
+      "1974"
+    ]
+  },
+  {
+    "id": "geo-5-0140",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Confédération canadienne a été créée en 1867.",
+    "reponse": true,
+    "explication": "Elle réunit d'abord quatre provinces : Ontario, Québec, Nouvelle-Écosse et Nouveau-Brunswick.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conf%C3%A9d%C3%A9ration_canadienne",
+    "verif": [
+      "1867"
+    ]
+  },
+  {
+    "id": "geo-5-0141",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de Babylone a fait graver l'un des plus anciens codes de lois sur une stèle de basalte ?",
+    "choix": [
+      "Sargon d'Akkad",
+      "Hammurabi",
+      "Nabuchodonosor II",
+      "Assurbanipal"
+    ],
+    "reponse": 1,
+    "explication": "La stèle, vieille de près de 4 000 ans, est conservée au musée du Louvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Code_de_Hammurabi",
+    "verif": [
+      "stèle"
+    ]
   }
 ]

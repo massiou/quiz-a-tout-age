@@ -6477,5 +6477,418 @@
     "verif": [
       "Romances sans paroles"
     ]
+  },
+  {
+    "id": "fr-5-0110",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle autrice a écrit « Mémoires d'une jeune fille rangée » (1958) ?",
+    "choix": [
+      "Colette",
+      "Françoise Sagan",
+      "Simone de Beauvoir",
+      "Nathalie Sarraute"
+    ],
+    "reponse": 2,
+    "explication": "C'est le premier tome de ses mémoires, consacré à son enfance et à sa jeunesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9moires_d'une_jeune_fille_rang%C3%A9e",
+    "verif": [
+      "Beauvoir"
+    ]
+  },
+  {
+    "id": "fr-5-0111",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle romancière a créé le personnage de Claudine, héroïne d'une série de romans ?",
+    "choix": [
+      "Colette",
+      "Anna de Noailles",
+      "Marguerite Duras",
+      "George Sand"
+    ],
+    "reponse": 0,
+    "explication": "Les premiers « Claudine » parurent sous le nom de son mari, Willy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colette",
+    "verif": [
+      "Claudine"
+    ]
+  },
+  {
+    "id": "fr-5-0112",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ?",
+    "choix": [
+      "Édouard Glissant",
+      "Patrick Chamoiseau",
+      "Léopold Sédar Senghor",
+      "Aimé Césaire"
+    ],
+    "reponse": 3,
+    "explication": "Ce long poème est un texte fondateur du mouvement de la négritude.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cahier_d'un_retour_au_pays_natal",
+    "verif": [
+      "Césaire"
+    ]
+  },
+  {
+    "id": "fr-5-0113",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète, premier président du Sénégal, fut le premier Africain élu à l'Académie française ?",
+    "choix": [
+      "Amadou Hampâté Bâ",
+      "Birago Diop",
+      "Aimé Césaire",
+      "Léopold Sédar Senghor"
+    ],
+    "reponse": 3,
+    "explication": "Il y entre en 1983, après avoir dirigé le Sénégal de 1960 à 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor",
+    "verif": [
+      "Académie française"
+    ]
+  },
+  {
+    "id": "fr-5-0114",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Amin Maalouf a reçu le prix Goncourt en 1993 ?",
+    "choix": [
+      "Les Échelles du Levant",
+      "Samarcande",
+      "Léon l'Africain",
+      "Le Rocher de Tanios"
+    ],
+    "reponse": 3,
+    "explication": "L'histoire se déroule dans un village de la montagne libanaise au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Rocher_de_Tanios",
+    "verif": [
+      "Goncourt"
+    ]
+  },
+  {
+    "id": "fr-5-0115",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Louis Hémon raconte la vie d'une jeune femme dans le Québec rural ?",
+    "choix": [
+      "Maria Chapdelaine",
+      "Bonheur d'occasion",
+      "Kamouraska",
+      "Les Belles-sœurs"
+    ],
+    "reponse": 0,
+    "explication": "Publié en 1913, il est devenu un classique de la littérature québécoise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maria_Chapdelaine",
+    "verif": [
+      "Hémon"
+    ]
+  },
+  {
+    "id": "fr-5-0116",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur du XIIe siècle a écrit « Perceval ou le Conte du Graal » ?",
+    "choix": [
+      "Chrétien de Troyes",
+      "Marie de France",
+      "Jean de Meun",
+      "Guillaume de Machaut"
+    ],
+    "reponse": 0,
+    "explication": "Ce roman inachevé introduit le Graal dans la littérature.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chr%C3%A9tien_de_Troyes",
+    "verif": [
+      "Perceval"
+    ]
+  },
+  {
+    "id": "fr-5-0117",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le « Roman de Renart », comment s'appelle le loup, ennemi juré du goupil ?",
+    "choix": [
+      "Chantecler",
+      "Ysengrin",
+      "Noble",
+      "Tiécelin"
+    ],
+    "reponse": 1,
+    "explication": "Chantecler est le coq, Tiécelin le corbeau et Noble le lion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roman_de_Renart",
+    "verif": [
+      "Ysengrin"
+    ]
+  },
+  {
+    "id": "fr-5-0118",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel col pyrénéen se déroule la bataille de « La Chanson de Roland » ?",
+    "choix": [
+      "Roncevaux",
+      "L'Aubisque",
+      "Le Somport",
+      "Le Tourmalet"
+    ],
+    "reponse": 0,
+    "explication": "Roland y sonne de l'olifant pour appeler Charlemagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Chanson_de_Roland",
+    "verif": [
+      "Roncevaux"
+    ]
+  },
+  {
+    "id": "fr-5-0119",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mot « robot » a été popularisé par une pièce de théâtre de l'écrivain tchèque Karel Čapek.",
+    "reponse": true,
+    "explication": "Il vient du tchèque « robota », qui signifie « travail, corvée ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robot",
+    "verif": [
+      "Čapek"
+    ]
+  },
+  {
+    "id": "fr-5-0120",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complétez : « Les fleurs qu'il a … sont déjà fanées. »",
+    "choix": [
+      "cueillie",
+      "cueillis",
+      "cueilli",
+      "cueillies"
+    ],
+    "reponse": 3,
+    "explication": "Avec avoir, le participe passé s'accorde avec le COD placé avant : « que » reprend « les fleurs ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0121",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la bonne forme du verbe « résoudre » au passé simple, à la 1re personne du singulier ?",
+    "choix": [
+      "je résolus",
+      "je résolvis",
+      "je résoudis",
+      "je résolvai"
+    ],
+    "reponse": 0,
+    "explication": "Résoudre se conjugue comme absoudre au présent, mais son passé simple est en -us.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0122",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un chou-fleur » ?",
+    "choix": [
+      "des chou-fleurs",
+      "des choux-fleur",
+      "des chous-fleurs",
+      "des choux-fleurs"
+    ],
+    "reponse": 3,
+    "explication": "Les deux noms s'accordent, et chou prend un x comme bijou, caillou ou genou.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0123",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style relie à un même mot deux compléments de nature différente, comme « vêtu de probité candide et de lin blanc » ?",
+    "choix": [
+      "Le zeugma",
+      "L'hypallage",
+      "L'oxymore",
+      "Le chiasme"
+    ],
+    "reponse": 0,
+    "explication": "Ce vers de Victor Hugo associe un sens abstrait et un sens concret.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeugma_(stylistique)",
+    "verif": [
+      "lin blanc"
+    ]
+  },
+  {
+    "id": "fr-5-0124",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style adoucit une réalité pénible, comme « il nous a quittés » pour « il est mort » ?",
+    "choix": [
+      "L'euphémisme",
+      "Le pléonasme",
+      "L'antithèse",
+      "L'hyperbole"
+    ],
+    "reponse": 0,
+    "explication": "Elle se distingue de la litote, qui dit moins pour suggérer plus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Euph%C3%A9misme"
+  },
+  {
+    "id": "fr-5-0125",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Monter en haut » est un pléonasme.",
+    "reponse": true,
+    "explication": "Monter implique déjà l'idée d'aller vers le haut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pl%C3%A9onasme",
+    "verif": [
+      "monter en haut"
+    ]
+  },
+  {
+    "id": "fr-5-0126",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle écrivaine du Moyen Âge a écrit « La Cité des dames » ?",
+    "choix": [
+      "Louise Labé",
+      "Christine de Pizan",
+      "Marie de France",
+      "Marguerite de Navarre"
+    ],
+    "reponse": 1,
+    "explication": "Elle fut l'une des premières femmes à vivre de sa plume, au début du XVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christine_de_Pizan",
+    "verif": [
+      "Cité des dames"
+    ]
+  },
+  {
+    "id": "fr-5-0127",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel écrivain a créé le personnage d'Arsène Lupin ?",
+    "reponse": "Maurice Leblanc",
+    "variantes": [
+      "Leblanc"
+    ],
+    "explication": "Le « gentleman cambrioleur » apparaît pour la première fois en 1905.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ars%C3%A8ne_Lupin",
+    "verif": [
+      "Leblanc"
+    ]
+  },
+  {
+    "id": "fr-5-0128",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui Madame de Sévigné a-t-elle adressé la plus grande partie de ses lettres ?",
+    "choix": [
+      "À Madame de La Fayette",
+      "À son fils",
+      "À Louis XIV",
+      "À sa fille"
+    ],
+    "reponse": 3,
+    "explication": "Sa fille, devenue comtesse de Grignan, vivait en Provence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Madame_de_S%C3%A9vign%C3%A9",
+    "verif": [
+      "Grignan"
+    ]
+  },
+  {
+    "id": "fr-5-0129",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Albert Cohen a reçu le Grand prix du roman de l'Académie française en 1968 ?",
+    "choix": [
+      "Le Livre de ma mère",
+      "Solal",
+      "Mangeclous",
+      "Belle du Seigneur"
+    ],
+    "reponse": 3,
+    "explication": "Ce long roman raconte la passion de Solal et d'Ariane à Genève.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Belle_du_Seigneur",
+    "verif": [
+      "1968"
+    ]
+  },
+  {
+    "id": "fr-5-0130",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Boris Vian met en scène Colin et Chloé, malade d'un nénuphar qui pousse dans son poumon ?",
+    "choix": [
+      "L'Écume des jours",
+      "Vercoquin et le Plancton",
+      "L'Arrache-cœur",
+      "L'Herbe rouge"
+    ],
+    "reponse": 0,
+    "explication": "Publié en 1947, il mêle humour, poésie et mélancolie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%89cume_des_jours",
+    "verif": [
+      "nénuphar"
+    ]
+  },
+  {
+    "id": "fr-5-0131",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit « Liberté » (« Sur mes cahiers d'écolier… J'écris ton nom ») en 1942 ?",
+    "choix": [
+      "Louis Aragon",
+      "René Char",
+      "Robert Desnos",
+      "Paul Éluard"
+    ],
+    "reponse": 3,
+    "explication": "Le poème fut parachuté par les avions alliés au-dessus de la France occupée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Libert%C3%A9_(po%C3%A8me)",
+    "verif": [
+      "Éluard"
+    ]
   }
 ]

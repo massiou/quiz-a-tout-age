@@ -8821,5 +8821,449 @@
     "verif": [
       "gaz"
     ]
+  },
+  {
+    "id": "sci-5-0145",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique a pour symbole Sn ?",
+    "choix": [
+      "L'étain",
+      "Le strontium",
+      "Le sélénium",
+      "Le soufre"
+    ],
+    "reponse": 0,
+    "explication": "Le symbole vient de son nom latin, stannum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tain",
+    "verif": [
+      "Sn"
+    ]
+  },
+  {
+    "id": "sci-5-0146",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste allemand a proposé la structure en anneau du benzène, inspirée, dit-il, par un rêve ?",
+    "choix": [
+      "Friedrich Wöhler",
+      "Justus von Liebig",
+      "Robert Bunsen",
+      "August Kekulé"
+    ],
+    "reponse": 3,
+    "explication": "Il aurait rêvé d'un serpent qui se mord la queue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/August_Kekul%C3%A9",
+    "verif": [
+      "benzène"
+    ]
+  },
+  {
+    "id": "sci-5-0147",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle molécule Friedrich Wöhler synthétise-t-il en 1828, montrant qu'un composé organique peut être fabriqué en laboratoire ?",
+    "choix": [
+      "L'éthanol",
+      "L'urée",
+      "L'aspirine",
+      "Le glucose"
+    ],
+    "reponse": 1,
+    "explication": "Cette synthèse marque le début de la chimie organique moderne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Friedrich_W%C3%B6hler",
+    "verif": [
+      "urée"
+    ]
+  },
+  {
+    "id": "sci-5-0148",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physiologiste français a développé la notion de « milieu intérieur » ?",
+    "choix": [
+      "François Magendie",
+      "Claude Bernard",
+      "Louis Pasteur",
+      "Xavier Bichat"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi l'auteur de l'« Introduction à l'étude de la médecine expérimentale » (1865).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Claude_Bernard",
+    "verif": [
+      "milieu intérieur"
+    ]
+  },
+  {
+    "id": "sci-5-0149",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin hongrois a montré dès 1847 que le lavage des mains faisait reculer la fièvre puerpérale ?",
+    "choix": [
+      "Robert Koch",
+      "Ignace Semmelweis",
+      "Louis Pasteur",
+      "Joseph Lister"
+    ],
+    "reponse": 1,
+    "explication": "Ses idées furent rejetées de son vivant, avant que Pasteur n'explique le rôle des microbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ignace_Semmelweis",
+    "verif": [
+      "puerpérale"
+    ]
+  },
+  {
+    "id": "sci-5-0150",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels chercheurs canadiens ont isolé l'insuline en 1921 ?",
+    "choix": [
+      "Fleming et Florey",
+      "Banting et Best",
+      "Pierre et Marie Curie",
+      "Watson et Crick"
+    ],
+    "reponse": 1,
+    "explication": "Dès 1922, l'insuline sauve la vie d'enfants diabétiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Insuline",
+    "verif": [
+      "Banting",
+      "Best"
+    ]
+  },
+  {
+    "id": "sci-5-0151",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'unité du Système international qui mesure l'inductance électrique ?",
+    "choix": [
+      "Le farad",
+      "Le henry",
+      "Le siemens",
+      "Le weber"
+    ],
+    "reponse": 1,
+    "explication": "Elle honore le physicien américain Joseph Henry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henry_(unit%C3%A9)",
+    "verif": [
+      "inductance"
+    ]
+  },
+  {
+    "id": "sci-5-0152",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien italien a réalisé la première réaction nucléaire en chaîne contrôlée, en 1942 à Chicago ?",
+    "choix": [
+      "Enrico Fermi",
+      "Ettore Majorana",
+      "Guglielmo Marconi",
+      "Emilio Segrè"
+    ],
+    "reponse": 0,
+    "explication": "La pile Chicago Pile-1 fut construite sous les gradins d'un stade universitaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Enrico_Fermi",
+    "verif": [
+      "Chicago"
+    ]
+  },
+  {
+    "id": "sci-5-0153",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant anglais a découvert l'induction électromagnétique en 1831 ?",
+    "choix": [
+      "James Clerk Maxwell",
+      "Michael Faraday",
+      "André-Marie Ampère",
+      "Humphry Davy"
+    ],
+    "reponse": 1,
+    "explication": "Ce phénomène est à la base des dynamos et des transformateurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Faraday",
+    "verif": [
+      "induction"
+    ]
+  },
+  {
+    "id": "sci-5-0154",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle planète se trouve Olympus Mons, le plus haut volcan connu du Système solaire ?",
+    "choix": [
+      "Mars",
+      "Jupiter",
+      "Mercure",
+      "Vénus"
+    ],
+    "reponse": 0,
+    "explication": "Il culmine à plus de 20 km au-dessus de la plaine environnante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olympus_Mons",
+    "verif": [
+      "Mars"
+    ]
+  },
+  {
+    "id": "sci-5-0155",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Neptune tourne autour de sa planète en sens rétrograde ?",
+    "choix": [
+      "Triton",
+      "Néréide",
+      "Obéron",
+      "Charon"
+    ],
+    "reponse": 0,
+    "explication": "Elle serait un objet de la ceinture de Kuiper capturé par Neptune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triton_(lune)",
+    "verif": [
+      "rétrograde"
+    ]
+  },
+  {
+    "id": "sci-5-0156",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la région au-delà de Neptune où orbite Pluton ?",
+    "choix": [
+      "La ceinture d'astéroïdes",
+      "La ceinture de Kuiper",
+      "Le nuage d'Oort",
+      "La ceinture de Van Allen"
+    ],
+    "reponse": 1,
+    "explication": "Elle contient des milliers de petits corps glacés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ceinture_de_Kuiper",
+    "verif": [
+      "Pluton"
+    ]
+  },
+  {
+    "id": "sci-5-0157",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de satellites de Jupiter Galilée a-t-il découverts en 1610 ?",
+    "choix": [
+      "7",
+      "4",
+      "12",
+      "2"
+    ],
+    "reponse": 1,
+    "explication": "Io, Europe, Ganymède et Callisto sont appelés les satellites galiléens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satellites_galil%C3%A9ens",
+    "verif": [
+      "1610"
+    ]
+  },
+  {
+    "id": "sci-5-0158",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle glande, située sous le cerveau, est surnommée la « glande maîtresse » car elle commande d'autres glandes ?",
+    "choix": [
+      "La thyroïde",
+      "L'épiphyse",
+      "L'hypophyse",
+      "Le thymus"
+    ],
+    "reponse": 2,
+    "explication": "Elle produit notamment l'hormone de croissance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypophyse",
+    "verif": [
+      "hormones"
+    ]
+  },
+  {
+    "id": "sci-5-0159",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle protéine stocke l'oxygène dans les muscles ?",
+    "choix": [
+      "L'hémoglobine",
+      "La myoglobine",
+      "La kératine",
+      "L'albumine"
+    ],
+    "reponse": 1,
+    "explication": "Elle donne leur couleur rouge aux muscles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Myoglobine",
+    "verif": [
+      "muscle"
+    ]
+  },
+  {
+    "id": "sci-5-0160",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation Guido van Rossum a-t-il créé ?",
+    "choix": [
+      "Ruby",
+      "Java",
+      "Perl",
+      "Python"
+    ],
+    "reponse": 3,
+    "explication": "Son nom est un clin d'œil aux Monty Python.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Python_(langage)",
+    "verif": [
+      "Guido van Rossum"
+    ]
+  },
+  {
+    "id": "sci-5-0161",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel informaticien a inventé le World Wide Web au CERN à partir de 1989 ?",
+    "choix": [
+      "Vinton Cerf",
+      "Linus Torvalds",
+      "Tim Berners-Lee",
+      "Marc Andreessen"
+    ],
+    "reponse": 2,
+    "explication": "Le premier site web a été mis en ligne en 1991.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/World_Wide_Web",
+    "verif": [
+      "Berners-Lee"
+    ]
+  },
+  {
+    "id": "sci-5-0162",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle informaticienne américaine a conçu l'un des premiers compilateurs et inspiré le langage COBOL ?",
+    "choix": [
+      "Grace Hopper",
+      "Margaret Hamilton",
+      "Ada Lovelace",
+      "Hedy Lamarr"
+    ],
+    "reponse": 0,
+    "explication": "On lui attribue la popularisation du mot « bug » en informatique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grace_Hopper",
+    "verif": [
+      "COBOL"
+    ]
+  },
+  {
+    "id": "sci-5-0163",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle échelle de magnitude des séismes a été créée en 1935 ?",
+    "choix": [
+      "L'échelle de Beaufort",
+      "L'échelle de Richter",
+      "L'échelle de Mohs",
+      "L'échelle de Mercalli"
+    ],
+    "reponse": 1,
+    "explication": "Elle est logarithmique : chaque degré correspond à une amplitude dix fois plus grande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Richter",
+    "verif": [
+      "1935"
+    ]
+  },
+  {
+    "id": "sci-5-0164",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle roche volcanique, pleine de bulles de gaz, peut flotter sur l'eau ?",
+    "choix": [
+      "Le basalte",
+      "Le granite",
+      "La pierre ponce",
+      "L'obsidienne"
+    ],
+    "reponse": 2,
+    "explication": "Sa très faible densité vient de ses nombreuses cavités.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_ponce",
+    "verif": [
+      "flotte"
+    ]
+  },
+  {
+    "id": "sci-5-0165",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le diamant et le graphite sont tous deux constitués de carbone pur.",
+    "reponse": true,
+    "explication": "Seule la façon dont les atomes sont liés change.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Graphite",
+    "verif": [
+      "carbone"
+    ]
+  },
+  {
+    "id": "sci-5-0166",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'ADN contient quatre bases azotées : adénine, thymine, guanine et cytosine.",
+    "reponse": true,
+    "explication": "Dans l'ARN, la thymine est remplacée par l'uracile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Base_nucl%C3%A9ique",
+    "verif": [
+      "thymine",
+      "cytosine"
+    ]
+  },
+  {
+    "id": "sci-5-0167",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle la plus grande des deux lunes de Mars ?",
+    "reponse": "Phobos",
+    "explication": "L'autre lune, plus petite, s'appelle Déimos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phobos_(lune)",
+    "verif": [
+      "Mars"
+    ]
   }
 ]

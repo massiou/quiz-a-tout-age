@@ -7013,5 +7013,429 @@
     "verif": [
       "membrane"
     ]
+  },
+  {
+    "id": "nat-5-0121",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal d'Afrique centrale, aux pattes rayées comme un zèbre, est le plus proche parent vivant de la girafe ?",
+    "choix": [
+      "L'okapi",
+      "Le zèbre",
+      "Le bongo",
+      "Le tapir"
+    ],
+    "reponse": 0,
+    "explication": "Il n'a été décrit par les scientifiques européens qu'en 1901.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Okapi",
+    "verif": [
+      "girafe"
+    ]
+  },
+  {
+    "id": "nat-5-0122",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau est l'emblème national du Guatemala ?",
+    "choix": [
+      "L'ara rouge",
+      "Le toucan toco",
+      "Le quetzal resplendissant",
+      "La harpie féroce"
+    ],
+    "reponse": 2,
+    "explication": "Il a aussi donné son nom à la monnaie du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quetzal_resplendissant",
+    "verif": [
+      "Guatemala"
+    ]
+  },
+  {
+    "id": "nat-5-0123",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez l'hippocampe, quel parent porte les œufs jusqu'à l'éclosion ?",
+    "choix": [
+      "Le mâle",
+      "La femelle",
+      "Aucun : les œufs flottent librement",
+      "Les deux à tour de rôle"
+    ],
+    "reponse": 0,
+    "explication": "La femelle dépose ses œufs dans la poche ventrale du mâle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippocampe_(poisson)",
+    "verif": [
+      "mâle"
+    ]
+  },
+  {
+    "id": "nat-5-0124",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson, que l'on croyait éteint depuis la fin du Crétacé, a été redécouvert vivant en 1938 ?",
+    "choix": [
+      "Le cœlacanthe",
+      "L'esturgeon",
+      "Le requin-lutin",
+      "Le dipneuste"
+    ],
+    "reponse": 0,
+    "explication": "On le qualifie souvent de « fossile vivant ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C5%93lacanthe",
+    "verif": [
+      "1938"
+    ]
+  },
+  {
+    "id": "nat-5-0125",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel conifère, connu seulement par des fossiles, a été découvert vivant en Australie en 1994 ?",
+    "choix": [
+      "L'araucaria",
+      "Le métaséquoia",
+      "Le pin de Wollemi",
+      "Le ginkgo"
+    ],
+    "reponse": 2,
+    "explication": "Il en reste moins d'une centaine d'individus à l'état sauvage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wollemia_nobilis",
+    "verif": [
+      "1994"
+    ]
+  },
+  {
+    "id": "nat-5-0126",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante du désert du Namib ne produit que deux feuilles durant toute sa vie, qui peut dépasser mille ans ?",
+    "choix": [
+      "La rose de Jéricho",
+      "Le lithops",
+      "Le welwitschia",
+      "Le baobab"
+    ],
+    "reponse": 2,
+    "explication": "Ses deux feuilles poussent sans cesse et se déchirent en lanières avec le vent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Welwitschia_mirabilis",
+    "verif": [
+      "Namib"
+    ]
+  },
+  {
+    "id": "nat-5-0127",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante de Sumatra possède l'une des plus grandes inflorescences du monde, à l'odeur de charogne ?",
+    "choix": [
+      "L'arum titan",
+      "La rafflésie",
+      "Le nénuphar géant",
+      "Le népenthès"
+    ],
+    "reponse": 0,
+    "explication": "Elle peut dépasser trois mètres et ne fleurit que quelques jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amorphophallus_titanum",
+    "verif": [
+      "Sumatra"
+    ]
+  },
+  {
+    "id": "nat-5-0128",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nénuphar géant d'Amazonie a des feuilles qui peuvent dépasser deux mètres de diamètre ?",
+    "choix": [
+      "Victoria amazonica",
+      "Le lotus sacré",
+      "Le nénuphar blanc",
+      "La jacinthe d'eau"
+    ],
+    "reponse": 0,
+    "explication": "Ses feuilles flottantes peuvent porter le poids d'un jeune enfant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victoria_amazonica",
+    "verif": [
+      "Amazone"
+    ]
+  },
+  {
+    "id": "nat-5-0129",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on une espèce dont la disparition bouleverserait tout son écosystème, comme la loutre de mer ?",
+    "choix": [
+      "Une espèce parapluie",
+      "Une espèce pionnière",
+      "Une espèce clé de voûte",
+      "Une espèce relique"
+    ],
+    "reponse": 2,
+    "explication": "En mangeant les oursins, la loutre de mer protège les forêts de kelp.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_cl%C3%A9_de_vo%C3%BBte",
+    "verif": [
+      "loutre"
+    ]
+  },
+  {
+    "id": "nat-5-0130",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle classe d'animaux appartiennent les salamandres, les grenouilles et les cécilies ?",
+    "choix": [
+      "Les crustacés",
+      "Les reptiles",
+      "Les annélides",
+      "Les amphibiens"
+    ],
+    "reponse": 3,
+    "explication": "La plupart ont une vie larvaire aquatique puis adulte terrestre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amphibien",
+    "verif": [
+      "salamandres"
+    ]
+  },
+  {
+    "id": "nat-5-0131",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus long serpent venimeux du monde ?",
+    "choix": [
+      "Le cobra royal",
+      "Le mamba noir",
+      "Le taïpan",
+      "Le python réticulé"
+    ],
+    "reponse": 0,
+    "explication": "Il peut dépasser cinq mètres et se nourrit surtout d'autres serpents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cobra_royal",
+    "verif": [
+      "venimeux"
+    ]
+  },
+  {
+    "id": "nat-5-0132",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère pond des œufs, comme l'ornithorynque ?",
+    "choix": [
+      "Le tatou",
+      "L'échidné",
+      "Le pangolin",
+      "Le hérisson"
+    ],
+    "reponse": 1,
+    "explication": "Ensemble, ils forment l'ordre des monotrèmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monotremata",
+    "verif": [
+      "échidnés"
+    ]
+  },
+  {
+    "id": "nat-5-0133",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit marsouin du golfe de Californie est le cétacé le plus menacé au monde ?",
+    "choix": [
+      "Le marsouin commun",
+      "Le vaquita",
+      "Le béluga",
+      "Le dauphin d'Hector"
+    ],
+    "reponse": 1,
+    "explication": "Il n'en resterait qu'une dizaine d'individus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marsouin_du_Pacifique",
+    "verif": [
+      "vaquita",
+      "Californie"
+    ]
+  },
+  {
+    "id": "nat-5-0134",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les plantes à fleurs dont la graine ne possède qu'un seul cotylédon ?",
+    "choix": [
+      "Les gymnospermes",
+      "Les monocotylédones",
+      "Les dicotylédones",
+      "Les ptéridophytes"
+    ],
+    "reponse": 1,
+    "explication": "Les graminées, les palmiers et les orchidées en font partie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monocotyl%C3%A9done",
+    "verif": [
+      "cotylédon"
+    ]
+  },
+  {
+    "id": "nat-5-0135",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel type de plante tire-t-on la vanille ?",
+    "choix": [
+      "D'une légumineuse",
+      "D'un palmier",
+      "D'une orchidée",
+      "D'un laurier"
+    ],
+    "reponse": 2,
+    "explication": "Les gousses de cette liane grimpante sont récoltées vertes puis préparées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vanille",
+    "verif": [
+      "orchidée"
+    ]
+  },
+  {
+    "id": "nat-5-0136",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle fleur extrait-on le safran ?",
+    "choix": [
+      "D'un coquelicot",
+      "D'un souci",
+      "D'une tulipe",
+      "D'un crocus"
+    ],
+    "reponse": 3,
+    "explication": "Il faut environ 150 fleurs pour obtenir un gramme d'épice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Safran_(%C3%A9pice)",
+    "verif": [
+      "Crocus sativus"
+    ]
+  },
+  {
+    "id": "nat-5-0137",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau d'Australie décore son « berceau » d'objets bleus pour séduire les femelles ?",
+    "choix": [
+      "Le tisserin",
+      "Le ménure superbe",
+      "Le paradisier",
+      "Le jardinier satiné"
+    ],
+    "reponse": 3,
+    "explication": "Il collectionne plumes, baies et même bouchons de plastique bleus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jardinier_satin%C3%A9",
+    "verif": [
+      "bleu"
+    ]
+  },
+  {
+    "id": "nat-5-0138",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau pond ses œufs dans le nid d'autres espèces, qui élèvent ses petits ?",
+    "choix": [
+      "La pie bavarde",
+      "Le rouge-gorge",
+      "Le coucou gris",
+      "L'étourneau sansonnet"
+    ],
+    "reponse": 2,
+    "explication": "On parle de parasitisme de couvée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coucou_gris",
+    "verif": [
+      "parasite"
+    ]
+  },
+  {
+    "id": "nat-5-0139",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus grande méduse connue ?",
+    "choix": [
+      "La méduse immortelle",
+      "L'aurélie",
+      "La physalie",
+      "La méduse à crinière de lion"
+    ],
+    "reponse": 3,
+    "explication": "Ses filaments peuvent dépasser 30 mètres de long.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyanea_capillata",
+    "verif": [
+      "plus grande"
+    ]
+  },
+  {
+    "id": "nat-5-0140",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les champignons sont plus proches parents des animaux que des plantes.",
+    "reponse": true,
+    "explication": "Champignons et animaux appartiennent au même grand groupe, les opisthocontes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Opisthokonta",
+    "verif": [
+      "animaux",
+      "champignons"
+    ]
+  },
+  {
+    "id": "nat-5-0141",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La girafe possède le même nombre de vertèbres cervicales que l'être humain.",
+    "reponse": true,
+    "explication": "Elles sont seulement beaucoup plus longues : sept, comme chez presque tous les mammifères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Girafe",
+    "verif": [
+      "vertèbres"
+    ]
+  },
+  {
+    "id": "nat-5-0142",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on la science qui étudie les reptiles et les amphibiens ?",
+    "reponse": "herpétologie",
+    "explication": "Le mot vient du grec herpeton, « ce qui rampe ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Herp%C3%A9tologie",
+    "verif": [
+      "reptiles"
+    ]
   }
 ]

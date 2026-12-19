@@ -5780,5 +5780,430 @@
     "verif": [
       "casques"
     ]
+  },
+  {
+    "id": "div-5-0105",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre flamand du XVIe siècle a réalisé « Les Chasseurs dans la neige » ?",
+    "choix": [
+      "Pierre Paul Rubens",
+      "Jan van Eyck",
+      "Jérôme Bosch",
+      "Pieter Brueghel l'Ancien"
+    ],
+    "reponse": 3,
+    "explication": "Ce paysage d'hiver de 1565 fait partie d'une série consacrée aux saisons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chasseurs_dans_la_neige",
+    "verif": [
+      "Brueghel"
+    ]
+  },
+  {
+    "id": "div-5-0106",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre autrichien a réalisé « Le Baiser », rehaussé de feuilles d'or ?",
+    "choix": [
+      "Gustav Klimt",
+      "Alfons Mucha",
+      "Oskar Kokoschka",
+      "Egon Schiele"
+    ],
+    "reponse": 0,
+    "explication": "Il appartient à la « période dorée » de l'artiste, figure de la Sécession viennoise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)",
+    "verif": [
+      "Klimt"
+    ]
+  },
+  {
+    "id": "div-5-0107",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « Un dimanche après-midi à l'Île de la Grande Jatte » ?",
+    "choix": [
+      "Henri-Edmond Cross",
+      "Camille Pissarro",
+      "Georges Seurat",
+      "Paul Signac"
+    ],
+    "reponse": 2,
+    "explication": "Ce tableau est l'œuvre emblématique du pointillisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un_dimanche_apr%C3%A8s-midi_%C3%A0_l'%C3%8Ele_de_la_Grande_Jatte",
+    "verif": [
+      "Seurat"
+    ]
+  },
+  {
+    "id": "div-5-0108",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sculptrice, élève de Rodin, a créé « La Valse » ?",
+    "choix": [
+      "Niki de Saint Phalle",
+      "Camille Claudel",
+      "Louise Bourgeois",
+      "Berthe Morisot"
+    ],
+    "reponse": 1,
+    "explication": "Un musée lui est consacré à Nogent-sur-Seine depuis 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camille_Claudel",
+    "verif": [
+      "Valse"
+    ]
+  },
+  {
+    "id": "div-5-0109",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu l'opéra de Sydney ?",
+    "choix": [
+      "Oscar Niemeyer",
+      "Renzo Piano",
+      "Frank Gehry",
+      "Jørn Utzon"
+    ],
+    "reponse": 3,
+    "explication": "L'architecte danois a reçu le prix Pritzker en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney",
+    "verif": [
+      "Utzon"
+    ]
+  },
+  {
+    "id": "div-5-0110",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a dessiné l'opéra de Paris inauguré en 1875 ?",
+    "choix": [
+      "Charles Garnier",
+      "Victor Baltard",
+      "Viollet-le-Duc",
+      "Gustave Eiffel"
+    ],
+    "reponse": 0,
+    "explication": "Le bâtiment porte aujourd'hui son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier",
+    "verif": [
+      "1875"
+    ]
+  },
+  {
+    "id": "div-5-0111",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte brésilien a conçu les principaux bâtiments de Brasília ?",
+    "choix": [
+      "Oscar Niemeyer",
+      "Le Corbusier",
+      "Luis Barragán",
+      "Lina Bo Bardi"
+    ],
+    "reponse": 0,
+    "explication": "Il est célèbre pour ses courbes de béton, comme celles de la cathédrale de Brasília.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oscar_Niemeyer",
+    "verif": [
+      "Brasília"
+    ]
+  },
+  {
+    "id": "div-5-0112",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur russe a écrit l'opéra « Boris Godounov » ?",
+    "choix": [
+      "Modeste Moussorgski",
+      "Nikolaï Rimski-Korsakov",
+      "Piotr Ilitch Tchaïkovski",
+      "Alexandre Borodine"
+    ],
+    "reponse": 0,
+    "explication": "Rimski-Korsakov en a plus tard réorchestré la partition.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boris_Godounov_(op%C3%A9ra)",
+    "verif": [
+      "Moussorgski"
+    ]
+  },
+  {
+    "id": "div-5-0113",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a été cantor de l'église Saint-Thomas de Leipzig de 1723 à sa mort ?",
+    "choix": [
+      "Jean-Sébastien Bach",
+      "Georg Friedrich Haendel",
+      "Georg Philipp Telemann",
+      "Dietrich Buxtehude"
+    ],
+    "reponse": 0,
+    "explication": "Il y composa une grande partie de ses cantates et la Passion selon saint Matthieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-S%C3%A9bastien_Bach",
+    "verif": [
+      "Leipzig"
+    ]
+  },
+  {
+    "id": "div-5-0114",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit l'opéra « Orphée et Eurydice », créé à Vienne en 1762 ?",
+    "choix": [
+      "Claudio Monteverdi",
+      "Georg Friedrich Haendel",
+      "Jean-Philippe Rameau",
+      "Christoph Willibald Gluck"
+    ],
+    "reponse": 3,
+    "explication": "Gluck voulait réformer l'opéra en mettant la musique au service du drame.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orph%C3%A9e_et_Eurydice_(Gluck)",
+    "verif": [
+      "1762"
+    ]
+  },
+  {
+    "id": "div-5-0115",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel danseur des Ballets russes a créé « L'Après-midi d'un faune » en 1912 ?",
+    "choix": [
+      "Serge Lifar",
+      "Mikhaïl Barychnikov",
+      "Rudolf Noureev",
+      "Vaslav Nijinski"
+    ],
+    "reponse": 3,
+    "explication": "Il en signa la chorégraphie sur la musique de Debussy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vaslav_Nijinski",
+    "verif": [
+      "faune"
+    ]
+  },
+  {
+    "id": "div-5-0116",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a fondé la compagnie des Ballets russes en 1909 ?",
+    "choix": [
+      "Marius Petipa",
+      "Igor Stravinsky",
+      "Léonide Massine",
+      "Serge de Diaghilev"
+    ],
+    "reponse": 3,
+    "explication": "La troupe révéla Stravinsky et fit travailler Picasso et Matisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ballets_russes",
+    "verif": [
+      "Diaghilev"
+    ]
+  },
+  {
+    "id": "div-5-0117",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur japonais a tourné « Les Sept Samouraïs » (1954) ?",
+    "choix": [
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Akira Kurosawa",
+      "Takeshi Kitano"
+    ],
+    "reponse": 2,
+    "explication": "Le film a inspiré le western « Les Sept Mercenaires ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Sept_Samoura%C3%AFs",
+    "verif": [
+      "Kurosawa"
+    ]
+  },
+  {
+    "id": "div-5-0118",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film d'Alfred Hitchcock met en scène James Stewart, policier souffrant du vertige ?",
+    "choix": [
+      "Sueurs froides",
+      "Fenêtre sur cour",
+      "La Mort aux trousses",
+      "Les Oiseaux"
+    ],
+    "reponse": 0,
+    "explication": "Son titre original est « Vertigo » (1958).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sueurs_froides",
+    "verif": [
+      "James Stewart"
+    ]
+  },
+  {
+    "id": "div-5-0119",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé « Les Enfants du paradis » (1945) ?",
+    "choix": [
+      "Marcel Carné",
+      "Julien Duvivier",
+      "Jean Cocteau",
+      "Jean Renoir"
+    ],
+    "reponse": 0,
+    "explication": "Le scénario est de Jacques Prévert, et Arletty y tient le rôle de Garance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Enfants_du_paradis",
+    "verif": [
+      "Carné"
+    ]
+  },
+  {
+    "id": "div-5-0120",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle série de bande dessinée de Jean Van Hamme et William Vance suit un amnésique qui porte le chiffre XIII tatoué ?",
+    "choix": [
+      "Largo Winch",
+      "Thorgal",
+      "XIII",
+      "Blueberry"
+    ],
+    "reponse": 2,
+    "explication": "Le premier album, « Le Jour du soleil noir », est paru en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/XIII_(bande_dessin%C3%A9e)",
+    "verif": [
+      "Van Hamme"
+    ]
+  },
+  {
+    "id": "div-5-0121",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mangaka a créé « Naruto » ?",
+    "choix": [
+      "Akira Toriyama",
+      "Tite Kubo",
+      "Masashi Kishimoto",
+      "Eiichirō Oda"
+    ],
+    "reponse": 2,
+    "explication": "Le manga a été publié de 1999 à 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Naruto",
+    "verif": [
+      "Kishimoto"
+    ]
+  },
+  {
+    "id": "div-5-0122",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel groupe britannique a sorti l'album « OK Computer » en 1997 ?",
+    "choix": [
+      "Coldplay",
+      "Blur",
+      "Radiohead",
+      "Oasis"
+    ],
+    "reponse": 2,
+    "explication": "Il est souvent cité parmi les meilleurs albums des années 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/OK_Computer",
+    "verif": [
+      "Radiohead"
+    ]
+  },
+  {
+    "id": "div-5-0123",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel album de Serge Gainsbourg, sorti en 1971, raconte l'histoire d'une jeune fille nommée Melody ?",
+    "choix": [
+      "Histoire de Melody Nelson",
+      "Aux armes et cætera",
+      "Initials B.B.",
+      "L'Homme à tête de chou"
+    ],
+    "reponse": 0,
+    "explication": "C'est un album-concept aux arrangements de cordes de Jean-Claude Vannier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Histoire_de_Melody_Nelson",
+    "verif": [
+      "1971"
+    ]
+  },
+  {
+    "id": "div-5-0124",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« La Joconde » a été volée au musée du Louvre en 1911.",
+    "reponse": true,
+    "explication": "Le voleur, Vincenzo Peruggia, fut retrouvé à Florence deux ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Joconde",
+    "verif": [
+      "1911"
+    ]
+  },
+  {
+    "id": "div-5-0125",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Maurice Ravel a orchestré « Tableaux d'une exposition » de Moussorgski, écrit à l'origine pour piano.",
+    "reponse": true,
+    "explication": "Cette orchestration de 1922 est la plus jouée aujourd'hui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tableaux_d'une_exposition",
+    "verif": [
+      "Ravel"
+    ]
+  },
+  {
+    "id": "div-5-0126",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel peintre de la Renaissance florentine a réalisé « Le Printemps » (Primavera) ?",
+    "reponse": "Botticelli",
+    "variantes": [
+      "Sandro Botticelli"
+    ],
+    "explication": "Le tableau, conservé aux Offices de Florence, montre Vénus au centre d'un jardin d'orangers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Printemps_(Botticelli)",
+    "verif": [
+      "Botticelli"
+    ]
   }
 ]

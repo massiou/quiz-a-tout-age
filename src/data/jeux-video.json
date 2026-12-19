@@ -4869,5 +4869,430 @@
     "verif": [
       "Dragon Quest"
     ]
+  },
+  {
+    "id": "jv-5-0090",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé « Ori and the Blind Forest » (2015) ?",
+    "choix": [
+      "Motion Twin",
+      "Moon Studios",
+      "Supergiant Games",
+      "Team Cherry"
+    ],
+    "reponse": 1,
+    "explication": "Ce jeu de plates-formes est réputé pour sa direction artistique peinte à la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ori_and_the_Blind_Forest",
+    "verif": [
+      "Moon Studios"
+    ]
+  },
+  {
+    "id": "jv-5-0091",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de Supergiant Games, sorti en 2020, met en scène Zagreus, le fils d'Hadès ?",
+    "choix": [
+      "Hades",
+      "Pyre",
+      "Transistor",
+      "Bastion"
+    ],
+    "reponse": 0,
+    "explication": "C'est le premier jeu vidéo à avoir reçu un prix Hugo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hades_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Zagreus"
+    ]
+  },
+  {
+    "id": "jv-5-0092",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel développeur suédois a créé Minecraft ?",
+    "choix": [
+      "Jens Bergensten",
+      "Markus Persson",
+      "Jakob Porsér",
+      "Carl Manneh"
+    ],
+    "reponse": 1,
+    "explication": "Il est connu sous le pseudonyme de « Notch ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Persson"
+    ]
+  },
+  {
+    "id": "jv-5-0093",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé la console Neo-Geo ?",
+    "choix": [
+      "Sega",
+      "SNK",
+      "Bandai",
+      "NEC"
+    ],
+    "reponse": 1,
+    "explication": "Ses cartouches, très chères, reprenaient le contenu des bornes d'arcade.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/SNK_Corporation",
+    "verif": [
+      "Neo-Geo"
+    ]
+  },
+  {
+    "id": "jv-5-0094",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console de Sega a succédé à la Mega Drive ?",
+    "choix": [
+      "La Game Gear",
+      "La Master System",
+      "La Saturn",
+      "La Dreamcast"
+    ],
+    "reponse": 2,
+    "explication": "Elle est sortie au Japon fin 1994.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sega_Saturn",
+    "verif": [
+      "Mega Drive"
+    ]
+  },
+  {
+    "id": "jv-5-0095",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console portable d'Atari, sortie en 1989, possédait déjà un écran couleur ?",
+    "choix": [
+      "La Game Gear",
+      "L'Atari Lynx",
+      "La TurboExpress",
+      "La Neo-Geo Pocket"
+    ],
+    "reponse": 1,
+    "explication": "Elle fut éclipsée par la Game Boy, moins chère et plus économe en piles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atari_Lynx",
+    "verif": [
+      "1989"
+    ]
+  },
+  {
+    "id": "jv-5-0096",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé le jeu de cuisine coopératif Overcooked (2016) ?",
+    "choix": [
+      "Ghost Town Games",
+      "Media Molecule",
+      "Motion Twin",
+      "Mojang"
+    ],
+    "reponse": 0,
+    "explication": "Les joueurs doivent coordonner leurs gestes dans des cuisines de plus en plus farfelues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Overcooked",
+    "verif": [
+      "Ghost Town Games"
+    ]
+  },
+  {
+    "id": "jv-5-0097",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu Yoshi est-il apparu pour la première fois, en 1990 ?",
+    "choix": [
+      "Super Mario Bros. 3",
+      "Super Mario Land",
+      "Super Mario 64",
+      "Super Mario World"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu accompagnait le lancement de la Super Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "Super Mario World"
+    ]
+  },
+  {
+    "id": "jv-5-0098",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a créé le personnage de Kirby ?",
+    "choix": [
+      "HAL Laboratory",
+      "Game Freak",
+      "Intelligent Systems",
+      "Rare"
+    ],
+    "reponse": 0,
+    "explication": "Kirby est apparu en 1992 dans Kirby's Dream Land sur Game Boy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kirby_(personnage)",
+    "verif": [
+      "HAL Laboratory"
+    ]
+  },
+  {
+    "id": "jv-5-0099",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur japonais est à l'origine de Kirby et de la série Super Smash Bros. ?",
+    "choix": [
+      "Shigeru Miyamoto",
+      "Masahiro Sakurai",
+      "Eiji Aonuma",
+      "Satoru Iwata"
+    ],
+    "reponse": 1,
+    "explication": "Il a dirigé tous les épisodes de Super Smash Bros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Masahiro_Sakurai",
+    "verif": [
+      "Kirby"
+    ]
+  },
+  {
+    "id": "jv-5-0100",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a créé le premier « Prince of Persia », sorti en 1989 ?",
+    "choix": [
+      "John Romero",
+      "Éric Chahi",
+      "Sid Meier",
+      "Jordan Mechner"
+    ],
+    "reponse": 3,
+    "explication": "Il a filmé son frère pour animer le prince avec réalisme (rotoscopie).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prince_of_Persia_(jeu_vid%C3%A9o,_1989)",
+    "verif": [
+      "Mechner"
+    ]
+  },
+  {
+    "id": "jv-5-0101",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1992 a lancé la série Mario Kart ?",
+    "choix": [
+      "Mario Kart: Super Circuit",
+      "Super Mario Kart",
+      "F-Zero",
+      "Mario Kart 64"
+    ],
+    "reponse": 1,
+    "explication": "Il est sorti sur Super Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Kart",
+    "verif": [
+      "1992"
+    ]
+  },
+  {
+    "id": "jv-5-0102",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le pilote vedette de la série de courses futuristes F-Zero ?",
+    "choix": [
+      "Fox McCloud",
+      "Captain Falcon",
+      "Falco Lombardi",
+      "Capitaine Olimar"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi un combattant de Super Smash Bros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F-Zero",
+    "verif": [
+      "Captain Falcon"
+    ]
+  },
+  {
+    "id": "jv-5-0103",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle puce, intégrée à la cartouche de Star Fox (1993), permettait d'afficher de la 3D sur Super Nintendo ?",
+    "choix": [
+      "La SA-1",
+      "L'Emotion Engine",
+      "Le Mode 7",
+      "La Super FX"
+    ],
+    "reponse": 3,
+    "explication": "Elle a été conçue avec le studio britannique Argonaut Games.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Star_Wing",
+    "verif": [
+      "Super FX"
+    ]
+  },
+  {
+    "id": "jv-5-0104",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de réflexion de Valve met en scène l'intelligence artificielle GLaDOS ?",
+    "choix": [
+      "Braid",
+      "The Talos Principle",
+      "Half-Life",
+      "Portal"
+    ],
+    "reponse": 3,
+    "explication": "Le joueur y crée des portails pour se déplacer dans les salles de test.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Portal_(jeu_vid%C3%A9o)",
+    "verif": [
+      "GLaDOS"
+    ]
+  },
+  {
+    "id": "jv-5-0105",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de thatgamecompany, sorti en 2012, fait traverser un désert à un voyageur en cape ?",
+    "choix": [
+      "Gris",
+      "Journey",
+      "Abzû",
+      "Flower"
+    ],
+    "reponse": 1,
+    "explication": "On peut y croiser d'autres joueurs anonymes en ligne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Journey_(jeu_vid%C3%A9o,_2012)",
+    "verif": [
+      "thatgamecompany"
+    ]
+  },
+  {
+    "id": "jv-5-0106",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu Nintendo de 2019 Luigi explore-t-il un hôtel hanté ?",
+    "choix": [
+      "Luigi's Mansion 3",
+      "Luigi's Mansion 2",
+      "Paper Mario: The Origami King",
+      "Super Mario Party"
+    ],
+    "reponse": 0,
+    "explication": "Luigi y est aidé par son double gluant, Gluigi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi's_Mansion_3",
+    "verif": [
+      "hôtel"
+    ]
+  },
+  {
+    "id": "jv-5-0107",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accessoire de la Wii, fourni avec Wii Fit, mesure l'équilibre du joueur ?",
+    "choix": [
+      "Le Wii MotionPlus",
+      "Le Wii Zapper",
+      "La Wii Balance Board",
+      "Le Wii Wheel"
+    ],
+    "reponse": 2,
+    "explication": "Ce plateau contient quatre capteurs de pression.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii_Fit",
+    "verif": [
+      "Balance Board"
+    ]
+  },
+  {
+    "id": "jv-5-0108",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Nintendo DS possédait deux écrans, dont un tactile.",
+    "reponse": true,
+    "explication": "Le nom DS signifie « Dual Screen ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_DS",
+    "verif": [
+      "tactile"
+    ]
+  },
+  {
+    "id": "jv-5-0109",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Sega a cessé de fabriquer des consoles de salon après la Dreamcast.",
+    "reponse": true,
+    "explication": "Depuis 2001, l'entreprise se consacre à l'édition de jeux, comme ceux de Sonic.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sega",
+    "verif": [
+      "Dreamcast"
+    ]
+  },
+  {
+    "id": "jv-5-0110",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans Animal Crossing, comment s'appelle le tanuki qui vend les maisons au joueur ?",
+    "reponse": "Tom Nook",
+    "variantes": [
+      "Nook"
+    ],
+    "explication": "Il est accompagné de ses neveux, Méli et Mélo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "Tom Nook"
+    ]
+  },
+  {
+    "id": "jv-5-0111",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien a composé la musique du premier Sonic the Hedgehog (1991) ?",
+    "choix": [
+      "Koji Kondo",
+      "Masato Nakamura",
+      "Nobuo Uematsu",
+      "Yuzo Koshiro"
+    ],
+    "reponse": 1,
+    "explication": "Il était le bassiste du groupe japonais Dreams Come True.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog_(jeu_vid%C3%A9o,_1991)",
+    "verif": [
+      "Masato Nakamura"
+    ]
   }
 ]

@@ -6765,5 +6765,431 @@
     "verif": [
       "Graal"
     ]
+  },
+  {
+    "id": "myt-5-0117",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse primordiale des eaux salées est vaincue par Marduk dans l'épopée babylonienne de la création ?",
+    "choix": [
+      "Ereshkigal",
+      "Ishtar",
+      "Ninhursag",
+      "Tiamat"
+    ],
+    "reponse": 3,
+    "explication": "Marduk aurait formé le ciel et la terre avec les deux moitiés de son corps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tiamat",
+    "verif": [
+      "Marduk"
+    ]
+  },
+  {
+    "id": "myt-5-0118",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros grec, laissé sur l'île de Lemnos par les Achéens, possédait l'arc d'Héraclès ?",
+    "choix": [
+      "Néoptolème",
+      "Diomède",
+      "Ulysse",
+      "Philoctète"
+    ],
+    "reponse": 3,
+    "explication": "Un oracle annonça que Troie ne tomberait pas sans son arc, et on vint le rechercher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Philoct%C3%A8te",
+    "verif": [
+      "Lemnos"
+    ]
+  },
+  {
+    "id": "myt-5-0119",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu nordique de la poésie est l'époux d'Idunn, gardienne des pommes de jeunesse ?",
+    "choix": [
+      "Njörd",
+      "Bragi",
+      "Heimdall",
+      "Forseti"
+    ],
+    "reponse": 1,
+    "explication": "Son nom serait lié au mot norrois bragr, « poésie ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bragi",
+    "verif": [
+      "Idunn"
+    ]
+  },
+  {
+    "id": "myt-5-0120",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse romaine du foyer était servie par des prêtresses appelées vestales ?",
+    "choix": [
+      "Minerve",
+      "Junon",
+      "Vesta",
+      "Cérès"
+    ],
+    "reponse": 2,
+    "explication": "Les vestales entretenaient le feu sacré de Rome, qui ne devait jamais s'éteindre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vesta",
+    "verif": [
+      "vestales"
+    ]
+  },
+  {
+    "id": "myt-5-0121",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu nordique de la mer et des vents est le père de Freyr et de Freyja ?",
+    "choix": [
+      "Njörd",
+      "Bragi",
+      "Ægir",
+      "Ull"
+    ],
+    "reponse": 0,
+    "explication": "Il appartient à la famille des Vanes et vit à Nóatún, près de la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
+    "verif": [
+      "Freyr"
+    ]
+  },
+  {
+    "id": "myt-5-0122",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne à corps d'hippopotame protégeait les femmes enceintes et les nouveau-nés ?",
+    "choix": [
+      "Hathor",
+      "Taouret",
+      "Nekhbet",
+      "Bastet"
+    ],
+    "reponse": 1,
+    "explication": "Son image ornait les amulettes et les objets du quotidien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taouret",
+    "verif": [
+      "hippopotame"
+    ]
+  },
+  {
+    "id": "myt-5-0123",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle espèce d'arbre est Yggdrasil, l'arbre-monde de la mythologie nordique ?",
+    "choix": [
+      "Un hêtre",
+      "Un bouleau",
+      "Un frêne",
+      "Un chêne"
+    ],
+    "reponse": 2,
+    "explication": "Ses racines et ses branches relient les neuf mondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yggdrasil",
+    "verif": [
+      "frêne"
+    ]
+  },
+  {
+    "id": "myt-5-0124",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quel animal Loki se transforme-t-il, avant de donner naissance au cheval Sleipnir ?",
+    "choix": [
+      "Un serpent",
+      "Un faucon",
+      "Un loup",
+      "Une jument"
+    ],
+    "reponse": 3,
+    "explication": "Sleipnir, le cheval à huit jambes, devient la monture d'Odin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loki",
+    "verif": [
+      "jument"
+    ]
+  },
+  {
+    "id": "myt-5-0125",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse gauloise était la protectrice des chevaux et des cavaliers ?",
+    "choix": [
+      "Sequana",
+      "Brigit",
+      "Morrigan",
+      "Épona"
+    ],
+    "reponse": 3,
+    "explication": "Son culte s'est répandu jusque dans l'armée romaine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89pona",
+    "verif": [
+      "chevaux"
+    ]
+  },
+  {
+    "id": "myt-5-0126",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu hindou de la foudre et de la pluie chevauche l'éléphant blanc Airavata ?",
+    "choix": [
+      "Surya",
+      "Varuna",
+      "Agni",
+      "Indra"
+    ],
+    "reponse": 3,
+    "explication": "Il est le roi des dieux dans les textes védiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Indra",
+    "verif": [
+      "Airavata"
+    ]
+  },
+  {
+    "id": "myt-5-0127",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel renard magique de la mythologie japonaise peut posséder jusqu'à neuf queues ?",
+    "choix": [
+      "Le tengu",
+      "Le kappa",
+      "Le tanuki",
+      "Le kitsune"
+    ],
+    "reponse": 3,
+    "explication": "Plus un kitsune est vieux et sage, plus il a de queues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kitsune",
+    "verif": [
+      "neuf queues"
+    ]
+  },
+  {
+    "id": "myt-5-0128",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse chinoise vit sur la Lune en compagnie d'un lapin de jade ?",
+    "choix": [
+      "Xiwangmu",
+      "Chang'e",
+      "Nüwa",
+      "Guanyin"
+    ],
+    "reponse": 1,
+    "explication": "On célèbre sa légende lors de la fête de la mi-automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chang'e",
+    "verif": [
+      "lapin"
+    ]
+  },
+  {
+    "id": "myt-5-0129",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie chinoise, quelle déesse a façonné les premiers humains avec de la terre jaune ?",
+    "choix": [
+      "Nüwa",
+      "Mazu",
+      "Guanyin",
+      "Chang'e"
+    ],
+    "reponse": 0,
+    "explication": "Elle aurait aussi réparé la voûte céleste avec des pierres de cinq couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%BCwa",
+    "verif": [
+      "terre jaune"
+    ]
+  },
+  {
+    "id": "myt-5-0130",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu celte est représenté avec des bois de cerf sur la tête ?",
+    "choix": [
+      "Ésus",
+      "Taranis",
+      "Cernunnos",
+      "Lug"
+    ],
+    "reponse": 2,
+    "explication": "Il figure notamment sur le chaudron de Gundestrup.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cernunnos",
+    "verif": [
+      "cerf"
+    ]
+  },
+  {
+    "id": "myt-5-0131",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la légende arthurienne, comment s'appelle la mère du roi Arthur ?",
+    "choix": [
+      "Viviane",
+      "Morgause",
+      "Guenièvre",
+      "Ygerne"
+    ],
+    "reponse": 3,
+    "explication": "Elle est l'épouse du duc de Cornouailles avant de s'unir à Uther Pendragon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ygerne",
+    "verif": [
+      "Uther"
+    ]
+  },
+  {
+    "id": "myt-5-0132",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse mésopotamienne de l'amour et de la guerre est appelée Inanna chez les Sumériens ?",
+    "choix": [
+      "Ishtar",
+      "Ereshkigal",
+      "Ninhursag",
+      "Tiamat"
+    ],
+    "reponse": 0,
+    "explication": "Une célèbre porte de Babylone, reconstruite à Berlin, porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ishtar",
+    "verif": [
+      "Inanna"
+    ]
+  },
+  {
+    "id": "myt-5-0133",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu créateur des Incas serait sorti du lac Titicaca ?",
+    "choix": [
+      "Pachacamac",
+      "Inti",
+      "Mama Quilla",
+      "Viracocha"
+    ],
+    "reponse": 3,
+    "explication": "Il aurait créé le Soleil, la Lune et les étoiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Viracocha",
+    "verif": [
+      "Titicaca"
+    ]
+  },
+  {
+    "id": "myt-5-0134",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le dieu du tonnerre dans la mythologie slave ?",
+    "choix": [
+      "Dajbog",
+      "Svarog",
+      "Péroun",
+      "Veles"
+    ],
+    "reponse": 2,
+    "explication": "Il est souvent opposé à Veles, dieu du monde souterrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9roun",
+    "verif": [
+      "tonnerre"
+    ]
+  },
+  {
+    "id": "myt-5-0135",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage rusé, souvent représenté en araignée, est le héros des contes ashantis du Ghana ?",
+    "choix": [
+      "Mami Wata",
+      "Ogun",
+      "Anansi",
+      "Leuk le lièvre"
+    ],
+    "reponse": 2,
+    "explication": "Ses histoires ont voyagé jusqu'aux Caraïbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anansi",
+    "verif": [
+      "araignée"
+    ]
+  },
+  {
+    "id": "myt-5-0136",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie grecque, Héphaïstos est l'époux d'Aphrodite.",
+    "reponse": true,
+    "explication": "Ce dieu forgeron boiteux fut marié à la plus belle des déesses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9pha%C3%AFstos",
+    "verif": [
+      "Aphrodite"
+    ]
+  },
+  {
+    "id": "myt-5-0137",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie nordique, le char de Thor est tiré par deux boucs.",
+    "reponse": true,
+    "explication": "Ils s'appellent Tanngrisnir et Tanngnjóstr.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "boucs"
+    ]
+  },
+  {
+    "id": "myt-5-0138",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel oiseau mythique renaît de ses cendres ?",
+    "reponse": "phénix",
+    "variantes": [
+      "phoenix",
+      "phenix"
+    ],
+    "explication": "Il est associé au Soleil et à l'immortalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
+    "verif": [
+      "cendres"
+    ]
   }
 ]

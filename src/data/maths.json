@@ -7982,5 +7982,421 @@
     "verif": [
       "ordinateur"
     ]
+  },
+  {
+    "id": "math-5-0137",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien indien du VIIe siècle a énoncé des règles de calcul avec le zéro et les nombres négatifs ?",
+    "choix": [
+      "Brahmagupta",
+      "Srinivasa Ramanujan",
+      "Bhāskara II",
+      "Aryabhata"
+    ],
+    "reponse": 0,
+    "explication": "Dans son traité de 628, il traite le zéro comme un nombre à part entière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brahmagupta",
+    "verif": [
+      "zéro"
+    ]
+  },
+  {
+    "id": "math-5-0138",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nombre, dit de Hardy-Ramanujan, est le plus petit entier qui s'écrit de deux façons comme somme de deux cubes ?",
+    "choix": [
+      "1729",
+      "1001",
+      "2025",
+      "4096"
+    ],
+    "reponse": 0,
+    "explication": "1729 = 1³ + 12³ = 9³ + 10³ : Ramanujan l'aurait remarqué sur le numéro d'un taxi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/1729_(nombre)",
+    "verif": [
+      "1729",
+      "Ramanujan"
+    ]
+  },
+  {
+    "id": "math-5-0139",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle machine à calculer Blaise Pascal a-t-il inventée vers l'âge de 19 ans ?",
+    "choix": [
+      "La règle à calcul",
+      "Le boulier",
+      "L'arithmomètre",
+      "La Pascaline"
+    ],
+    "reponse": 3,
+    "explication": "Il la conçoit pour aider son père, chargé de calculer les impôts en Normandie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pascaline",
+    "verif": [
+      "Pascal"
+    ]
+  },
+  {
+    "id": "math-5-0140",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne et philosophe enseignait à Alexandrie au début du Ve siècle ?",
+    "choix": [
+      "Hypatie",
+      "Émilie du Châtelet",
+      "Emmy Noether",
+      "Sophie Germain"
+    ],
+    "reponse": 0,
+    "explication": "Elle commenta les œuvres de Diophante et d'Apollonius.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypatie",
+    "verif": [
+      "Alexandrie"
+    ]
+  },
+  {
+    "id": "math-5-0141",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne allemande a démontré un théorème reliant les symétries aux lois de conservation en physique ?",
+    "choix": [
+      "Emmy Noether",
+      "Sofia Kovalevskaïa",
+      "Hypatie",
+      "Ada Lovelace"
+    ],
+    "reponse": 0,
+    "explication": "Le théorème de Noether (1918) est un pilier de la physique moderne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Emmy_Noether",
+    "verif": [
+      "conservation"
+    ]
+  },
+  {
+    "id": "math-5-0142",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pasteur anglais du XVIIIe siècle a donné son nom à une formule de probabilités conditionnelles ?",
+    "choix": [
+      "Jacques Bernoulli",
+      "Pierre de Fermat",
+      "Abraham de Moivre",
+      "Thomas Bayes"
+    ],
+    "reponse": 3,
+    "explication": "Son théorème a été publié après sa mort, en 1763.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Bayes",
+    "verif": [
+      "probabilités"
+    ]
+  },
+  {
+    "id": "math-5-0143",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on aussi la courbe « en cloche » de la loi normale ?",
+    "choix": [
+      "La courbe de Gauss",
+      "La spirale d'Archimède",
+      "La courbe de Bézier",
+      "Le flocon de Koch"
+    ],
+    "reponse": 0,
+    "explication": "La loi normale décrit de nombreux phénomènes, comme la répartition des tailles dans une population.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_normale",
+    "verif": [
+      "Gauss",
+      "cloche"
+    ]
+  },
+  {
+    "id": "math-5-0144",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur de Renault a popularisé les courbes utilisées en dessin assisté par ordinateur ?",
+    "choix": [
+      "Gaspard Monge",
+      "Pierre Bézier",
+      "Henri Poincaré",
+      "Joseph-Louis Lagrange"
+    ],
+    "reponse": 1,
+    "explication": "Il les utilisait dans les années 1960 pour dessiner les carrosseries.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Courbe_de_B%C3%A9zier",
+    "verif": [
+      "Renault"
+    ]
+  },
+  {
+    "id": "math-5-0145",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle conjecture, formulée en 1904, a été démontrée par Grigori Perelman au début des années 2000 ?",
+    "choix": [
+      "La conjecture de Syracuse",
+      "L'hypothèse de Riemann",
+      "La conjecture de Goldbach",
+      "La conjecture de Poincaré"
+    ],
+    "reponse": 3,
+    "explication": "C'est le seul des sept problèmes du prix du millénaire résolu à ce jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conjecture_de_Poincar%C3%A9",
+    "verif": [
+      "Perelman"
+    ]
+  },
+  {
+    "id": "math-5-0146",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel paradoxe imagine un hôtel complet, aux chambres en nombre infini, qui peut pourtant toujours accueillir un nouveau client ?",
+    "choix": [
+      "Le paradoxe de Simpson",
+      "Le paradoxe de Russell",
+      "Le paradoxe de Banach-Tarski",
+      "Le Grand Hôtel de Hilbert"
+    ],
+    "reponse": 3,
+    "explication": "Il suffit de décaler chaque client d'une chambre : l'infini ne se comporte pas comme un grand nombre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%B4tel_de_Hilbert",
+    "verif": [
+      "hôtel"
+    ]
+  },
+  {
+    "id": "math-5-0147",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de diagonales possède un hexagone convexe ?",
+    "choix": [
+      "9",
+      "12",
+      "6",
+      "15"
+    ],
+    "reponse": 0,
+    "explication": "Un polygone à n côtés a n(n − 3)/2 diagonales, soit 6 × 3 / 2 = 9.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0148",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la somme des angles intérieurs d'un pentagone convexe ?",
+    "choix": [
+      "720°",
+      "480°",
+      "540°",
+      "360°"
+    ],
+    "reponse": 2,
+    "explication": "On découpe le pentagone en 3 triangles : 3 × 180° = 540°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0149",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut 2 puissance 10 ?",
+    "reponse": "1024",
+    "variantes": [
+      "1 024"
+    ],
+    "explication": "C'est pourquoi un kilooctet a longtemps valu 1024 octets.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0150",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on ranger 5 livres différents sur une étagère ?",
+    "choix": [
+      "120",
+      "25",
+      "60",
+      "720"
+    ],
+    "reponse": 0,
+    "explication": "5 × 4 × 3 × 2 × 1 = 5! = 120.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0151",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on deux nombres premiers qui ne diffèrent que de 2, comme 11 et 13 ?",
+    "choix": [
+      "Des nombres de Mersenne",
+      "Des nombres parfaits",
+      "Des nombres premiers jumeaux",
+      "Des nombres amicaux"
+    ],
+    "reponse": 2,
+    "explication": "On ignore encore s'il en existe une infinité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombres_premiers_jumeaux",
+    "verif": [
+      "jumeaux"
+    ]
+  },
+  {
+    "id": "math-5-0152",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit couple de nombres amicaux ?",
+    "choix": [
+      "100 et 121",
+      "220 et 284",
+      "12 et 18",
+      "6 et 28"
+    ],
+    "reponse": 1,
+    "explication": "La somme des diviseurs stricts de chacun donne l'autre ; Pythagore le connaissait déjà.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombres_amicaux",
+    "verif": [
+      "220",
+      "284"
+    ]
+  },
+  {
+    "id": "math-5-0153",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien écossais a inventé les logarithmes au début du XVIIe siècle ?",
+    "choix": [
+      "Colin Maclaurin",
+      "John Wallis",
+      "John Napier",
+      "Isaac Newton"
+    ],
+    "reponse": 2,
+    "explication": "Ses tables de 1614 ont considérablement simplifié les calculs des astronomes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Napier",
+    "verif": [
+      "logarithmes"
+    ]
+  },
+  {
+    "id": "math-5-0154",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien gallois a introduit le signe « = » en 1557 ?",
+    "choix": [
+      "John Napier",
+      "Leonhard Euler",
+      "François Viète",
+      "Robert Recorde"
+    ],
+    "reponse": 3,
+    "explication": "Il choisit deux traits parallèles car « rien ne peut être plus égal ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robert_Recorde",
+    "verif": [
+      "1557"
+    ]
+  },
+  {
+    "id": "math-5-0155",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français de la fin du XVIe siècle a eu l'idée de désigner par des lettres les inconnues et les paramètres ?",
+    "choix": [
+      "François Viète",
+      "Blaise Pascal",
+      "Gérard Desargues",
+      "Marin Mersenne"
+    ],
+    "reponse": 0,
+    "explication": "Il est considéré comme l'un des pères de l'algèbre moderne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vi%C3%A8te",
+    "verif": [
+      "lettres"
+    ]
+  },
+  {
+    "id": "math-5-0156",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans un carré magique 3 × 3 rempli avec les nombres de 1 à 9, chaque ligne, colonne et diagonale a pour somme 15.",
+    "reponse": true,
+    "explication": "Le plus ancien connu, le Lo Shu chinois, en est un exemple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9_magique_(math%C3%A9matiques)",
+    "verif": [
+      "15"
+    ]
+  },
+  {
+    "id": "math-5-0157",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mathématicien Leonhard Euler était suisse.",
+    "reponse": true,
+    "explication": "Né à Bâle en 1707, il a travaillé surtout à Saint-Pétersbourg et à Berlin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leonhard_Euler",
+    "verif": [
+      "Bâle"
+    ]
+  },
+  {
+    "id": "math-5-0158",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a inventé le casse-tête des tours de Hanoï ?",
+    "choix": [
+      "Édouard Lucas",
+      "Joseph Fourier",
+      "Augustin Cauchy",
+      "Henri Poincaré"
+    ],
+    "reponse": 0,
+    "explication": "Avec n disques, il faut au minimum 2ⁿ − 1 déplacements.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tours_de_Hano%C3%AF",
+    "verif": [
+      "Lucas"
+    ]
   }
 ]
