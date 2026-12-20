@@ -46,7 +46,7 @@ describe('progression', () => {
 describe('carte et badges', () => {
   it('donne jusqu’à 3 étoiles par case', () => {
     expect([0, 2, 3, 9, 10, 25, 100].map(etoilesCase)).toEqual([0, 0, 1, 1, 2, 3, 3])
-    expect(ETOILES_MAX).toBe(153) // 10 thèmes × 5 niveaux + NBA au niveau 5 seulement, 3 étoiles par case
+    expect(ETOILES_MAX).toBe(156) // 10 thèmes × 5 niveaux + NBA et Musique classique au niveau 5 seulement, 3 étoiles par case
     expect(totalEtoiles({ ...progressionVide(), carte: { 'maths|1': 30, 'nature|2': 4 } })).toBe(4)
   })
   it('a des identifiants uniques', () => {

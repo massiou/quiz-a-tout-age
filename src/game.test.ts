@@ -37,6 +37,11 @@ describe('banque de questions', () => {
     expect(nba.length).toBeGreaterThanOrEqual(200)
     expect(nba.every((q) => q.niveau === 5)).toBe(true)
   })
+  it('a au moins 100 questions de musique classique, toutes de niveau 5', () => {
+    const mus = QUESTIONS.filter((q) => q.theme === 'musique-classique')
+    expect(mus.length).toBeGreaterThanOrEqual(100)
+    expect(mus.every((q) => q.niveau === 5)).toBe(true)
+  })
 })
 
 describe('partie en famille', () => {

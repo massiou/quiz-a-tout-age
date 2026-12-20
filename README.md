@@ -51,6 +51,14 @@ Mise en route (une fois) :
 - Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`), y compris les statistiques. Les questions n'ont pas encore été relues par un humain.
 - Les joueurs qui avaient coché tous les thèmes retrouvent NBA coché ; les autres gardent leur sélection.
 
+## Thème Musique classique (16 ans et plus)
+
+- Nouveau thème **🎻 Musique classique** : 100 questions, **toutes de niveau 5**, réservé au niveau 5 comme NBA (`niveauMin` dans `src/themes.ts`).
+- Du Moyen Âge à aujourd'hui : Guido d'Arezzo, Hildegarde de Bingen, Machaut, Monteverdi, le baroque (Lully, Rameau, Bach, Haendel, Vivaldi), le classicisme (Haydn, Mozart, Beethoven), le romantisme et l'opéra (Schubert, Chopin, Liszt, Wagner, Verdi, Puccini), les écoles nationales et le XXe siècle (Rachmaninov, Chostakovitch, Messiaen, Boulez, Pärt, Lili Boulanger).
+- 85 QCM, 6 vrai/faux, 9 réponses à taper. Aucune ne reprend une question de musique déjà posée dans Divertissement (`npm run doublons`).
+- Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`). Les questions n'ont pas encore été relues par un humain.
+- Les joueurs qui avaient coché tous les thèmes retrouvent Musique classique coché ; les autres gardent leur sélection.
+
 ## 200 questions de niveau 5 chaque jour
 
 - Chaque jour, une tâche programmée ajoute 200 nouvelles questions de niveau 5, réparties dans les 9 thèmes (22 ou 23 par thème), et les publie sur `main`. Consigne suivie : [docs/niveau5-du-jour.md](docs/niveau5-du-jour.md).

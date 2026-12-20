@@ -1,0 +1,1949 @@
+[
+  {
+    "id": "cla-5-0001",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel moine italien du XIe siècle a donné leurs noms aux notes ut, ré, mi, fa, sol, la ?",
+    "choix": [
+      "Guillaume de Machaut",
+      "Josquin des Prés",
+      "Pérotin",
+      "Guido d'Arezzo"
+    ],
+    "reponse": 3,
+    "explication": "Il a aussi perfectionné la portée, les lignes sur lesquelles on écrit les notes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guido_d'Arezzo",
+    "verif": [
+      "Guido"
+    ]
+  },
+  {
+    "id": "cla-5-0002",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel hymne latin à saint Jean-Baptiste viennent les syllabes ut, ré, mi, fa, sol, la ?",
+    "choix": [
+      "Ut queant laxis",
+      "Te Deum",
+      "Veni Creator",
+      "Dies irae"
+    ],
+    "reponse": 0,
+    "explication": "Chaque vers commence une note plus haut : Guido d'Arezzo en a tiré le nom des notes. Le « ut » est devenu « do » plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ut_queant_laxis",
+    "verif": [
+      "Jean-Baptiste"
+    ]
+  },
+  {
+    "id": "cla-5-0003",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle abbesse rhénane du XIIe siècle, compositrice et mystique, a été proclamée docteur de l'Église en 2012 ?",
+    "choix": [
+      "Hildegarde de Bingen",
+      "Claire d'Assise",
+      "Héloïse",
+      "Thérèse d'Avila"
+    ],
+    "reponse": 0,
+    "explication": "On lui doit de nombreux chants liturgiques, ce qui fait d'elle l'une des premières compositrices connues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hildegarde_de_Bingen",
+    "verif": [
+      "docteur de l'Église",
+      "2012"
+    ]
+  },
+  {
+    "id": "cla-5-0004",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète et compositeur français du XIVe siècle a écrit la « Messe de Nostre Dame » ?",
+    "choix": [
+      "Adam de la Halle",
+      "Pérotin",
+      "Guillaume de Machaut",
+      "Josquin des Prés"
+    ],
+    "reponse": 2,
+    "explication": "C'est la plus ancienne messe complète connue écrite par un seul compositeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Messe_de_Nostre_Dame",
+    "verif": [
+      "Machaut"
+    ]
+  },
+  {
+    "id": "cla-5-0005",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur de la Renaissance italienne a écrit la « Messe du pape Marcel » ?",
+    "choix": [
+      "Carlo Gesualdo",
+      "Roland de Lassus",
+      "Claudio Monteverdi",
+      "Giovanni Pierluigi da Palestrina"
+    ],
+    "reponse": 3,
+    "explication": "Palestrina est resté le modèle de la musique d'église polyphonique pendant des siècles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina",
+    "verif": [
+      "Marcel"
+    ]
+  },
+  {
+    "id": "cla-5-0006",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Monteverdi, créé à Mantoue en 1607, est souvent cité comme le premier chef-d'œuvre du genre ?",
+    "choix": [
+      "Didon et Énée",
+      "Le Couronnement de Poppée",
+      "L'Orfeo",
+      "Le Retour d'Ulysse dans sa patrie"
+    ],
+    "reponse": 2,
+    "explication": "Il raconte la descente d'Orphée aux Enfers pour ramener Eurydice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Orfeo",
+    "verif": [
+      "1607",
+      "Mantoue"
+    ]
+  },
+  {
+    "id": "cla-5-0007",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur né à Florence est devenu surintendant de la musique de Louis XIV ?",
+    "choix": [
+      "François Couperin",
+      "Jean-Philippe Rameau",
+      "Jean-Baptiste Lully",
+      "Marc-Antoine Charpentier"
+    ],
+    "reponse": 2,
+    "explication": "Avec Molière, il a créé des comédies-ballets comme « Le Bourgeois gentilhomme ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Lully",
+    "verif": [
+      "Florence",
+      "surintendant"
+    ]
+  },
+  {
+    "id": "cla-5-0008",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment Lully s'est-il blessé mortellement en 1687 ?",
+    "choix": [
+      "Il s'est frappé le pied avec son bâton de direction",
+      "Il a chuté dans l'escalier de Versailles",
+      "Il est tombé de cheval",
+      "Il a été blessé en duel"
+    ],
+    "reponse": 0,
+    "explication": "À l'époque, on battait la mesure en frappant le sol avec un grand bâton. La blessure s'est infectée (gangrène).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Lully",
+    "verif": [
+      "bâton",
+      "gangrène"
+    ]
+  },
+  {
+    "id": "cla-5-0009",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le prélude du « Te Deum » de Marc-Antoine Charpentier sert d'indicatif à quelle émission ?",
+    "choix": [
+      "Les Jeux olympiques",
+      "Le Concours Eurovision de la chanson",
+      "Le Tour de France",
+      "La Coupe du monde de football"
+    ],
+    "reponse": 1,
+    "explication": "Il annonce depuis les années 1950 les programmes de l'Union européenne de radio-télévision.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Te_Deum_(Charpentier)",
+    "verif": [
+      "Eurovision"
+    ]
+  },
+  {
+    "id": "cla-5-0010",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit un « Traité de l'harmonie » (1722) et l'opéra-ballet « Les Indes galantes » ?",
+    "choix": [
+      "André Campra",
+      "François Couperin",
+      "Jean-Philippe Rameau",
+      "Jean-Baptiste Lully"
+    ],
+    "reponse": 2,
+    "explication": "Rameau a été à la fois un grand théoricien de la musique et un grand compositeur d'opéras.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Philippe_Rameau",
+    "verif": [
+      "Indes galantes"
+    ]
+  },
+  {
+    "id": "cla-5-0011",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel claveciniste français, surnommé « le Grand », a écrit « L'Art de toucher le clavecin » ?",
+    "choix": [
+      "Jean-Henry d'Anglebert",
+      "François Couperin",
+      "Jean-Philippe Rameau",
+      "Louis Marchand"
+    ],
+    "reponse": 1,
+    "explication": "Il a écrit plus de 200 pièces pour clavecin, réunies en 27 « ordres ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/François_Couperin",
+    "verif": [
+      "toucher le clavecin"
+    ]
+  },
+  {
+    "id": "cla-5-0012",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur anglais du XVIIe siècle a écrit l'opéra « Didon et Énée » ?",
+    "choix": [
+      "Edward Elgar",
+      "Georg Friedrich Haendel",
+      "Henry Purcell",
+      "William Byrd"
+    ],
+    "reponse": 2,
+    "explication": "Mort à 36 ans, Purcell est souvent considéré comme le plus grand compositeur anglais de l'époque baroque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henry_Purcell",
+    "verif": [
+      "Didon"
+    ]
+  },
+  {
+    "id": "cla-5-0013",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le célèbre « Canon en ré majeur » est une œuvre de Jean-Sébastien Bach.",
+    "reponse": false,
+    "explication": "Faux : il est de Johann Pachelbel, un organiste allemand qui a été le professeur du frère aîné de Bach.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canon_de_Pachelbel",
+    "verif": [
+      "Pachelbel"
+    ]
+  },
+  {
+    "id": "cla-5-0014",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le célèbre « Adagio d'Albinoni » a en réalité été composé, pour l'essentiel, par qui ?",
+    "choix": [
+      "Remo Giazotto",
+      "Ennio Morricone",
+      "Ottorino Respighi",
+      "Nino Rota"
+    ],
+    "reponse": 0,
+    "explication": "Ce musicologue italien l'a publié en 1958 en disant l'avoir reconstitué à partir d'un fragment d'Albinoni.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adagio_d'Albinoni",
+    "verif": [
+      "Giazotto"
+    ]
+  },
+  {
+    "id": "cla-5-0015",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien Bach a-t-il écrit de « Concertos brandebourgeois » ?",
+    "reponse": "6",
+    "variantes": [
+      "six"
+    ],
+    "explication": "Bach les a dédiés en 1721 au margrave Christian Ludwig de Brandebourg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois",
+    "verif": [
+      "six"
+    ]
+  },
+  {
+    "id": "cla-5-0016",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel recueil de Bach réunit des préludes et fugues dans les 24 tonalités majeures et mineures ?",
+    "choix": [
+      "L'Offrande musicale",
+      "Les Variations Goldberg",
+      "L'Art de la fugue",
+      "Le Clavier bien tempéré"
+    ],
+    "reponse": 3,
+    "explication": "Il compte deux livres de 24 préludes et fugues, soit 48 pièces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Clavier_bien_tempéré",
+    "verif": [
+      "fugue"
+    ]
+  },
+  {
+    "id": "cla-5-0017",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le nom des « Variations Goldberg » de Bach ?",
+    "choix": [
+      "Du luthier qui a construit le clavecin de Bach",
+      "Du village où Bach les a écrites",
+      "Du riche marchand qui les a commandées",
+      "D'un jeune claveciniste qui les aurait jouées pour un comte"
+    ],
+    "reponse": 3,
+    "explication": "Johann Gottlieb Goldberg les aurait jouées au comte Keyserlingk pendant ses nuits d'insomnie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Variations_Goldberg",
+    "verif": [
+      "claveciniste"
+    ]
+  },
+  {
+    "id": "cla-5-0018",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle ville de Thuringe est né Jean-Sébastien Bach, en 1685 ?",
+    "reponse": "Eisenach",
+    "explication": "Il a fini sa vie à Leipzig, où il a été cantor pendant 27 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Sébastien_Bach",
+    "verif": [
+      "Eisenach"
+    ]
+  },
+  {
+    "id": "cla-5-0019",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle suite de Haendel a été jouée sur une barque, sur la Tamise, pour le roi George Ier en 1717 ?",
+    "choix": [
+      "Water Music",
+      "Musique pour les feux d'artifice royaux",
+      "Le Messie",
+      "Zadok the Priest"
+    ],
+    "reponse": 0,
+    "explication": "Le roi l'aurait tellement aimée qu'il l'a fait rejouer plusieurs fois pendant la promenade.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Water_Music",
+    "verif": [
+      "Tamise",
+      "1717"
+    ]
+  },
+  {
+    "id": "cla-5-0020",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Né en Saxe, Haendel a fait l'essentiel de sa carrière dans quel pays ?",
+    "choix": [
+      "L'Angleterre",
+      "L'Italie",
+      "La France",
+      "L'Autriche"
+    ],
+    "reponse": 0,
+    "explication": "Il s'installe à Londres en 1712 et devient sujet britannique en 1727. Il est enterré à l'abbaye de Westminster.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georg_Friedrich_Haendel",
+    "verif": [
+      "Londres",
+      "Westminster"
+    ]
+  },
+  {
+    "id": "cla-5-0021",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Antonio Vivaldi enseignait la musique aux jeunes filles de quelle institution vénitienne ?",
+    "choix": [
+      "La Fenice",
+      "La Scuola Grande di San Rocco",
+      "La basilique Saint-Marc",
+      "L'Ospedale della Pietà"
+    ],
+    "reponse": 3,
+    "explication": "C'était un orphelinat dont l'orchestre de jeunes filles était célèbre dans toute l'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi",
+    "verif": [
+      "Pietà"
+    ]
+  },
+  {
+    "id": "cla-5-0022",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur napolitain a écrit 555 sonates pour clavecin ?",
+    "choix": [
+      "Domenico Cimarosa",
+      "Arcangelo Corelli",
+      "Domenico Scarlatti",
+      "Jean-Baptiste Pergolèse"
+    ],
+    "reponse": 2,
+    "explication": "Il a passé une grande partie de sa vie à la cour d'Espagne, au service de la reine Maria Barbara.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Domenico_Scarlatti",
+    "verif": [
+      "555"
+    ]
+  },
+  {
+    "id": "cla-5-0023",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien, mort à 26 ans en 1736, a écrit un célèbre « Stabat Mater » ?",
+    "choix": [
+      "Antonio Vivaldi",
+      "Jean-Baptiste Pergolèse",
+      "Domenico Scarlatti",
+      "Vincenzo Bellini"
+    ],
+    "reponse": 1,
+    "explication": "Son opéra comique « La serva padrona » a lancé à Paris la fameuse « querelle des Bouffons ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Pergolèse",
+    "verif": [
+      "Stabat Mater"
+    ]
+  },
+  {
+    "id": "cla-5-0024",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La sonate pour violon « Les Trilles du diable » est une œuvre de Giuseppe Tartini.",
+    "reponse": true,
+    "explication": "Vrai : Tartini racontait que le diable lui était apparu en rêve en jouant du violon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giuseppe_Tartini",
+    "verif": [
+      "trilles du diable"
+    ]
+  },
+  {
+    "id": "cla-5-0025",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur baroque, mort en 1767, a été pendant plus de quarante ans directeur de la musique de la ville de Hambourg ?",
+    "choix": [
+      "Dietrich Buxtehude",
+      "Johann Pachelbel",
+      "Georg Philipp Telemann",
+      "Heinrich Schütz"
+    ],
+    "reponse": 2,
+    "explication": "Telemann est l'un des compositeurs les plus prolifiques de l'histoire de la musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georg_Philipp_Telemann",
+    "verif": [
+      "Hambourg",
+      "Director Musices"
+    ]
+  },
+  {
+    "id": "cla-5-0026",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien est surnommé « le père de la symphonie » ?",
+    "choix": [
+      "Joseph Haydn",
+      "Wolfgang Amadeus Mozart",
+      "Christoph Willibald Gluck",
+      "Carl Stamitz"
+    ],
+    "reponse": 0,
+    "explication": "Il a écrit 104 symphonies et a aussi fixé la forme du quatuor à cordes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Haydn",
+    "verif": [
+      "père de la symphonie"
+    ]
+  },
+  {
+    "id": "cla-5-0027",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle famille princière hongroise Joseph Haydn a-t-il travaillé près de trente ans ?",
+    "choix": [
+      "Les Esterházy",
+      "Les Habsbourg",
+      "Les Batthyány",
+      "Les Liechtenstein"
+    ],
+    "reponse": 0,
+    "explication": "Isolé dans leur château, il disait avoir été « forcé de devenir original ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Haydn",
+    "verif": [
+      "Esterházy"
+    ]
+  },
+  {
+    "id": "cla-5-0028",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la fin de la symphonie « Les Adieux » de Haydn, que font les musiciens ?",
+    "choix": [
+      "Ils quittent la scène un à un",
+      "Ils se mettent à chanter",
+      "Ils échangent leurs instruments",
+      "Ils jouent les yeux bandés"
+    ],
+    "reponse": 0,
+    "explication": "C'était une façon de dire au prince Esterházy que les musiciens voulaient rentrer chez eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_45_de_Joseph_Haydn",
+    "verif": [
+      "Adieux"
+    ]
+  },
+  {
+    "id": "cla-5-0029",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La mélodie de l'hymne national allemand a été composée par Joseph Haydn.",
+    "reponse": true,
+    "explication": "Vrai : c'est l'air de « Gott erhalte Franz den Kaiser », écrit en 1797 pour l'empereur d'Autriche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Das_Lied_der_Deutschen",
+    "verif": [
+      "Haydn"
+    ]
+  },
+  {
+    "id": "cla-5-0030",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel catalogue numérote les œuvres de Mozart, par exemple « K. 525 » ?",
+    "choix": [
+      "Le catalogue Hoboken",
+      "Le catalogue Köchel",
+      "Le catalogue BWV",
+      "Le catalogue Deutsch"
+    ],
+    "reponse": 1,
+    "explication": "Ludwig von Köchel l'a publié en 1862. BWV numérote Bach, Hoboken Haydn et Deutsch Schubert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Catalogue_Köchel",
+    "verif": [
+      "Köchel"
+    ]
+  },
+  {
+    "id": "cla-5-0031",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né Wolfgang Amadeus Mozart, en 1756 ?",
+    "choix": [
+      "Prague",
+      "Salzbourg",
+      "Vienne",
+      "Linz"
+    ],
+    "reponse": 1,
+    "explication": "Son père Leopold était violoniste à la cour du prince-archevêque de Salzbourg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "verif": [
+      "Salzbourg"
+    ]
+  },
+  {
+    "id": "cla-5-0032",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le surnom de la sœur aînée de Mozart, elle aussi enfant prodige ?",
+    "choix": [
+      "Aloysia",
+      "Constanze",
+      "Papagena",
+      "Nannerl"
+    ],
+    "reponse": 3,
+    "explication": "Maria Anna Mozart a fait les tournées européennes de son enfance avec son frère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maria_Anna_Mozart",
+    "verif": [
+      "Nannerl"
+    ]
+  },
+  {
+    "id": "cla-5-0033",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La Flûte enchantée », quel personnage chante l'air vertigineux « Der Hölle Rache » ?",
+    "choix": [
+      "Papagena",
+      "La Reine de la nuit",
+      "Pamina",
+      "Sarastro"
+    ],
+    "reponse": 1,
+    "explication": "Cet air monte jusqu'à un fa suraigu, l'un des plus difficiles du répertoire de soprano.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Flûte_enchantée",
+    "verif": [
+      "Reine de la nuit"
+    ]
+  },
+  {
+    "id": "cla-5-0034",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Mozart met en scène un séducteur entraîné en enfer par la statue du Commandeur ?",
+    "choix": [
+      "Don Giovanni",
+      "Les Noces de Figaro",
+      "L'Enlèvement au sérail",
+      "Così fan tutte"
+    ],
+    "reponse": 0,
+    "explication": "Le livret est de Lorenzo Da Ponte, qui a aussi écrit ceux des « Noces de Figaro » et de « Così fan tutte ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Don_Giovanni",
+    "verif": [
+      "Commandeur"
+    ]
+  },
+  {
+    "id": "cla-5-0035",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur, présenté comme le rival jaloux de Mozart, est le narrateur du film « Amadeus » (1984) ?",
+    "choix": [
+      "Antonio Salieri",
+      "Muzio Clementi",
+      "Christoph Willibald Gluck",
+      "Joseph Haydn"
+    ],
+    "reponse": 0,
+    "explication": "Le film de Miloš Forman a gagné 8 Oscars, mais la haine de Salieri pour Mozart est une légende.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amadeus_(film)",
+    "verif": [
+      "Salieri"
+    ]
+  },
+  {
+    "id": "cla-5-0036",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel surnom porte la 41e et dernière symphonie de Mozart ?",
+    "reponse": "Jupiter",
+    "variantes": [
+      "Jupiter symphonie",
+      "symphonie Jupiter"
+    ],
+    "explication": "Ce surnom, qui n'est pas de Mozart, lui aurait été donné à Londres par l'impresario Johann Peter Salomon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_41_de_Mozart",
+    "verif": [
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "cla-5-0037",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de sonates pour piano numérotées Beethoven a-t-il composées ?",
+    "reponse": "32",
+    "variantes": [
+      "trente-deux",
+      "trente deux"
+    ],
+    "explication": "On les surnomme parfois le « Nouveau Testament » du piano, le Clavier bien tempéré de Bach étant l'« Ancien ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonates_pour_piano_de_Beethoven",
+    "verif": [
+      "32"
+    ]
+  },
+  {
+    "id": "cla-5-0038",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom porte la Sonate pour piano n° 14 de Beethoven ?",
+    "choix": [
+      "Pathétique",
+      "Clair de lune",
+      "Appassionata",
+      "La Tempête"
+    ],
+    "reponse": 1,
+    "explication": "Ce surnom vient du poète Ludwig Rellstab, après la mort de Beethoven.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonate_pour_piano_no_14_de_Beethoven",
+    "verif": [
+      "Clair de lune"
+    ]
+  },
+  {
+    "id": "cla-5-0039",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui Beethoven avait-il d'abord dédié sa Symphonie n° 3, « Héroïque » ?",
+    "choix": [
+      "Napoléon Bonaparte",
+      "Louis XVIII",
+      "L'archiduc Rodolphe",
+      "Goethe"
+    ],
+    "reponse": 0,
+    "explication": "Furieux d'apprendre que Bonaparte s'était fait empereur, Beethoven aurait rayé son nom de la partition.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Beethoven",
+    "verif": [
+      "Bonaparte"
+    ]
+  },
+  {
+    "id": "cla-5-0040",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le titre du seul opéra de Beethoven ?",
+    "reponse": "Fidelio",
+    "explication": "Léonore s'y déguise en homme, sous le nom de Fidelio, pour délivrer son mari emprisonné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fidelio",
+    "verif": [
+      "Beethoven"
+    ]
+  },
+  {
+    "id": "cla-5-0041",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la lettre désespérée que Beethoven, devenant sourd, écrit à ses frères en 1802 ?",
+    "choix": [
+      "Le Manifeste de Bonn",
+      "La Lettre à l'Immortelle Bien-aimée",
+      "La Lettre à Élise",
+      "Le Testament de Heiligenstadt"
+    ],
+    "reponse": 3,
+    "explication": "Il y confie avoir pensé à mourir, mais vouloir vivre pour son art.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Testament_de_Heiligenstadt",
+    "verif": [
+      "1802"
+    ]
+  },
+  {
+    "id": "cla-5-0042",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle symphonie de Beethoven est surnommée « Pastorale » ?",
+    "choix": [
+      "La n° 7",
+      "La n° 5",
+      "La n° 6",
+      "La n° 4"
+    ],
+    "reponse": 2,
+    "explication": "Ses mouvements évoquent la campagne : un ruisseau, une danse de paysans, un orage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_6_de_Beethoven",
+    "verif": [
+      "Pastorale"
+    ]
+  },
+  {
+    "id": "cla-5-0043",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycle de lieder de Schubert, sur des poèmes de Wilhelm Müller, suit un voyageur solitaire dans la neige ?",
+    "choix": [
+      "Les Amours du poète",
+      "La Belle Meunière",
+      "Le Voyage d'hiver",
+      "Le Chant du cygne"
+    ],
+    "reponse": 2,
+    "explication": "« La Belle Meunière » est aussi sur des poèmes de Müller, mais raconte un amour de jeune meunier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Winterreise",
+    "verif": [
+      "Müller"
+    ]
+  },
+  {
+    "id": "cla-5-0044",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Symphonie « Inachevée » de Schubert ne compte que deux mouvements complets.",
+    "reponse": true,
+    "explication": "Vrai : Schubert n'a laissé que des esquisses du troisième, et l'œuvre n'a été créée qu'en 1865.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_8_de_Schubert",
+    "verif": [
+      "Inachevée"
+    ]
+  },
+  {
+    "id": "cla-5-0045",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lied de Schubert, sur un poème de Goethe, raconte un père qui galope de nuit avec son enfant malade ?",
+    "choix": [
+      "La Truite",
+      "Le Roi des aulnes",
+      "Marguerite au rouet",
+      "Le Tilleul"
+    ],
+    "reponse": 1,
+    "explication": "Le piano imite le galop du cheval du début à la fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_des_aulnes_(Schubert)",
+    "verif": [
+      "Goethe"
+    ]
+  },
+  {
+    "id": "cla-5-0046",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur allemand a écrit le cycle de lieder « Les Amours du poète » (Dichterliebe) ?",
+    "choix": [
+      "Robert Schumann",
+      "Hugo Wolf",
+      "Johannes Brahms",
+      "Franz Schubert"
+    ],
+    "reponse": 0,
+    "explication": "Les poèmes sont de Heinrich Heine. Schumann l'a écrit en 1840, l'année de son mariage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dichterliebe",
+    "verif": [
+      "Schumann"
+    ]
+  },
+  {
+    "id": "cla-5-0047",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le nom de jeune fille de Clara Schumann, pianiste virtuose et compositrice ?",
+    "choix": [
+      "Clara Haskil",
+      "Clara Wieck",
+      "Clara Brahms",
+      "Clara Mendelssohn"
+    ],
+    "reponse": 1,
+    "explication": "Son père, Friedrich Wieck, était le professeur de piano de Robert Schumann et s'opposait à leur mariage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clara_Schumann",
+    "verif": [
+      "Wieck"
+    ]
+  },
+  {
+    "id": "cla-5-0048",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a fait redécouvrir la « Passion selon saint Matthieu » de Bach en la dirigeant à Berlin en 1829 ?",
+    "choix": [
+      "Franz Liszt",
+      "Robert Schumann",
+      "Carl Maria von Weber",
+      "Felix Mendelssohn"
+    ],
+    "reponse": 3,
+    "explication": "Il n'avait que 20 ans. L'œuvre n'avait plus été jouée depuis la mort de Bach.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Felix_Mendelssohn",
+    "verif": [
+      "1829"
+    ]
+  },
+  {
+    "id": "cla-5-0049",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La « Marche nuptiale » de Mendelssohn vient d'une musique de scène pour quelle pièce de Shakespeare ?",
+    "choix": [
+      "La Tempête",
+      "Comme il vous plaira",
+      "Roméo et Juliette",
+      "Le Songe d'une nuit d'été"
+    ],
+    "reponse": 3,
+    "explication": "Mendelssohn avait écrit l'ouverture à 17 ans, la marche seize ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Songe_d'une_nuit_d'été_(Mendelssohn)",
+    "verif": [
+      "nuptiale"
+    ]
+  },
+  {
+    "id": "cla-5-0050",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville Frédéric Chopin s'est-il installé en 1831, pour y passer le reste de sa vie ?",
+    "choix": [
+      "Berlin",
+      "Londres",
+      "Paris",
+      "Vienne"
+    ],
+    "reponse": 2,
+    "explication": "Il a quitté la Pologne peu avant l'écrasement de l'insurrection de Varsovie et n'y est jamais retourné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frédéric_Chopin",
+    "verif": [
+      "Paris"
+    ]
+  },
+  {
+    "id": "cla-5-0051",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle romancière a partagé la vie de Chopin pendant près de dix ans ?",
+    "choix": [
+      "George Sand",
+      "Marie d'Agoult",
+      "Juliette Drouet",
+      "Delphine Potocka"
+    ],
+    "reponse": 0,
+    "explication": "Chopin a composé une grande partie de ses œuvres l'été, dans la maison de George Sand à Nohant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frédéric_Chopin",
+    "verif": [
+      "George Sand",
+      "Nohant"
+    ]
+  },
+  {
+    "id": "cla-5-0052",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le cœur de Chopin repose avec son corps au cimetière du Père-Lachaise, à Paris.",
+    "reponse": false,
+    "explication": "Faux : son corps est au Père-Lachaise, mais sa sœur a rapporté son cœur à Varsovie, où il est conservé dans l'église Sainte-Croix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frédéric_Chopin",
+    "verif": [
+      "Sainte-Croix"
+    ]
+  },
+  {
+    "id": "cla-5-0053",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pianiste virtuose hongrois a inventé le récital de piano et le poème symphonique ?",
+    "choix": [
+      "Béla Bartók",
+      "Sigismond Thalberg",
+      "Franz Liszt",
+      "Frédéric Chopin"
+    ],
+    "reponse": 2,
+    "explication": "Ses concerts provoquaient de tels évanouissements qu'on a parlé de « lisztomanie ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Franz_Liszt",
+    "verif": [
+      "poème symphonique"
+    ]
+  },
+  {
+    "id": "cla-5-0054",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Cosima, la fille de Franz Liszt, a épousé quel compositeur ?",
+    "choix": [
+      "Johannes Brahms",
+      "Richard Wagner",
+      "Hector Berlioz",
+      "Camille Saint-Saëns"
+    ],
+    "reponse": 1,
+    "explication": "Elle a dirigé le festival de Bayreuth pendant plus de vingt ans après la mort de Wagner.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cosima_Wagner",
+    "verif": [
+      "Liszt"
+    ]
+  },
+  {
+    "id": "cla-5-0055",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel violoniste génois, surnommé « le violoniste du diable », a écrit 24 Caprices pour violon seul ?",
+    "choix": [
+      "Arcangelo Corelli",
+      "Niccolò Paganini",
+      "Henri Vieuxtemps",
+      "Giuseppe Tartini"
+    ],
+    "reponse": 1,
+    "explication": "Sa virtuosité était telle qu'on disait qu'il avait vendu son âme au diable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niccolò_Paganini",
+    "verif": [
+      "Caprices"
+    ]
+  },
+  {
+    "id": "cla-5-0056",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle ville de Bavière Richard Wagner a-t-il fait construire un théâtre pour ses opéras ?",
+    "reponse": "Bayreuth",
+    "explication": "Le Festspielhaus a été inauguré en 1876. Le festival y a lieu chaque été.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Festival_de_Bayreuth",
+    "verif": [
+      "Wagner"
+    ]
+  },
+  {
+    "id": "cla-5-0057",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De combien d'opéras se compose « L'Anneau du Nibelung » de Wagner ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre"
+    ],
+    "explication": "L'Or du Rhin, La Walkyrie, Siegfried et Le Crépuscule des dieux : environ 15 heures de musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Anneau_du_Nibelung",
+    "verif": [
+      "Siegfried",
+      "Crépuscule"
+    ]
+  },
+  {
+    "id": "cla-5-0058",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le roi Louis II de Bavière a été le mécène de Richard Wagner.",
+    "reponse": true,
+    "explication": "Vrai : à peine monté sur le trône en 1864, le jeune roi a payé les dettes de Wagner et financé ses opéras.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louis_II_(roi_de_Bavière)",
+    "verif": [
+      "Wagner"
+    ]
+  },
+  {
+    "id": "cla-5-0059",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on le court thème musical associé à un personnage ou à une idée, très utilisé par Wagner ?",
+    "reponse": "leitmotiv",
+    "variantes": [
+      "leitmotive",
+      "leitmotif",
+      "le leitmotiv",
+      "un leitmotiv"
+    ],
+    "explication": "Le mot allemand veut dire « motif conducteur ». Les musiques de films l'utilisent aussi beaucoup.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leitmotiv",
+    "verif": [
+      "Wagner"
+    ]
+  },
+  {
+    "id": "cla-5-0060",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Verdi est tiré de la pièce « Le roi s'amuse » de Victor Hugo ?",
+    "choix": [
+      "Un bal masqué",
+      "La traviata",
+      "Rigoletto",
+      "Il trovatore"
+    ],
+    "reponse": 2,
+    "explication": "La censure a imposé de remplacer le roi de France par un duc de Mantoue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rigoletto",
+    "verif": [
+      "roi s'amuse"
+    ]
+  },
+  {
+    "id": "cla-5-0061",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Rigoletto », quel air célèbre chante le duc de Mantoue ?",
+    "choix": [
+      "« Casta diva »",
+      "« Largo al factotum »",
+      "« La donna è mobile »",
+      "« Nessun dorma »"
+    ],
+    "reponse": 2,
+    "explication": "Verdi aurait caché l'air aux chanteurs jusqu'à la dernière répétition pour qu'il ne soit pas sifflé dans les rues avant la création.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rigoletto",
+    "verif": [
+      "donna è mobile"
+    ]
+  },
+  {
+    "id": "cla-5-0062",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel opéra de Puccini est tiré l'air « Nessun dorma » ?",
+    "choix": [
+      "La Bohème",
+      "Turandot",
+      "Tosca",
+      "Madame Butterfly"
+    ],
+    "reponse": 1,
+    "explication": "Puccini est mort avant d'avoir terminé l'opéra, que Franco Alfano a achevé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Turandot",
+    "verif": [
+      "Nessun dorma"
+    ]
+  },
+  {
+    "id": "cla-5-0063",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Puccini raconte la vie d'artistes pauvres dans le Quartier latin de Paris ?",
+    "choix": [
+      "Manon Lescaut",
+      "La Bohème",
+      "La fanciulla del West",
+      "Tosca"
+    ],
+    "reponse": 1,
+    "explication": "Il s'inspire des « Scènes de la vie de bohème » d'Henri Murger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Bohème",
+    "verif": [
+      "Murger"
+    ]
+  },
+  {
+    "id": "cla-5-0064",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien a écrit l'opéra « Norma » et son air « Casta diva » ?",
+    "choix": [
+      "Gioachino Rossini",
+      "Giuseppe Verdi",
+      "Gaetano Donizetti",
+      "Vincenzo Bellini"
+    ],
+    "reponse": 3,
+    "explication": "Bellini est le grand maître du « bel canto », mort à Puteaux à 33 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Norma_(opéra)",
+    "verif": [
+      "Bellini"
+    ]
+  },
+  {
+    "id": "cla-5-0065",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Donizetti est célèbre pour la « scène de la folie » de son héroïne ?",
+    "choix": [
+      "La Fille du régiment",
+      "Don Pasquale",
+      "L'elisir d'amore",
+      "Lucia di Lammermoor"
+    ],
+    "reponse": 3,
+    "explication": "L'histoire vient d'un roman écossais de Walter Scott.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lucia_di_Lammermoor",
+    "verif": [
+      "folie"
+    ]
+  },
+  {
+    "id": "cla-5-0066",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit l'opéra « Faust » (1859), d'après Goethe ?",
+    "choix": [
+      "Jules Massenet",
+      "Hector Berlioz",
+      "Ambroise Thomas",
+      "Charles Gounod"
+    ],
+    "reponse": 3,
+    "explication": "Berlioz a aussi mis Faust en musique, mais sous le titre « La Damnation de Faust ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Faust_(Gounod)",
+    "verif": [
+      "Gounod"
+    ]
+  },
+  {
+    "id": "cla-5-0067",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle opérette d'Offenbach vient le galop infernal devenu la musique du « French cancan » ?",
+    "choix": [
+      "Orphée aux Enfers",
+      "La Belle Hélène",
+      "Les Contes d'Hoffmann",
+      "La Vie parisienne"
+    ],
+    "reponse": 0,
+    "explication": "Offenbach y parodie le mythe d'Orphée et les dieux de l'Olympe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orphée_aux_Enfers",
+    "verif": [
+      "cancan"
+    ]
+  },
+  {
+    "id": "cla-5-0068",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel opéra de Georges Bizet, créé en 1863, se déroule sur l'île de Ceylan ?",
+    "choix": [
+      "La Jolie Fille de Perth",
+      "Les Pêcheurs de perles",
+      "Djamileh",
+      "Lakmé"
+    ],
+    "reponse": 1,
+    "explication": "« Lakmé », qui se passe en Inde, est de Léo Delibes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Pêcheurs_de_perles",
+    "verif": [
+      "Ceylan"
+    ]
+  },
+  {
+    "id": "cla-5-0069",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit l'opéra « Manon » (1884), d'après l'abbé Prévost ?",
+    "choix": [
+      "Georges Bizet",
+      "Jules Massenet",
+      "Charles Gounod",
+      "Ernest Chausson"
+    ],
+    "reponse": 1,
+    "explication": "Puccini a mis la même histoire en musique en 1893 sous le titre « Manon Lescaut ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manon_(Massenet)",
+    "verif": [
+      "Massenet"
+    ]
+  },
+  {
+    "id": "cla-5-0070",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit le ballet « Coppélia » ?",
+    "choix": [
+      "Édouard Lalo",
+      "Léo Delibes",
+      "Jacques Offenbach",
+      "Adolphe Adam"
+    ],
+    "reponse": 1,
+    "explication": "Coppélia est une poupée mécanique dont un jeune homme tombe amoureux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coppélia",
+    "verif": [
+      "Delibes"
+    ]
+  },
+  {
+    "id": "cla-5-0071",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit la « Danse macabre », où le xylophone imite le cliquetis des squelettes ?",
+    "choix": [
+      "Camille Saint-Saëns",
+      "Paul Dukas",
+      "Franz Liszt",
+      "Modeste Moussorgski"
+    ],
+    "reponse": 0,
+    "explication": "Le violon solo y est accordé avec une corde plus basse, pour un son plus inquiétant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Danse_macabre_(Saint-Saëns)",
+    "verif": [
+      "Saint-Saëns"
+    ]
+  },
+  {
+    "id": "cla-5-0072",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur allemand a écrit « Un requiem allemand », sur des textes de la Bible de Luther ?",
+    "choix": [
+      "Robert Schumann",
+      "Johannes Brahms",
+      "Felix Mendelssohn",
+      "Richard Wagner"
+    ],
+    "reponse": 1,
+    "explication": "Contrairement au requiem en latin, il s'adresse plus aux vivants qu'aux morts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un_requiem_allemand",
+    "verif": [
+      "Brahms"
+    ]
+  },
+  {
+    "id": "cla-5-0073",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien, organiste de la cathédrale de Linz, a écrit neuf symphonies monumentales ?",
+    "choix": [
+      "Hugo Wolf",
+      "Gustav Mahler",
+      "Franz Schubert",
+      "Anton Bruckner"
+    ],
+    "reponse": 3,
+    "explication": "Grand admirateur de Wagner, il lui a dédié sa Symphonie n° 3.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anton_Bruckner",
+    "verif": [
+      "Linz"
+    ]
+  },
+  {
+    "id": "cla-5-0074",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien a écrit « Le Chant de la Terre » et une symphonie dite « des Mille » ?",
+    "choix": [
+      "Anton Bruckner",
+      "Richard Strauss",
+      "Alban Berg",
+      "Gustav Mahler"
+    ],
+    "reponse": 3,
+    "explication": "Il a aussi été un grand chef d'orchestre, directeur de l'Opéra de Vienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gustav_Mahler",
+    "verif": [
+      "Mille"
+    ]
+  },
+  {
+    "id": "cla-5-0075",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces compositeurs faisait partie du « Groupe des Cinq » russe ?",
+    "choix": [
+      "Piotr Ilitch Tchaïkovski",
+      "Mikhaïl Glinka",
+      "Sergueï Rachmaninov",
+      "Nikolaï Rimski-Korsakov"
+    ],
+    "reponse": 3,
+    "explication": "Balakirev, Cui, Moussorgski, Borodine et Rimski-Korsakov voulaient créer une musique typiquement russe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Groupe_des_Cinq",
+    "verif": [
+      "Rimski-Korsakov"
+    ]
+  },
+  {
+    "id": "cla-5-0076",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur russe a écrit la suite symphonique « Shéhérazade », inspirée des « Mille et Une Nuits » ?",
+    "choix": [
+      "Alexandre Borodine",
+      "Nikolaï Rimski-Korsakov",
+      "Mili Balakirev",
+      "Igor Stravinsky"
+    ],
+    "reponse": 1,
+    "explication": "Le violon solo y incarne la voix de Shéhérazade qui raconte ses histoires au sultan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shéhérazade_(Rimski-Korsakov)",
+    "verif": [
+      "Rimski-Korsakov"
+    ]
+  },
+  {
+    "id": "cla-5-0077",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel opéra de Rimski-Korsakov est tiré « Le Vol du bourdon » ?",
+    "choix": [
+      "Le Coq d'or",
+      "Le Conte du tsar Saltan",
+      "Sadko",
+      "Snégourotchka"
+    ],
+    "reponse": 1,
+    "explication": "Le prince, changé en bourdon, va piquer ses tantes méchantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Vol_du_bourdon",
+    "verif": [
+      "Saltan"
+    ]
+  },
+  {
+    "id": "cla-5-0078",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle œuvre de Tchaïkovski célèbre la retraite de Napoléon de Russie, avec de vrais coups de canon ?",
+    "choix": [
+      "Capriccio italien",
+      "L'Ouverture solennelle 1812",
+      "Roméo et Juliette",
+      "La Marche slave"
+    ],
+    "reponse": 1,
+    "explication": "On y entend « La Marseillaise » étouffée par l'hymne russe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouverture_solennelle_1812",
+    "verif": [
+      "canon"
+    ]
+  },
+  {
+    "id": "cla-5-0079",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur tchèque a écrit le cycle « Ma patrie », dont fait partie « La Moldau » ?",
+    "choix": [
+      "Bohuslav Martinů",
+      "Leoš Janáček",
+      "Bedřich Smetana",
+      "Antonín Dvořák"
+    ],
+    "reponse": 2,
+    "explication": "Il était devenu complètement sourd quand il l'a composé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ma_patrie",
+    "verif": [
+      "Moldau",
+      "Smetana"
+    ]
+  },
+  {
+    "id": "cla-5-0080",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur espagnol a écrit « L'Amour sorcier » et sa « Danse rituelle du feu » ?",
+    "choix": [
+      "Manuel de Falla",
+      "Enrique Granados",
+      "Isaac Albéniz",
+      "Joaquín Rodrigo"
+    ],
+    "reponse": 0,
+    "explication": "Le ballet s'inspire du flamenco et des traditions gitanes d'Andalousie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Amour_sorcier",
+    "verif": [
+      "Falla"
+    ]
+  },
+  {
+    "id": "cla-5-0081",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur espagnol a écrit « Iberia », un grand cycle de pièces pour piano ?",
+    "choix": [
+      "Joaquín Rodrigo",
+      "Manuel de Falla",
+      "Isaac Albéniz",
+      "Pablo de Sarasate"
+    ],
+    "reponse": 2,
+    "explication": "Ses douze pièces évoquent des villes et des fêtes d'Espagne, surtout d'Andalousie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iberia_(Albéniz)",
+    "verif": [
+      "Albéniz"
+    ]
+  },
+  {
+    "id": "cla-5-0082",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur anglais a écrit les marches « Pomp and Circumstance » ?",
+    "choix": [
+      "Ralph Vaughan Williams",
+      "Gustav Holst",
+      "Edward Elgar",
+      "Benjamin Britten"
+    ],
+    "reponse": 2,
+    "explication": "La première est chantée chaque année à la « Last Night of the Proms », sous le titre « Land of Hope and Glory ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pomp_and_Circumstance",
+    "verif": [
+      "Elgar"
+    ]
+  },
+  {
+    "id": "cla-5-0083",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien a écrit les poèmes symphoniques « Les Pins de Rome » et « Les Fontaines de Rome » ?",
+    "choix": [
+      "Ottorino Respighi",
+      "Pietro Mascagni",
+      "Ferruccio Busoni",
+      "Giacomo Puccini"
+    ],
+    "reponse": 0,
+    "explication": "Dans « Les Pins de Rome », un vrai chant de rossignol enregistré est diffusé pendant le concert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ottorino_Respighi",
+    "verif": [
+      "Pins de Rome"
+    ]
+  },
+  {
+    "id": "cla-5-0084",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur né à Liège, naturalisé français, a écrit une célèbre sonate pour violon et piano en 1886 ?",
+    "choix": [
+      "César Franck",
+      "Vincent d'Indy",
+      "Eugène Ysaÿe",
+      "Henri Vieuxtemps"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a offerte en cadeau de mariage au violoniste Eugène Ysaÿe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/César_Franck",
+    "verif": [
+      "Liège"
+    ]
+  },
+  {
+    "id": "cla-5-0085",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit un « Requiem » (opus 48) et une célèbre « Pavane » ?",
+    "choix": [
+      "Camille Saint-Saëns",
+      "Maurice Duruflé",
+      "Gabriel Fauré",
+      "Charles Gounod"
+    ],
+    "reponse": 2,
+    "explication": "Son Requiem est doux et apaisé : il n'y a presque pas de passage sur le Jugement dernier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Requiem_de_Fauré",
+    "verif": [
+      "Fauré"
+    ]
+  },
+  {
+    "id": "cla-5-0086",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a dédié son Concerto pour piano n° 2 au médecin qui l'avait guéri de sa dépression ?",
+    "choix": [
+      "Alexandre Scriabine",
+      "Sergueï Rachmaninov",
+      "Sergueï Prokofiev",
+      "Piotr Ilitch Tchaïkovski"
+    ],
+    "reponse": 1,
+    "explication": "Le docteur Nikolaï Dahl l'avait soigné par l'hypnose après l'échec de sa première symphonie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Concerto_pour_piano_no_2_de_Rachmaninov",
+    "verif": [
+      "Dahl"
+    ]
+  },
+  {
+    "id": "cla-5-0087",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur soviétique a écrit la Symphonie n° 7, « Leningrad », pendant le siège de la ville ?",
+    "choix": [
+      "Sergueï Prokofiev",
+      "Alfred Schnittke",
+      "Dmitri Chostakovitch",
+      "Aram Khatchatourian"
+    ],
+    "reponse": 2,
+    "explication": "Elle a été jouée dans Leningrad assiégée en 1942, par des musiciens affamés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Symphonie_no_7_de_Chostakovitch",
+    "verif": [
+      "Leningrad"
+    ]
+  },
+  {
+    "id": "cla-5-0088",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ballet de Sergueï Prokofiev met en scène les amants de Vérone ?",
+    "choix": [
+      "Spartacus",
+      "L'Oiseau de feu",
+      "Roméo et Juliette",
+      "Cendrillon"
+    ],
+    "reponse": 2,
+    "explication": "La « Danse des chevaliers » est devenue célèbre dans les publicités et les génériques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roméo_et_Juliette_(Prokofiev)",
+    "verif": [
+      "Prokofiev"
+    ]
+  },
+  {
+    "id": "cla-5-0089",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle œuvre de Carl Orff commence et finit par le chœur « O Fortuna » ?",
+    "choix": [
+      "Carmina Burana",
+      "Catulli Carmina",
+      "Le Sacre du printemps",
+      "Alexandre Nevski"
+    ],
+    "reponse": 0,
+    "explication": "Les textes viennent de poèmes du Moyen Âge trouvés dans une abbaye de Bavière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carmina_Burana_(Orff)",
+    "verif": [
+      "Fortuna"
+    ]
+  },
+  {
+    "id": "cla-5-0090",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur américain a écrit « Rhapsody in Blue » (1924), qui mêle jazz et musique classique ?",
+    "choix": [
+      "Leonard Bernstein",
+      "George Gershwin",
+      "Aaron Copland",
+      "Duke Ellington"
+    ],
+    "reponse": 1,
+    "explication": "Elle s'ouvre sur un célèbre glissando de clarinette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhapsody_in_Blue",
+    "verif": [
+      "Gershwin"
+    ]
+  },
+  {
+    "id": "cla-5-0091",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pendant l'œuvre « 4′33″ » de John Cage, que jouent les musiciens ?",
+    "choix": [
+      "Des notes tirées au hasard",
+      "Le même accord en boucle",
+      "Une seule note très longue",
+      "Rien du tout : ils restent silencieux"
+    ],
+    "reponse": 3,
+    "explication": "La « musique », ce sont les bruits de la salle pendant 4 minutes et 33 secondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/4′33″",
+    "verif": [
+      "silence"
+    ]
+  },
+  {
+    "id": "cla-5-0092",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a écrit le « Quatuor pour la fin du Temps » dans un camp de prisonniers, en 1941 ?",
+    "choix": [
+      "Francis Poulenc",
+      "Olivier Messiaen",
+      "Arthur Honegger",
+      "Henri Dutilleux"
+    ],
+    "reponse": 1,
+    "explication": "Il a été créé devant les prisonniers du stalag, sur des instruments en mauvais état.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quatuor_pour_la_fin_du_Temps",
+    "verif": [
+      "Messiaen"
+    ]
+  },
+  {
+    "id": "cla-5-0093",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Olivier Messiaen notait et reprenait dans ses œuvres le chant de quels animaux ?",
+    "reponse": "les oiseaux",
+    "variantes": [
+      "oiseaux",
+      "oiseau",
+      "des oiseaux",
+      "les oiseau"
+    ],
+    "explication": "Ornithologue passionné, il a écrit un « Catalogue d'oiseaux » pour piano.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olivier_Messiaen",
+    "verif": [
+      "oiseaux"
+    ]
+  },
+  {
+    "id": "cla-5-0094",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces compositeurs faisait partie du « Groupe des Six » ?",
+    "choix": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Francis Poulenc"
+    ],
+    "reponse": 3,
+    "explication": "Satie était leur modèle, mais pas un membre. Les autres : Auric, Durey, Honegger, Milhaud et Tailleferre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Groupe_des_Six_(musique)",
+    "verif": [
+      "Poulenc"
+    ]
+  },
+  {
+    "id": "cla-5-0095",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur et chef d'orchestre français a fondé l'IRCAM, à Paris, en 1977 ?",
+    "choix": [
+      "Pierre Boulez",
+      "Pierre Schaeffer",
+      "Iannis Xenakis",
+      "Olivier Messiaen"
+    ],
+    "reponse": 0,
+    "explication": "Cet institut, à côté du Centre Pompidou, étudie la musique et le son avec l'informatique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Institut_de_recherche_et_coordination_acoustique/musique",
+    "verif": [
+      "Boulez"
+    ]
+  },
+  {
+    "id": "cla-5-0096",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien a inventé la musique dodécaphonique, à douze sons ?",
+    "choix": [
+      "Gustav Mahler",
+      "Arnold Schönberg",
+      "Anton Webern",
+      "Alban Berg"
+    ],
+    "reponse": 1,
+    "explication": "Berg et Webern étaient ses élèves : ensemble, on les appelle la seconde école de Vienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dodécaphonisme",
+    "verif": [
+      "Schönberg"
+    ]
+  },
+  {
+    "id": "cla-5-0097",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur américain du courant minimaliste a écrit l'opéra « Einstein on the Beach » (1976) ?",
+    "choix": [
+      "John Adams",
+      "John Cage",
+      "Steve Reich",
+      "Philip Glass"
+    ],
+    "reponse": 3,
+    "explication": "L'opéra dure près de cinq heures, sans entracte : le public peut entrer et sortir librement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Einstein_on_the_Beach",
+    "verif": [
+      "Glass"
+    ]
+  },
+  {
+    "id": "cla-5-0098",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur estonien a inventé le style « tintinnabuli », qui imite le son des cloches ?",
+    "choix": [
+      "Henryk Górecki",
+      "Erkki-Sven Tüür",
+      "Arvo Pärt",
+      "Pēteris Vasks"
+    ],
+    "reponse": 2,
+    "explication": "Il est l'un des compositeurs vivants les plus joués au monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arvo_Pärt",
+    "verif": [
+      "tintinnabuli"
+    ]
+  },
+  {
+    "id": "cla-5-0099",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle compositrice française a été, en 1913, la première femme à remporter le prix de Rome ?",
+    "choix": [
+      "Germaine Tailleferre",
+      "Cécile Chaminade",
+      "Nadia Boulanger",
+      "Lili Boulanger"
+    ],
+    "reponse": 3,
+    "explication": "Sa sœur aînée Nadia est devenue une professeure célèbre, qui a formé Aaron Copland et Philip Glass.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lili_Boulanger",
+    "verif": [
+      "prix de Rome",
+      "1913"
+    ]
+  },
+  {
+    "id": "cla-5-0100",
+    "theme": "musique-classique",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur hongrois a recueilli des milliers de chants populaires et écrit l'opéra « Le Château de Barbe-Bleue » ?",
+    "choix": [
+      "György Ligeti",
+      "Zoltán Kodály",
+      "Franz Liszt",
+      "Béla Bartók"
+    ],
+    "reponse": 3,
+    "explication": "Il parcourait les villages avec un phonographe pour enregistrer les chants paysans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Château_de_Barbe-Bleue",
+    "verif": [
+      "Bartók"
+    ]
+  }
+]

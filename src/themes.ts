@@ -12,6 +12,7 @@ export const THEMES: { id: ThemeId; nom: string; emoji: string; bg: string; text
   { id: 'jeux-video', nom: 'Jeux vidéo', emoji: '🎮', bg: 'bg-fuchsia-500', text: 'text-fuchsia-600', ring: 'ring-fuchsia-500' },
   { id: 'mythologie', nom: 'Mythologie', emoji: '🏛️', bg: 'bg-cyan-600', text: 'text-cyan-700', ring: 'ring-cyan-600' },
   { id: 'nba', nom: 'NBA', emoji: '🏀', bg: 'bg-amber-600', text: 'text-amber-700', ring: 'ring-amber-600', niveauMin: 5 },
+  { id: 'musique-classique', nom: 'Musique classique', emoji: '🎻', bg: 'bg-rose-700', text: 'text-rose-800', ring: 'ring-rose-700', niveauMin: 5 },
   { id: 'actualite', nom: 'Actualité', emoji: '📰', bg: 'bg-pink-500', text: 'text-pink-600', ring: 'ring-pink-500' },
 ]
 export const theme = (id: ThemeId) => THEMES.find((t) => t.id === id)!
