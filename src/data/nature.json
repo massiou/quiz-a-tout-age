@@ -7437,5 +7437,428 @@
     "verif": [
       "reptiles"
     ]
+  },
+  {
+    "id": "nat-5-0143",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Parmi ces animaux, lequel est le plus proche parent du tapir ?",
+    "choix": [
+      "Le rhinocéros",
+      "Le sanglier",
+      "L'éléphant",
+      "L'hippopotame"
+    ],
+    "reponse": 0,
+    "explication": "Tapirs, rhinocéros et chevaux forment l'ordre des périssodactyles, des ongulés à nombre impair de doigts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tapir",
+    "verif": [
+      "rhinocéros"
+    ]
+  },
+  {
+    "id": "nat-5-0144",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit renard du Sahara possède les plus grandes oreilles par rapport à la taille de son corps ?",
+    "choix": [
+      "Le renard polaire",
+      "Le chacal doré",
+      "Le fennec",
+      "Le renard roux"
+    ],
+    "reponse": 2,
+    "explication": "Ses immenses oreilles l'aident à repérer ses proies et à évacuer la chaleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fennec",
+    "verif": [
+      "oreilles"
+    ]
+  },
+  {
+    "id": "nat-5-0145",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la particularité de la reproduction du tatou à neuf bandes ?",
+    "choix": [
+      "La femelle pond des œufs",
+      "La femelle ne met bas qu'une fois tous les dix ans",
+      "Le mâle porte les petits dans une poche",
+      "Il naît presque toujours quatre petits identiques"
+    ],
+    "reponse": 3,
+    "explication": "Un seul œuf fécondé se divise en quatre embryons : les petits sont des clones naturels.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tatou_%C3%A0_neuf_bandes",
+    "verif": [
+      "identiques"
+    ]
+  },
+  {
+    "id": "nat-5-0146",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux sont les plus proches parents vivants de l'hippopotame ?",
+    "choix": [
+      "Les cétacés (baleines et dauphins)",
+      "Les éléphants",
+      "Les sangliers",
+      "Les rhinocéros"
+    ],
+    "reponse": 0,
+    "explication": "Les études génétiques ont montré que baleines et hippopotames ont un ancêtre commun récent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippopotame_amphibie",
+    "verif": [
+      "cétacés"
+    ]
+  },
+  {
+    "id": "nat-5-0147",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand rongeur d'Europe ?",
+    "choix": [
+      "Le porc-épic",
+      "La marmotte des Alpes",
+      "Le castor d'Europe",
+      "Le ragondin"
+    ],
+    "reponse": 2,
+    "explication": "Il peut dépasser 30 kg ; disparu de nombreuses régions, il a été réintroduit en France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Castor_d'Europe",
+    "verif": [
+      "rongeur"
+    ]
+  },
+  {
+    "id": "nat-5-0148",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle araignée d'Amérique du Sud est la plus grosse du monde en masse ?",
+    "choix": [
+      "L'argiope frelon",
+      "La tarentule d'Apulie",
+      "La veuve noire",
+      "La mygale Goliath (Theraphosa blondi)"
+    ],
+    "reponse": 3,
+    "explication": "Elle peut peser plus de 150 g ; malgré son nom anglais, elle mange rarement des oiseaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Theraphosa_blondi",
+    "verif": [
+      "Goliath"
+    ]
+  },
+  {
+    "id": "nat-5-0149",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La physalie, ou « galère portugaise », ressemble à une méduse. Qu'est-elle en réalité ?",
+    "choix": [
+      "Une algue",
+      "Une colonie d'organismes spécialisés",
+      "Un mollusque",
+      "Un poisson"
+    ],
+    "reponse": 1,
+    "explication": "C'est un siphonophore : chaque individu de la colonie a un rôle (flotteur, chasse, digestion…).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Physalie",
+    "verif": [
+      "colonie"
+    ]
+  },
+  {
+    "id": "nat-5-0150",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle mer l'anguille européenne part-elle se reproduire, après des milliers de kilomètres ?",
+    "choix": [
+      "La mer Baltique",
+      "La mer du Nord",
+      "La mer Méditerranée",
+      "La mer des Sargasses"
+    ],
+    "reponse": 3,
+    "explication": "Les larves traversent ensuite l'Atlantique jusqu'aux côtes européennes ; l'espèce est en danger critique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anguille_d'Europe",
+    "verif": [
+      "Sargasses"
+    ]
+  },
+  {
+    "id": "nat-5-0151",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante carnivore piège ses proies dans des urnes remplies de liquide digestif ?",
+    "choix": [
+      "La dionée",
+      "La grassette",
+      "Le droséra",
+      "Le népenthès"
+    ],
+    "reponse": 3,
+    "explication": "Certaines espèces d'Asie du Sud-Est ont des urnes assez grandes pour piéger de petits vertébrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nepenthes",
+    "verif": [
+      "urne"
+    ]
+  },
+  {
+    "id": "nat-5-0152",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante tropicale replie ses feuilles dès qu'on la touche ?",
+    "choix": [
+      "L'ortie",
+      "La sensitive (Mimosa pudica)",
+      "Le mimosa d'hiver",
+      "La fougère aigle"
+    ],
+    "reponse": 1,
+    "explication": "Ce réflexe, dû à une perte d'eau rapide dans certaines cellules, la protégerait des herbivores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mimosa_pudica",
+    "verif": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "nat-5-0153",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille botanique appartient l'edelweiss, fleur emblématique des Alpes ?",
+    "choix": [
+      "Les Rosacées",
+      "Les Liliacées",
+      "Les Astéracées",
+      "Les Renonculacées"
+    ],
+    "reponse": 2,
+    "explication": "C'est la famille de la marguerite et du tournesol : sa « fleur » est en fait un ensemble de petites fleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edelweiss"
+  },
+  {
+    "id": "nat-5-0154",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les cactus sont presque tous originaires du continent américain.",
+    "reponse": true,
+    "explication": "Une seule espèce, du genre Rhipsalis, pousse naturellement aussi en Afrique et en Asie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cactaceae",
+    "verif": [
+      "Amérique"
+    ]
+  },
+  {
+    "id": "nat-5-0155",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle île est originaire l'arbre du voyageur (Ravenala), aux feuilles disposées en éventail ?",
+    "choix": [
+      "Sri Lanka",
+      "La Réunion",
+      "Bornéo",
+      "Madagascar"
+    ],
+    "reponse": 3,
+    "explication": "Il est l'emblème de Madagascar et de la compagnie Air Madagascar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ravenala_madagascariensis",
+    "verif": [
+      "Madagascar"
+    ]
+  },
+  {
+    "id": "nat-5-0156",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'excès de nutriments dans un milieu aquatique, qui provoque la prolifération d'algues ?",
+    "choix": [
+      "L'eutrophisation",
+      "L'acidification",
+      "La sédimentation",
+      "La salinisation"
+    ],
+    "reponse": 0,
+    "explication": "En se décomposant, les algues consomment l'oxygène de l'eau, ce qui peut asphyxier les poissons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eutrophisation",
+    "verif": [
+      "algues"
+    ]
+  },
+  {
+    "id": "nat-5-0157",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les scorpions appartiennent, comme les araignées, à la classe des arachnides.",
+    "reponse": true,
+    "explication": "Comme elles, ils ont huit pattes ; leurs « pinces » sont des pédipalpes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scorpiones",
+    "verif": [
+      "arachnides"
+    ]
+  },
+  {
+    "id": "nat-5-0158",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle couleur est la peau de l'ours blanc, sous sa fourrure ?",
+    "choix": [
+      "Rose",
+      "Blanche",
+      "Noire",
+      "Grise"
+    ],
+    "reponse": 2,
+    "explication": "Sa peau sombre absorbe la chaleur ; ses poils, eux, sont creux et transparents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ours_blanc",
+    "verif": [
+      "noire"
+    ]
+  },
+  {
+    "id": "nat-5-0159",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la coquille interne de la seiche, souvent donnée aux oiseaux en cage ?",
+    "choix": [
+      "Le bec",
+      "La plume",
+      "L'os de seiche",
+      "La perle"
+    ],
+    "reponse": 2,
+    "explication": "Riche en calcaire, il sert aussi de flotteur à l'animal ; la plume est la coquille interne du calmar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sepiida",
+    "verif": [
+      "os de seiche"
+    ]
+  },
+  {
+    "id": "nat-5-0160",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau peut rester en vol sans se poser pendant près de dix mois d'affilée ?",
+    "choix": [
+      "L'albatros hurleur",
+      "L'hirondelle rustique",
+      "Le faucon pèlerin",
+      "Le martinet noir"
+    ],
+    "reponse": 3,
+    "explication": "Il mange, boit et dort en vol ; il ne se pose que pour nicher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martinet_noir",
+    "verif": [
+      "mois"
+    ]
+  },
+  {
+    "id": "nat-5-0161",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel parc national d'Indonésie survit la dernière population de rhinocéros de Java ?",
+    "choix": [
+      "Ujung Kulon",
+      "Gunung Leuser",
+      "Komodo",
+      "Lorentz"
+    ],
+    "reponse": 0,
+    "explication": "Il n'en reste qu'une petite centaine d'individus, ce qui en fait l'un des grands mammifères les plus rares.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_de_Java",
+    "verif": [
+      "Ujung Kulon"
+    ]
+  },
+  {
+    "id": "nat-5-0162",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle antilope des steppes d'Asie centrale se reconnaît à son nez en forme de petite trompe ?",
+    "choix": [
+      "Le saïga",
+      "Le chiru",
+      "Le gnou",
+      "L'oryx"
+    ],
+    "reponse": 0,
+    "explication": "Son nez filtre la poussière en été et réchauffe l'air glacial en hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sa%C3%AFga",
+    "verif": [
+      "museau"
+    ]
+  },
+  {
+    "id": "nat-5-0163",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle le petit du chevreuil ?",
+    "reponse": "faon",
+    "variantes": [
+      "le faon",
+      "un faon"
+    ],
+    "explication": "Il naît tacheté de blanc, ce qui le camoufle dans les sous-bois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chevreuil_europ%C3%A9en",
+    "verif": [
+      "faon"
+    ]
+  },
+  {
+    "id": "nat-5-0164",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle broméliacée géante des Andes peut attendre près d'un siècle avant de fleurir une seule fois ?",
+    "choix": [
+      "Le cactus saguaro",
+      "Puya raimondii",
+      "Le séquoia géant",
+      "L'ananas"
+    ],
+    "reponse": 1,
+    "explication": "Son épi floral peut dépasser 10 m de haut ; la plante meurt ensuite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Puya_raimondii",
+    "verif": [
+      "Andes"
+    ]
   }
 ]

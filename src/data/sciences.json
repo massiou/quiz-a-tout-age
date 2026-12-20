@@ -9265,5 +9265,450 @@
     "verif": [
       "Mars"
     ]
+  },
+  {
+    "id": "sci-5-0168",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant anglais a inventé l'eau gazeuse en dissolvant du dioxyde de carbone dans l'eau ?",
+    "choix": [
+      "Henry Cavendish",
+      "John Dalton",
+      "Joseph Priestley",
+      "Humphry Davy"
+    ],
+    "reponse": 2,
+    "explication": "Priestley est aussi l'un des découvreurs de l'oxygène, qu'il appelait « air déphlogistiqué ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Priestley",
+    "verif": [
+      "gazeuse"
+    ]
+  },
+  {
+    "id": "sci-5-0169",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelait le jeune garçon que Louis Pasteur a vacciné contre la rage en juillet 1885 ?",
+    "choix": [
+      "Camille Guérin",
+      "Albert Calmette",
+      "Émile Roux",
+      "Joseph Meister"
+    ],
+    "reponse": 3,
+    "explication": "Mordu par un chien enragé, l'enfant alsacien de 9 ans survécut ; il devint plus tard gardien de l'Institut Pasteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Meister",
+    "verif": [
+      "1885"
+    ]
+  },
+  {
+    "id": "sci-5-0170",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien français a découvert le rayonnement gamma en 1900 ?",
+    "choix": [
+      "Henri Becquerel",
+      "Paul Villard",
+      "Ernest Rutherford",
+      "Pierre Curie"
+    ],
+    "reponse": 1,
+    "explication": "C'est Rutherford qui lui donna ensuite le nom de rayons gamma, après les rayons alpha et bêta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Villard",
+    "verif": [
+      "gamma"
+    ]
+  },
+  {
+    "id": "sci-5-0171",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La loi de Boyle-Mariotte dit que la pression d'un gaz est inversement proportionnelle à son volume… à quelle condition ?",
+    "choix": [
+      "À pression atmosphérique",
+      "À masse variable",
+      "À volume constant",
+      "À température constante"
+    ],
+    "reponse": 3,
+    "explication": "Si l'on divise le volume par deux sans changer la température, la pression double.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Boyle-Mariotte",
+    "verif": [
+      "température"
+    ]
+  },
+  {
+    "id": "sci-5-0172",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "L'électronvolt (eV) est une unité de…",
+    "choix": [
+      "tension électrique",
+      "intensité du courant",
+      "charge électrique",
+      "énergie"
+    ],
+    "reponse": 3,
+    "explication": "C'est l'énergie gagnée par un électron accéléré par une tension d'un volt ; on l'utilise en physique des particules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lectronvolt",
+    "verif": [
+      "énergie"
+    ]
+  },
+  {
+    "id": "sci-5-0173",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi correspond, à peu près, une unité astronomique (ua) ?",
+    "choix": [
+      "À la distance entre la Terre et la Lune",
+      "À la distance parcourue par la lumière en un an",
+      "À la distance moyenne entre la Terre et le Soleil",
+      "Au rayon de la Voie lactée"
+    ],
+    "reponse": 2,
+    "explication": "Elle vaut exactement 149 597 870 700 mètres, soit environ 150 millions de kilomètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Unit%C3%A9_astronomique",
+    "verif": [
+      "149597870700"
+    ]
+  },
+  {
+    "id": "sci-5-0174",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La nébuleuse du Crabe est le reste d'une supernova observée par des astronomes chinois en quelle année ?",
+    "choix": [
+      "185",
+      "1572",
+      "1054",
+      "1604"
+    ],
+    "reponse": 2,
+    "explication": "L'étoile fut visible en plein jour pendant plusieurs semaines ; un pulsar tourne aujourd'hui en son centre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9buleuse_du_Crabe",
+    "verif": [
+      "1054"
+    ]
+  },
+  {
+    "id": "sci-5-0175",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus gros objet de la ceinture principale d'astéroïdes, entre Mars et Jupiter ?",
+    "choix": [
+      "Pallas",
+      "Cérès",
+      "Hygie",
+      "Vesta"
+    ],
+    "reponse": 1,
+    "explication": "Découverte en 1801, Cérès est aujourd'hui classée parmi les planètes naines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A8s_(plan%C3%A8te_naine)",
+    "verif": [
+      "ceinture"
+    ]
+  },
+  {
+    "id": "sci-5-0176",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Saturne projette des geysers de vapeur d'eau depuis son pôle Sud ?",
+    "choix": [
+      "Mimas",
+      "Encelade",
+      "Japet",
+      "Rhéa"
+    ],
+    "reponse": 1,
+    "explication": "La sonde Cassini a montré qu'un océan d'eau liquide se cache sous sa surface glacée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Encelade_(lune)",
+    "verif": [
+      "geyser"
+    ]
+  },
+  {
+    "id": "sci-5-0177",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle astrophysicienne a découvert le premier pulsar en 1967, alors qu'elle était doctorante ?",
+    "choix": [
+      "Vera Rubin",
+      "Jocelyn Bell Burnell",
+      "Henrietta Leavitt",
+      "Cecilia Payne"
+    ],
+    "reponse": 1,
+    "explication": "Le prix Nobel de 1974 récompensa son directeur de thèse, ce qui fit polémique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+    "verif": [
+      "pulsar"
+    ]
+  },
+  {
+    "id": "sci-5-0178",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel os du cou a la particularité de ne s'articuler avec aucun autre os ?",
+    "choix": [
+      "La clavicule",
+      "L'os hyoïde",
+      "Le sternum",
+      "L'atlas"
+    ],
+    "reponse": 1,
+    "explication": "En forme de fer à cheval, il soutient la langue et est seulement tenu par des muscles et des ligaments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Os_hyo%C3%AFde",
+    "verif": [
+      "hyoïde"
+    ]
+  },
+  {
+    "id": "sci-5-0179",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organe, situé sous la coupole gauche du diaphragme, filtre le sang et élimine les globules rouges âgés ?",
+    "choix": [
+      "Le pancréas",
+      "La rate",
+      "Le foie",
+      "La vésicule biliaire"
+    ],
+    "reponse": 1,
+    "explication": "Elle joue aussi un rôle dans l'immunité ; on peut néanmoins vivre sans elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rate",
+    "verif": [
+      "globules rouges"
+    ]
+  },
+  {
+    "id": "sci-5-0180",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle structure en spirale de l'oreille interne transforme les vibrations sonores en messages nerveux ?",
+    "choix": [
+      "Le vestibule",
+      "La cochlée",
+      "Le marteau",
+      "Le tympan"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient du latin cochlea, « escargot », à cause de sa forme enroulée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cochl%C3%A9e",
+    "verif": [
+      "cochlée"
+    ]
+  },
+  {
+    "id": "sci-5-0181",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin américain a mis au point le premier vaccin injectable contre la poliomyélite, diffusé en 1955 ?",
+    "choix": [
+      "Albert Sabin",
+      "Jonas Salk",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "reponse": 1,
+    "explication": "Il refusa de breveter son vaccin ; Sabin créa ensuite un vaccin oral.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jonas_Salk",
+    "verif": [
+      "poliomyélite"
+    ]
+  },
+  {
+    "id": "sci-5-0182",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel étudiant finlandais a créé le noyau du système d'exploitation Linux en 1991 ?",
+    "choix": [
+      "Linus Torvalds",
+      "Bill Gates",
+      "Richard Stallman",
+      "Dennis Ritchie"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a publié en logiciel libre ; Linux fait aujourd'hui tourner la plupart des serveurs et Android.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Linus_Torvalds",
+    "verif": [
+      "1991"
+    ]
+  },
+  {
+    "id": "sci-5-0183",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ordinateur électronique, achevé aux États-Unis en 1945, utilisait près de 18 000 tubes à vide ?",
+    "choix": [
+      "Le Colossus",
+      "Le Z3",
+      "L'ENIAC",
+      "L'UNIVAC I"
+    ],
+    "reponse": 2,
+    "explication": "Il pesait environ 30 tonnes et servait d'abord à calculer des tables de tir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ENIAC",
+    "verif": [
+      "tubes"
+    ]
+  },
+  {
+    "id": "sci-5-0184",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle roche volcanique est un verre naturel, souvent noir, utilisé jadis pour fabriquer des lames ?",
+    "choix": [
+      "Le granite",
+      "L'obsidienne",
+      "Le basalte",
+      "La pierre ponce"
+    ],
+    "reponse": 1,
+    "explication": "Elle se forme quand une lave riche en silice refroidit trop vite pour cristalliser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Obsidienne",
+    "verif": [
+      "verre"
+    ]
+  },
+  {
+    "id": "sci-5-0185",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Une stalactite se forme en partant du sol d'une grotte et en montant vers le plafond.",
+    "reponse": false,
+    "explication": "C'est l'inverse : la stalactite pend du plafond ; c'est la stalagmite qui monte du sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stalactite",
+    "verif": [
+      "plafond"
+    ]
+  },
+  {
+    "id": "sci-5-0186",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ère géologique, d'environ −252 à −66 millions d'années, est surnommée « l'ère des reptiles » ?",
+    "choix": [
+      "Le Précambrien",
+      "Le Cénozoïque",
+      "Le Mésozoïque",
+      "Le Paléozoïque"
+    ],
+    "reponse": 2,
+    "explication": "Elle comprend le Trias, le Jurassique et le Crétacé, l'âge des dinosaures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9sozo%C3%AFque",
+    "verif": [
+      "reptiles"
+    ]
+  },
+  {
+    "id": "sci-5-0187",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'élément chimique le plus électronégatif ?",
+    "choix": [
+      "Le chlore",
+      "L'oxygène",
+      "Le fluor",
+      "L'azote"
+    ],
+    "reponse": 2,
+    "explication": "Il attire très fortement les électrons, ce qui en fait un élément extrêmement réactif.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fluor",
+    "verif": [
+      "électronégati"
+    ]
+  },
+  {
+    "id": "sci-5-0188",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle découverte Irène et Frédéric Joliot-Curie ont-ils reçu le prix Nobel de chimie en 1935 ?",
+    "choix": [
+      "La radioactivité artificielle",
+      "Le radium",
+      "La fission nucléaire",
+      "Le neutron"
+    ],
+    "reponse": 0,
+    "explication": "Irène était la fille de Pierre et Marie Curie : la famille compte ainsi cinq prix Nobel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie",
+    "verif": [
+      "radioactivité artificielle"
+    ]
+  },
+  {
+    "id": "sci-5-0189",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le diamant et le graphite sont deux formes différentes d'un même élément chimique, le carbone.",
+    "reponse": true,
+    "explication": "Ce sont des variétés allotropiques : les mêmes atomes, mais arrangés autrement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Allotropie",
+    "verif": [
+      "graphite"
+    ]
+  },
+  {
+    "id": "sci-5-0190",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel élément chimique a pour symbole Sb ?",
+    "reponse": "antimoine",
+    "variantes": [
+      "l'antimoine"
+    ],
+    "explication": "Le symbole vient de son nom latin, stibium.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antimoine",
+    "verif": [
+      "stibium"
+    ]
   }
 ]

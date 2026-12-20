@@ -5294,5 +5294,430 @@
     "verif": [
       "Masato Nakamura"
     ]
+  },
+  {
+    "id": "jv-5-0112",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel jeu la Game Boy était-elle vendue à son lancement en Amérique du Nord et en Europe ?",
+    "choix": [
+      "Pokémon Rouge",
+      "Super Mario Land",
+      "The Legend of Zelda: Link's Awakening",
+      "Tetris"
+    ],
+    "reponse": 3,
+    "explication": "Ce choix a fait de Tetris l'un des jeux les plus vendus de l'histoire et a lancé la console.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Boy",
+    "verif": [
+      "Tetris"
+    ]
+  },
+  {
+    "id": "jv-5-0113",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région française l'éditeur Ubisoft a-t-il été fondé en 1986 par les frères Guillemot ?",
+    "choix": [
+      "La Provence",
+      "La Bretagne",
+      "L'Alsace",
+      "La Normandie"
+    ],
+    "reponse": 1,
+    "explication": "Les cinq frères ont commencé par distribuer des jeux depuis Carentoir, dans le Morbihan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ubisoft",
+    "verif": [
+      "Bretagne"
+    ]
+  },
+  {
+    "id": "jv-5-0114",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros du premier Assassin's Creed (2007), qui se déroule pendant la troisième croisade ?",
+    "choix": [
+      "Ezio Auditore",
+      "Bayek",
+      "Altaïr",
+      "Connor"
+    ],
+    "reponse": 2,
+    "explication": "Ezio, héros de la suite, vit lui pendant la Renaissance italienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Assassin's_Creed_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Altaïr"
+    ]
+  },
+  {
+    "id": "jv-5-0115",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu d'aventure de 1993, créé par les frères Miller, fait explorer une île mystérieuse remplie d'énigmes ?",
+    "choix": [
+      "Myst",
+      "The 7th Guest",
+      "King's Quest",
+      "The Secret of Monkey Island"
+    ],
+    "reponse": 0,
+    "explication": "Vendu sur CD-ROM, il fut l'un des jeux PC les plus vendus des années 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Myst",
+    "verif": [
+      "Miller"
+    ]
+  },
+  {
+    "id": "jv-5-0116",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle société a lancé la plateforme de jeux en ligne Steam, en 2003 ?",
+    "choix": [
+      "Blizzard Entertainment",
+      "Electronic Arts",
+      "Epic Games",
+      "Valve"
+    ],
+    "reponse": 3,
+    "explication": "D'abord prévue pour mettre à jour ses propres jeux, Steam est devenue la principale boutique de jeux sur PC.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steam",
+    "verif": [
+      "Valve"
+    ]
+  },
+  {
+    "id": "jv-5-0117",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les trois races jouables du jeu de stratégie StarCraft (1998) ?",
+    "choix": [
+      "Humains, Orcs et Elfes de la nuit",
+      "Terrans, Zergs et Protoss",
+      "Covenants, Flood et Spartans",
+      "Nod, GDI et Scrin"
+    ],
+    "reponse": 1,
+    "explication": "L'équilibre entre ces trois races très différentes en a fait un pilier de l'e-sport, surtout en Corée du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/StarCraft",
+    "verif": [
+      "Protoss"
+    ]
+  },
+  {
+    "id": "jv-5-0118",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient le studio CD Projekt, créateur de la série The Witcher ?",
+    "choix": [
+      "La Pologne",
+      "L'Ukraine",
+      "La République tchèque",
+      "L'Allemagne"
+    ],
+    "reponse": 0,
+    "explication": "La série adapte les romans de l'écrivain polonais Andrzej Sapkowski.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/CD_Projekt",
+    "verif": [
+      "Pologne"
+    ]
+  },
+  {
+    "id": "jv-5-0119",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio écossais a développé Lemmings, en 1991 ?",
+    "choix": [
+      "Rare",
+      "Ocean Software",
+      "Bullfrog Productions",
+      "DMA Design"
+    ],
+    "reponse": 3,
+    "explication": "Basé à Dundee, ce studio est devenu plus tard Rockstar North.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lemmings_(jeu_vid%C3%A9o)",
+    "verif": [
+      "DMA Design"
+    ]
+  },
+  {
+    "id": "jv-5-0120",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a créé Crash Bandicoot, sorti en 1996 sur PlayStation ?",
+    "choix": [
+      "Naughty Dog",
+      "Traveller's Tales",
+      "Sucker Punch",
+      "Insomniac Games"
+    ],
+    "reponse": 0,
+    "explication": "Le marsupial orange est devenu l'une des premières mascottes de la PlayStation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crash_Bandicoot_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Naughty Dog"
+    ]
+  },
+  {
+    "id": "jv-5-0121",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé Spyro the Dragon (1998) ?",
+    "choix": [
+      "Sonic Team",
+      "Insomniac Games",
+      "Rare",
+      "Naughty Dog"
+    ],
+    "reponse": 1,
+    "explication": "Le petit dragon violet a vécu trois aventures sur la première PlayStation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spyro_the_Dragon",
+    "verif": [
+      "Insomniac"
+    ]
+  },
+  {
+    "id": "jv-5-0122",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle gamme de jeux électroniques portables à écran LCD Nintendo a-t-elle lancée en 1980 ?",
+    "choix": [
+      "Pokémon Pikachu",
+      "Game Boy",
+      "Game & Watch",
+      "Virtual Boy"
+    ],
+    "reponse": 2,
+    "explication": "Chaque appareil contenait un seul jeu et affichait l'heure ; la croix directionnelle y est apparue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_and_Watch",
+    "verif": [
+      "1980"
+    ]
+  },
+  {
+    "id": "jv-5-0123",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom la NES est-elle sortie au Japon, en 1983 ?",
+    "choix": [
+      "PC Engine",
+      "Super Famicom",
+      "Mega Drive",
+      "Famicom"
+    ],
+    "reponse": 3,
+    "explication": "Famicom est la contraction de Family Computer ; la console est arrivée en Europe en 1986.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_Entertainment_System",
+    "verif": [
+      "Famicom"
+    ]
+  },
+  {
+    "id": "jv-5-0124",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle technique graphique de la Super Nintendo permettait de faire tourner et zoomer un décor, comme la piste de Super Mario Kart ?",
+    "choix": [
+      "Le cel shading",
+      "Le ray tracing",
+      "Le Mode 7",
+      "Le Super FX"
+    ],
+    "reponse": 2,
+    "explication": "Elle donnait une illusion de 3D avec un simple plan en 2D déformé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mode_7",
+    "verif": [
+      "Super Mario Kart"
+    ]
+  },
+  {
+    "id": "jv-5-0125",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année est sortie la Nintendo Switch 2 ?",
+    "choix": [
+      "2026",
+      "2024",
+      "2025",
+      "2023"
+    ],
+    "reponse": 2,
+    "explication": "Elle est sortie le 5 juin 2025, huit ans après la première Switch.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_Switch_2",
+    "verif": [
+      "2025"
+    ]
+  },
+  {
+    "id": "jv-5-0126",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accessoire de la Xbox 360, lancé en 2010, permettait de jouer sans manette grâce à une caméra ?",
+    "choix": [
+      "EyeToy",
+      "PlayStation Move",
+      "Wii Balance Board",
+      "Kinect"
+    ],
+    "reponse": 3,
+    "explication": "Il détectait les mouvements du corps entier ; il s'en est vendu des millions en quelques mois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kinect",
+    "verif": [
+      "Xbox 360"
+    ]
+  },
+  {
+    "id": "jv-5-0127",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans Undertale, on peut terminer le jeu sans vaincre aucun ennemi par la force.",
+    "reponse": true,
+    "explication": "Le joueur peut épargner chaque monstre ; ce chemin « pacifiste » mène à une fin différente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Undertale",
+    "verif": [
+      "pacifiste"
+    ]
+  },
+  {
+    "id": "jv-5-0128",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit studio américain a créé Among Us (2018) ?",
+    "choix": [
+      "Supergiant Games",
+      "Mediatonic",
+      "Team Cherry",
+      "Innersloth"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu est devenu un énorme succès en 2020, deux ans après sa sortie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Among_Us",
+    "verif": [
+      "Innersloth"
+    ]
+  },
+  {
+    "id": "jv-5-0129",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel artiste les architectures impossibles du jeu mobile Monument Valley (2014) s'inspirent-elles ?",
+    "choix": [
+      "Salvador Dalí",
+      "Piet Mondrian",
+      "M. C. Escher",
+      "René Magritte"
+    ],
+    "reponse": 2,
+    "explication": "On y guide la princesse Ida dans des escaliers et des perspectives trompe-l'œil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monument_Valley_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Escher"
+    ]
+  },
+  {
+    "id": "jv-5-0130",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se déroule The Legend of Zelda: Link's Awakening ?",
+    "choix": [
+      "Holodrum",
+      "Hyrule",
+      "Termina",
+      "Cocolint"
+    ],
+    "reponse": 3,
+    "explication": "Sorti sur Game Boy en 1993, le jeu a été refait sur Switch en 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link's_Awakening",
+    "verif": [
+      "Cocolint"
+    ]
+  },
+  {
+    "id": "jv-5-0131",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio britannique a créé Tomb Raider, en 1996 ?",
+    "choix": [
+      "Core Design",
+      "Psygnosis",
+      "Crystal Dynamics",
+      "Rare"
+    ],
+    "reponse": 0,
+    "explication": "Basé à Derby, le studio a développé les premiers épisodes avant que la série passe à Crystal Dynamics.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tomb_Raider_(jeu_vid%C3%A9o,_1996)",
+    "verif": [
+      "Core Design"
+    ]
+  },
+  {
+    "id": "jv-5-0132",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le nom de la hérissonne rose, amoureuse de Sonic, armée d'un marteau ?",
+    "reponse": "Amy Rose",
+    "variantes": [
+      "Amy"
+    ],
+    "explication": "Elle est apparue en 1993 dans Sonic CD, où Sonic doit la sauver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amy_Rose",
+    "verif": [
+      "Sonic"
+    ]
+  },
+  {
+    "id": "jv-5-0133",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La PlayStation 5 est sortie en 2020.",
+    "reponse": true,
+    "explication": "Elle est sortie en novembre 2020, en pleine pandémie, ce qui a causé de longues pénuries.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation_5",
+    "verif": [
+      "2020"
+    ]
   }
 ]

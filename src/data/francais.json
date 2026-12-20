@@ -6890,5 +6890,413 @@
     "verif": [
       "Éluard"
     ]
+  },
+  {
+    "id": "fr-5-0132",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le personnage principal du Misanthrope de Molière ?",
+    "choix": [
+      "Philinte",
+      "Harpagon",
+      "Argan",
+      "Alceste"
+    ],
+    "reponse": 3,
+    "explication": "Alceste refuse l'hypocrisie mondaine tout en aimant Célimène, une coquette qui la pratique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Misanthrope",
+    "verif": [
+      "Alceste"
+    ]
+  },
+  {
+    "id": "fr-5-0133",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur romain apparaît dans la tragédie Britannicus de Racine (1669) ?",
+    "choix": [
+      "Caligula",
+      "Tibère",
+      "Vespasien",
+      "Néron"
+    ],
+    "reponse": 3,
+    "explication": "Racine y montre le jeune Néron qui devient un « monstre naissant » en se libérant de sa mère Agrippine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Britannicus_(Racine)",
+    "verif": [
+      "Néron"
+    ]
+  },
+  {
+    "id": "fr-5-0134",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui La Fontaine a-t-il dédié le premier recueil de ses Fables, en 1668 ?",
+    "choix": [
+      "À Colbert",
+      "À Madame de Montespan",
+      "Au Dauphin, fils de Louis XIV",
+      "À Nicolas Fouquet"
+    ],
+    "reponse": 2,
+    "explication": "Le fils du roi avait alors six ans ; La Fontaine voulait instruire en amusant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fables_de_La_Fontaine",
+    "verif": [
+      "Dauphin"
+    ]
+  },
+  {
+    "id": "fr-5-0135",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit le roman Jacques le Fataliste et son maître ?",
+    "choix": [
+      "Voltaire",
+      "Denis Diderot",
+      "Marivaux",
+      "Jean-Jacques Rousseau"
+    ],
+    "reponse": 1,
+    "explication": "Le narrateur y interrompt sans cesse le récit pour dialoguer avec le lecteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacques_le_Fataliste_et_son_ma%C3%AEtre",
+    "verif": [
+      "Diderot"
+    ]
+  },
+  {
+    "id": "fr-5-0136",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se déroule le roman Paul et Virginie de Bernardin de Saint-Pierre (1788) ?",
+    "choix": [
+      "L'île de France, aujourd'hui l'île Maurice",
+      "L'île Bourbon, aujourd'hui La Réunion",
+      "La Martinique",
+      "Saint-Domingue"
+    ],
+    "reponse": 0,
+    "explication": "Le roman décrit une nature tropicale idéalisée et fut l'un des plus grands succès de la fin du XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_et_Virginie",
+    "verif": [
+      "Île de France"
+    ]
+  },
+  {
+    "id": "fr-5-0137",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit le roman La Dame aux camélias (1848) ?",
+    "choix": [
+      "Alexandre Dumas père",
+      "Alexandre Dumas fils",
+      "Prosper Mérimée",
+      "Alfred de Musset"
+    ],
+    "reponse": 1,
+    "explication": "Verdi s'en est inspiré pour son opéra La traviata.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Dame_aux_cam%C3%A9lias",
+    "verif": [
+      "Dumas fils"
+    ]
+  },
+  {
+    "id": "fr-5-0138",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la seule œuvre qu'Arthur Rimbaud a lui-même fait imprimer, en 1873 ?",
+    "choix": [
+      "Une saison en enfer",
+      "Illuminations",
+      "Poésies",
+      "Le Bateau ivre"
+    ],
+    "reponse": 0,
+    "explication": "Le recueil fut imprimé à Bruxelles, mais Rimbaud ne paya pas l'imprimeur et le laissa presque entièrement en stock.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Une_saison_en_enfer",
+    "verif": [
+      "1873"
+    ]
+  },
+  {
+    "id": "fr-5-0139",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit Un coup de dés jamais n'abolira le hasard, poème à la mise en page révolutionnaire ?",
+    "choix": [
+      "Paul Verlaine",
+      "Guillaume Apollinaire",
+      "Paul Valéry",
+      "Stéphane Mallarmé"
+    ],
+    "reponse": 3,
+    "explication": "Publié en 1897, il dispose les mots sur la page comme une partition.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un_coup_de_d%C3%A9s_jamais_n'abolira_le_hasard",
+    "verif": [
+      "Mallarmé"
+    ]
+  },
+  {
+    "id": "fr-5-0140",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île anglo-normande Victor Hugo a-t-il passé l'essentiel de son exil, à Hauteville House ?",
+    "choix": [
+      "L'île de Wight",
+      "Guernesey",
+      "L'île de Man",
+      "Aurigny"
+    ],
+    "reponse": 1,
+    "explication": "Il y vécut de 1856 à 1870 et y acheva Les Misérables ; la maison appartient aujourd'hui à la Ville de Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hauteville_House",
+    "verif": [
+      "Guernesey"
+    ]
+  },
+  {
+    "id": "fr-5-0141",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel journal Émile Zola publie-t-il « J'accuse… ! » en janvier 1898 ?",
+    "choix": [
+      "Le Figaro",
+      "Le Petit Journal",
+      "Le Temps",
+      "L'Aurore"
+    ],
+    "reponse": 3,
+    "explication": "Cette lettre ouverte au président Félix Faure relança l'affaire Dreyfus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J'accuse%E2%80%A6!",
+    "verif": [
+      "L'Aurore"
+    ]
+  },
+  {
+    "id": "fr-5-0142",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète français a reçu le tout premier prix Nobel de littérature, en 1901 ?",
+    "choix": [
+      "Sully Prudhomme",
+      "Romain Rolland",
+      "Frédéric Mistral",
+      "Anatole France"
+    ],
+    "reponse": 0,
+    "explication": "Il est l'auteur du recueil Stances et poèmes, qui contient « Le Vase brisé ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sully_Prudhomme",
+    "verif": [
+      "1901"
+    ]
+  },
+  {
+    "id": "fr-5-0143",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle langue vient le mot « zénith » ?",
+    "choix": [
+      "De l'arabe",
+      "Du grec",
+      "Du latin",
+      "Du persan"
+    ],
+    "reponse": 0,
+    "explication": "Il vient d'une mauvaise lecture de l'arabe samt ar-ra's, « le chemin au-dessus de la tête ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Z%C3%A9nith_(astronomie)",
+    "verif": [
+      "arabe"
+    ]
+  },
+  {
+    "id": "fr-5-0144",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle orthographe est correcte : « Les dix heures qu'il a … » (verbe dormir) ?",
+    "choix": [
+      "dormi",
+      "dormis",
+      "dormie",
+      "dormies"
+    ],
+    "reponse": 0,
+    "explication": "« Les dix heures » indique une durée, pas un complément d'objet direct : le participe passé reste invariable.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0145",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe coudre au passé simple : « Elle … sa robe » ?",
+    "choix": [
+      "cousa",
+      "cousit",
+      "cousut",
+      "coudit"
+    ],
+    "reponse": 1,
+    "explication": "Coudre se conjugue avec le radical cous- : je cousis, il cousit, nous cousîmes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0146",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mot « amour » peut être féminin au pluriel, comme dans « de belles amours ».",
+    "reponse": true,
+    "explication": "Masculin au singulier, il est souvent féminin au pluriel dans la langue littéraire, comme « délice » et « orgue ».",
+    "valide": true,
+    "source": "langue",
+    "verif": [
+      "amour"
+    ]
+  },
+  {
+    "id": "fr-5-0147",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays était Ahmadou Kourouma, auteur des Soleils des indépendances ?",
+    "choix": [
+      "Côte d'Ivoire",
+      "Guinée",
+      "Sénégal",
+      "Mali"
+    ],
+    "reponse": 0,
+    "explication": "Son roman de 1968, écrit dans un français mêlé de malinké, fit date dans la littérature africaine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  },
+  {
+    "id": "fr-5-0148",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle romancière algérienne est devenue en 2005 la première personnalité du Maghreb élue à l'Académie française ?",
+    "choix": [
+      "Maïssa Bey",
+      "Assia Djebar",
+      "Malika Mokeddem",
+      "Leïla Slimani"
+    ],
+    "reponse": 1,
+    "explication": "Elle est l'autrice de L'Amour, la fantasia et de Femmes d'Alger dans leur appartement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Assia_Djebar",
+    "verif": [
+      "2005"
+    ]
+  },
+  {
+    "id": "fr-5-0149",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain né en Haïti, auteur de L'Énigme du retour, a été élu à l'Académie française en 2013 ?",
+    "choix": [
+      "Dany Laferrière",
+      "Jacques Roumain",
+      "René Depestre",
+      "Frankétienne"
+    ],
+    "reponse": 0,
+    "explication": "Installé au Québec, il est le premier Haïtien et le premier Québécois à entrer à l'Académie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dany_Laferri%C3%A8re",
+    "verif": [
+      "2013"
+    ]
+  },
+  {
+    "id": "fr-5-0150",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle île était originaire Maryse Condé, autrice de la saga Ségou ?",
+    "choix": [
+      "Haïti",
+      "La Guadeloupe",
+      "La Martinique",
+      "La Réunion"
+    ],
+    "reponse": 1,
+    "explication": "Elle a reçu en 2018 le « prix Nobel alternatif » de littérature.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maryse_Cond%C3%A9",
+    "verif": [
+      "Guadeloupe"
+    ]
+  },
+  {
+    "id": "fr-5-0151",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle figure de style attribue à un mot ce qui convient logiquement à un autre, comme dans « ce marchand accoudé sur son comptoir avide » ?",
+    "reponse": "hypallage",
+    "variantes": [
+      "une hypallage",
+      "l'hypallage"
+    ],
+    "explication": "C'est le marchand qui est avide, pas le comptoir : Victor Hugo déplace l'adjectif.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypallage"
+  },
+  {
+    "id": "fr-5-0152",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le roman Nana d'Émile Zola fait partie du cycle des Rougon-Macquart.",
+    "reponse": true,
+    "explication": "C'est le neuvième des vingt romans du cycle, publié en 1880.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nana_(roman)",
+    "verif": [
+      "Rougon-Macquart"
+    ]
+  },
+  {
+    "id": "fr-5-0153",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle le valet de Dom Juan dans la pièce de Molière ?",
+    "reponse": "Sganarelle",
+    "explication": "Molière, qui jouait lui-même Sganarelle, a donné ce nom à plusieurs de ses personnages comiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dom_Juan_ou_le_Festin_de_pierre",
+    "verif": [
+      "Sganarelle"
+    ]
   }
 ]

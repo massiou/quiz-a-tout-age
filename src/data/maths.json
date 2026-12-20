@@ -8398,5 +8398,412 @@
     "verif": [
       "Lucas"
     ]
+  },
+  {
+    "id": "math-5-0159",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né le mathématicien Joseph-Louis Lagrange, en 1736 ?",
+    "choix": [
+      "Milan",
+      "Lyon",
+      "Turin",
+      "Paris"
+    ],
+    "reponse": 2,
+    "explication": "Il fit carrière à Berlin puis à Paris, où il présida la commission du système métrique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph-Louis_Lagrange"
+  },
+  {
+    "id": "math-5-0160",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le nom du mathématicien Augustin Louis Cauchy fait partie des 72 noms de savants inscrits sur la tour Eiffel.",
+    "reponse": true,
+    "explication": "Gustave Eiffel fit graver les noms de 72 savants et ingénieurs français sur les frises du premier étage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Augustin_Louis_Cauchy",
+    "verif": [
+      "tour Eiffel"
+    ]
+  },
+  {
+    "id": "math-5-0161",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel ouvrage de 1202 Fibonacci a-t-il fait connaître en Europe les chiffres indo-arabes ?",
+    "choix": [
+      "Almageste",
+      "Liber abaci",
+      "Arithmetica",
+      "Ars magna"
+    ],
+    "reponse": 1,
+    "explication": "C'est aussi dans ce livre qu'apparaît le problème des lapins à l'origine de la célèbre suite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leonardo_Fibonacci",
+    "verif": [
+      "Liber abaci"
+    ]
+  },
+  {
+    "id": "math-5-0162",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète persan, auteur de quatrains célèbres, était aussi un mathématicien et un astronome réputé ?",
+    "choix": [
+      "Rûmî",
+      "Ferdowsi",
+      "Hafez",
+      "Omar Khayyam"
+    ],
+    "reponse": 3,
+    "explication": "Il a étudié les équations du troisième degré et participé à la réforme du calendrier persan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Omar_Khayyam",
+    "verif": [
+      "astronome"
+    ]
+  },
+  {
+    "id": "math-5-0163",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon le théorème de Napoléon, les centres des triangles équilatéraux construits sur les côtés d'un triangle quelconque forment…",
+    "choix": [
+      "un triangle rectangle",
+      "un triangle isocèle non équilatéral",
+      "un triangle équilatéral",
+      "un carré"
+    ],
+    "reponse": 2,
+    "explication": "Le résultat est attribué à Napoléon Bonaparte, passionné de géométrie, mais sans preuve qu'il en soit l'auteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Napol%C3%A9on",
+    "verif": [
+      "équilatéral"
+    ]
+  },
+  {
+    "id": "math-5-0164",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien chinois du Ve siècle a donné l'approximation 355/113 du nombre π ?",
+    "choix": [
+      "Zu Chongzhi",
+      "Liu Hui",
+      "Qin Jiushao",
+      "Yang Hui"
+    ],
+    "reponse": 0,
+    "explication": "Cette fraction donne π avec six décimales exactes ; elle restera la meilleure pendant près de mille ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zu_Chongzhi",
+    "verif": [
+      "355"
+    ]
+  },
+  {
+    "id": "math-5-0165",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de diagonales possède un décagone convexe ?",
+    "reponse": "35",
+    "variantes": [
+      "trente-cinq"
+    ],
+    "explication": "Un polygone à n côtés a n(n − 3)/2 diagonales : 10 × 7 / 2 = 35.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0166",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la somme des angles intérieurs d'un hexagone convexe ?",
+    "choix": [
+      "540°",
+      "720°",
+      "900°",
+      "1 080°"
+    ],
+    "reponse": 1,
+    "explication": "Pour un polygone à n côtés, la somme vaut (n − 2) × 180°, soit 4 × 180° = 720°.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0167",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dix personnes se serrent toutes la main une seule fois deux à deux. Combien de poignées de main sont échangées ?",
+    "choix": [
+      "100",
+      "90",
+      "50",
+      "45"
+    ],
+    "reponse": 3,
+    "explication": "On choisit 2 personnes parmi 10 : 10 × 9 / 2 = 45.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0168",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a démontré la première loi des grands nombres, publiée en 1713 dans son Ars Conjectandi ?",
+    "choix": [
+      "Pierre de Fermat",
+      "Jacques Bernoulli",
+      "Abraham de Moivre",
+      "Blaise Pascal"
+    ],
+    "reponse": 1,
+    "explication": "Elle dit que la fréquence d'un événement se rapproche de sa probabilité quand on répète l'expérience.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_des_grands_nombres",
+    "verif": [
+      "Bernoulli"
+    ]
+  },
+  {
+    "id": "math-5-0169",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mathématicien Henri Poincaré était le cousin de quel président de la République ?",
+    "choix": [
+      "Félix Faure",
+      "Émile Loubet",
+      "Raymond Poincaré",
+      "Armand Fallières"
+    ],
+    "reponse": 2,
+    "explication": "Raymond Poincaré présida la République de 1913 à 1920 ; Henri fut l'un des plus grands mathématiciens de son temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henri_Poincar%C3%A9",
+    "verif": [
+      "Raymond"
+    ]
+  },
+  {
+    "id": "math-5-0170",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel âge un mathématicien ne doit-il pas avoir dépassé pour recevoir la médaille Fields ?",
+    "choix": [
+      "40 ans",
+      "50 ans",
+      "35 ans",
+      "30 ans"
+    ],
+    "reponse": 0,
+    "explication": "Elle est décernée tous les quatre ans, lors du Congrès international des mathématiciens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9daille_Fields",
+    "verif": [
+      "40 ans"
+    ]
+  },
+  {
+    "id": "math-5-0171",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays décerne chaque année le prix Abel de mathématiques ?",
+    "choix": [
+      "Suède",
+      "Norvège",
+      "Danemark",
+      "Finlande"
+    ],
+    "reponse": 1,
+    "explication": "Il porte le nom du mathématicien norvégien Niels Henrik Abel et est remis depuis 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prix_Abel"
+  },
+  {
+    "id": "math-5-0172",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui se cache derrière le nom de « Nicolas Bourbaki » ?",
+    "choix": [
+      "Un groupe de mathématiciens, surtout français",
+      "Un mathématicien grec du IIIe siècle",
+      "Un général de Napoléon devenu géomètre",
+      "Un logicien russe exilé à Paris"
+    ],
+    "reponse": 0,
+    "explication": "Fondé dans les années 1930, ce collectif a publié les Éléments de mathématique, très influents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicolas_Bourbaki",
+    "verif": [
+      "groupe"
+    ]
+  },
+  {
+    "id": "math-5-0173",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le flocon de Koch a un périmètre infini. Que peut-on dire de son aire ?",
+    "choix": [
+      "Elle est nulle",
+      "Elle est finie",
+      "Elle est égale à son périmètre",
+      "Elle est infinie elle aussi"
+    ],
+    "reponse": 1,
+    "explication": "Cette fractale, décrite en 1904 par Helge von Koch, tient dans un cercle tout en ayant un contour infini.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flocon_de_Koch",
+    "verif": [
+      "finie"
+    ]
+  },
+  {
+    "id": "math-5-0174",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien a construit en 1844 les premiers exemples de nombres transcendants ?",
+    "choix": [
+      "Georg Cantor",
+      "Joseph Liouville",
+      "Charles Hermite",
+      "Augustin Louis Cauchy"
+    ],
+    "reponse": 1,
+    "explication": "Un nombre transcendant n'est racine d'aucun polynôme à coefficients entiers ; e et π le sont aussi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_transcendant",
+    "verif": [
+      "Liouville"
+    ]
+  },
+  {
+    "id": "math-5-0175",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En France, sous quel autre nom connaît-on le théorème fondamental de l'algèbre ?",
+    "choix": [
+      "Théorème de Bézout",
+      "Théorème de Cauchy-Schwarz",
+      "Théorème de Rolle",
+      "Théorème de d'Alembert-Gauss"
+    ],
+    "reponse": 3,
+    "explication": "Il affirme que tout polynôme non constant à coefficients complexes admet au moins une racine complexe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_fondamental_de_l'alg%C3%A8bre",
+    "verif": [
+      "Alembert"
+    ]
+  },
+  {
+    "id": "math-5-0176",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle était la profession de Pierre de Fermat, qui faisait des mathématiques en amateur ?",
+    "choix": [
+      "Médecin du roi",
+      "Officier de marine",
+      "Conseiller au parlement de Toulouse",
+      "Professeur au Collège royal"
+    ],
+    "reponse": 2,
+    "explication": "Ce magistrat, surnommé « le prince des amateurs », a fondé avec Pascal le calcul des probabilités.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_de_Fermat",
+    "verif": [
+      "parlement de Toulouse"
+    ]
+  },
+  {
+    "id": "math-5-0177",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle surface fermée, décrite par Felix Klein en 1882, n'a ni intérieur ni extérieur ?",
+    "reponse": "bouteille de Klein",
+    "variantes": [
+      "la bouteille de Klein"
+    ],
+    "explication": "Comme le ruban de Möbius, elle n'a qu'une seule face, mais elle est fermée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouteille_de_Klein",
+    "verif": [
+      "Felix Klein"
+    ]
+  },
+  {
+    "id": "math-5-0178",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Un carré est un cas particulier de losange.",
+    "reponse": true,
+    "explication": "Un losange a quatre côtés égaux ; un carré en est un qui a en plus quatre angles droits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Losange",
+    "verif": [
+      "carré"
+    ]
+  },
+  {
+    "id": "math-5-0179",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que contient la tablette babylonienne Plimpton 322, vieille de près de 4 000 ans ?",
+    "choix": [
+      "Une liste de triplets pythagoriciens",
+      "Les décimales de π",
+      "Un calendrier des éclipses de Lune",
+      "Une table de nombres premiers"
+    ],
+    "reponse": 0,
+    "explication": "Ces triplets d'entiers (a, b, c) vérifient a² + b² = c², bien avant Pythagore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plimpton_322",
+    "verif": [
+      "pythagoric"
+    ]
+  },
+  {
+    "id": "math-5-0180",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle méthode antique permet d'approcher la racine carrée d'un nombre par des moyennes successives ?",
+    "choix": [
+      "L'algorithme d'Euclide",
+      "Le crible d'Ératosthène",
+      "La méthode de Héron",
+      "La méthode d'exhaustion"
+    ],
+    "reponse": 2,
+    "explication": "On remplace x par la moyenne de x et de a/x ; elle converge très vite vers √a.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_H%C3%A9ron",
+    "verif": [
+      "Héron d'Alexandrie"
+    ]
   }
 ]

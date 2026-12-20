@@ -7570,5 +7570,451 @@
     "verif": [
       "stèle"
     ]
+  },
+  {
+    "id": "geo-5-0142",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle paix, signée en 1802, interrompit brièvement la guerre entre la France et le Royaume-Uni ?",
+    "choix": [
+      "Le traité de Campo-Formio",
+      "Le traité de Lunéville",
+      "Le traité de Tilsit",
+      "La paix d'Amiens"
+    ],
+    "reponse": 3,
+    "explication": "Elle ne dura qu'un peu plus d'un an : la guerre reprit en mai 1803.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paix_d'Amiens",
+    "verif": [
+      "1802"
+    ]
+  },
+  {
+    "id": "geo-5-0143",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de mars 1918 fit sortir la Russie bolchevique de la Première Guerre mondiale ?",
+    "choix": [
+      "Le traité de Trianon",
+      "Le traité de Brest-Litovsk",
+      "Le traité de Saint-Germain-en-Laye",
+      "Le traité de Sèvres"
+    ],
+    "reponse": 1,
+    "explication": "La Russie y perdait de vastes territoires, mais le traité fut annulé après la défaite allemande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Brest-Litovsk",
+    "verif": [
+      "Brest-Litovsk"
+    ]
+  },
+  {
+    "id": "geo-5-0144",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville du Mali actuel était la capitale de l'Empire songhaï ?",
+    "choix": [
+      "Gao",
+      "Djenné",
+      "Tombouctou",
+      "Niamey"
+    ],
+    "reponse": 0,
+    "explication": "Cet empire domina la boucle du Niger aux XVe et XVIe siècles, avant l'invasion marocaine de 1591.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Empire_songha%C3%AF",
+    "verif": [
+      "Gao"
+    ]
+  },
+  {
+    "id": "geo-5-0145",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel site d'Afrique australe, aux grandes enceintes de pierre sèche, a donné son nom à un pays ?",
+    "choix": [
+      "Mapungubwe",
+      "Méroé",
+      "Kilwa",
+      "Le Grand Zimbabwe"
+    ],
+    "reponse": 3,
+    "explication": "Cette cité médiévale de pierre fut le cœur d'un royaume prospère entre le XIe et le XVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Zimbabwe",
+    "verif": [
+      "pierre"
+    ]
+  },
+  {
+    "id": "geo-5-0146",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle dynastie chinoise a été fondée en 1368 par Zhu Yuanzhang, après la chute des Mongols ?",
+    "choix": [
+      "Les Tang",
+      "Les Ming",
+      "Les Song",
+      "Les Yuan"
+    ],
+    "reponse": 1,
+    "explication": "Les Ming régnèrent jusqu'en 1644 et firent construire la Cité interdite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dynastie_Ming",
+    "verif": [
+      "1368"
+    ]
+  },
+  {
+    "id": "geo-5-0147",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville siégeait le shogunat Tokugawa, qui gouverna le Japon de 1603 à 1868 ?",
+    "choix": [
+      "Edo",
+      "Kyoto",
+      "Osaka",
+      "Nara"
+    ],
+    "reponse": 0,
+    "explication": "Edo devint Tokyo, « la capitale de l'Est », quand l'empereur s'y installa en 1868.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shogunat_Tokugawa",
+    "verif": [
+      "Edo"
+    ]
+  },
+  {
+    "id": "geo-5-0148",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom quechua les Incas donnaient-ils à leur empire ?",
+    "choix": [
+      "Chan Chan",
+      "Tawantinsuyu",
+      "Mayapán",
+      "Anahuac"
+    ],
+    "reponse": 1,
+    "explication": "Il signifie « les quatre régions réunies », en référence aux quatre provinces partant de Cuzco.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Empire_inca",
+    "verif": [
+      "Tawantinsuyu"
+    ]
+  },
+  {
+    "id": "geo-5-0149",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain a fondé l'Empire moghol en Inde, en 1526 ?",
+    "choix": [
+      "Tamerlan",
+      "Shah Jahan",
+      "Akbar",
+      "Babur"
+    ],
+    "reponse": 3,
+    "explication": "Descendant de Tamerlan et de Gengis Khan, il l'emporta à la bataille de Panipat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Empire_moghol",
+    "verif": [
+      "Babur"
+    ]
+  },
+  {
+    "id": "geo-5-0150",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur moghol a fait construire le Taj Mahal en mémoire de son épouse ?",
+    "choix": [
+      "Babur",
+      "Aurangzeb",
+      "Shah Jahan",
+      "Akbar"
+    ],
+    "reponse": 2,
+    "explication": "Le mausolée d'Agra, achevé vers 1653, honore Mumtaz Mahal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taj_Mahal",
+    "verif": [
+      "Shah Jahan"
+    ]
+  },
+  {
+    "id": "geo-5-0151",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1842, qui mit fin à la première guerre de l'opium, céda Hong Kong au Royaume-Uni ?",
+    "choix": [
+      "La convention de Pékin",
+      "Le traité de Shimonoseki",
+      "Le traité de Nankin",
+      "Le traité de Tianjin"
+    ],
+    "reponse": 2,
+    "explication": "C'est le premier des « traités inégaux » imposés à la Chine ; Hong Kong lui fut rendue en 1997.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Nankin",
+    "verif": [
+      "Hong Kong"
+    ]
+  },
+  {
+    "id": "geo-5-0152",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays se partagent le lac Titicaca ?",
+    "choix": [
+      "La Bolivie et le Chili",
+      "Le Pérou et la Bolivie",
+      "Le Pérou et l'Équateur",
+      "Le Chili et l'Argentine"
+    ],
+    "reponse": 1,
+    "explication": "Situé à plus de 3 800 m d'altitude, c'est le plus haut grand lac navigable du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Titicaca",
+    "verif": [
+      "Bolivie",
+      "Pérou"
+    ]
+  },
+  {
+    "id": "geo-5-0153",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le détroit de Malacca sépare la péninsule Malaise de quelle grande île indonésienne ?",
+    "choix": [
+      "Sumatra",
+      "Sulawesi",
+      "Java",
+      "Bornéo"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'une des routes maritimes les plus fréquentées du monde, entre l'océan Indien et la mer de Chine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Malacca",
+    "verif": [
+      "Sumatra"
+    ]
+  },
+  {
+    "id": "geo-5-0154",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sommet du Caucase, haut de 5 642 m, est souvent considéré comme le point culminant de l'Europe ?",
+    "choix": [
+      "L'Elbrouz",
+      "Le mont Ararat",
+      "Le mont Blanc",
+      "Le Kazbek"
+    ],
+    "reponse": 0,
+    "explication": "Ce volcan éteint se trouve en Russie ; tout dépend d'où l'on fait passer la limite entre Europe et Asie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Elbrouz",
+    "verif": [
+      "5642"
+    ]
+  },
+  {
+    "id": "geo-5-0155",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le Mékong se jette-t-il dans la mer ?",
+    "choix": [
+      "Le Viêt Nam",
+      "La Birmanie",
+      "Le Cambodge",
+      "La Thaïlande"
+    ],
+    "reponse": 0,
+    "explication": "Né sur le plateau tibétain, il forme un immense delta très fertile dans le sud du Viêt Nam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9kong"
+  },
+  {
+    "id": "geo-5-0156",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays appartient l'île de Socotra, célèbre pour ses dragonniers en forme de parapluie ?",
+    "choix": [
+      "Au Yémen",
+      "À Oman",
+      "À l'Érythrée",
+      "À la Somalie"
+    ],
+    "reponse": 0,
+    "explication": "Isolée depuis des millions d'années, l'île abrite de nombreuses plantes qui n'existent nulle part ailleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Socotra",
+    "verif": [
+      "Yémen"
+    ]
+  },
+  {
+    "id": "geo-5-0157",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Suriname ?",
+    "choix": [
+      "Caracas",
+      "Georgetown",
+      "Cayenne",
+      "Paramaribo"
+    ],
+    "reponse": 3,
+    "explication": "Ancienne colonie néerlandaise, le Suriname est le plus petit État souverain d'Amérique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paramaribo",
+    "verif": [
+      "Suriname"
+    ]
+  },
+  {
+    "id": "geo-5-0158",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Bhoutan, royaume de l'Himalaya ?",
+    "choix": [
+      "Dacca",
+      "Katmandou",
+      "Thimphou",
+      "Lhassa"
+    ],
+    "reponse": 2,
+    "explication": "C'est l'une des rares capitales du monde sans feux de circulation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thimphou",
+    "verif": [
+      "Bhoutan"
+    ]
+  },
+  {
+    "id": "geo-5-0159",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand fleuve traverse le Venezuela avant de former un vaste delta sur l'Atlantique ?",
+    "choix": [
+      "L'Amazone",
+      "L'Orénoque",
+      "Le Magdalena",
+      "Le Paraná"
+    ],
+    "reponse": 1,
+    "explication": "Il est relié au bassin de l'Amazone par un bras naturel, le Casiquiare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Or%C3%A9noque",
+    "verif": [
+      "Venezuela"
+    ]
+  },
+  {
+    "id": "geo-5-0160",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville était la capitale du royaume du Dahomey, dans l'actuel Bénin ?",
+    "choix": [
+      "Ouidah",
+      "Abomey",
+      "Cotonou",
+      "Porto-Novo"
+    ],
+    "reponse": 1,
+    "explication": "Ses palais royaux sont inscrits au patrimoine mondial de l'Unesco.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Royaume_du_Dahomey",
+    "verif": [
+      "Abomey"
+    ]
+  },
+  {
+    "id": "geo-5-0161",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le canal de Kiel, en Allemagne, relie la mer du Nord à la mer Baltique.",
+    "reponse": true,
+    "explication": "Ouvert en 1895, il évite aux navires de contourner le Danemark.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canal_de_Kiel",
+    "verif": [
+      "Baltique"
+    ]
+  },
+  {
+    "id": "geo-5-0162",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La guerre de Trente Ans a pris fin en 1648 avec les traités de Westphalie.",
+    "reponse": true,
+    "explication": "Elle avait commencé en 1618 avec la défenestration de Prague.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_Trente_Ans",
+    "verif": [
+      "1648"
+    ]
+  },
+  {
+    "id": "geo-5-0163",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelles troupes François Ier remporte-t-il la bataille de Marignan, en 1515 ?",
+    "choix": [
+      "Les mercenaires suisses",
+      "Les Espagnols",
+      "Les Ottomans",
+      "Les Anglais"
+    ],
+    "reponse": 0,
+    "explication": "Cette victoire, au début de son règne, lui ouvrit le duché de Milan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan",
+    "verif": [
+      "suisses"
+    ]
+  },
+  {
+    "id": "geo-5-0164",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel navigateur portugais a franchi le premier le cap de Bonne-Espérance, en 1488 ?",
+    "reponse": "Bartolomeu Dias",
+    "variantes": [
+      "Bartolomeu Diaz",
+      "Barthélemy Dias",
+      "Dias",
+      "Diaz"
+    ],
+    "explication": "Il ouvrit la route que Vasco de Gama suivit jusqu'en Inde dix ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bartolomeu_Dias",
+    "verif": [
+      "1488"
+    ]
   }
 ]

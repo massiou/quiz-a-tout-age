@@ -6205,5 +6205,434 @@
     "verif": [
       "Botticelli"
     ]
+  },
+  {
+    "id": "div-5-0127",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a représenté le Bal du moulin de la Galette (1876), une fête dominicale à Montmartre ?",
+    "choix": [
+      "Auguste Renoir",
+      "Édouard Manet",
+      "Edgar Degas",
+      "Claude Monet"
+    ],
+    "reponse": 0,
+    "explication": "Ce grand tableau impressionniste est exposé au musée d'Orsay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+    "verif": [
+      "Renoir"
+    ]
+  },
+  {
+    "id": "div-5-0128",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle nationalité était Edvard Munch, le peintre du Cri ?",
+    "choix": [
+      "Danois",
+      "Suédois",
+      "Allemand",
+      "Norvégien"
+    ],
+    "reponse": 3,
+    "explication": "Il a réalisé plusieurs versions du Cri, dont une est exposée au musée national d'Oslo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Cri",
+    "verif": [
+      "norvégien"
+    ]
+  },
+  {
+    "id": "div-5-0129",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre américain a réalisé Nighthawks (1942), des clients nocturnes dans un bar éclairé ?",
+    "choix": [
+      "Jackson Pollock",
+      "Edward Hopper",
+      "Grant Wood",
+      "Norman Rockwell"
+    ],
+    "reponse": 1,
+    "explication": "Hopper est le peintre de la solitude urbaine américaine ; le tableau est à l'Art Institute de Chicago.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nighthawks",
+    "verif": [
+      "Hopper"
+    ]
+  },
+  {
+    "id": "div-5-0130",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre américain a peint American Gothic (1930), un fermier tenant une fourche à côté d'une femme ?",
+    "choix": [
+      "Norman Rockwell",
+      "Grant Wood",
+      "Andrew Wyeth",
+      "Edward Hopper"
+    ],
+    "reponse": 1,
+    "explication": "Le titre vient du style néogothique de la fenêtre de la maison, en arrière-plan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/American_Gothic",
+    "verif": [
+      "Grant Wood"
+    ]
+  },
+  {
+    "id": "div-5-0131",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle œuvre monumentale Auguste Rodin a-t-il d'abord conçu Le Penseur ?",
+    "choix": [
+      "Les Bourgeois de Calais",
+      "Le Baiser",
+      "La Porte de l'Enfer",
+      "Le Monument à Balzac"
+    ],
+    "reponse": 2,
+    "explication": "Le personnage, assis au-dessus de la porte inspirée de Dante, représentait à l'origine le poète lui-même.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Penseur",
+    "verif": [
+      "Porte de l'Enfer"
+    ]
+  },
+  {
+    "id": "div-5-0132",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville peut-on voir le David original de Michel-Ange ?",
+    "choix": [
+      "Rome",
+      "Milan",
+      "Florence",
+      "Venise"
+    ],
+    "reponse": 2,
+    "explication": "Sculptée dans un seul bloc de marbre entre 1501 et 1504, la statue est abritée à la Galleria dell'Accademia.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)",
+    "verif": [
+      "Florence"
+    ]
+  },
+  {
+    "id": "div-5-0133",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu la Maison sur la cascade (Fallingwater), construite au-dessus d'une chute d'eau en Pennsylvanie ?",
+    "choix": [
+      "Frank Lloyd Wright",
+      "Le Corbusier",
+      "Walter Gropius",
+      "Ludwig Mies van der Rohe"
+    ],
+    "reponse": 0,
+    "explication": "Achevée en 1939, elle illustre son « architecture organique », en harmonie avec la nature.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maison_sur_la_cascade",
+    "verif": [
+      "Wright"
+    ]
+  },
+  {
+    "id": "div-5-0134",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Atomium de Bruxelles représente une maille de cristal de fer agrandie environ 165 milliards de fois.",
+    "reponse": true,
+    "explication": "Il a été construit pour l'Exposition universelle de 1958 et devait être démonté ensuite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atomium",
+    "verif": [
+      "fer"
+    ]
+  },
+  {
+    "id": "div-5-0135",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien, auteur des Quatre Saisons, était surnommé « le Prêtre roux » ?",
+    "choix": [
+      "Tomaso Albinoni",
+      "Antonio Vivaldi",
+      "Domenico Scarlatti",
+      "Arcangelo Corelli"
+    ],
+    "reponse": 1,
+    "explication": "Ordonné prêtre, il enseigna la musique à l'Ospedale della Pietà de Venise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi",
+    "verif": [
+      "roux"
+    ]
+  },
+  {
+    "id": "div-5-0136",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit le poème symphonique Ainsi parlait Zarathoustra, rendu célèbre par le film 2001, l'Odyssée de l'espace ?",
+    "choix": [
+      "Richard Strauss",
+      "Gustav Mahler",
+      "Johann Strauss fils",
+      "Richard Wagner"
+    ],
+    "reponse": 0,
+    "explication": "Composée en 1896, l'œuvre s'inspire du livre du philosophe Friedrich Nietzsche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ainsi_parlait_Zarathoustra_(Strauss)",
+    "verif": [
+      "Richard Strauss"
+    ]
+  },
+  {
+    "id": "div-5-0137",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans Pierre et le Loup de Prokofiev, quel instrument représente l'oiseau ?",
+    "choix": [
+      "La flûte traversière",
+      "La clarinette",
+      "Le hautbois",
+      "Le basson"
+    ],
+    "reponse": 0,
+    "explication": "Le hautbois joue le canard, la clarinette le chat et le basson le grand-père.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre_et_le_Loup",
+    "verif": [
+      "flûte"
+    ]
+  },
+  {
+    "id": "div-5-0138",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel opéra de Verdi est tiré le célèbre chœur des esclaves « Va, pensiero » ?",
+    "choix": [
+      "Rigoletto",
+      "Nabucco",
+      "Aida",
+      "Il trovatore"
+    ],
+    "reponse": 1,
+    "explication": "Créé à Milan en 1842, ce chœur des Hébreux exilés est devenu un symbole de l'unité italienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nabucco",
+    "verif": [
+      "pensiero"
+    ]
+  },
+  {
+    "id": "div-5-0139",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur la pochette de quel album des Beatles voit-on les quatre musiciens traverser un passage piéton ?",
+    "choix": [
+      "Abbey Road",
+      "Let It Be",
+      "Sgt. Pepper's Lonely Hearts Club Band",
+      "Revolver"
+    ],
+    "reponse": 0,
+    "explication": "La photo a été prise en 1969 devant les studios du même nom, à Londres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)",
+    "verif": [
+      "passage"
+    ]
+  },
+  {
+    "id": "div-5-0140",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chanteuse a écrit et interprété L'Aigle noir (1970) ?",
+    "choix": [
+      "Françoise Hardy",
+      "Dalida",
+      "Barbara",
+      "Juliette Gréco"
+    ],
+    "reponse": 2,
+    "explication": "C'est la chanson la plus vendue de sa carrière ; elle racontait l'avoir faite à partir d'un rêve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Aigle_noir",
+    "verif": [
+      "Barbara"
+    ]
+  },
+  {
+    "id": "div-5-0141",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste belge a connu un succès international en 2010 avec Alors on danse ?",
+    "choix": [
+      "Angèle",
+      "Arno",
+      "Jacques Brel",
+      "Stromae"
+    ],
+    "reponse": 3,
+    "explication": "Son nom de scène est le verlan de « maestro ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alors_on_danse",
+    "verif": [
+      "Stromae"
+    ]
+  },
+  {
+    "id": "div-5-0142",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé le film La Haine (1995), avec Vincent Cassel ?",
+    "choix": [
+      "Luc Besson",
+      "Cédric Klapisch",
+      "Mathieu Kassovitz",
+      "Jacques Audiard"
+    ],
+    "reponse": 2,
+    "explication": "Tourné en noir et blanc, le film a reçu le prix de la mise en scène à Cannes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Haine",
+    "verif": [
+      "Kassovitz"
+    ]
+  },
+  {
+    "id": "div-5-0143",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé Le Parrain (1972), avec Marlon Brando ?",
+    "choix": [
+      "Francis Ford Coppola",
+      "Sergio Leone",
+      "Brian De Palma",
+      "Martin Scorsese"
+    ],
+    "reponse": 0,
+    "explication": "Adapté du roman de Mario Puzo, il a remporté l'Oscar du meilleur film.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Parrain",
+    "verif": [
+      "Coppola"
+    ]
+  },
+  {
+    "id": "div-5-0144",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur italien a créé le marin aventurier Corto Maltese ?",
+    "choix": [
+      "Guido Crepax",
+      "Milo Manara",
+      "Enki Bilal",
+      "Hugo Pratt"
+    ],
+    "reponse": 3,
+    "explication": "Corto Maltese apparaît en 1967 dans La Ballade de la mer salée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corto_Maltese",
+    "verif": [
+      "Hugo Pratt"
+    ]
+  },
+  {
+    "id": "div-5-0145",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Lucky Luke est surnommé « l'homme qui tire plus vite que son ombre ».",
+    "reponse": true,
+    "explication": "Le cow-boy solitaire a été créé par le Belge Morris en 1946, puis scénarisé longtemps par Goscinny.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lucky_Luke",
+    "verif": [
+      "ombre"
+    ]
+  },
+  {
+    "id": "div-5-0146",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mangaka a créé L'Attaque des Titans ?",
+    "choix": [
+      "Hajime Isayama",
+      "Tite Kubo",
+      "Masashi Kishimoto",
+      "Eiichirō Oda"
+    ],
+    "reponse": 0,
+    "explication": "Publié de 2009 à 2021, le manga met en scène une humanité retranchée derrière d'immenses murs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Attaque_des_Titans",
+    "verif": [
+      "Isayama"
+    ]
+  },
+  {
+    "id": "div-5-0147",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le ballet Le Lac des cygnes, comment s'appelle le cygne noir qui trompe le prince ?",
+    "choix": [
+      "Giselle",
+      "Aurore",
+      "Odette",
+      "Odile"
+    ],
+    "reponse": 3,
+    "explication": "Odette, le cygne blanc, et Odile sont traditionnellement dansées par la même ballerine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Lac_des_cygnes",
+    "verif": [
+      "Odile"
+    ]
+  },
+  {
+    "id": "div-5-0148",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel sculpteur d'origine roumaine a créé L'Oiseau dans l'espace ?",
+    "reponse": "Constantin Brâncuși",
+    "variantes": [
+      "Brancusi",
+      "Brâncuși",
+      "Constantin Brancusi",
+      "Brâncuşi",
+      "Constantin Brâncuşi"
+    ],
+    "explication": "Installé à Paris, il a réduit ses sculptures à des formes pures ; son atelier est reconstitué près du Centre Pompidou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Constantin_Br%C3%A2ncu%C8%99i",
+    "verif": [
+      "Oiseau dans l'espace"
+    ]
   }
 ]

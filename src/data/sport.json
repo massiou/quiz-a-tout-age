@@ -6139,5 +6139,431 @@
     "verif": [
       "Nouvelle-Zélande"
     ]
+  },
+  {
+    "id": "spo-5-0110",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de médailles d'or Carl Lewis a-t-il remportées aux Jeux olympiques de Los Angeles, en 1984 ?",
+    "choix": [
+      "Quatre",
+      "Cinq",
+      "Deux",
+      "Trois"
+    ],
+    "reponse": 0,
+    "explication": "Il gagna le 100 m, le 200 m, le saut en longueur et le relais 4 × 100 m, comme Jesse Owens en 1936.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carl_Lewis",
+    "verif": [
+      "quatre"
+    ]
+  },
+  {
+    "id": "spo-5-0111",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle athlète américaine a établi en 1988 le record du monde du 100 m féminin, en 10 s 49 ?",
+    "choix": [
+      "Evelyn Ashford",
+      "Florence Griffith-Joyner",
+      "Shelly-Ann Fraser-Pryce",
+      "Marion Jones"
+    ],
+    "reponse": 1,
+    "explication": "Surnommée « Flo-Jo », elle a aussi établi la même année le record du 200 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Florence_Griffith-Joyner",
+    "verif": [
+      "record du monde du 100 mètres",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0112",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coureur, surnommé le « Finlandais volant », a remporté neuf titres olympiques dans les années 1920 ?",
+    "choix": [
+      "Emil Zátopek",
+      "Paavo Nurmi",
+      "Hannes Kolehmainen",
+      "Lasse Virén"
+    ],
+    "reponse": 1,
+    "explication": "Il courait avec un chronomètre à la main pour contrôler son allure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paavo_Nurmi",
+    "verif": [
+      "Finlandais volant"
+    ]
+  },
+  {
+    "id": "spo-5-0113",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sauteur en hauteur américain a révolutionné sa discipline en passant la barre sur le dos, aux JO de 1968 ?",
+    "choix": [
+      "Javier Sotomayor",
+      "Valeri Broumel",
+      "Patrik Sjöberg",
+      "Dick Fosbury"
+    ],
+    "reponse": 3,
+    "explication": "Sa technique, le « Fosbury flop », est aujourd'hui utilisée par presque tous les sauteurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dick_Fosbury",
+    "verif": [
+      "1968"
+    ]
+  },
+  {
+    "id": "spo-5-0114",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois consécutives Björn Borg a-t-il remporté le tournoi de Wimbledon, de 1976 à 1980 ?",
+    "choix": [
+      "Trois",
+      "Quatre",
+      "Cinq",
+      "Six"
+    ],
+    "reponse": 2,
+    "explication": "Le Suédois a aussi gagné six fois Roland-Garros, avant de se retirer à seulement 26 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+    "verif": [
+      "cinq"
+    ]
+  },
+  {
+    "id": "spo-5-0115",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année Yannick Noah a-t-il remporté le tournoi de Roland-Garros ?",
+    "choix": [
+      "1985",
+      "1983",
+      "1981",
+      "1988"
+    ],
+    "reponse": 1,
+    "explication": "Il a battu le Suédois Mats Wilander en finale ; c'est la dernière victoire d'un Français en simple messieurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yannick_Noah",
+    "verif": [
+      "1983"
+    ]
+  },
+  {
+    "id": "spo-5-0116",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle championne française des années 1920 a donné son nom au deuxième court de Roland-Garros ?",
+    "choix": [
+      "Suzanne Lenglen",
+      "Françoise Dürr",
+      "Amélie Mauresmo",
+      "Simonne Mathieu"
+    ],
+    "reponse": 0,
+    "explication": "Surnommée « la Divine », elle a gagné six fois Wimbledon et révolutionné la tenue des joueuses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suzanne_Lenglen",
+    "verif": [
+      "court"
+    ]
+  },
+  {
+    "id": "spo-5-0117",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel « trophée » symbolique reçoit l'équipe qui perd tous ses matchs du Tournoi des Six Nations ?",
+    "choix": [
+      "La coupe de bronze",
+      "Le chardon",
+      "La cuillère de bois",
+      "Le bonnet d'âne"
+    ],
+    "reponse": 2,
+    "explication": "Il ne s'agit pas d'un vrai trophée mais d'une expression de la presse sportive.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tournoi_des_Six_Nations",
+    "verif": [
+      "cuillère de bois"
+    ]
+  },
+  {
+    "id": "spo-5-0118",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est née la pétanque, en 1907 ?",
+    "choix": [
+      "Marseille",
+      "La Ciotat",
+      "Toulon",
+      "Nice"
+    ],
+    "reponse": 1,
+    "explication": "Un joueur de jeu provençal, gêné par ses rhumatismes, aurait lancé les boules sans élan, les « pieds tanqués ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9tanque",
+    "verif": [
+      "Ciotat"
+    ]
+  },
+  {
+    "id": "spo-5-0119",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En lutte gréco-romaine, quelles prises sont interdites ?",
+    "choix": [
+      "Les prises sous la ceinture",
+      "Les prises de bras",
+      "Les projections",
+      "Les prises au sol"
+    ],
+    "reponse": 0,
+    "explication": "Contrairement à la lutte libre, on ne peut ni attaquer les jambes ni s'en servir pour faire chuter l'adversaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lutte_gr%C3%A9co-romaine",
+    "verif": [
+      "ceinture"
+    ]
+  },
+  {
+    "id": "spo-5-0120",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel skieur autrichien a remporté huit fois de suite la Coupe du monde générale de ski alpin, de 2012 à 2019 ?",
+    "choix": [
+      "Aksel Lund Svindal",
+      "Alberto Tomba",
+      "Marcel Hirscher",
+      "Hermann Maier"
+    ],
+    "reponse": 2,
+    "explication": "Aucun autre skieur n'avait gagné plus de cinq gros globes de cristal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marcel_Hirscher",
+    "verif": [
+      "huit"
+    ]
+  },
+  {
+    "id": "spo-5-0121",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au biathlon, à quelle distance se trouvent les cibles que visent les athlètes ?",
+    "choix": [
+      "25 mètres",
+      "100 mètres",
+      "150 mètres",
+      "50 mètres"
+    ],
+    "reponse": 3,
+    "explication": "Les biathlètes tirent couchés et debout ; chaque cible manquée coûte un tour de pénalité ou une minute.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Biathlon",
+    "verif": [
+      "50 m"
+    ]
+  },
+  {
+    "id": "spo-5-0122",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de quels Jeux olympiques des femmes ont-elles concouru pour la première fois ?",
+    "choix": [
+      "Londres 1908",
+      "Paris 1900",
+      "Stockholm 1912",
+      "Athènes 1896"
+    ],
+    "reponse": 1,
+    "explication": "La Britannique Charlotte Cooper, en tennis, fut la première championne olympique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1900",
+    "verif": [
+      "femmes"
+    ]
+  },
+  {
+    "id": "spo-5-0123",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de quels Jeux, Tommie Smith et John Carlos ont-ils levé le poing ganté de noir sur le podium du 200 m ?",
+    "choix": [
+      "Mexico 1968",
+      "Rome 1960",
+      "Tokyo 1964",
+      "Munich 1972"
+    ],
+    "reponse": 0,
+    "explication": "Ce geste dénonçait la ségrégation raciale aux États-Unis ; les deux athlètes furent exclus des Jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tommie_Smith",
+    "verif": [
+      "Mexico"
+    ]
+  },
+  {
+    "id": "spo-5-0124",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a remporté le tout premier Ballon d'or, en 1956 ?",
+    "choix": [
+      "Ferenc Puskás",
+      "Alfredo Di Stéfano",
+      "Raymond Kopa",
+      "Stanley Matthews"
+    ],
+    "reponse": 3,
+    "explication": "Le trophée a été créé par le magazine France Football ; Matthews avait alors 41 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ballon_d'or",
+    "verif": [
+      "Stanley Matthews"
+    ]
+  },
+  {
+    "id": "spo-5-0125",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de buts Just Fontaine a-t-il marqués lors de la seule Coupe du monde 1958 ?",
+    "choix": [
+      "11",
+      "16",
+      "9",
+      "13"
+    ],
+    "reponse": 3,
+    "explication": "C'est le record de buts lors d'une même phase finale de Coupe du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Just_Fontaine",
+    "verif": [
+      "13 buts"
+    ]
+  },
+  {
+    "id": "spo-5-0126",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur est le symbole du « football total » pratiqué par l'Ajax Amsterdam et les Pays-Bas dans les années 1970 ?",
+    "choix": [
+      "Franz Beckenbauer",
+      "Johan Cruyff",
+      "Gerd Müller",
+      "Eusébio"
+    ],
+    "reponse": 1,
+    "explication": "Dans ce système, chaque joueur pouvait occuper n'importe quel poste sur le terrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football_total",
+    "verif": [
+      "Cruyff"
+    ]
+  },
+  {
+    "id": "spo-5-0127",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Raymond Poulidor n'a jamais porté le maillot jaune du Tour de France.",
+    "reponse": true,
+    "explication": "Il est monté huit fois sur le podium sans jamais porter le maillot jaune, ce qui l'a rendu très populaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raymond_Poulidor",
+    "verif": [
+      "maillot jaune"
+    ]
+  },
+  {
+    "id": "spo-5-0128",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom le navigateur Éric Tabarly donnait-il à ses voiliers ?",
+    "choix": [
+      "Pourquoi Pas ?",
+      "Pen Duick",
+      "Joshua",
+      "Kriter"
+    ],
+    "reponse": 1,
+    "explication": "« Pen Duick » signifie « petite tête noire » en breton, le nom d'une mésange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ric_Tabarly",
+    "verif": [
+      "Pen Duick"
+    ]
+  },
+  {
+    "id": "spo-5-0129",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel quintuple champion olympique de natation est devenu célèbre au cinéma en incarnant Tarzan ?",
+    "choix": [
+      "Ian Thorpe",
+      "Mark Spitz",
+      "Johnny Weissmuller",
+      "Duke Kahanamoku"
+    ],
+    "reponse": 2,
+    "explication": "Il joua Tarzan dans douze films entre 1932 et 1948.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Johnny_Weissmuller",
+    "verif": [
+      "Tarzan"
+    ]
+  },
+  {
+    "id": "spo-5-0130",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le golf a fait son retour aux Jeux olympiques en 2016, à Rio, après plus d'un siècle d'absence.",
+    "reponse": true,
+    "explication": "Il n'avait plus été au programme depuis les Jeux de Saint-Louis, en 1904.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golf_aux_Jeux_olympiques",
+    "verif": [
+      "1904"
+    ]
+  },
+  {
+    "id": "spo-5-0131",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel boxeur surnommé « Iron Mike » est devenu en 1986 le plus jeune champion du monde des poids lourds ?",
+    "reponse": "Mike Tyson",
+    "variantes": [
+      "Tyson"
+    ],
+    "explication": "Il avait 20 ans et 4 mois lorsqu'il a conquis ce titre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mike_Tyson",
+    "verif": [
+      "1986"
+    ]
   }
 ]

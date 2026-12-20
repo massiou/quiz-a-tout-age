@@ -7191,5 +7191,431 @@
     "verif": [
       "cendres"
     ]
+  },
+  {
+    "id": "myt-5-0139",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel neveu d'Héraclès l'aida à vaincre l'hydre de Lerne en brûlant les cous tranchés ?",
+    "choix": [
+      "Thésée",
+      "Jason",
+      "Patrocle",
+      "Iolaos"
+    ],
+    "reponse": 3,
+    "explication": "Comme deux têtes repoussaient à chaque tête coupée, il fallait cautériser les plaies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne",
+    "verif": [
+      "Iolaos"
+    ]
+  },
+  {
+    "id": "myt-5-0140",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros grec, monté sur le cheval ailé Pégase, a tué la Chimère ?",
+    "choix": [
+      "Jason",
+      "Bellérophon",
+      "Thésée",
+      "Persée"
+    ],
+    "reponse": 1,
+    "explication": "La Chimère avait une tête de lion, un corps de chèvre et une queue de serpent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_(mythologie)",
+    "verif": [
+      "Bellérophon"
+    ]
+  },
+  {
+    "id": "myt-5-0141",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île Thésée abandonna-t-il Ariane, qui l'avait aidé à sortir du Labyrinthe ?",
+    "choix": [
+      "Délos",
+      "Lesbos",
+      "Crète",
+      "Naxos"
+    ],
+    "reponse": 3,
+    "explication": "Selon le mythe, le dieu Dionysos la trouva sur l'île et l'épousa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ariane_(mythologie)",
+    "verif": [
+      "Naxos"
+    ]
+  },
+  {
+    "id": "myt-5-0142",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec la carapace de quel animal le jeune Hermès fabriqua-t-il la première lyre ?",
+    "choix": [
+      "Un escargot",
+      "Une tortue",
+      "Une écrevisse",
+      "Un hérisson"
+    ],
+    "reponse": 1,
+    "explication": "Il l'offrit à Apollon pour se faire pardonner le vol de ses bœufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s",
+    "verif": [
+      "tortue"
+    ]
+  },
+  {
+    "id": "myt-5-0143",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre Athéna offrit-elle aux habitants de l'Attique pour l'emporter sur Poséidon ?",
+    "choix": [
+      "L'olivier",
+      "Le laurier",
+      "La vigne",
+      "Le chêne"
+    ],
+    "reponse": 0,
+    "explication": "Poséidon avait fait jaillir une source d'eau salée ; la cité choisit l'olivier et prit le nom d'Athènes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "olivier"
+    ]
+  },
+  {
+    "id": "myt-5-0144",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse inuite règne sur la mer et sur les animaux marins ?",
+    "choix": [
+      "Mami Wata",
+      "Ran",
+      "Pelé",
+      "Sedna"
+    ],
+    "reponse": 3,
+    "explication": "Selon le mythe, les phoques et les baleines sont nés de ses doigts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sedna_(mythologie)",
+    "verif": [
+      "mer"
+    ]
+  },
+  {
+    "id": "myt-5-0145",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage des mythes amérindiens du Sud-Ouest des États-Unis est représenté en joueur de flûte bossu ?",
+    "choix": [
+      "Coyote",
+      "Wakan Tanka",
+      "Manitou",
+      "Kokopelli"
+    ],
+    "reponse": 3,
+    "explication": "Figure de fertilité, il apparaît sur de nombreux pétroglyphes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kokopelli",
+    "verif": [
+      "flûte"
+    ]
+  },
+  {
+    "id": "myt-5-0146",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le dieu romain à deux visages Janus a donné son nom au mois de janvier.",
+    "reponse": true,
+    "explication": "Dieu des commencements et des passages, il regarde à la fois le passé et l'avenir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Janus",
+    "verif": [
+      "janvier"
+    ]
+  },
+  {
+    "id": "myt-5-0147",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi d'Albe la Longue était le grand-père de Romulus et Rémus ?",
+    "choix": [
+      "Tarquin",
+      "Énée",
+      "Amulius",
+      "Numitor"
+    ],
+    "reponse": 3,
+    "explication": "Chassé du trône par son frère Amulius, il fut rétabli par ses petits-fils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Romulus_et_R%C3%A9mus",
+    "verif": [
+      "Numitor"
+    ]
+  },
+  {
+    "id": "myt-5-0148",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros sage du Kalevala finlandais joue d'un kantele, une cithare, fabriqué avec la mâchoire d'un brochet ?",
+    "choix": [
+      "Ilmarinen",
+      "Kullervo",
+      "Lemminkäinen",
+      "Väinämöinen"
+    ],
+    "reponse": 3,
+    "explication": "Ilmarinen est le forgeron du Kalevala et Lemminkäinen son héros aventureux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A4in%C3%A4m%C3%B6inen",
+    "verif": [
+      "kantele"
+    ]
+  },
+  {
+    "id": "myt-5-0149",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre est l'emblème végétal de Péroun, le dieu slave du tonnerre ?",
+    "choix": [
+      "Le chêne",
+      "Le tilleul",
+      "Le sapin",
+      "Le bouleau"
+    ],
+    "reponse": 0,
+    "explication": "On associait au chêne, souvent frappé par la foudre, ce dieu dont le coq était l'emblème animal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9roun",
+    "verif": [
+      "chêne"
+    ]
+  },
+  {
+    "id": "myt-5-0150",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse aztèque, vêtue d'une jupe de serpents, est la mère du dieu Huitzilopochtli ?",
+    "choix": [
+      "Mayahuel",
+      "Xochiquetzal",
+      "Chalchiuhtlicue",
+      "Coatlicue"
+    ],
+    "reponse": 3,
+    "explication": "Son nom signifie « celle qui a une jupe de serpents » en nahuatl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coatlicue",
+    "verif": [
+      "Huitzilopochtli"
+    ]
+  },
+  {
+    "id": "myt-5-0151",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Rama et Krishna sont des avatars de quel dieu hindou ?",
+    "choix": [
+      "Brahma",
+      "Vishnou",
+      "Shiva",
+      "Indra"
+    ],
+    "reponse": 1,
+    "explication": "Vishnou, le dieu qui préserve le monde, descend sur terre sous diverses formes pour rétablir l'ordre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vishnou",
+    "verif": [
+      "avatar"
+    ]
+  },
+  {
+    "id": "myt-5-0152",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature du folklore japonais, souvent dotée d'un long nez rouge, vit dans les montagnes ?",
+    "choix": [
+      "Le tanuki",
+      "L'oni",
+      "Le tengu",
+      "Le kappa"
+    ],
+    "reponse": 2,
+    "explication": "Mi-homme mi-oiseau, il est réputé grand maître des arts martiaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tengu_(folklore)",
+    "verif": [
+      "nez"
+    ]
+  },
+  {
+    "id": "myt-5-0153",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant de la mythologie chinoise sépara le ciel et la terre en sortant d'un œuf cosmique ?",
+    "choix": [
+      "Pangu",
+      "Huangdi",
+      "Nüwa",
+      "Fuxi"
+    ],
+    "reponse": 0,
+    "explication": "À sa mort, son corps devint le monde : ses yeux le Soleil et la Lune, son souffle le vent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pangu",
+    "verif": [
+      "œuf"
+    ]
+  },
+  {
+    "id": "myt-5-0154",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu de la mythologie irlandaise possède un chaudron qui ne se vide jamais ?",
+    "choix": [
+      "Le Dagda",
+      "Ogme",
+      "Manannán",
+      "Lug"
+    ],
+    "reponse": 0,
+    "explication": "Il possède aussi une massue qui peut tuer d'un côté et ressusciter de l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dagda",
+    "verif": [
+      "chaudron"
+    ]
+  },
+  {
+    "id": "myt-5-0155",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la légende de Tristan et Iseut, quel roi de Cornouailles doit épouser Iseut ?",
+    "choix": [
+      "Le roi Lot",
+      "Le roi Arthur",
+      "Le roi Pellès",
+      "Le roi Marc"
+    ],
+    "reponse": 3,
+    "explication": "Tristan, neveu du roi, devait lui ramener Iseut d'Irlande ; un philtre d'amour bouleversa tout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_et_Iseut",
+    "verif": [
+      "Marc"
+    ]
+  },
+  {
+    "id": "myt-5-0156",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie sumérienne, quelle déesse descend aux Enfers chez sa sœur Ereshkigal ?",
+    "choix": [
+      "Nammu",
+      "Tiamat",
+      "Inanna",
+      "Ninhursag"
+    ],
+    "reponse": 2,
+    "explication": "Ce récit, l'un des plus anciens textes connus, explique peut-être le cycle des saisons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inanna",
+    "verif": [
+      "Ereshkigal"
+    ]
+  },
+  {
+    "id": "myt-5-0157",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle l'esprit protecteur de la maison dans le folklore slave ?",
+    "choix": [
+      "Le léchi",
+      "Le domovoï",
+      "La roussalka",
+      "Le vodianoï"
+    ],
+    "reponse": 1,
+    "explication": "On le disait installé derrière le poêle ; on lui laissait du lait ou du pain pour qu'il veille sur la famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Domovo%C3%AF",
+    "verif": [
+      "maison"
+    ]
+  },
+  {
+    "id": "myt-5-0158",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle divinité des eaux, souvent représentée en sirène charmeuse de serpents, est vénérée dans une grande partie de l'Afrique ?",
+    "choix": [
+      "Shango",
+      "Ogun",
+      "Mami Wata",
+      "Anansi"
+    ],
+    "reponse": 2,
+    "explication": "Son nom viendrait de l'anglais « Mammy Water » ; son culte s'étend jusqu'aux Amériques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mami_Wata",
+    "verif": [
+      "sirène"
+    ]
+  },
+  {
+    "id": "myt-5-0159",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie grecque, Poséidon est le frère de Zeus.",
+    "reponse": true,
+    "explication": "Fils de Cronos et Rhéa, Zeus, Poséidon et Hadès se partagèrent le ciel, la mer et les Enfers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pos%C3%A9idon",
+    "verif": [
+      "frère"
+    ]
+  },
+  {
+    "id": "myt-5-0160",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel éléphant blanc sert de monture au dieu hindou Indra ?",
+    "reponse": "Airavata",
+    "variantes": [
+      "Airāvata",
+      "Airavat"
+    ],
+    "explication": "Indra, roi des dieux védiques, manie aussi la foudre, le vajra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Indra",
+    "verif": [
+      "Airavata"
+    ]
   }
 ]
