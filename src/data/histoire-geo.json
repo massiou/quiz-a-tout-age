@@ -8016,5 +8016,465 @@
     "verif": [
       "1488"
     ]
+  },
+  {
+    "id": "geo-5-0165",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel fleuve Napoléon et le tsar Alexandre Ier se sont-ils rencontrés, sur un radeau, avant de signer les traités de Tilsit en 1807 ?",
+    "choix": [
+      "La Vistule",
+      "L'Oder",
+      "L'Elbe",
+      "Le Niémen"
+    ],
+    "reponse": 3,
+    "explication": "Les traités de Tilsit, signés avec la Russie puis la Prusse, marquent l'apogée de l'Empire napoléonien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Tilsit",
+    "verif": [
+      "Niémen",
+      "radeau"
+    ]
+  },
+  {
+    "id": "geo-5-0166",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel général romain a vaincu Hannibal à la bataille de Zama, en 202 av. J.-C. ?",
+    "choix": [
+      "Fabius Cunctator",
+      "Scipion l'Africain",
+      "Paul Émile",
+      "Marcellus"
+    ],
+    "reponse": 1,
+    "explication": "Cette victoire met fin à la deuxième guerre punique ; Scipion y gagne son surnom d'« Africain ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Zama",
+    "verif": [
+      "Scipion"
+    ]
+  },
+  {
+    "id": "geo-5-0167",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi d'Angleterre, comte d'Anjou, a fondé la dynastie des Plantagenêt en 1154 ?",
+    "choix": [
+      "Henri II",
+      "Guillaume le Conquérant",
+      "Richard Cœur de Lion",
+      "Jean sans Terre"
+    ],
+    "reponse": 0,
+    "explication": "Époux d'Aliénor d'Aquitaine, il régnait aussi sur une grande partie de l'ouest de la France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maison_Plantagen%C3%AAt",
+    "verif": [
+      "Henri II"
+    ]
+  },
+  {
+    "id": "geo-5-0168",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville des Pays-Bas bourguignons est né Charles Quint, en 1500 ?",
+    "choix": [
+      "Gand",
+      "Madrid",
+      "Vienne",
+      "Bruges"
+    ],
+    "reponse": 0,
+    "explication": "Héritier des Habsbourg, de la Bourgogne et des royaumes espagnols, il régna sur un empire « où le soleil ne se couche jamais ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Quint",
+    "verif": [
+      "Gand"
+    ]
+  },
+  {
+    "id": "geo-5-0169",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur byzantin a fait construire la basilique Sainte-Sophie de Constantinople, achevée en 537 ?",
+    "choix": [
+      "Héraclius",
+      "Justinien Ier",
+      "Théodose Ier",
+      "Constantin Ier"
+    ],
+    "reponse": 1,
+    "explication": "Justinien est aussi connu pour le Corpus juris civilis, grande compilation du droit romain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Justinien_Ier",
+    "verif": [
+      "Sainte-Sophie"
+    ]
+  },
+  {
+    "id": "geo-5-0170",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville, sur la rive du Tigre, fut la capitale de l'Empire assyrien sous Sennachérib et Assurbanipal ?",
+    "choix": [
+      "Ninive",
+      "Persépolis",
+      "Ur",
+      "Babylone"
+    ],
+    "reponse": 0,
+    "explication": "Ses ruines font face à l'actuelle Mossoul, en Irak ; la bibliothèque d'Assurbanipal y a été retrouvée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ninive",
+    "verif": [
+      "Assurbanipal"
+    ]
+  },
+  {
+    "id": "geo-5-0171",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi perse achéménide a ordonné la construction de Persépolis, vers 520 av. J.-C. ?",
+    "choix": [
+      "Darius Ier",
+      "Cambyse II",
+      "Xerxès Ier",
+      "Cyrus II"
+    ],
+    "reponse": 0,
+    "explication": "Ses palais, aujourd'hui en Iran, ont été incendiés en 330 av. J.-C. lors de la conquête d'Alexandre le Grand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9polis",
+    "verif": [
+      "Darius"
+    ]
+  },
+  {
+    "id": "geo-5-0172",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel prince portugais a proclamé l'indépendance du Brésil en 1822, avant d'en devenir le premier empereur ?",
+    "choix": [
+      "Pierre Ier",
+      "Sébastien Ier",
+      "Manuel Ier",
+      "Jean VI"
+    ],
+    "reponse": 0,
+    "explication": "Le « cri d'Ipiranga » du 7 septembre 1822 est devenu la fête nationale brésilienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_du_Br%C3%A9sil",
+    "verif": [
+      "Ipiranga"
+    ]
+  },
+  {
+    "id": "geo-5-0173",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle bataille navale de 1905 a vu la flotte japonaise de l'amiral Tōgō anéantir la flotte russe ?",
+    "choix": [
+      "La bataille de Tsushima",
+      "La bataille de Midway",
+      "La bataille du Jutland",
+      "La bataille de Leyte"
+    ],
+    "reponse": 0,
+    "explication": "Cette victoire décide de la guerre russo-japonaise, conclue par le traité de Portsmouth.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Tsushima",
+    "verif": [
+      "Tōgō"
+    ]
+  },
+  {
+    "id": "geo-5-0174",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1689 a fixé pour la première fois la frontière entre la Russie et la Chine des Qing ?",
+    "choix": [
+      "Le traité d'Aigun",
+      "Le traité de Kiakhta",
+      "Le traité de Pékin",
+      "Le traité de Nertchinsk"
+    ],
+    "reponse": 3,
+    "explication": "C'est le premier traité signé par la Chine avec une puissance européenne ; des jésuites ont servi d'interprètes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Nertchinsk",
+    "verif": [
+      "1689"
+    ]
+  },
+  {
+    "id": "geo-5-0175",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville est la capitale constitutionnelle de la Bolivie, où siège la Cour suprême ?",
+    "choix": [
+      "Cochabamba",
+      "Potosí",
+      "Santa Cruz de la Sierra",
+      "Sucre"
+    ],
+    "reponse": 3,
+    "explication": "Le gouvernement et le Parlement siègent à La Paz ; Sucre porte le nom du héros de l'indépendance Antonio José de Sucre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sucre_(Bolivie)",
+    "verif": [
+      "capitale constitutionnelle"
+    ]
+  },
+  {
+    "id": "geo-5-0176",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel fleuve se trouve Vientiane, capitale du Laos ?",
+    "choix": [
+      "Le Fleuve Rouge",
+      "L'Irrawaddy",
+      "Le Mékong",
+      "La Chao Phraya"
+    ],
+    "reponse": 2,
+    "explication": "La ville fait face à la Thaïlande, de l'autre côté du fleuve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vientiane",
+    "verif": [
+      "Mékong"
+    ]
+  },
+  {
+    "id": "geo-5-0177",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Turkménistan ?",
+    "choix": [
+      "Bichkek",
+      "Achgabat",
+      "Douchanbé",
+      "Tachkent"
+    ],
+    "reponse": 1,
+    "explication": "Elle a été reconstruite après le séisme de 1948 et se distingue par ses immeubles de marbre blanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achgabat",
+    "verif": [
+      "Turkménistan"
+    ]
+  },
+  {
+    "id": "geo-5-0178",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sommet du Haut Atlas marocain est le point culminant de l'Afrique du Nord ?",
+    "choix": [
+      "Le Ras Dashen",
+      "Le djebel Toubkal",
+      "Le mont Cameroun",
+      "L'Emi Koussi"
+    ],
+    "reponse": 1,
+    "explication": "Il culmine à 4 167 mètres, à une soixantaine de kilomètres au sud de Marrakech.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Djebel_Toubkal",
+    "verif": [
+      "4167"
+    ]
+  },
+  {
+    "id": "geo-5-0179",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays se partagent l'île de Bornéo ?",
+    "choix": [
+      "L'Indonésie et les Philippines",
+      "La Malaisie, Singapour et Brunei",
+      "L'Indonésie, la Malaisie et le Timor oriental",
+      "L'Indonésie, la Malaisie et Brunei"
+    ],
+    "reponse": 3,
+    "explication": "C'est la troisième plus grande île du monde ; la partie indonésienne s'appelle Kalimantan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Born%C3%A9o",
+    "verif": [
+      "Brunei",
+      "Malaisie"
+    ]
+  },
+  {
+    "id": "geo-5-0180",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit sépare la Tasmanie de l'Australie continentale ?",
+    "choix": [
+      "Le détroit de Cook",
+      "Le détroit de Malacca",
+      "Le détroit de Torres",
+      "Le détroit de Bass"
+    ],
+    "reponse": 3,
+    "explication": "Il porte le nom de l'explorateur George Bass, qui l'a franchi en 1798 avec Matthew Flinders.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Bass",
+    "verif": [
+      "Tasmanie"
+    ]
+  },
+  {
+    "id": "geo-5-0181",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle mer se jette le fleuve Amour, qui marque une partie de la frontière entre la Russie et la Chine ?",
+    "choix": [
+      "La mer de Béring",
+      "La mer du Japon",
+      "La mer Jaune",
+      "La mer d'Okhotsk"
+    ],
+    "reponse": 3,
+    "explication": "Il se jette dans le détroit de Tartarie, qui fait communiquer la mer d'Okhotsk et la mer du Japon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amour_(fleuve)",
+    "verif": [
+      "Okhotsk"
+    ]
+  },
+  {
+    "id": "geo-5-0182",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lac africain est le deuxième lac le plus profond du monde, après le lac Baïkal ?",
+    "choix": [
+      "Le lac Tanganyika",
+      "Le lac Tchad",
+      "Le lac Malawi",
+      "Le lac Victoria"
+    ],
+    "reponse": 0,
+    "explication": "Il dépasse 1 400 mètres de profondeur et se partage entre quatre pays : Burundi, RD Congo, Tanzanie et Zambie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Tanganyika",
+    "verif": [
+      "profond"
+    ]
+  },
+  {
+    "id": "geo-5-0183",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve la plus grande partie du désert d'Atacama, l'un des plus arides du monde ?",
+    "choix": [
+      "Le Pérou",
+      "L'Argentine",
+      "Le Chili",
+      "La Bolivie"
+    ],
+    "reponse": 2,
+    "explication": "Certaines stations n'y ont jamais enregistré de pluie ; son ciel très pur attire les grands observatoires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d'Atacama",
+    "verif": [
+      "Chili"
+    ]
+  },
+  {
+    "id": "geo-5-0184",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle bataille de 1745, remportée par le maréchal de Saxe, est restée célèbre pour la formule « Messieurs les Anglais, tirez les premiers » ?",
+    "choix": [
+      "La bataille de Malplaquet",
+      "La bataille de Denain",
+      "La bataille de Fontenoy",
+      "La bataille de Rocroi"
+    ],
+    "reponse": 2,
+    "explication": "Elle se déroule pendant la guerre de Succession d'Autriche, dans l'actuelle Belgique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy",
+    "verif": [
+      "tirez les premiers"
+    ]
+  },
+  {
+    "id": "geo-5-0185",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune général, futur « Grand Condé », a remporté la bataille de Rocroi en 1643 ?",
+    "choix": [
+      "Le duc d'Enghien",
+      "Turenne",
+      "Le maréchal de Luxembourg",
+      "Vauban"
+    ],
+    "reponse": 0,
+    "explication": "Âgé de 21 ans, il bat l'armée espagnole quelques jours après la mort de Louis XIII.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Rocroi",
+    "verif": [
+      "Enghien"
+    ]
+  },
+  {
+    "id": "geo-5-0186",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de Sparte commandait les Grecs à la bataille des Thermopyles, en 480 av. J.-C. ?",
+    "choix": [
+      "Lycurgue",
+      "Léonidas Ier",
+      "Pausanias",
+      "Agésilas II"
+    ],
+    "reponse": 1,
+    "explication": "Le défilé des Thermopyles a retardé l'armée perse de Xerxès Ier pendant plusieurs jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_des_Thermopyles",
+    "verif": [
+      "Léonidas"
+    ]
+  },
+  {
+    "id": "geo-5-0187",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel détroit sépare la Sicile de la Calabre, à la pointe de la botte italienne ?",
+    "reponse": "Détroit de Messine",
+    "variantes": [
+      "Messine",
+      "le détroit de Messine"
+    ],
+    "explication": "Large d'environ 3 km au plus étroit, il était associé dans l'Antiquité aux monstres Charybde et Scylla.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Messine",
+    "verif": [
+      "Calabre"
+    ]
   }
 ]

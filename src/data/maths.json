@@ -8805,5 +8805,415 @@
     "verif": [
       "Héron d'Alexandrie"
     ]
+  },
+  {
+    "id": "math-5-0181",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel théorème donne l'aire d'un polygone dont les sommets sont des points à coordonnées entières, à partir des points intérieurs et des points du bord ?",
+    "choix": [
+      "La formule de Héron",
+      "Le théorème de Stokes",
+      "Le théorème de Pick",
+      "La formule de Viète"
+    ],
+    "reponse": 2,
+    "explication": "Énoncé par Georg Pick en 1899 : A = i + b/2 − 1, où i compte les points intérieurs et b ceux du bord.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pick",
+    "verif": [
+      "Georg Pick"
+    ]
+  },
+  {
+    "id": "math-5-0182",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle formule permet de calculer l'aire d'un triangle à partir des seules longueurs de ses trois côtés ?",
+    "choix": [
+      "Le théorème de Pick",
+      "La formule de Brahmagupta-Fibonacci",
+      "La formule de Héron",
+      "La relation de Chasles"
+    ],
+    "reponse": 2,
+    "explication": "Elle utilise le demi-périmètre p : A = √(p(p−a)(p−b)(p−c)).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Formule_de_H%C3%A9ron",
+    "verif": [
+      "demi-périmètre"
+    ]
+  },
+  {
+    "id": "math-5-0183",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le paradoxe statistique où une tendance observée dans plusieurs groupes s'inverse quand on les regroupe ?",
+    "choix": [
+      "Le paradoxe de Russell",
+      "Le paradoxe de Saint-Pétersbourg",
+      "Le paradoxe de Bertrand",
+      "Le paradoxe de Simpson"
+    ],
+    "reponse": 3,
+    "explication": "Il a été décrit par Edward Simpson en 1951 ; on le rencontre souvent dans les études médicales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_de_Simpson",
+    "verif": [
+      "Simpson"
+    ]
+  },
+  {
+    "id": "math-5-0184",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nombre à quatre chiffres atteint-on toujours avec la routine de Kaprekar (ranger les chiffres dans l'ordre décroissant, puis soustraire le nombre rangé dans l'ordre croissant), sauf si les quatre chiffres sont identiques ?",
+    "reponse": "6174",
+    "explication": "Une fois atteint, 6174 se reproduit : 7641 − 1467 = 6174.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Algorithme_de_Kaprekar",
+    "verif": [
+      "6174"
+    ]
+  },
+  {
+    "id": "math-5-0185",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom la loi des cosinus est-elle souvent enseignée en France ?",
+    "choix": [
+      "Le théorème de Ceva",
+      "Le théorème d'Al-Kashi",
+      "Le théorème de Ménélaüs",
+      "Le théorème de Stewart"
+    ],
+    "reponse": 1,
+    "explication": "Elle généralise Pythagore : c² = a² + b² − 2ab cos γ. Le savant persan Al-Kashi l'a mise sous une forme utilisable en trigonométrie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_des_cosinus",
+    "verif": [
+      "Al-Kashi"
+    ]
+  },
+  {
+    "id": "math-5-0186",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon quel théorème les milieux des côtés de n'importe quel quadrilatère forment-ils un parallélogramme ?",
+    "choix": [
+      "Le théorème de Napoléon",
+      "Le théorème de Morley",
+      "Le théorème de Varignon",
+      "Le théorème de Thalès"
+    ],
+    "reponse": 2,
+    "explication": "Pierre Varignon l'a publié au début du XVIIIe siècle ; l'aire de ce parallélogramme vaut la moitié de celle du quadrilatère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Varignon",
+    "verif": [
+      "parallélogramme"
+    ]
+  },
+  {
+    "id": "math-5-0187",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par combien de points remarquables d'un triangle passe le cercle d'Euler ?",
+    "choix": [
+      "Douze",
+      "Six",
+      "Sept",
+      "Neuf"
+    ],
+    "reponse": 3,
+    "explication": "Il passe par les milieux des côtés, les pieds des hauteurs et les milieux des segments joignant l'orthocentre aux sommets ; on l'appelle aussi cercle des neuf points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cercle_d'Euler",
+    "verif": [
+      "neuf points"
+    ]
+  },
+  {
+    "id": "math-5-0188",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien belge a donné son nom à la suite 1, 1, 2, 5, 14, 42, 132… ?",
+    "choix": [
+      "Eugène Catalan",
+      "Pierre Deligne",
+      "Charles-Jean de La Vallée Poussin",
+      "Adolphe Quetelet"
+    ],
+    "reponse": 0,
+    "explication": "Les nombres de Catalan comptent par exemple les façons de parenthéser un produit ou de trianguler un polygone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_de_Catalan",
+    "verif": [
+      "Catalan",
+      "1814"
+    ]
+  },
+  {
+    "id": "math-5-0189",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année Jacques Hadamard et Charles-Jean de La Vallée Poussin ont-ils démontré, chacun de leur côté, le théorème des nombres premiers ?",
+    "choix": [
+      "1859",
+      "1914",
+      "1896",
+      "1931"
+    ],
+    "reponse": 2,
+    "explication": "Le théorème dit que le nombre de nombres premiers inférieurs à x est équivalent à x / ln x.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_nombres_premiers",
+    "verif": [
+      "1896"
+    ]
+  },
+  {
+    "id": "math-5-0190",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la valeur de la somme des inverses des carrés des entiers, 1 + 1/4 + 1/9 + 1/16 + … (problème de Bâle) ?",
+    "choix": [
+      "π/4",
+      "π²/6",
+      "e − 1",
+      "ln 2"
+    ],
+    "reponse": 1,
+    "explication": "Leonhard Euler a trouvé ce résultat en 1735, près d'un siècle après que la question a été posée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_B%C3%A2le",
+    "verif": [
+      "Euler",
+      "1735"
+    ]
+  },
+  {
+    "id": "math-5-0191",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de diagonales possède un polygone convexe à 12 côtés ?",
+    "choix": [
+      "60",
+      "54",
+      "48",
+      "66"
+    ],
+    "reponse": 1,
+    "explication": "Un polygone à n côtés a n(n − 3)/2 diagonales : 12 × 9 / 2 = 54.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0192",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le chiffre des unités de 7 puissance 2026 ?",
+    "choix": [
+      "7",
+      "3",
+      "1",
+      "9"
+    ],
+    "reponse": 3,
+    "explication": "Les puissances de 7 se terminent par 7, 9, 3, 1 en boucle ; 2026 = 4 × 506 + 2, donc on tombe sur 9.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0193",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Par combien de zéros se termine l'écriture du nombre 100! (factorielle 100) ?",
+    "reponse": "24",
+    "explication": "On compte les facteurs 5 : 100/5 = 20, plus 100/25 = 4, soit 24 zéros.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0194",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on choisir 3 délégués dans une classe de 10 élèves ?",
+    "choix": [
+      "30",
+      "1 000",
+      "120",
+      "720"
+    ],
+    "reponse": 2,
+    "explication": "C'est le coefficient binomial « 3 parmi 10 » : 10 × 9 × 8 / (3 × 2 × 1) = 120.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0195",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la probabilité d'obtenir au moins un six en lançant deux dés ?",
+    "choix": [
+      "1/6",
+      "1/3",
+      "11/36",
+      "1/36"
+    ],
+    "reponse": 2,
+    "explication": "On passe par l'événement contraire : 1 − (5/6)² = 1 − 25/36 = 11/36.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0196",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe est la solution du problème de la brachistochrone, posé par Jean Bernoulli en 1696 ?",
+    "choix": [
+      "La cycloïde",
+      "La chaînette",
+      "La parabole",
+      "La spirale logarithmique"
+    ],
+    "reponse": 0,
+    "explication": "C'est la courbe de descente la plus rapide entre deux points sous l'effet de la pesanteur, plus rapide que la ligne droite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Courbe_brachistochrone",
+    "verif": [
+      "cycloïde"
+    ]
+  },
+  {
+    "id": "math-5-0197",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom porte la courbe que forme un câble suspendu par ses deux extrémités et soumis à son seul poids ?",
+    "choix": [
+      "La chaînette",
+      "La parabole",
+      "La cycloïde",
+      "La lemniscate"
+    ],
+    "reponse": 0,
+    "explication": "Galilée la croyait parabolique ; Leibniz, Huygens et Jean Bernoulli ont trouvé son équation en 1691.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cha%C3%AEnette",
+    "verif": [
+      "Huygens"
+    ]
+  },
+  {
+    "id": "math-5-0198",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dispositif à clous, où des billes tombent dans des cases, illustre la convergence de la loi binomiale vers la loi normale ?",
+    "choix": [
+      "La machine de Turing",
+      "L'aiguille de Buffon",
+      "La planche de Galton",
+      "L'urne de Pólya"
+    ],
+    "reponse": 2,
+    "explication": "Elle doit son nom au savant britannique Francis Galton, à la fin du XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Planche_de_Galton",
+    "verif": [
+      "Francis Galton"
+    ]
+  },
+  {
+    "id": "math-5-0199",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'expérience de l'aiguille de Buffon permet d'obtenir une valeur approchée du nombre π en lançant des aiguilles sur un parquet.",
+    "reponse": true,
+    "explication": "La probabilité qu'une aiguille coupe une rainure fait intervenir π ; Buffon l'a étudiée au XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aiguille_de_Buffon",
+    "verif": [
+      "Buffon",
+      "parquet"
+    ]
+  },
+  {
+    "id": "math-5-0200",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel théorème affirme qu'un entier p > 1 est premier si et seulement si (p − 1)! + 1 est divisible par p ?",
+    "choix": [
+      "Le théorème de Wilson",
+      "Le théorème chinois des restes",
+      "Le théorème d'Euclide",
+      "Le petit théorème de Fermat"
+    ],
+    "reponse": 0,
+    "explication": "Il porte le nom de John Wilson, mais c'est Lagrange qui l'a démontré en 1771.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Wilson",
+    "verif": [
+      "Lagrange"
+    ]
+  },
+  {
+    "id": "math-5-0201",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Depuis une preuve informatique de 2010, combien de mouvements suffisent toujours, au maximum, pour résoudre n'importe quelle position du Rubik's Cube ?",
+    "choix": [
+      "20",
+      "26",
+      "42",
+      "18"
+    ],
+    "reponse": 0,
+    "explication": "Ce maximum est surnommé le « nombre de Dieu » ; il a demandé l'équivalent de 35 années de calcul d'un processeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rubik's_Cube",
+    "verif": [
+      "nombre de Dieu"
+    ]
+  },
+  {
+    "id": "math-5-0202",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel théorème affirme que les trisectrices des angles de n'importe quel triangle se coupent en formant un triangle équilatéral ?",
+    "choix": [
+      "Le théorème de Morley",
+      "Le théorème de Varignon",
+      "Le théorème de Ménélaüs",
+      "Le théorème de Ceva"
+    ],
+    "reponse": 0,
+    "explication": "Frank Morley l'a découvert en 1899 ; c'est l'un des résultats les plus surprenants de la géométrie du triangle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Morley",
+    "verif": [
+      "équilatéral"
+    ]
   }
 ]

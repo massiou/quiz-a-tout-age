@@ -6634,5 +6634,437 @@
     "verif": [
       "Oiseau dans l'espace"
     ]
+  },
+  {
+    "id": "div-5-0149",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel musée est exposée la première version du Sacre de Napoléon, peint par Jacques-Louis David ?",
+    "choix": [
+      "Le musée d'Orsay",
+      "Le musée du Louvre",
+      "Le musée de l'Armée",
+      "Le musée Carnavalet"
+    ],
+    "reponse": 1,
+    "explication": "Ce tableau immense, de près de 10 mètres de large, représente en fait le couronnement de Joséphine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on",
+    "verif": [
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0150",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel musée de La Haye est conservée La Jeune Fille à la perle de Vermeer ?",
+    "choix": [
+      "Le musée Van Gogh",
+      "Le Mauritshuis",
+      "Le musée Kröller-Müller",
+      "Le Rijksmuseum"
+    ],
+    "reponse": 1,
+    "explication": "Le tableau, peint vers 1665, est parfois surnommé « la Joconde du Nord ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle",
+    "verif": [
+      "Mauritshuis"
+    ]
+  },
+  {
+    "id": "div-5-0151",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a fait scandale au Salon de 1865 avec son tableau Olympia ?",
+    "choix": [
+      "Gustave Courbet",
+      "Édouard Manet",
+      "Claude Monet",
+      "Alexandre Cabanel"
+    ],
+    "reponse": 1,
+    "explication": "Il reprend la pose de la Vénus d'Urbin de Titien, mais avec une franchise qui choqua le public.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olympia_(Manet)",
+    "verif": [
+      "1865"
+    ]
+  },
+  {
+    "id": "div-5-0152",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur a réalisé le groupe des Bourgeois de Calais, inauguré en 1895 ?",
+    "choix": [
+      "Camille Claudel",
+      "Aristide Maillol",
+      "Antoine Bourdelle",
+      "Auguste Rodin"
+    ],
+    "reponse": 3,
+    "explication": "Il rend hommage aux six notables qui se livrèrent au roi d'Angleterre pour sauver leur ville en 1347.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Bourgeois_de_Calais",
+    "verif": [
+      "Rodin"
+    ]
+  },
+  {
+    "id": "div-5-0153",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année la Vénus de Milo a-t-elle été découverte sur l'île grecque de Milos ?",
+    "choix": [
+      "1820",
+      "1901",
+      "1863",
+      "1789"
+    ],
+    "reponse": 0,
+    "explication": "Offerte à Louis XVIII, elle est exposée au Louvre depuis 1821.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Milo",
+    "verif": [
+      "1820"
+    ]
+  },
+  {
+    "id": "div-5-0154",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a dessiné le musée Solomon R. Guggenheim de New York, avec sa célèbre rampe en spirale ?",
+    "choix": [
+      "Ludwig Mies van der Rohe",
+      "Frank Gehry",
+      "Frank Lloyd Wright",
+      "Ieoh Ming Pei"
+    ],
+    "reponse": 2,
+    "explication": "Le musée a ouvert en 1959, quelques mois après la mort de l'architecte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Solomon_R._Guggenheim",
+    "verif": [
+      "Frank Lloyd Wright"
+    ]
+  },
+  {
+    "id": "div-5-0155",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte danois a conçu la Grande Arche de la Défense, inaugurée en 1989 ?",
+    "choix": [
+      "Bjarke Ingels",
+      "Jørn Utzon",
+      "Johan Otto von Spreckelsen",
+      "Arne Jacobsen"
+    ],
+    "reponse": 2,
+    "explication": "Ce cube évidé de plus de 100 mètres prolonge l'axe historique qui part du Louvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arche_de_la_D%C3%A9fense",
+    "verif": [
+      "Spreckelsen"
+    ]
+  },
+  {
+    "id": "div-5-0156",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu l'Opéra Bastille, inauguré en 1989 ?",
+    "choix": [
+      "Dominique Perrault",
+      "Jean Nouvel",
+      "Christian de Portzamparc",
+      "Carlos Ott"
+    ],
+    "reponse": 3,
+    "explication": "Cet architecte uruguayo-canadien a remporté le concours international lancé en 1983.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Bastille",
+    "verif": [
+      "Carlos Ott"
+    ]
+  },
+  {
+    "id": "div-5-0157",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel groupe a sorti en 1977 l'album Rumours, l'un des plus vendus de l'histoire ?",
+    "choix": [
+      "Led Zeppelin",
+      "Eagles",
+      "The Doors",
+      "Fleetwood Mac"
+    ],
+    "reponse": 3,
+    "explication": "Il contient notamment Go Your Own Way et Dreams.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rumours",
+    "verif": [
+      "Fleetwood Mac"
+    ]
+  },
+  {
+    "id": "div-5-0158",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur-compositeur a écrit La Javanaise, chanson de 1963 créée avec Juliette Gréco ?",
+    "choix": [
+      "Serge Gainsbourg",
+      "Léo Ferré",
+      "Georges Brassens",
+      "Jacques Brel"
+    ],
+    "reponse": 0,
+    "explication": "Le refrain joue sur l'ajout de la syllabe « av » dans les mots, comme dans l'argot du javanais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Javanaise",
+    "verif": [
+      "Gainsbourg"
+    ]
+  },
+  {
+    "id": "div-5-0159",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste a réalisé Les Parapluies de Cherbourg (1964), film entièrement chanté ?",
+    "choix": [
+      "Jacques Demy",
+      "Agnès Varda",
+      "Jean-Luc Godard",
+      "François Truffaut"
+    ],
+    "reponse": 0,
+    "explication": "Avec une musique de Michel Legrand, le film a reçu la Palme d'or ; Catherine Deneuve y tient le rôle principal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg",
+    "verif": [
+      "Demy"
+    ]
+  },
+  {
+    "id": "div-5-0160",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur tient le rôle principal masculin d'À bout de souffle, de Jean-Luc Godard (1960) ?",
+    "choix": [
+      "Jean-Louis Trintignant",
+      "Alain Delon",
+      "Michel Piccoli",
+      "Jean-Paul Belmondo"
+    ],
+    "reponse": 3,
+    "explication": "Ce film est l'un des manifestes de la Nouvelle Vague, avec Jean Seberg à ses côtés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%80_bout_de_souffle",
+    "verif": [
+      "Belmondo"
+    ]
+  },
+  {
+    "id": "div-5-0161",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film d'Akira Kurosawa a remporté le Lion d'or à la Mostra de Venise en 1951 ?",
+    "choix": [
+      "Rashōmon",
+      "Kagemusha",
+      "Ran",
+      "Les Sept Samouraïs"
+    ],
+    "reponse": 0,
+    "explication": "Il raconte un même événement selon plusieurs témoins qui se contredisent ; on parle depuis d'« effet Rashōmon ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rash%C5%8Dmon_(film,_1950)",
+    "verif": [
+      "Lion d'or"
+    ]
+  },
+  {
+    "id": "div-5-0162",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste soviétique a réalisé Le Cuirassé Potemkine (1925) ?",
+    "choix": [
+      "Vsevolod Poudovkine",
+      "Sergueï Eisenstein",
+      "Andreï Tarkovski",
+      "Dziga Vertov"
+    ],
+    "reponse": 1,
+    "explication": "La scène de l'escalier d'Odessa est l'une des plus étudiées de l'histoire du montage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Cuirass%C3%A9_Potemkine",
+    "verif": [
+      "Eisenstein"
+    ]
+  },
+  {
+    "id": "div-5-0163",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé le personnage de Spirou en 1938 ?",
+    "choix": [
+      "Hergé",
+      "Jijé",
+      "André Franquin",
+      "Rob-Vel"
+    ],
+    "reponse": 3,
+    "explication": "Spirou était au départ groom dans un grand hôtel ; Franquin a repris la série après la guerre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spirou",
+    "verif": [
+      "Rob-Vel"
+    ]
+  },
+  {
+    "id": "div-5-0164",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mangaka a créé Slam Dunk, manga de basket-ball publié de 1990 à 1996 ?",
+    "choix": [
+      "Masashi Kishimoto",
+      "Rumiko Takahashi",
+      "Takehiko Inoue",
+      "Eiichirō Oda"
+    ],
+    "reponse": 2,
+    "explication": "Le manga a beaucoup contribué à la popularité du basket au Japon ; son auteur a ensuite créé Vagabond.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Slam_Dunk_(manga)",
+    "verif": [
+      "Inoue"
+    ]
+  },
+  {
+    "id": "div-5-0165",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel opéra de Léo Delibes chante-t-on le célèbre « Duo des fleurs » ?",
+    "choix": [
+      "Manon",
+      "Les Pêcheurs de perles",
+      "Thaïs",
+      "Lakmé"
+    ],
+    "reponse": 3,
+    "explication": "Créé à l'Opéra-Comique en 1883, l'opéra se déroule en Inde sous domination britannique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lakm%C3%A9",
+    "verif": [
+      "Duo des fleurs"
+    ]
+  },
+  {
+    "id": "div-5-0166",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit la musique du ballet Giselle, créé à Paris en 1841 ?",
+    "choix": [
+      "Léo Delibes",
+      "Adolphe Adam",
+      "Ludwig Minkus",
+      "Piotr Ilitch Tchaïkovski"
+    ],
+    "reponse": 1,
+    "explication": "Ce ballet romantique, sur un livret de Théophile Gautier, met en scène les willis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giselle_(ballet)",
+    "verif": [
+      "Adolphe Adam"
+    ]
+  },
+  {
+    "id": "div-5-0167",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville Maurice Béjart a-t-il fondé en 1960 le Ballet du XXe siècle ?",
+    "choix": [
+      "Lyon",
+      "Bruxelles",
+      "Genève",
+      "Amsterdam"
+    ],
+    "reponse": 1,
+    "explication": "Il y a créé de nombreuses chorégraphies, dont sa célèbre version du Boléro de Ravel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maurice_B%C3%A9jart",
+    "verif": [
+      "Bruxelles"
+    ]
+  },
+  {
+    "id": "div-5-0168",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le personnage de Tintin est apparu pour la première fois en 1929, dans Le Petit Vingtième, supplément d'un journal belge.",
+    "reponse": true,
+    "explication": "Hergé y publie Tintin au pays des Soviets à partir du 10 janvier 1929.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tintin",
+    "verif": [
+      "Petit Vingtième",
+      "1929"
+    ]
+  },
+  {
+    "id": "div-5-0169",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel compositeur français a écrit l'opéra Pelléas et Mélisande, créé en 1902 ?",
+    "reponse": "Claude Debussy",
+    "variantes": [
+      "Debussy"
+    ],
+    "explication": "Le livret reprend presque mot pour mot la pièce du poète belge Maurice Maeterlinck.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(op%C3%A9ra)",
+    "verif": [
+      "Debussy"
+    ]
+  },
+  {
+    "id": "div-5-0170",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit la musique de la chanson Les Feuilles mortes, sur des paroles de Jacques Prévert ?",
+    "choix": [
+      "Michel Legrand",
+      "Joseph Kosma",
+      "Georges Delerue",
+      "Francis Lai"
+    ],
+    "reponse": 1,
+    "explication": "Écrite pour le film Les Portes de la nuit (1946) de Marcel Carné, elle est devenue un standard repris dans le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Feuilles_mortes",
+    "verif": [
+      "Kosma"
+    ]
   }
 ]

@@ -7298,5 +7298,428 @@
     "verif": [
       "Sganarelle"
     ]
+  },
+  {
+    "id": "fr-5-0154",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel moraliste du XVIIe siècle a publié Les Caractères, peinture satirique de la société de son temps ?",
+    "choix": [
+      "Blaise Pascal",
+      "Saint-Simon",
+      "Jean de La Bruyère",
+      "François de La Rochefoucauld"
+    ],
+    "reponse": 2,
+    "explication": "La Bruyère publie Les Caractères en 1688, à la suite de sa traduction de Théophraste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Caract%C3%A8res",
+    "verif": [
+      "La Bruyère"
+    ]
+  },
+  {
+    "id": "fr-5-0155",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est l'auteur des Réflexions ou sentences et maximes morales, publiées en 1665 ?",
+    "choix": [
+      "Chamfort",
+      "Vauvenargues",
+      "François de La Rochefoucauld",
+      "Jean de La Bruyère"
+    ],
+    "reponse": 2,
+    "explication": "Ces maximes brèves montrent l'amour-propre derrière nos vertus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_La_Rochefoucauld",
+    "verif": [
+      "Maximes"
+    ]
+  },
+  {
+    "id": "fr-5-0156",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle tragédie de Corneille l'empereur Auguste prononce-t-il « Soyons amis, Cinna » ?",
+    "choix": [
+      "Polyeucte",
+      "Cinna",
+      "Horace",
+      "Nicomède"
+    ],
+    "reponse": 1,
+    "explication": "La pièce, créée vers 1641, montre la clémence d'Auguste face à une conjuration.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cinna_(Corneille)",
+    "verif": [
+      "Auguste",
+      "Clémence"
+    ]
+  },
+  {
+    "id": "fr-5-0157",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pièce de Victor Hugo a provoqué en 1830 une célèbre « bataille » entre classiques et romantiques ?",
+    "choix": [
+      "Lorenzaccio",
+      "Chatterton",
+      "Ruy Blas",
+      "Hernani"
+    ],
+    "reponse": 3,
+    "explication": "La première, le 25 février 1830 à la Comédie-Française, marque le triomphe du drame romantique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hernani",
+    "verif": [
+      "bataille d'Hernani"
+    ]
+  },
+  {
+    "id": "fr-5-0158",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a écrit le drame Lorenzaccio (1834) ?",
+    "choix": [
+      "Alexandre Dumas",
+      "Alfred de Vigny",
+      "Alfred de Musset",
+      "Victor Hugo"
+    ],
+    "reponse": 2,
+    "explication": "La pièce se déroule dans la Florence des Médicis ; elle n'a été jouée qu'en 1896, avec Sarah Bernhardt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lorenzaccio",
+    "verif": [
+      "Musset"
+    ]
+  },
+  {
+    "id": "fr-5-0159",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville antique se déroule Salammbô, roman de Gustave Flaubert ?",
+    "choix": [
+      "Carthage",
+      "Rome",
+      "Babylone",
+      "Alexandrie"
+    ],
+    "reponse": 0,
+    "explication": "Publié en 1862, le roman a pour cadre la guerre des Mercenaires, après la première guerre punique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salammb%C3%B4",
+    "verif": [
+      "Carthage"
+    ]
+  },
+  {
+    "id": "fr-5-0160",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Émile Zola raconte la vie de la blanchisseuse Gervaise dans un quartier ouvrier de Paris ?",
+    "choix": [
+      "Au Bonheur des Dames",
+      "Le Ventre de Paris",
+      "L'Assommoir",
+      "La Bête humaine"
+    ],
+    "reponse": 2,
+    "explication": "Septième volume des Rougon-Macquart, publié en 1877, il fit scandale par sa langue populaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Assommoir",
+    "verif": [
+      "Gervaise"
+    ]
+  },
+  {
+    "id": "fr-5-0161",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel recueil collectif de 1880 a paru Boule de suif, de Guy de Maupassant ?",
+    "choix": [
+      "Les Soirées de Saint-Pétersbourg",
+      "Le Parnasse contemporain",
+      "Les Soirées de Médan",
+      "Les Contes du lundi"
+    ],
+    "reponse": 2,
+    "explication": "Ce recueil réunit des nouvelles de Zola et de ses jeunes amis naturalistes ; la nouvelle lança Maupassant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boule_de_suif",
+    "verif": [
+      "Soirées de Médan"
+    ]
+  },
+  {
+    "id": "fr-5-0162",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète a écrit La Prose du Transsibérien et de la petite Jehanne de France (1913) ?",
+    "choix": [
+      "Blaise Cendrars",
+      "Guillaume Apollinaire",
+      "Pierre Reverdy",
+      "Max Jacob"
+    ],
+    "reponse": 0,
+    "explication": "Le poème a été publié sous forme d'un dépliant de deux mètres, illustré par Sonia Delaunay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Prose_du_Transsib%C3%A9rien_et_de_la_petite_Jehanne_de_France",
+    "verif": [
+      "Cendrars"
+    ]
+  },
+  {
+    "id": "fr-5-0163",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Antoine de Saint-Exupéry a reçu le prix Femina en 1931 ?",
+    "choix": [
+      "Vol de nuit",
+      "Terre des hommes",
+      "Pilote de guerre",
+      "Courrier sud"
+    ],
+    "reponse": 0,
+    "explication": "Il s'inspire de son expérience de l'Aéropostale en Amérique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vol_de_nuit",
+    "verif": [
+      "Femina"
+    ]
+  },
+  {
+    "id": "fr-5-0164",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épidémie frappe la Provence dans Le Hussard sur le toit de Jean Giono ?",
+    "choix": [
+      "La variole",
+      "La peste",
+      "Le choléra",
+      "Le typhus"
+    ],
+    "reponse": 2,
+    "explication": "Le roman, publié en 1951, suit Angelo Pardi à travers la Provence de 1832.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Hussard_sur_le_toit",
+    "verif": [
+      "choléra"
+    ]
+  },
+  {
+    "id": "fr-5-0165",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain algérien a publié le roman Nedjma en 1956 ?",
+    "choix": [
+      "Kateb Yacine",
+      "Rachid Boudjedra",
+      "Mouloud Feraoun",
+      "Mohammed Dib"
+    ],
+    "reponse": 0,
+    "explication": "Nedjma, « étoile » en arabe, est le nom de la femme aimée de quatre jeunes hommes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nedjma_(roman)",
+    "verif": [
+      "Kateb Yacine"
+    ]
+  },
+  {
+    "id": "fr-5-0166",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle romancière sénégalaise a écrit Une si longue lettre (1979) ?",
+    "choix": [
+      "Fatou Diome",
+      "Aminata Sow Fall",
+      "Mariama Bâ",
+      "Ken Bugul"
+    ],
+    "reponse": 2,
+    "explication": "Ce roman épistolaire a reçu le premier prix Noma de publication en Afrique en 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mariama_B%C3%A2",
+    "verif": [
+      "Une si longue lettre"
+    ]
+  },
+  {
+    "id": "fr-5-0167",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle écrivaine québécoise a publié le roman Kamouraska en 1970 ?",
+    "choix": [
+      "Marie-Claire Blais",
+      "Gabrielle Roy",
+      "Antonine Maillet",
+      "Anne Hébert"
+    ],
+    "reponse": 3,
+    "explication": "Le roman a été adapté au cinéma par Claude Jutra en 1973.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anne_H%C3%A9bert",
+    "verif": [
+      "Kamouraska"
+    ]
+  },
+  {
+    "id": "fr-5-0168",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mot « silhouette » vient du nom d'un contrôleur général des finances de quel roi ?",
+    "choix": [
+      "Henri IV",
+      "Louis XIV",
+      "Louis XVI",
+      "Louis XV"
+    ],
+    "reponse": 3,
+    "explication": "Étienne de Silhouette, en poste en 1759, était réputé pour ses économies ; son nom a fini par désigner un dessin réduit au contour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tienne_de_Silhouette",
+    "verif": [
+      "Louis XV"
+    ]
+  },
+  {
+    "id": "fr-5-0169",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Eugène Poubelle, qui a imposé les boîtes à ordures en 1883, était préfet de quel département ?",
+    "choix": [
+      "Le Rhône",
+      "La Seine",
+      "Le Nord",
+      "La Gironde"
+    ],
+    "reponse": 1,
+    "explication": "Son arrêté obligeait les propriétaires parisiens à fournir des récipients à ordures ; le mot « poubelle » est entré au dictionnaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Poubelle",
+    "verif": [
+      "Seine"
+    ]
+  },
+  {
+    "id": "fr-5-0170",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe « résoudre » au passé simple, à la 1re personne du pluriel ?",
+    "choix": [
+      "Nous résolvîmes",
+      "Nous résoudâmes",
+      "Nous résolûmes",
+      "Nous résolvâmes"
+    ],
+    "reponse": 2,
+    "explication": "Le passé simple de résoudre se forme sur le radical « résol- » : je résolus, nous résolûmes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0171",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'écrit le verbe « croire » au subjonctif présent, à la 1re personne du pluriel ?",
+    "choix": [
+      "Que nous croiions",
+      "Que nous croyons",
+      "Que nous croyions",
+      "Que nous croyiions"
+    ],
+    "reponse": 2,
+    "explication": "Comme à l'imparfait, on garde le y du radical et on ajoute la terminaison -ions.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0172",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel mathématicien Raymond Queneau a-t-il fondé l'Oulipo en 1960 ?",
+    "choix": [
+      "Jacques Roubaud",
+      "Georges Perec",
+      "François Le Lionnais",
+      "Italo Calvino"
+    ],
+    "reponse": 2,
+    "explication": "L'Ouvroir de littérature potentielle invente des contraintes d'écriture ; Perec et Roubaud l'ont rejoint plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oulipo",
+    "verif": [
+      "Le Lionnais"
+    ]
+  },
+  {
+    "id": "fr-5-0173",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit l'Histoire du chevalier des Grieux et de Manon Lescaut (1731) ?",
+    "choix": [
+      "L'abbé Prévost",
+      "Choderlos de Laclos",
+      "Marivaux",
+      "Crébillon fils"
+    ],
+    "reponse": 0,
+    "explication": "Le roman a inspiré deux opéras célèbres : Manon de Massenet et Manon Lescaut de Puccini.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manon_Lescaut",
+    "verif": [
+      "Prévost"
+    ]
+  },
+  {
+    "id": "fr-5-0174",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Atala, de Chateaubriand, se déroule chez les Indiens d'Amérique du Nord.",
+    "reponse": true,
+    "explication": "Le récit, publié en 1801, est raconté par le vieux Natchez Chactas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atala",
+    "verif": [
+      "Chactas"
+    ]
+  },
+  {
+    "id": "fr-5-0175",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Sous quel nom de plume est connu Jacques Anatole Thibault, prix Nobel de littérature en 1921 ?",
+    "reponse": "Anatole France",
+    "explication": "Il est l'auteur du Crime de Sylvestre Bonnard et des Dieux ont soif.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anatole_France",
+    "verif": [
+      "Thibault"
+    ]
   }
 ]

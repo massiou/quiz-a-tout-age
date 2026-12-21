@@ -9710,5 +9710,463 @@
     "verif": [
       "stibium"
     ]
+  },
+  {
+    "id": "sci-5-0191",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île, alors danoise, Tycho Brahe a-t-il fait construire son observatoire d'Uraniborg ?",
+    "choix": [
+      "Bornholm",
+      "Seeland",
+      "Ven (ou Hven)",
+      "Fionie"
+    ],
+    "reponse": 2,
+    "explication": "Ses mesures très précises des positions des planètes ont permis à Kepler d'établir ses lois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tycho_Brahe",
+    "verif": [
+      "Uraniborg",
+      "Ven"
+    ]
+  },
+  {
+    "id": "sci-5-0192",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel ouvrage de 1610 Galilée révèle-t-il ses premières observations à la lunette, dont les satellites de Jupiter ?",
+    "choix": [
+      "Dialogue sur les deux grands systèmes du monde",
+      "De revolutionibus orbium coelestium",
+      "Principia mathematica",
+      "Sidereus nuncius"
+    ],
+    "reponse": 3,
+    "explication": "Son titre signifie « Le Messager des étoiles » ; Galilée y décrit aussi les reliefs de la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sidereus_nuncius",
+    "verif": [
+      "1610"
+    ]
+  },
+  {
+    "id": "sci-5-0193",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz noble tire son nom d'un mot grec signifiant « étranger » ?",
+    "choix": [
+      "Le xénon",
+      "Le radon",
+      "L'argon",
+      "Le krypton"
+    ],
+    "reponse": 0,
+    "explication": "Il a été découvert en 1898 par William Ramsay et Morris Travers ; on l'utilise dans certains phares de voiture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/X%C3%A9non",
+    "verif": [
+      "étranger"
+    ]
+  },
+  {
+    "id": "sci-5-0194",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique tire son nom de Séléné, la Lune des Grecs ?",
+    "choix": [
+      "Le cérium",
+      "Le sélénium",
+      "Le tellure",
+      "Le lanthane"
+    ],
+    "reponse": 1,
+    "explication": "Berzelius l'a nommé ainsi en 1817 par analogie avec le tellure, dont le nom vient de la Terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9l%C3%A9nium",
+    "verif": [
+      "Séléné"
+    ]
+  },
+  {
+    "id": "sci-5-0195",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'équations forment les équations de Maxwell de l'électromagnétisme, dans leur écriture moderne ?",
+    "choix": [
+      "Deux",
+      "Quatre",
+      "Six",
+      "Trois"
+    ],
+    "reponse": 1,
+    "explication": "Leur forme vectorielle compacte est due à Oliver Heaviside ; elles prédisent l'existence des ondes électromagnétiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quations_de_Maxwell",
+    "verif": [
+      "quatre"
+    ]
+  },
+  {
+    "id": "sci-5-0196",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle expérience de 1887 n'a détecté aucun « vent d'éther » et a préparé le terrain à la relativité restreinte ?",
+    "choix": [
+      "L'expérience de Fizeau",
+      "L'expérience de Stern et Gerlach",
+      "L'expérience de Cavendish",
+      "L'expérience de Michelson et Morley"
+    ],
+    "reponse": 3,
+    "explication": "Elle utilisait un interféromètre pour comparer la vitesse de la lumière dans deux directions perpendiculaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Michelson_et_Morley",
+    "verif": [
+      "éther",
+      "1887"
+    ]
+  },
+  {
+    "id": "sci-5-0197",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle grandeur l'expérience de Henry Cavendish, en 1798, a-t-elle permis de déterminer ?",
+    "choix": [
+      "La densité de la Terre",
+      "La constante de Planck",
+      "La charge de l'électron",
+      "La vitesse de la lumière"
+    ],
+    "reponse": 0,
+    "explication": "Grâce à une balance de torsion, il a mesuré l'attraction entre des sphères de plomb.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Cavendish",
+    "verif": [
+      "densité",
+      "torsion"
+    ]
+  },
+  {
+    "id": "sci-5-0198",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel monument parisien Léon Foucault a-t-il présenté au public son pendule, preuve de la rotation de la Terre, en 1851 ?",
+    "choix": [
+      "Notre-Dame de Paris",
+      "Les Invalides",
+      "La Sorbonne",
+      "Le Panthéon"
+    ],
+    "reponse": 3,
+    "explication": "Le pendule mesurait 67 mètres de long ; son plan d'oscillation tourne lentement au fil des heures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pendule_de_Foucault",
+    "verif": [
+      "Panthéon"
+    ]
+  },
+  {
+    "id": "sci-5-0199",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin breton a inventé le stéthoscope en 1816 ?",
+    "choix": [
+      "Paul Broca",
+      "René Laennec",
+      "Xavier Bichat",
+      "Jean-Nicolas Corvisart"
+    ],
+    "reponse": 1,
+    "explication": "Il a d'abord utilisé un cahier de papier roulé pour écouter le cœur d'une patiente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Laennec",
+    "verif": [
+      "stéthoscope"
+    ]
+  },
+  {
+    "id": "sci-5-0200",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "L'aire de Broca, dans l'hémisphère gauche du cerveau, est surtout associée à quelle fonction ?",
+    "choix": [
+      "L'odorat",
+      "L'équilibre",
+      "La production du langage",
+      "La vision"
+    ],
+    "reponse": 2,
+    "explication": "Paul Broca l'a localisée en 1861 en étudiant un patient qui ne pouvait prononcer qu'une syllabe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aire_de_Broca",
+    "verif": [
+      "langage"
+    ]
+  },
+  {
+    "id": "sci-5-0201",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation Dennis Ritchie a-t-il créé aux laboratoires Bell au début des années 1970 ?",
+    "choix": [
+      "Le Pascal",
+      "Le COBOL",
+      "Le C",
+      "Le Fortran"
+    ],
+    "reponse": 2,
+    "explication": "Il a servi à réécrire le système Unix et a inspiré de nombreux langages comme C++ ou Java.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C_(langage)",
+    "verif": [
+      "Ritchie"
+    ]
+  },
+  {
+    "id": "sci-5-0202",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel algorithme, conçu par Larry Page et Sergey Brin, classe les pages web selon les liens qui pointent vers elles ?",
+    "choix": [
+      "PageRank",
+      "L'algorithme RSA",
+      "L'algorithme de Dijkstra",
+      "MapReduce"
+    ],
+    "reponse": 0,
+    "explication": "Il a été à la base du moteur de recherche Google à la fin des années 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PageRank",
+    "verif": [
+      "Larry Page"
+    ]
+  },
+  {
+    "id": "sci-5-0203",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que calcule l'algorithme de Dijkstra, publié en 1959 ?",
+    "choix": [
+      "Le plus grand diviseur commun",
+      "Une clé de chiffrement",
+      "Le tri d'une liste",
+      "Le plus court chemin dans un graphe"
+    ],
+    "reponse": 3,
+    "explication": "On l'utilise par exemple dans les GPS et le routage des réseaux informatiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Algorithme_de_Dijkstra",
+    "verif": [
+      "plus court chemin"
+    ]
+  },
+  {
+    "id": "sci-5-0204",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le rubis et le saphir sont deux variétés de quel minéral ?",
+    "choix": [
+      "Le béryl",
+      "Le quartz",
+      "La topaze",
+      "Le corindon"
+    ],
+    "reponse": 3,
+    "explication": "Le corindon est de l'oxyde d'aluminium ; il a une dureté de 9 sur l'échelle de Mohs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corindon",
+    "verif": [
+      "rubis",
+      "saphir"
+    ]
+  },
+  {
+    "id": "sci-5-0205",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ancien supercontinent austral réunissait l'Afrique, l'Amérique du Sud, l'Antarctique, l'Inde et l'Australie ?",
+    "choix": [
+      "La Laurasia",
+      "La Rodinia",
+      "La Pannotia",
+      "Le Gondwana"
+    ],
+    "reponse": 3,
+    "explication": "Il s'est séparé de la Laurasia lors de la fragmentation de la Pangée, au Jurassique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gondwana",
+    "verif": [
+      "Antarctique"
+    ]
+  },
+  {
+    "id": "sci-5-0206",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome a découvert la planète Uranus en 1781 ?",
+    "choix": [
+      "Edmond Halley",
+      "William Herschel",
+      "Urbain Le Verrier",
+      "Galilée"
+    ],
+    "reponse": 1,
+    "explication": "C'est la première planète découverte au télescope ; Herschel voulait l'appeler « l'astre de George » en l'honneur du roi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uranus_(plan%C3%A8te)",
+    "verif": [
+      "Herschel",
+      "1781"
+    ]
+  },
+  {
+    "id": "sci-5-0207",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome français a calculé la position de Neptune avant sa découverte en 1846 ?",
+    "choix": [
+      "Urbain Le Verrier",
+      "Pierre-Simon de Laplace",
+      "François Arago",
+      "Charles Messier"
+    ],
+    "reponse": 0,
+    "explication": "Il s'appuyait sur les irrégularités du mouvement d'Uranus ; Johann Galle a observé la planète à l'endroit prévu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
+    "verif": [
+      "Le Verrier"
+    ]
+  },
+  {
+    "id": "sci-5-0208",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome néerlandais a donné son nom au vaste nuage de comètes qui entourerait le Système solaire ?",
+    "choix": [
+      "Willem de Sitter",
+      "Jan Oort",
+      "Gerard Kuiper",
+      "Christiaan Huygens"
+    ],
+    "reponse": 1,
+    "explication": "Il en a proposé l'existence en 1950 pour expliquer l'origine des comètes à longue période.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nuage_de_Oort",
+    "verif": [
+      "Jan Oort"
+    ]
+  },
+  {
+    "id": "sci-5-0209",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément de la cellule assure la traduction de l'ARN messager en protéines ?",
+    "choix": [
+      "La vacuole",
+      "L'appareil de Golgi",
+      "Le lysosome",
+      "Le ribosome"
+    ],
+    "reponse": 3,
+    "explication": "Formé d'ARN et de protéines, il assemble les acides aminés dans l'ordre dicté par l'ARN messager.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ribosome",
+    "verif": [
+      "traduction"
+    ]
+  },
+  {
+    "id": "sci-5-0210",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles glandes sécrètent le cortisol, appelé « hormone du stress » ?",
+    "choix": [
+      "Les glandes surrénales",
+      "Le pancréas",
+      "La thyroïde",
+      "L'hypophyse"
+    ],
+    "reponse": 0,
+    "explication": "Elles se trouvent au-dessus des reins ; le cortisol augmente notamment le taux de sucre dans le sang.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cortisol",
+    "verif": [
+      "glande surrénale"
+    ]
+  },
+  {
+    "id": "sci-5-0211",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle maladie est causée par une carence en vitamine B1 (thiamine) ?",
+    "choix": [
+      "Le scorbut",
+      "La pellagre",
+      "Le béribéri",
+      "Le rachitisme"
+    ],
+    "reponse": 2,
+    "explication": "Elle touchait les populations nourries surtout de riz blanc, débarrassé de son enveloppe riche en thiamine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitamine_B1",
+    "verif": [
+      "béribéri"
+    ]
+  },
+  {
+    "id": "sci-5-0212",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le chlore a été découvert par le chimiste suédois Carl Wilhelm Scheele en 1774.",
+    "reponse": true,
+    "explication": "Scheele le prenait pour un composé ; Humphry Davy a montré en 1810 que c'était un élément.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chlore",
+    "verif": [
+      "Scheele",
+      "1774"
+    ]
+  },
+  {
+    "id": "sci-5-0213",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle particule élémentaire est le quantum de la lumière et des ondes électromagnétiques ?",
+    "reponse": "photon",
+    "variantes": [
+      "le photon",
+      "un photon"
+    ],
+    "explication": "Sa masse est nulle ; Einstein a introduit l'idée de quanta de lumière en 1905 pour expliquer l'effet photoélectrique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Photon",
+    "verif": [
+      "électromagnétique"
+    ]
   }
 ]

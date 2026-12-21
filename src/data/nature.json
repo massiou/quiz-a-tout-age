@@ -7860,5 +7860,436 @@
     "verif": [
       "Andes"
     ]
+  },
+  {
+    "id": "nat-5-0165",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lémurien nocturne de Madagascar se sert d'un doigt très long et fin pour extraire les larves cachées dans le bois ?",
+    "choix": [
+      "Le maki catta",
+      "L'aye-aye",
+      "Le sifaka",
+      "L'indri"
+    ],
+    "reponse": 1,
+    "explication": "Il tapote l'écorce et écoute les galeries avant de la ronger : une technique qui rappelle celle des pics.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aye-aye",
+    "verif": [
+      "majeur"
+    ]
+  },
+  {
+    "id": "nat-5-0166",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel crocodilien d'Inde et du Népal se reconnaît à son museau très long et étroit, adapté à la pêche ?",
+    "choix": [
+      "L'alligator de Chine",
+      "Le gavial du Gange",
+      "Le crocodile marin",
+      "Le caïman noir"
+    ],
+    "reponse": 1,
+    "explication": "Le mâle porte au bout du museau une excroissance en forme de pot ; l'espèce est en danger critique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gavial_du_Gange",
+    "verif": [
+      "museau"
+    ]
+  },
+  {
+    "id": "nat-5-0167",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau des îles Galápagos est connu pour la parade nuptiale où le mâle exhibe ses pattes d'un bleu vif ?",
+    "choix": [
+      "Le fou à pieds bleus",
+      "La frégate superbe",
+      "L'albatros des Galápagos",
+      "Le cormoran aptère"
+    ],
+    "reponse": 0,
+    "explication": "La couleur de ses pattes vient de pigments apportés par les poissons qu'il mange : plus elles sont vives, plus il est en forme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fou_%C3%A0_pieds_bleus",
+    "verif": [
+      "pattes"
+    ]
+  },
+  {
+    "id": "nat-5-0168",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand oiseau coureur d'Australie et de Nouvelle-Guinée porte un casque corné sur la tête ?",
+    "choix": [
+      "L'émeu d'Australie",
+      "Le kiwi",
+      "Le casoar à casque",
+      "Le nandou"
+    ],
+    "reponse": 2,
+    "explication": "Incapable de voler, il disperse les graines de nombreux arbres de la forêt tropicale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casoar_%C3%A0_casque",
+    "verif": [
+      "casque"
+    ]
+  },
+  {
+    "id": "nat-5-0169",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Vers quel pays migrent chaque automne les papillons monarques de l'est de l'Amérique du Nord ?",
+    "choix": [
+      "Le Brésil",
+      "Cuba",
+      "Le Pérou",
+      "Le Mexique"
+    ],
+    "reponse": 3,
+    "explication": "Ils passent l'hiver par millions dans les forêts de sapins des montagnes du centre du pays ; le voyage s'étale sur plusieurs générations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monarque_(papillon)",
+    "verif": [
+      "Mexique"
+    ]
+  },
+  {
+    "id": "nat-5-0170",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom scientifique du cacaoyer, qui signifie « nourriture des dieux » ?",
+    "choix": [
+      "Vanilla planifolia",
+      "Camellia sinensis",
+      "Theobroma cacao",
+      "Coffea arabica"
+    ],
+    "reponse": 2,
+    "explication": "Originaire d'Amérique tropicale, il porte ses fleurs et ses cabosses directement sur le tronc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cacaoyer",
+    "verif": [
+      "Theobroma"
+    ]
+  },
+  {
+    "id": "nat-5-0171",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille de plantes appartient l'olivier, comme le frêne, le lilas et le jasmin ?",
+    "choix": [
+      "Les Oléacées",
+      "Les Rosacées",
+      "Les Fagacées",
+      "Les Lamiacées"
+    ],
+    "reponse": 0,
+    "explication": "Son nom scientifique est Olea europaea ; il peut vivre plus de mille ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olea_europaea",
+    "verif": [
+      "Oleaceae"
+    ]
+  },
+  {
+    "id": "nat-5-0172",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon la règle de Bergmann, comment sont les animaux à sang chaud d'une même espèce dans les régions froides ?",
+    "choix": [
+      "Plus petits",
+      "Plus colorés",
+      "Plus nombreux",
+      "Plus grands"
+    ],
+    "reponse": 3,
+    "explication": "Un grand corps perd moins de chaleur par rapport à son volume ; le biologiste Carl Bergmann l'a énoncé en 1847.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A8gle_de_Bergmann",
+    "verif": [
+      "Bergmann"
+    ]
+  },
+  {
+    "id": "nat-5-0173",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel serpent venimeux d'Afrique doit son nom à la couleur noire de l'intérieur de sa bouche ?",
+    "choix": [
+      "La vipère du Gabon",
+      "Le cobra cracheur",
+      "Le boomslang",
+      "Le mamba noir"
+    ],
+    "reponse": 3,
+    "explication": "Son corps est plutôt gris ou brun ; c'est l'un des serpents les plus rapides du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dendroaspis_polylepis",
+    "verif": [
+      "bouche"
+    ]
+  },
+  {
+    "id": "nat-5-0174",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle péninsule vit le lynx pardelle, longtemps considéré comme le félin le plus menacé au monde ?",
+    "choix": [
+      "La péninsule Ibérique",
+      "Les Balkans",
+      "La Scandinavie",
+      "La péninsule italienne"
+    ],
+    "reponse": 0,
+    "explication": "Il se nourrit surtout de lapins ; des programmes de réintroduction ont fait remonter ses effectifs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lynx_pardelle",
+    "verif": [
+      "ibérique"
+    ]
+  },
+  {
+    "id": "nat-5-0175",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel perroquet bleu du Brésil, déclaré éteint à l'état sauvage, a inspiré le film d'animation Rio ?",
+    "choix": [
+      "L'amazone à front bleu",
+      "L'ara de Spix",
+      "L'ara macao",
+      "L'ara hyacinthe"
+    ],
+    "reponse": 1,
+    "explication": "Des oiseaux nés en captivité ont été relâchés dans la région de Bahia à partir de 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ara_de_Spix",
+    "verif": [
+      "Rio"
+    ]
+  },
+  {
+    "id": "nat-5-0176",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson est considéré comme le plus lourd des poissons osseux, pouvant dépasser deux tonnes ?",
+    "choix": [
+      "Le thon rouge",
+      "L'espadon",
+      "Le mérou géant",
+      "Le môle (poisson-lune)"
+    ],
+    "reponse": 3,
+    "explication": "Il se nourrit en grande partie de méduses ; un spécimen de près de 2,7 tonnes a été trouvé aux Açores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%B4le_(poisson)",
+    "verif": [
+      "osseux"
+    ]
+  },
+  {
+    "id": "nat-5-0177",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère d'Amazonie est surnommé le « dauphin rose » ?",
+    "choix": [
+      "Le boto",
+      "Le béluga",
+      "Le dugong",
+      "Le lamantin"
+    ],
+    "reponse": 0,
+    "explication": "Ce dauphin d'eau douce, Inia geoffrensis, prend une couleur rosée en vieillissant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boto",
+    "verif": [
+      "rose"
+    ]
+  },
+  {
+    "id": "nat-5-0178",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant allemand a donné son nom au courant océanique froid qui longe les côtes du Chili et du Pérou ?",
+    "choix": [
+      "Louis Antoine de Bougainville",
+      "Carl von Linné",
+      "Alexander von Humboldt",
+      "Charles Darwin"
+    ],
+    "reponse": 2,
+    "explication": "Ce courant fait remonter des eaux riches en nutriments : il nourrit l'une des pêcheries les plus abondantes du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Courant_de_Humboldt",
+    "verif": [
+      "Humboldt"
+    ]
+  },
+  {
+    "id": "nat-5-0179",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle hormone végétale, un gaz, accélère le mûrissement des fruits ?",
+    "choix": [
+      "L'auxine",
+      "La gibbérelline",
+      "L'éthylène",
+      "La cytokinine"
+    ],
+    "reponse": 2,
+    "explication": "C'est pour cela qu'une banane mûre posée près d'autres fruits les fait mûrir plus vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89thyl%C3%A8ne",
+    "verif": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "nat-5-0180",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Bien qu'il se nourrisse presque uniquement de bambou, le panda géant est classé dans l'ordre des Carnivores.",
+    "reponse": true,
+    "explication": "Il appartient à la famille des ours ; son intestin court digère mal le bambou, d'où les longues heures passées à manger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant",
+    "verif": [
+      "Carnivora"
+    ]
+  },
+  {
+    "id": "nat-5-0181",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on la partie de la botanique qui étudie les mousses ?",
+    "reponse": "bryologie",
+    "variantes": [
+      "la bryologie"
+    ],
+    "explication": "Les mousses font partie des bryophytes, des plantes sans vaisseaux ni racines véritables.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bryologie",
+    "verif": [
+      "mousses"
+    ]
+  },
+  {
+    "id": "nat-5-0182",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand amphibien actuel, pouvant dépasser 1,5 mètre de long ?",
+    "choix": [
+      "La salamandre géante de Chine",
+      "Le crapaud buffle",
+      "La grenouille goliath",
+      "L'axolotl"
+    ],
+    "reponse": 0,
+    "explication": "Elle vit dans les torrents de montagne et respire en grande partie par la peau ; elle est en danger critique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salamandre_g%C3%A9ante_de_Chine",
+    "verif": [
+      "amphibien"
+    ]
+  },
+  {
+    "id": "nat-5-0183",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la seule espèce de manchot qui se reproduit sur le continent africain ?",
+    "choix": [
+      "Le manchot papou",
+      "Le manchot de Humboldt",
+      "Le manchot du Cap",
+      "Le manchot de Magellan"
+    ],
+    "reponse": 2,
+    "explication": "Il niche sur les côtes d'Afrique du Sud et de Namibie, par exemple sur la plage de Boulders près du Cap.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manchot_du_Cap",
+    "verif": [
+      "Afrique du Sud"
+    ]
+  },
+  {
+    "id": "nat-5-0184",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel conifère européen perd toutes ses aiguilles en hiver ?",
+    "choix": [
+      "Le mélèze",
+      "L'épicéa",
+      "Le pin sylvestre",
+      "Le sapin"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des rares conifères à feuillage caduc ; ses aiguilles jaunissent à l'automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9l%C3%A8ze",
+    "verif": [
+      "perd ses aiguilles"
+    ]
+  },
+  {
+    "id": "nat-5-0185",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels organes sensoriels permettent aux requins et aux raies de détecter les champs électriques de leurs proies ?",
+    "choix": [
+      "Les ampoules de Lorenzini",
+      "L'organe de Jacobson",
+      "La ligne latérale",
+      "La vessie natatoire"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont de petits pores remplis de gel sur le museau ; l'Italien Stefano Lorenzini les a décrits en 1678.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ampoules_de_Lorenzini",
+    "verif": [
+      "électrique"
+    ]
+  },
+  {
+    "id": "nat-5-0186",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel céphalopode possède une coquille externe enroulée en spirale et divisée en loges ?",
+    "choix": [
+      "La seiche",
+      "Le poulpe",
+      "Le calmar",
+      "Le nautile"
+    ],
+    "reponse": 3,
+    "explication": "Il règle sa flottaison en faisant varier le gaz et le liquide de ses loges ; sa lignée existe depuis plus de 400 millions d'années.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nautilus_(mollusque)",
+    "verif": [
+      "coquille"
+    ]
   }
 ]

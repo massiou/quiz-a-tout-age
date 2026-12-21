@@ -7617,5 +7617,439 @@
     "verif": [
       "Airavata"
     ]
+  },
+  {
+    "id": "myt-5-0161",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu égyptien personnifie la Terre, souvent représenté allongé sous la déesse du ciel Nout ?",
+    "choix": [
+      "Shou",
+      "Geb",
+      "Atoum",
+      "Ptah"
+    ],
+    "reponse": 1,
+    "explication": "Geb et Nout sont les parents d'Osiris, d'Isis, de Seth et de Nephtys.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Geb",
+    "verif": [
+      "Nout"
+    ]
+  },
+  {
+    "id": "myt-5-0162",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature égyptienne, à tête de crocodile, avant-train de lion et arrière-train d'hippopotame, attend l'issue de la pesée du cœur ?",
+    "choix": [
+      "Sekhmet",
+      "Taouret",
+      "Ammout",
+      "Apophis"
+    ],
+    "reponse": 2,
+    "explication": "Son nom signifie « la dévoreuse des morts » : elle engloutit le cœur des défunts jugés indignes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ammout",
+    "verif": [
+      "hippopotame"
+    ]
+  },
+  {
+    "id": "myt-5-0163",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel taureau sacré était vénéré à Memphis comme une manifestation du dieu Ptah ?",
+    "choix": [
+      "Mnévis",
+      "Boukhis",
+      "Khnoum",
+      "Apis"
+    ],
+    "reponse": 3,
+    "explication": "À sa mort, il était momifié et enterré au Sérapéum de Saqqarah.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apis",
+    "verif": [
+      "Ptah"
+    ]
+  },
+  {
+    "id": "myt-5-0164",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle géante nordique est la déesse de la montagne, de l'hiver et de la chasse à l'arc ?",
+    "choix": [
+      "Skadi",
+      "Sif",
+      "Freyja",
+      "Frigg"
+    ],
+    "reponse": 0,
+    "explication": "Elle épouse le dieu de la mer Njörd, mais aucun des deux ne supporte le pays de l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skadi",
+    "verif": [
+      "chasse à l'arc"
+    ]
+  },
+  {
+    "id": "myt-5-0165",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la corne que Heimdall fera retentir pour annoncer le Ragnarök ?",
+    "choix": [
+      "Gjallarhorn",
+      "Gungnir",
+      "Brísingamen",
+      "Draupnir"
+    ],
+    "reponse": 0,
+    "explication": "Son son doit être entendu dans tous les mondes reliés par l'arbre Yggdrasil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gjallarhorn",
+    "verif": [
+      "Heimdall"
+    ]
+  },
+  {
+    "id": "myt-5-0166",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel anneau d'or d'Odin produit huit anneaux de même poids toutes les neuf nuits ?",
+    "choix": [
+      "Brísingamen",
+      "Gleipnir",
+      "Draupnir",
+      "Andvaranaut"
+    ],
+    "reponse": 2,
+    "explication": "Il a été forgé par les nains Brokk et Eitri ; Odin le dépose sur le bûcher de son fils Baldr.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draupnir",
+    "verif": [
+      "neuf"
+    ]
+  },
+  {
+    "id": "myt-5-0167",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le vide primordial situé entre Niflheim et Muspellheim dans la mythologie nordique ?",
+    "choix": [
+      "Ginnungagap",
+      "Jotunheim",
+      "Vanaheim",
+      "Midgard"
+    ],
+    "reponse": 0,
+    "explication": "C'est là qu'apparaît le géant Ymir, à la rencontre de la glace et du feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ginnungagap",
+    "verif": [
+      "Muspellheim"
+    ]
+  },
+  {
+    "id": "myt-5-0168",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel berger, aimé de la Lune Séléné, a été plongé dans un sommeil éternel ?",
+    "choix": [
+      "Hyacinthe",
+      "Endymion",
+      "Ganymède",
+      "Adonis"
+    ],
+    "reponse": 1,
+    "explication": "Il garde ainsi pour toujours sa jeunesse ; l'expression « sommeil d'Endymion » désigne un sommeil profond.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Endymion",
+    "verif": [
+      "Séléné"
+    ]
+  },
+  {
+    "id": "myt-5-0169",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mortelle, aimée d'Éros, a dû accomplir des épreuves imposées par Aphrodite avant de devenir immortelle ?",
+    "choix": [
+      "Eurydice",
+      "Alcmène",
+      "Andromède",
+      "Psyché"
+    ],
+    "reponse": 3,
+    "explication": "Son histoire est racontée par Apulée dans L'Âne d'or ; son nom signifie « âme » en grec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Psych%C3%A9_(mythologie)",
+    "verif": [
+      "Apulée"
+    ]
+  },
+  {
+    "id": "myt-5-0170",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeune homme traversait chaque nuit l'Hellespont à la nage pour rejoindre Héro, prêtresse d'Aphrodite ?",
+    "choix": [
+      "Hippomène",
+      "Léandre",
+      "Narcisse",
+      "Pyrame"
+    ],
+    "reponse": 1,
+    "explication": "Héro allumait une lampe pour le guider ; le poète Byron a refait la traversée à la nage en 1810.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9ro_et_L%C3%A9andre",
+    "verif": [
+      "Hellespont"
+    ]
+  },
+  {
+    "id": "myt-5-0171",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros a fondé la ville de Thèbes après avoir semé les dents d'un dragon ?",
+    "choix": [
+      "Persée",
+      "Thésée",
+      "Jason",
+      "Cadmos"
+    ],
+    "reponse": 3,
+    "explication": "Selon la tradition, il aurait aussi apporté l'alphabet phénicien aux Grecs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cadmos",
+    "verif": [
+      "Thèbes"
+    ]
+  },
+  {
+    "id": "myt-5-0172",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse romaine du hasard et de la chance est souvent représentée avec une roue et une corne d'abondance ?",
+    "choix": [
+      "Flore",
+      "Pomone",
+      "Fortuna",
+      "Bellone"
+    ],
+    "reponse": 2,
+    "explication": "Son équivalent grec est Tyché ; la « roue de la Fortune » symbolise les retournements du sort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fortuna_(mythologie)",
+    "verif": [
+      "Tyché"
+    ]
+  },
+  {
+    "id": "myt-5-0173",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse hindoue du savoir, des arts et de la musique est représentée avec une vînâ ?",
+    "choix": [
+      "Parvati",
+      "Durga",
+      "Sarasvati",
+      "Kali"
+    ],
+    "reponse": 2,
+    "explication": "Elle est l'épouse de Brahmā ; un cygne blanc lui sert souvent de monture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sarasvati_(d%C3%A9esse)",
+    "verif": [
+      "Brahma"
+    ]
+  },
+  {
+    "id": "myt-5-0174",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu védique personnifie le feu, notamment celui des sacrifices ?",
+    "choix": [
+      "Varuna",
+      "Vayu",
+      "Agni",
+      "Surya"
+    ],
+    "reponse": 2,
+    "explication": "Il sert de messager entre les hommes et les dieux en portant les offrandes ; son nom est apparenté au latin ignis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Agni_(dieu)",
+    "verif": [
+      "feu"
+    ]
+  },
+  {
+    "id": "myt-5-0175",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros du folklore japonais est né d'une pêche géante trouvée dans une rivière ?",
+    "choix": [
+      "Kintarō",
+      "Momotarō",
+      "Issun-bōshi",
+      "Urashima Tarō"
+    ],
+    "reponse": 1,
+    "explication": "Accompagné d'un chien, d'un singe et d'un faisan, il part combattre les ogres (oni) de l'île d'Onigashima.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Momotar%C5%8D",
+    "verif": [
+      "pêche"
+    ]
+  },
+  {
+    "id": "myt-5-0176",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pêcheur japonais, après avoir sauvé une tortue, est reçu au palais du Dragon sous la mer ?",
+    "choix": [
+      "Kintarō",
+      "Momotarō",
+      "Issun-bōshi",
+      "Urashima Tarō"
+    ],
+    "reponse": 3,
+    "explication": "À son retour, il découvre que des siècles se sont écoulés sur terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Urashima_Tar%C5%8D",
+    "verif": [
+      "tortue"
+    ]
+  },
+  {
+    "id": "myt-5-0177",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur mythique chinois aurait enseigné l'agriculture et découvert le thé en goûtant des plantes ?",
+    "choix": [
+      "Fuxi",
+      "Yu le Grand",
+      "Shennong",
+      "Huangdi"
+    ],
+    "reponse": 2,
+    "explication": "On lui attribue aussi la connaissance des plantes médicinales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shennong",
+    "verif": [
+      "thé"
+    ]
+  },
+  {
+    "id": "myt-5-0178",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros irlandais a obtenu la sagesse en goûtant le saumon de la connaissance ?",
+    "choix": [
+      "Fionn mac Cumhaill",
+      "Oisín",
+      "Lug",
+      "Cúchulainn"
+    ],
+    "reponse": 0,
+    "explication": "Il est le chef des Fianna ; son fils Oisín est un poète légendaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fionn_Mac_Cumhaill",
+    "verif": [
+      "saumon"
+    ]
+  },
+  {
+    "id": "myt-5-0179",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu gaulois, associé au tonnerre, est souvent représenté avec une roue ?",
+    "choix": [
+      "Ésus",
+      "Belenos",
+      "Teutatès",
+      "Taranis"
+    ],
+    "reponse": 3,
+    "explication": "Le poète latin Lucain le cite aux côtés de Teutatès et d'Ésus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taranis_(mythologie)",
+    "verif": [
+      "roue"
+    ]
+  },
+  {
+    "id": "myt-5-0180",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu solaire mésopotamien, garant de la justice, est représenté sur la stèle du code de Hammurabi ?",
+    "choix": [
+      "Sîn",
+      "Marduk",
+      "Shamash",
+      "Nergal"
+    ],
+    "reponse": 2,
+    "explication": "Le roi de Babylone se fait représenter debout devant le dieu assis sur son trône.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shamash",
+    "verif": [
+      "Hammurabi"
+    ]
+  },
+  {
+    "id": "myt-5-0181",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu aztèque porte un nom qui signifie « miroir fumant » ?",
+    "choix": [
+      "Tezcatlipoca",
+      "Mictlantecuhtli",
+      "Xipe Totec",
+      "Tlaloc"
+    ],
+    "reponse": 0,
+    "explication": "Les Aztèques distinguaient quatre Tezcatlipoca de couleurs différentes ; Quetzalcóatl était le Tezcatlipoca blanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tezcatlipoca",
+    "verif": [
+      "miroir"
+    ]
+  },
+  {
+    "id": "myt-5-0182",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie égyptienne, Nephtys est la sœur d'Isis.",
+    "reponse": true,
+    "explication": "Toutes deux sont filles de Geb et de Nout ; elles pleurent ensemble Osiris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nephtys",
+    "verif": [
+      "Isis"
+    ]
   }
 ]

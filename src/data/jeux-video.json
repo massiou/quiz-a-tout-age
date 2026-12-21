@@ -5719,5 +5719,439 @@
     "verif": [
       "2020"
     ]
+  },
+  {
+    "id": "jv-5-0134",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio japonais a développé la série Kirby ainsi que les premiers Super Smash Bros. ?",
+    "choix": [
+      "Intelligent Systems",
+      "Camelot",
+      "Retro Studios",
+      "HAL Laboratory"
+    ],
+    "reponse": 3,
+    "explication": "Satoru Iwata y a été programmeur puis président avant de diriger Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/HAL_Laboratory",
+    "verif": [
+      "Kirby"
+    ]
+  },
+  {
+    "id": "jv-5-0135",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio développe la série Paper Mario, en plus de Fire Emblem ?",
+    "choix": [
+      "Intelligent Systems",
+      "Monolith Soft",
+      "HAL Laboratory",
+      "Game Freak"
+    ],
+    "reponse": 0,
+    "explication": "Ce studio partenaire de Nintendo a aussi créé la série Advance Wars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Intelligent_Systems",
+    "verif": [
+      "Paper Mario"
+    ]
+  },
+  {
+    "id": "jv-5-0136",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio texan a développé Metroid Prime (2002), première aventure de Samus en vue subjective ?",
+    "choix": [
+      "Retro Studios",
+      "Next Level Games",
+      "Rare",
+      "Bungie"
+    ],
+    "reponse": 0,
+    "explication": "Ce studio d'Austin, racheté par Nintendo, a aussi relancé la série Donkey Kong Country.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Metroid_Prime",
+    "verif": [
+      "Retro Studios"
+    ]
+  },
+  {
+    "id": "jv-5-0137",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio barcelonais a créé Gris (2018), jeu de plateforme à l'aquarelle ?",
+    "choix": [
+      "Moon Studios",
+      "Thatgamecompany",
+      "Playdead",
+      "Nomada Studio"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu suit une jeune fille qui retrouve peu à peu les couleurs de son monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gris_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Nomada"
+    ]
+  },
+  {
+    "id": "jv-5-0138",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme la déesse Amaterasu apparaît-elle dans le jeu Ōkami (2006) ?",
+    "choix": [
+      "Une grue",
+      "Un loup blanc",
+      "Un tigre",
+      "Un renard à neuf queues"
+    ],
+    "reponse": 1,
+    "explication": "Le joueur peint sur l'écran avec un pinceau céleste pour agir sur le monde, dans un style d'estampe japonaise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%8Ckami",
+    "verif": [
+      "loup"
+    ]
+  },
+  {
+    "id": "jv-5-0139",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur de Sega a dirigé Shenmue (1999) sur Dreamcast ?",
+    "choix": [
+      "Toshihiro Nagoshi",
+      "Hideo Kojima",
+      "Yuji Naka",
+      "Yu Suzuki"
+    ],
+    "reponse": 3,
+    "explication": "Il était déjà connu pour les jeux d'arcade Out Run et Virtua Fighter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shenmue",
+    "verif": [
+      "Yu Suzuki"
+    ]
+  },
+  {
+    "id": "jv-5-0140",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console portable de Sega concurrençait la Game Boy à partir de 1990 grâce à son écran couleur ?",
+    "choix": [
+      "La Lynx",
+      "La WonderSwan",
+      "La Game Gear",
+      "La Nomad"
+    ],
+    "reponse": 2,
+    "explication": "Plus puissante que la Game Boy, elle consommait aussi beaucoup plus de piles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Gear",
+    "verif": [
+      "couleur"
+    ]
+  },
+  {
+    "id": "jv-5-0141",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console portable de Bandai, sortie en 1999 au Japon, a été conçue avec la participation de Gunpei Yokoi ?",
+    "choix": [
+      "La Game.com",
+      "La Virtual Boy",
+      "La Neo-Geo Pocket",
+      "La WonderSwan"
+    ],
+    "reponse": 3,
+    "explication": "Gunpei Yokoi, créateur de la Game Boy, avait quitté Nintendo et travaillait pour sa société Koto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/WonderSwan",
+    "verif": [
+      "Yokoi"
+    ]
+  },
+  {
+    "id": "jv-5-0142",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fondateur d'Electronic Arts a lancé la console 3DO en 1993 ?",
+    "choix": [
+      "Howard Lincoln",
+      "Ken Kutaragi",
+      "Nolan Bushnell",
+      "Trip Hawkins"
+    ],
+    "reponse": 3,
+    "explication": "La console était fabriquée sous licence par plusieurs marques, comme Panasonic ; son prix élevé a freiné ses ventes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/3DO_Interactive_Multiplayer",
+    "verif": [
+      "Hawkins"
+    ]
+  },
+  {
+    "id": "jv-5-0143",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle console l'ingénieur de Sony Ken Kutaragi est-il surnommé le « père » ?",
+    "choix": [
+      "La Xbox",
+      "La Saturn",
+      "La PlayStation",
+      "La Dreamcast"
+    ],
+    "reponse": 2,
+    "explication": "Il avait d'abord travaillé avec Nintendo sur la puce sonore de la Super Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ken_Kutaragi",
+    "verif": [
+      "PlayStation"
+    ]
+  },
+  {
+    "id": "jv-5-0144",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom la Super Nintendo est-elle sortie au Japon en 1990 ?",
+    "choix": [
+      "Super Famicom",
+      "PC Engine",
+      "Famicom Disk System",
+      "Mega Drive"
+    ],
+    "reponse": 0,
+    "explication": "La Famicom (Family Computer) était le nom japonais de la NES.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Nintendo",
+    "verif": [
+      "Super Famicom"
+    ]
+  },
+  {
+    "id": "jv-5-0145",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur japonais a conçu la PC Engine avec NEC, à la fin des années 1980 ?",
+    "choix": [
+      "Namco",
+      "Taito",
+      "Hudson Soft",
+      "Konami"
+    ],
+    "reponse": 2,
+    "explication": "Hudson Soft est aussi le créateur de la série Bomberman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PC-Engine",
+    "verif": [
+      "Hudson Soft"
+    ]
+  },
+  {
+    "id": "jv-5-0146",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de famille des chasseurs de vampires de la série Castlevania ?",
+    "choix": [
+      "Valentine",
+      "Drake",
+      "Redfield",
+      "Belmont"
+    ],
+    "reponse": 3,
+    "explication": "Simon Belmont est le héros du premier épisode, sorti en 1986 chez Konami.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Castlevania",
+    "verif": [
+      "Belmont"
+    ]
+  },
+  {
+    "id": "jv-5-0147",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio japonais a créé la série de puzzle Puyo Puyo ?",
+    "choix": [
+      "Compile",
+      "Konami",
+      "Taito",
+      "Sega AM2"
+    ],
+    "reponse": 0,
+    "explication": "Après la faillite de Compile, la série est passée chez Sega, qui l'édite depuis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Puyo_Puyo",
+    "verif": [
+      "Compile"
+    ]
+  },
+  {
+    "id": "jv-5-0148",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur japonais a créé Bubble Bobble (1986), où deux petits dragons enferment des ennemis dans des bulles ?",
+    "choix": [
+      "Taito",
+      "Namco",
+      "Irem",
+      "Capcom"
+    ],
+    "reponse": 0,
+    "explication": "Les deux héros s'appellent Bub et Bob ; le jeu a eu pour suite Rainbow Islands.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bubble_Bobble_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Taito"
+    ]
+  },
+  {
+    "id": "jv-5-0149",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est installé Sabotage Studio, créateur de The Messenger et de Sea of Stars ?",
+    "choix": [
+      "Québec",
+      "Montréal",
+      "Toronto",
+      "Vancouver"
+    ],
+    "reponse": 0,
+    "explication": "Sea of Stars (2023) rend hommage aux jeux de rôle japonais des années 1990, comme Chrono Trigger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sea_of_Stars",
+    "verif": [
+      "Québec"
+    ]
+  },
+  {
+    "id": "jv-5-0150",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu coopératif du studio Hazelight a été élu jeu de l'année aux Game Awards 2021 ?",
+    "choix": [
+      "It Takes Two",
+      "Unravel Two",
+      "Split Fiction",
+      "A Way Out"
+    ],
+    "reponse": 0,
+    "explication": "Un couple transformé en poupées doit coopérer pour retrouver sa forme ; le jeu ne se joue qu'à deux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/It_Takes_Two_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Game Awards"
+    ]
+  },
+  {
+    "id": "jv-5-0151",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain et parolier japonais a créé la série de jeux de rôle Mother, connue en Occident sous le nom d'EarthBound ?",
+    "choix": [
+      "Hideo Kojima",
+      "Yuji Horii",
+      "Shigesato Itoi",
+      "Masahiro Sakurai"
+    ],
+    "reponse": 2,
+    "explication": "Le héros du deuxième épisode, Ness, est devenu un combattant de Super Smash Bros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/EarthBound",
+    "verif": [
+      "Itoi"
+    ]
+  },
+  {
+    "id": "jv-5-0152",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio britannique a créé Little Big Planet (2008), avec son héros en tissu Sackboy ?",
+    "choix": [
+      "Rare",
+      "Media Molecule",
+      "Team17",
+      "Codemasters"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu permettait aux joueurs de créer et de partager leurs propres niveaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Little_Big_Planet",
+    "verif": [
+      "Media Molecule"
+    ]
+  },
+  {
+    "id": "jv-5-0153",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a signé l'essentiel de la musique de Chrono Trigger (1995) ?",
+    "choix": [
+      "Koji Kondo",
+      "Hirokazu Tanaka",
+      "Yuzo Koshiro",
+      "Yasunori Mitsuda"
+    ],
+    "reponse": 3,
+    "explication": "Nobuo Uematsu l'a relayé pour quelques morceaux à la fin du développement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chrono_Trigger",
+    "verif": [
+      "Mitsuda"
+    ]
+  },
+  {
+    "id": "jv-5-0154",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé Banjo-Kazooie (1998), duo d'un ours et d'un oiseau sur Nintendo 64 ?",
+    "choix": [
+      "Argonaut Games",
+      "Retro Studios",
+      "Nintendo EAD",
+      "Rare"
+    ],
+    "reponse": 3,
+    "explication": "Ce studio britannique avait déjà créé Donkey Kong Country sur Super Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Banjo-Kazooie",
+    "verif": [
+      "Rare"
+    ]
+  },
+  {
+    "id": "jv-5-0155",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La console Wii U de Nintendo est sortie en 2012.",
+    "reponse": true,
+    "explication": "Sa manette, le Wii U GamePad, avait un écran tactile ; elle a été remplacée par la Switch en 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii_U",
+    "verif": [
+      "2012"
+    ]
   }
 ]

@@ -6565,5 +6565,439 @@
     "verif": [
       "1986"
     ]
+  },
+  {
+    "id": "spo-5-0132",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nageur français a été sacré champion olympique du 50 m nage libre aux Jeux de Londres en 2012 ?",
+    "choix": [
+      "Florent Manaudou",
+      "Frédérick Bousquet",
+      "Alain Bernard",
+      "Yannick Agnel"
+    ],
+    "reponse": 0,
+    "explication": "Il est le frère cadet de Laure Manaudou, championne olympique du 400 m nage libre en 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Florent_Manaudou",
+    "verif": [
+      "2012"
+    ]
+  },
+  {
+    "id": "spo-5-0133",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a remporté la Coupe du monde de rugby à XV en 1995, qu'il organisait ?",
+    "choix": [
+      "L'Afrique du Sud",
+      "L'Australie",
+      "La Nouvelle-Zélande",
+      "L'Angleterre"
+    ],
+    "reponse": 0,
+    "explication": "Nelson Mandela a remis le trophée au capitaine François Pienaar, vêtu du maillot des Springboks.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_1995",
+    "verif": [
+      "Afrique du Sud"
+    ]
+  },
+  {
+    "id": "spo-5-0134",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel club a battu le Stade de Reims en finale de la toute première Coupe des clubs champions européens, en 1956 ?",
+    "choix": [
+      "Le Real Madrid",
+      "Benfica",
+      "L'Inter Milan",
+      "L'AC Milan"
+    ],
+    "reponse": 0,
+    "explication": "La finale s'est jouée au Parc des Princes ; le Real a ensuite gagné les cinq premières éditions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_des_clubs_champions_europ%C3%A9ens_1955-1956",
+    "verif": [
+      "Reims"
+    ]
+  },
+  {
+    "id": "spo-5-0135",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe a remporté la première Coupe d'Europe des nations de football, en 1960 ?",
+    "choix": [
+      "La France",
+      "L'URSS",
+      "L'Espagne",
+      "La Yougoslavie"
+    ],
+    "reponse": 1,
+    "explication": "La phase finale s'est tenue en France ; le gardien Lev Yachine faisait partie des vainqueurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_d'Europe_des_nations_de_football_1960",
+    "verif": [
+      "URSS"
+    ]
+  },
+  {
+    "id": "spo-5-0136",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a réussi le premier Grand Chelem calendaire de l'histoire du tennis, en 1938 ?",
+    "choix": [
+      "Bill Tilden",
+      "Donald Budge",
+      "Rod Laver",
+      "Fred Perry"
+    ],
+    "reponse": 1,
+    "explication": "Il a gagné la même année les championnats d'Australie, de France, Wimbledon et les championnats des États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donald_Budge",
+    "verif": [
+      "1938"
+    ]
+  },
+  {
+    "id": "spo-5-0137",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres en simple Martina Navrátilová a-t-elle remportés à Wimbledon, un record ?",
+    "choix": [
+      "Douze",
+      "Huit",
+      "Sept",
+      "Neuf"
+    ],
+    "reponse": 3,
+    "explication": "Elle a gagné son dernier titre en simple à Wimbledon en 1990, à 33 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martina_Navr%C3%A1tilov%C3%A1",
+    "verif": [
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "spo-5-0138",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel athlète cubain détient depuis 1993 le record du monde du saut en hauteur, avec 2,45 m ?",
+    "choix": [
+      "Javier Sotomayor",
+      "Dick Fosbury",
+      "Patrik Sjöberg",
+      "Mutaz Essa Barshim"
+    ],
+    "reponse": 0,
+    "explication": "Il a établi ce record à Salamanque, en Espagne ; c'est l'un des plus anciens records de l'athlétisme masculin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Javier_Sotomayor",
+    "verif": [
+      "2,45"
+    ]
+  },
+  {
+    "id": "spo-5-0139",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel athlète britannique détient depuis 1995 le record du monde du triple saut ?",
+    "choix": [
+      "Kenny Harrison",
+      "Jonathan Edwards",
+      "Teddy Tamgho",
+      "Christian Taylor"
+    ],
+    "reponse": 1,
+    "explication": "Il a sauté 18,29 m aux championnats du monde de Göteborg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jonathan_Edwards_(athl%C3%A9tisme)",
+    "verif": [
+      "18,29"
+    ]
+  },
+  {
+    "id": "spo-5-0140",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coureur espagnol a remporté cinq Tours de France consécutifs, de 1991 à 1995 ?",
+    "choix": [
+      "Pedro Delgado",
+      "Carlos Sastre",
+      "Alberto Contador",
+      "Miguel Indurain"
+    ],
+    "reponse": 3,
+    "explication": "Il construisait ses victoires dans les contre-la-montre, où il était presque imbattable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miguel_Indurain",
+    "verif": [
+      "1995"
+    ]
+  },
+  {
+    "id": "spo-5-0141",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle classique cycliste italienne, la plus longue de la saison, est surnommée la « Primavera » ?",
+    "choix": [
+      "Les Strade Bianche",
+      "Milan-San Remo",
+      "Tirreno-Adriatico",
+      "Le Tour de Lombardie"
+    ],
+    "reponse": 1,
+    "explication": "Elle dépasse souvent 290 km et se joue souvent dans la descente du Poggio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Milan-San_Remo",
+    "verif": [
+      "Primavera"
+    ]
+  },
+  {
+    "id": "spo-5-0142",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course cycliste, la plus ancienne des grandes classiques, est surnommée « la Doyenne » ?",
+    "choix": [
+      "Liège-Bastogne-Liège",
+      "Paris-Roubaix",
+      "La Flèche wallonne",
+      "Le Tour des Flandres"
+    ],
+    "reponse": 0,
+    "explication": "Sa première édition date de 1892 ; elle traverse les côtes des Ardennes belges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Li%C3%A8ge-Bastogne-Li%C3%A8ge",
+    "verif": [
+      "Doyenne"
+    ]
+  },
+  {
+    "id": "spo-5-0143",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel skieur norvégien détient le record de médailles olympiques en ski alpin, avec huit médailles ?",
+    "choix": [
+      "Lasse Kjus",
+      "Ingemar Stenmark",
+      "Aksel Lund Svindal",
+      "Kjetil André Aamodt"
+    ],
+    "reponse": 3,
+    "explication": "Il a remporté quatre titres olympiques entre 1992 et 2006.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kjetil_Andr%C3%A9_Aamodt",
+    "verif": [
+      "Aamodt"
+    ]
+  },
+  {
+    "id": "spo-5-0144",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fondeuse norvégienne a remporté 15 médailles olympiques d'hiver, un record chez les femmes ?",
+    "choix": [
+      "Marit Bjørgen",
+      "Justyna Kowalczyk",
+      "Charlotte Kalla",
+      "Therese Johaug"
+    ],
+    "reponse": 0,
+    "explication": "Elle a mis fin à sa carrière en 2018 après avoir gagné le 30 km des Jeux de Pyeongchang.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
+    "verif": [
+      "15"
+    ]
+  },
+  {
+    "id": "spo-5-0145",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle écurie Sebastian Vettel a-t-il remporté ses quatre titres de champion du monde de Formule 1, de 2010 à 2013 ?",
+    "choix": [
+      "Ferrari",
+      "Mercedes",
+      "Red Bull Racing",
+      "McLaren"
+    ],
+    "reponse": 2,
+    "explication": "En 2010, il est devenu à 23 ans le plus jeune champion du monde de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sebastian_Vettel",
+    "verif": [
+      "Red Bull"
+    ]
+  },
+  {
+    "id": "spo-5-0146",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres consécutifs de champion du monde des rallyes Sébastien Loeb a-t-il remportés, de 2004 à 2012 ?",
+    "choix": [
+      "Neuf",
+      "Dix",
+      "Huit",
+      "Sept"
+    ],
+    "reponse": 0,
+    "explication": "Il les a tous gagnés avec Citroën et son copilote Daniel Elena.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Loeb",
+    "verif": [
+      "Daniel Elena"
+    ]
+  },
+  {
+    "id": "spo-5-0147",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle judokate française a été sacrée championne olympique des moins de 63 kg aux Jeux de Tokyo ?",
+    "choix": [
+      "Lucie Décosse",
+      "Amandine Buchard",
+      "Clarisse Agbegnenou",
+      "Romane Dicko"
+    ],
+    "reponse": 2,
+    "explication": "Elle a aussi gagné l'or par équipes mixtes lors des mêmes Jeux, disputés en 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clarisse_Agbegnenou",
+    "verif": [
+      "Tokyo"
+    ]
+  },
+  {
+    "id": "spo-5-0148",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur pakistanais est resté invaincu pendant plus de cinq ans en squash, de 1981 à 1986 ?",
+    "choix": [
+      "Jansher Khan",
+      "Hashim Khan",
+      "Ramy Ashour",
+      "Jahangir Khan"
+    ],
+    "reponse": 3,
+    "explication": "Sa série de 555 victoires consécutives est l'une des plus longues de tous les sports.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jahangir_Khan",
+    "verif": [
+      "555"
+    ]
+  },
+  {
+    "id": "spo-5-0149",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs par équipe sont sur le terrain au hockey sur gazon ?",
+    "choix": [
+      "Six",
+      "Onze",
+      "Neuf",
+      "Sept"
+    ],
+    "reponse": 1,
+    "explication": "Comme au football, l'équipe compte dix joueurs de champ et un gardien de but.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hockey_sur_gazon",
+    "verif": [
+      "onze"
+    ]
+  },
+  {
+    "id": "spo-5-0150",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au golf, comment appelle-t-on un trou réalisé en trois coups de moins que le par ?",
+    "choix": [
+      "Un aigle",
+      "Un albatros",
+      "Un birdie",
+      "Un bogey"
+    ],
+    "reponse": 1,
+    "explication": "Le birdie vaut un coup sous le par, l'aigle deux ; l'albatros est beaucoup plus rare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Par_(golf)",
+    "verif": [
+      "albatros"
+    ]
+  },
+  {
+    "id": "spo-5-0151",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En raison de la quarantaine imposée aux chevaux en Australie, où se sont déroulées les épreuves d'équitation des Jeux olympiques de Melbourne en 1956 ?",
+    "choix": [
+      "À Helsinki",
+      "À Stockholm",
+      "À Londres",
+      "À Rome"
+    ],
+    "reponse": 1,
+    "explication": "C'est la seule fois que des épreuves olympiques d'été se sont tenues sur deux continents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1956",
+    "verif": [
+      "Stockholm"
+    ]
+  },
+  {
+    "id": "spo-5-0152",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de quels Jeux le drapeau aux cinq anneaux a-t-il flotté pour la première fois dans un stade olympique ?",
+    "choix": [
+      "Amsterdam 1928",
+      "Anvers 1920",
+      "Paris 1924",
+      "Stockholm 1912"
+    ],
+    "reponse": 1,
+    "explication": "Ces Jeux ont aussi vu le premier serment olympique prononcé par un athlète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1920",
+    "verif": [
+      "drapeau"
+    ]
+  },
+  {
+    "id": "spo-5-0153",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le premier Tour de France, en 1903, a été remporté par Maurice Garin.",
+    "reponse": true,
+    "explication": "Surnommé « le petit ramoneur », il était né en Italie, dans la vallée d'Aoste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maurice_Garin",
+    "verif": [
+      "1903"
+    ]
   }
 ]
