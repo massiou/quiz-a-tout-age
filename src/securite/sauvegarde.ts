@@ -88,6 +88,9 @@ function progression(x: unknown): boolean {
   const parTheme = estObjet(x.parTheme) && Object.entries(x.parTheme).every(([k, v]) => THEME_IDS.includes(k as ThemeId) && entier(v))
   const badges = estObjet(x.badges) && Object.entries(x.badges).every(([k, v]) => texte(k, 60) && date(v))
   const niveaux = Array.isArray(x.niveauxReussis) && x.niveauxReussis.every(niveau)
+  const q = x.quotidien
+  if (q !== undefined && !(estObjet(q) && texte(q.jour, 10) && niveau(q.niveau) &&
+    THEME_IDS.includes(q.theme as ThemeId) && entier(q.avance) && entier(q.medailles) && typeof q.termine === 'boolean')) return false
   return nombres && carte && parTheme && badges && niveaux && texte(x.dernierJour, 10)
 }
 

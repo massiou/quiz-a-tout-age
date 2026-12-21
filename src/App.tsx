@@ -1,3 +1,4 @@
+import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
@@ -104,7 +105,12 @@ export default function App() {
     else if (parcours === 'defi') lancerDefi()
     else setEcran(enLigne?.role === 'invite' ? 'enligne' : 'enligne-choix')
   }
+  const avantQuotidien = useRef<R | null>(null)
   function retourAccueil() {
+    if (avantQuotidien.current) {
+      setReglages(avantQuotidien.current)
+      avantQuotidien.current = null
+    }
     effacerLien()
     setParcours('local')
     setEnLigne(null)
@@ -115,11 +121,25 @@ export default function App() {
     setReglages(r)
     sauverReglages(r)
   }
+  function lancerQuotidien(joueur: Joueur) {
+    // La date ou le niveau peuvent avoir changé depuis l’écran des résultats.
+    const objectif = objectifDuJour(jourLocal(new Date()), joueur.niveau, banque)
+    if (!objectif) return retourAccueil()
+    avantQuotidien.current ??= reglages
+    const options: R = { ...reglages, mode: 'solo', manches: 10, themes: [objectif.theme.id] }
+    setSelection([joueur.id])
+    setReglages(options)
+    setParcours('local')
+    demarrer([joueur], options)
+  }
   function lancer() {
-    setManches(construirePartie(banque, participants, reglages, Math.random, chargerMemoires(participants.map((j) => j.id))))
+    demarrer(participants, reglages)
+  }
+  function demarrer(groupe: Joueur[], options: R) {
+    setManches(construirePartie(banque, groupe, options, Math.random, chargerMemoires(groupe.map((j) => j.id))))
     setPartieId((n) => n + 1)
     setEcran('jeu')
-    compterPartie(reglages.mode === 'solo' ? 'partie/solo' : 'partie/famille')
+    compterPartie(options.mode === 'solo' ? 'partie/solo' : 'partie/famille')
   }
   function lancerDefi() {
     if (!defi || !participants[0]) return
@@ -155,9 +175,13 @@ export default function App() {
     const gagnes: Record<string, Gains> = {}
     for (const partie of parties) {
       const avant = chargerProgression(partie.joueurId)
-      const { progression, nouveaux } = attribuerBadges(ajouterPartie(avant, partie), date)
+      const apres = ajouterPartie(avant, partie)
+      const joueur = js.find(j => j.id === partie.joueurId)!
+      apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
+      const medaille = (apres.quotidien?.medailles ?? 0) > (avant.quotidien?.medailles ?? 0)
+      const { progression, nouveaux } = attribuerBadges(apres, date)
       sauverProgression(partie.joueurId, progression)
-      gagnes[partie.joueurId] = { badges: nouveaux, ...deblocages(avant, progression) }
+      gagnes[partie.joueurId] = { medaille, badges: nouveaux, ...deblocages(avant, progression) }
     }
     setGains(gagnes)
     ajouterHistorique(parties)
@@ -220,7 +244,9 @@ export default function App() {
     case 'accueil':
       return (
         <Accueil
-          nbQuestions={banque.length}
+          joueurs={joueurs}
+          banque={banque}
+          onQuotidien={lancerQuotidien}
           onJouer={choisirMode}
           onDistance={jouerADistance}
           onAller={(e) => {
@@ -316,7 +342,7 @@ export default function App() {
           defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
           gains={gains}
           onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
-          onRejouer={lancer}
+          onRejouer={() => avantQuotidien.current ? lancerQuotidien(participants[0]) : lancer()}
           onAccueil={retourAccueil}
         />
   }

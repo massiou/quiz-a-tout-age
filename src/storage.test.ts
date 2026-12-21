@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { chargerMemoires, chargerReglages, effacerHistorique, MAX_QUESTIONS_VUES, REGLAGES_PAR_DEFAUT, retenirQuestions, sauverReglages } from './storage'
+import { chargerProgression, sauverProgression, chargerMemoires, chargerReglages, effacerHistorique, MAX_QUESTIONS_VUES, REGLAGES_PAR_DEFAUT, retenirQuestions, sauverReglages } from './storage'
 import { changerSon, sonActif } from './effets'
 
 // Petit stockage en mémoire pour les tests (Node n'a pas de localStorage).
@@ -107,4 +107,12 @@ describe('questions déjà posées', () => {
     expect(chargerMemoires(['a']).a.size).toBe(0)
     expect(chargerMemoires(['b']).b.size).toBe(1)
   })
+})
+
+it('conserve le défi dans la progression locale de son seul joueur', () => {
+  const p = chargerProgression('a')
+  p.quotidien = { jour: '2026-12-21', theme: 'maths', niveau: 2, avance: 1, medailles: 3, termine: false }
+  sauverProgression('a', p)
+  expect(chargerProgression('a').quotidien).toEqual(p.quotidien)
+  expect(chargerProgression('b').quotidien).toBeUndefined()
 })

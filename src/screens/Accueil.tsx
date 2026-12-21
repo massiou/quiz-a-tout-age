@@ -1,3 +1,6 @@
+import { bilanDuJour, jourLocal, objectifDuJour } from '../quotidien'
+import { chargerProgression } from '../storage'
+import type { Joueur, Question } from '../types'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { VERSION } from '../version'
 import { THEMES } from '../themes'
@@ -6,12 +9,31 @@ import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
 import { classementActif } from '../classement'
 
-export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
-  nbQuestions: number
+export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onAller }: {
+  banque: Question[]
+  joueurs: Joueur[]
+  onQuotidien: (joueur: Joueur) => void
   onJouer: (mode: 'famille' | 'solo') => void
   onDistance: () => void
   onAller: (ecran: 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
 }) {
+  const [jour, setJour] = useState(() => jourLocal(new Date()))
+  useEffect(() => {
+    let minuterie: number
+    function actualiser() {
+      const maintenant = new Date()
+      setJour(jourLocal(maintenant))
+      const minuit = new Date(maintenant).setHours(24, 0, 0, 0)
+      window.clearTimeout(minuterie)
+      minuterie = window.setTimeout(actualiser, minuit - maintenant.getTime())
+    }
+    actualiser()
+    document.addEventListener('visibilitychange', actualiser)
+    return () => {
+      window.clearTimeout(minuterie)
+      document.removeEventListener('visibilitychange', actualiser)
+    }
+  }, [])
   const [chiffres, setChiffres] = useState<Chiffres | null>(null)
   useEffect(() => {
     let actif = true
@@ -42,6 +64,39 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
             <Bouton variante="secondaire" onClick={() => onJouer('solo')}>🙋 Jouer seul</Bouton>
             <Bouton variante="secondaire" onClick={onDistance}>📱 Jouer à distance</Bouton>
           </div>
+          <section className="w-full max-w-sm rounded-3xl bg-indigo-50 p-4 text-left lg:max-w-none">
+            <h2 className="text-xl font-black">🎯 Défi du jour</h2>
+            <p className="text-sm">Une médaille à gagner avant minuit. Aucun jour obligatoire !</p>
+            {!joueurs.length && (
+              <button className="mt-3 font-bold underline" onClick={() => onJouer('solo')}>Crée ton joueur pour découvrir ton défi</button>
+            )}
+            {joueurs.map(j => {
+              const obj = objectifDuJour(jour, j.niveau, banque)
+              if (!obj) return null
+              const bilan = bilanDuJour(obj, chargerProgression(j.id).quotidien)
+              return (
+                <div key={j.id} className="mt-3 rounded-2xl bg-white p-3">
+                  <div className="flex justify-between gap-2 font-bold">
+                    <span>{j.avatar} {j.nom} · Niv. {j.niveau}</span>
+                    <span>🏅 {bilan.medailles}</span>
+                  </div>
+                  {bilan.termine ? <p className="font-bold text-green-700">✓ Défi réussi · À demain !</p> : (
+                    <>
+                      <p className="mt-2">{obj.theme.emoji} {obj.theme.nom} · {obj.consigne}</p>
+                      <div className="my-2 flex items-center gap-3">
+                        <progress aria-label={obj.consigne} className="h-3 w-full accent-indigo-600" value={bilan.avance} max={obj.cible} />
+                        <strong>{bilan.avance}/{obj.cible}</strong>
+                      </div>
+                      <button className="w-full rounded-xl bg-indigo-700 p-2 font-bold text-white hover:bg-indigo-800"
+                        onClick={() => onQuotidien(j)}>
+                        {bilan.avance ? 'Continuer' : 'Jouer'} · 10 questions
+                      </button>
+                    </>
+                  )}
+                </div>
+              )
+            })}
+          </section>
           <nav className="flex flex-wrap justify-center gap-2">
             <button onClick={() => onAller('profils')} className={LIEN}>📈 Profils</button>
             {classementActif && <button onClick={() => onAller('classement')} className={LIEN}>🏆 Classement</button>}
@@ -56,7 +111,7 @@ export function Accueil({ nbQuestions, onJouer, onDistance, onAller }: {
             </p>
           )}
           <p className="text-center text-sm text-indigo-900/50">
-            {nbQuestions} questions · {THEMES.length} thèmes · 5 niveaux · sources Wikipédia ·{' '}
+            {banque.length} questions · {THEMES.length} thèmes · 5 niveaux · sources Wikipédia ·{' '}
             <button onClick={() => onAller('confidentialite')} className="underline">Confidentialité</button>
           </p>
           <p className="text-center text-xs text-indigo-900/40">Version {VERSION}</p>
