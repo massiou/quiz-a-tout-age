@@ -10,6 +10,7 @@ import { retirer } from '../classement'
 const MAX = 6
 
 export function Joueurs(props: {
+  survie?: boolean
   mode: 'famille' | 'solo'
   joueurs: Joueur[]
   selection: string[]
@@ -66,7 +67,13 @@ export function Joueurs(props: {
   const pret = mode === 'solo' ? selection.length === 1 : selection.length >= 2
 
   return (
-    <Ecran large titre={mode === 'solo' ? 'Qui joue ?' : 'Les joueurs'} retour={props.onRetour}>
+    <Ecran large titre={props.survie ? '❤️ Mode Survie' : mode === 'solo' ? 'Qui joue ?' : 'Les joueurs'} retour={props.onRetour}>
+      {props.survie && (
+        <p className="rounded-2xl bg-rose-50 p-4 font-bold text-rose-900">
+          Tu as 3 vies. Une bonne réponse rapporte 1 point, une erreur coûte une vie.
+          Tous les 5 points, tu montes d’un niveau jusqu’au niveau 5. Ton profil garde son niveau de départ.
+        </p>
+      )}
       <p className="text-indigo-900/70">
         {mode === 'solo' ? 'Choisis ton profil ou crée-le.' : `Touche un joueur pour le faire participer (2 à ${MAX}).`}{' '}
         Ajuste le niveau avec − et +.
@@ -151,7 +158,7 @@ export function Joueurs(props: {
       </div>
 
       <Bouton onClick={props.onSuite} disabled={!pret} className="mt-auto lg:self-center lg:w-full lg:max-w-md">
-        Continuer
+        {props.survie ? 'Commencer la survie' : 'Continuer'}
       </Bouton>
     </Ecran>
   )

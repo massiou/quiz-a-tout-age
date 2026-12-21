@@ -131,3 +131,18 @@ it('accepte les anciennes sauvegardes et vérifie les échéances de révision',
     expect(verifierSauvegarde(data(invalide)).ok).toBe(false)
   }
 })
+
+it('restaure le record de survie et rejette les compteurs invalides', () => {
+  const fichier = (record: unknown) => {
+    localStorage.setItem('quiz.progression', JSON.stringify({ a: { ...progressionVide(), survie: { parties: 2, record } } }))
+    return JSON.stringify(exporter())
+  }
+  expect(verifierSauvegarde(fichier(-1)).ok).toBe(false)
+  expect(verifierSauvegarde(fichier('10')).ok).toBe(false)
+  const resultat = verifierSauvegarde(fichier(12))
+  expect(resultat.ok).toBe(true)
+  if (!resultat.ok) return
+  localStorage.clear()
+  restaurer(resultat.donnees)
+  expect(JSON.parse(localStorage.getItem('quiz.progression')!).a.survie).toEqual({ parties: 2, record: 12 })
+})

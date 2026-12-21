@@ -2,6 +2,7 @@ import { aRevoir, planifier, TAILLE_SEANCE } from './revisions'
 import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Survie } from './screens/Survie'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
 import { Reglages } from './screens/Reglages'
@@ -31,7 +32,7 @@ type Ecran =
   | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
   | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
 /** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
-type Parcours = 'revision' | 'local' | 'enligne' | 'defi'
+type Parcours = 'survie' | 'revision' | 'local' | 'enligne' | 'defi'
 type EnLigne = { role: 'hote' } | { role: 'invite'; code: string }
 
 /**
@@ -107,7 +108,8 @@ export default function App() {
     setEcran('joueurs')
   }
   function apresJoueurs() {
-    if (parcours === 'local') setEcran('reglages')
+    if (parcours === 'survie') setEcran('jeu')
+    else if (parcours === 'local') setEcran('reglages')
     else if (parcours === 'defi') lancerDefi()
     else setEcran(enLigne?.role === 'invite' ? 'enligne' : 'enligne-choix')
   }
@@ -276,6 +278,11 @@ export default function App() {
           onReviser={lancerRevision}
           onQuotidien={lancerQuotidien}
           onJouer={choisirMode}
+          onSurvie={() => {
+            setSelection(selection.slice(0, 1))
+            setParcours('survie')
+            setEcran('joueurs')
+          }}
           onDistance={jouerADistance}
           onAller={(e) => {
             if (e === 'editeur') proteger('L’éditeur de questions est réservé aux parents.', () => setEcran('editeur'))
@@ -299,6 +306,7 @@ export default function App() {
     case 'joueurs':
       return (
         <Joueurs
+          survie={parcours === 'survie'}
           mode={parcours === 'local' ? reglages.mode : 'solo'}
           joueurs={joueurs}
           selection={selection}
@@ -321,6 +329,10 @@ export default function App() {
         <Reglages reglages={reglages} onChange={changerReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
       )
     case 'jeu':
+      if (parcours === 'survie') return (
+        <Survie key={partieId} joueur={participants[0]} banque={banque} lectureAuto={reglages.lectureAuto}
+          onAccueil={retourAccueil} onRejouer={() => setPartieId(n => n + 1)} />
+      )
       return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages} onFin={terminer} onQuitter={retourAccueil} />
     case 'enligne-choix':
       return (
