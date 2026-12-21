@@ -1,3 +1,4 @@
+import { miseAJour, surveillerVersion } from './miseAJour'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
@@ -16,5 +17,8 @@ createRoot(document.getElementById('root')!).render(
 
 compterVisite()
 
-// Nouvelle version publiée : la page se recharge dès que la nouvelle version est prête, au lieu d'attendre la visite suivante.
-registerSW({ immediate: true })
+registerSW({
+  immediate: true,
+  onRegisteredSW: (_, inscription) => surveillerVersion(inscription),
+  onNeedReload: miseAJour.versionPrete,
+})

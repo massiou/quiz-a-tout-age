@@ -1,5 +1,6 @@
+import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
 import { Reglages } from './screens/Reglages'
@@ -69,6 +70,10 @@ export default function App() {
   /** Action protégée qui attend le code parental. */
   const [demandePin, setDemandePin] = useState<{ raison: string; action: () => void } | null>(null)
   const deverrouilleJusqua = useRef(0)
+  useLayoutEffect(() => {
+    miseAJour.accueilDisponible(ecran === 'accueil' && !demandePin)
+    return () => miseAJour.accueilDisponible(false)
+  }, [ecran, demandePin])
 
   /** Lance l'action tout de suite s'il n'y a pas de code parental (ou s'il vient d'être tapé), sinon demande le code. */
   function proteger(raison: string, action: () => void) {
