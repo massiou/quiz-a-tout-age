@@ -1,6 +1,6 @@
 import { bilanDuJour, jourLocal, objectifDuJour } from '../quotidien'
 import { chargerProgression } from '../storage'
-import type { Joueur, Question, ThemeId } from '../types'
+import type { Joueur, Question } from '../types'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { VERSION } from '../version'
 import { THEMES } from '../themes'
@@ -12,7 +12,7 @@ import { classementActif } from '../classement'
 export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onAller }: {
   banque: Question[]
   joueurs: Joueur[]
-  onQuotidien: (joueur: Joueur, theme: ThemeId) => void
+  onQuotidien: (joueur: Joueur) => void
   onJouer: (mode: 'famille' | 'solo') => void
   onDistance: () => void
   onAller: (ecran: 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
@@ -88,7 +88,7 @@ export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onA
                         <strong>{bilan.avance}/{obj.cible}</strong>
                       </div>
                       <button className="w-full rounded-xl bg-indigo-700 p-2 font-bold text-white hover:bg-indigo-800"
-                        onClick={() => onQuotidien(j, obj.theme.id)}>
+                        onClick={() => onQuotidien(j)}>
                         {bilan.avance ? 'Continuer' : 'Jouer'} · 10 questions
                       </button>
                     </>

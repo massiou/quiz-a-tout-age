@@ -1,4 +1,4 @@
-import { avancerDefi } from './quotidien'
+import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
@@ -121,6 +121,17 @@ export default function App() {
     setReglages(r)
     sauverReglages(r)
   }
+  function lancerQuotidien(joueur: Joueur) {
+    // La date ou le niveau peuvent avoir changé depuis l’écran des résultats.
+    const objectif = objectifDuJour(jourLocal(new Date()), joueur.niveau, banque)
+    if (!objectif) return retourAccueil()
+    avantQuotidien.current ??= reglages
+    const options: R = { ...reglages, mode: 'solo', manches: 10, themes: [objectif.theme.id] }
+    setSelection([joueur.id])
+    setReglages(options)
+    setParcours('local')
+    demarrer([joueur], options)
+  }
   function lancer() {
     demarrer(participants, reglages)
   }
@@ -235,14 +246,7 @@ export default function App() {
         <Accueil
           joueurs={joueurs}
           banque={banque}
-          onQuotidien={(joueur, theme) => {
-            avantQuotidien.current = reglages
-            const options: R = { ...reglages, mode: 'solo', manches: 10, themes: [theme] }
-            setSelection([joueur.id])
-            setReglages(options)
-            setParcours('local')
-            demarrer([joueur], options)
-          }}
+          onQuotidien={lancerQuotidien}
           onJouer={choisirMode}
           onDistance={jouerADistance}
           onAller={(e) => {
@@ -338,7 +342,7 @@ export default function App() {
           defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
           gains={gains}
           onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
-          onRejouer={lancer}
+          onRejouer={() => avantQuotidien.current ? lancerQuotidien(participants[0]) : lancer()}
           onAccueil={retourAccueil}
         />
   }
