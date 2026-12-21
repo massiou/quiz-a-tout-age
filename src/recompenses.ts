@@ -1,3 +1,4 @@
+import type { BilanQuotidien } from './quotidien'
 import { NIVEAUX, THEMES } from './themes'
 import type { Niveau, PartieJouee, ThemeId } from './types'
 
@@ -6,6 +7,7 @@ import type { Niveau, PartieJouee, ThemeId } from './types'
  * Elle est gardée à part de l'historique : effacer l'historique ne fait pas perdre les badges ni les avatars.
  */
 export interface Progression {
+  quotidien?: BilanQuotidien
   parties: number
   bonnes: number
   /** Parties sans faute d'au moins 5 questions. */
@@ -97,6 +99,7 @@ export interface Badge {
 const compteur = (objectif: number, lire: (p: Progression) => number) => (p: Progression) => ({ valeur: Math.min(lire(p), objectif), objectif })
 
 const GENERAUX: Badge[] = [
+  { id: 'quotidien', emoji: '🏅', nom: 'Défi relevé', description: 'Réussir un défi quotidien', avance: compteur(1, p => p.quotidien?.medailles ?? 0) },
   { id: 'premiere', emoji: '🎉', nom: 'Première partie', description: 'Terminer une partie', avance: compteur(1, (p) => p.parties) },
   { id: 'habitue', emoji: '🎲', nom: 'Habitué', description: 'Terminer 10 parties', avance: compteur(10, (p) => p.parties) },
   { id: 'pilier', emoji: '🏛️', nom: 'Pilier du quiz', description: 'Terminer 50 parties', avance: compteur(50, (p) => p.parties) },
@@ -221,4 +224,4 @@ export function deblocages(avant: Progression, apres: Progression) {
 }
 
 /** Ce que le joueur a gagné à la fin d'une partie. */
-export interface Gains { badges: Badge[]; avatars: string[]; couleurs: Couleur[] }
+export interface Gains { medaille?: boolean; badges: Badge[]; avatars: string[]; couleurs: Couleur[] }

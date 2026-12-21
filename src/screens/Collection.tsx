@@ -189,9 +189,10 @@ export function Personnaliser({ joueur, progression, onChange }: { joueur: Joueu
 
 /** Encart de fin de partie : badges, avatars et couleurs gagnés. */
 export function GainsJoueur({ gains }: { gains?: Gains }) {
-  if (!gains || (gains.badges.length === 0 && gains.avatars.length === 0 && gains.couleurs.length === 0)) return null
+  if (!gains || (!gains.medaille && gains.badges.length === 0 && gains.avatars.length === 0 && gains.couleurs.length === 0)) return null
   return (
     <div className="animate-[apparition_0.5s_ease-out] mt-3 flex flex-col gap-2 rounded-xl bg-yellow-50 p-3 ring-2 ring-yellow-300">
+      {gains.medaille && <p className="font-bold text-indigo-800">🏅 Défi du jour réussi ! +1 médaille</p>}
       {gains.badges.length > 0 && (
         <div>
           <p className="font-bold text-yellow-800">🎖️ {gains.badges.length > 1 ? 'Nouveaux badges' : 'Nouveau badge'} !</p>
