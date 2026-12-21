@@ -116,3 +116,12 @@ it('conserve le défi dans la progression locale de son seul joueur', () => {
   expect(chargerProgression('a').quotidien).toEqual(p.quotidien)
   expect(chargerProgression('b').quotidien).toBeUndefined()
 })
+
+it('efface les révisions avec l’historique sans perdre les badges', () => {
+  const p = chargerProgression('a')
+  p.revisions = [{ id: 'm1', etape: 0, jour: '2027-01-02' }]
+  p.badges.premiere = '2027-01-01'
+  sauverProgression('a', p)
+  effacerHistorique('a')
+  expect(chargerProgression('a')).toMatchObject({ revisions: [], badges: p.badges })
+})

@@ -1,3 +1,4 @@
+import { progressionVide } from '../recompenses'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { hmacSha256, sha256 } from './sha256'
 import { nettoyerPseudo, pseudoAffichable, pseudoGrossier } from './pseudo'
@@ -115,4 +116,18 @@ describe('sauvegarde des profils', () => {
   it('accepte toutes les questions de base', () => {
     expect(QUESTIONS.filter((q) => !questionValide(q as unknown)).map((q) => (q as { id: string }).id)).toEqual([])
   })
+})
+
+it('accepte les anciennes sauvegardes et vérifie les échéances de révision', () => {
+  const data = (revisions?: unknown) => JSON.stringify(exporterAvecRevisions(revisions))
+  function exporterAvecRevisions(revisions: unknown) {
+    localStorage.setItem('quiz.progression', JSON.stringify({ a: { ...progressionVide(), revisions } }))
+    return exporter()
+  }
+  const r = { id: 'a1', etape: 2, jour: '2027-01-31' }
+  expect(verifierSauvegarde(data()).ok).toBe(true)
+  expect(verifierSauvegarde(data([r])).ok).toBe(true)
+  for (const invalide of [[r, r], [{ ...r, jour: '2027-02-31' }], [{ ...r, etape: 4 }]]) {
+    expect(verifierSauvegarde(data(invalide)).ok).toBe(false)
+  }
 })

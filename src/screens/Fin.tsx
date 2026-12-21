@@ -15,7 +15,8 @@ import { GainsJoueur } from './Collection'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
-export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNiveau, onRejouer, onAccueil }: {
+export function Fin({ revision, joueurs, reponses, tours, record, gains, defi, onChangerNiveau, onRejouer, onAccueil }: {
+  revision?: boolean
   joueurs: Joueur[]
   /** Questions posées pendant la partie, pour revoir les erreurs. */
   tours: Tour[]
@@ -42,12 +43,13 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
   }, [])
 
   return (
-    <Ecran large={!solo} titre={solo ? 'Résultat' : 'Fin de partie'}>
+    <Ecran large={!solo} titre={revision ? 'Bilan de révision' : solo ? 'Résultat' : 'Fin de partie'}>
       {fete && <Confettis />}
       {solo ? (
         <div className="rounded-3xl bg-white p-6 text-center shadow">
           <Avatar joueur={joueurs[0]} taille="lg" />
           <p className="mt-2 text-5xl font-black">{classement[0].points}/{classement[0].total}</p>
+          {revision && <p className="mt-2">Les erreurs seront à revoir demain. Les bonnes réponses espacent les révisions.</p>}
           {record?.nouveau ? (
             <p className="mt-2 text-xl font-bold text-green-600">🏆 Nouveau record !</p>
           ) : (
@@ -88,13 +90,13 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
                 reponses={reponses.filter((r) => r.joueurId === s.joueur.id)}
                 nom={solo ? null : s.joueur.nom}
               />
-              <Suggestion
+              {!revision && <Suggestion
                 avant={niveauxJoues[s.joueur.id]}
                 actuel={s.joueur.niveau}
                 bonnes={s.bonnes}
                 total={s.total}
                 onChoisir={(n) => onChangerNiveau(s.joueur.id, n)}
-              />
+              />}
             </li>
           )
         })}
@@ -105,7 +107,7 @@ export function Fin({ joueurs, reponses, tours, record, gains, defi, onChangerNi
         {defi && defi.scores[0] && (
           <BoutonPartageDefi defi={defi} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
         )}
-        <Bouton variante={defi ? 'secondaire' : 'principal'} onClick={onRejouer}>🔁 Rejouer</Bouton>
+        {!revision && <Bouton variante={defi ? 'secondaire' : 'principal'} onClick={onRejouer}>🔁 Rejouer</Bouton>}
         <Bouton variante="secondaire" onClick={onAccueil}>Accueil</Bouton>
       </div>
     </Ecran>

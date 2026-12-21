@@ -1,3 +1,4 @@
+import { revisionsDisponibles, TAILLE_SEANCE } from '../revisions'
 import { bilanDuJour, jourLocal, objectifDuJour } from '../quotidien'
 import { chargerProgression } from '../storage'
 import type { Joueur, Question } from '../types'
@@ -9,9 +10,10 @@ import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
 import { classementActif } from '../classement'
 
-export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onAller }: {
+export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onDistance, onAller }: {
   banque: Question[]
   joueurs: Joueur[]
+  onReviser: (joueur: Joueur) => void
   onQuotidien: (joueur: Joueur) => void
   onJouer: (mode: 'famille' | 'solo') => void
   onDistance: () => void
@@ -73,7 +75,10 @@ export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onA
             {joueurs.map(j => {
               const obj = objectifDuJour(jour, j.niveau, banque)
               if (!obj) return null
-              const bilan = bilanDuJour(obj, chargerProgression(j.id).quotidien)
+              const progression = chargerProgression(j.id)
+              const bilan = bilanDuJour(obj, progression.quotidien)
+              const revisions = revisionsDisponibles(progression.revisions, banque, j.niveau)
+              const nb = Math.min(TAILLE_SEANCE, revisions.filter(r => r.jour <= jour).length)
               return (
                 <div key={j.id} className="mt-3 rounded-2xl bg-white p-3">
                   <div className="flex justify-between gap-2 font-bold">
@@ -92,6 +97,13 @@ export function Accueil({ banque, joueurs, onQuotidien, onJouer, onDistance, onA
                         {bilan.avance ? 'Continuer' : 'Jouer'} · 10 questions
                       </button>
                     </>
+                  )}
+                  {nb > 0 ? (
+                    <button className="mt-3 w-full rounded-xl bg-teal-100 p-2 font-bold text-teal-900 hover:bg-teal-200" onClick={() => onReviser(j)}>
+                      🧠 Réviser {nb} question{nb > 1 ? 's' : ''} · sans chrono
+                    </button>
+                  ) : revisions.length > 0 && (
+                    <p className="mt-3 text-sm text-teal-800">🧠 Prochaine révision le {revisions[0].jour.split('-').reverse().join('/')}</p>
                   )}
                 </div>
               )

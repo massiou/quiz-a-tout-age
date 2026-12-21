@@ -1,3 +1,4 @@
+import { DELAIS, MAX_REVISIONS } from '../revisions'
 import { AVATARS, THEME_IDS } from '../themes'
 import { AVATARS_A_GAGNER, COULEURS } from '../recompenses'
 import { nettoyerPseudo } from './pseudo'
@@ -88,6 +89,11 @@ function progression(x: unknown): boolean {
   const parTheme = estObjet(x.parTheme) && Object.entries(x.parTheme).every(([k, v]) => THEME_IDS.includes(k as ThemeId) && entier(v))
   const badges = estObjet(x.badges) && Object.entries(x.badges).every(([k, v]) => texte(k, 60) && date(v))
   const niveaux = Array.isArray(x.niveauxReussis) && x.niveauxReussis.every(niveau)
+  const revisions = x.revisions
+  if (revisions !== undefined && !(Array.isArray(revisions) && revisions.length <= MAX_REVISIONS &&
+    revisions.every(r => estObjet(r) && texte(r.id, 80) && r.id && entier(r.etape, 0, DELAIS.length - 1) &&
+      date(r.jour) && /^\d{4}-\d{2}-\d{2}$/.test(r.jour) && new Date(r.jour).toISOString().startsWith(r.jour)) &&
+    new Set(revisions.map(r => r.id)).size === revisions.length)) return false
   const q = x.quotidien
   if (q !== undefined && !(estObjet(q) && texte(q.jour, 10) && niveau(q.niveau) &&
     THEME_IDS.includes(q.theme as ThemeId) && entier(q.avance) && entier(q.medailles) && typeof q.termine === 'boolean')) return false

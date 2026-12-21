@@ -53,6 +53,8 @@ export function ajouterHistorique(parties: PartieJouee[]) {
 }
 export function effacerHistorique(joueurId: string) {
   ecrire(CLE_HISTORIQUE, chargerHistorique().filter((p) => p.joueurId !== joueurId))
+  const progression = chargerProgression(joueurId)
+  if (progression.revisions) sauverProgression(joueurId, { ...progression, revisions: [] })
   const vues = lireVues()
   if (joueurId in vues) {
     delete vues[joueurId]
