@@ -105,8 +105,12 @@ export function construirePartie(
   reglages: Reglages,
   rng: Rng = Math.random,
   memoires: Readonly<Record<string, Memoire>> = {},
+  revisions: Readonly<Record<string, readonly Question[]>> = {},
 ): { manche: number; theme: ThemeId; tours: Tour[] }[] {
   const vues = new Set<string>()
+  // Au plus une révision par tranche de cinq manches et par joueur.
+  const quota = Math.ceil(reglages.manches / 5)
+  const reprises = new Map<string, number>()
   const manches = []
   let sac: ThemeId[] = []
   for (let m = 0; m < reglages.manches; m++) {
@@ -118,7 +122,10 @@ export function construirePartie(
     const themeId = sac.splice(i >= 0 ? i : sac.length - 1, 1)[0]
     const tours: Tour[] = []
     for (const j of joueurs) {
-      const q = tirerQuestion(banque, j.niveau, themeId, reglages.themes, vues, rng, memoires[j.id])
+      const nb = reprises.get(j.id) ?? 0
+      const revision = nb < quota && revisions[j.id]?.find(q => q.theme === themeId && q.niveau === j.niveau && q.valide && !vues.has(q.id))
+      if (revision) reprises.set(j.id, nb + 1)
+      const q = revision || tirerQuestion(banque, j.niveau, themeId, reglages.themes, vues, rng, memoires[j.id])
       if (!q) continue
       vues.add(q.id)
       tours.push(preparerTour(j.id, q, rng))

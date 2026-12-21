@@ -295,3 +295,13 @@ describe('variété d\'une partie à l\'autre', () => {
     expect(p[0].tours[0].question.id).toBe(niveau3[0].id)
   })
 })
+
+it('priorise deux révisions sur dix au niveau et dans le thème choisis', () => {
+  const maths = QUESTIONS.filter(q => q.niveau === 1 && q.theme === 'maths' && q.valide)
+  const dues = maths.slice(-3)
+  const parties = construirePartie(maths, [joueurs[0]], { ...famille, themes: ['maths'] }, () => 0, {}, { a: dues })
+  const questions = parties.map(m => m.tours[0].question)
+  expect(questions.slice(0, 2)).toEqual(dues.slice(0, 2))
+  expect(questions).not.toContain(dues[2])
+  expect(new Set(questions).size).toBe(10)
+})

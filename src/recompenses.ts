@@ -1,3 +1,4 @@
+import type { Revision } from './revisions'
 import type { BilanQuotidien } from './quotidien'
 import { NIVEAUX, THEMES } from './themes'
 import type { Niveau, PartieJouee, ThemeId } from './types'
@@ -7,6 +8,7 @@ import type { Niveau, PartieJouee, ThemeId } from './types'
  * Elle est gardée à part de l'historique : effacer l'historique ne fait pas perdre les badges ni les avatars.
  */
 export interface Progression {
+  revisions?: Revision[]
   quotidien?: BilanQuotidien
   parties: number
   bonnes: number

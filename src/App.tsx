@@ -1,3 +1,4 @@
+import { aRevoir, planifier, TAILLE_SEANCE } from './revisions'
 import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
@@ -20,7 +21,7 @@ import { DefiIntro, DefiResultat } from './screens/Defi'
 import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
-import { construirePartie, scores } from './game'
+import { construirePartie, preparerTour, scores } from './game'
 import { ajouterHistorique, chargerMemoires, retenirQuestions, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
 import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
 import { compterPartie } from './stats'
@@ -30,7 +31,7 @@ type Ecran =
   | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
   | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
 /** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
-type Parcours = 'local' | 'enligne' | 'defi'
+type Parcours = 'revision' | 'local' | 'enligne' | 'defi'
 type EnLigne = { role: 'hote' } | { role: 'invite'; code: string }
 
 /**
@@ -126,6 +127,15 @@ export default function App() {
     setReglages(r)
     sauverReglages(r)
   }
+  function lancerRevision(j: Joueur) {
+    const questions = aRevoir(chargerProgression(j.id).revisions, banque, j.niveau, jourLocal(new Date())).slice(0, TAILLE_SEANCE)
+    if (!questions.length) return
+    setManches(questions.map((q, i) => ({ manche: i + 1, theme: q.theme, tours: [preparerTour(j.id, q)] })))
+    setSelection([j.id])
+    setParcours('revision')
+    setPartieId(n => n + 1)
+    setEcran('jeu')
+  }
   function lancerQuotidien(joueur: Joueur) {
     // La date ou le niveau peuvent avoir changé depuis l’écran des résultats.
     const objectif = objectifDuJour(jourLocal(new Date()), joueur.niveau, banque)
@@ -141,7 +151,9 @@ export default function App() {
     demarrer(participants, reglages)
   }
   function demarrer(groupe: Joueur[], options: R) {
-    setManches(construirePartie(banque, groupe, options, Math.random, chargerMemoires(groupe.map((j) => j.id))))
+    const jour = jourLocal(new Date())
+    const revisions = Object.fromEntries(groupe.map(j => [j.id, aRevoir(chargerProgression(j.id).revisions, banque, j.niveau, jour)]))
+    setManches(construirePartie(banque, groupe, options, Math.random, chargerMemoires(groupe.map(j => j.id)), revisions))
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie(options.mode === 'solo' ? 'partie/solo' : 'partie/famille')
@@ -182,6 +194,7 @@ export default function App() {
       const avant = chargerProgression(partie.joueurId)
       const apres = ajouterPartie(avant, partie)
       const joueur = js.find(j => j.id === partie.joueurId)!
+      apres.revisions = planifier(avant.revisions, rs, joueur.id, jourLocal(new Date(date)))
       apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
       const medaille = (apres.quotidien?.medailles ?? 0) > (avant.quotidien?.medailles ?? 0)
       const { progression, nouveaux } = attribuerBadges(apres, date)
@@ -205,6 +218,15 @@ export default function App() {
   }
   function terminer(rs: Reponse[]) {
     setReponses(rs)
+    if (parcours === 'revision') {
+      const { id } = participants[0]
+      const p = chargerProgression(id)
+      sauverProgression(id, { ...p, revisions: planifier(p.revisions, rs, id, jourLocal(new Date())) })
+      setRecord(null)
+      setGains({})
+      setEcran('fin')
+      return
+    }
     if (parcours === 'defi' && defi) {
       const j = participants[0]
       enregistrer(participants, rs, 'solo', { [j.id]: defi.niveau })
@@ -251,6 +273,7 @@ export default function App() {
         <Accueil
           joueurs={joueurs}
           banque={banque}
+          onReviser={lancerRevision}
           onQuotidien={lancerQuotidien}
           onJouer={choisirMode}
           onDistance={jouerADistance}
@@ -298,7 +321,7 @@ export default function App() {
         <Reglages reglages={reglages} onChange={changerReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
       )
     case 'jeu':
-      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={reglages} onFin={terminer} onQuitter={retourAccueil} />
+      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages} onFin={terminer} onQuitter={retourAccueil} />
     case 'enligne-choix':
       return (
         <ChoixEnLigne
@@ -344,7 +367,8 @@ export default function App() {
           reponses={reponses}
           tours={manches.flatMap((m) => m.tours)}
           record={record}
-          defi={reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
+          revision={parcours === 'revision'}
+          defi={parcours !== 'revision' && reglages.mode === 'solo' && participants[0] ? defiAEnvoyer(participants[0]) : undefined}
           gains={gains}
           onChangerNiveau={(id, niveau) => setJoueurs((js) => js.map((j) => (j.id === id ? { ...j, niveau } : j)))}
           onRejouer={() => avantQuotidien.current ? lancerQuotidien(participants[0]) : lancer()}
