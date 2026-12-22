@@ -150,3 +150,17 @@ export function sauverReglages(r: Reglages) {
     bonusRapidite: r.bonusRapidite,
   })
 }
+
+/** Derniers joueurs d'une partie en famille et en solo, pour rejouer en un geste. `dernier` est la plus récente des deux. */
+export interface Groupes { famille: string[]; solo: string[]; dernier: 'famille' | 'solo' }
+const CLE_GROUPES = 'quiz.groupes'
+/** Relit les groupes ; les joueurs supprimés depuis en sortent. */
+export function chargerGroupes(joueurs: readonly Joueur[]): Groupes {
+  const brut = lire<Partial<Record<keyof Groupes, unknown>> | null>(CLE_GROUPES, null)
+  const ids = (x: unknown, max: number) => (Array.isArray(x) ? [...new Set(x)].filter((id) => joueurs.some((j) => j.id === id)).slice(0, max) : []) as string[]
+  const famille = ids(brut?.famille, 6)
+  return { famille: famille.length >= 2 ? famille : [], solo: ids(brut?.solo, 1), dernier: brut?.dernier === 'solo' ? 'solo' : 'famille' }
+}
+export function retenirGroupe(joueurs: readonly Joueur[], mode: 'famille' | 'solo', ids: string[]) {
+  ecrire(CLE_GROUPES, { ...chargerGroupes(joueurs), [mode]: ids, dernier: mode })
+}

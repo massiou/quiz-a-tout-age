@@ -1,6 +1,6 @@
 import { revisionsDisponibles, TAILLE_SEANCE } from '../revisions'
 import { bilanDuJour, jourLocal, objectifDuJour } from '../quotidien'
-import { chargerProgression } from '../storage'
+import { chargerGroupes, chargerProgression } from '../storage'
 import type { Joueur, Question } from '../types'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { VERSION } from '../version'
@@ -10,12 +10,13 @@ import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
 import { classementActif } from '../classement'
 
-export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSurvie, onDistance, onAller }: {
+export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onRejouer, onSurvie, onDistance, onAller }: {
   banque: Question[]
   joueurs: Joueur[]
   onReviser: (joueur: Joueur) => void
   onQuotidien: (joueur: Joueur) => void
   onJouer: (mode: 'famille' | 'solo') => void
+  onRejouer: (groupe: Joueur[], mode: 'famille' | 'solo') => void
   onSurvie: () => void
   onDistance: () => void
   onAller: (ecran: 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
@@ -43,6 +44,9 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSu
     void lireChiffres().then((c) => actif && setChiffres(c))
     return () => { actif = false }
   }, [])
+  const groupes = chargerGroupes(joueurs)
+  const mode = groupes[groupes.dernier].length ? groupes.dernier : groupes.dernier === 'solo' ? 'famille' : 'solo'
+  const groupe = groupes[mode].map((id) => joueurs.find((j) => j.id === id)!)
   return (
     <Ecran large>
       {/* Sur ordinateur : présentation à gauche, boutons de jeu à droite. */}
@@ -52,28 +56,27 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSu
           <div>
             <h1 className="text-4xl font-black sm:text-5xl">Quiz à tout âge</h1>
             <p className="mt-3 text-lg text-indigo-900/70 lg:text-xl">Petits et grands jouent ensemble : chacun reçoit des questions de son niveau.</p>
-          </div>
-          <div className="flex flex-wrap justify-center gap-2 lg:justify-start">
-            {THEMES.map((t) => (
-              <span key={t.id} className={`${t.bg} rounded-full px-3 py-1 text-sm font-bold text-white`}>
-                {t.emoji} {t.nom}
-              </span>
-            ))}
+            <p className="mt-2 font-bold text-indigo-700">Gratuit, sans compte, sans pub.</p>
           </div>
         </div>
         <div className="flex w-full flex-col items-center gap-8 lg:rounded-3xl lg:bg-white/60 lg:p-8 lg:shadow-sm">
           <div className="flex w-full max-w-sm flex-col gap-4 lg:max-w-none">
-            <Bouton onClick={() => onJouer('famille')}>👨‍👩‍👧 Jouer en famille</Bouton>
+            {groupe.length > 0 && (
+              <Bouton onClick={() => onRejouer(groupe, mode)}>
+                ▶️ Rejouer
+                <span className="block text-base font-semibold opacity-90">{mode === 'solo' ? groupe[0].nom : `avec ${new Intl.ListFormat('fr').format(groupe.map((j) => j.nom))}`}</span>
+              </Bouton>
+            )}
+            <Bouton variante={groupe.length ? 'secondaire' : 'principal'} onClick={() => onJouer('famille')}>👨‍👩‍👧 Jouer en famille</Bouton>
             <Bouton variante="secondaire" onClick={() => onJouer('solo')}>🙋 Jouer seul</Bouton>
-            <Bouton variante="secondaire" onClick={onSurvie}>❤️ Mode Survie · 3 vies</Bouton>
-            <Bouton variante="secondaire" onClick={onDistance}>📱 Jouer à distance</Bouton>
+            <div className="grid grid-cols-2 gap-3">
+              <Bouton variante="secondaire" className="px-1! text-lg! whitespace-nowrap" onClick={onDistance}>📱 À distance</Bouton>
+              <Bouton variante="secondaire" className="px-1! text-lg! whitespace-nowrap" onClick={onSurvie}>❤️ Survie</Bouton>
+            </div>
           </div>
-          <section className="w-full max-w-sm rounded-3xl bg-indigo-50 p-4 text-left lg:max-w-none">
+          {joueurs.length > 0 && <section className="w-full max-w-sm rounded-3xl bg-indigo-50 p-4 text-left lg:max-w-none">
             <h2 className="text-xl font-black">🎯 Défi du jour</h2>
             <p className="text-sm">Une médaille à gagner avant minuit. Aucun jour obligatoire !</p>
-            {!joueurs.length && (
-              <button className="mt-3 font-bold underline" onClick={() => onJouer('solo')}>Crée ton joueur pour découvrir ton défi</button>
-            )}
             {joueurs.map(j => {
               const obj = objectifDuJour(jour, j.niveau, banque)
               if (!obj) return null
@@ -120,7 +123,7 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSu
                 </div>
               )
             })}
-          </section>
+          </section>}
           <nav className="flex flex-wrap justify-center gap-2">
             <button onClick={() => onAller('profils')} className={LIEN}>📈 Profils</button>
             {classementActif && <button onClick={() => onAller('classement')} className={LIEN}>🏆 Classement</button>}

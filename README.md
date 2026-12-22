@@ -94,6 +94,8 @@ Mise en route (une fois) :
 - **Animations** : la bonne réponse rebondit, la mauvaise tremble, confettis pour une victoire (ou au moins la moitié de bonnes réponses en solo). Coupées si l'appareil demande moins d'animations (`prefers-reduced-motion`).
 - **Chrono et avancement en barres** : la barre du chrono se vide (lisible sans savoir lire les nombres), une barre montre l'avancement de la partie.
 - **Revoir ses erreurs** en fin de partie : chaque question ratée avec la bonne réponse, l'explication et la source.
+- **Rejouer en un geste** : l'accueil propose « Rejouer avec… », avec les mêmes joueurs et réglages (`quiz.groupes`, effacé par « Tout effacer »).
+- **Démarrage court** : un prénom et un âge suffisent pour jouer. Les réglages sont facultatifs, par un lien sous « C'est parti ! ».
 - **Réglages gardés** : thèmes, nombre de manches et options sont repris à la partie suivante (`quiz.reglages`, effacé par « Tout effacer »).
 
 ## Sécurité et vie privée

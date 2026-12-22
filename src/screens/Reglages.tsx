@@ -1,4 +1,4 @@
-import { Bouton, Ecran } from '../ui/Bouton'
+import { BarreAction, Bouton, Ecran } from '../ui/Bouton'
 import { THEMES } from '../themes'
 import type { Reglages as R, ThemeId } from '../types'
 
@@ -39,22 +39,26 @@ export function Reglages({ reglages, onChange, onLancer, onRetour, libelleLancer
             {tous ? 'Aucun' : 'Tous'}
           </button>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 lg:gap-3">
           {THEMES.map((t) => {
             const actif = reglages.themes.includes(t.id)
             return (
-              <button key={t.id} onClick={() => basculerTheme(t.id)} className={`rounded-2xl p-4 text-left font-bold transition hover:-translate-y-0.5 ${actif ? `${t.bg} text-white shadow` : 'bg-white text-indigo-900/40'}`}>
-                <span className="block text-3xl">{t.emoji}</span>
-                {t.nom}
-                {t.niveauMin && <span className="block text-xs font-semibold opacity-80">Niveau {t.niveauMin} seulement</span>}
+              <button key={t.id} onClick={() => basculerTheme(t.id)} aria-pressed={actif} className={`flex min-h-13 items-center gap-2 rounded-2xl px-3 py-2 text-left leading-tight font-bold transition hover:-translate-y-0.5 ${actif ? `${t.bg} text-white shadow` : 'bg-white text-indigo-900/40'}`}>
+                <span className="text-2xl" aria-hidden="true">{t.emoji}</span>
+                <span className="min-w-0">
+                  {t.nom}
+                  {t.niveauMin && <span className="block text-xs font-semibold opacity-80">Niveau {t.niveauMin} seulement</span>}
+                </span>
               </button>
             )
           })}
         </div>
       </section>
 
+      <details>
+        <summary className="cursor-pointer py-2 text-lg font-bold">Chrono, lecture à voix haute, bonus</summary>
       {/* Sur ordinateur, les trois options côte à côte. */}
-      <div className="flex flex-col gap-5 lg:grid lg:grid-cols-3 lg:gap-4">
+      <div className="mt-2 flex flex-col gap-5 lg:grid lg:grid-cols-3 lg:gap-4">
         <Option
           titre="Chrono de 20 secondes"
           detail="À partir du niveau 3 seulement. Les petits ont tout leur temps."
@@ -74,10 +78,13 @@ export function Reglages({ reglages, onChange, onLancer, onRetour, libelleLancer
           onChange={(v) => onChange({ ...reglages, bonusRapidite: v })}
         />
       </div>
+      </details>
 
-      <Bouton onClick={onLancer} disabled={reglages.themes.length === 0} className="mt-auto lg:self-center lg:w-full lg:max-w-md">
-        {libelleLancer}
-      </Bouton>
+      <BarreAction>
+        <Bouton onClick={onLancer} disabled={reglages.themes.length === 0}>
+          {reglages.themes.length === 0 ? 'Choisis au moins un thème' : libelleLancer}
+        </Bouton>
+      </BarreAction>
     </Ecran>
   )
 }

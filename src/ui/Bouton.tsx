@@ -37,3 +37,12 @@ export function Ecran({ children, titre, retour, large = false }: { children: Re
     </div>
   )
 }
+
+/** Bouton principal d'un écran à défiler : toujours visible en bas. */
+export function BarreAction({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="sticky bottom-0 z-10 -mx-4 mt-auto flex flex-col items-center gap-2 bg-[#eef2ff]/95 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] sm:-mx-6 sm:px-6 [&>button:first-child]:w-full lg:[&>button:first-child]:max-w-md">
+      {children}
+    </div>
+  )
+}
