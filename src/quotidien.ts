@@ -20,8 +20,10 @@ export function objectifDuJour(jour: string, niveau: Niveau, banque: readonly Qu
   const disponibles = new Set(banque.filter(q => q.valide && q.niveau === niveau).map(q => q.theme))
   const themes = THEMES.filter(t => niveau >= (t.niveauMin ?? 1) && disponibles.has(t.id))
   if (!themes.length) return null
-  const theme = themes[index % themes.length]
-  const participation = index % 2 === 0
+  const rang = index % themes.length
+  const theme = themes[rang]
+  // La consigne s'inverse à chaque tour complet des thèmes : un même thème n'a pas toujours la même.
+  const participation = (rang + Math.floor(index / themes.length)) % 2 === 0
   const cible = participation ? niveau + 4 : niveau + 1
   const consigne = participation ? `Réponds à ${cible} questions` : `Donne ${cible} bonnes réponses`
   return { jour, niveau, theme, cible, consigne, participation }

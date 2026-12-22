@@ -12,10 +12,13 @@ import type { Joueur, Reglages, Reponse, ThemeId, Tour } from '../types'
 
 export interface Manche { manche: number; theme: ThemeId; tours: Tour[] }
 
-export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
+export function Jeu({ manches, joueurs, reglages, messageQuitter, onReponse, onFin, onQuitter }: {
   manches: Manche[]
   joueurs: Joueur[]
   reglages: Reglages
+  messageQuitter?: string
+  /** Appelé à chaque réponse, pour enregistrer ce qui doit survivre à une partie quittée. */
+  onReponse: (reponse: Reponse) => void
   onFin: (reponses: Reponse[]) => void
   onQuitter: () => void
 }) {
@@ -55,7 +58,7 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
   return (
     <Ecran large>
       <header className="flex items-center justify-between gap-2 text-sm font-bold text-indigo-900/60">
-        <BoutonQuitter onQuitter={onQuitter} aConfirmer={reponses.length > 0} />
+        <BoutonQuitter onQuitter={onQuitter} aConfirmer={reponses.length > 0} message={messageQuitter} />
         <span>{solo ? `Question ${m + 1}/${manches.length}` : `Manche ${m + 1}/${manches.length}`}</span>
         <BoutonSon />
       </header>
@@ -92,6 +95,7 @@ export function Jeu({ manches, joueurs, reglages, onFin, onQuitter }: {
         onReponse={(r) => {
           setReponses((rs) => [...rs, r])
           setRepondu(true)
+          onReponse(r)
         }}
       />
       )}

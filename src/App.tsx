@@ -1,7 +1,9 @@
+import { suivreReponse } from './suivi'
 import { aRevoir, planifier, TAILLE_SEANCE } from './revisions'
 import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Survie } from './screens/Survie'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
 import { Reglages } from './screens/Reglages'
@@ -22,7 +24,7 @@ import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } fro
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { construirePartie, preparerTour, scores } from './game'
-import { ajouterHistorique, chargerMemoires, retenirQuestions, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
+import { chargerGroupes, retenirGroupe, ajouterHistorique, chargerMemoires, retenirQuestions, chargerJoueurs, chargerReglages, sauverReglages, chargerPerso, chargerProgression, enregistrerRecord, lireRecord, sauverJoueurs, sauverPerso, sauverProgression } from './storage'
 import { ajouterPartie, attribuerBadges, deblocages, type Gains } from './recompenses'
 import { compterPartie } from './stats'
 import type { Joueur, PartieJouee, Reglages as R, Reponse } from './types'
@@ -31,7 +33,7 @@ type Ecran =
   | 'accueil' | 'joueurs' | 'reglages' | 'jeu' | 'fin' | 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite'
   | 'enligne-choix' | 'enligne' | 'defi' | 'defi-resultat'
 /** Ce qui suit le choix des joueurs : partie sur cet appareil, partie à distance, ou défi reçu par lien. */
-type Parcours = 'revision' | 'local' | 'enligne' | 'defi'
+type Parcours = 'survie' | 'revision' | 'local' | 'enligne' | 'defi'
 type EnLigne = { role: 'hote' } | { role: 'invite'; code: string }
 
 /**
@@ -94,24 +96,46 @@ export default function App() {
 
   const participants = selection.map((id) => joueurs.find((j) => j.id === id)!).filter(Boolean)
 
+  /** Joueur proposé d'office quand on joue seul : celui qui vient de jouer, le dernier à l'avoir fait, ou le seul de l'appareil. */
+  function joueurSeul(): string[] {
+    if (selection.length === 1) return selection
+    const { solo } = chargerGroupes(joueurs)
+    return solo.length ? solo : joueurs.length === 1 ? [joueurs[0].id] : []
+  }
+  /** En famille : le dernier groupe, sinon tous les joueurs de l'appareil (6 au plus). */
+  function groupeFamille(): string[] {
+    const { famille } = chargerGroupes(joueurs)
+    return famille.length ? famille : joueurs.length <= 6 ? joueurs.map((j) => j.id) : []
+  }
   function choisirMode(mode: 'famille' | 'solo') {
     setReglages((r) => ({ ...r, mode, manches: mode === 'solo' ? 10 : r.mode === 'solo' ? chargerReglages().manches : r.manches }))
-    setSelection(mode === 'solo' ? selection.slice(0, 1) : selection)
+    // Le dernier groupe de ce mode est déjà choisi.
+    setSelection(mode === 'solo' ? joueurSeul() : groupeFamille())
     setParcours('local')
     setEcran('joueurs')
   }
   function jouerADistance() {
-    setSelection(selection.slice(0, 1))
+    setSelection(joueurSeul())
     setParcours('enligne')
     setEnLigne(null)
     setEcran('joueurs')
   }
-  function apresJoueurs() {
-    if (parcours === 'local') setEcran('reglages')
-    else if (parcours === 'defi') lancerDefi()
+  function apresJoueurs(groupe: Joueur[]) {
+    if (parcours === 'survie') setEcran('jeu')
+    else if (parcours === 'local') {
+      // Les réglages sont facultatifs, sauf s'il ne reste aucun thème.
+      if (reglages.themes.length) lancer(groupe)
+      else setEcran('reglages')
+    }
+    else if (parcours === 'defi') lancerDefi(groupe)
     else setEcran(enLigne?.role === 'invite' ? 'enligne' : 'enligne-choix')
   }
   const avantQuotidien = useRef<R | null>(null)
+  /** Médailles de chaque joueur au début de la partie : le défi du jour avance à chaque réponse, le gain s'annonce à la fin. */
+  const medaillesDebut = useRef<Record<string, number>>({})
+  function noterMedailles(groupe: Joueur[]) {
+    medaillesDebut.current = Object.fromEntries(groupe.map(j => [j.id, chargerProgression(j.id).quotidien?.medailles ?? 0]))
+  }
   function retourAccueil() {
     if (avantQuotidien.current) {
       setReglages(avantQuotidien.current)
@@ -147,24 +171,44 @@ export default function App() {
     setParcours('local')
     demarrer([joueur], options)
   }
-  function lancer() {
-    demarrer(participants, reglages)
+  function lancer(groupe = participants, options = reglages) {
+    retenirGroupe([...joueurs, ...groupe], options.mode, groupe.map((j) => j.id))
+    demarrer(groupe, options)
+  }
+  /** Depuis l'accueil : mêmes joueurs et mêmes réglages que la dernière partie. */
+  function rejouerAvec(groupe: Joueur[], mode: R['mode']) {
+    const gardes = chargerReglages()
+    const options: R = { ...gardes, mode, manches: mode === 'solo' ? 10 : gardes.manches }
+    setReglages(options)
+    setSelection(groupe.map((j) => j.id))
+    setParcours('local')
+    lancer(groupe, options)
   }
   function demarrer(groupe: Joueur[], options: R) {
     const jour = jourLocal(new Date())
     const revisions = Object.fromEntries(groupe.map(j => [j.id, aRevoir(chargerProgression(j.id).revisions, banque, j.niveau, jour)]))
     setManches(construirePartie(banque, groupe, options, Math.random, chargerMemoires(groupe.map(j => j.id)), revisions))
+    noterMedailles(groupe)
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie(options.mode === 'solo' ? 'partie/solo' : 'partie/famille')
   }
-  function lancerDefi() {
-    if (!defi || !participants[0]) return
+  function lancerDefi(groupe: Joueur[]) {
+    if (!defi || !groupe[0]) return
     setReglages((r) => ({ ...r, mode: 'solo', chrono: defi.chrono, bonusRapidite: defi.bonus }))
-    setManches(toursDuDefi(defi, banque, participants[0]))
+    setManches(toursDuDefi(defi, banque, groupe[0]))
+    noterMedailles(groupe.slice(0, 1))
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie('partie/defi')
+  }
+  /** Sur cet appareil, chaque réponse est enregistrée tout de suite : quitter ne perd ni les révisions ni le défi du jour. */
+  function suivre(r: Reponse) {
+    const j = participants.find((x) => x.id === r.joueurId)
+    if (!j) return
+    const niveau = parcours === 'defi' && defi ? defi.niveau : j.niveau
+    sauverProgression(j.id, suivreReponse(chargerProgression(j.id), r, j, niveau, banque, new Date(), parcours !== 'revision'))
+    retenirQuestions({ [j.id]: [r.questionId] })
   }
   /** Garde les résultats de la partie dans l'historique de chaque joueur. */
   function enregistrer(
@@ -194,9 +238,14 @@ export default function App() {
       const avant = chargerProgression(partie.joueurId)
       const apres = ajouterPartie(avant, partie)
       const joueur = js.find(j => j.id === partie.joueurId)!
-      apres.revisions = planifier(avant.revisions, rs, joueur.id, jourLocal(new Date(date)))
-      apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
-      const medaille = (apres.quotidien?.medailles ?? 0) > (avant.quotidien?.medailles ?? 0)
+      // À distance, tout est enregistré à la fin. Sur cet appareil, `suivre` l'a déjà fait à chaque réponse.
+      const aDistance = parcours === 'enligne'
+      if (aDistance) {
+        apres.revisions = planifier(avant.revisions, rs, joueur.id, jourLocal(new Date(date)))
+        apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
+      }
+      const medailles = aDistance ? avant.quotidien?.medailles : medaillesDebut.current[joueur.id]
+      const medaille = (apres.quotidien?.medailles ?? 0) > (medailles ?? 0)
       const { progression, nouveaux } = attribuerBadges(apres, date)
       sauverProgression(partie.joueurId, progression)
       gagnes[partie.joueurId] = { medaille, badges: nouveaux, ...deblocages(avant, progression) }
@@ -219,9 +268,6 @@ export default function App() {
   function terminer(rs: Reponse[]) {
     setReponses(rs)
     if (parcours === 'revision') {
-      const { id } = participants[0]
-      const p = chargerProgression(id)
-      sauverProgression(id, { ...p, revisions: planifier(p.revisions, rs, id, jourLocal(new Date())) })
       setRecord(null)
       setGains({})
       setEcran('fin')
@@ -276,6 +322,12 @@ export default function App() {
           onReviser={lancerRevision}
           onQuotidien={lancerQuotidien}
           onJouer={choisirMode}
+          onRejouer={rejouerAvec}
+          onSurvie={() => {
+            setSelection(joueurSeul())
+            setParcours('survie')
+            setEcran('joueurs')
+          }}
           onDistance={jouerADistance}
           onAller={(e) => {
             if (e === 'editeur') proteger('L’éditeur de questions est réservé aux parents.', () => setEcran('editeur'))
@@ -299,12 +351,15 @@ export default function App() {
     case 'joueurs':
       return (
         <Joueurs
+          survie={parcours === 'survie'}
           mode={parcours === 'local' ? reglages.mode : 'solo'}
           joueurs={joueurs}
           selection={selection}
           proteger={proteger}
           onChange={(j, s) => { setJoueurs(j); setSelection(s) }}
           onSuite={apresJoueurs}
+          libelleSuite={parcours === 'survie' ? 'Commencer la survie' : parcours === 'local' ? 'C’est parti !' : parcours === 'defi' ? 'Relever le défi' : undefined}
+          onReglages={parcours === 'local' ? () => setEcran('reglages') : undefined}
           onRetour={() => (parcours === 'defi' ? setEcran('defi') : retourAccueil())}
         />
       )
@@ -318,10 +373,16 @@ export default function App() {
           libelleLancer="Créer la partie"
         />
       ) : (
-        <Reglages reglages={reglages} onChange={changerReglages} onLancer={lancer} onRetour={() => setEcran('joueurs')} />
+        <Reglages reglages={reglages} onChange={changerReglages} onLancer={() => lancer()} onRetour={() => setEcran('joueurs')} />
       )
     case 'jeu':
-      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages} onFin={terminer} onQuitter={retourAccueil} />
+      if (parcours === 'survie') return (
+        <Survie key={partieId} joueur={participants[0]} banque={banque} lectureAuto={reglages.lectureAuto}
+          onAccueil={retourAccueil} onRejouer={() => setPartieId(n => n + 1)} />
+      )
+      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages}
+        messageQuitter={parcours === 'revision' ? 'Tes réponses sont déjà enregistrées.' : 'Les points de cette partie seront perdus. Les erreurs à revoir et le défi du jour sont gardés.'}
+        onReponse={suivre} onFin={terminer} onQuitter={retourAccueil} />
     case 'enligne-choix':
       return (
         <ChoixEnLigne
@@ -355,7 +416,7 @@ export default function App() {
         <DefiIntro
           defi={defi!}
           jouables={toursDuDefi(defi!, banque, { id: '', nom: '', avatar: '', niveau: defi!.niveau }).length}
-          onRelever={() => { setParcours('defi'); setSelection(selection.slice(0, 1)); setEcran('joueurs') }}
+          onRelever={() => { setParcours('defi'); setSelection(joueurSeul()); setEcran('joueurs') }}
           onAccueil={retourAccueil}
         />
       )

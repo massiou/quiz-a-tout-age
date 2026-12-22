@@ -54,3 +54,14 @@ it('ne compte les erreurs que pour les objectifs de participation', () => {
     expect(resultat?.avance).toBe(cible.participation ? 2 : 0)
   }
 })
+
+it('donne les deux consignes à chaque thème au fil des semaines', () => {
+  for (const niveau of [1, 5] as const) {
+    const vues = new Map<string, Set<boolean>>()
+    for (let i = 0; i < 30; i++) {
+      const o = objectifDuJour(new Date(Date.UTC(2026, 11, 22 + i)).toISOString().slice(0, 10), niveau, QUESTIONS)!
+      vues.set(o.theme.id, (vues.get(o.theme.id) ?? new Set()).add(o.participation))
+    }
+    expect([...vues.values()].every(v => v.size === 2)).toBe(true)
+  }
+})

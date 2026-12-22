@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { chargerProgression, sauverProgression, chargerMemoires, chargerReglages, effacerHistorique, MAX_QUESTIONS_VUES, REGLAGES_PAR_DEFAUT, retenirQuestions, sauverReglages } from './storage'
+import { chargerProgression, sauverProgression, chargerMemoires, chargerReglages, effacerHistorique, MAX_QUESTIONS_VUES, REGLAGES_PAR_DEFAUT, retenirQuestions, sauverReglages, chargerGroupes, retenirGroupe } from './storage'
 import { changerSon, sonActif } from './effets'
 
 // Petit stockage en mémoire pour les tests (Node n'a pas de localStorage).
@@ -124,4 +124,17 @@ it('efface les révisions avec l’historique sans perdre les badges', () => {
   sauverProgression('a', p)
   effacerHistorique('a')
   expect(chargerProgression('a')).toMatchObject({ revisions: [], badges: p.badges })
+})
+
+it('retient le dernier groupe de chaque mode et oublie les joueurs supprimés', () => {
+  localStorage.clear()
+  const [a, b, c] = ['a', 'b', 'c'].map((id) => ({ id, nom: id, avatar: '🦊', niveau: 2 as const }))
+  expect(chargerGroupes([a])).toEqual({ famille: [], solo: [], dernier: 'famille' })
+  retenirGroupe([a, b, c], 'famille', ['a', 'b', 'c'])
+  retenirGroupe([a, b, c], 'solo', ['b'])
+  expect(chargerGroupes([a, b, c])).toEqual({ famille: ['a', 'b', 'c'], solo: ['b'], dernier: 'solo' })
+  expect(chargerGroupes([a, c])).toEqual({ famille: ['a', 'c'], solo: [], dernier: 'solo' })
+  expect(chargerGroupes([a])).toEqual({ famille: [], solo: [], dernier: 'solo' })
+  localStorage.setItem('quiz.groupes', '{"famille":"x","solo":3}')
+  expect(chargerGroupes([a])).toEqual({ famille: [], solo: [], dernier: 'famille' })
 })
