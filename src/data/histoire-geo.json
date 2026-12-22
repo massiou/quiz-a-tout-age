@@ -8476,5 +8476,484 @@
     "verif": [
       "Calabre"
     ]
+  },
+  {
+    "id": "geo-5-0188",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle bataille l'empereur byzantin Romain IV Diogène fut-il capturé par les Turcs seldjoukides, en 1071 ?",
+    "choix": [
+      "Yarmouk",
+      "Nicopolis",
+      "Andrinople",
+      "Manzikert"
+    ],
+    "reponse": 3,
+    "explication": "La victoire du sultan Alp Arslan ouvrit l'Anatolie aux Turcs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Manzikert",
+    "verif": [
+      "1071",
+      "Alp Arslan"
+    ]
+  },
+  {
+    "id": "geo-5-0189",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel amiral chinois a conduit sept grandes expéditions maritimes jusqu'à la côte est de l'Afrique au début du XVe siècle ?",
+    "choix": [
+      "Sun Tzu",
+      "Li Shimin",
+      "Zhang Qian",
+      "Zheng He"
+    ],
+    "reponse": 3,
+    "explication": "Il servait l'empereur Yongle, de la dynastie Ming ; son premier voyage commença en 1405.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zheng_He",
+    "verif": [
+      "Yongle",
+      "1405",
+      "Afrique"
+    ]
+  },
+  {
+    "id": "geo-5-0190",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville Tamerlan a-t-il choisie pour capitale de son empire à la fin du XIVe siècle ?",
+    "choix": [
+      "Samarcande",
+      "Kaboul",
+      "Ispahan",
+      "Boukhara"
+    ],
+    "reponse": 0,
+    "explication": "Son mausolée, le Gour-Emir, s'y visite toujours, dans l'actuel Ouzbékistan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tamerlan",
+    "verif": [
+      "Samarcande",
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-5-0191",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur indien du IIIe siècle av. J.-C. a fait graver des édits sur des piliers après la conquête sanglante du Kalinga ?",
+    "choix": [
+      "Harsha",
+      "Chandragupta II",
+      "Ashoka",
+      "Akbar"
+    ],
+    "reponse": 2,
+    "explication": "Son chapiteau aux lions est devenu l'emblème de l'Inde moderne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ashoka",
+    "verif": [
+      "Kalinga",
+      "édits"
+    ]
+  },
+  {
+    "id": "geo-5-0192",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel empereur l'Éthiopie a-t-elle vaincu l'armée italienne à Adoua, en 1896 ?",
+    "choix": [
+      "Haïlé Sélassié",
+      "Ménélik II",
+      "Yohannes IV",
+      "Téwodros II"
+    ],
+    "reponse": 1,
+    "explication": "Cette victoire permit à l'Éthiopie de rester indépendante pendant le partage de l'Afrique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'Adoua",
+    "verif": [
+      "Ménélik",
+      "1896"
+    ]
+  },
+  {
+    "id": "geo-5-0193",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle prairie au bord de la Tamise le roi Jean sans Terre a-t-il accepté la Magna Carta, en 1215 ?",
+    "choix": [
+      "Runnymede",
+      "Bosworth",
+      "Glastonbury",
+      "Hyde Park"
+    ],
+    "reponse": 0,
+    "explication": "La Grande Charte limitait l'arbitraire royal et interdisait l'emprisonnement sans jugement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magna_Carta",
+    "verif": [
+      "Runnymede",
+      "1215"
+    ]
+  },
+  {
+    "id": "geo-5-0194",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1848 a fait passer la Californie du Mexique aux États-Unis ?",
+    "choix": [
+      "Le traité de Gand",
+      "Le traité de Guadalupe Hidalgo",
+      "Le traité de Vereeniging",
+      "Le traité d'Adams-Onís"
+    ],
+    "reponse": 1,
+    "explication": "Il met fin à la guerre américano-mexicaine ; le Mexique perd près de la moitié de son territoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Guadalupe_Hidalgo",
+    "verif": [
+      "1848",
+      "Californie"
+    ]
+  },
+  {
+    "id": "geo-5-0195",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays les États-Unis ont-ils acheté l'Alaska en 1867 ?",
+    "choix": [
+      "La Russie",
+      "Le Royaume-Uni",
+      "Le Danemark",
+      "Le Canada"
+    ],
+    "reponse": 0,
+    "explication": "La vente, négociée par William Seward pour 7,2 millions de dollars, fut d'abord moquée comme « la folie de Seward ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achat_de_l'Alaska",
+    "verif": [
+      "Seward",
+      "1867",
+      "Russie"
+    ]
+  },
+  {
+    "id": "geo-5-0196",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays d'Amérique du Sud a perdu son accès à la mer après la guerre du Pacifique (1879-1884) ?",
+    "choix": [
+      "L'Équateur",
+      "Le Paraguay",
+      "La Colombie",
+      "La Bolivie"
+    ],
+    "reponse": 3,
+    "explication": "Le Chili a annexé sa province côtière d'Antofagasta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_du_Pacifique_(1879-1884)",
+    "verif": [
+      "Bolivie",
+      "Antofagasta",
+      "accès à la mer"
+    ]
+  },
+  {
+    "id": "geo-5-0197",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville était considérée comme la « reine » de la Ligue hanséatique ?",
+    "choix": [
+      "Dantzig",
+      "Brême",
+      "Lübeck",
+      "Hambourg"
+    ],
+    "reponse": 2,
+    "explication": "La Hanse, association de villes marchandes, a dominé le commerce de la Baltique au Moyen Âge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%BCbeck",
+    "verif": [
+      "Hanse",
+      "reine"
+    ]
+  },
+  {
+    "id": "geo-5-0198",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle union a réuni sous un même souverain le Danemark, la Suède et la Norvège à partir de 1397 ?",
+    "choix": [
+      "L'union de Lublin",
+      "L'union de Kalmar",
+      "L'union de Brest",
+      "L'union d'Utrecht"
+    ],
+    "reponse": 1,
+    "explication": "Elle fut voulue par la reine Marguerite Ire de Danemark et dura jusqu'en 1523.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Union_de_Kalmar",
+    "verif": [
+      "1397",
+      "Marguerite",
+      "1523"
+    ]
+  },
+  {
+    "id": "geo-5-0199",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quel peuple Ramsès II a-t-il livré la bataille de Qadesh, vers 1274 av. J.-C. ?",
+    "choix": [
+      "Les Perses",
+      "Les Nubiens",
+      "Les Assyriens",
+      "Les Hittites"
+    ],
+    "reponse": 3,
+    "explication": "Le conflit s'est conclu par l'un des plus anciens traités de paix dont le texte soit conservé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Qadesh",
+    "verif": [
+      "Hittites",
+      "Ramsès II"
+    ]
+  },
+  {
+    "id": "geo-5-0200",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel événement survenu à Prague en 1618 a déclenché la guerre de Trente Ans ?",
+    "choix": [
+      "Le couronnement d'un roi hussite",
+      "La défenestration de gouverneurs impériaux",
+      "L'incendie de la cathédrale",
+      "L'assassinat d'un évêque"
+    ],
+    "reponse": 1,
+    "explication": "Jetés par une fenêtre du château, ils survécurent à la chute.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9fenestrations_de_Prague",
+    "verif": [
+      "1618",
+      "Trente Ans"
+    ]
+  },
+  {
+    "id": "geo-5-0201",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a remplacé Bujumbura comme capitale politique du Burundi à la fin des années 2010 ?",
+    "choix": [
+      "Bujumbura",
+      "Kigali",
+      "Goma",
+      "Gitega"
+    ],
+    "reponse": 3,
+    "explication": "Bujumbura, l'ancienne capitale au bord du lac Tanganyika, reste le centre économique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gitega",
+    "verif": [
+      "capitale",
+      "Burundi"
+    ]
+  },
+  {
+    "id": "geo-5-0202",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale des Fidji ?",
+    "choix": [
+      "Honiara",
+      "Apia",
+      "Port-Vila",
+      "Suva"
+    ],
+    "reponse": 3,
+    "explication": "Elle se trouve sur Viti Levu, l'île principale de l'archipel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suva",
+    "verif": [
+      "Viti Levu",
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-5-0203",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Mauritanie ?",
+    "choix": [
+      "Nouakchott",
+      "Niamey",
+      "N'Djamena",
+      "Nouadhibou"
+    ],
+    "reponse": 0,
+    "explication": "Petit village dans les années 1950, elle a été choisie comme capitale à la veille de l'indépendance de 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nouakchott",
+    "verif": [
+      "capitale",
+      "Mauritanie"
+    ]
+  },
+  {
+    "id": "geo-5-0204",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve le lac Assal, point le plus bas du continent africain ?",
+    "choix": [
+      "La Tanzanie",
+      "Le Tchad",
+      "Le Botswana",
+      "Djibouti"
+    ],
+    "reponse": 3,
+    "explication": "Situé à environ 155 m sous le niveau de la mer, il est bien plus salé que l'océan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Assal",
+    "verif": [
+      "Djibouti",
+      "le plus bas"
+    ]
+  },
+  {
+    "id": "geo-5-0205",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit sépare l'île du Nord et l'île du Sud de la Nouvelle-Zélande ?",
+    "choix": [
+      "Le détroit de Cook",
+      "Le détroit de Foveaux",
+      "Le détroit de Torres",
+      "Le détroit de Tasman"
+    ],
+    "reponse": 0,
+    "explication": "Il relie la mer de Tasman à l'océan Pacifique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Cook",
+    "verif": [
+      "Tasman",
+      "île du Nord"
+    ]
+  },
+  {
+    "id": "geo-5-0206",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le point culminant du Canada, avec près de 5 960 m ?",
+    "choix": [
+      "Le mont Logan",
+      "Le mont Robson",
+      "Le mont Whitney",
+      "Le mont Rainier"
+    ],
+    "reponse": 0,
+    "explication": "Situé au Yukon, c'est le deuxième sommet d'Amérique du Nord après le Denali.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Logan",
+    "verif": [
+      "Yukon",
+      "Canada",
+      "Nord"
+    ]
+  },
+  {
+    "id": "geo-5-0207",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays insulaire du Pacifique, enrichi puis ruiné par ses mines de phosphate, est la plus petite république du monde ?",
+    "choix": [
+      "Kiribati",
+      "Palaos",
+      "Tuvalu",
+      "Nauru"
+    ],
+    "reponse": 3,
+    "explication": "Il couvre environ 21 km² et n'a pas de capitale officielle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nauru",
+    "verif": [
+      "phosphate",
+      "plus petite république"
+    ]
+  },
+  {
+    "id": "geo-5-0208",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle mer se jette la Léna, l'un des plus grands fleuves de Sibérie ?",
+    "choix": [
+      "La mer de Kara",
+      "La mer Blanche",
+      "La mer de Barents",
+      "La mer des Laptev"
+    ],
+    "reponse": 3,
+    "explication": "Elle prend sa source près du lac Baïkal et forme un immense delta au-delà du cercle polaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9na",
+    "verif": [
+      "Laptev"
+    ]
+  },
+  {
+    "id": "geo-5-0209",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le canal de Corinthe sépare le Péloponnèse du reste de la Grèce continentale.",
+    "reponse": true,
+    "explication": "Long d'environ 6 km et très étroit, il fut achevé en 1893, alors que Néron en avait déjà rêvé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canal_de_Corinthe",
+    "verif": [
+      "Péloponnèse",
+      "1893"
+    ]
+  },
+  {
+    "id": "geo-5-0210",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle reine d'Égypte de la XVIIIe dynastie, qui prit le titre de pharaon, a fait bâtir le temple de Deir el-Bahari ?",
+    "reponse": "Hatchepsout",
+    "variantes": [
+      "Hatshepsout",
+      "Hatshepsut"
+    ],
+    "explication": "Elle régna après avoir été régente de Thoutmôsis III et envoya une expédition au pays de Pount.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hatchepsout",
+    "verif": [
+      "Deir el-Bahari",
+      "Pount"
+    ]
   }
 ]

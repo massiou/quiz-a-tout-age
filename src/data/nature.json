@@ -8291,5 +8291,459 @@
     "verif": [
       "coquille"
     ]
+  },
+  {
+    "id": "nat-5-0187",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau d'Asie centrale est connu pour franchir l'Himalaya lors de sa migration, à plus de 6 000 mètres d'altitude ?",
+    "choix": [
+      "L'outarde canepetière",
+      "Le tadorne de Belon",
+      "L'oie à tête barrée",
+      "Le pélican frisé"
+    ],
+    "reponse": 2,
+    "explication": "Son hémoglobine capte l'oxygène particulièrement bien, ce qui l'aide à voler dans l'air raréfié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oie_%C3%A0_t%C3%AAte_barr%C3%A9e",
+    "verif": [
+      "Himalaya",
+      "hémoglobine"
+    ]
+  },
+  {
+    "id": "nat-5-0188",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau limicole peut voler plus de 11 000 km sans escale entre l'Alaska et la Nouvelle-Zélande ?",
+    "choix": [
+      "La barge rousse",
+      "Le vanneau huppé",
+      "Le chevalier gambette",
+      "L'huîtrier pie"
+    ],
+    "reponse": 0,
+    "explication": "Avant le départ, elle accumule de grandes réserves de graisse et ses organes digestifs se réduisent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barge_rousse",
+    "verif": [
+      "Alaska",
+      "Nouvelle-Zélande",
+      "escale"
+    ]
+  },
+  {
+    "id": "nat-5-0189",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel reptile de Nouvelle-Zélande est le dernier représentant de l'ordre des Rhynchocéphales ?",
+    "choix": [
+      "L'iguane marin",
+      "Le sphénodon (tuatara)",
+      "Le scinque à langue bleue",
+      "Le gecko tokay"
+    ],
+    "reponse": 1,
+    "explication": "Il ressemble à un lézard sans en être un, et porte sur la tête un « troisième œil » pinéal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sphenodon",
+    "verif": [
+      "Nouvelle-Zélande",
+      "tuatara",
+      "Rhynchocephalia"
+    ]
+  },
+  {
+    "id": "nat-5-0190",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau d'Amazonie a des jeunes munis de griffes aux ailes et digère les feuilles par fermentation ?",
+    "choix": [
+      "Le toucan toco",
+      "Le kamichi cornu",
+      "L'hoazin huppé",
+      "L'agami trompette"
+    ],
+    "reponse": 2,
+    "explication": "Cette digestion proche de celle d'une vache lui donne une odeur forte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hoazin_hupp%C3%A9",
+    "verif": [
+      "griffes",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "nat-5-0191",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rongeur africain sans poils vit en colonies souterraines organisées autour d'une reine, comme les fourmis ?",
+    "choix": [
+      "Le rat de Gambie",
+      "Le rat-taupe nu",
+      "L'écureuil fouisseur du Cap",
+      "Le porc-épic à crête"
+    ],
+    "reponse": 1,
+    "explication": "Il peut vivre plus de 30 ans, une longévité exceptionnelle pour un si petit rongeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rat-taupe_nu",
+    "verif": [
+      "reine",
+      "eusocia"
+    ]
+  },
+  {
+    "id": "nat-5-0192",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul ours vivant à l'état sauvage en Amérique du Sud ?",
+    "choix": [
+      "Le baribal",
+      "L'ours à lunettes",
+      "L'ours malais",
+      "L'ours lippu"
+    ],
+    "reponse": 1,
+    "explication": "Il vit dans les Andes et se nourrit surtout de plantes ; l'ours Paddington lui doit son pays d'origine, le Pérou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ours_%C3%A0_lunettes",
+    "verif": [
+      "Andes",
+      "Amérique du Sud"
+    ]
+  },
+  {
+    "id": "nat-5-0193",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand prédateur mammifère de Madagascar, cousin des mangoustes ?",
+    "choix": [
+      "Le ratel",
+      "Le serval",
+      "Le fossa",
+      "Le caracal"
+    ],
+    "reponse": 2,
+    "explication": "Excellent grimpeur, il chasse notamment les lémuriens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fossa_(animal)",
+    "verif": [
+      "Madagascar",
+      "lémuriens"
+    ]
+  },
+  {
+    "id": "nat-5-0194",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle espèce de grenouille, vivant au Cameroun et en Guinée équatoriale, est la plus grande du monde ?",
+    "choix": [
+      "Le ouaouaron",
+      "La rainette de White",
+      "La grenouille-taureau",
+      "La grenouille Goliath"
+    ],
+    "reponse": 3,
+    "explication": "Elle peut dépasser 30 cm et 3 kg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conraua_goliath",
+    "verif": [
+      "Cameroun",
+      "Guinée équatoriale",
+      "plus grande grenouille"
+    ]
+  },
+  {
+    "id": "nat-5-0195",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel perroquet montagnard de Nouvelle-Zélande est célèbre pour sa curiosité et son goût des joints en caoutchouc des voitures ?",
+    "choix": [
+      "Le nestor kéa",
+      "Le lori arc-en-ciel",
+      "La conure veuve",
+      "Le cacatoès rosalbin"
+    ],
+    "reponse": 0,
+    "explication": "C'est un oiseau joueur, très étudié pour son intelligence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nestor_k%C3%A9a",
+    "verif": [
+      "Nouvelle-Zélande",
+      "caoutchouc"
+    ]
+  },
+  {
+    "id": "nat-5-0196",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson abat des insectes posés au-dessus de l'eau en crachant un jet d'eau ?",
+    "choix": [
+      "Le poisson-pilote",
+      "Le poisson-ballon",
+      "Le poisson-archer",
+      "Le poisson-hachette"
+    ],
+    "reponse": 2,
+    "explication": "Il corrige la réfraction de la lumière pour viser juste depuis l'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poisson-archer",
+    "verif": [
+      "insectes",
+      "jet"
+    ]
+  },
+  {
+    "id": "nat-5-0197",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la colonie de peupliers faux-trembles de l'Utah reliés par un seul système de racines ?",
+    "choix": [
+      "Mathusalem",
+      "Hyperion",
+      "Pando",
+      "Old Tjikko"
+    ],
+    "reponse": 2,
+    "explication": "Ses dizaines de milliers de troncs sont génétiquement identiques ; l'ensemble pèserait environ 6 000 tonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pando_(arbre)",
+    "verif": [
+      "Utah",
+      "racin",
+      "6000"
+    ]
+  },
+  {
+    "id": "nat-5-0198",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie de la plante utilise-t-on quand on cuisine avec un clou de girofle ?",
+    "choix": [
+      "La graine",
+      "Le bouton floral",
+      "La racine",
+      "L'écorce"
+    ],
+    "reponse": 1,
+    "explication": "Le giroflier est originaire des Moluques, en Indonésie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clou_de_girofle",
+    "verif": [
+      "bouton",
+      "Moluques"
+    ]
+  },
+  {
+    "id": "nat-5-0199",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel arbre d'Amérique du Sud l'écorce fournit-elle la quinine, longtemps seul remède contre le paludisme ?",
+    "choix": [
+      "L'acajou",
+      "L'hévéa",
+      "Le quinquina",
+      "Le balsa"
+    ],
+    "reponse": 2,
+    "explication": "Il figure sur les armoiries du Pérou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cinchona",
+    "verif": [
+      "écorce",
+      "quinine"
+    ]
+  },
+  {
+    "id": "nat-5-0200",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre du sud-ouest marocain, dont on tire une huile, voit des chèvres grimper dans ses branches ?",
+    "choix": [
+      "Le tamaris",
+      "L'arganier",
+      "Le pistachier",
+      "Le caroubier"
+    ],
+    "reponse": 1,
+    "explication": "L'arganeraie est reconnue réserve de biosphère par l'UNESCO depuis 1998.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arganier",
+    "verif": [
+      "chèvres",
+      "Maroc",
+      "1998"
+    ]
+  },
+  {
+    "id": "nat-5-0201",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle maladie, provoquée par un champignon parasite des céréales, était appelée « feu de Saint-Antoine » ?",
+    "choix": [
+      "Le tétanos",
+      "La lèpre",
+      "La pellagre",
+      "L'ergotisme"
+    ],
+    "reponse": 3,
+    "explication": "C'est l'ergot du seigle qui la cause ; il a disparu des farines grâce aux contrôles du grain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ergotisme",
+    "verif": [
+      "Saint-Antoine",
+      "seigle"
+    ]
+  },
+  {
+    "id": "nat-5-0202",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom scientifique du « blob », cet être unicellulaire jaune capable de sortir d'un labyrinthe ?",
+    "choix": [
+      "Volvox aureus",
+      "Escherichia coli",
+      "Amoeba proteus",
+      "Physarum polycephalum"
+    ],
+    "reponse": 3,
+    "explication": "Ce n'est ni un animal, ni une plante, ni un champignon, et il apprend sans avoir de cerveau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Physarum_polycephalum",
+    "verif": [
+      "blob",
+      "labyrinthe"
+    ]
+  },
+  {
+    "id": "nat-5-0203",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel papillon à trompe géante Darwin avait-il prédit en étudiant une orchidée de Madagascar ?",
+    "choix": [
+      "Le machaon",
+      "Le sphinx tête-de-mort",
+      "L'atlas (Attacus atlas)",
+      "Le sphinx de Morgan (Xanthopan morganii)"
+    ],
+    "reponse": 3,
+    "explication": "L'éperon de l'orchidée mesure environ 30 cm. Le papillon fut décrit en 1903, plus de vingt ans après la mort de Darwin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xanthopan_morganii",
+    "verif": [
+      "Darwin",
+      "trompe",
+      "Madagascar"
+    ]
+  },
+  {
+    "id": "nat-5-0204",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel tissu conduit la sève brute des racines vers les feuilles ?",
+    "choix": [
+      "L'épiderme",
+      "Le xylème",
+      "Le phloème",
+      "Le parenchyme"
+    ],
+    "reponse": 1,
+    "explication": "Le phloème, lui, transporte la sève élaborée, riche en sucres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xyl%C3%A8me",
+    "verif": [
+      "sève brute",
+      "phloème"
+    ]
+  },
+  {
+    "id": "nat-5-0205",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La cuscute est une plante parfaitement autonome, qui n'a besoin d'aucune autre plante.",
+    "reponse": false,
+    "explication": "C'est une plante parasite presque sans chlorophylle : elle s'enroule autour d'un hôte et puise dans sa sève.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cuscuta",
+    "verif": [
+      "parasite",
+      "chlorophylle"
+    ]
+  },
+  {
+    "id": "nat-5-0206",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La crevette-mante frappe ses proies si vite qu'elle peut briser une coquille ou la vitre d'un aquarium.",
+    "reponse": true,
+    "explication": "Ses yeux sont aussi parmi les plus complexes du règne animal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stomatopoda",
+    "verif": [
+      "aquarium",
+      "yeux"
+    ]
+  },
+  {
+    "id": "nat-5-0207",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel échassier africain au bec énorme en forme de chaussure se nourrit notamment de protoptères, des poissons à poumons ?",
+    "choix": [
+      "L'ombrette",
+      "Le jabiru d'Afrique",
+      "Le bec-en-sabot du Nil",
+      "Le marabout d'Afrique"
+    ],
+    "reponse": 2,
+    "explication": "Il chasse immobile dans les marais, notamment en Ouganda et au Soudan du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bec-en-sabot_du_Nil",
+    "verif": [
+      "protoptères",
+      "marais"
+    ]
+  },
+  {
+    "id": "nat-5-0208",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel marsupial rayé d'Australie, aussi appelé « fourmilier marsupial », se nourrit presque uniquement de termites ?",
+    "reponse": "numbat",
+    "variantes": [
+      "le numbat",
+      "myrmécobie"
+    ],
+    "explication": "Il est l'emblème de l'Australie-Occidentale et vit le jour, ce qui est rare chez les marsupiaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Myrm%C3%A9cobie_%C3%A0_bandes",
+    "verif": [
+      "numbat",
+      "termites"
+    ]
   }
 ]

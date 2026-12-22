@@ -7066,5 +7066,463 @@
     "verif": [
       "Kosma"
     ]
+  },
+  {
+    "id": "div-5-0171",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre américain est célèbre pour sa technique du « dripping », qui consiste à projeter la peinture sur une toile au sol ?",
+    "choix": [
+      "Jasper Johns",
+      "Jackson Pollock",
+      "Mark Rothko",
+      "Roy Lichtenstein"
+    ],
+    "reponse": 1,
+    "explication": "Figure de l'expressionnisme abstrait, il fut surnommé « Jack the Dripper » par la presse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jackson_Pollock",
+    "verif": [
+      "dripping",
+      "expressionnisme abstrait"
+    ]
+  },
+  {
+    "id": "div-5-0172",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle artiste a créé « Maman », une araignée géante de bronze exposée notamment devant le musée Guggenheim de Bilbao ?",
+    "choix": [
+      "Barbara Hepworth",
+      "Louise Bourgeois",
+      "Germaine Richier",
+      "Niki de Saint Phalle"
+    ],
+    "reponse": 1,
+    "explication": "L'araignée rend hommage à sa mère, qui réparait des tapisseries.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maman_(sculpture)",
+    "verif": [
+      "Louise Bourgeois",
+      "Bilbao"
+    ]
+  },
+  {
+    "id": "div-5-0173",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle peintre italienne du XVIIe siècle a signé une célèbre « Judith décapitant Holopherne » ?",
+    "choix": [
+      "Rosalba Carriera",
+      "Lavinia Fontana",
+      "Sofonisba Anguissola",
+      "Artemisia Gentileschi"
+    ],
+    "reponse": 3,
+    "explication": "Elle fut la première femme admise à l'Académie de dessin de Florence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Artemisia_Gentileschi",
+    "verif": [
+      "Judith",
+      "Florence"
+    ]
+  },
+  {
+    "id": "div-5-0174",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle peintre fut la portraitiste attitrée de la reine Marie-Antoinette ?",
+    "choix": [
+      "Élisabeth Vigée Le Brun",
+      "Berthe Morisot",
+      "Rosa Bonheur",
+      "Adélaïde Labille-Guiard"
+    ],
+    "reponse": 0,
+    "explication": "Elle quitta la France en 1789 et travailla dans plusieurs cours d'Europe, dont celle de Russie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun",
+    "verif": [
+      "Marie-Antoinette",
+      "Russie"
+    ]
+  },
+  {
+    "id": "div-5-0175",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur américain a inventé les « mobiles », baptisés ainsi par Marcel Duchamp ?",
+    "choix": [
+      "Alexander Calder",
+      "Donald Judd",
+      "Richard Serra",
+      "Isamu Noguchi"
+    ],
+    "reponse": 0,
+    "explication": "Il commença par fabriquer un cirque miniature en fil de fer, avec lequel il donnait des représentations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexander_Calder",
+    "verif": [
+      "mobiles",
+      "Duchamp",
+      "cirque"
+    ]
+  },
+  {
+    "id": "div-5-0176",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur a réalisé « L'Extase de sainte Thérèse » et dessiné la colonnade de la place Saint-Pierre de Rome ?",
+    "choix": [
+      "Francesco Borromini",
+      "Donatello",
+      "Le Bernin",
+      "Benvenuto Cellini"
+    ],
+    "reponse": 2,
+    "explication": "Maître du baroque romain, il était aussi architecte, peintre et auteur de théâtre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Bernin",
+    "verif": [
+      "Extase de sainte Thérèse",
+      "colonnade"
+    ]
+  },
+  {
+    "id": "div-5-0177",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle architecte irako-britannique est devenue en 2004 la première femme à recevoir le prix Pritzker ?",
+    "choix": [
+      "Gae Aulenti",
+      "Odile Decq",
+      "Zaha Hadid",
+      "Kazuyo Sejima"
+    ],
+    "reponse": 2,
+    "explication": "Elle a dessiné le centre aquatique des Jeux de Londres 2012 et, à Marseille, la tour CMA CGM.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zaha_Hadid",
+    "verif": [
+      "Pritzker",
+      "2004",
+      "Bagdad"
+    ]
+  },
+  {
+    "id": "div-5-0178",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville espagnole se trouve l'Alhambra, palais des sultans nasrides ?",
+    "choix": [
+      "Séville",
+      "Cordoue",
+      "Grenade",
+      "Tolède"
+    ],
+    "reponse": 2,
+    "explication": "On y admire notamment la cour des Lions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alhambra_(Grenade)",
+    "verif": [
+      "Nasrides",
+      "cour des Lions"
+    ]
+  },
+  {
+    "id": "div-5-0179",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film d'Agnès Varda suit presque en temps réel une chanteuse qui attend un résultat médical, dans le Paris de 1961 ?",
+    "choix": [
+      "Sans toit ni loi",
+      "La Pointe courte",
+      "Le Bonheur",
+      "Cléo de 5 à 7"
+    ],
+    "reponse": 3,
+    "explication": "Corinne Marchand joue Cléo ; Michel Legrand, auteur de la musique, y apparaît en pianiste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cl%C3%A9o_de_5_%C3%A0_7",
+    "verif": [
+      "Corinne Marchand",
+      "Michel Legrand"
+    ]
+  },
+  {
+    "id": "div-5-0180",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Française, réalisatrice de « La Fée aux choux », est considérée comme la première femme cinéaste ?",
+    "choix": [
+      "Alice Guy",
+      "Musidora",
+      "Germaine Dulac",
+      "Jacqueline Audry"
+    ],
+    "reponse": 0,
+    "explication": "Elle débuta comme secrétaire de Léon Gaumont, puis fonda aux États-Unis le studio Solax.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alice_Guy",
+    "verif": [
+      "La Fée aux choux",
+      "Solax",
+      "Gaumont"
+    ]
+  },
+  {
+    "id": "div-5-0181",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur soviétique a tourné « Andreï Roublev », « Solaris » et « Stalker » ?",
+    "choix": [
+      "Nikita Mikhalkov",
+      "Andreï Tarkovski",
+      "Dziga Vertov",
+      "Mikhaïl Kalatozov"
+    ],
+    "reponse": 1,
+    "explication": "« Solaris », adapté d'un roman de Stanislas Lem, a reçu le Grand prix du jury à Cannes en 1972.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Tarkovski",
+    "verif": [
+      "Andreï Roublev",
+      "Stalker",
+      "Solaris"
+    ]
+  },
+  {
+    "id": "div-5-0182",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel film Humphrey Bogart tient-il le « Rick's Café » ?",
+    "choix": [
+      "African Queen",
+      "Le Faucon maltais",
+      "Casablanca",
+      "Le Grand Sommeil"
+    ],
+    "reponse": 2,
+    "explication": "Sorti en 1942, il réunit Bogart et Ingrid Bergman, et a reçu l'Oscar du meilleur film.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casablanca_(film)",
+    "verif": [
+      "Rick",
+      "Ingrid Bergman",
+      "1942"
+    ]
+  },
+  {
+    "id": "div-5-0183",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film muet de Buster Keaton raconte la poursuite d'une locomotive pendant la guerre de Sécession ?",
+    "choix": [
+      "Le Mécano de la « General »",
+      "Les Lois de l'hospitalité",
+      "La Croisière du Navigator",
+      "Sherlock Junior"
+    ],
+    "reponse": 0,
+    "explication": "Keaton y exécute lui-même ses cascades ; un vrai train tombe d'un pont en flammes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_M%C3%A9cano_de_la_%C2%AB_General_%C2%BB",
+    "verif": [
+      "Keaton",
+      "locomotive"
+    ]
+  },
+  {
+    "id": "div-5-0184",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle autrice franco-iranienne raconte son enfance à Téhéran dans la bande dessinée « Persepolis » ?",
+    "choix": [
+      "Marjane Satrapi",
+      "Pénélope Bagieu",
+      "Shirin Neshat",
+      "Zeina Abirached"
+    ],
+    "reponse": 0,
+    "explication": "Elle a coréalisé avec Vincent Paronnaud l'adaptation au cinéma, prix du jury à Cannes en 2007.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Persepolis_(bande_dessin%C3%A9e)",
+    "verif": [
+      "Satrapi",
+      "Téhéran"
+    ]
+  },
+  {
+    "id": "div-5-0185",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle bande dessinée, récompensée par un prix Pulitzer spécial en 1992, les Juifs sont-ils dessinés en souris et les Allemands en chats ?",
+    "choix": [
+      "Maus",
+      "Le Photographe",
+      "Palestine",
+      "Watchmen"
+    ],
+    "reponse": 0,
+    "explication": "Art Spiegelman y retrace l'histoire de son père, survivant d'Auschwitz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maus",
+    "verif": [
+      "Spiegelman",
+      "Pulitzer",
+      "1992"
+    ]
+  },
+  {
+    "id": "div-5-0186",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel album de Miles Davis, enregistré en 1959, s'ouvre sur « So What » ?",
+    "choix": [
+      "Bitches Brew",
+      "Sketches of Spain",
+      "Kind of Blue",
+      "Birth of the Cool"
+    ],
+    "reponse": 2,
+    "explication": "John Coltrane et Bill Evans y jouent ; c'est l'un des disques de jazz les plus vendus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kind_of_Blue",
+    "verif": [
+      "So What",
+      "1959",
+      "Coltrane"
+    ]
+  },
+  {
+    "id": "div-5-0187",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien nigérian est considéré comme le père de l'afrobeat ?",
+    "choix": [
+      "Manu Dibango",
+      "Fela Kuti",
+      "Ali Farka Touré",
+      "Youssou N'Dour"
+    ],
+    "reponse": 1,
+    "explication": "Le batteur Tony Allen l'a aidé à créer ce mélange de jazz, de funk et de rythmes yoruba.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fela_Kuti",
+    "verif": [
+      "afrobeat",
+      "Tony Allen"
+    ]
+  },
+  {
+    "id": "div-5-0188",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel archipel venait la chanteuse Cesária Évora, surnommée « la diva aux pieds nus » ?",
+    "choix": [
+      "Madère",
+      "Les Comores",
+      "Les Açores",
+      "Le Cap-Vert"
+    ],
+    "reponse": 3,
+    "explication": "Elle a fait connaître la morna dans le monde entier, notamment avec « Sodade ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora",
+    "verif": [
+      "pieds nus",
+      "morna",
+      "Cap-Vert"
+    ]
+  },
+  {
+    "id": "div-5-0189",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chorégraphe allemande, directrice du Tanztheater de Wuppertal, a créé « Café Müller » ?",
+    "choix": [
+      "Trisha Brown",
+      "Lucinda Childs",
+      "Mary Wigman",
+      "Pina Bausch"
+    ],
+    "reponse": 3,
+    "explication": "Wim Wenders lui a consacré un documentaire en 3D, « Pina », en 2011.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pina_Bausch",
+    "verif": [
+      "Café Müller",
+      "Wuppertal"
+    ]
+  },
+  {
+    "id": "div-5-0190",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le fado est une danse traditionnelle grecque.",
+    "reponse": false,
+    "explication": "C'est un chant portugais, souvent mélancolique, dont Amália Rodrigues fut la grande voix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fado",
+    "verif": [
+      "portugais",
+      "Amália Rodrigues"
+    ]
+  },
+  {
+    "id": "div-5-0191",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le groupe Kraftwerk, pionnier de la musique électronique, est originaire de Düsseldorf, en Allemagne.",
+    "reponse": true,
+    "explication": "Son nom signifie « centrale électrique » ; l'album « Autobahn », en 1974, l'a rendu célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kraftwerk",
+    "verif": [
+      "Düsseldorf",
+      "Autobahn"
+    ]
+  },
+  {
+    "id": "div-5-0192",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel gratte-ciel Art déco de New York, coiffé d'une flèche en acier inoxydable, fut brièvement le plus haut bâtiment du monde en 1930 ?",
+    "reponse": "Chrysler Building",
+    "variantes": [
+      "le Chrysler Building",
+      "Chrysler",
+      "immeuble Chrysler"
+    ],
+    "explication": "Il porte le nom d'un constructeur automobile ; l'Empire State Building l'a dépassé dès 1931.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chrysler_Building",
+    "verif": [
+      "1930",
+      "Art déco",
+      "Empire State Building"
+    ]
   }
 ]

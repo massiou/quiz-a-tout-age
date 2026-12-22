@@ -6153,5 +6153,460 @@
     "verif": [
       "2012"
     ]
+  },
+  {
+    "id": "jv-5-0156",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel apprenti pirate est le héros de la série « Monkey Island » ?",
+    "choix": [
+      "Manny Calavera",
+      "Sam Trowel",
+      "Guybrush Threepwood",
+      "Bernard Bernoulli"
+    ],
+    "reponse": 2,
+    "explication": "Le premier jeu, sorti en 1990, a été conçu par Ron Gilbert chez Lucasfilm Games.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+    "verif": [
+      "Guybrush",
+      "1990",
+      "Ron Gilbert"
+    ]
+  },
+  {
+    "id": "jv-5-0157",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur japonais a conçu « Ico » et « Shadow of the Colossus » ?",
+    "choix": [
+      "Fumito Ueda",
+      "Hidetaka Miyazaki",
+      "Tetsuya Mizuguchi",
+      "Goichi Suda"
+    ],
+    "reponse": 0,
+    "explication": "Il a poursuivi dans la même veine poétique avec « The Last Guardian », en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fumito_Ueda",
+    "verif": [
+      "Ico",
+      "Shadow of the Colossus",
+      "The Last Guardian"
+    ]
+  },
+  {
+    "id": "jv-5-0158",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle cité sous-marine imaginaire se déroule le premier « BioShock » ?",
+    "choix": [
+      "Rapture",
+      "Black Mesa",
+      "Columbia",
+      "City 17"
+    ],
+    "reponse": 0,
+    "explication": "Ce décor Art déco a été fondé par le magnat Andrew Ryan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/BioShock_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Rapture",
+      "Andrew Ryan"
+    ]
+  },
+  {
+    "id": "jv-5-0159",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1980, aux donjons générés au hasard et à la mort définitive, a donné son nom à tout un genre ?",
+    "choix": [
+      "Adventure",
+      "Zork",
+      "Rogue",
+      "Ultima"
+    ],
+    "reponse": 2,
+    "explication": "On parle de « roguelike » ; les monstres et le héros y sont représentés par des caractères de texte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rogue_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1980",
+      "roguelike"
+    ]
+  },
+  {
+    "id": "jv-5-0160",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur, qui se fait appeler « Lord British », est à l'origine de la série « Ultima » ?",
+    "choix": [
+      "John Carmack",
+      "Peter Molyneux",
+      "Sid Meier",
+      "Richard Garriott"
+    ],
+    "reponse": 3,
+    "explication": "En 2008, il a voyagé à bord de la Station spatiale internationale ; son père était astronaute.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Richard_Garriott",
+    "verif": [
+      "Lord British",
+      "Ultima"
+    ]
+  },
+  {
+    "id": "jv-5-0161",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu d'arcade de 1981 demande de faire traverser une route puis une rivière à une grenouille ?",
+    "choix": [
+      "Dig Dug",
+      "Joust",
+      "Q*bert",
+      "Frogger"
+    ],
+    "reponse": 3,
+    "explication": "Développé par Konami, il a été distribué hors du Japon par Sega.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frogger",
+    "verif": [
+      "grenouille",
+      "1981",
+      "Konami"
+    ]
+  },
+  {
+    "id": "jv-5-0162",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle programmeuse a cocréé le jeu d'arcade « Centipede » chez Atari ?",
+    "choix": [
+      "Carol Shaw",
+      "Dona Bailey",
+      "Brenda Romero",
+      "Muriel Tramis"
+    ],
+    "reponse": 1,
+    "explication": "Sorti en 1981, il fut l'un des premiers succès d'arcade à attirer un large public féminin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Centipede",
+    "verif": [
+      "Dona Bailey",
+      "Atari"
+    ]
+  },
+  {
+    "id": "jv-5-0163",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a été fondé en 1979 par d'anciens programmeurs d'Atari et a publié « Pitfall! » ?",
+    "choix": [
+      "Midway",
+      "Broderbund",
+      "Electronic Arts",
+      "Activision"
+    ],
+    "reponse": 3,
+    "explication": "C'est le premier éditeur indépendant de jeux pour consoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Activision",
+    "verif": [
+      "1979",
+      "Atari",
+      "Pitfall"
+    ]
+  },
+  {
+    "id": "jv-5-0164",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console de salon, sortie en 1982, possédait son propre écran vectoriel intégré ?",
+    "choix": [
+      "L'Atari 5200",
+      "Le Vectrex",
+      "L'Intellivision",
+      "La ColecoVision"
+    ],
+    "reponse": 1,
+    "explication": "Des films en plastique coloré se plaçaient sur l'écran pour simuler la couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vectrex",
+    "verif": [
+      "1982",
+      "vectoriel"
+    ]
+  },
+  {
+    "id": "jv-5-0165",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu incarne-t-on un minuscule prince qui fait rouler une boule collante pour ramasser des objets de plus en plus gros ?",
+    "choix": [
+      "Super Monkey Ball",
+      "Katamari Damacy",
+      "LocoRoco",
+      "Chibi-Robo!"
+    ],
+    "reponse": 1,
+    "explication": "Le père du prince, le Roi de Tout le Cosmos, veut remplacer les étoiles qu'il a détruites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Katamari_Damacy",
+    "verif": [
+      "prince",
+      "étoiles",
+      "boule"
+    ]
+  },
+  {
+    "id": "jv-5-0166",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de rôle de 2019, où l'on joue un détective amnésique, a été créé par le studio ZA/UM, né en Estonie ?",
+    "choix": [
+      "Kentucky Route Zero",
+      "Citizen Sleeper",
+      "Disco Elysium",
+      "Pentiment"
+    ],
+    "reponse": 2,
+    "explication": "Sans combat classique, il fait dialoguer le héros avec les différentes parties de son esprit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Disco_Elysium",
+    "verif": [
+      "ZA/UM",
+      "2019",
+      "amnés"
+    ]
+  },
+  {
+    "id": "jv-5-0167",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur a développé « Papers, Please » puis « Return of the Obra Dinn » ?",
+    "choix": [
+      "Edmund McMillen",
+      "Jonathan Blow",
+      "Lucas Pope",
+      "Toby Fox"
+    ],
+    "reponse": 2,
+    "explication": "Dans le second, on enquête en noir et blanc sur l'équipage disparu d'un navire de 1807.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lucas_Pope",
+    "verif": [
+      "Papers, Please",
+      "Obra Dinn"
+    ]
+  },
+  {
+    "id": "jv-5-0168",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de réflexion et de plateforme de Jonathan Blow, sorti en 2008, permet de remonter le temps ?",
+    "choix": [
+      "Fez",
+      "World of Goo",
+      "Braid",
+      "Limbo"
+    ],
+    "reponse": 2,
+    "explication": "Son succès a contribué à populariser les jeux indépendants sur consoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Braid",
+    "verif": [
+      "Jonathan Blow",
+      "2008",
+      "temps"
+    ]
+  },
+  {
+    "id": "jv-5-0169",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio de Roubaix a créé le jeu de rôle en ligne « Dofus » ?",
+    "choix": [
+      "Cyanide",
+      "Arkane",
+      "Asobo",
+      "Ankama"
+    ],
+    "reponse": 3,
+    "explication": "L'univers s'est prolongé avec « Wakfu », en jeu et en série animée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dofus",
+    "verif": [
+      "Ankama",
+      "Roubaix"
+    ]
+  },
+  {
+    "id": "jv-5-0170",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio français a créé la série de jeux de course « TrackMania » ?",
+    "choix": [
+      "Nadeo",
+      "Eden Games",
+      "Kylotonn",
+      "Kalisto"
+    ],
+    "reponse": 0,
+    "explication": "Les joueurs y construisent et partagent leurs propres circuits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nadeo",
+    "verif": [
+      "TrackMania",
+      "français"
+    ]
+  },
+  {
+    "id": "jv-5-0171",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Rovio, le studio qui a créé « Angry Birds » en 2009 ?",
+    "choix": [
+      "Les Pays-Bas",
+      "La Finlande",
+      "La Suède",
+      "Le Danemark"
+    ],
+    "reponse": 1,
+    "explication": "On y lance des oiseaux au lance-pierre contre des cochons verts voleurs d'œufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Angry_Birds",
+    "verif": [
+      "Rovio",
+      "finlandais",
+      "2009"
+    ]
+  },
+  {
+    "id": "jv-5-0172",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu de simulation spatiale fait-on décoller des fusées pilotées par de petits êtres verts ?",
+    "choix": [
+      "No Man's Sky",
+      "Universe Sandbox",
+      "Elite Dangerous",
+      "Kerbal Space Program"
+    ],
+    "reponse": 3,
+    "explication": "Sorti en version complète en 2015 et créé par le studio Squad, à Mexico, il applique une physique assez réaliste des orbites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kerbal_Space_Program",
+    "verif": [
+      "Squad",
+      "Mexi",
+      "fusée"
+    ]
+  },
+  {
+    "id": "jv-5-0173",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de rythme de 1996 met en scène un chien rappeur coiffé d'un bonnet orange ?",
+    "choix": [
+      "Bust a Groove",
+      "PaRappa the Rapper",
+      "Vib-Ribbon",
+      "Space Channel 5"
+    ],
+    "reponse": 1,
+    "explication": "Ses personnages plats comme du papier ont été dessinés par l'Américain Rodney Greenblat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PaRappa_the_Rapper",
+    "verif": [
+      "1996",
+      "chien",
+      "Greenblat"
+    ]
+  },
+  {
+    "id": "jv-5-0174",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de stratégie et de cartes de 2024, créé par un développeur solo, s'inspire des mains du poker ?",
+    "choix": [
+      "Inscryption",
+      "Slay the Spire",
+      "Balatro",
+      "Hearthstone"
+    ],
+    "reponse": 2,
+    "explication": "Son auteur, connu sous le pseudonyme LocalThunk, a longtemps gardé l'anonymat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balatro_(jeu_vid%C3%A9o)",
+    "verif": [
+      "LocalThunk",
+      "poker",
+      "2024"
+    ]
+  },
+  {
+    "id": "jv-5-0175",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Outer Wilds », le joueur est pris dans une boucle temporelle de 22 minutes.",
+    "reponse": true,
+    "explication": "Elle s'achève à l'explosion du soleil ; seule la connaissance acquise par le joueur est conservée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Outer_Wilds",
+    "verif": [
+      "22 minutes",
+      "boucle temporelle"
+    ]
+  },
+  {
+    "id": "jv-5-0176",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Gran Turismo » est une série de jeux de course créée par Nintendo.",
+    "reponse": false,
+    "explication": "Elle est née en 1997 sur PlayStation ; Kazunori Yamauchi la dirige au studio Polyphony Digital.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gran_Turismo",
+    "verif": [
+      "Polyphony Digital",
+      "Yamauchi"
+    ]
+  },
+  {
+    "id": "jv-5-0177",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel jeu d'aventure textuel, situé dans un « Grand Empire souterrain », a rendu célèbre le studio Infocom ?",
+    "reponse": "Zork",
+    "explication": "Conçu à la fin des années 1970 par des étudiants du MIT, il comprenait des phrases entières tapées au clavier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zork",
+    "verif": [
+      "Infocom",
+      "MIT"
+    ]
   }
 ]

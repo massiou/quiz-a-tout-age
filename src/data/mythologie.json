@@ -8051,5 +8051,459 @@
     "verif": [
       "Isis"
     ]
+  },
+  {
+    "id": "myt-5-0183",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu aztèque règne sur Mictlan, le séjour des morts ?",
+    "choix": [
+      "Mixcoatl",
+      "Xipe Totec",
+      "Mictlantecuhtli",
+      "Tonatiuh"
+    ],
+    "reponse": 2,
+    "explication": "Il gouverne ce monde souterrain avec son épouse, Mictecacihuatl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mictlantecuhtli",
+    "verif": [
+      "Mictlan",
+      "Mictecacihuatl"
+    ]
+  },
+  {
+    "id": "myt-5-0184",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu maya de la pluie, armé d'une hache de foudre, est l'équivalent de l'Aztèque Tlaloc ?",
+    "choix": [
+      "Hunab Ku",
+      "Kinich Ahau",
+      "Chaac",
+      "Itzamna"
+    ],
+    "reponse": 2,
+    "explication": "On le reconnaît à son long nez recourbé sur les façades des temples du Yucatán.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chaac",
+    "verif": [
+      "pluie",
+      "Tlaloc",
+      "hache"
+    ]
+  },
+  {
+    "id": "myt-5-0185",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse hawaïenne des volcans vit, selon la tradition, dans le cratère du Kīlauea ?",
+    "choix": [
+      "Hina",
+      "Laka",
+      "Poliahu",
+      "Pélé"
+    ],
+    "reponse": 3,
+    "explication": "On appelle « cheveux de Pélé » de fins filaments de verre volcanique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9l%C3%A9",
+    "verif": [
+      "volcan",
+      "Kilauea"
+    ]
+  },
+  {
+    "id": "myt-5-0186",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie maorie, qui sont Rangi et Papa, que leurs enfants séparèrent pour faire entrer la lumière ?",
+    "choix": [
+      "Le Jour et la Nuit",
+      "Le Feu et l'Eau",
+      "Le Soleil et la Lune",
+      "Le Ciel et la Terre"
+    ],
+    "reponse": 3,
+    "explication": "C'est Tāne, dieu des forêts, qui réussit à les écarter en poussant avec ses jambes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rangi_et_Papa",
+    "verif": [
+      "Tane",
+      "ciel",
+      "terre"
+    ]
+  },
+  {
+    "id": "myt-5-0187",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel orisha des Yoruba, dont l'emblème est une double hache, commande la foudre et le tonnerre ?",
+    "choix": [
+      "Ogun",
+      "Shango",
+      "Oshun",
+      "Orunmila"
+    ],
+    "reponse": 1,
+    "explication": "C'est aussi l'orisha de la justice ; son culte a voyagé jusqu'au Brésil et à Cuba.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shango",
+    "verif": [
+      "foudre",
+      "double hache"
+    ]
+  },
+  {
+    "id": "myt-5-0188",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse mésopotamienne règne sur les Enfers et retient prisonnière sa sœur Inanna ?",
+    "choix": [
+      "Nisaba",
+      "Ninhursag",
+      "Ereshkigal",
+      "Gula"
+    ],
+    "reponse": 2,
+    "explication": "Elle partage ensuite son trône avec le dieu Nergal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ereshkigal",
+    "verif": [
+      "Inanna",
+      "Nergal"
+    ]
+  },
+  {
+    "id": "myt-5-0189",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel monstre, gardien de la forêt de cèdres, est vaincu par Gilgamesh et Enkidu ?",
+    "choix": [
+      "Lamashtu",
+      "Humbaba",
+      "Anzû",
+      "Pazuzu"
+    ],
+    "reponse": 1,
+    "explication": "C'est le dieu Enlil qui lui avait confié la garde de la forêt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Humbaba",
+    "verif": [
+      "cèdres",
+      "Enlil"
+    ]
+  },
+  {
+    "id": "myt-5-0190",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu japonais de la Lune est le frère d'Amaterasu ?",
+    "choix": [
+      "Raijin",
+      "Hachiman",
+      "Tsukuyomi",
+      "Ebisu"
+    ],
+    "reponse": 2,
+    "explication": "Il serait né lorsque Izanagi se lava l'œil droit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tsukuyomi",
+    "verif": [
+      "Lune",
+      "Izanagi"
+    ]
+  },
+  {
+    "id": "myt-5-0191",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel serpent à huit têtes est abattu par le dieu japonais Susanoo ?",
+    "choix": [
+      "Ryūjin",
+      "Yamata-no-Orochi",
+      "Namazu",
+      "Mizuchi"
+    ],
+    "reponse": 1,
+    "explication": "Susanoo l'enivre de saké, puis trouve dans sa queue l'épée Kusanagi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yamata-no-Orochi",
+    "verif": [
+      "Susanoo",
+      "saké",
+      "Kusanagi"
+    ]
+  },
+  {
+    "id": "myt-5-0192",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature des rivières du folklore japonais porte sur la tête un creux rempli d'eau et adore les concombres ?",
+    "choix": [
+      "Le kappa",
+      "Le tanuki",
+      "L'oni",
+      "Le tsuchinoko"
+    ],
+    "reponse": 0,
+    "explication": "Si on le salue, il s'incline, renverse son eau et perd ses forces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kappa_(mythologie)",
+    "verif": [
+      "concombre",
+      "eau"
+    ]
+  },
+  {
+    "id": "myt-5-0193",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel archer de la mythologie chinoise a abattu neuf des dix soleils qui brûlaient la Terre ?",
+    "choix": [
+      "Hou Yi",
+      "Fuxi",
+      "Yu le Grand",
+      "Gonggong"
+    ],
+    "reponse": 0,
+    "explication": "Il est l'époux de Chang'e, partie vivre sur la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Houyi",
+    "verif": [
+      "soleils",
+      "Chang'e"
+    ]
+  },
+  {
+    "id": "myt-5-0194",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme Vishnou s'incarne-t-il en Narasimha pour vaincre le démon Hiranyakashipu ?",
+    "choix": [
+      "Un homme-lion",
+      "Un nain",
+      "Un sanglier",
+      "Une tortue"
+    ],
+    "reponse": 0,
+    "explication": "Le démon ne pouvait être tué ni par un homme ni par une bête, ni dedans ni dehors, ni de jour ni de nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Narasimha",
+    "verif": [
+      "Hiranyakashipu",
+      "lion"
+    ]
+  },
+  {
+    "id": "myt-5-0195",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu hindou des morts, monté sur un buffle, juge les âmes ?",
+    "choix": [
+      "Yama",
+      "Kartikeya",
+      "Kubera",
+      "Varuna"
+    ],
+    "reponse": 0,
+    "explication": "Il fut, selon les Védas, le premier mortel à mourir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yama",
+    "verif": [
+      "buffle",
+      "mort"
+    ]
+  },
+  {
+    "id": "myt-5-0196",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse guerrière celte irlandaise apparaît sous la forme d'une corneille sur les champs de bataille ?",
+    "choix": [
+      "La Morrigan",
+      "Brigit",
+      "Étain",
+      "Dana"
+    ],
+    "reponse": 0,
+    "explication": "Elle s'oppose au héros Cúchulainn et annonce l'issue des combats.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Morrigan",
+    "verif": [
+      "corneille",
+      "Cúchulainn"
+    ]
+  },
+  {
+    "id": "myt-5-0197",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi des Tuatha Dé Danann reçoit une main d'argent après avoir perdu la sienne au combat ?",
+    "choix": [
+      "Balor",
+      "Bres",
+      "Midir",
+      "Nuada"
+    ],
+    "reponse": 3,
+    "explication": "Un roi mutilé ne pouvait plus régner ; le dieu-médecin Diancecht lui fabriqua cette prothèse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nuada",
+    "verif": [
+      "argent",
+      "Diancecht"
+    ]
+  },
+  {
+    "id": "myt-5-0198",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel neveu du roi Arthur accepte le défi du Chevalier vert ?",
+    "choix": [
+      "Bohort",
+      "Keu",
+      "Gauvain",
+      "Yvain"
+    ],
+    "reponse": 2,
+    "explication": "Le poème anglais « Sire Gauvain et le Chevalier vert » date de la fin du XIVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sire_Gauvain_et_le_Chevalier_vert",
+    "verif": [
+      "Arthur",
+      "neveu",
+      "XIVe"
+    ]
+  },
+  {
+    "id": "myt-5-0199",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sorcier des contes russes ne peut mourir, car sa mort est cachée dans un œuf, au fond d'un coffre enterré ?",
+    "choix": [
+      "Tchernobog",
+      "Zmeï Gorynytch",
+      "Kochtcheï",
+      "Vodianoï"
+    ],
+    "reponse": 2,
+    "explication": "L'œuf est dans une cane, la cane dans un lièvre, et le lièvre dans le coffre. Stravinsky l'a mis en scène dans « L'Oiseau de feu ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kochtche%C3%AF",
+    "verif": [
+      "œuf",
+      "cane",
+      "lièvre"
+    ]
+  },
+  {
+    "id": "myt-5-0200",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse égyptienne porte un scorpion sur la tête et protège contre les piqûres venimeuses ?",
+    "choix": [
+      "Ouadjet",
+      "Serket",
+      "Seshat",
+      "Neith"
+    ],
+    "reponse": 1,
+    "explication": "Avec Isis, Nephtys et Neith, elle veille sur les vases canopes et les sarcophages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Serket",
+    "verif": [
+      "scorpion"
+    ]
+  },
+  {
+    "id": "myt-5-0201",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage barbu des légendes chinoises, dont on colle l'image sur les portes, est le grand chasseur de démons ?",
+    "choix": [
+      "Zhong Kui",
+      "Guan Yu",
+      "Lü Dongbin",
+      "Nezha"
+    ],
+    "reponse": 0,
+    "explication": "Son portrait s'affichait en particulier au Nouvel An et à la fête du Double Cinq.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zhong_Kui",
+    "verif": [
+      "démons"
+    ]
+  },
+  {
+    "id": "myt-5-0202",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel oiseau fabuleux de la mythologie persane élève le prince Zal, abandonné dans la montagne ?",
+    "reponse": "Simurgh",
+    "variantes": [
+      "le Simurgh",
+      "Simorgh",
+      "Sîmorgh",
+      "Senmurv"
+    ],
+    "explication": "Dans le « Livre des rois » de Ferdowsi, il veille ensuite sur le fils de Zal, le héros Rostam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Simurgh",
+    "verif": [
+      "Zal"
+    ]
+  },
+  {
+    "id": "myt-5-0203",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie nordique, les trois Nornes Urd, Verdandi et Skuld veillent sur le destin.",
+    "reponse": true,
+    "explication": "Elles vivent près du puits d'Urd, au pied d'Yggdrasil, dont elles arrosent les racines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nornes",
+    "verif": [
+      "Urd",
+      "Skuld",
+      "Verdandi",
+      "destin"
+    ]
+  },
+  {
+    "id": "myt-5-0204",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Thot, dieu égyptien de l'écriture, est représenté avec une tête de faucon.",
+    "reponse": false,
+    "explication": "Il a une tête d'ibis, ou prend la forme d'un babouin ; la tête de faucon est celle d'Horus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thot",
+    "verif": [
+      "ibis",
+      "babouin"
+    ]
   }
 ]

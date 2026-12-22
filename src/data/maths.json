@@ -9215,5 +9215,427 @@
     "verif": [
       "équilatéral"
     ]
+  },
+  {
+    "id": "math-5-0203",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a démontré en 1837 que la trisection de l'angle à la règle et au compas est impossible en général ?",
+    "choix": [
+      "Adrien-Marie Legendre",
+      "Gaspard Monge",
+      "Pierre-Laurent Wantzel",
+      "Siméon Denis Poisson"
+    ],
+    "reponse": 2,
+    "explication": "Dans le même article, il règle aussi un autre problème antique : la duplication du cube.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierre-Laurent_Wantzel",
+    "verif": [
+      "1837",
+      "trisection"
+    ]
+  },
+  {
+    "id": "math-5-0204",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien soviétique a fondé la théorie moderne des probabilités en publiant ses axiomes en 1933 ?",
+    "choix": [
+      "Lev Pontriaguine",
+      "Andreï Kolmogorov",
+      "Israel Gelfand",
+      "Pafnouti Tchebychev"
+    ],
+    "reponse": 1,
+    "explication": "Dans son système, la probabilité est une mesure dont la valeur totale est égale à 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Kolmogorov",
+    "verif": [
+      "1933",
+      "probabilités"
+    ]
+  },
+  {
+    "id": "math-5-0205",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien de Cambridge a fait venir l'Indien Ramanujan en Angleterre en 1914 ?",
+    "choix": [
+      "Bertrand Russell",
+      "Arthur Cayley",
+      "Godfrey Harold Hardy",
+      "George Boole"
+    ],
+    "reponse": 2,
+    "explication": "Ramanujan, largement autodidacte, lui avait envoyé une lettre remplie de formules sans démonstration.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Srinivasa_Ramanujan",
+    "verif": [
+      "Hardy",
+      "Cambridge"
+    ]
+  },
+  {
+    "id": "math-5-0206",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle loi prédit que, dans beaucoup de données réelles, le premier chiffre est un 1 dans environ 30 % des cas ?",
+    "choix": [
+      "La loi de Poisson",
+      "La loi de Benford",
+      "La loi de Pareto",
+      "La loi de Zipf"
+    ],
+    "reponse": 1,
+    "explication": "Elle sert notamment à repérer des comptes ou des statistiques qui pourraient avoir été falsifiés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Benford",
+    "verif": [
+      "Benford",
+      "30,1"
+    ]
+  },
+  {
+    "id": "math-5-0207",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel énoncé affirme qu'il existe toujours un nombre premier entre un entier n > 1 et son double ?",
+    "choix": [
+      "Le petit théorème de Fermat",
+      "La conjecture de Legendre",
+      "Le postulat de Bertrand",
+      "Le théorème de Dirichlet"
+    ],
+    "reponse": 2,
+    "explication": "Malgré son nom de « postulat », il a été démontré par Tchebychev au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Postulat_de_Bertrand",
+    "verif": [
+      "Tchebychev",
+      "double"
+    ]
+  },
+  {
+    "id": "math-5-0208",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la suite de Conway 1, 11, 21, 1211, 111221…, où l'on lit à voix haute le terme précédent, quel est le terme suivant ?",
+    "choix": [
+      "1112221",
+      "211213",
+      "122221",
+      "312211"
+    ],
+    "reponse": 3,
+    "explication": "On lit « trois 1, deux 2, un 1 ». Aucun chiffre supérieur à 3 n'apparaît jamais dans cette suite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suite_de_Conway",
+    "verif": [
+      "audioactive"
+    ]
+  },
+  {
+    "id": "math-5-0209",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien britannique a inventé en 1970 l'automate cellulaire appelé « jeu de la vie » ?",
+    "choix": [
+      "Alan Turing",
+      "John Horton Conway",
+      "Michael Atiyah",
+      "Roger Penrose"
+    ],
+    "reponse": 1,
+    "explication": "Chaque cellule de la grille vit ou meurt selon le nombre de ses voisines ; trois règles suffisent à créer des comportements très complexes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_la_vie",
+    "verif": [
+      "Conway",
+      "1970"
+    ]
+  },
+  {
+    "id": "math-5-0210",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel théorème de topologie s'illustre en disant qu'on ne peut pas coiffer une sphère couverte de cheveux sans créer d'épi ?",
+    "choix": [
+      "Le théorème du point fixe de Banach",
+      "Le théorème de Stokes",
+      "Le théorème de Jordan",
+      "Le théorème de la boule chevelue"
+    ],
+    "reponse": 3,
+    "explication": "Une conséquence amusante : il y a toujours au moins un point de la Terre où le vent horizontal est nul.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_la_boule_chevelue",
+    "verif": [
+      "sphère"
+    ]
+  },
+  {
+    "id": "math-5-0211",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel physicien et mathématicien britannique a donné son nom à des pavages non périodiques du plan, faits par exemple de « cerfs-volants » et de « fléchettes » ?",
+    "reponse": "Penrose",
+    "variantes": [
+      "Roger Penrose"
+    ],
+    "explication": "Roger Penrose les a découverts dans les années 1970 ; il a reçu le prix Nobel de physique en 2020.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pavage_de_Penrose",
+    "verif": [
+      "cerf-volant",
+      "Roger Penrose"
+    ]
+  },
+  {
+    "id": "math-5-0212",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne américaine est devenue en 2019 la première femme à recevoir le prix Abel ?",
+    "choix": [
+      "Karen Uhlenbeck",
+      "Maryna Viazovska",
+      "Ingrid Daubechies",
+      "Julia Robinson"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été récompensée pour ses travaux en analyse géométrique et en théorie de jauge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karen_Uhlenbeck",
+    "verif": [
+      "prix Abel",
+      "2019"
+    ]
+  },
+  {
+    "id": "math-5-0213",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a reçu la médaille Fields en 1954, à 27 ans, un record de jeunesse ?",
+    "choix": [
+      "Laurent Schwartz",
+      "Jean-Pierre Serre",
+      "René Thom",
+      "Alain Connes"
+    ],
+    "reponse": 1,
+    "explication": "Il est aussi le tout premier lauréat du prix Abel, en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Serre",
+    "verif": [
+      "1954",
+      "Abel",
+      "jeune"
+    ]
+  },
+  {
+    "id": "math-5-0214",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel papyrus égyptien, copié par le scribe Ahmès, est l'une de nos principales sources sur les mathématiques de l'Égypte antique ?",
+    "choix": [
+      "Le papyrus d'Ani",
+      "Le papyrus de Turin",
+      "Le papyrus Ebers",
+      "Le papyrus Rhind"
+    ],
+    "reponse": 3,
+    "explication": "Il contient 87 problèmes résolus et se trouve aujourd'hui surtout au British Museum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papyrus_Rhind",
+    "verif": [
+      "Ahmès",
+      "British Museum"
+    ]
+  },
+  {
+    "id": "math-5-0215",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien d'Alexandrie est l'auteur des « Arithmétiques », le livre dans la marge duquel Fermat a noté son célèbre théorème ?",
+    "choix": [
+      "Pappus",
+      "Théon",
+      "Ménélaos",
+      "Diophante"
+    ],
+    "reponse": 3,
+    "explication": "On appelle « diophantiennes » les équations dont on cherche des solutions entières ou rationnelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diophante_d'Alexandrie",
+    "verif": [
+      "Arithmétiques",
+      "Fermat"
+    ]
+  },
+  {
+    "id": "math-5-0216",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant italien a publié la résolution des équations du troisième degré dans son « Ars Magna », en 1545 ?",
+    "choix": [
+      "Luca Pacioli",
+      "Evangelista Torricelli",
+      "Bonaventura Cavalieri",
+      "Jérôme Cardan"
+    ],
+    "reponse": 3,
+    "explication": "La méthode venait de Tartaglia, qui lui avait fait promettre le secret ; il en résulta une violente querelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Cardan",
+    "verif": [
+      "Ars Magna",
+      "1545",
+      "Tartaglia"
+    ]
+  },
+  {
+    "id": "math-5-0217",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien hongrois a cosigné environ 1 500 articles, au point qu'un « nombre » mesure la distance de collaboration avec lui ?",
+    "choix": [
+      "János Bolyai",
+      "John von Neumann",
+      "George Pólya",
+      "Paul Erdős"
+    ],
+    "reponse": 3,
+    "explication": "Il vivait presque sans domicile fixe, voyageant de collègue en collègue avec une valise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_d'Erd%C5%91s",
+    "verif": [
+      "collabor",
+      "1500"
+    ]
+  },
+  {
+    "id": "math-5-0218",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le dodécagone régulier, à 12 côtés, est impossible à construire à la règle et au compas.",
+    "reponse": false,
+    "explication": "On l'obtient facilement à partir de l'hexagone régulier, en traçant les bissectrices des angles au centre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dod%C3%A9cagone",
+    "verif": [
+      "construit à l'aide d'un compas"
+    ]
+  },
+  {
+    "id": "math-5-0219",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme des carrés des dix premiers entiers, 1² + 2² + … + 10² ?",
+    "choix": [
+      "350",
+      "385",
+      "400",
+      "3 025"
+    ],
+    "reponse": 1,
+    "explication": "La formule n(n + 1)(2n + 1)/6 donne 10 × 11 × 21 / 6 = 385.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0220",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien le nombre 360 possède-t-il de diviseurs positifs ?",
+    "choix": [
+      "20",
+      "18",
+      "24",
+      "36"
+    ],
+    "reponse": 2,
+    "explication": "360 = 2³ × 3² × 5, d'où (3 + 1) × (2 + 1) × (1 + 1) = 24 diviseurs.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0221",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'anagrammes, avec ou sans signification, peut-on former avec toutes les lettres du mot « MAMAN » ?",
+    "choix": [
+      "60",
+      "120",
+      "20",
+      "30"
+    ],
+    "reponse": 3,
+    "explication": "Il y a 5! = 120 permutations, qu'on divise par 2! × 2! car les M et les A sont répétés.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0222",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut la somme des cubes 1³ + 2³ + 3³ + 4³ + 5³ ?",
+    "reponse": "225",
+    "explication": "C'est toujours le carré de la somme des entiers : (1 + 2 + 3 + 4 + 5)² = 15² = 225.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0223",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de x·ln(x), pour x > 0 ?",
+    "choix": [
+      "1 + 1/x",
+      "ln(x) + x",
+      "ln(x) + 1",
+      "1/x"
+    ],
+    "reponse": 2,
+    "explication": "On dérive un produit : 1 × ln(x) + x × (1/x) = ln(x) + 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0224",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un prix augmente de 25 %. Quelle baisse en pourcentage le ramène exactement à sa valeur de départ ?",
+    "choix": [
+      "18 %",
+      "25 %",
+      "20 %",
+      "22,5 %"
+    ],
+    "reponse": 2,
+    "explication": "Multiplier par 1,25 puis par 0,80 redonne 1 : une hausse et une baisse du même pourcentage ne se compensent pas.",
+    "valide": true,
+    "source": "calcul"
   }
 ]

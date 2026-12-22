@@ -7721,5 +7721,455 @@
     "verif": [
       "Thibault"
     ]
+  },
+  {
+    "id": "fr-5-0176",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Tahar Ben Jelloun, suite de « L'Enfant de sable », a reçu le prix Goncourt en 1987 ?",
+    "choix": [
+      "L'Auberge des pauvres",
+      "Harrouda",
+      "La Nuit sacrée",
+      "Partir"
+    ],
+    "reponse": 2,
+    "explication": "L'écrivain franco-marocain y poursuit l'histoire de Zahra, une fille élevée comme un garçon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Nuit_sacr%C3%A9e",
+    "verif": [
+      "Goncourt",
+      "1987",
+      "L'Enfant de sable"
+    ]
+  },
+  {
+    "id": "fr-5-0177",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroule l'enfance racontée dans « Petit Pays », le roman de Gaël Faye paru en 2016 ?",
+    "choix": [
+      "Le Sénégal",
+      "Madagascar",
+      "Le Cameroun",
+      "Le Burundi"
+    ],
+    "reponse": 3,
+    "explication": "Le livre a reçu le prix Goncourt des lycéens en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Petit_Pays_(roman)",
+    "verif": [
+      "Burundi",
+      "Goncourt des lycéens"
+    ]
+  },
+  {
+    "id": "fr-5-0178",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain suisse raconte dans « L'Usage du monde » son voyage en Fiat Topolino vers l'Afghanistan ?",
+    "choix": [
+      "Philippe Jaccottet",
+      "Charles-Ferdinand Ramuz",
+      "Nicolas Bouvier",
+      "Jacques Chessex"
+    ],
+    "reponse": 2,
+    "explication": "Il voyageait avec le peintre Thierry Vernet, dont les dessins illustrent le livre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Usage_du_monde",
+    "verif": [
+      "Thierry Vernet",
+      "Topolino"
+    ]
+  },
+  {
+    "id": "fr-5-0179",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète décrit des objets simples, comme le pain, l'huître ou le cageot, dans « Le Parti pris des choses » ?",
+    "choix": [
+      "Henri Michaux",
+      "Francis Ponge",
+      "René Char",
+      "Pierre Reverdy"
+    ],
+    "reponse": 1,
+    "explication": "Le recueil, paru en 1942, est composé de poèmes en prose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Parti_pris_des_choses",
+    "verif": [
+      "Ponge",
+      "1942"
+    ]
+  },
+  {
+    "id": "fr-5-0180",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète et diplomate né en Guadeloupe, auteur d'« Anabase », a reçu le prix Nobel de littérature en 1960 ?",
+    "choix": [
+      "Victor Segalen",
+      "Paul Morand",
+      "Paul Claudel",
+      "Saint-John Perse"
+    ],
+    "reponse": 3,
+    "explication": "De son vrai nom Alexis Leger, il fut secrétaire général du ministère des Affaires étrangères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saint-John_Perse",
+    "verif": [
+      "Anabase",
+      "1960",
+      "Pointe-à-Pitre"
+    ]
+  },
+  {
+    "id": "fr-5-0181",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pièce de Michel Tremblay, créée à Montréal en 1968, a fait entrer le joual au théâtre ?",
+    "choix": [
+      "Zone",
+      "Tit-Coq",
+      "Les Belles-sœurs",
+      "Bousille et les Justes"
+    ],
+    "reponse": 2,
+    "explication": "On y voit quinze femmes réunies pour coller un million de timbres-primes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Belles-s%C5%93urs",
+    "verif": [
+      "joual",
+      "1968",
+      "timbres"
+    ]
+  },
+  {
+    "id": "fr-5-0182",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle poétesse du XIIe siècle a composé des « Lais », dont celui du « Chèvrefeuille » ?",
+    "choix": [
+      "Héloïse",
+      "Béatrice de Die",
+      "Louise Labé",
+      "Marie de France"
+    ],
+    "reponse": 3,
+    "explication": "Elle s'inspire de légendes bretonnes ; le « Lai du Chèvrefeuille » évoque Tristan et Iseut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marie_de_France_(po%C3%A9tesse)",
+    "verif": [
+      "Lais",
+      "Chèvrefeuille"
+    ]
+  },
+  {
+    "id": "fr-5-0183",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a refusé le prix Goncourt attribué en 1951 à son roman « Le Rivage des Syrtes » ?",
+    "choix": [
+      "Boris Vian",
+      "Julien Gracq",
+      "Albert Cohen",
+      "Jean-Paul Sartre"
+    ],
+    "reponse": 1,
+    "explication": "Il avait critiqué les prix littéraires l'année précédente dans son pamphlet « La Littérature à l'estomac ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julien_Gracq",
+    "verif": [
+      "Le Rivage des Syrtes",
+      "1951",
+      "refus"
+    ]
+  },
+  {
+    "id": "fr-5-0184",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Huysmans met en scène Des Esseintes, un esthète qui fuit le monde dans sa maison de Fontenay ?",
+    "choix": [
+      "En rade",
+      "Marthe",
+      "Là-bas",
+      "À rebours"
+    ],
+    "reponse": 3,
+    "explication": "Paru en 1884, il est souvent considéré comme la bible de l'esprit « décadent ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%80_rebours",
+    "verif": [
+      "Des Esseintes",
+      "1884",
+      "Fontenay"
+    ]
+  },
+  {
+    "id": "fr-5-0185",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Pierre Loti raconte l'amour de Gaud pour Yann, un marin breton de Paimpol ?",
+    "choix": [
+      "Mon frère Yves",
+      "Pêcheur d'Islande",
+      "Aziyadé",
+      "Ramuntcho"
+    ],
+    "reponse": 1,
+    "explication": "Paru en 1886, il évoque les campagnes de pêche à la morue dans les mers froides.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%AAcheur_d'Islande",
+    "verif": [
+      "Gaud",
+      "Yann",
+      "1886"
+    ]
+  },
+  {
+    "id": "fr-5-0186",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel recueil de nouvelles de Barbey d'Aurevilly, paru en 1874, contient « Le Bonheur dans le crime » ?",
+    "choix": [
+      "Histoires désobligeantes",
+      "Les Filles du feu",
+      "Les Diaboliques",
+      "Contes cruels"
+    ],
+    "reponse": 2,
+    "explication": "L'ouvrage compte six nouvelles ; il fit scandale et son auteur évita de peu le procès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Diaboliques_(nouvelles)",
+    "verif": [
+      "1874",
+      "Le Bonheur dans le crime"
+    ]
+  },
+  {
+    "id": "fr-5-0187",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel roman d'Alain Mabanckou, paru en 2005, un client du bar « Le Crédit a voyagé » consigne-t-il dans un cahier la vie des habitués ?",
+    "choix": [
+      "Verre cassé",
+      "Mémoires de porc-épic",
+      "Petit Piment",
+      "Black Bazar"
+    ],
+    "reponse": 0,
+    "explication": "L'auteur, né au Congo-Brazzaville, a reçu l'année suivante le prix Renaudot pour « Mémoires de porc-épic ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Verre_cass%C3%A9",
+    "verif": [
+      "Mabanckou",
+      "2005",
+      "Crédit a voyagé"
+    ]
+  },
+  {
+    "id": "fr-5-0188",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle autrice du « Nouveau Roman » a publié « Tropismes » en 1939 et « Enfance » en 1983 ?",
+    "choix": [
+      "Simone Weil",
+      "Marguerite Duras",
+      "Elsa Triolet",
+      "Nathalie Sarraute"
+    ],
+    "reponse": 3,
+    "explication": "Par « tropismes », elle désigne des mouvements intérieurs à peine conscients qui précèdent la parole.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nathalie_Sarraute",
+    "verif": [
+      "Tropismes",
+      "1983",
+      "Enfance"
+    ]
+  },
+  {
+    "id": "fr-5-0189",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle poétesse lyonnaise du XVIe siècle, auteure de sonnets amoureux, était surnommée « la Belle Cordière » ?",
+    "choix": [
+      "Louise Labé",
+      "Marie de Gournay",
+      "Pernette du Guillet",
+      "Marguerite de Navarre"
+    ],
+    "reponse": 0,
+    "explication": "Fille et femme de cordiers, elle publia ses œuvres en 1555, avec le célèbre « Je vis, je meurs ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louise_Lab%C3%A9",
+    "verif": [
+      "Belle Cordière",
+      "1555",
+      "Lyon"
+    ]
+  },
+  {
+    "id": "fr-5-0190",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle langue vient le mot « vasistas » ?",
+    "choix": [
+      "Du finnois",
+      "Du russe",
+      "De l'allemand",
+      "Du néerlandais"
+    ],
+    "reponse": 2,
+    "explication": "Il viendrait de la question « Was ist das? », c'est-à-dire « Qu'est-ce que c'est ? ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vasistas",
+    "verif": [
+      "allemand",
+      "was ist das"
+    ]
+  },
+  {
+    "id": "fr-5-0191",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel capitaine britannique, mis en quarantaine par ses fermiers irlandais en 1880, a laissé son nom à un moyen de protestation ?",
+    "choix": [
+      "William Bligh",
+      "Charles Boycott",
+      "Thomas Lynch",
+      "Robert Peel"
+    ],
+    "reponse": 1,
+    "explication": "Le verbe « boycotter » est entré en français dès la fin du XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Cunningham_Boycott",
+    "verif": [
+      "1880",
+      "Irlande",
+      "boycott"
+    ]
+  },
+  {
+    "id": "fr-5-0192",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un mot dont on ne connaît qu'une seule occurrence dans un corpus ou une langue ?",
+    "choix": [
+      "Un hapax",
+      "Une anagramme",
+      "Un barbarisme",
+      "Un acronyme"
+    ],
+    "reponse": 0,
+    "explication": "Le terme vient du grec « hapax legomenon », « dit une seule fois ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hapax",
+    "verif": [
+      "une seule",
+      "legomenon"
+    ]
+  },
+  {
+    "id": "fr-5-0193",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel procédé transforme un nom propre en nom commun, comme « un don juan » ou « une poubelle » ?",
+    "choix": [
+      "L'aposiopèse",
+      "L'anacoluthe",
+      "L'antonomase",
+      "L'apocope"
+    ],
+    "reponse": 2,
+    "explication": "Elle fonctionne aussi dans l'autre sens : « le Général » pour désigner de Gaulle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antonomase",
+    "verif": [
+      "nom propre",
+      "nom commun"
+    ]
+  },
+  {
+    "id": "fr-5-0194",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Au futur simple, on écrit « il acquérira » pour le verbe « acquérir ».",
+    "reponse": false,
+    "explication": "On écrit « il acquerra », avec deux r et sans i, comme « il conquerra » ou « il courra ».",
+    "valide": true,
+    "source": "langue",
+    "verif": [
+      "acquerra"
+    ]
+  },
+  {
+    "id": "fr-5-0195",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le féminin du participe passé « absous » ?",
+    "choix": [
+      "Absolue",
+      "Absoute",
+      "Absoude",
+      "Absouse"
+    ],
+    "reponse": 1,
+    "explication": "De même, « dissous » donne « dissoute ». La réforme de 1990 propose d'écrire « absout » au masculin.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0196",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Conjugue le verbe « moudre » au présent, à la 1re personne du pluriel : « nous … le café ».",
+    "reponse": "moulons",
+    "variantes": [
+      "nous moulons"
+    ],
+    "explication": "Le radical change au pluriel : je mouds, nous moulons, vous moulez, ils moulent.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0197",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie le verbe « atermoyer » ?",
+    "choix": [
+      "Adoucir une couleur",
+      "Mettre pied à terre",
+      "Se plaindre sans cesse",
+      "Chercher à gagner du temps"
+    ],
+    "reponse": 3,
+    "explication": "Il vient de l'ancien français « termoyer », « ajourner », lui-même formé sur « terme ».",
+    "valide": true,
+    "source": "langue"
   }
 ]

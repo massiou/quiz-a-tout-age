@@ -6999,5 +6999,462 @@
     "verif": [
       "1903"
     ]
+  },
+  {
+    "id": "spo-5-0154",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champion cycliste italien, vainqueur du Tour de France en 1938 et 1948, a été reconnu Juste parmi les nations ?",
+    "choix": [
+      "Felice Gimondi",
+      "Ottavio Bottecchia",
+      "Alfredo Binda",
+      "Gino Bartali"
+    ],
+    "reponse": 3,
+    "explication": "Pendant la guerre, il transportait de faux papiers cachés dans le cadre de son vélo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gino_Bartali",
+    "verif": [
+      "1938",
+      "1948",
+      "Juste parmi les nations"
+    ]
+  },
+  {
+    "id": "spo-5-0155",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sprinteuse américaine, atteinte de la poliomyélite dans son enfance, a gagné trois médailles d'or aux Jeux de Rome en 1960 ?",
+    "choix": [
+      "Gail Devers",
+      "Wilma Rudolph",
+      "Wyomia Tyus",
+      "Evelyn Ashford"
+    ],
+    "reponse": 1,
+    "explication": "Elle s'imposa sur 100 m, 200 m et au relais 4 × 100 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wilma_Rudolph",
+    "verif": [
+      "poliomyélite",
+      "1960"
+    ]
+  },
+  {
+    "id": "spo-5-0156",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle gymnaste soviétique, avec 18 médailles olympiques, a détenu le record toutes disciplines jusqu'en 2012 ?",
+    "choix": [
+      "Nelli Kim",
+      "Olga Korbut",
+      "Lioudmila Touricheva",
+      "Larissa Latynina"
+    ],
+    "reponse": 3,
+    "explication": "C'est le nageur Michael Phelps qui l'a dépassée, aux Jeux de Londres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Larissa_Latynina",
+    "verif": [
+      "18",
+      "Phelps"
+    ]
+  },
+  {
+    "id": "spo-5-0157",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Américaine a couru officiellement le marathon de Boston en 1967, malgré un organisateur qui tenta de la sortir de la course ?",
+    "choix": [
+      "Mary Decker",
+      "Joan Benoit",
+      "Kathrine Switzer",
+      "Grete Waitz"
+    ],
+    "reponse": 2,
+    "explication": "Elle s'était inscrite sous les initiales « K. V. Switzer » et portait le dossard 261.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kathrine_Switzer",
+    "verif": [
+      "1967",
+      "Boston",
+      "261"
+    ]
+  },
+  {
+    "id": "spo-5-0158",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel patineur de vitesse américain a remporté les cinq épreuves masculines aux Jeux d'hiver de Lake Placid, en 1980 ?",
+    "choix": [
+      "Apolo Ohno",
+      "Shani Davis",
+      "Dan Jansen",
+      "Eric Heiden"
+    ],
+    "reponse": 3,
+    "explication": "Du 500 m au 10 000 m, il gagna tout ; il devint ensuite cycliste professionnel, puis médecin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eric_Heiden",
+    "verif": [
+      "1980",
+      "Lake Placid",
+      "10000"
+    ]
+  },
+  {
+    "id": "spo-5-0159",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel biathlète norvégien a remporté 13 médailles olympiques entre 1998 et 2014 ?",
+    "choix": [
+      "Bjørn Dæhlie",
+      "Emil Hegle Svendsen",
+      "Johannes Thingnes Bø",
+      "Ole Einar Bjørndalen"
+    ],
+    "reponse": 3,
+    "explication": "À Salt Lake City, en 2002, il gagna les quatre épreuves de biathlon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
+    "verif": [
+      "2002",
+      "2014",
+      "13"
+    ]
+  },
+  {
+    "id": "spo-5-0160",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel athlète américain, champion olympique du décathlon et du pentathlon en 1912, fut privé de ses médailles pour avoir été payé au baseball ?",
+    "choix": [
+      "Milt Campbell",
+      "Bob Mathias",
+      "Rafer Johnson",
+      "Jim Thorpe"
+    ],
+    "reponse": 3,
+    "explication": "D'origine amérindienne, il a été réhabilité longtemps après sa mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jim_Thorpe",
+    "verif": [
+      "1912",
+      "décathlon",
+      "baseball"
+    ]
+  },
+  {
+    "id": "spo-5-0161",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gardien de but soviétique, surnommé « l'araignée noire », est le seul gardien à avoir reçu le Ballon d'or masculin, en 1963 ?",
+    "choix": [
+      "Gordon Banks",
+      "Rinat Dasaev",
+      "Dino Zoff",
+      "Lev Yachine"
+    ],
+    "reponse": 3,
+    "explication": "Il a passé toute sa carrière au Dynamo Moscou, où il gardait aussi les buts en hockey sur glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lev_Yachine",
+    "verif": [
+      "1963",
+      "araignée noire",
+      "Dynamo"
+    ]
+  },
+  {
+    "id": "spo-5-0162",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle athlète aborigène a allumé la vasque des Jeux de Sydney, en 2000, avant d'y gagner le 400 mètres ?",
+    "choix": [
+      "Evonne Goolagong",
+      "Sally Pearson",
+      "Nova Peris",
+      "Cathy Freeman"
+    ],
+    "reponse": 3,
+    "explication": "Elle fit son tour d'honneur avec les drapeaux australien et aborigène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cathy_Freeman",
+    "verif": [
+      "400 mètres",
+      "Sydney",
+      "aborigène"
+    ]
+  },
+  {
+    "id": "spo-5-0163",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle joueuse fut la première personne noire à gagner un tournoi du Grand Chelem, à Roland-Garros en 1956 ?",
+    "choix": [
+      "Althea Gibson",
+      "Evonne Goolagong",
+      "Margaret Court",
+      "Zina Garrison"
+    ],
+    "reponse": 0,
+    "explication": "Elle gagna aussi Wimbledon en 1957 et 1958.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Althea_Gibson",
+    "verif": [
+      "1956",
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "spo-5-0164",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de baseball a brisé la barrière raciale en Ligue majeure en 1947, avec les Dodgers de Brooklyn ?",
+    "choix": [
+      "Hank Aaron",
+      "Jackie Robinson",
+      "Babe Ruth",
+      "Willie Mays"
+    ],
+    "reponse": 1,
+    "explication": "Son numéro 42 a été retiré dans toutes les équipes de la Ligue majeure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jackie_Robinson",
+    "verif": [
+      "1947",
+      "42",
+      "Dodgers"
+    ]
+  },
+  {
+    "id": "spo-5-0165",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel batteur de cricket australien a terminé sa carrière internationale avec une moyenne de 99,94, jamais approchée depuis ?",
+    "choix": [
+      "Ricky Ponting",
+      "Donald Bradman",
+      "Shane Warne",
+      "Steve Waugh"
+    ],
+    "reponse": 1,
+    "explication": "Il lui suffisait de marquer 4 points à sa dernière apparition pour finir à 100 ; il en marqua zéro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donald_Bradman",
+    "verif": [
+      "99,94"
+    ]
+  },
+  {
+    "id": "spo-5-0166",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est, sans faute de l'adversaire, le break maximal au snooker ?",
+    "choix": [
+      "100",
+      "180",
+      "155",
+      "147"
+    ],
+    "reponse": 3,
+    "explication": "Il faut empocher les 15 rouges, suivies chaque fois de la noire, puis toutes les couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Break_maximum",
+    "verif": [
+      "147",
+      "noire"
+    ]
+  },
+  {
+    "id": "spo-5-0167",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le score parfait, obtenu avec douze strikes, dans une partie de bowling à dix quilles ?",
+    "reponse": "300",
+    "variantes": [
+      "300 points"
+    ],
+    "explication": "Un strike compte 10 points plus les quilles des deux lancers suivants, soit 30 points par jeu au maximum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bowling",
+    "verif": [
+      "300",
+      "strike"
+    ]
+  },
+  {
+    "id": "spo-5-0168",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Japonais a fondé le judo en 1882, à partir du ju-jitsu ?",
+    "choix": [
+      "Morihei Ueshiba",
+      "Masutatsu Oyama",
+      "Gichin Funakoshi",
+      "Jigoro Kano"
+    ],
+    "reponse": 3,
+    "explication": "Il ouvrit à Tokyo l'école du Kodokan et devint le premier membre asiatique du CIO.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jigor%C5%8D_Kan%C5%8D",
+    "verif": [
+      "Kodokan",
+      "1882"
+    ]
+  },
+  {
+    "id": "spo-5-0169",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel judoka néerlandais a battu le Japonais Kaminaga en finale toutes catégories aux Jeux de Tokyo, en 1964 ?",
+    "choix": [
+      "Dennis van der Geest",
+      "Wim Ruska",
+      "Mark Huizinga",
+      "Anton Geesink"
+    ],
+    "reponse": 3,
+    "explication": "Son titre, devant le public japonais, aida à montrer que le judo était devenu un sport mondial.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anton_Geesink",
+    "verif": [
+      "Kaminaga",
+      "1964"
+    ]
+  },
+  {
+    "id": "spo-5-0170",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment surnomme-t-on la défaite surprise du Brésil contre l'Uruguay au Maracanã, lors du Mondial 1950 ?",
+    "choix": [
+      "La main de Dieu",
+      "Le Maracanaço",
+      "Le miracle de Berne",
+      "Le match du siècle"
+    ],
+    "reponse": 1,
+    "explication": "Ghiggia marqua le but de la victoire uruguayenne, 2 à 1, devant près de 200 000 spectateurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maracana%C3%A7o",
+    "verif": [
+      "Ghiggia",
+      "1950",
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "spo-5-0171",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote de moto italien détient le record de 15 titres de champion du monde de vitesse ?",
+    "choix": [
+      "Valentino Rossi",
+      "Carlo Ubbiali",
+      "Max Biaggi",
+      "Giacomo Agostini"
+    ],
+    "reponse": 3,
+    "explication": "Il a couru surtout pour MV Agusta, dans les années 1960 et 1970, en 350 et 500 cm³.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giacomo_Agostini",
+    "verif": [
+      "15",
+      "MV Agusta"
+    ]
+  },
+  {
+    "id": "spo-5-0172",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a fondé le rallye Paris-Dakar, dont la première édition est partie fin décembre 1978 ?",
+    "choix": [
+      "Thierry Sabine",
+      "Cyril Neveu",
+      "Ari Vatanen",
+      "Hubert Auriol"
+    ],
+    "reponse": 0,
+    "explication": "L'idée lui est venue après s'être perdu à moto dans le désert de Libye.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thierry_Sabine",
+    "verif": [
+      "1978",
+      "Dakar"
+    ]
+  },
+  {
+    "id": "spo-5-0173",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport d'équipe d'origine indienne demande à un « raider » de toucher ses adversaires puis de regagner son camp sans reprendre son souffle ?",
+    "choix": [
+      "Le kabaddi",
+      "Le sepak takraw",
+      "Le bandy",
+      "Le hurling"
+    ],
+    "reponse": 0,
+    "explication": "Le raider répète le mot « kabaddi » pour prouver qu'il ne respire pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kabaddi",
+    "verif": [
+      "raider",
+      "Inde"
+    ]
+  },
+  {
+    "id": "spo-5-0174",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Alain Mimoun, champion olympique du marathon à Melbourne en 1956, avait souvent terminé deuxième derrière Emil Zátopek.",
+    "reponse": true,
+    "explication": "Zátopek, sixième ce jour-là, le félicita à l'arrivée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alain_Mimoun",
+    "verif": [
+      "Zátopek",
+      "Melbourne",
+      "marathon"
+    ]
+  },
+  {
+    "id": "spo-5-0175",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le marathon féminin figure au programme des Jeux olympiques depuis 1928.",
+    "reponse": false,
+    "explication": "Il n'est apparu qu'en 1984, à Los Angeles, où l'Américaine Joan Benoit s'est imposée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joan_Benoit",
+    "verif": [
+      "1984",
+      "Los Angeles",
+      "marathon"
+    ]
   }
 ]

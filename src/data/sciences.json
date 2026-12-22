@@ -10168,5 +10168,482 @@
     "verif": [
       "électromagnétique"
     ]
+  },
+  {
+    "id": "sci-5-0214",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pharmacologue chinoise a reçu le prix Nobel en 2015 pour la découverte de l'artémisinine ?",
+    "choix": [
+      "Tu Youyou",
+      "Wu Jianxiong",
+      "Chien-Shiung Wu",
+      "Lin Qiaozhi"
+    ],
+    "reponse": 0,
+    "explication": "Cette molécule contre le paludisme est tirée d'une armoise connue de la médecine chinoise traditionnelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tu_Youyou",
+    "verif": [
+      "artémisinine",
+      "2015"
+    ]
+  },
+  {
+    "id": "sci-5-0215",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle astronome américaine a découvert le lien entre la période et la luminosité des céphéides ?",
+    "choix": [
+      "Henrietta Leavitt",
+      "Annie Jump Cannon",
+      "Vera Rubin",
+      "Maria Mitchell"
+    ],
+    "reponse": 0,
+    "explication": "Cette relation, publiée en 1912, a donné aux astronomes une règle pour mesurer les distances des galaxies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+    "verif": [
+      "céphéides",
+      "période",
+      "1912"
+    ]
+  },
+  {
+    "id": "sci-5-0216",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle généticienne a obtenu le prix Nobel en 1983 pour la découverte des « gènes sauteurs » du maïs ?",
+    "choix": [
+      "Barbara McClintock",
+      "Gertrude Elion",
+      "Christiane Nüsslein-Volhard",
+      "Rita Levi-Montalcini"
+    ],
+    "reponse": 0,
+    "explication": "Les transposons sont des séquences d'ADN capables de changer de place dans le génome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barbara_McClintock",
+    "verif": [
+      "1983",
+      "maïs",
+      "transpos"
+    ]
+  },
+  {
+    "id": "sci-5-0217",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel anatomiste a publié en 1543 « De humani corporis fabrica », fondé sur la dissection de corps humains ?",
+    "choix": [
+      "André Vésale",
+      "Paracelse",
+      "Ambroise Paré",
+      "Galien"
+    ],
+    "reponse": 0,
+    "explication": "Né à Bruxelles, il corrigea de nombreuses erreurs de Galien, qui avait surtout disséqué des animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_V%C3%A9sale",
+    "verif": [
+      "1543",
+      "fabrica"
+    ]
+  },
+  {
+    "id": "sci-5-0218",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel drapier de Delft a observé le premier des bactéries grâce aux microscopes qu'il fabriquait lui-même ?",
+    "choix": [
+      "Christian Huygens",
+      "Antoni van Leeuwenhoek",
+      "Marcello Malpighi",
+      "Zacharias Janssen"
+    ],
+    "reponse": 1,
+    "explication": "Il appelait ces êtres minuscules des « animalcules ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antoni_van_Leeuwenhoek",
+    "verif": [
+      "Delft",
+      "animalcules"
+    ]
+  },
+  {
+    "id": "sci-5-0219",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la frontière entre la croûte et le manteau terrestres ?",
+    "choix": [
+      "La discontinuité de Mohorovičić",
+      "La ligne de Wallace",
+      "La discontinuité de Gutenberg",
+      "La discontinuité de Lehmann"
+    ],
+    "reponse": 0,
+    "explication": "Surnommée « Moho », elle a été découverte en 1909 par un sismologue croate qui étudiait la vitesse des ondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Discontinuit%C3%A9_de_Mohorovi%C4%8Di%C4%87",
+    "verif": [
+      "1909",
+      "Moho",
+      "manteau"
+    ]
+  },
+  {
+    "id": "sci-5-0220",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien néerlandais a découvert la supraconductivité en 1911, en refroidissant du mercure ?",
+    "choix": [
+      "Heike Kamerlingh Onnes",
+      "Hendrik Lorentz",
+      "Johannes van der Waals",
+      "Pieter Zeeman"
+    ],
+    "reponse": 0,
+    "explication": "Il avait réussi trois ans plus tôt à liquéfier l'hélium, ce qui permettait d'approcher du zéro absolu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes",
+    "verif": [
+      "1911",
+      "mercure",
+      "hélium"
+    ]
+  },
+  {
+    "id": "sci-5-0221",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel élément chimique le graphène est-il composé ?",
+    "choix": [
+      "Le carbone",
+      "Le germanium",
+      "Le silicium",
+      "Le bore"
+    ],
+    "reponse": 0,
+    "explication": "C'est une couche épaisse d'un seul atome ; Geim et Novoselov ont reçu le prix Nobel de physique 2010 pour leurs travaux sur ce matériau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Graph%C3%A8ne",
+    "verif": [
+      "carbone",
+      "Novoselov",
+      "2010"
+    ]
+  },
+  {
+    "id": "sci-5-0222",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal fond à moins de 30 °C, au point de se liquéfier dans la main ?",
+    "choix": [
+      "Le cobalt",
+      "Le magnésium",
+      "Le gallium",
+      "Le zirconium"
+    ],
+    "reponse": 2,
+    "explication": "Son existence avait été prédite par Mendeleïev, qui l'appelait « eka-aluminium ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gallium",
+    "verif": [
+      "29,76",
+      "eka-aluminium"
+    ]
+  },
+  {
+    "id": "sci-5-0223",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fut le premier élément chimique produit artificiellement, en 1937 ?",
+    "choix": [
+      "Le technétium",
+      "L'astate",
+      "Le plutonium",
+      "Le neptunium"
+    ],
+    "reponse": 0,
+    "explication": "Son nom vient du grec « technetos », « artificiel ». L'un de ses isotopes est très utilisé en imagerie médicale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Techn%C3%A9tium",
+    "verif": [
+      "1937",
+      "artificiel"
+    ]
+  },
+  {
+    "id": "sci-5-0224",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle planète se trouve Valles Marineris, un canyon long d'environ 4 000 km ?",
+    "choix": [
+      "Mars",
+      "Jupiter",
+      "Vénus",
+      "Mercure"
+    ],
+    "reponse": 0,
+    "explication": "Il porte le nom de la sonde Mariner 9, qui l'a découvert en 1971-1972.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valles_Marineris",
+    "verif": [
+      "Mars",
+      "Mariner 9"
+    ]
+  },
+  {
+    "id": "sci-5-0225",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom donne-t-on à la planète hypothétique dont la collision avec la jeune Terre aurait formé la Lune ?",
+    "choix": [
+      "Théia",
+      "Vulcain",
+      "Phaéton",
+      "Nibiru"
+    ],
+    "reponse": 0,
+    "explication": "Dans la mythologie grecque, Théia est la mère de Séléné, la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9ia_(impacteur)",
+    "verif": [
+      "Lune",
+      "Séléné"
+    ]
+  },
+  {
+    "id": "sci-5-0226",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve le cratère de Chicxulub, lié à la disparition des dinosaures non aviens ?",
+    "choix": [
+      "L'Afrique du Sud",
+      "Le Mexique",
+      "Le Canada",
+      "L'Inde"
+    ],
+    "reponse": 1,
+    "explication": "Le cratère, large d'environ 180 km, est enfoui sous la péninsule du Yucatán.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crat%C3%A8re_de_Chicxulub",
+    "verif": [
+      "Yucatan",
+      "Mexique"
+    ]
+  },
+  {
+    "id": "sci-5-0227",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ingénieure a dirigé le développement du logiciel de bord du programme spatial Apollo ?",
+    "choix": [
+      "Margaret Hamilton",
+      "Katherine Johnson",
+      "Sally Ride",
+      "Radia Perlman"
+    ],
+    "reponse": 0,
+    "explication": "Une photo célèbre la montre à côté d'une pile de listings aussi haute qu'elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Margaret_Hamilton_(scientifique)",
+    "verif": [
+      "Apollo",
+      "logiciel"
+    ]
+  },
+  {
+    "id": "sci-5-0228",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur américain a fondé la théorie de l'information avec un article paru en 1948 ?",
+    "choix": [
+      "Claude Shannon",
+      "Vannevar Bush",
+      "Norbert Wiener",
+      "John Backus"
+    ],
+    "reponse": 0,
+    "explication": "Son article a popularisé le mot « bit » pour l'unité d'information.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Claude_Shannon",
+    "verif": [
+      "1948",
+      "théorie de l'information",
+      "bit"
+    ]
+  },
+  {
+    "id": "sci-5-0229",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la première vertèbre cervicale, celle qui porte le crâne ?",
+    "choix": [
+      "L'axis",
+      "Le sacrum",
+      "L'atlas",
+      "Le coccyx"
+    ],
+    "reponse": 2,
+    "explication": "Son nom vient du titan condamné à porter le ciel ; elle pivote sur la deuxième vertèbre, l'axis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atlas_(os)",
+    "verif": [
+      "première",
+      "cervicale",
+      "axis"
+    ]
+  },
+  {
+    "id": "sci-5-0230",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le muscle le plus long du corps humain ?",
+    "choix": [
+      "Le muscle sartorius",
+      "Le grand fessier",
+      "Le grand dorsal",
+      "Le biceps brachial"
+    ],
+    "reponse": 0,
+    "explication": "Aussi appelé « couturier », il traverse la cuisse en biais, de la hanche à l'intérieur du genou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muscle_sartorius",
+    "verif": [
+      "le plus long",
+      "couturier"
+    ]
+  },
+  {
+    "id": "sci-5-0231",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde japonaise a rapporté sur Terre, en 2020, des échantillons de l'astéroïde Ryugu ?",
+    "choix": [
+      "Akatsuki",
+      "OSIRIS-REx",
+      "Kaguya",
+      "Hayabusa 2"
+    ],
+    "reponse": 3,
+    "explication": "La capsule s'est posée en Australie ; la sonde a ensuite continué sa route vers un autre astéroïde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hayabusa_2",
+    "verif": [
+      "Ryugu",
+      "2020",
+      "Australie"
+    ]
+  },
+  {
+    "id": "sci-5-0232",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand traité médical a été écrit par le savant persan Avicenne au XIe siècle ?",
+    "choix": [
+      "Le Canon de la médecine",
+      "Le Corpus hippocratique",
+      "L'Almageste",
+      "Le Livre des simples"
+    ],
+    "reponse": 0,
+    "explication": "Traduit en latin, il a servi de manuel dans les universités européennes pendant plusieurs siècles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canon_de_la_m%C3%A9decine",
+    "verif": [
+      "Avicenne",
+      "universités"
+    ]
+  },
+  {
+    "id": "sci-5-0233",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène, dû à la rotation de la Terre, dévie les vents vers la droite dans l'hémisphère nord ?",
+    "choix": [
+      "L'effet Joule",
+      "L'effet Venturi",
+      "L'effet Coriolis",
+      "L'effet Magnus"
+    ],
+    "reponse": 2,
+    "explication": "Il explique le sens de rotation des dépressions, inverse d'un hémisphère à l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Force_de_Coriolis",
+    "verif": [
+      "hémisphère nord",
+      "droite"
+    ]
+  },
+  {
+    "id": "sci-5-0234",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le nerf vague ne commande que les muscles du visage.",
+    "reponse": false,
+    "explication": "Dixième nerf crânien, il descend jusqu'à l'abdomen et agit notamment sur le cœur et la digestion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nerf_vague",
+    "verif": [
+      "cœur",
+      "abdomen"
+    ]
+  },
+  {
+    "id": "sci-5-0235",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'osmium est l'un des éléments les plus denses, environ deux fois plus dense que le plomb.",
+    "reponse": true,
+    "explication": "Sa masse volumique dépasse 22 g/cm³, à peu près comme l'iridium.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Osmium",
+    "verif": [
+      "dense",
+      "plomb",
+      "22"
+    ]
+  },
+  {
+    "id": "sci-5-0236",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel mathématicien britannique a donné son nom à l'algèbre des valeurs « vrai » et « faux », à la base de l'informatique ?",
+    "reponse": "Boole",
+    "variantes": [
+      "George Boole"
+    ],
+    "explication": "On parle de variables « booléennes ». Il a publié « Les Lois de la pensée » en 1854.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/George_Boole",
+    "verif": [
+      "algèbre",
+      "1854"
+    ]
   }
 ]
