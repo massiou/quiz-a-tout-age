@@ -87,7 +87,12 @@ export default defineConfig(({ mode }) => ({
     VitePWA({
       registerType: 'autoUpdate',
       // La page admin n'est jamais remplacée par le jeu hors ligne.
-      workbox: { navigateFallbackDenylist: [/admin\.html$/] },
+      workbox: {
+        navigateFallbackDenylist: [/admin\.html$/],
+        // Le fichier des questions grossit d'environ 120 ko par jour. Au-delà de cette taille (2 Mio par défaut),
+        // le build échoue et le site n'est plus publié.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+      },
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Quiz à tout âge',
