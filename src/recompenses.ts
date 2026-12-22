@@ -8,6 +8,7 @@ import type { Niveau, PartieJouee, ThemeId } from './types'
  * Elle est gardée à part de l'historique : effacer l'historique ne fait pas perdre les badges ni les avatars.
  */
 export interface Progression {
+  survie?: { parties: number; record: number }
   revisions?: Revision[]
   quotidien?: BilanQuotidien
   parties: number
@@ -101,6 +102,9 @@ export interface Badge {
 const compteur = (objectif: number, lire: (p: Progression) => number) => (p: Progression) => ({ valeur: Math.min(lire(p), objectif), objectif })
 
 const GENERAUX: Badge[] = [
+  { id: 'survie-debut', emoji: '❤️', nom: 'Trois vies', description: 'Terminer une partie de survie', avance: compteur(1, p => p.survie?.parties ?? 0) },
+  { id: 'survie-dix', emoji: '🛡️', nom: 'Tenace', description: 'Atteindre 10 points en survie', avance: compteur(10, p => p.survie?.record ?? 0) },
+  { id: 'survie-vingt', emoji: '🔥', nom: 'Inarrêtable', description: 'Atteindre 20 points en survie', avance: compteur(20, p => p.survie?.record ?? 0) },
   { id: 'quotidien', emoji: '🏅', nom: 'Défi relevé', description: 'Réussir un défi quotidien', avance: compteur(1, p => p.quotidien?.medailles ?? 0) },
   { id: 'premiere', emoji: '🎉', nom: 'Première partie', description: 'Terminer une partie', avance: compteur(1, (p) => p.parties) },
   { id: 'habitue', emoji: '🎲', nom: 'Habitué', description: 'Terminer 10 parties', avance: compteur(10, (p) => p.parties) },

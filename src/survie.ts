@@ -1,0 +1,47 @@
+import { preparerTour, tirerQuestion, type Memoire, type Rng } from './game'
+import { THEMES } from './themes'
+import { attribuerBadges, deblocages, type Progression } from './recompenses'
+import { planifier } from './revisions'
+import { jourLocal } from './quotidien'
+import type { Joueur, Niveau, Question, Reponse } from './types'
+
+export const VIES = 3
+export const PALIER = 5
+
+export function bilanSurvie(depart: Niveau, reponses: readonly Reponse[]) {
+  const score = reponses.filter(r => r.correcte).length
+  const vies = Math.max(0, VIES - (reponses.length - score))
+  const niveau = Math.min(5, depart + Math.floor(score / PALIER)) as Niveau
+  return { score, vies, niveau }
+}
+
+export function tourSurvie(banque: readonly Question[], joueur: Joueur, reponses: readonly Reponse[], memoire?: Memoire, rng: Rng = Math.random) {
+  const { vies, niveau } = bilanSurvie(joueur.niveau, reponses)
+  if (!vies) return null
+  // Les thèmes réservés dépendent du profil, même si le niveau augmente pendant la partie.
+  const autorises = THEMES.filter(t => (t.niveauMin ?? 1) <= joueur.niveau).map(t => t.id)
+  const vues = new Set(reponses.map(r => r.questionId))
+  for (let n = niveau; n >= joueur.niveau; n--) {
+    const questions = banque.filter(q => q.valide && q.niveau === n && autorises.includes(q.theme))
+    if (!questions.length) continue
+    const inedites = questions.filter(q => !vues.has(q.id))
+    const themes = [...new Set((inedites.length ? inedites : questions).map(q => q.theme))]
+    const autres = themes.filter(t => t !== reponses.at(-1)?.theme)
+    const choix = autres.length ? autres : themes
+    const theme = choix[Math.floor(rng() * choix.length)]
+    const q = tirerQuestion(questions, n as Niveau, theme, themes, vues, rng, memoire)
+    if (q) return preparerTour(joueur.id, q, rng)
+  }
+  return null
+}
+
+export function terminerSurvie(avant: Progression, joueur: Joueur, reponses: readonly Reponse[], date: Date) {
+  const { score } = bilanSurvie(joueur.niveau, reponses)
+  const meilleur = avant.survie?.record ?? 0
+  const { progression, nouveaux } = attribuerBadges({
+    ...avant,
+    survie: { parties: (avant.survie?.parties ?? 0) + 1, record: Math.max(meilleur, score) },
+    revisions: planifier(avant.revisions, reponses, joueur.id, jourLocal(date)),
+  }, date.toISOString())
+  return { progression, recordBattu: score > meilleur, gains: { badges: nouveaux, ...deblocages(avant, progression) } }
+}

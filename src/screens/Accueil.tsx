@@ -10,12 +10,13 @@ import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
 import { classementActif } from '../classement'
 
-export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onDistance, onAller }: {
+export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSurvie, onDistance, onAller }: {
   banque: Question[]
   joueurs: Joueur[]
   onReviser: (joueur: Joueur) => void
   onQuotidien: (joueur: Joueur) => void
   onJouer: (mode: 'famille' | 'solo') => void
+  onSurvie: () => void
   onDistance: () => void
   onAller: (ecran: 'profils' | 'classement' | 'editeur' | 'apropos' | 'parents' | 'confidentialite') => void
 }) {
@@ -64,6 +65,7 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onDi
           <div className="flex w-full max-w-sm flex-col gap-4 lg:max-w-none">
             <Bouton onClick={() => onJouer('famille')}>👨‍👩‍👧 Jouer en famille</Bouton>
             <Bouton variante="secondaire" onClick={() => onJouer('solo')}>🙋 Jouer seul</Bouton>
+            <Bouton variante="secondaire" onClick={onSurvie}>❤️ Mode Survie · 3 vies</Bouton>
             <Bouton variante="secondaire" onClick={onDistance}>📱 Jouer à distance</Bouton>
           </div>
           <section className="w-full max-w-sm rounded-3xl bg-indigo-50 p-4 text-left lg:max-w-none">
