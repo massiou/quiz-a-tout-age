@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { bilanSurvie, PALIER, terminerSurvie, tourSurvie, VIES } from '../survie'
+import { bilanSurvie, enregistrerSurvie, PALIER, resultatSurvie, tourSurvie, VIES } from '../survie'
 import { chargerMemoires, chargerProgression, retenirQuestions, sauverProgression } from '../storage'
 import type { Joueur, Question, Reponse } from '../types'
 import { Bouton, Ecran } from '../ui/Bouton'
@@ -18,24 +18,22 @@ export function Survie({ joueur, banque, lectureAuto, onAccueil, onRejouer }: {
   onRejouer: () => void
 }) {
   const [memoire] = useState(() => chargerMemoires([joueur.id])[joueur.id])
-  const [record] = useState(() => chargerProgression(joueur.id).survie?.record ?? 0)
+  const [debut] = useState(() => chargerProgression(joueur.id))
+  const record = debut.survie?.record ?? 0
   const [tour, setTour] = useState(() => tourSurvie(banque, joueur, [], memoire))
   const [reponses, setReponses] = useState<Reponse[]>([])
   const [repondu, setRepondu] = useState(false)
-  const [fin, setFin] = useState<ReturnType<typeof terminerSurvie> | null>(null)
+  const [fin, setFin] = useState<ReturnType<typeof resultatSurvie> | null>(null)
   const { vies, score, niveau } = bilanSurvie(joueur.niveau, reponses)
 
   function repondre(r: Reponse) {
     const suite = [...reponses, r]
     setReponses(suite)
     setRepondu(true)
-    if (!bilanSurvie(joueur.niveau, suite).vies) {
-      // Enregistrer dès la dernière erreur, avant de quitter la correction.
-      const resultat = terminerSurvie(chargerProgression(joueur.id), joueur, suite, new Date())
-      sauverProgression(joueur.id, resultat.progression)
-      retenirQuestions({ [joueur.id]: suite.map(r => r.questionId) })
-      setFin(resultat)
-    }
+    const progression = enregistrerSurvie(chargerProgression(joueur.id), joueur, suite, new Date())
+    sauverProgression(joueur.id, progression)
+    retenirQuestions({ [joueur.id]: [r.questionId] })
+    if (!bilanSurvie(joueur.niveau, suite).vies) setFin(resultatSurvie(debut, progression))
   }
 
   function suivant() {
@@ -69,7 +67,8 @@ export function Survie({ joueur, banque, lectureAuto, onAccueil, onRejouer }: {
     <Ecran large>
       <header className="flex items-center justify-between gap-2">
         {fin ? <button className="font-bold" onClick={onAccueil}>Accueil</button> :
-          <BoutonQuitter onQuitter={onAccueil} aConfirmer={reponses.length > 0} />}
+          <BoutonQuitter onQuitter={onAccueil} aConfirmer={reponses.length > 0}
+            message={score > record ? `Ton record de ${score} point${score > 1 ? 's' : ''} est déjà enregistré.` : 'La partie s’arrêtera ici. Ton record ne change pas.'} />}
         <strong>Survie · Q{reponses.length + Number(!repondu)}</strong>
         <BoutonSon />
       </header>

@@ -82,30 +82,40 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onSu
               const revisions = revisionsDisponibles(progression.revisions, banque, j.niveau)
               const nb = Math.min(TAILLE_SEANCE, revisions.filter(r => r.jour <= jour).length)
               return (
-                <div key={j.id} className="mt-3 rounded-2xl bg-white p-3">
-                  <div className="flex justify-between gap-2 font-bold">
-                    <span>{j.avatar} {j.nom} · Niv. {j.niveau}</span>
-                    <span>🏅 {bilan.medailles}</span>
+                <div key={j.id} className="mt-2 flex items-center gap-2 rounded-2xl bg-white p-2 pl-3">
+                  <span className="text-2xl" aria-hidden="true">{j.avatar}</span>
+                  <div className="min-w-0 flex-1">
+                    <p className="flex items-baseline justify-between gap-2 font-bold">
+                      <span className="truncate">{j.nom}</span>
+                      <span className="shrink-0 text-sm" aria-label={`${bilan.medailles} médaille${bilan.medailles > 1 ? 's' : ''}`}>🏅 {bilan.medailles}</span>
+                    </p>
+                    {bilan.termine ? <p className="text-sm font-bold text-green-700">✓ Réussi · À demain !</p> : (
+                      <>
+                        <p className="text-sm leading-tight">{obj.theme.emoji} {obj.theme.nom} · {obj.consigne}</p>
+                        <div className="mt-1 flex items-center gap-2 text-xs font-bold">
+                          <div role="progressbar" aria-label={obj.consigne} aria-valuemin={0} aria-valuemax={obj.cible} aria-valuenow={Math.min(bilan.avance, obj.cible)}
+                            className="h-2 flex-1 overflow-hidden rounded-full bg-indigo-100">
+                            <div className="h-full rounded-full bg-indigo-600" style={{ width: `${Math.min(1, bilan.avance / obj.cible) * 100}%` }} />
+                          </div>
+                          {bilan.avance}/{obj.cible}
+                        </div>
+                      </>
+                    )}
+                    {nb === 0 && revisions.length > 0 && joueurs.length === 1 && (
+                      <p className="mt-1 text-xs text-teal-800">🧠 Prochaine révision le {revisions[0].jour.split('-').reverse().join('/')}</p>
+                    )}
                   </div>
-                  {bilan.termine ? <p className="font-bold text-green-700">✓ Défi réussi · À demain !</p> : (
-                    <>
-                      <p className="mt-2">{obj.theme.emoji} {obj.theme.nom} · {obj.consigne}</p>
-                      <div className="my-2 flex items-center gap-3">
-                        <progress aria-label={obj.consigne} className="h-3 w-full accent-indigo-600" value={bilan.avance} max={obj.cible} />
-                        <strong>{bilan.avance}/{obj.cible}</strong>
-                      </div>
-                      <button className="w-full rounded-xl bg-indigo-700 p-2 font-bold text-white hover:bg-indigo-800"
-                        onClick={() => onQuotidien(j)}>
-                        {bilan.avance ? 'Continuer' : 'Jouer'} · 10 questions
-                      </button>
-                    </>
-                  )}
-                  {nb > 0 ? (
-                    <button className="mt-3 w-full rounded-xl bg-teal-100 p-2 font-bold text-teal-900 hover:bg-teal-200" onClick={() => onReviser(j)}>
-                      🧠 Réviser {nb} question{nb > 1 ? 's' : ''} · sans chrono
+                  {nb > 0 && (
+                    <button aria-label={`Réviser ${nb} question${nb > 1 ? 's' : ''} de ${j.nom}, sans chrono`} title="Réviser ses erreurs, sans chrono"
+                      className="min-h-11 shrink-0 rounded-xl bg-teal-100 px-2 text-sm font-bold text-teal-900 hover:bg-teal-200" onClick={() => onReviser(j)}>
+                      🧠 {nb}
                     </button>
-                  ) : revisions.length > 0 && (
-                    <p className="mt-3 text-sm text-teal-800">🧠 Prochaine révision le {revisions[0].jour.split('-').reverse().join('/')}</p>
+                  )}
+                  {!bilan.termine && (
+                    <button aria-label={`${bilan.avance ? 'Continuer' : 'Jouer'} le défi de ${j.nom}, 10 questions`}
+                      className="min-h-11 shrink-0 rounded-xl bg-indigo-700 px-3 text-sm font-bold text-white hover:bg-indigo-800" onClick={() => onQuotidien(j)}>
+                      {bilan.avance ? 'Suite' : 'Jouer'}
+                    </button>
                   )}
                 </div>
               )

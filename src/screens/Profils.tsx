@@ -95,7 +95,8 @@ export function Profils({ joueurs, proteger, onChangerJoueur, onRetour }: {
             <>
               {progression?.survie && (
                 <p className="rounded-2xl bg-rose-50 p-3 font-bold text-rose-900">
-                  ❤️ Survie · Record de {progression.survie.record} points · {progression.survie.parties} partie{progression.survie.parties > 1 ? 's' : ''}
+                  ❤️ Survie · Record de {progression.survie.record} point{progression.survie.record > 1 ? 's' : ''}
+                  {progression.survie.parties > 0 && ` · ${progression.survie.parties} partie${progression.survie.parties > 1 ? 's' : ''} terminée${progression.survie.parties > 1 ? 's' : ''}`}
                 </p>
               )}
               <section className="grid grid-cols-3 gap-3 text-center">

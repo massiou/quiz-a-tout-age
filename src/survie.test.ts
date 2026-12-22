@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest'
-import { progressionVide } from './recompenses'
-import { bilanSurvie, terminerSurvie, tourSurvie } from './survie'
+import { progressionVide, type Progression } from './recompenses'
+import { bilanSurvie, enregistrerSurvie, resultatSurvie, tourSurvie } from './survie'
 import type { Joueur, Question, Reponse } from './types'
 
 const joueur: Joueur = { id: 'alice', nom: 'Alice', avatar: '🐯', niveau: 2 }
@@ -8,6 +8,13 @@ const juste: Reponse = { joueurId: joueur.id, questionId: 'q1', theme: 'maths', 
 const erreur = { ...juste, correcte: false }
 const bonnes = (n: number): Reponse[] => Array(n).fill(juste)
 const fin = [erreur, erreur, erreur]
+const date = new Date(2026, 11, 22)
+/** Joue les réponses une par une, comme l'écran de survie. */
+function jouer(debut: Progression, reponses: Reponse[]) {
+  let progression = debut
+  reponses.forEach((_, i) => { progression = enregistrerSurvie(progression, joueur, reponses.slice(0, i + 1), date) })
+  return { progression, ...resultatSurvie(debut, progression) }
+}
 const q: Question = { id: 'q1', niveau: 2, theme: 'maths', valide: true, type: 'vf', reponse: true, question: '1 + 1 = 2 ?', explication: 'Oui.' }
 
 it('retire exactement une vie par erreur et arrête le tirage à zéro', () => {
@@ -39,16 +46,23 @@ it('varie les thèmes et épuise les questions disponibles avant de répéter', 
 })
 
 it('conserve le record et les badges sans affecter les statistiques classiques', () => {
-  const date = new Date(2026, 11, 22)
-  const premier = terminerSurvie(progressionVide(), joueur, [...bonnes(10), ...fin], date)
+  const premier = jouer(progressionVide(), [...bonnes(10), ...fin])
   expect(premier.recordBattu).toBe(true)
-  expect(premier.gains.badges.map(b => b.id)).toEqual(['survie-debut', 'survie-dix'])
+  expect(premier.gains.badges.map(b => b.id)).toEqual(['survie-dix', 'survie-debut'])
   expect(premier.progression.revisions).toHaveLength(1)
-  const second = terminerSurvie(premier.progression, joueur, fin, date)
+  const second = jouer(premier.progression, fin)
   expect(second.recordBattu).toBe(false)
   expect(second.progression.survie).toEqual({ parties: 2, record: 10 })
   expect(second.progression.parties).toBe(0)
   expect(second.gains.badges).toEqual([])
-  const dernier = terminerSurvie(second.progression, joueur, [...bonnes(20), ...fin], date)
+  const dernier = jouer(second.progression, [...bonnes(20), ...fin])
   expect(dernier.gains.badges.map(b => b.id)).toEqual(['survie-vingt'])
+})
+
+it('garde le record, ses badges et les révisions d’une partie quittée, sans la compter comme terminée', () => {
+  const { progression } = jouer(progressionVide(), [erreur, ...bonnes(12)])
+  expect(progression.survie).toEqual({ parties: 0, record: 12 })
+  expect(Object.keys(progression.badges)).toEqual(['survie-dix'])
+  expect(progression.revisions).toHaveLength(1)
+  expect(jouer(progression, bonnes(3)).progression.survie).toEqual({ parties: 0, record: 12 })
 })

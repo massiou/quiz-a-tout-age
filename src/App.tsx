@@ -1,3 +1,4 @@
+import { suivreReponse } from './suivi'
 import { aRevoir, planifier, TAILLE_SEANCE } from './revisions'
 import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
@@ -114,6 +115,11 @@ export default function App() {
     else setEcran(enLigne?.role === 'invite' ? 'enligne' : 'enligne-choix')
   }
   const avantQuotidien = useRef<R | null>(null)
+  /** Médailles de chaque joueur au début de la partie : le défi du jour avance à chaque réponse, le gain s'annonce à la fin. */
+  const medaillesDebut = useRef<Record<string, number>>({})
+  function noterMedailles(groupe: Joueur[]) {
+    medaillesDebut.current = Object.fromEntries(groupe.map(j => [j.id, chargerProgression(j.id).quotidien?.medailles ?? 0]))
+  }
   function retourAccueil() {
     if (avantQuotidien.current) {
       setReglages(avantQuotidien.current)
@@ -156,6 +162,7 @@ export default function App() {
     const jour = jourLocal(new Date())
     const revisions = Object.fromEntries(groupe.map(j => [j.id, aRevoir(chargerProgression(j.id).revisions, banque, j.niveau, jour)]))
     setManches(construirePartie(banque, groupe, options, Math.random, chargerMemoires(groupe.map(j => j.id)), revisions))
+    noterMedailles(groupe)
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie(options.mode === 'solo' ? 'partie/solo' : 'partie/famille')
@@ -164,9 +171,18 @@ export default function App() {
     if (!defi || !participants[0]) return
     setReglages((r) => ({ ...r, mode: 'solo', chrono: defi.chrono, bonusRapidite: defi.bonus }))
     setManches(toursDuDefi(defi, banque, participants[0]))
+    noterMedailles(participants.slice(0, 1))
     setPartieId((n) => n + 1)
     setEcran('jeu')
     compterPartie('partie/defi')
+  }
+  /** Sur cet appareil, chaque réponse est enregistrée tout de suite : quitter ne perd ni les révisions ni le défi du jour. */
+  function suivre(r: Reponse) {
+    const j = participants.find((x) => x.id === r.joueurId)
+    if (!j) return
+    const niveau = parcours === 'defi' && defi ? defi.niveau : j.niveau
+    sauverProgression(j.id, suivreReponse(chargerProgression(j.id), r, j, niveau, banque, new Date(), parcours !== 'revision'))
+    retenirQuestions({ [j.id]: [r.questionId] })
   }
   /** Garde les résultats de la partie dans l'historique de chaque joueur. */
   function enregistrer(
@@ -196,9 +212,14 @@ export default function App() {
       const avant = chargerProgression(partie.joueurId)
       const apres = ajouterPartie(avant, partie)
       const joueur = js.find(j => j.id === partie.joueurId)!
-      apres.revisions = planifier(avant.revisions, rs, joueur.id, jourLocal(new Date(date)))
-      apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
-      const medaille = (apres.quotidien?.medailles ?? 0) > (avant.quotidien?.medailles ?? 0)
+      // À distance, tout est enregistré à la fin. Sur cet appareil, `suivre` l'a déjà fait à chaque réponse.
+      const aDistance = parcours === 'enligne'
+      if (aDistance) {
+        apres.revisions = planifier(avant.revisions, rs, joueur.id, jourLocal(new Date(date)))
+        apres.quotidien = avancerDefi(avant.quotidien, partie, joueur.niveau, banque)
+      }
+      const medailles = aDistance ? avant.quotidien?.medailles : medaillesDebut.current[joueur.id]
+      const medaille = (apres.quotidien?.medailles ?? 0) > (medailles ?? 0)
       const { progression, nouveaux } = attribuerBadges(apres, date)
       sauverProgression(partie.joueurId, progression)
       gagnes[partie.joueurId] = { medaille, badges: nouveaux, ...deblocages(avant, progression) }
@@ -221,9 +242,6 @@ export default function App() {
   function terminer(rs: Reponse[]) {
     setReponses(rs)
     if (parcours === 'revision') {
-      const { id } = participants[0]
-      const p = chargerProgression(id)
-      sauverProgression(id, { ...p, revisions: planifier(p.revisions, rs, id, jourLocal(new Date())) })
       setRecord(null)
       setGains({})
       setEcran('fin')
@@ -333,7 +351,9 @@ export default function App() {
         <Survie key={partieId} joueur={participants[0]} banque={banque} lectureAuto={reglages.lectureAuto}
           onAccueil={retourAccueil} onRejouer={() => setPartieId(n => n + 1)} />
       )
-      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages} onFin={terminer} onQuitter={retourAccueil} />
+      return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages}
+        messageQuitter={parcours === 'revision' ? 'Tes réponses sont déjà enregistrées.' : 'Les points de cette partie seront perdus. Les erreurs à revoir et le défi du jour sont gardés.'}
+        onReponse={suivre} onFin={terminer} onQuitter={retourAccueil} />
     case 'enligne-choix':
       return (
         <ChoixEnLigne

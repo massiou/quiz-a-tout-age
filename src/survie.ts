@@ -1,6 +1,6 @@
 import { preparerTour, tirerQuestion, type Memoire, type Rng } from './game'
 import { THEMES } from './themes'
-import { attribuerBadges, deblocages, type Progression } from './recompenses'
+import { attribuerBadges, badge, deblocages, type Badge, type Progression } from './recompenses'
 import { planifier } from './revisions'
 import { jourLocal } from './quotidien'
 import type { Joueur, Niveau, Question, Reponse } from './types'
@@ -35,13 +35,19 @@ export function tourSurvie(banque: readonly Question[], joueur: Joueur, reponses
   return null
 }
 
-export function terminerSurvie(avant: Progression, joueur: Joueur, reponses: readonly Reponse[], date: Date) {
-  const { score } = bilanSurvie(joueur.niveau, reponses)
-  const meilleur = avant.survie?.record ?? 0
-  const { progression, nouveaux } = attribuerBadges({
+/** Après chaque réponse : le record, ses badges et les révisions restent acquis si la partie est quittée. */
+export function enregistrerSurvie(avant: Progression, joueur: Joueur, reponses: readonly Reponse[], date: Date): Progression {
+  const { score, vies } = bilanSurvie(joueur.niveau, reponses)
+  return attribuerBadges({
     ...avant,
-    survie: { parties: (avant.survie?.parties ?? 0) + 1, record: Math.max(meilleur, score) },
-    revisions: planifier(avant.revisions, reponses, joueur.id, jourLocal(date)),
-  }, date.toISOString())
-  return { progression, recordBattu: score > meilleur, gains: { badges: nouveaux, ...deblocages(avant, progression) } }
+    // Seule une partie menée jusqu'à la dernière vie compte comme terminée.
+    survie: { parties: (avant.survie?.parties ?? 0) + Number(vies === 0), record: Math.max(avant.survie?.record ?? 0, score) },
+    revisions: planifier(avant.revisions, reponses.slice(-1), joueur.id, jourLocal(date)),
+  }, date.toISOString()).progression
+}
+
+/** Ce que la partie a apporté, entre la progression de départ et celle de la dernière réponse. */
+export function resultatSurvie(debut: Progression, fin: Progression) {
+  const badges = Object.keys(fin.badges).filter(id => !debut.badges[id]).map(badge).filter((b): b is Badge => !!b)
+  return { recordBattu: (fin.survie?.record ?? 0) > (debut.survie?.record ?? 0), gains: { badges, ...deblocages(debut, fin) } }
 }
