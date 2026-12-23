@@ -9637,5 +9637,439 @@
     "explication": "Multiplier par 1,25 puis par 0,80 redonne 1 : une hausse et une baisse du même pourcentage ne se compensent pas.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-5-0225",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe est décrite par un point d'un cercle qui roule sans glisser sur une droite ?",
+    "choix": [
+      "La lemniscate",
+      "La cycloïde",
+      "La cardioïde",
+      "La chaînette"
+    ],
+    "reponse": 1,
+    "explication": "C'est la trajectoire d'un point fixé sur le pneu d'un vélo ; elle fascina Galilée, Pascal et Huygens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyclo%C3%AFde",
+    "verif": [
+      "roule sans glisser",
+      "droite"
+    ]
+  },
+  {
+    "id": "math-5-0226",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien anglais introduit en 1655 le symbole ∞ pour l'infini ?",
+    "choix": [
+      "William Oughtred",
+      "Isaac Newton",
+      "Thomas Harriot",
+      "John Wallis"
+    ],
+    "reponse": 3,
+    "explication": "On lui doit aussi une célèbre formule qui exprime π sous forme d'un produit infini.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Wallis",
+    "verif": [
+      "symbole de l'infini"
+    ]
+  },
+  {
+    "id": "math-5-0227",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays actuel a-t-on découvert l'os d'Ishango, un os gravé d'encoches vieux d'environ 20 000 ans ?",
+    "choix": [
+      "L'Égypte",
+      "L'Éthiopie",
+      "La République démocratique du Congo",
+      "L'Afrique du Sud"
+    ],
+    "reponse": 2,
+    "explication": "Ses séries d'encoches, trouvées près du lac Édouard, sont parfois vues comme l'une des plus anciennes traces de calcul.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Os_d'Ishango",
+    "verif": [
+      "République démocratique du Congo",
+      "entailles"
+    ]
+  },
+  {
+    "id": "math-5-0228",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que sont les « sangaku » japonais de l'époque d'Edo ?",
+    "choix": [
+      "Des tablettes de problèmes de géométrie",
+      "Des jeux de cartes numérotées",
+      "Des bouliers à quinze tiges",
+      "Des carrés magiques peints"
+    ],
+    "reponse": 0,
+    "explication": "Ces tablettes de bois joliment colorées étaient accrochées dans les temples et les sanctuaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sangaku",
+    "verif": [
+      "tablettes",
+      "géométri",
+      "temples"
+    ]
+  },
+  {
+    "id": "math-5-0229",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne russe obtient une chaire de professeur à l'université de Stockholm à la fin du XIXe siècle ?",
+    "choix": [
+      "Maria Agnesi",
+      "Sofia Kovalevskaïa",
+      "Emmy Noether",
+      "Olga Ladyjenskaïa"
+    ],
+    "reponse": 1,
+    "explication": "Elle reçut en 1888 le prix Bordin de l'Académie des sciences de Paris pour ses travaux sur la rotation d'un solide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sofia_Kovalevska%C3%AFa",
+    "verif": [
+      "Stockholm",
+      "prix Bordin"
+    ]
+  },
+  {
+    "id": "math-5-0230",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français acheta des milliers de fausses lettres historiques au faussaire Vrain-Lucas ?",
+    "choix": [
+      "Adrien-Marie Legendre",
+      "Gaspard Monge",
+      "Michel Chasles",
+      "Augustin Cauchy"
+    ],
+    "reponse": 2,
+    "explication": "Son nom reste attaché à la relation sur les vecteurs AB + BC = AC.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michel_Chasles",
+    "verif": [
+      "Vrain",
+      "faussaire"
+    ]
+  },
+  {
+    "id": "math-5-0231",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels points remarquables d'un triangle non équilatéral se trouvent toujours sur sa droite d'Euler ?",
+    "choix": [
+      "Le centre du cercle inscrit et les milieux des côtés",
+      "Les pieds des trois hauteurs",
+      "Les trois sommets",
+      "L'orthocentre, le centre de gravité et le centre du cercle circonscrit"
+    ],
+    "reponse": 3,
+    "explication": "Le centre de gravité est deux fois plus proche du centre du cercle circonscrit que de l'orthocentre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Droite_d'Euler",
+    "verif": [
+      "orthocentre",
+      "centre de gravité",
+      "cercle circonscrit"
+    ]
+  },
+  {
+    "id": "math-5-0232",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans un triangle, que permet de démontrer le théorème de Ceva ?",
+    "choix": [
+      "Que trois droites issues des sommets sont concourantes",
+      "Que deux triangles ont la même aire",
+      "Que deux côtés sont parallèles",
+      "Que le triangle est rectangle"
+    ],
+    "reponse": 0,
+    "explication": "L'Italien Giovanni Ceva l'a publié en 1678.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Ceva",
+    "verif": [
+      "concourantes",
+      "Giovanni Ceva"
+    ]
+  },
+  {
+    "id": "math-5-0233",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le théorème de Ptolémée relie les côtés et les diagonales de quel type de quadrilatère ?",
+    "choix": [
+      "Un quadrilatère à côtés tous égaux",
+      "Un quadrilatère inscrit dans un cercle",
+      "Un trapèze rectangle",
+      "Un quadrilatère à diagonales perpendiculaires"
+    ],
+    "reponse": 1,
+    "explication": "Le produit des diagonales y est égal à la somme des produits des côtés opposés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Ptol%C3%A9m%C3%A9e",
+    "verif": [
+      "inscri",
+      "diagonales"
+    ]
+  },
+  {
+    "id": "math-5-0234",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut un gogol (« googol » en anglais), nombre qui a inspiré le nom de Google ?",
+    "choix": [
+      "10 puissance 100",
+      "10 puissance 10",
+      "10 puissance 1 000",
+      "100 puissance 100"
+    ],
+    "reponse": 0,
+    "explication": "Le nom fut inventé par le jeune neveu du mathématicien Edward Kasner.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gogol_(nombre)",
+    "verif": [
+      "Kasner",
+      "neveu"
+    ]
+  },
+  {
+    "id": "math-5-0235",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel mathématicien italien doit-on les axiomes qui fondent l'arithmétique des entiers naturels, énoncés en 1889 ?",
+    "choix": [
+      "Tullio Levi-Civita",
+      "Bonaventura Cavalieri",
+      "Vito Volterra",
+      "Giuseppe Peano"
+    ],
+    "reponse": 3,
+    "explication": "Il a aussi construit une courbe continue qui remplit entièrement un carré, et inventé une langue internationale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giuseppe_Peano",
+    "verif": [
+      "axiomes",
+      "1889"
+    ]
+  },
+  {
+    "id": "math-5-0236",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien russe publia dès 1829 une géométrie où l'axiome des parallèles d'Euclide n'est plus vrai ?",
+    "choix": [
+      "Andreï Markov",
+      "Andreï Kolmogorov",
+      "Nikolaï Lobatchevski",
+      "Pafnouti Tchebychev"
+    ],
+    "reponse": 2,
+    "explication": "Le Hongrois János Bolyai fit la même découverte à la même époque, sans le connaître.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Lobatchevski",
+    "verif": [
+      "géométrie",
+      "Bolyai"
+    ]
+  },
+  {
+    "id": "math-5-0237",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien, médaillé Fields en 1966, a vécu retiré en Ariège, à Lasserre, jusqu'à sa mort en 2014 ?",
+    "choix": [
+      "Jean Leray",
+      "René Thom",
+      "Laurent Schwartz",
+      "Alexandre Grothendieck"
+    ],
+    "reponse": 3,
+    "explication": "Il a refondé la géométrie algébrique ; il refusa le prix Crafoord en 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexandre_Grothendieck",
+    "verif": [
+      "Lasserre",
+      "Crafoord",
+      "1966"
+    ]
+  },
+  {
+    "id": "math-5-0238",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est considéré comme l'inventeur du diagramme circulaire (« camembert »), publié en 1801 ?",
+    "choix": [
+      "Adolphe Quetelet",
+      "William Playfair",
+      "Charles Joseph Minard",
+      "Florence Nightingale"
+    ],
+    "reponse": 1,
+    "explication": "Cet Écossais, qui voulait rendre les chiffres de l'économie visibles d'un coup d'œil, inventa aussi le diagramme en barres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/William_Playfair",
+    "verif": [
+      "circulaire",
+      "1801"
+    ]
+  },
+  {
+    "id": "math-5-0239",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon le théorème de Brouwer, que possède toute application continue d'un disque fermé dans lui-même ?",
+    "choix": [
+      "Au moins un point fixe",
+      "Une dérivée en tout point",
+      "Au moins deux zéros",
+      "Une valeur maximale unique"
+    ],
+    "reponse": 0,
+    "explication": "Image classique : quand on remue doucement une tasse de café, un point de la surface se retrouve à sa place de départ.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_du_point_fixe_de_Brouwer",
+    "verif": [
+      "point fixe",
+      "café"
+    ]
+  },
+  {
+    "id": "math-5-0240",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'entiers de 1 à 100 sont divisibles par 3 ou par 5 ?",
+    "choix": [
+      "53",
+      "41",
+      "47",
+      "48"
+    ],
+    "reponse": 2,
+    "explication": "Il y a 33 multiples de 3 et 20 multiples de 5, moins les 6 multiples de 15 comptés deux fois : 33 + 20 − 6 = 47.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0241",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un cycliste monte un col à 10 km/h puis redescend par la même route à 40 km/h. Quelle est sa vitesse moyenne sur l'aller-retour ?",
+    "choix": [
+      "25 km/h",
+      "30 km/h",
+      "16 km/h",
+      "20 km/h"
+    ],
+    "reponse": 2,
+    "explication": "C'est la moyenne harmonique : pour 40 km de montée, 4 h, puis 1 h de descente, soit 80 km en 5 h.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0242",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de carrés, de toutes les tailles, peut-on compter sur un échiquier de 8 cases sur 8 ?",
+    "choix": [
+      "128",
+      "204",
+      "64",
+      "256"
+    ],
+    "reponse": 1,
+    "explication": "On additionne 8² + 7² + 6² + … + 1² = 204.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0243",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une boule est placée dans un cylindre qui la touche juste (même diamètre, même hauteur). Quelle fraction du volume du cylindre occupe-t-elle ?",
+    "choix": [
+      "1/2",
+      "π/4",
+      "3/4",
+      "2/3"
+    ],
+    "reponse": 3,
+    "explication": "4/3 πr³ divisé par 2πr³ donne 2/3 ; Archimède était si fier de ce résultat qu'il le voulut sur sa tombe.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0244",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fraction est égale au nombre 0,121212… (le motif 12 se répète à l'infini) ?",
+    "choix": [
+      "4/33",
+      "1/8",
+      "3/25",
+      "12/100"
+    ],
+    "reponse": 0,
+    "explication": "Si x = 0,1212…, alors 100x − x = 12, donc x = 12/99 = 4/33.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0245",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien vaut la somme infinie 1/3 + 1/9 + 1/27 + 1/81 + … ? (réponse en nombre décimal ou en fraction)",
+    "reponse": "1/2",
+    "variantes": [
+      "0,5",
+      "0.5",
+      "un demi",
+      "½"
+    ],
+    "explication": "C'est une série géométrique de raison 1/3 : (1/3) ÷ (1 − 1/3) = 1/2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0246",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le triangle de Sierpiński est une figure fractale obtenue en retirant sans cesse des triangles.",
+    "reponse": true,
+    "explication": "Il porte le nom du mathématicien polonais Wacław Sierpiński, qui l'a décrit en 1915.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triangle_de_Sierpi%C5%84ski",
+    "verif": [
+      "fractale",
+      "Wacław Sierpiński"
+    ]
   }
 ]

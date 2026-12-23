@@ -10645,5 +10645,487 @@
       "algèbre",
       "1854"
     ]
+  },
+  {
+    "id": "sci-5-0237",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À l'origine, que valait l'eau bouillante sur l'échelle de température imaginée par Anders Celsius en 1742 ?",
+    "choix": [
+      "212 degrés",
+      "100 degrés",
+      "80 degrés",
+      "0 degré"
+    ],
+    "reponse": 3,
+    "explication": "Dans la version du savant suédois, l'eau gelait à 100 et bouillait à 0 ; l'échelle fut inversée peu après.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anders_Celsius",
+    "verif": [
+      "1742",
+      "inversé"
+    ]
+  },
+  {
+    "id": "sci-5-0238",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant italien invente le baromètre à mercure en 1643 ?",
+    "choix": [
+      "Galilée",
+      "Evangelista Torricelli",
+      "Giovanni Cassini",
+      "Luigi Galvani"
+    ],
+    "reponse": 1,
+    "explication": "L'unité de pression « torr » lui rend hommage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Evangelista_Torricelli",
+    "verif": [
+      "baromètre",
+      "1643"
+    ]
+  },
+  {
+    "id": "sci-5-0239",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quels objets Otto von Guericke montre-t-il en 1654 la force de la pression atmosphérique ?",
+    "choix": [
+      "Deux hémisphères métalliques vidés de leur air",
+      "Une cloche de verre et une bougie",
+      "Deux ballons gonflés d'hydrogène",
+      "Un pendule et un aimant"
+    ],
+    "reponse": 0,
+    "explication": "Deux attelages de chevaux ne parvinrent pas à séparer ces « hémisphères de Magdebourg ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9misph%C3%A8res_de_Magdebourg",
+    "verif": [
+      "Otto von Guericke",
+      "1654",
+      "chevaux"
+    ]
+  },
+  {
+    "id": "sci-5-0240",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En étudiant quelle substance l'alchimiste Hennig Brand découvre-t-il le phosphore en 1669 ?",
+    "choix": [
+      "La cendre de bois",
+      "Le lait",
+      "L'urine",
+      "Le sang"
+    ],
+    "reponse": 2,
+    "explication": "Il cherchait la pierre philosophale ; le nom de l'élément signifie « porteur de lumière ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phosphore",
+    "verif": [
+      "urine",
+      "Brand",
+      "1669"
+    ]
+  },
+  {
+    "id": "sci-5-0241",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique tire son nom de Hafnia, le nom latin de Copenhague ?",
+    "choix": [
+      "Le thulium",
+      "Le hassium",
+      "Le hafnium",
+      "Le holmium"
+    ],
+    "reponse": 2,
+    "explication": "Il fut découvert dans la capitale danoise en 1923 par Dirk Coster et George de Hevesy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hafnium",
+    "verif": [
+      "Copenhague",
+      "1923"
+    ]
+  },
+  {
+    "id": "sci-5-0242",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "L'yttrium, le terbium, l'erbium et l'ytterbium doivent leur nom à un même village. Dans quel pays se trouve-t-il ?",
+    "choix": [
+      "En Allemagne",
+      "En Finlande",
+      "En Norvège",
+      "En Suède"
+    ],
+    "reponse": 3,
+    "explication": "La carrière d'Ytterby, près de Stockholm, a livré des minéraux riches en éléments alors inconnus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ytterby",
+    "verif": [
+      "Suède",
+      "yttrium",
+      "erbium"
+    ]
+  },
+  {
+    "id": "sci-5-0243",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En travaillant sur quelles matières Bernard Courtois découvre-t-il l'iode en 1811 ?",
+    "choix": [
+      "Des coquilles d'huîtres",
+      "Des cendres d'algues",
+      "Des os de baleine",
+      "Des écorces de saule"
+    ],
+    "reponse": 1,
+    "explication": "Le nom de l'élément vient d'un mot grec qui signifie « violet », couleur de sa vapeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iode",
+    "verif": [
+      "Courtois",
+      "1811",
+      "algues",
+      "violet"
+    ]
+  },
+  {
+    "id": "sci-5-0244",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Saturne, marquée par l'immense cratère Herschel, ressemble à l'Étoile noire de Star Wars ?",
+    "choix": [
+      "Mimas",
+      "Rhéa",
+      "Japet",
+      "Dioné"
+    ],
+    "reponse": 0,
+    "explication": "Le cratère mesure environ un tiers du diamètre de la lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mimas_(lune)",
+    "verif": [
+      "Herschel",
+      "Étoile noire"
+    ]
+  },
+  {
+    "id": "sci-5-0245",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Autour de quelle planète tourne la lune Miranda, au relief spectaculairement accidenté ?",
+    "choix": [
+      "Jupiter",
+      "Neptune",
+      "Uranus",
+      "Saturne"
+    ],
+    "reponse": 2,
+    "explication": "Elle porte le nom d'un personnage de « La Tempête » de Shakespeare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miranda_(lune)",
+    "verif": [
+      "Uranus",
+      "Shakespeare"
+    ]
+  },
+  {
+    "id": "sci-5-0246",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En mesurant la rotation des galaxies, l'astronome américaine Vera Rubin a apporté un argument majeur en faveur de quoi ?",
+    "choix": [
+      "La matière noire",
+      "L'existence de l'éther",
+      "Les trous blancs",
+      "La vie extraterrestre"
+    ],
+    "reponse": 0,
+    "explication": "Les étoiles des bords tournent trop vite pour la seule masse visible des galaxies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vera_Rubin",
+    "verif": [
+      "matière noire",
+      "rotation"
+    ]
+  },
+  {
+    "id": "sci-5-0247",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a démontré Cecilia Payne dans sa thèse d'astronomie de 1925 ?",
+    "choix": [
+      "Que Pluton est une planète double",
+      "Que l'Univers est en expansion",
+      "Que la Lune s'éloigne de la Terre",
+      "Que les étoiles sont surtout faites d'hydrogène et d'hélium"
+    ],
+    "reponse": 3,
+    "explication": "Son résultat, d'abord jugé invraisemblable, fut confirmé quelques années plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+    "verif": [
+      "hydrogène",
+      "hélium",
+      "1925"
+    ]
+  },
+  {
+    "id": "sci-5-0248",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le nom du duodénum, la première partie de l'intestin grêle ?",
+    "choix": [
+      "De ses douze plis",
+      "De sa longueur d'environ douze doigts",
+      "De ses deux couches de muscles",
+      "De sa forme de dodécagone"
+    ],
+    "reponse": 1,
+    "explication": "Le latin médical « duodenum digitorum » se traduit par « de douze doigts ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Duod%C3%A9num",
+    "verif": [
+      "douze"
+    ]
+  },
+  {
+    "id": "sci-5-0249",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que mesure-t-on en candelas ?",
+    "choix": [
+      "Le flux magnétique",
+      "La pression acoustique",
+      "La quantité de matière",
+      "L'intensité lumineuse"
+    ],
+    "reponse": 3,
+    "explication": "C'est l'une des sept unités de base du Système international ; une bougie ordinaire émet environ une candela.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Candela",
+    "verif": [
+      "intensité lumineuse",
+      "Système international"
+    ]
+  },
+  {
+    "id": "sci-5-0250",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle vitamine le manque provoque-t-il la pellagre ?",
+    "choix": [
+      "La vitamine A",
+      "La vitamine E",
+      "La vitamine B3",
+      "La vitamine B12"
+    ],
+    "reponse": 2,
+    "explication": "Cette maladie du manque de niacine, l'autre nom de cette vitamine, touchait des populations nourries presque uniquement de maïs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pellagre",
+    "verif": [
+      "niacine",
+      "maïs"
+    ]
+  },
+  {
+    "id": "sci-5-0251",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que Douglas Engelbart a mis au point dans les années 1960 au Stanford Research Institute ?",
+    "choix": [
+      "Le microprocesseur",
+      "La souris d'ordinateur",
+      "L'imprimante laser",
+      "La disquette"
+    ],
+    "reponse": 1,
+    "explication": "Le premier modèle était un petit boîtier de bois ; Engelbart le présenta au public en 1968.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Douglas_Engelbart",
+    "verif": [
+      "souris",
+      "1968"
+    ]
+  },
+  {
+    "id": "sci-5-0252",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle célèbre actrice de Hollywood a breveté en 1942 un système de transmission radio à saut de fréquence ?",
+    "choix": [
+      "Hedy Lamarr",
+      "Marlene Dietrich",
+      "Greta Garbo",
+      "Ingrid Bergman"
+    ],
+    "reponse": 0,
+    "explication": "Elle l'avait conçu avec le compositeur George Antheil pour guider les torpilles sans brouillage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hedy_Lamarr",
+    "verif": [
+      "Antheil",
+      "torpilles",
+      "1942"
+    ]
+  },
+  {
+    "id": "sci-5-0253",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel procédé, découvert par Charles Goodyear en 1839, rend le caoutchouc élastique et résistant ?",
+    "choix": [
+      "La galvanisation",
+      "L'électrolyse",
+      "La pasteurisation",
+      "La vulcanisation"
+    ],
+    "reponse": 3,
+    "explication": "On chauffe le caoutchouc avec du soufre ; Goodyear, lui, mourut couvert de dettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Goodyear",
+    "verif": [
+      "vulcanisation",
+      "soufre",
+      "1839"
+    ]
+  },
+  {
+    "id": "sci-5-0254",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fibre très résistante la chimiste Stephanie Kwolek invente-t-elle chez DuPont dans les années 1960 ?",
+    "choix": [
+      "Le Lycra",
+      "Le Kevlar",
+      "Le Gore-Tex",
+      "Le Nylon"
+    ],
+    "reponse": 1,
+    "explication": "On en fait notamment des gilets pare-balles, des casques et des câbles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stephanie_Kwolek",
+    "verif": [
+      "Kevlar",
+      "DuPont"
+    ]
+  },
+  {
+    "id": "sci-5-0255",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle côte anglaise Mary Anning a-t-elle découvert ses célèbres fossiles de reptiles marins au XIXe siècle ?",
+    "choix": [
+      "À Lyme Regis, dans le Dorset",
+      "À Brighton, dans le Sussex",
+      "À Whitby, dans le Yorkshire",
+      "À Douvres, dans le Kent"
+    ],
+    "reponse": 0,
+    "explication": "Elle n'avait qu'une douzaine d'années lors de la découverte de son premier ichtyosaure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mary_Anning",
+    "verif": [
+      "Lyme Regis",
+      "ichtyosaure"
+    ]
+  },
+  {
+    "id": "sci-5-0256",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays s'étendent les trapps du Deccan, immenses coulées de basalte de la fin du Crétacé ?",
+    "choix": [
+      "L'Éthiopie",
+      "Le Brésil",
+      "L'Inde",
+      "La Russie"
+    ],
+    "reponse": 2,
+    "explication": "Ces éruptions géantes sont l'une des causes proposées à la disparition des dinosaures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trapps_du_Deccan",
+    "verif": [
+      "Inde",
+      "Crétacé"
+    ]
+  },
+  {
+    "id": "sci-5-0257",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène explique la couleur bleue du ciel ?",
+    "choix": [
+      "L'effet Doppler",
+      "La réfraction totale",
+      "L'effet Joule",
+      "La diffusion Rayleigh"
+    ],
+    "reponse": 3,
+    "explication": "Les molécules de l'air dispersent bien plus la lumière bleue, de courte longueur d'onde, que la rouge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diffusion_Rayleigh",
+    "verif": [
+      "bleu",
+      "ciel"
+    ]
+  },
+  {
+    "id": "sci-5-0258",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle roche métamorphique, chère aux sculpteurs, provient de la transformation du calcaire ?",
+    "reponse": "Marbre",
+    "variantes": [
+      "le marbre",
+      "du marbre"
+    ],
+    "explication": "Les carrières de Carrare, en Toscane, sont exploitées depuis l'Antiquité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marbre",
+    "verif": [
+      "métamorphique",
+      "calcaire",
+      "Carrare"
+    ]
+  },
+  {
+    "id": "sci-5-0259",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Une adresse IPv4 est codée sur 32 bits.",
+    "reponse": true,
+    "explication": "Cela donne environ 4,3 milliards d'adresses, trop peu pour tous les appareils ; IPv6 en utilise 128.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/IPv4",
+    "verif": [
+      "32 bits"
+    ]
   }
 ]

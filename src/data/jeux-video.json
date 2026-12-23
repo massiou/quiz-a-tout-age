@@ -6608,5 +6608,467 @@
       "Infocom",
       "MIT"
     ]
+  },
+  {
+    "id": "jv-5-0178",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de colosses faut-il affronter dans « Shadow of the Colossus » ?",
+    "choix": [
+      "16",
+      "8",
+      "12",
+      "24"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu, sorti en 2005 sur PlayStation 2, ne contient aucun autre ennemi que ces géants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shadow_of_the_Colossus",
+    "verif": [
+      "seize",
+      "2005"
+    ]
+  },
+  {
+    "id": "jv-5-0179",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu met en scène Manny Calavera, agent de voyages au pays des morts ?",
+    "choix": [
+      "Psychonauts",
+      "Grim Fandango",
+      "Sam and Max: Hit the Road",
+      "Full Throttle"
+    ],
+    "reponse": 1,
+    "explication": "Imaginé par Tim Schafer en 1998, il mêle folklore mexicain et ambiance de film noir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grim_Fandango",
+    "verif": [
+      "Calavera",
+      "agent de voyage",
+      "Tim Schafer"
+    ]
+  },
+  {
+    "id": "jv-5-0180",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console, sortie en 1976, est la première à utiliser des cartouches de jeu interchangeables contenant de la mémoire morte ?",
+    "choix": [
+      "La Magnavox Odyssey",
+      "L'Atari 2600",
+      "Le Channel F de Fairchild",
+      "L'Intellivision"
+    ],
+    "reponse": 2,
+    "explication": "L'ingénieur Jerry Lawson, l'un des premiers Noirs américains de cette industrie, dirigea sa conception.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Channel_F",
+    "verif": [
+      "1976",
+      "cartouche",
+      "Fairchild"
+    ]
+  },
+  {
+    "id": "jv-5-0181",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fabricant de jouets a lancé la console Intellivision en 1979 ?",
+    "choix": [
+      "Bandai",
+      "Hasbro",
+      "Coleco",
+      "Mattel"
+    ],
+    "reponse": 3,
+    "explication": "Ses manettes avaient un pavé numérique et un disque directionnel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Intellivision",
+    "verif": [
+      "Mattel",
+      "1979"
+    ]
+  },
+  {
+    "id": "jv-5-0182",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel inventeur britannique est à l'origine de l'ordinateur ZX Spectrum, sorti en 1982 ?",
+    "choix": [
+      "Clive Sinclair",
+      "Jack Tramiel",
+      "Alan Sugar",
+      "Peter Molyneux"
+    ],
+    "reponse": 0,
+    "explication": "Bon marché, avec des touches en caoutchouc, il lança toute une génération de créateurs de jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ZX_Spectrum",
+    "verif": [
+      "Sinclair",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0183",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu spatial de 1984, conçu par David Braben et Ian Bell, propose huit galaxies à explorer ?",
+    "choix": [
+      "Asteroids",
+      "Elite",
+      "Wing Commander",
+      "Star Raiders"
+    ],
+    "reponse": 1,
+    "explication": "Les galaxies étaient calculées par une formule, car l'ordinateur n'avait que quelques dizaines de kilooctets de mémoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Elite_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Braben",
+      "Ian Bell",
+      "1984"
+    ]
+  },
+  {
+    "id": "jv-5-0184",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu de 1986 le code Konami (haut, haut, bas, bas, gauche, droite…) apparaît-il pour la première fois ?",
+    "choix": [
+      "Castlevania",
+      "Contra",
+      "Frogger",
+      "Gradius"
+    ],
+    "reponse": 3,
+    "explication": "Kazuhisa Hashimoto l'avait ajouté parce qu'il trouvait le jeu trop difficile à tester.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Code_Konami",
+    "verif": [
+      "Gradius",
+      "Hashimoto",
+      "1986"
+    ]
+  },
+  {
+    "id": "jv-5-0185",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur de bande dessinée belge a créé les jeux d'aventure « Syberia » ?",
+    "choix": [
+      "Jean Van Hamme",
+      "François Schuiten",
+      "Benoît Sokal",
+      "Hergé"
+    ],
+    "reponse": 2,
+    "explication": "L'héroïne, Kate Walker, y part à la recherche d'un génial inventeur d'automates ; Sokal est aussi le père de l'inspecteur Canardo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syberia",
+    "verif": [
+      "Benoît Sokal",
+      "Kate Walker"
+    ]
+  },
+  {
+    "id": "jv-5-0186",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien français a composé le morceau « Ethnicolor », dont un extrait ouvre le jeu « L'Arche du Captain Blood » (1988) ?",
+    "choix": [
+      "Vangelis",
+      "Michel Polnareff",
+      "Laurent Voulzy",
+      "Jean-Michel Jarre"
+    ],
+    "reponse": 3,
+    "explication": "Dans ce jeu, on dialogue avec des extraterrestres à l'aide d'un langage d'icônes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Arche_du_Captain_Blood",
+    "verif": [
+      "Ethnicolor",
+      "Jean Michel Jarre"
+    ]
+  },
+  {
+    "id": "jv-5-0187",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se déroule « Firewatch », dont le héros surveille les incendies depuis une tour de guet ?",
+    "choix": [
+      "Dans les Alpes suisses",
+      "Dans une forêt du Wyoming",
+      "Dans le bush australien",
+      "Dans la taïga de Sibérie"
+    ],
+    "reponse": 1,
+    "explication": "Henry n'est relié à sa responsable, Delilah, que par un talkie-walkie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Firewatch",
+    "verif": [
+      "Wyoming",
+      "Delilah"
+    ]
+  },
+  {
+    "id": "jv-5-0188",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio danois a créé les jeux « Limbo » et « Inside » ?",
+    "choix": [
+      "Playdead",
+      "Mojang",
+      "IO Interactive",
+      "Remedy"
+    ],
+    "reponse": 0,
+    "explication": "« Limbo », sorti en 2010, frappe par son univers en noir et blanc et ses silhouettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limbo_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Playdead",
+      "danois",
+      "2010"
+    ]
+  },
+  {
+    "id": "jv-5-0189",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel romancier a participé à la création de l'univers d'« Elden Ring », sorti en 2022 ?",
+    "choix": [
+      "Stephen King",
+      "Andrzej Sapkowski",
+      "George R. R. Martin",
+      "Terry Pratchett"
+    ],
+    "reponse": 2,
+    "explication": "Il a écrit le passé mythique de l'Entre-terre, sur une idée de Hidetaka Miyazaki, du studio FromSoftware.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Elden_Ring",
+    "verif": [
+      "George R. R. Martin",
+      "Miyazaki",
+      "2022"
+    ]
+  },
+  {
+    "id": "jv-5-0190",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier du personnage que l'on incarne dans « Return of the Obra Dinn », jeu d'enquête de 2018 ?",
+    "choix": [
+      "Expert en assurances",
+      "Détective privé",
+      "Capitaine de navire",
+      "Médecin de bord"
+    ],
+    "reponse": 0,
+    "explication": "Il doit découvrir le sort des soixante personnes d'un navire marchand grâce à une montre magique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Return_of_the_Obra_Dinn",
+    "verif": [
+      "assurance",
+      "2018"
+    ]
+  },
+  {
+    "id": "jv-5-0191",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel combattant de « Street Fighter II » vient d'Inde et peut allonger ses bras et ses jambes ?",
+    "choix": [
+      "Blanka",
+      "Zangief",
+      "Vega",
+      "Dhalsim"
+    ],
+    "reponse": 3,
+    "explication": "Ce maître du yoga pacifiste sait aussi cracher du feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dhalsim",
+    "verif": [
+      "Inde",
+      "yoga"
+    ]
+  },
+  {
+    "id": "jv-5-0192",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio texan a créé la série « Age of Empires » ?",
+    "choix": [
+      "Firaxis Games",
+      "Ensemble Studios",
+      "Westwood Studios",
+      "Blizzard Entertainment"
+    ],
+    "reponse": 1,
+    "explication": "Le premier épisode, paru en 1997, mène de l'âge de la pierre à l'âge du fer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Age_of_Empires",
+    "verif": [
+      "Ensemble Studios",
+      "1997"
+    ]
+  },
+  {
+    "id": "jv-5-0193",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel jeu d'arcade d'Atari le futur cofondateur d'Apple Steve Wozniak a-t-il contribué en 1975 ?",
+    "choix": [
+      "Missile Command",
+      "Centipede",
+      "Breakout",
+      "Asteroids"
+    ],
+    "reponse": 2,
+    "explication": "Steve Jobs lui avait demandé de réduire le nombre de composants du circuit, en quelques jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Breakout_(jeu_vid%C3%A9o,_1976)",
+    "verif": [
+      "Wozniak",
+      "Jobs"
+    ]
+  },
+  {
+    "id": "jv-5-0194",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment contrôle-t-on le jeu d'arcade « Dance Dance Revolution », sorti en 1998 ?",
+    "choix": [
+      "Avec une caméra",
+      "Avec les pieds, sur un tapis de flèches",
+      "Avec un micro",
+      "Avec une guitare en plastique"
+    ],
+    "reponse": 1,
+    "explication": "Édité par Konami, il fit danser les joueurs du monde entier et inspira des compétitions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dance_Dance_Revolution",
+    "verif": [
+      "Konami",
+      "pieds",
+      "flèches"
+    ]
+  },
+  {
+    "id": "jv-5-0195",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel jeu d'aventure « Day of the Tentacle », sorti en 1993, est-il la suite ?",
+    "choix": [
+      "Maniac Mansion",
+      "Zak McKracken",
+      "The Secret of Monkey Island",
+      "Sam and Max: Hit the Road"
+    ],
+    "reponse": 0,
+    "explication": "Trois amis y sont séparés entre le passé, le présent et l'avenir, et s'échangent des objets à travers le temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Day_of_the_Tentacle",
+    "verif": [
+      "Maniac Mansion",
+      "1993"
+    ]
+  },
+  {
+    "id": "jv-5-0196",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage de Fez, jeu de 2012, découvre que son monde en deux dimensions en cache une troisième ?",
+    "choix": [
+      "Tim",
+      "Ori",
+      "Gomez",
+      "Quote"
+    ],
+    "reponse": 2,
+    "explication": "Il suffit de faire tourner le décor d'un quart de tour pour trouver de nouveaux chemins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fez_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Gomez",
+      "2012"
+    ]
+  },
+  {
+    "id": "jv-5-0197",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio français a créé Adibou, personnage de logiciels éducatifs apparu au début des années 1990 ?",
+    "choix": [
+      "Cryo Interactive",
+      "Delphine Software",
+      "Infogrames",
+      "Coktel Vision"
+    ],
+    "reponse": 3,
+    "explication": "Le même studio, fondé par Roland Oskian, a aussi produit la série d'aventure « Gobliiins ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adibou",
+    "verif": [
+      "Coktel"
+    ]
+  },
+  {
+    "id": "jv-5-0198",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle console portable de Nintendo, sortie en 2001, succède à la Game Boy Color ?",
+    "reponse": "Game Boy Advance",
+    "variantes": [
+      "GBA",
+      "la Game Boy Advance",
+      "gameboy advance"
+    ],
+    "explication": "Son processeur 32 bits permettait des jeux dignes de la Super Nintendo ; elle lisait aussi les anciennes cartouches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Boy_Advance",
+    "verif": [
+      "2001",
+      "32 bits"
+    ]
+  },
+  {
+    "id": "jv-5-0199",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le jeu « Crazy Taxi » a été créé par Sega.",
+    "reponse": true,
+    "explication": "Sorti en arcade en 1999, il demande de conduire ses clients à destination le plus vite possible, puis il fut adapté sur Dreamcast.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crazy_Taxi",
+    "verif": [
+      "Sega",
+      "1999",
+      "Dreamcast"
+    ]
   }
 ]

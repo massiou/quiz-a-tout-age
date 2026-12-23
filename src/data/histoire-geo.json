@@ -8955,5 +8955,488 @@
       "Deir el-Bahari",
       "Pount"
     ]
+  },
+  {
+    "id": "geo-5-0211",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la bataille de Poltava, en 1709, quel roi est vaincu par le tsar Pierre le Grand ?",
+    "choix": [
+      "Frédéric IV de Danemark",
+      "Gustave II Adolphe de Suède",
+      "Charles XII de Suède",
+      "Auguste II de Pologne"
+    ],
+    "reponse": 2,
+    "explication": "Cette défaite marque le déclin de la Suède et la montée de la Russie ; le roi se réfugia chez les Ottomans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poltava",
+    "verif": [
+      "Charles XII",
+      "1709"
+    ]
+  },
+  {
+    "id": "geo-5-0212",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays perd environ les deux tiers de son territoire par le traité de Trianon, en 1920 ?",
+    "choix": [
+      "La Hongrie",
+      "L'Autriche",
+      "La Turquie",
+      "La Bulgarie"
+    ],
+    "reponse": 0,
+    "explication": "Des régions furent attribuées à la Roumanie, à la Tchécoslovaquie et au futur royaume de Yougoslavie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Trianon",
+    "verif": [
+      "Hongrie",
+      "1920",
+      "deux tiers"
+    ]
+  },
+  {
+    "id": "geo-5-0213",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi d'Angleterre meurt à la bataille de Bosworth, en 1485 ?",
+    "choix": [
+      "Édouard IV",
+      "Richard III",
+      "Richard II",
+      "Henri VI"
+    ],
+    "reponse": 1,
+    "explication": "Son vainqueur, Henri Tudor, devint Henri VII ; les restes du roi furent retrouvés sous un parking de Leicester en 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Bosworth",
+    "verif": [
+      "Richard III",
+      "1485"
+    ]
+  },
+  {
+    "id": "geo-5-0214",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fonde l'empire du Mali au XIIIe siècle, après sa victoire de Kirina ?",
+    "choix": [
+      "Mansa Moussa",
+      "Sonni Ali Ber",
+      "Askia Mohammed",
+      "Soundiata Keïta"
+    ],
+    "reponse": 3,
+    "explication": "Son histoire est transmise par les griots dans une grande épopée mandingue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Soundiata_Ke%C3%AFta",
+    "verif": [
+      "Kirina",
+      "empire du Mali"
+    ]
+  },
+  {
+    "id": "geo-5-0215",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né le grand voyageur Ibn Battûta, en 1304 ?",
+    "choix": [
+      "Tunis",
+      "Grenade",
+      "Le Caire",
+      "Tanger"
+    ],
+    "reponse": 3,
+    "explication": "Il parcourut environ 120 000 km, jusqu'en Inde et en Chine, et dicta le récit de ses voyages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ibn_Batt%C3%BBta",
+    "verif": [
+      "Tanger",
+      "1304"
+    ]
+  },
+  {
+    "id": "geo-5-0216",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se dresse Borobudur, le plus grand monument bouddhiste du monde ?",
+    "choix": [
+      "Java",
+      "Sumatra",
+      "Ceylan",
+      "Bali"
+    ],
+    "reponse": 0,
+    "explication": "Bâti vers le IXe siècle, il fut longtemps enfoui sous la végétation et les cendres volcaniques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Borobudur",
+    "verif": [
+      "Java",
+      "bouddhi"
+    ]
+  },
+  {
+    "id": "geo-5-0217",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La crise de Fachoda, en 1898, oppose la France au Royaume-Uni à propos d'un poste situé dans quel pays actuel ?",
+    "choix": [
+      "L'Égypte",
+      "L'Ouganda",
+      "Le Soudan du Sud",
+      "Le Tchad"
+    ],
+    "reponse": 2,
+    "explication": "La mission du capitaine Marchand dut se retirer devant les troupes de Kitchener.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crise_de_Fachoda",
+    "verif": [
+      "Soudan du Sud",
+      "Marchand",
+      "Kitchener"
+    ]
+  },
+  {
+    "id": "geo-5-0218",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand lac entièrement situé en Europe ?",
+    "choix": [
+      "Le lac Vänern",
+      "Le lac Ladoga",
+      "Le lac Onega",
+      "Le lac Balaton"
+    ],
+    "reponse": 1,
+    "explication": "Il s'étend près de Saint-Pétersbourg ; gelé, il servit de « route de la vie » pendant le siège de Leningrad.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Ladoga",
+    "verif": [
+      "Plus grande étendue lacustre du continent européen"
+    ]
+  },
+  {
+    "id": "geo-5-0219",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles mers sont reliées par le détroit des Dardanelles ?",
+    "choix": [
+      "La mer Égée et la mer de Marmara",
+      "La mer Noire et la mer d'Azov",
+      "La mer Noire et la mer de Marmara",
+      "La mer Égée et la mer Ionienne"
+    ],
+    "reponse": 0,
+    "explication": "Les Grecs de l'Antiquité l'appelaient l'Hellespont.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dardanelles",
+    "verif": [
+      "mer Égée",
+      "mer de Marmara",
+      "Hellespont"
+    ]
+  },
+  {
+    "id": "geo-5-0220",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays Port Moresby est-elle la capitale ?",
+    "choix": [
+      "Les Îles Salomon",
+      "Le Vanuatu",
+      "Les Fidji",
+      "La Papouasie-Nouvelle-Guinée"
+    ],
+    "reponse": 3,
+    "explication": "Dans ce pays très varié, on parle plus de 800 langues différentes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Port_Moresby",
+    "verif": [
+      "Papouasie-Nouvelle-Guinée",
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-5-0221",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Tadjikistan ?",
+    "choix": [
+      "Samarcande",
+      "Douchanbé",
+      "Tachkent",
+      "Almaty"
+    ],
+    "reponse": 1,
+    "explication": "Son nom signifie « lundi » en persan, car un marché s'y tenait ce jour-là.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Douchanb%C3%A9",
+    "verif": [
+      "Tadjikistan",
+      "lundi"
+    ]
+  },
+  {
+    "id": "geo-5-0222",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sommet a son point culminant plus éloigné du centre de la Terre que celui de l'Everest ?",
+    "choix": [
+      "L'Aconcagua",
+      "Le mont Blanc",
+      "Le Chimborazo",
+      "Le mont McKinley"
+    ],
+    "reponse": 2,
+    "explication": "Ce volcan d'Équateur profite du renflement de la Terre à l'équateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chimborazo_(volcan)",
+    "verif": [
+      "Équateur",
+      "centre de la Terre"
+    ]
+  },
+  {
+    "id": "geo-5-0223",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel navigateur néerlandais aborde l'île de Pâques en 1722, le jour de Pâques ?",
+    "choix": [
+      "Willem Janszoon",
+      "Willem Barents",
+      "Abel Tasman",
+      "Jacob Roggeveen"
+    ],
+    "reponse": 3,
+    "explication": "L'île, connue pour ses statues moaï, appartient aujourd'hui au Chili.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques",
+    "verif": [
+      "Roggeveen",
+      "1722",
+      "Chili"
+    ]
+  },
+  {
+    "id": "geo-5-0224",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays appartient l'archipel du Svalbard, dont la principale ville est Longyearbyen ?",
+    "choix": [
+      "La Norvège",
+      "La Russie",
+      "Le Danemark",
+      "L'Islande"
+    ],
+    "reponse": 0,
+    "explication": "Le traité de 1920 reconnaît cette souveraineté tout en laissant d'autres pays y exploiter les ressources.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Svalbard",
+    "verif": [
+      "Norvège",
+      "Longyearbyen"
+    ]
+  },
+  {
+    "id": "geo-5-0225",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peuple de l'Antiquité est uni par Cyrus le Grand, fondateur de l'Empire achéménide ?",
+    "choix": [
+      "Les Assyriens",
+      "Les Parthes",
+      "Les Perses",
+      "Les Hittites"
+    ],
+    "reponse": 2,
+    "explication": "En 539 av. J.-C., il s'empara de Babylone ; son tombeau se trouve à Pasargades.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyrus_le_Grand",
+    "verif": [
+      "Perse",
+      "achéménide",
+      "Pasargades"
+    ]
+  },
+  {
+    "id": "geo-5-0226",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur romain met en place la tétrarchie, un gouvernement à quatre, à la fin du IIIe siècle ?",
+    "choix": [
+      "Constantin",
+      "Dioclétien",
+      "Trajan",
+      "Aurélien"
+    ],
+    "reponse": 1,
+    "explication": "Il abdiqua en 305 et se retira dans son palais de Split, en Croatie actuelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diocl%C3%A9tien",
+    "verif": [
+      "tétrarchie",
+      "305",
+      "Split"
+    ]
+  },
+  {
+    "id": "geo-5-0227",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle cité Zénobie, qui défia Rome au IIIe siècle, était-elle la reine ?",
+    "choix": [
+      "Palmyre",
+      "Antioche",
+      "Carthage",
+      "Pétra"
+    ],
+    "reponse": 0,
+    "explication": "L'empereur Aurélien la vainquit en 272 et la conduisit à Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Septimia_Bathzabbai_Z%C3%A9nobie",
+    "verif": [
+      "Palmyre",
+      "Aurélien"
+    ]
+  },
+  {
+    "id": "geo-5-0228",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de France est fait prisonnier par les Anglais à la bataille de Poitiers, en 1356 ?",
+    "choix": [
+      "Philippe VI",
+      "Charles V",
+      "Charles VI",
+      "Jean II le Bon"
+    ],
+    "reponse": 3,
+    "explication": "Son fils Philippe, 14 ans, serait resté à ses côtés en criant « Père, gardez-vous à droite ! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(1356)",
+    "verif": [
+      "Jean II",
+      "1356"
+    ]
+  },
+  {
+    "id": "geo-5-0229",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le nom du Burkina Faso avant 1984 ?",
+    "choix": [
+      "Oubangui-Chari",
+      "Haute-Volta",
+      "Dahomey",
+      "Soudan français"
+    ],
+    "reponse": 1,
+    "explication": "Le nouveau nom, choisi sous Thomas Sankara, signifie à peu près « pays des hommes intègres ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Burkina_Faso",
+    "verif": [
+      "Haute-Volta",
+      "1984",
+      "intègres"
+    ]
+  },
+  {
+    "id": "geo-5-0230",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le premier pays à accorder le droit de vote aux femmes à l'échelle nationale, en 1893 ?",
+    "choix": [
+      "La Finlande",
+      "L'Australie",
+      "La Nouvelle-Zélande",
+      "La Norvège"
+    ],
+    "reponse": 2,
+    "explication": "La militante Kate Sheppard y avait mené une grande campagne de pétitions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kate_Sheppard",
+    "verif": [
+      "Nouvelle-Zélande",
+      "1893"
+    ]
+  },
+  {
+    "id": "geo-5-0231",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve, dont le bassin couvre une grande partie du pays, est la principale voie navigable de la Birmanie ?",
+    "choix": [
+      "Le Chao Phraya",
+      "L'Irrawaddy",
+      "Le fleuve Rouge",
+      "Le Brahmapoutre"
+    ],
+    "reponse": 1,
+    "explication": "Il passe par Mandalay et l'ancienne capitale Bagan avant de former un vaste delta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Irrawaddy",
+    "verif": [
+      "Birmanie",
+      "Mandalay",
+      "Bagan"
+    ]
+  },
+  {
+    "id": "geo-5-0232",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle ville portuaire de Crimée, assiégée pendant près d'un an, est prise par les Franco-Britanniques en septembre 1855 ?",
+    "reponse": "Sébastopol",
+    "variantes": [
+      "Sebastopol",
+      "Sévastopol"
+    ],
+    "explication": "La prise de la tour Malakoff par le général Mac Mahon fut décisive.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_S%C3%A9bastopol_(1854-1855)",
+    "verif": [
+      "Sébastopol",
+      "Malakoff",
+      "1855"
+    ]
+  },
+  {
+    "id": "geo-5-0233",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'archipel de Tristan da Cunha, dans l'Atlantique Sud, est un territoire portugais.",
+    "reponse": false,
+    "explication": "Il porte le nom d'un navigateur portugais, mais il est britannique ; c'est l'une des terres habitées les plus isolées du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_da_Cunha_(archipel)",
+    "verif": [
+      "britannique",
+      "portugais"
+    ]
   }
 ]

@@ -8745,5 +8745,466 @@
       "numbat",
       "termites"
     ]
+  },
+  {
+    "id": "nat-5-0209",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité rend le binturong, mammifère d'Asie du Sud-Est, facile à reconnaître à l'odeur ?",
+    "choix": [
+      "Il sent le poisson",
+      "Il sent le pop-corn",
+      "Il sent la vanille",
+      "Il sent la menthe"
+    ],
+    "reponse": 1,
+    "explication": "Cet animal arboricole, surnommé « ours-chat », possède aussi une queue préhensile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Binturong",
+    "verif": [
+      "pop-corn",
+      "préhensile"
+    ]
+  },
+  {
+    "id": "nat-5-0210",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île australienne vit l'essentiel des quokkas ?",
+    "choix": [
+      "Rottnest",
+      "Tasmanie",
+      "Kangourou",
+      "Fraser"
+    ],
+    "reponse": 0,
+    "explication": "Le nom de l'île signifie « nid de rats » : un navigateur néerlandais avait pris les quokkas pour de gros rats.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quokka",
+    "verif": [
+      "Rottnest"
+    ]
+  },
+  {
+    "id": "nat-5-0211",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille appartient le suricate ?",
+    "choix": [
+      "Les écureuils",
+      "Les félins",
+      "Les belettes",
+      "Les mangoustes"
+    ],
+    "reponse": 3,
+    "explication": "Pendant que le groupe cherche sa nourriture, une sentinelle debout surveille les prédateurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suricate",
+    "verif": [
+      "Herpestidae",
+      "mangouste"
+    ]
+  },
+  {
+    "id": "nat-5-0212",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la seule araignée qui passe presque toute sa vie sous l'eau ?",
+    "choix": [
+      "La dolomède",
+      "La tégénaire",
+      "L'argyronète",
+      "L'épeire diadème"
+    ],
+    "reponse": 2,
+    "explication": "Elle se construit une cloche de soie qu'elle remplit d'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Argyron%C3%A8te",
+    "verif": [
+      "cloche",
+      "eau",
+      "seule"
+    ]
+  },
+  {
+    "id": "nat-5-0213",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel exploit réalise le basilic vert, un lézard d'Amérique centrale, pour fuir un danger ?",
+    "choix": [
+      "Il plane d'arbre en arbre",
+      "Il devient transparent",
+      "Il court sur l'eau",
+      "Il se gonfle comme un ballon"
+    ],
+    "reponse": 2,
+    "explication": "Ses longs doigts frangés frappent si vite la surface qu'il ne s'enfonce pas tout de suite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basiliscus_plumifrons",
+    "verif": [
+      "eau",
+      "courir"
+    ]
+  },
+  {
+    "id": "nat-5-0214",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le moloch hérissé, lézard des déserts australiens, recueille-t-il l'eau ?",
+    "choix": [
+      "En creusant des puits",
+      "Par des sillons entre ses écailles qui la mènent à sa bouche",
+      "Avec sa langue spongieuse",
+      "En la stockant dans sa queue"
+    ],
+    "reponse": 1,
+    "explication": "Couvert d'épines impressionnantes, il est inoffensif et ne mange que des fourmis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moloch_horridus",
+    "verif": [
+      "eau",
+      "fourmis",
+      "bouche"
+    ]
+  },
+  {
+    "id": "nat-5-0215",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus grande des tortues actuelles ?",
+    "choix": [
+      "La tortue verte",
+      "La tortue caouanne",
+      "La tortue géante des Galápagos",
+      "La tortue luth"
+    ],
+    "reponse": 3,
+    "explication": "Sa carapace n'a pas d'écailles cornées, mais une peau épaisse qui ressemble à du cuir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tortue_luth",
+    "verif": [
+      "plus grande",
+      "cuir"
+    ]
+  },
+  {
+    "id": "nat-5-0216",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit mammifère semi-aquatique, au museau en forme de trompe, ne vit que dans les Pyrénées et le nord de la péninsule Ibérique ?",
+    "choix": [
+      "Le desman",
+      "Le campagnol amphibie",
+      "La musaraigne étrusque",
+      "La loutre"
+    ],
+    "reponse": 0,
+    "explication": "Surnommé « rat-trompette », il est de la même famille que la taupe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Desman_des_Pyr%C3%A9n%C3%A9es",
+    "verif": [
+      "trompe",
+      "Talpidae"
+    ]
+  },
+  {
+    "id": "nat-5-0217",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie de l'if commun n'est pas toxique ?",
+    "choix": [
+      "La chair rouge qui entoure la graine",
+      "La graine elle-même",
+      "Les aiguilles",
+      "L'écorce"
+    ],
+    "reponse": 0,
+    "explication": "Cette enveloppe s'appelle l'arille ; les oiseaux la mangent et rejettent la graine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taxus_baccata",
+    "verif": [
+      "arille",
+      "toxique"
+    ]
+  },
+  {
+    "id": "nat-5-0218",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre du Chili et de l'Argentine est surnommé « désespoir des singes » ?",
+    "choix": [
+      "Le quebracho",
+      "Le jacaranda",
+      "L'araucaria du Chili",
+      "Le kapokier"
+    ],
+    "reponse": 2,
+    "explication": "Ses feuilles dures et piquantes rendraient l'escalade impossible, même pour un singe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Araucaria_araucana",
+    "verif": [
+      "désespoir des singes",
+      "Chili"
+    ]
+  },
+  {
+    "id": "nat-5-0219",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment les droséras attrapent-ils les insectes ?",
+    "choix": [
+      "Avec des mâchoires à ressort",
+      "Avec une urne remplie d'eau",
+      "En projetant des épines",
+      "Avec des poils couverts de gouttes collantes"
+    ],
+    "reponse": 3,
+    "explication": "Ces plantes des tourbières trouvent ainsi l'azote qui manque dans leur sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Drosera",
+    "verif": [
+      "tourbières",
+      "poils",
+      "insectes"
+    ]
+  },
+  {
+    "id": "nat-5-0220",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médicament contre la goutte est tiré du colchique d'automne ?",
+    "choix": [
+      "La quinine",
+      "La colchicine",
+      "La digitaline",
+      "L'aspirine"
+    ],
+    "reponse": 1,
+    "explication": "Toute la plante est très toxique ; ses feuilles sont parfois confondues avec celles de l'ail des ours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colchicum_autumnale",
+    "verif": [
+      "colchicine",
+      "goutte",
+      "ail des ours"
+    ]
+  },
+  {
+    "id": "nat-5-0221",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau de Nouvelle-Zélande incapable de voler, cru éteint, fut redécouvert en 1948 ?",
+    "choix": [
+      "Le huia",
+      "Le moa géant",
+      "Le takahé",
+      "Le kéa"
+    ],
+    "reponse": 2,
+    "explication": "Une petite population survivait dans les monts Murchison, dans l'île du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Takah%C3%A9",
+    "verif": [
+      "1948",
+      "éteinte"
+    ]
+  },
+  {
+    "id": "nat-5-0222",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau nocturne était autrefois accusé de venir téter les chèvres pendant la nuit ?",
+    "choix": [
+      "Le butor étoilé",
+      "L'engoulevent",
+      "Le martinet",
+      "La chouette effraie"
+    ],
+    "reponse": 1,
+    "explication": "Il chassait en réalité les insectes attirés par les troupeaux ; son immense bec s'ouvre jusque sous les yeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Engoulevent_d'Europe",
+    "verif": [
+      "chèvres"
+    ]
+  },
+  {
+    "id": "nat-5-0223",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que mange surtout le tamanoir, ou fourmilier géant ?",
+    "choix": [
+      "De petits rongeurs",
+      "Des fruits mûrs",
+      "Des vers de terre et des racines",
+      "Des fourmis et des termites"
+    ],
+    "reponse": 3,
+    "explication": "Il n'a pas une seule dent, mais une langue collante d'environ 60 cm.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fourmilier_g%C3%A9ant",
+    "verif": [
+      "fourmis",
+      "termites",
+      "langue"
+    ]
+  },
+  {
+    "id": "nat-5-0224",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez certaines baudroies des abysses, que devient le mâle, beaucoup plus petit que la femelle ?",
+    "choix": [
+      "Il se soude à elle et vit en parasite",
+      "Il remonte vivre en surface",
+      "Il se transforme en femelle",
+      "Il garde les œufs dans sa bouche"
+    ],
+    "reponse": 0,
+    "explication": "Ses vaisseaux sanguins s'unissent même à ceux de la femelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lophiiformes",
+    "verif": [
+      "femelle",
+      "mâle",
+      "parasit"
+    ]
+  },
+  {
+    "id": "nat-5-0225",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau à huppe orangée enduit son nid de sécrétions malodorantes pour repousser les prédateurs ?",
+    "choix": [
+      "Le geai des chênes",
+      "Le jaseur boréal",
+      "La huppe fasciée",
+      "Le loriot"
+    ],
+    "reponse": 2,
+    "explication": "Son nom latin, Upupa epops, imite son chant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huppe_fasci%C3%A9e",
+    "verif": [
+      "Upupa epops",
+      "chant",
+      "odeur"
+    ]
+  },
+  {
+    "id": "nat-5-0226",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel animal africain, réputé pour son courage, le guide indicateur, un oiseau, est-il traditionnellement associé pour trouver du miel ?",
+    "choix": [
+      "Le phacochère",
+      "Le ratel",
+      "L'hyène tachetée",
+      "Le chacal doré"
+    ],
+    "reponse": 1,
+    "explication": "Aussi appelé « zorille du Cap », cet animal trapu à dos clair a une peau très épaisse et lâche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ratel",
+    "verif": [
+      "miel",
+      "peau"
+    ]
+  },
+  {
+    "id": "nat-5-0227",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient la sève blanche appelée latex qui sert à fabriquer le caoutchouc naturel ?",
+    "choix": [
+      "Du cocotier",
+      "De l'eucalyptus",
+      "Du teck",
+      "De l'hévéa"
+    ],
+    "reponse": 3,
+    "explication": "Originaire d'Amazonie, l'arbre est aujourd'hui surtout cultivé en Asie du Sud-Est.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hevea_brasiliensis",
+    "verif": [
+      "latex",
+      "caoutchouc",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "nat-5-0228",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle couleur a la résine du dragonnier de Socotra, vendue autrefois sous le nom de « sang-dragon » ?",
+    "choix": [
+      "Rouge",
+      "Verte",
+      "Bleue",
+      "Blanche"
+    ],
+    "reponse": 0,
+    "explication": "Cet arbre en forme de parapluie ne pousse naturellement que sur l'île yéménite de Socotra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dracaena_cinnabari",
+    "verif": [
+      "poudre rouge",
+      "sang-dragon"
+    ]
+  },
+  {
+    "id": "nat-5-0229",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel mammifère marin de l'océan Indien et du Pacifique, cousin des lamantins, broute les herbiers et possède une queue échancrée comme celle d'un dauphin ?",
+    "reponse": "Dugong",
+    "variantes": [
+      "le dugong"
+    ],
+    "explication": "Sa plus grande population vit au nord de l'Australie ; il est classé comme vulnérable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dugong",
+    "verif": [
+      "siréniens",
+      "lamantin",
+      "Australie"
+    ]
+  },
+  {
+    "id": "nat-5-0230",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La posidonie, qui forme de grands herbiers en Méditerranée, est une algue.",
+    "reponse": false,
+    "explication": "C'est une plante à fleurs, avec racines, tiges et feuilles, qui est retournée vivre dans la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Posidonia_oceanica",
+    "verif": [
+      "plante",
+      "fleurs",
+      "algue"
+    ]
   }
 ]

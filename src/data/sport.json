@@ -7456,5 +7456,473 @@
       "Los Angeles",
       "marathon"
     ]
+  },
+  {
+    "id": "spo-5-0176",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle distance Colette Besson crée-t-elle la surprise en devenant championne olympique à Mexico en 1968 ?",
+    "choix": [
+      "1 500 mètres",
+      "800 mètres",
+      "400 mètres",
+      "100 mètres"
+    ],
+    "reponse": 2,
+    "explication": "Presque inconnue avant la course, elle dépassa la Britannique Lillian Board dans les derniers mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colette_Besson",
+    "verif": [
+      "400",
+      "1968",
+      "Lillian Board"
+    ]
+  },
+  {
+    "id": "spo-5-0177",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve Guy Drut devient-il champion olympique à Montréal en 1976 ?",
+    "choix": [
+      "Saut en longueur",
+      "110 mètres haies",
+      "400 mètres haies",
+      "Saut à la perche"
+    ],
+    "reponse": 1,
+    "explication": "Il fut plus tard ministre français de la Jeunesse et des Sports.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guy_Drut",
+    "verif": [
+      "110",
+      "haies",
+      "1976"
+    ]
+  },
+  {
+    "id": "spo-5-0178",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville Jeannie Longo gagne-t-elle son seul titre olympique, en course en ligne ?",
+    "choix": [
+      "Séoul",
+      "Sydney",
+      "Barcelone",
+      "Atlanta"
+    ],
+    "reponse": 3,
+    "explication": "Elle avait 37 ans en 1996 et participa encore aux Jeux de Pékin en 2008.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeannie_Longo",
+    "verif": [
+      "Atlanta",
+      "1996"
+    ]
+  },
+  {
+    "id": "spo-5-0179",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel footballeur africain a remporté le Ballon d'or en 1995 ?",
+    "choix": [
+      "George Weah",
+      "Samuel Eto'o",
+      "Abedi Pelé",
+      "Didier Drogba"
+    ],
+    "reponse": 0,
+    "explication": "Ancien joueur de Monaco et du Paris Saint-Germain, il fut président du Liberia de 2018 à 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/George_Weah",
+    "verif": [
+      "1995",
+      "Ballon d'or",
+      "Liberia"
+    ]
+  },
+  {
+    "id": "spo-5-0180",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays actuel est né le footballeur portugais Eusébio, Ballon d'or 1965 ?",
+    "choix": [
+      "Le Cap-Vert",
+      "Le Brésil",
+      "Le Mozambique",
+      "L'Angola"
+    ],
+    "reponse": 2,
+    "explication": "Il fut le meilleur buteur de la Coupe du monde 1966, avec neuf buts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eus%C3%A9bio_(football)",
+    "verif": [
+      "Mozambique",
+      "1965",
+      "neuf buts"
+    ]
+  },
+  {
+    "id": "spo-5-0181",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quel pays Roger Milla devient-il en 1994, à 42 ans, le plus vieux buteur d'une Coupe du monde ?",
+    "choix": [
+      "La Russie",
+      "La Suède",
+      "La Colombie",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Le Camerounais était déjà célèbre pour ses danses près du poteau de corner en 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roger_Milla",
+    "verif": [
+      "Russie",
+      "1994",
+      "42 ans"
+    ]
+  },
+  {
+    "id": "spo-5-0182",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal retrouva en 1966 le trophée Jules-Rimet volé avant la Coupe du monde en Angleterre ?",
+    "choix": [
+      "Un pigeon",
+      "Un chat",
+      "Un cheval",
+      "Un chien"
+    ],
+    "reponse": 3,
+    "explication": "Le chien Pickles le découvrit enveloppé dans du papier journal, dans un jardin de Londres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pickles_(chien)",
+    "verif": [
+      "1966",
+      "trophée",
+      "journal"
+    ]
+  },
+  {
+    "id": "spo-5-0183",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays remporte la première Coupe d'Afrique des nations de football, en 1957 ?",
+    "choix": [
+      "Le Cameroun",
+      "L'Égypte",
+      "Le Maroc",
+      "Le Ghana"
+    ],
+    "reponse": 1,
+    "explication": "Trois équipes seulement disputèrent ce tournoi organisé au Soudan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_d'Afrique_des_nations_de_football_1957",
+    "verif": [
+      "Égypte",
+      "Soudan",
+      "Éthiopie"
+    ]
+  },
+  {
+    "id": "spo-5-0184",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né Serge Blanco, arrière de l'équipe de France de rugby ?",
+    "choix": [
+      "Buenos Aires",
+      "Caracas",
+      "Biarritz",
+      "Bayonne"
+    ],
+    "reponse": 1,
+    "explication": "De mère basque et de père vénézuélien, il marqua 38 essais en 93 sélections.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Serge_Blanco",
+    "verif": [
+      "Caracas",
+      "Biarritz",
+      "38 essais"
+    ]
+  },
+  {
+    "id": "spo-5-0185",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est le premier homme noir à gagner le tournoi de Wimbledon en simple, en 1975 ?",
+    "choix": [
+      "Yannick Noah",
+      "MaliVai Washington",
+      "Lloyd Harris",
+      "Arthur Ashe"
+    ],
+    "reponse": 3,
+    "explication": "Le court principal de l'US Open, à New York, porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arthur_Ashe",
+    "verif": [
+      "Wimbledon",
+      "1975",
+      "US Open"
+    ]
+  },
+  {
+    "id": "spo-5-0186",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle joueuse bat Bobby Riggs en 1973 lors du match appelé « la bataille des sexes » ?",
+    "choix": [
+      "Billie Jean King",
+      "Chris Evert",
+      "Evonne Goolagong",
+      "Margaret Smith Court"
+    ],
+    "reponse": 0,
+    "explication": "Elle fut aussi une pionnière du combat pour l'égalité des primes entre joueuses et joueurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Billie_Jean_King",
+    "verif": [
+      "Bobby Riggs",
+      "1973"
+    ]
+  },
+  {
+    "id": "spo-5-0187",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel domaine Roland Garros, dont le nom a été donné au stade parisien, s'est-il illustré ?",
+    "choix": [
+      "Le tennis",
+      "L'architecture",
+      "L'aviation",
+      "L'escrime"
+    ],
+    "reponse": 2,
+    "explication": "En 1913, il réussit la première traversée aérienne de la Méditerranée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roland_Garros",
+    "verif": [
+      "1913",
+      "traversée",
+      "Méditerranée"
+    ]
+  },
+  {
+    "id": "spo-5-0188",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pilote française est la première femme à gagner une manche du championnat du monde des rallyes, à Sanremo en 1981 ?",
+    "choix": [
+      "Isabelle Patissier",
+      "Jutta Kleinschmidt",
+      "Marie-Claude Beaumont",
+      "Michèle Mouton"
+    ],
+    "reponse": 3,
+    "explication": "Au volant d'une Audi Quattro, elle termina deuxième du championnat du monde en 1982.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mich%C3%A8le_Mouton",
+    "verif": [
+      "1981",
+      "Audi",
+      "Sanremo"
+    ]
+  },
+  {
+    "id": "spo-5-0189",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel numéro le pilote de moto Valentino Rossi a-t-il porté toute sa carrière ?",
+    "choix": [
+      "93",
+      "46",
+      "1",
+      "27"
+    ],
+    "reponse": 1,
+    "explication": "C'était déjà celui de son père Graziano ; il le garda même après ses titres, au lieu de prendre le numéro 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valentino_Rossi",
+    "verif": [
+      "46",
+      "Graziano"
+    ]
+  },
+  {
+    "id": "spo-5-0190",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe inattendue participe au bobsleigh des Jeux d'hiver de Calgary, en 1988, et inspire le film « Rasta Rockett » ?",
+    "choix": [
+      "Les Bahamas",
+      "Cuba",
+      "La Jamaïque",
+      "Le Kenya"
+    ],
+    "reponse": 2,
+    "explication": "Malgré une chute, l'équipage termina l'épreuve en marchant à côté de son engin, applaudi par le public.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rasta_Rockett",
+    "verif": [
+      "Jamaï",
+      "1988",
+      "Calgary"
+    ]
+  },
+  {
+    "id": "spo-5-0191",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Suédois Jan Boklöv a-t-il popularisé la position en V à la fin des années 1980 ?",
+    "choix": [
+      "Le saut à ski",
+      "Le ski de fond",
+      "Le plongeon",
+      "Le patinage de vitesse"
+    ],
+    "reponse": 0,
+    "explication": "Moins bien noté au début pour le style, ce geste porte beaucoup mieux dans l'air et tous les sauteurs l'ont adopté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jan_Bokl%C3%B6v",
+    "verif": [
+      "sauteur à ski",
+      "en V"
+    ]
+  },
+  {
+    "id": "spo-5-0192",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Turc Naim Süleymanoğlu, triple champion olympique, était-il surnommé « l'Hercule de poche » ?",
+    "choix": [
+      "Le judo",
+      "L'haltérophilie",
+      "La lutte",
+      "La boxe"
+    ],
+    "reponse": 1,
+    "explication": "Mesurant moins de 1,50 m, il fut l'un des rares à soulever trois fois le poids de son corps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "verif": [
+      "haltéro",
+      "Hercule"
+    ]
+  },
+  {
+    "id": "spo-5-0193",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de temps Mike Birch devance-t-il Michel Malinovsky à l'arrivée de la première Route du Rhum, en 1978 ?",
+    "choix": [
+      "98 secondes",
+      "2 jours",
+      "12 minutes",
+      "3 heures"
+    ],
+    "reponse": 0,
+    "explication": "Son petit trimaran jaune dépassa le grand monocoque tout près de l'arrivée, après 23 jours de mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Route_du_Rhum",
+    "verif": [
+      "98 secondes",
+      "Birch",
+      "Malinovsky"
+    ]
+  },
+  {
+    "id": "spo-5-0194",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le hurling, joué avec une crosse appelée hurley, est-il un sport national ?",
+    "choix": [
+      "Le Canada",
+      "L'Écosse",
+      "L'Irlande",
+      "La Norvège"
+    ],
+    "reponse": 2,
+    "explication": "La finale du championnat remplit chaque année le stade de Croke Park, à Dublin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hurling",
+    "verif": [
+      "Irlande",
+      "Croke Park"
+    ]
+  },
+  {
+    "id": "spo-5-0195",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport marque-t-on des points en frappant la balle du pied au-dessus d'un filet, à trois contre trois ?",
+    "choix": [
+      "Le jorkyball",
+      "Le tchoukball",
+      "Le kabaddi",
+      "Le sepak takraw"
+    ],
+    "reponse": 3,
+    "explication": "Très populaire en Malaisie et en Thaïlande, il se jouait autrefois avec une balle de rotin tressé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sepak_takraw",
+    "verif": [
+      "filet",
+      "rotin",
+      "Malaisie"
+    ]
+  },
+  {
+    "id": "spo-5-0196",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de médailles d'or olympiques la patineuse norvégienne Sonja Henie a-t-elle gagnées en individuel ?",
+    "reponse": "3",
+    "variantes": [
+      "trois"
+    ],
+    "explication": "Victorieuse en 1928, 1932 et 1936, elle devint ensuite vedette de cinéma à Hollywood.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonja_Henie",
+    "verif": [
+      "1928",
+      "1932",
+      "1936"
+    ]
+  },
+  {
+    "id": "spo-5-0197",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La pelote basque a figuré au programme des Jeux olympiques de Paris en 1900.",
+    "reponse": true,
+    "explication": "Elle revint ensuite plusieurs fois comme sport de démonstration, par exemple à Barcelone en 1992.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pelote_basque_aux_Jeux_olympiques",
+    "verif": [
+      "1900",
+      "1992"
+    ]
   }
 ]

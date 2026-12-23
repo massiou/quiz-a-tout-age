@@ -8171,5 +8171,445 @@
     "explication": "Il vient de l'ancien français « termoyer », « ajourner », lui-même formé sur « terme ».",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0198",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Gargantua » de Rabelais, quelle est la règle de l'abbaye de Thélème ?",
+    "choix": [
+      "« Fais ce que voudras »",
+      "« Prie et travaille »",
+      "« Rien de trop »",
+      "« Connais-toi toi-même »"
+    ],
+    "reponse": 0,
+    "explication": "Cette abbaye idéale, sans murailles ni horaires, est offerte à frère Jean des Entommeures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gargantua",
+    "verif": [
+      "Thélème",
+      "vouldras"
+    ]
+  },
+  {
+    "id": "fr-5-0199",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « L'Heptaméron », recueil de nouvelles du XVIe siècle resté inachevé ?",
+    "choix": [
+      "Christine de Pizan",
+      "Marguerite de Valois",
+      "Louise Labé",
+      "Marguerite de Navarre"
+    ],
+    "reponse": 3,
+    "explication": "Sœur de François Ier, elle s'inspire du « Décaméron » de Boccace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Heptam%C3%A9ron",
+    "verif": [
+      "Marguerite de Navarre",
+      "Décaméron"
+    ]
+  },
+  {
+    "id": "fr-5-0200",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Georges Perec raconte la vie des habitants d'un immeuble parisien, pièce par pièce ?",
+    "choix": [
+      "Les Choses",
+      "La Vie mode d'emploi",
+      "W ou le Souvenir d'enfance",
+      "Un homme qui dort"
+    ],
+    "reponse": 1,
+    "explication": "Le récit avance d'une pièce à l'autre en suivant le parcours du cavalier aux échecs ; il a reçu le prix Médicis en 1978.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Vie_mode_d'emploi",
+    "verif": [
+      "immeuble",
+      "cavalier",
+      "prix Médicis"
+    ]
+  },
+  {
+    "id": "fr-5-0201",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain est l'auteur de « Gaspard de la nuit », recueil fondateur du poème en prose ?",
+    "choix": [
+      "Pétrus Borel",
+      "Alfred de Vigny",
+      "Aloysius Bertrand",
+      "Charles Nodier"
+    ],
+    "reponse": 2,
+    "explication": "Publié en 1842 après sa mort, il inspira Baudelaire puis, au piano, Maurice Ravel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaspard_de_la_nuit",
+    "verif": [
+      "Aloysius Bertrand",
+      "Baudelaire",
+      "1842"
+    ]
+  },
+  {
+    "id": "fr-5-0202",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel pseudonyme Isidore Ducasse a-t-il publié « Les Chants de Maldoror » ?",
+    "choix": [
+      "Comte de Lautréamont",
+      "Tristan Corbière",
+      "Saint-Pol-Roux",
+      "Gérard de Nerval"
+    ],
+    "reponse": 0,
+    "explication": "Né à Montevideo et mort à 24 ans, il fut redécouvert par les surréalistes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Chants_de_Maldoror",
+    "verif": [
+      "Lautréamont",
+      "Isidore Ducasse"
+    ]
+  },
+  {
+    "id": "fr-5-0203",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Bouvard et Pécuchet, les deux héros du dernier roman de Flaubert ?",
+    "choix": [
+      "Libraires",
+      "Instituteurs",
+      "Copistes",
+      "Pharmaciens"
+    ],
+    "reponse": 2,
+    "explication": "Installés à la campagne grâce à un héritage, ils essaient tous les savoirs et échouent dans tous.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouvard_et_P%C3%A9cuchet",
+    "verif": [
+      "copiste",
+      "héritage"
+    ]
+  },
+  {
+    "id": "fr-5-0204",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité d'écriture distingue « La Modification » de Michel Butor ?",
+    "choix": [
+      "La lettre « e » n'apparaît jamais",
+      "Le roman n'a aucune ponctuation",
+      "Le récit se lit à l'envers",
+      "Le héros est désigné par « vous »"
+    ],
+    "reponse": 3,
+    "explication": "Le lecteur accompagne ce voyageur dans le train entre Paris et Rome ; le livre obtint le prix Renaudot en 1957.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Modification",
+    "verif": [
+      "vous",
+      "Rome",
+      "Renaudot"
+    ]
+  },
+  {
+    "id": "fr-5-0205",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain martiniquais reçoit le prix Goncourt en 1992 pour « Texaco » ?",
+    "choix": [
+      "Aimé Césaire",
+      "Patrick Chamoiseau",
+      "Raphaël Confiant",
+      "Édouard Glissant"
+    ],
+    "reponse": 1,
+    "explication": "Le roman raconte plus d'un siècle d'histoire de la Martinique à travers un quartier de Fort-de-France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Texaco_(roman)",
+    "verif": [
+      "Patrick Chamoiseau",
+      "Goncourt",
+      "1992"
+    ]
+  },
+  {
+    "id": "fr-5-0206",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "« Bonheur d'occasion », roman de Gabrielle Roy paru en 1945, se déroule dans quelle ville ?",
+    "choix": [
+      "Winnipeg",
+      "Québec",
+      "Ottawa",
+      "Montréal"
+    ],
+    "reponse": 3,
+    "explication": "Situé dans le quartier ouvrier de Saint-Henri, il valut à l'autrice le prix Femina en 1947.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bonheur_d'occasion_(roman)",
+    "verif": [
+      "Montréal",
+      "Saint-Henri",
+      "Femina"
+    ]
+  },
+  {
+    "id": "fr-5-0207",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel prince poète, prisonnier en Angleterre pendant vingt-cinq ans, a écrit « Le temps a laissé son manteau » ?",
+    "choix": [
+      "René d'Anjou",
+      "Charles d'Orléans",
+      "Thibaut de Champagne",
+      "Alain Chartier"
+    ],
+    "reponse": 1,
+    "explication": "Il avait été capturé à la bataille d'Azincourt en 1415 ; son fils devint le roi Louis XII.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Ier_d'Orl%C3%A9ans",
+    "verif": [
+      "Azincourt",
+      "Louis XII"
+    ]
+  },
+  {
+    "id": "fr-5-0208",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Guillaume de Lorris a commencé « Le Roman de la Rose » ; qui l'a achevé une quarantaine d'années plus tard ?",
+    "choix": [
+      "Chrétien de Troyes",
+      "Rutebeuf",
+      "Jean de Meun",
+      "Guillaume de Machaut"
+    ],
+    "reponse": 2,
+    "explication": "Il y ajouta plus de 17 000 vers aux quelque 4 000 du début.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roman_de_la_Rose_(Guillaume_de_Lorris_et_Jean_de_Meung)",
+    "verif": [
+      "Jean de Meun",
+      "Guillaume de Lorris"
+    ]
+  },
+  {
+    "id": "fr-5-0209",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Le Capitaine Fracasse », publié en 1863 ?",
+    "choix": [
+      "Théophile Gautier",
+      "Edmond About",
+      "Alexandre Dumas",
+      "Paul Féval"
+    ],
+    "reponse": 0,
+    "explication": "Le baron de Sigognac y quitte son château en ruine pour suivre une troupe de comédiens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Capitaine_Fracasse",
+    "verif": [
+      "Théophile Gautier",
+      "Sigognac",
+      "1863"
+    ]
+  },
+  {
+    "id": "fr-5-0210",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La guerre de Troie n'aura pas lieu » de Giraudoux, quel personnage tente d'empêcher la guerre ?",
+    "choix": [
+      "Pâris",
+      "Hector",
+      "Achille",
+      "Agamemnon"
+    ],
+    "reponse": 1,
+    "explication": "La pièce fut créée en 1935, alors que l'Europe redoutait un nouveau conflit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_guerre_de_Troie_n'aura_pas_lieu",
+    "verif": [
+      "Hector",
+      "1935"
+    ]
+  },
+  {
+    "id": "fr-5-0211",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on des vers entièrement homophones, comme « Gal, amant de la Reine, alla, tour magnanime… » ?",
+    "choix": [
+      "Des vers blancs",
+      "Des vers léonins",
+      "Des vers holorimes",
+      "Des acrostiches"
+    ],
+    "reponse": 2,
+    "explication": "La rime y porte sur le vers tout entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vers_holorimes",
+    "verif": [
+      "entièrement homophones"
+    ]
+  },
+  {
+    "id": "fr-5-0212",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mot « barème » vient du nom d'un personnage du XVIIe siècle. Quel était son métier ?",
+    "choix": [
+      "Mathématicien",
+      "Cuisinier",
+      "Général",
+      "Médecin"
+    ],
+    "reponse": 0,
+    "explication": "François Barrême publia des livres de comptes tout faits, très utiles aux marchands.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Barr%C3%AAme",
+    "verif": [
+      "mathématicien",
+      "barème"
+    ]
+  },
+  {
+    "id": "fr-5-0213",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mot vient du nom de l'ambassadeur de France au Portugal qui fit connaître le tabac à la cour de Catherine de Médicis ?",
+    "choix": [
+      "Tabatière",
+      "Pipe",
+      "Havane",
+      "Nicotine"
+    ],
+    "reponse": 3,
+    "explication": "Jean Nicot est aussi l'auteur d'un des premiers dictionnaires de la langue française.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Nicot",
+    "verif": [
+      "nicotine",
+      "Portugal",
+      "dictionnaire"
+    ]
+  },
+  {
+    "id": "fr-5-0214",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle phrase est correctement accordée ?",
+    "choix": [
+      "Les années se sont succédés.",
+      "Les années se sont succédé.",
+      "Les années se sont succédées.",
+      "Les années se sont succédée."
+    ],
+    "reponse": 1,
+    "explication": "« Succéder » se construit avec « à » : les années ont succédé à elles-mêmes, donc le participe reste invariable.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0215",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces noms est masculin ?",
+    "choix": [
+      "Anagramme",
+      "Épitaphe",
+      "Haltère",
+      "Oriflamme"
+    ],
+    "reponse": 2,
+    "explication": "On dit « un haltère », mais « une oriflamme », « une anagramme » et « une épitaphe ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0216",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'écrit l'expression qui signifie « rêvasser, perdre son temps à regarder en l'air » ?",
+    "choix": [
+      "Bayer aux corneilles",
+      "Bâiller aux corneilles",
+      "Bâyer aux corneilles",
+      "Bailler aux corneilles"
+    ],
+    "reponse": 0,
+    "explication": "Le vieux verbe « bayer » signifiait rester la bouche ouverte ; « bâiller », c'est ouvrir la bouche de fatigue.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0217",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « abscons » ?",
+    "choix": [
+      "Rempli d'orgueil",
+      "Sans aucune valeur",
+      "Très ancien",
+      "Difficile à comprendre"
+    ],
+    "reponse": 3,
+    "explication": "Il vient du latin « absconsus », caché ; « abstrus » a un sens voisin.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0218",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Écris le verbe « savoir » au subjonctif imparfait, à la 1re personne du singulier : « Il aurait fallu que je … la vérité. »",
+    "reponse": "susse",
+    "variantes": [
+      "que je susse"
+    ],
+    "explication": "Le subjonctif imparfait se forme sur le passé simple : je sus, que je susse, qu'il sût.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0219",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le roman « L'Avalée des avalés » est l'œuvre du Québécois Réjean Ducharme.",
+    "reponse": true,
+    "explication": "Refusé au Québec, le manuscrit fut publié à Paris par Gallimard en 1966.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Aval%C3%A9e_des_aval%C3%A9s",
+    "verif": [
+      "Réjean Ducharme",
+      "Gallimard",
+      "1966"
+    ]
   }
 ]

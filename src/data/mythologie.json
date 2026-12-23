@@ -8505,5 +8505,471 @@
       "ibis",
       "babouin"
     ]
+  },
+  {
+    "id": "myt-5-0205",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux tirent le char de Cybèle, la grande déesse mère venue de Phrygie ?",
+    "choix": [
+      "Des cerfs",
+      "Des paons",
+      "Des cygnes",
+      "Des lions"
+    ],
+    "reponse": 3,
+    "explication": "Son culte fut introduit à Rome à la fin du IIIe siècle av. J.-C., pendant la guerre contre Hannibal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyb%C3%A8le",
+    "verif": [
+      "lions",
+      "Phrygie"
+    ]
+  },
+  {
+    "id": "myt-5-0206",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle nymphe conseillait en secret Numa Pompilius, deuxième roi légendaire de Rome ?",
+    "choix": [
+      "Égérie",
+      "Juturne",
+      "Calypso",
+      "Carmenta"
+    ],
+    "reponse": 0,
+    "explication": "Son nom est passé dans la langue pour désigner une inspiratrice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Numa_Pompilius",
+    "verif": [
+      "Égérie",
+      "deuxième"
+    ]
+  },
+  {
+    "id": "myt-5-0207",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, que personnifie le géant Ægir, qui brasse la bière et reçoit les dieux à sa table ?",
+    "choix": [
+      "La nuit",
+      "L'hiver",
+      "La mer",
+      "Le feu"
+    ],
+    "reponse": 2,
+    "explication": "Avec son épouse Rán, il a neuf filles, qui représentent les vagues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%86gir",
+    "verif": [
+      "mer",
+      "Rán",
+      "filles"
+    ]
+  },
+  {
+    "id": "myt-5-0208",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le « Mabinogi » gallois, de quoi les magiciens Math et Gwydion font-ils naître Blodeuwedd ?",
+    "choix": [
+      "De neige",
+      "De fleurs",
+      "D'écume de mer",
+      "D'argile"
+    ],
+    "reponse": 1,
+    "explication": "Épouse infidèle de Lleu Llaw Gyffes, elle est ensuite changée en chouette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blodeuwedd",
+    "verif": [
+      "fleurs",
+      "Gwydion",
+      "chouette"
+    ]
+  },
+  {
+    "id": "myt-5-0209",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle famille noble du Poitou faisait remonter ses origines à la fée Mélusine ?",
+    "choix": [
+      "Les Rohan",
+      "Les Lusignan",
+      "Les Montmorency",
+      "Les La Trémoille"
+    ],
+    "reponse": 1,
+    "explication": "Chaque samedi, la fée voyait le bas de son corps se changer en queue de serpent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)",
+    "verif": [
+      "Lusignan",
+      "samedi",
+      "serpent"
+    ]
+  },
+  {
+    "id": "myt-5-0210",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte de la pyramide à degrés de Saqqarah fut plus tard honoré comme un dieu par les Égyptiens ?",
+    "choix": [
+      "Senmout",
+      "Ptahhotep",
+      "Imhotep",
+      "Hémiounou"
+    ],
+    "reponse": 2,
+    "explication": "Vizir du roi Djéser, il fut aussi rapproché par les Grecs d'Asclépios, dieu de la médecine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Imhotep",
+    "verif": [
+      "Djéser",
+      "Asclépios"
+    ]
+  },
+  {
+    "id": "myt-5-0211",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel astre Khonsou est-il le dieu dans l'Égypte antique ?",
+    "choix": [
+      "Vénus",
+      "L'étoile Sirius",
+      "Le Soleil",
+      "La Lune"
+    ],
+    "reponse": 3,
+    "explication": "Fils d'Amon et de Mout, il forme avec eux la triade de Thèbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Khonsou",
+    "verif": [
+      "lun",
+      "Amon",
+      "Mout"
+    ]
+  },
+  {
+    "id": "myt-5-0212",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans un mythe mésopotamien, que vole Anzû, l'aigle à tête de lion ?",
+    "choix": [
+      "La Tablette des destins",
+      "La plante de jouvence",
+      "La couronne d'Ishtar",
+      "Le feu du ciel"
+    ],
+    "reponse": 0,
+    "explication": "C'est le dieu Ninurta qui parvient à la reprendre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anz%C3%BB",
+    "verif": [
+      "Destin",
+      "Ninurta",
+      "déroba"
+    ]
+  },
+  {
+    "id": "myt-5-0213",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Nabû, fils de Marduk, est-il le dieu à Babylone ?",
+    "choix": [
+      "De l'écriture et de la sagesse",
+      "Des Enfers",
+      "De la foudre",
+      "De la bière"
+    ],
+    "reponse": 0,
+    "explication": "Le grand roi Nabuchodonosor porte son nom ; son symbole est le calame.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nab%C3%BB",
+    "verif": [
+      "écriture",
+      "Mardouk",
+      "calame"
+    ]
+  },
+  {
+    "id": "myt-5-0214",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse hindoue vainc le démon-buffle Mahishasura ?",
+    "choix": [
+      "Radha",
+      "Parvati",
+      "Sita",
+      "Durga"
+    ],
+    "reponse": 3,
+    "explication": "Montée sur un lion ou un tigre, elle combat avec les armes prêtées par tous les dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Durga",
+    "verif": [
+      "Mahishasura",
+      "lion"
+    ]
+  },
+  {
+    "id": "myt-5-0215",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la « Bhagavad-Gita », quel guerrier Krishna conseille-t-il en conduisant son char ?",
+    "choix": [
+      "Karna",
+      "Bhima",
+      "Arjuna",
+      "Rama"
+    ],
+    "reponse": 2,
+    "explication": "Avant la grande bataille, ce prince hésite à combattre des membres de sa propre famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bhagavad-Gita",
+    "verif": [
+      "Arjuna",
+      "Krishna",
+      "char"
+    ]
+  },
+  {
+    "id": "myt-5-0216",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal sert de messager à Inari, divinité japonaise du riz ?",
+    "choix": [
+      "La tortue",
+      "Le renard",
+      "Le corbeau",
+      "Le cerf"
+    ],
+    "reponse": 1,
+    "explication": "Le sanctuaire de Fushimi Inari-taisha, à Kyoto, est connu pour ses milliers de portiques rouges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inari_(divinit%C3%A9_japonaise)",
+    "verif": [
+      "renard",
+      "riz",
+      "Fushimi"
+    ]
+  },
+  {
+    "id": "myt-5-0217",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où vit Ryūjin, le roi-dragon des mers du folklore japonais ?",
+    "choix": [
+      "Dans un nuage d'orage",
+      "Au sommet du mont Fuji",
+      "Dans un palais au fond de l'océan",
+      "Dans une forêt de bambous"
+    ],
+    "reponse": 2,
+    "explication": "Grâce à des joyaux magiques, il commande aux marées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ry%C5%ABjin",
+    "verif": [
+      "palais",
+      "marée",
+      "mer"
+    ]
+  },
+  {
+    "id": "myt-5-0218",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie slave, de quoi Vélès, adversaire de Péroun, est-il le protecteur ?",
+    "choix": [
+      "Des forgerons",
+      "Du bétail",
+      "De la foudre",
+      "Du soleil"
+    ],
+    "reponse": 1,
+    "explication": "Dieu lié aux richesses, il avait aussi la faveur des marchands.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9l%C3%A8s_(mythologie)",
+    "verif": [
+      "bétail",
+      "richesse"
+    ]
+  },
+  {
+    "id": "myt-5-0219",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez les Yoruba, de quoi Ogun est-il le dieu ?",
+    "choix": [
+      "Du fer et de la guerre",
+      "Des carrefours",
+      "De l'arc-en-ciel",
+      "De la mer"
+    ],
+    "reponse": 0,
+    "explication": "Forgerons, chasseurs et conducteurs le tiennent pour leur protecteur ; il est aussi honoré au Brésil et en Haïti.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ogun_(divinit%C3%A9)",
+    "verif": [
+      "fer",
+      "guerre",
+      "forgeron"
+    ]
+  },
+  {
+    "id": "myt-5-0220",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Tangaroa est-il le dieu dans de nombreuses îles polynésiennes ?",
+    "choix": [
+      "Du tonnerre",
+      "Du feu",
+      "Du sommeil",
+      "De la mer"
+    ],
+    "reponse": 3,
+    "explication": "Chez les Maoris, il est l'un des fils de Rangi, le ciel, et de Papa, la terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tangaroa_(mythologie)",
+    "verif": [
+      "mer",
+      "Rangi",
+      "Papa"
+    ]
+  },
+  {
+    "id": "myt-5-0221",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel peuple appartient le mythe du Serpent arc-en-ciel, créateur de rivières et de points d'eau ?",
+    "choix": [
+      "Les Inuits",
+      "Les Aborigènes d'Australie",
+      "Les Aztèques",
+      "Les Incas"
+    ],
+    "reponse": 1,
+    "explication": "Ces récits du Temps du rêve sont illustrés par de très anciennes peintures rupestres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Serpent_arc-en-ciel",
+    "verif": [
+      "aborigène",
+      "Australie"
+    ]
+  },
+  {
+    "id": "myt-5-0222",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel monstre dompté par sainte Marthe, selon la légende, a donné son nom à une ville de Provence ?",
+    "choix": [
+      "La Tarasque",
+      "Le Drac",
+      "La Vouivre",
+      "Le Graoully"
+    ],
+    "reponse": 0,
+    "explication": "La ville de Tarascon fête chaque année cette bête, mi-lion mi-tortue, inscrite au patrimoine immatériel de l'Unesco.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tarasque",
+    "verif": [
+      "Marthe",
+      "Tarascon"
+    ]
+  },
+  {
+    "id": "myt-5-0223",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie grecque, qui accepte de mourir à la place de son mari, le roi Admète ?",
+    "choix": [
+      "Laodamie",
+      "Mégara",
+      "Évadné",
+      "Alceste"
+    ],
+    "reponse": 3,
+    "explication": "Héraclès, hôte du roi, la ramena des Enfers ; Euripide en fit une pièce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alceste",
+    "verif": [
+      "Admète",
+      "Héraclès",
+      "Euripide"
+    ]
+  },
+  {
+    "id": "myt-5-0224",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel devin grec comprenait le langage des animaux et guérit de leur folie les filles du roi Proétos ?",
+    "choix": [
+      "Amphiaraos",
+      "Mopsos",
+      "Mélampous",
+      "Calchas"
+    ],
+    "reponse": 2,
+    "explication": "De jeunes serpents qu'il avait élevés lui auraient purifié les oreilles pendant son sommeil, d'où son don.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9lampous",
+    "verif": [
+      "Proétos",
+      "oreilles"
+    ]
+  },
+  {
+    "id": "myt-5-0225",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle pièce de monnaie plaçait-on dans la bouche des morts grecs pour payer le passeur Charon ?",
+    "reponse": "Obole",
+    "variantes": [
+      "une obole",
+      "l'obole"
+    ],
+    "explication": "Faute de paiement, l'âme risquait d'errer cent ans au bord du fleuve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charon_(mythologie)",
+    "verif": [
+      "obole"
+    ]
+  },
+  {
+    "id": "myt-5-0226",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la légende arthurienne, seul le chevalier destiné à trouver le Graal peut s'asseoir sans danger sur le Siège périlleux.",
+    "reponse": true,
+    "explication": "Cette place de la Table ronde reste vide jusqu'à l'arrivée de Galaad.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_p%C3%A9rilleux",
+    "verif": [
+      "Galaad",
+      "Table ronde",
+      "Graal"
+    ]
   }
 ]

@@ -7524,5 +7524,471 @@
       "Art déco",
       "Empire State Building"
     ]
+  },
+  {
+    "id": "div-5-0193",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville peut-on admirer le retable d'Issenheim, peint par Matthias Grünewald ?",
+    "choix": [
+      "Beaune",
+      "Bâle",
+      "Colmar",
+      "Strasbourg"
+    ],
+    "reponse": 2,
+    "explication": "Il est exposé au musée Unterlinden ; il fut réalisé pour le couvent des Antonins d'Issenheim.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Retable_d'Issenheim",
+    "verif": [
+      "Colmar",
+      "Unterlinden"
+    ]
+  },
+  {
+    "id": "div-5-0194",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet déformé, visible seulement de côté, Holbein a-t-il caché dans « Les Ambassadeurs » ?",
+    "choix": [
+      "Un sablier",
+      "Un crâne",
+      "Un globe terrestre",
+      "Une couronne"
+    ],
+    "reponse": 1,
+    "explication": "Ce procédé s'appelle une anamorphose ; le tableau de 1533 se trouve à la National Gallery de Londres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Ambassadeurs_(Holbein)",
+    "verif": [
+      "anamorphose",
+      "crâne",
+      "1533"
+    ]
+  },
+  {
+    "id": "div-5-0195",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a peint « Le Voyageur contemplant une mer de nuages », vers 1818 ?",
+    "choix": [
+      "Caspar David Friedrich",
+      "William Turner",
+      "John Constable",
+      "Arnold Böcklin"
+    ],
+    "reponse": 0,
+    "explication": "Cette silhouette vue de dos est devenue l'image même du romantisme allemand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Voyageur_contemplant_une_mer_de_nuages",
+    "verif": [
+      "Caspar David Friedrich",
+      "1818"
+    ]
+  },
+  {
+    "id": "div-5-0196",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle peintre participe à la première exposition impressionniste de 1874 et épouse le frère d'Édouard Manet ?",
+    "choix": [
+      "Rosa Bonheur",
+      "Suzanne Valadon",
+      "Mary Cassatt",
+      "Berthe Morisot"
+    ],
+    "reponse": 3,
+    "explication": "Manet la prit plusieurs fois pour modèle, notamment dans « Le Balcon ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Berthe_Morisot",
+    "verif": [
+      "1874",
+      "Eugène Manet"
+    ]
+  },
+  {
+    "id": "div-5-0197",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle artiste a créé les « Nanas » colorées et le jardin des Tarots en Toscane ?",
+    "choix": [
+      "Niki de Saint Phalle",
+      "Sonia Delaunay",
+      "Germaine Richier",
+      "Louise Bourgeois"
+    ],
+    "reponse": 0,
+    "explication": "Avec Jean Tinguely, elle a aussi réalisé la fontaine Stravinsky à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niki_de_Saint_Phalle",
+    "verif": [
+      "Nanas",
+      "jardin des Tarots",
+      "Tinguely"
+    ]
+  },
+  {
+    "id": "div-5-0198",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le métier de Ferdinand Cheval, qui construisit seul un « Palais idéal » à Hauterives, dans la Drôme ?",
+    "choix": [
+      "Maçon",
+      "Instituteur",
+      "Facteur",
+      "Boulanger"
+    ],
+    "reponse": 2,
+    "explication": "Il y travailla trente-trois ans avec les pierres ramassées pendant ses tournées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palais_id%C3%A9al",
+    "verif": [
+      "facteur",
+      "Hauterives"
+    ]
+  },
+  {
+    "id": "div-5-0199",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se déroule le film « Le Troisième Homme », de Carol Reed ?",
+    "choix": [
+      "Budapest",
+      "Prague",
+      "Berlin",
+      "Vienne"
+    ],
+    "reponse": 3,
+    "explication": "Sorti en 1949, il est célèbre pour sa poursuite dans les égouts et sa musique jouée à la cithare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Troisi%C3%A8me_Homme_(film)",
+    "verif": [
+      "Vienne",
+      "cithare",
+      "égouts"
+    ]
+  },
+  {
+    "id": "div-5-0200",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur allemand signe « Nosferatu le vampire » en 1922 ?",
+    "choix": [
+      "Fritz Lang",
+      "Friedrich Wilhelm Murnau",
+      "Georg Wilhelm Pabst",
+      "Robert Wiene"
+    ],
+    "reponse": 1,
+    "explication": "C'est une adaptation non autorisée du « Dracula » de Bram Stoker : la justice ordonna la destruction des copies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nosferatu_le_vampire",
+    "verif": [
+      "Murnau",
+      "1922",
+      "Stoker"
+    ]
+  },
+  {
+    "id": "div-5-0201",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'originalité du court métrage « La Jetée » de Chris Marker, sorti en 1962 ?",
+    "choix": [
+      "Il n'a aucun son",
+      "Il est joué par des marionnettes",
+      "Il est fait presque entièrement de photographies",
+      "Il est filmé en un seul plan"
+    ],
+    "reponse": 2,
+    "explication": "Ce « photo-roman » de science-fiction a inspiré « L'Armée des douze singes » de Terry Gilliam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Jet%C3%A9e",
+    "verif": [
+      "1962",
+      "photo",
+      "L'Armée des douze singes"
+    ]
+  },
+  {
+    "id": "div-5-0202",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel film de 1967 Jacques Tati fit-il construire tout un décor de ville moderne, surnommé Tativille ?",
+    "choix": [
+      "Jour de fête",
+      "Mon oncle",
+      "Trafic",
+      "Playtime"
+    ],
+    "reponse": 3,
+    "explication": "Ce tournage très coûteux ruina le cinéaste, mais le film est aujourd'hui tenu pour un chef-d'œuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Playtime_(film)",
+    "verif": [
+      "Tativille",
+      "1967"
+    ]
+  },
+  {
+    "id": "div-5-0203",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville futuriste se déroule « Akira », le manga de Katsuhiro Ōtomo ?",
+    "choix": [
+      "Neo-Osaka",
+      "Neo-Tokyo",
+      "Tokyo-3",
+      "Megalopolis"
+    ],
+    "reponse": 1,
+    "explication": "Ōtomo a lui-même réalisé le film d'animation tiré de son œuvre, sorti en 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Akira_(manga)",
+    "verif": [
+      "Neo-Tokyo"
+    ]
+  },
+  {
+    "id": "div-5-0204",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la bande dessinée « Philémon » de Fred, où le héros arrive-t-il après être tombé dans un puits ?",
+    "choix": [
+      "Sur une lettre de l'océan Atlantique",
+      "Dans un cirque abandonné",
+      "Dans une ville sous la mer",
+      "Au centre de la Lune"
+    ],
+    "reponse": 0,
+    "explication": "Les lettres écrites sur les cartes y sont de vraies îles : Philémon échoue sur le premier A.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phil%C3%A9mon_(bande_dessin%C3%A9e)",
+    "verif": [
+      "lettres",
+      "Atlantique",
+      "Fred"
+    ]
+  },
+  {
+    "id": "div-5-0205",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur américain fait voyager le petit Nemo au pays des rêves, à partir de 1905 ?",
+    "choix": [
+      "Richard Outcault",
+      "Winsor McCay",
+      "George Herriman",
+      "Will Eisner"
+    ],
+    "reponse": 1,
+    "explication": "À la dernière case de chaque planche, l'enfant se réveille, souvent tombé de son lit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Little_Nemo",
+    "verif": [
+      "Winsor McCay",
+      "1905"
+    ]
+  },
+  {
+    "id": "div-5-0206",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels auteurs ont créé la série de bande dessinée « Les Cités obscures » ?",
+    "choix": [
+      "François Schuiten et Benoît Peeters",
+      "Jacques Tardi et Jean Vautrin",
+      "Philippe Druillet et Jacques Lob",
+      "Enki Bilal et Pierre Christin"
+    ],
+    "reponse": 0,
+    "explication": "L'architecture y tient le premier rôle, dès « Les Murailles de Samaris ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures",
+    "verif": [
+      "Schuiten",
+      "Peeters",
+      "Samaris"
+    ]
+  },
+  {
+    "id": "div-5-0207",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur américain a écrit l'opéra « Porgy and Bess », créé en 1935 ?",
+    "choix": [
+      "Cole Porter",
+      "Aaron Copland",
+      "Leonard Bernstein",
+      "George Gershwin"
+    ],
+    "reponse": 3,
+    "explication": "On y entend « Summertime », l'un des airs les plus repris de l'histoire du jazz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Porgy_and_Bess",
+    "verif": [
+      "Gershwin",
+      "1935",
+      "Summertime"
+    ]
+  },
+  {
+    "id": "div-5-0208",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chanteuse égyptienne était surnommée « l'Astre de l'Orient » ?",
+    "choix": [
+      "Asmahan",
+      "Warda",
+      "Oum Kalthoum",
+      "Fairouz"
+    ],
+    "reponse": 2,
+    "explication": "Une seule de ses chansons pouvait durer plus d'une heure ; elle chanta à l'Olympia, à Paris, en 1967.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oum_Kalthoum",
+    "verif": [
+      "Orient",
+      "Olympia",
+      "1967"
+    ]
+  },
+  {
+    "id": "div-5-0209",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel guitariste américain a produit en 1997 l'album « Buena Vista Social Club » avec de vieux musiciens de La Havane ?",
+    "choix": [
+      "Mark Knopfler",
+      "Pat Metheny",
+      "Carlos Santana",
+      "Ry Cooder"
+    ],
+    "reponse": 3,
+    "explication": "Wim Wenders en tira un film documentaire ; Compay Segundo et Ibrahim Ferrer devinrent célèbres dans le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Buena_Vista_Social_Club_(groupe)",
+    "verif": [
+      "Ry Cooder",
+      "Wim Wenders",
+      "Compay Segundo"
+    ]
+  },
+  {
+    "id": "div-5-0210",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel instrument a rendu célèbre l'Indien Ravi Shankar ?",
+    "choix": [
+      "L'harmonium",
+      "Le tabla",
+      "Le sitar",
+      "Le santour"
+    ],
+    "reponse": 2,
+    "explication": "Il donna des leçons à George Harrison, des Beatles ; la chanteuse Norah Jones est sa fille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ravi_Shankar",
+    "verif": [
+      "sitar",
+      "George Harrison",
+      "Norah Jones"
+    ]
+  },
+  {
+    "id": "div-5-0211",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le ballet « Coppélia », sur une musique de Léo Delibes, qui est Coppélia ?",
+    "choix": [
+      "Une poupée automate",
+      "Une bohémienne",
+      "Une princesse endormie",
+      "Une sirène"
+    ],
+    "reponse": 0,
+    "explication": "Le livret s'inspire de « L'Homme au sable » d'Hoffmann ; le ballet fut créé à Paris en 1870.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Copp%C3%A9lia",
+    "verif": [
+      "automate",
+      "Delibes",
+      "1870"
+    ]
+  },
+  {
+    "id": "div-5-0212",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve la Villa Savoye, bâtie sur pilotis par Le Corbusier ?",
+    "choix": [
+      "Ronchamp",
+      "Poissy",
+      "Marseille",
+      "Firminy"
+    ],
+    "reponse": 1,
+    "explication": "Achevée en 1931, elle illustre ses « cinq points de l'architecture moderne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Villa_Savoye",
+    "verif": [
+      "Poissy",
+      "pilotis",
+      "1931"
+    ]
+  },
+  {
+    "id": "div-5-0213",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle ville se trouve la Casa Milà, dite « La Pedrera », dessinée par Antoni Gaudí ?",
+    "reponse": "Barcelone",
+    "variantes": [
+      "Barcelona"
+    ],
+    "explication": "Sa façade ondulée et ses étranges cheminées choquèrent bien des habitants vers 1910.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casa_Mil%C3%A0",
+    "verif": [
+      "Barcelone",
+      "Pedrera"
+    ]
+  },
+  {
+    "id": "div-5-0214",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Le Dictateur », sorti en 1940, est un film muet de Charlie Chaplin.",
+    "reponse": false,
+    "explication": "C'est au contraire son premier film entièrement parlant ; il s'achève par un long discours pour la paix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Dictateur",
+    "verif": [
+      "parlant",
+      "1940",
+      "discours"
+    ]
   }
 ]
