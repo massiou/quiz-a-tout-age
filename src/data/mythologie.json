@@ -8971,5 +8971,472 @@
       "Table ronde",
       "Graal"
     ]
+  },
+  {
+    "id": "myt-5-0227",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle matière était faite l'épaule que les dieux donnèrent à Pélops en le ramenant à la vie ?",
+    "choix": [
+      "En or",
+      "En ivoire",
+      "En marbre",
+      "En bronze"
+    ],
+    "reponse": 1,
+    "explication": "Il épousa ensuite Hippodamie après avoir gagné une course de chars ; le Péloponnèse porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9lops",
+    "verif": [
+      "ivoire",
+      "Hippodamie",
+      "Péloponnèse"
+    ]
+  },
+  {
+    "id": "myt-5-0228",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel peuple Memnon, fils de la déesse Éos et allié des Troyens, était-il le roi ?",
+    "choix": [
+      "Les Éthiopiens",
+      "Les Lyciens",
+      "Les Phrygiens",
+      "Les Thraces"
+    ],
+    "reponse": 0,
+    "explication": "Achille le tua ; les Grecs donnèrent son nom à deux colosses de Thèbes, en Égypte, dont l'un « chantait » à l'aube.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Memnon_(mythologie)",
+    "verif": [
+      "Éthiopiens",
+      "Achille",
+      "Éos"
+    ]
+  },
+  {
+    "id": "myt-5-0229",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu nordique vengera Odin en tuant le loup Fenrir lors du Ragnarök ?",
+    "choix": [
+      "Bragi",
+      "Njörd",
+      "Höd",
+      "Vidar"
+    ],
+    "reponse": 3,
+    "explication": "Surnommé le dieu silencieux, il porte une épaisse chaussure et fait partie des survivants du Ragnarök.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vidar",
+    "verif": [
+      "Fenrir",
+      "Odin",
+      "chaussure"
+    ]
+  },
+  {
+    "id": "myt-5-0230",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La déesse Éos obtint de Zeus l'immortalité pour son époux Tithon. Qu'oublia-t-elle de demander ?",
+    "choix": [
+      "La jeunesse éternelle",
+      "Le don de prophétie",
+      "La force d'un héros",
+      "Le droit de vivre sur l'Olympe"
+    ],
+    "reponse": 0,
+    "explication": "Tithon vieillit donc sans fin, et la déesse finit par le changer en cigale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tithon",
+    "verif": [
+      "immortalité",
+      "jeunesse",
+      "cigale"
+    ]
+  },
+  {
+    "id": "myt-5-0231",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme Zeus enleva-t-il la princesse phénicienne Europe ?",
+    "choix": [
+      "Un cygne",
+      "Une pluie d'or",
+      "Un taureau blanc",
+      "Un aigle"
+    ],
+    "reponse": 2,
+    "explication": "Il la porta à travers la mer jusqu'en Crète ; elle fut la mère du roi Minos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Europe_(fille_d'Ag%C3%A9nor)",
+    "verif": [
+      "taureau",
+      "Crète",
+      "Minos"
+    ]
+  },
+  {
+    "id": "myt-5-0232",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quel animal la jeune Io, aimée de Zeus, fut-elle transformée ?",
+    "choix": [
+      "Une biche",
+      "Une ourse",
+      "Une génisse",
+      "Une hirondelle"
+    ],
+    "reponse": 2,
+    "explication": "Héra la fit garder par Argos aux cent yeux, puis poursuivre par un taon jusqu'en Égypte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Io_(mythologie)",
+    "verif": [
+      "génisse",
+      "taon",
+      "Égypte"
+    ]
+  },
+  {
+    "id": "myt-5-0233",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète et musicien fut sauvé de la noyade par un dauphin que son chant avait charmé ?",
+    "choix": [
+      "Arion",
+      "Linos",
+      "Amphion",
+      "Thamyris"
+    ],
+    "reponse": 0,
+    "explication": "Hérodote raconte que des marins voulaient lui voler ses richesses ; le dauphin le déposa au cap Ténare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arion_de_M%C3%A9thymne",
+    "verif": [
+      "dauphin",
+      "Hérodote",
+      "Ténare"
+    ]
+  },
+  {
+    "id": "myt-5-0234",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vieux dieu marin changeait sans cesse de forme pour éviter de révéler l'avenir ?",
+    "choix": [
+      "Protée",
+      "Nérée",
+      "Glaucos",
+      "Triton"
+    ],
+    "reponse": 0,
+    "explication": "Il gardait les phoques de Poséidon ; Ménélas dut le tenir fermement pour obtenir une réponse. L'adjectif « protéiforme » vient de lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prot%C3%A9e_(mythologie)",
+    "verif": [
+      "phoques",
+      "Ménélas",
+      "Poséidon"
+    ]
+  },
+  {
+    "id": "myt-5-0235",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la mort de Méléagre, quel objet sa mère Althée jeta-t-elle au feu ?",
+    "choix": [
+      "Une tresse de cheveux",
+      "Une flèche",
+      "Un tison",
+      "Un anneau"
+    ],
+    "reponse": 2,
+    "explication": "Les Moires avaient prédit qu'il vivrait tant que ce morceau de bois ne serait pas consumé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9l%C3%A9agre_(mythologie)",
+    "verif": [
+      "tison",
+      "Althée",
+      "Moires"
+    ]
+  },
+  {
+    "id": "myt-5-0236",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville égyptienne Neith, déesse de la guerre et du tissage, était-elle la patronne ?",
+    "choix": [
+      "Saïs",
+      "Abydos",
+      "Dendérah",
+      "Éléphantine"
+    ],
+    "reponse": 0,
+    "explication": "Cette ville du delta fut la capitale de la XXVIe dynastie ; les Grecs identifiaient Neith à Athéna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neith",
+    "verif": [
+      "Saïs",
+      "Athéna"
+    ]
+  },
+  {
+    "id": "myt-5-0237",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie du corps le dieu nordique Týr perdit-il quand on enchaîna le loup Fenrir ?",
+    "choix": [
+      "Une main",
+      "Un œil",
+      "Un pied",
+      "Une oreille"
+    ],
+    "reponse": 0,
+    "explication": "Il l'avait placée dans la gueule du loup en gage de bonne foi, alors que les dieux trichaient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%BDr",
+    "verif": [
+      "main",
+      "Fenrir"
+    ]
+  },
+  {
+    "id": "myt-5-0238",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de chevaux tirent le char de Surya, le dieu hindou du Soleil ?",
+    "choix": [
+      "Quatre",
+      "Sept",
+      "Douze",
+      "Trois"
+    ],
+    "reponse": 1,
+    "explication": "Le grand temple de Konârak, en Inde, a été construit au XIIIe siècle en forme de char solaire en son honneur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Surya",
+    "verif": [
+      "sept chevaux",
+      "Konârak"
+    ]
+  },
+  {
+    "id": "myt-5-0239",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que symbolise le dieu égyptien Hâpy ?",
+    "choix": [
+      "Le vent du désert",
+      "L'étoile du matin",
+      "La crue du Nil",
+      "Les moissons de lin"
+    ],
+    "reponse": 2,
+    "explication": "On le représente avec un ventre rond, signe d'abondance, et une coiffe de plantes aquatiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A2py",
+    "verif": [
+      "crue",
+      "Nil"
+    ]
+  },
+  {
+    "id": "myt-5-0240",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville Manco Cápac, premier souverain inca légendaire, aurait-il fondée ?",
+    "choix": [
+      "Cuzco",
+      "Machu Picchu",
+      "Quito",
+      "Arequipa"
+    ],
+    "reponse": 0,
+    "explication": "Son père, le dieu Soleil, lui aurait donné un bâton d'or qui devait s'enfoncer à l'endroit choisi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manco_C%C3%A1pac",
+    "verif": [
+      "Cuzco",
+      "Soleil",
+      "or"
+    ]
+  },
+  {
+    "id": "myt-5-0241",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu hindou des richesses et des trésors est aussi le roi des yakshas ?",
+    "choix": [
+      "Surya",
+      "Varuna",
+      "Kubera",
+      "Kama"
+    ],
+    "reponse": 2,
+    "explication": "Gardien du Nord, il est représenté avec un gros ventre ; Ravana, son demi-frère, lui prit la ville de Lanka.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kubera",
+    "verif": [
+      "yaksha",
+      "Ravana",
+      "Lanka"
+    ]
+  },
+  {
+    "id": "myt-5-0242",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel instrument entoure le dieu japonais du tonnerre, Raijin ?",
+    "choix": [
+      "Des tambours",
+      "Des flûtes",
+      "Des cloches",
+      "Des cymbales"
+    ],
+    "reponse": 0,
+    "explication": "On le représente souvent avec Fūjin, le dieu du vent, qui porte un grand sac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raijin",
+    "verif": [
+      "tambours",
+      "Fūjin"
+    ]
+  },
+  {
+    "id": "myt-5-0243",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fondateur légendaire de la dynastie Xia aurait maîtrisé les crues des fleuves chinois ?",
+    "choix": [
+      "Yu le Grand",
+      "Fuxi",
+      "L'Empereur jaune",
+      "Yao"
+    ],
+    "reponse": 0,
+    "explication": "Il travailla treize ans à creuser des canaux ; on raconte qu'il passa trois fois devant sa maison sans y entrer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yu_le_Grand",
+    "verif": [
+      "Xia",
+      "trois fois"
+    ]
+  },
+  {
+    "id": "myt-5-0244",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant de la mythologie irlandaise possède un œil dont le regard détruit tout ?",
+    "choix": [
+      "Bres",
+      "Goibniu",
+      "Balor",
+      "Manannan Mac Lir"
+    ],
+    "reponse": 2,
+    "explication": "Chef des Fomoires, il est tué par son petit-fils Lug à la bataille de Mag Tuired.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balor",
+    "verif": [
+      "œil",
+      "Lug",
+      "Fomoires"
+    ]
+  },
+  {
+    "id": "myt-5-0245",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la légende arthurienne, quelle fée élève Lancelot dans son domaine sous les eaux ?",
+    "choix": [
+      "Morgane",
+      "Mélusine",
+      "Viviane",
+      "Énide"
+    ],
+    "reponse": 2,
+    "explication": "Surnommée la Dame du Lac, elle apprit aussi la magie de Merlin et finit par l'enfermer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dame_du_Lac",
+    "verif": [
+      "Lancelot",
+      "Viviane",
+      "Merlin"
+    ]
+  },
+  {
+    "id": "myt-5-0246",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu mésopotamien de la sagesse et des eaux douces avertit Uta-napishtim du Déluge ?",
+    "choix": [
+      "Enlil, seigneur du vent",
+      "Anu, dieu du ciel",
+      "Enki, aussi appelé Ea",
+      "Sîn, dieu de la Lune"
+    ],
+    "reponse": 2,
+    "explication": "Il vit dans l'Apsû, l'abîme des eaux souterraines, et sa ville est Eridu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ea_(dieu)",
+    "verif": [
+      "Enki",
+      "Eridu",
+      "Déluge"
+    ]
+  },
+  {
+    "id": "myt-5-0247",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie inca, Mama Quilla est la déesse de la Lune.",
+    "reponse": true,
+    "explication": "Sœur et épouse d'Inti, le Soleil, elle réglait le calendrier et les fêtes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mama_Quilla",
+    "verif": [
+      "Lune",
+      "Inti"
+    ]
+  },
+  {
+    "id": "myt-5-0248",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans le Kalevala finlandais, quel moulin magique produit sans fin de la farine, du sel et de l'or ?",
+    "reponse": "Sampo",
+    "variantes": [
+      "le Sampo"
+    ],
+    "explication": "Il fut forgé par Ilmarinen pour Louhi, la maîtresse de Pohjola, puis perdu en mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sampo",
+    "verif": [
+      "Ilmarinen",
+      "moulin"
+    ]
   }
 ]

@@ -7070,5 +7070,474 @@
       "1999",
       "Dreamcast"
     ]
+  },
+  {
+    "id": "jv-5-0200",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a créé « Wolfenstein 3D », l'un des premiers grands jeux de tir à la première personne, en 1992 ?",
+    "choix": [
+      "Epic Games",
+      "3D Realms",
+      "id Software",
+      "Raven Software"
+    ],
+    "reponse": 2,
+    "explication": "Ses auteurs, dont John Carmack et John Romero, sortirent « Doom » l'année suivante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wolfenstein_3D",
+    "verif": [
+      "id Software",
+      "1992",
+      "Romero"
+    ]
+  },
+  {
+    "id": "jv-5-0201",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage le joueur incarne-t-il dans « Half-Life », sorti en 1998 ?",
+    "choix": [
+      "Duke Nukem",
+      "Master Chief",
+      "Adam Jensen",
+      "Gordon Freeman"
+    ],
+    "reponse": 3,
+    "explication": "Ce physicien du centre de recherche de Black Mesa ne prononce jamais un mot.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Half-Life_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Gordon Freeman",
+      "Black Mesa",
+      "1998"
+    ]
+  },
+  {
+    "id": "jv-5-0202",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de Peter Molyneux, sorti en 1989, est considéré comme le premier « god game » ?",
+    "choix": [
+      "Populous",
+      "Black and White",
+      "Theme Park",
+      "Dungeon Keeper"
+    ],
+    "reponse": 0,
+    "explication": "Le joueur y modèle le relief du terrain pour aider ses fidèles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Populous_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Molyneux",
+      "1989",
+      "god game"
+    ]
+  },
+  {
+    "id": "jv-5-0203",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a conçu « Pitfall! », grand succès de l'Atari 2600 en 1982 ?",
+    "choix": [
+      "Warren Robinett",
+      "David Crane",
+      "Ed Logg",
+      "Howard Scott Warshaw"
+    ],
+    "reponse": 1,
+    "explication": "Son héros, Pitfall Harry, traverse la jungle en sautant par-dessus des crocodiles et en s'accrochant à des lianes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pitfall!",
+    "verif": [
+      "David Crane",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0204",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé le jeu d'arcade « Galaga » en 1981 ?",
+    "choix": [
+      "Taito",
+      "Namco",
+      "Konami",
+      "Sega"
+    ],
+    "reponse": 1,
+    "explication": "C'est la suite de « Galaxian » ; un ennemi peut y capturer le vaisseau du joueur, qui pourra ensuite en piloter deux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Galaga",
+    "verif": [
+      "Namco",
+      "1981",
+      "Galaxian"
+    ]
+  },
+  {
+    "id": "jv-5-0205",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ancien animateur de Disney a dessiné « Dragon's Lair », jeu d'arcade sur LaserDisc de 1983 ?",
+    "choix": [
+      "Glen Keane",
+      "Don Bluth",
+      "Ralph Bakshi",
+      "Tim Burton"
+    ],
+    "reponse": 1,
+    "explication": "Le joueur guide le chevalier Dirk l'Audacieux dans un véritable dessin animé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon's_Lair",
+    "verif": [
+      "Don Bluth",
+      "LaserDisc",
+      "1983"
+    ]
+  },
+  {
+    "id": "jv-5-0206",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu Jordan Mechner a-t-il créé en 1984, pendant ses études, avant « Prince of Persia » ?",
+    "choix": [
+      "The Last Express",
+      "Lode Runner",
+      "Karateka",
+      "Choplifter"
+    ],
+    "reponse": 2,
+    "explication": "Il filma son professeur de karaté pour rendre les mouvements réalistes. Le jeu sortit sur Apple II.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karateka_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Mechner",
+      "Apple II",
+      "1984"
+    ]
+  },
+  {
+    "id": "jv-5-0207",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de 1992 a posé les bases de la stratégie en temps réel moderne ?",
+    "choix": [
+      "Warcraft",
+      "Dune II",
+      "Command and Conquer",
+      "Total Annihilation"
+    ],
+    "reponse": 1,
+    "explication": "Développé par Westwood Studios, il fait récolter l'épice de la planète Arrakis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dune_II_:_La_Bataille_d'Arrakis",
+    "verif": [
+      "Westwood",
+      "1992",
+      "stratégie en temps réel"
+    ]
+  },
+  {
+    "id": "jv-5-0208",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de combat, sorti en 1993 par Sega, fut le premier du genre en 3D polygonale ?",
+    "choix": [
+      "Virtua Fighter",
+      "Tekken",
+      "Soul Edge",
+      "Battle Arena Toshinden"
+    ],
+    "reponse": 0,
+    "explication": "Yu Suzuki et son équipe d'AM2 l'ont conçu pour la borne Model 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Virtua_Fighter_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Yu Suzuki",
+      "1993",
+      "Model 1"
+    ]
+  },
+  {
+    "id": "jv-5-0209",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle voiture roule-t-on dans « Out Run », jeu d'arcade de Sega sorti en 1986 ?",
+    "choix": [
+      "Une Ferrari Testarossa décapotable",
+      "Une Lamborghini Countach",
+      "Une Porsche 911",
+      "Une Lotus Esprit"
+    ],
+    "reponse": 0,
+    "explication": "Le joueur choisissait sa musique avant de partir et son chemin à chaque embranchement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Out_Run",
+    "verif": [
+      "Testarossa",
+      "1986"
+    ]
+  },
+  {
+    "id": "jv-5-0210",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal dirige-t-on dans « Ecco », jeu sorti sur Mega Drive en 1992 ?",
+    "choix": [
+      "Un orque",
+      "Une loutre",
+      "Un dauphin",
+      "Un phoque"
+    ],
+    "reponse": 2,
+    "explication": "Il cherche son groupe, emporté par une étrange tempête, et se sert de son sonar pour se repérer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ecco_the_Dolphin",
+    "verif": [
+      "dauphin",
+      "1992"
+    ]
+  },
+  {
+    "id": "jv-5-0211",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où vivent les peuples du jeu de rôle « Xenoblade Chronicles », sorti sur Wii ?",
+    "choix": [
+      "Sur le corps de deux titans figés",
+      "Dans des villes sous-marines",
+      "Sur le dos d'une tortue géante",
+      "Dans un arbre creux"
+    ],
+    "reponse": 0,
+    "explication": "Bionis et Mékonis se sont affrontés avant de s'immobiliser ; le jeu a été développé par Monolith Soft.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xenoblade_Chronicles",
+    "verif": [
+      "Bionis",
+      "Monolith Soft",
+      "Wii"
+    ]
+  },
+  {
+    "id": "jv-5-0212",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quoi saute le héros du jeu d'arcade « Q*bert », sorti en 1982 ?",
+    "choix": [
+      "Une pyramide de cubes",
+      "Des nénuphars",
+      "Des toits d'immeubles",
+      "Des touches de piano"
+    ],
+    "reponse": 0,
+    "explication": "Chaque saut change la couleur d'un cube ; quand il est touché, Q*bert « jure » dans une bulle remplie de signes incompréhensibles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Q*bert",
+    "verif": [
+      "pyramide",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0213",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels éléments de jeu le studio Mega Crit a-t-il réunis dans « Slay the Spire » ?",
+    "choix": [
+      "Un puzzle et une course",
+      "Un jeu de cartes et un rogue-like",
+      "Un jeu de rythme et un jeu de tir",
+      "Un simulateur de ferme et un jeu de combat"
+    ],
+    "reponse": 1,
+    "explication": "On construit son paquet de cartes en montant une tour dont les étages changent à chaque partie ; le jeu a inspiré de nombreux successeurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Slay_the_Spire",
+    "verif": [
+      "cartes",
+      "rogue"
+    ]
+  },
+  {
+    "id": "jv-5-0214",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Phoenix Wright, héros d'une série de jeux de Capcom ?",
+    "choix": [
+      "Détective privé",
+      "Journaliste",
+      "Médecin légiste",
+      "Avocat"
+    ],
+    "reponse": 3,
+    "explication": "La série « Ace Attorney » est née sur Game Boy Advance en 2001 ; on y lance le fameux « Objection ! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phoenix_Wright",
+    "verif": [
+      "avocat",
+      "Capcom"
+    ]
+  },
+  {
+    "id": "jv-5-0215",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu du studio français Asobo se passe en 1348, pendant la peste, avec une héroïne nommée Amicia ?",
+    "choix": [
+      "A Plague Tale: Innocence",
+      "Kingdom Come: Deliverance",
+      "Pentiment",
+      "Blasphemous"
+    ],
+    "reponse": 0,
+    "explication": "Amicia et son petit frère Hugo y fuient l'Inquisition et des nuées de rats dans le sud-ouest de la France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/A_Plague_Tale:_Innocence",
+    "verif": [
+      "Asobo",
+      "Amicia",
+      "1348"
+    ]
+  },
+  {
+    "id": "jv-5-0216",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu d'Ubisoft Montpellier, sorti en 2014, raconte la Première Guerre mondiale à travers quatre personnages et un chien ?",
+    "choix": [
+      "11-11 Memories Retold",
+      "Verdun",
+      "Soldats inconnus : Mémoires de la Grande Guerre",
+      "Battlefield 1"
+    ],
+    "reponse": 2,
+    "explication": "Il s'inspire de lettres de soldats et contient des fiches historiques ; le chien s'appelle Walt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Soldats_inconnus_:_M%C3%A9moires_de_la_Grande_Guerre",
+    "verif": [
+      "Ubisoft Montpellier",
+      "2014",
+      "Walt"
+    ]
+  },
+  {
+    "id": "jv-5-0217",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année est sorti le Commodore 64, l'un des ordinateurs familiaux les plus vendus de l'histoire ?",
+    "choix": [
+      "1977",
+      "1982",
+      "1985",
+      "1988"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient de ses 64 kilo-octets de mémoire ; sa puce sonore SID est encore appréciée des musiciens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Commodore_64",
+    "verif": [
+      "1982",
+      "SID"
+    ]
+  },
+  {
+    "id": "jv-5-0218",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quels lieux étranges se déroulent les niveaux de « Psychonauts », jeu de Tim Schafer sorti en 2005 ?",
+    "choix": [
+      "Des tableaux célèbres",
+      "L'esprit des personnages",
+      "L'intérieur d'un ordinateur",
+      "Des planètes minuscules"
+    ],
+    "reponse": 1,
+    "explication": "Le héros, Raz, est un jeune acrobate échappé d'un cirque ; le jeu est le premier du studio Double Fine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Psychonauts",
+    "verif": [
+      "esprit",
+      "Double Fine",
+      "2005"
+    ]
+  },
+  {
+    "id": "jv-5-0219",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel homme d'affaires britannique a lancé l'Amstrad CPC, ordinateur familial très populaire en France dans les années 1980 ?",
+    "choix": [
+      "Clive Sinclair",
+      "Jack Tramiel",
+      "Alan Sugar",
+      "Chris Curry"
+    ],
+    "reponse": 2,
+    "explication": "Sorti en 1984, l'ordinateur était vendu avec son écran et son lecteur de cassettes intégré. « Amstrad » vient d'« Alan Michael Sugar Trading ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amstrad_CPC",
+    "verif": [
+      "Alan Sugar",
+      "1984",
+      "cassette"
+    ]
+  },
+  {
+    "id": "jv-5-0220",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La console Philips CD-i a accueilli des jeux « Zelda » qui n'ont pas été développés par Nintendo.",
+    "reponse": true,
+    "explication": "Ils sont nés d'un accord entre Nintendo et Philips, après l'abandon d'un lecteur de CD pour la Super Nintendo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/CD-i",
+    "verif": [
+      "Zelda",
+      "Nintendo",
+      "Philips"
+    ]
+  },
+  {
+    "id": "jv-5-0221",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel jeu d'arcade d'Atari, sorti en 1979, un petit vaisseau triangulaire détruit-il des rochers qui se brisent en morceaux ?",
+    "reponse": "Asteroids",
+    "variantes": [
+      "Asteroid",
+      "Astéroïdes"
+    ],
+    "explication": "Conçu par Lyle Rains et Ed Logg, il utilisait un écran à affichage vectoriel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asteroids",
+    "verif": [
+      "1979",
+      "Ed Logg",
+      "vectoriel"
+    ]
   }
 ]

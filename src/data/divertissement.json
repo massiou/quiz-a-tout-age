@@ -7990,5 +7990,472 @@
       "1940",
       "discours"
     ]
+  },
+  {
+    "id": "div-5-0215",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre préraphaélite a représenté « Ophélie » flottant dans un ruisseau fleuri ?",
+    "choix": [
+      "Dante Gabriel Rossetti",
+      "William Holman Hunt",
+      "John Everett Millais",
+      "Edward Burne-Jones"
+    ],
+    "reponse": 2,
+    "explication": "Son modèle, Elizabeth Siddal, posa des heures dans une baignoire pleine d'eau. Le tableau est à la Tate Britain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oph%C3%A9lie_(Millais)",
+    "verif": [
+      "Siddal",
+      "Tate"
+    ]
+  },
+  {
+    "id": "div-5-0216",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel musée peut-on voir « La Tempête », le tableau énigmatique de Giorgione ?",
+    "choix": [
+      "Le musée des Offices",
+      "Le musée du Prado",
+      "Les Galeries de l'Académie de Venise",
+      "La National Gallery"
+    ],
+    "reponse": 2,
+    "explication": "Peint au début du XVIe siècle, il a reçu des dizaines d'interprétations sans qu'aucune s'impose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Temp%C3%AAte_(Giorgione)",
+    "verif": [
+      "Venise",
+      "Accademia"
+    ]
+  },
+  {
+    "id": "div-5-0217",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville le peintre Canaletto a-t-il rendue célèbre par ses vues très précises ?",
+    "choix": [
+      "Florence",
+      "Naples",
+      "Venise",
+      "Rome"
+    ],
+    "reponse": 2,
+    "explication": "Très apprécié des voyageurs anglais, il séjourna aussi une dizaine d'années à Londres au XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canaletto",
+    "verif": [
+      "Venise",
+      "Londres"
+    ]
+  },
+  {
+    "id": "div-5-0218",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle peintre d'origine polonaise est célèbre pour ses portraits Art déco et son autoportrait en Bugatti verte ?",
+    "choix": [
+      "Sonia Delaunay",
+      "Suzanne Valadon",
+      "Tamara de Lempicka",
+      "Marie Laurencin"
+    ],
+    "reponse": 2,
+    "explication": "Elle connut la gloire dans le Paris des années 1920 et 1930, puis partit vivre en Amérique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tamara_de_Lempicka",
+    "verif": [
+      "Art déco",
+      "Bugatti"
+    ]
+  },
+  {
+    "id": "div-5-0219",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle peintre américaine est connue pour ses fleurs en très gros plan et ses paysages du Nouveau-Mexique ?",
+    "choix": [
+      "Mary Cassatt",
+      "Lee Krasner",
+      "Georgia O'Keeffe",
+      "Helen Frankenthaler"
+    ],
+    "reponse": 2,
+    "explication": "Un musée lui est consacré à Santa Fe ; elle épousa le photographe Alfred Stieglitz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georgia_O'Keeffe",
+    "verif": [
+      "Nouveau-Mexique",
+      "Santa Fe",
+      "Stieglitz"
+    ]
+  },
+  {
+    "id": "div-5-0220",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste du pop art agrandissait des images de bande dessinée, avec leurs points d'imprimerie ?",
+    "choix": [
+      "Jasper Johns",
+      "Claes Oldenburg",
+      "Roy Lichtenstein",
+      "Robert Rauschenberg"
+    ],
+    "reponse": 2,
+    "explication": "Son tableau « Whaam! », de 1963, est l'un des plus connus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roy_Lichtenstein",
+    "verif": [
+      "Whaam!",
+      "pop art",
+      "bande dessinée"
+    ]
+  },
+  {
+    "id": "div-5-0221",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte, dernier directeur du Bauhaus, a dessiné le pavillon allemand de Barcelone en 1929 ?",
+    "choix": [
+      "Ludwig Mies van der Rohe",
+      "Walter Gropius",
+      "Erich Mendelsohn",
+      "Peter Behrens"
+    ],
+    "reponse": 0,
+    "explication": "On lui attribue la formule « Less is more » ; il fit ensuite carrière à Chicago.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe",
+    "verif": [
+      "Bauhaus",
+      "Barcelone",
+      "Chicago"
+    ]
+  },
+  {
+    "id": "div-5-0222",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans l'opéra « Turandot » de Puccini, que doivent faire les prétendants de la princesse ?",
+    "choix": [
+      "Gagner un tournoi",
+      "Rapporter une fleur magique",
+      "Chanter sans se tromper",
+      "Résoudre trois énigmes"
+    ],
+    "reponse": 3,
+    "explication": "Puccini mourut avant la fin ; Franco Alfano acheva l'œuvre, créée à la Scala en 1926. On y entend « Nessun dorma ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Turandot",
+    "verif": [
+      "énigmes",
+      "Alfano",
+      "Nessun dorma"
+    ]
+  },
+  {
+    "id": "div-5-0223",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Rigoletto, dans l'opéra de Verdi ?",
+    "choix": [
+      "Barbier",
+      "Bouffon",
+      "Médecin",
+      "Tailleur"
+    ],
+    "reponse": 1,
+    "explication": "L'opéra, créé à Venise en 1851, s'inspire du « Roi s'amuse » de Victor Hugo ; on y chante « La donna è mobile ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rigoletto",
+    "verif": [
+      "bouffon",
+      "Le roi s'amuse",
+      "1851"
+    ]
+  },
+  {
+    "id": "div-5-0224",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel pianiste, qui avait perdu un bras pendant la Première Guerre mondiale, Ravel a-t-il écrit le « Concerto pour la main gauche » ?",
+    "choix": [
+      "Paul Wittgenstein",
+      "Arthur Rubinstein",
+      "Alfred Cortot",
+      "Wilhelm Kempff"
+    ],
+    "reponse": 0,
+    "explication": "Ce pianiste autrichien était le frère du philosophe Ludwig Wittgenstein.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Concerto_pour_la_main_gauche",
+    "verif": [
+      "Paul Wittgenstein"
+    ]
+  },
+  {
+    "id": "div-5-0225",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle danseuse et chorégraphe américaine, pionnière de la danse moderne, a créé le ballet « Appalachian Spring » en 1944 ?",
+    "choix": [
+      "Isadora Duncan",
+      "Martha Graham",
+      "Trisha Brown",
+      "Ruth Saint Denis"
+    ],
+    "reponse": 1,
+    "explication": "Aaron Copland en composa la musique ; sa technique, fondée sur la contraction et le relâchement, est enseignée dans le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martha_Graham",
+    "verif": [
+      "Appalachian Spring",
+      "contraction"
+    ]
+  },
+  {
+    "id": "div-5-0226",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel bouleversement du cinéma sert de toile de fond à la comédie musicale « Chantons sous la pluie » ?",
+    "choix": [
+      "L'arrivée de la télévision",
+      "L'invention de la couleur",
+      "Le passage du muet au parlant",
+      "La naissance du dessin animé"
+    ],
+    "reponse": 2,
+    "explication": "Gene Kelly a coréalisé le film avec Stanley Donen ; il est sorti en 1952.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chantons_sous_la_pluie",
+    "verif": [
+      "parlant",
+      "Stanley Donen",
+      "1952"
+    ]
+  },
+  {
+    "id": "div-5-0227",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé « La Règle du jeu », film mal accueilli en 1939 puis reconnu comme un chef-d'œuvre ?",
+    "choix": [
+      "Marcel Carné",
+      "Jean Renoir",
+      "René Clair",
+      "Julien Duvivier"
+    ],
+    "reponse": 1,
+    "explication": "Le film se déroule pendant une partie de chasse en Sologne ; Renoir y joue lui-même le rôle d'Octave.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_R%C3%A8gle_du_jeu",
+    "verif": [
+      "Renoir",
+      "1939",
+      "Sologne"
+    ]
+  },
+  {
+    "id": "div-5-0228",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Le Voleur de bicyclette » de Vittorio De Sica, dans quelle ville Antonio cherche-t-il son vélo ?",
+    "choix": [
+      "Naples",
+      "Rome",
+      "Milan",
+      "Turin"
+    ],
+    "reponse": 1,
+    "explication": "Sorti en 1948, c'est l'un des grands films du néoréalisme, tourné avec des acteurs non professionnels.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Voleur_de_bicyclette",
+    "verif": [
+      "Rome",
+      "1948",
+      "néoréalis"
+    ]
+  },
+  {
+    "id": "div-5-0229",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste a dirigé Marilyn Monroe dans « Certains l'aiment chaud », en 1959 ?",
+    "choix": [
+      "Howard Hawks",
+      "George Cukor",
+      "John Huston",
+      "Billy Wilder"
+    ],
+    "reponse": 3,
+    "explication": "Tony Curtis et Jack Lemmon y jouent deux musiciens déguisés en femmes pour fuir des gangsters.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Certains_l'aiment_chaud",
+    "verif": [
+      "Billy Wilder",
+      "Jack Lemmon",
+      "1959"
+    ]
+  },
+  {
+    "id": "div-5-0230",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé avec René Laloux l'univers du film d'animation « La Planète sauvage », sorti en 1973 ?",
+    "choix": [
+      "Moebius",
+      "Philippe Druillet",
+      "Roland Topor",
+      "Jean-Claude Forest"
+    ],
+    "reponse": 2,
+    "explication": "Le film, réalisé en grande partie à Prague, reçut un prix spécial au Festival de Cannes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Plan%C3%A8te_sauvage",
+    "verif": [
+      "Roland Topor",
+      "1973",
+      "Prague"
+    ]
+  },
+  {
+    "id": "div-5-0231",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel poète Paul Grimault a-t-il écrit le dessin animé « Le Roi et l'Oiseau » ?",
+    "choix": [
+      "Paul Éluard",
+      "Robert Desnos",
+      "Louis Aragon",
+      "Jacques Prévert"
+    ],
+    "reponse": 3,
+    "explication": "Inspiré d'un conte d'Andersen, le film sortit sous sa forme définitive en 1980, plus de trente ans après ses débuts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_et_l'Oiseau",
+    "verif": [
+      "Jacques Prévert",
+      "Andersen",
+      "1980"
+    ]
+  },
+  {
+    "id": "div-5-0232",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel journal Gaston Lagaffe est-il apparu en 1957 ?",
+    "choix": [
+      "Tintin",
+      "Spirou",
+      "Pilote",
+      "Pif Gadget"
+    ],
+    "reponse": 1,
+    "explication": "André Franquin l'imagina d'abord comme un « héros sans emploi » qui traînait dans les pages du magazine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaston_(bande_dessin%C3%A9e)",
+    "verif": [
+      "Spirou",
+      "1957",
+      "Franquin"
+    ]
+  },
+  {
+    "id": "div-5-0233",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est l'auteur de la bande dessinée « Calvin et Hobbes » ?",
+    "choix": [
+      "Charles M. Schulz",
+      "Jim Davis",
+      "Bill Watterson",
+      "Gary Larson"
+    ],
+    "reponse": 2,
+    "explication": "Il a arrêté la série en 1995 et a toujours refusé de vendre des produits dérivés de ses personnages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calvin_et_Hobbes",
+    "verif": [
+      "Bill Watterson",
+      "1995"
+    ]
+  },
+  {
+    "id": "div-5-0234",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien argentin a renouvelé le tango avec le « tango nuevo » et la pièce « Libertango » ?",
+    "choix": [
+      "Astor Piazzolla",
+      "Carlos Gardel",
+      "Aníbal Troilo",
+      "Osvaldo Pugliese"
+    ],
+    "reponse": 0,
+    "explication": "Virtuose du bandonéon, il étudia à Paris auprès de Nadia Boulanger, qui l'encouragea à rester fidèle au tango.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Astor_Piazzolla",
+    "verif": [
+      "Libertango",
+      "bandonéon",
+      "Nadia Boulanger"
+    ]
+  },
+  {
+    "id": "div-5-0235",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La chanteuse Miriam Makeba, surnommée « Mama Africa », était originaire du Ghana.",
+    "reponse": false,
+    "explication": "Elle était sud-africaine ; exilée pendant plus de trente ans, elle fit connaître « Pata Pata » dans le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miriam_Makeba",
+    "verif": [
+      "sud-africaine",
+      "Pata Pata",
+      "Mama Africa"
+    ]
+  },
+  {
+    "id": "div-5-0236",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle danseuse américaine devint célèbre à Paris vers 1900 en faisant tournoyer de grands voiles sous des lumières colorées ?",
+    "reponse": "Loïe Fuller",
+    "variantes": [
+      "Loie Fuller",
+      "Fuller"
+    ],
+    "explication": "Sa « danse serpentine » fascina les artistes de l'Art nouveau et les premiers cinéastes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lo%C3%AFe_Fuller",
+    "verif": [
+      "danse serpentine",
+      "voiles"
+    ]
   }
 ]

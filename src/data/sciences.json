@@ -11127,5 +11127,496 @@
     "verif": [
       "32 bits"
     ]
+  },
+  {
+    "id": "sci-5-0260",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel métal le bleu des verres et des porcelaines doit-il souvent sa couleur, depuis l'Antiquité ?",
+    "choix": [
+      "Le titane",
+      "Le cobalt",
+      "Le zinc",
+      "Le chrome"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient de l'allemand « Kobold », un lutin que les mineurs accusaient de leurs ennuis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cobalt",
+    "verif": [
+      "bleu",
+      "kobold"
+    ]
+  },
+  {
+    "id": "sci-5-0261",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique est à l'origine de la fine couche d'argile qui marque la fin des dinosaures, car il est rare sur Terre mais plus fréquent dans les météorites ?",
+    "choix": [
+      "Le bismuth",
+      "Le vanadium",
+      "L'iridium",
+      "Le baryum"
+    ],
+    "reponse": 2,
+    "explication": "Luis et Walter Alvarez l'ont repérée en 1980 et en ont déduit l'impact d'un astéroïde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iridium",
+    "verif": [
+      "Alvarez",
+      "Crétacé"
+    ]
+  },
+  {
+    "id": "sci-5-0262",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle déesse nordique le vanadium tire-t-il son nom ?",
+    "choix": [
+      "Idunn, gardienne des pommes",
+      "Freyja, appelée aussi Vanadis",
+      "Frigg, épouse d'Odin",
+      "Hel, reine des morts"
+    ],
+    "reponse": 1,
+    "explication": "Le Suédois Nils Gabriel Sefström le nomma ainsi en 1830 pour les belles couleurs de ses composés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vanadium",
+    "verif": [
+      "Vanadis",
+      "Sefström"
+    ]
+  },
+  {
+    "id": "sci-5-0263",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fit fonctionner le premier laser, en 1960 ?",
+    "choix": [
+      "Charles Townes",
+      "Gordon Gould",
+      "Theodore Maiman",
+      "Alexandre Prokhorov"
+    ],
+    "reponse": 2,
+    "explication": "Il utilisait un barreau de rubis, éclairé par une lampe flash.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laser",
+    "verif": [
+      "Maiman",
+      "1960",
+      "rubis"
+    ]
+  },
+  {
+    "id": "sci-5-0264",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène donne une lueur bleue à l'eau des piscines de réacteurs nucléaires ?",
+    "choix": [
+      "L'effet Compton",
+      "L'effet Tcherenkov",
+      "L'effet Zeeman",
+      "La diffusion Raman"
+    ],
+    "reponse": 1,
+    "explication": "Il se produit quand une particule chargée se déplace dans l'eau plus vite que la lumière dans ce même milieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Vavilov-Tcherenkov",
+    "verif": [
+      "bleu",
+      "particule chargée",
+      "réacteur"
+    ]
+  },
+  {
+    "id": "sci-5-0265",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle physicienne sino-américaine a montré en 1956 que l'interaction faible ne respecte pas la parité ?",
+    "choix": [
+      "Maria Goeppert-Mayer",
+      "Chien-Shiung Wu",
+      "Tsai-Fan Yu",
+      "Lene Hau"
+    ],
+    "reponse": 1,
+    "explication": "Le prix Nobel de 1957 récompensa les théoriciens Lee et Yang, mais pas elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chien-Shiung_Wu",
+    "verif": [
+      "parité",
+      "Yang",
+      "Lee"
+    ]
+  },
+  {
+    "id": "sci-5-0266",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chimiste britannique a reçu le prix Nobel de chimie en 1964 pour l'étude de molécules par rayons X, comme la pénicilline ?",
+    "choix": [
+      "Kathleen Lonsdale",
+      "Dorothy Crowfoot Hodgkin",
+      "Ida Noddack",
+      "Gertrude Elion"
+    ],
+    "reponse": 1,
+    "explication": "Elle a aussi déterminé la structure de la vitamine B12, puis celle de l'insuline en 1969.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dorothy_Crowfoot_Hodgkin",
+    "verif": [
+      "1964",
+      "pénicilline",
+      "insuline"
+    ]
+  },
+  {
+    "id": "sci-5-0267",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste suédois a calculé dès 1896 l'influence du dioxyde de carbone sur la température de la Terre ?",
+    "choix": [
+      "Svante Arrhenius",
+      "Jöns Jacob Berzelius",
+      "Carl Wilhelm Scheele",
+      "Alfred Nobel"
+    ],
+    "reponse": 0,
+    "explication": "Il reçut le prix Nobel de chimie en 1903 pour sa théorie de la dissociation des électrolytes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Svante_Arrhenius",
+    "verif": [
+      "1896",
+      "1903",
+      "dioxyde de carbone"
+    ]
+  },
+  {
+    "id": "sci-5-0268",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a découvert Pluton en 1930 ?",
+    "choix": [
+      "Percival Lowell",
+      "Gerard Kuiper",
+      "Clyde Tombaugh",
+      "Fritz Zwicky"
+    ],
+    "reponse": 2,
+    "explication": "Il la repéra en comparant des photographies à l'observatoire Lowell ; une partie de ses cendres voyage à bord de New Horizons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clyde_Tombaugh",
+    "verif": [
+      "1930",
+      "Lowell",
+      "New Horizons"
+    ]
+  },
+  {
+    "id": "sci-5-0269",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+    "choix": [
+      "Véga",
+      "Canopus",
+      "Sirius",
+      "Arcturus"
+    ],
+    "reponse": 2,
+    "explication": "Située à 8,6 années-lumière dans le Grand Chien, elle a une compagne très dense, une naine blanche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sirius",
+    "verif": [
+      "Grand Chien",
+      "naine blanche",
+      "plus brillante"
+    ]
+  },
+  {
+    "id": "sci-5-0270",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel cratère de Mars le rover Curiosity s'est-il posé en août 2012 ?",
+    "choix": [
+      "Le cratère Jezero",
+      "Le cratère Gusev",
+      "Le cratère Hellas",
+      "Le cratère Gale"
+    ],
+    "reponse": 3,
+    "explication": "Au centre du cratère se dresse le mont Sharp, dont le robot étudie les couches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mars_Science_Laboratory",
+    "verif": [
+      "Gale",
+      "2012",
+      "Sharp"
+    ]
+  },
+  {
+    "id": "sci-5-0271",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus grande lune de Pluton ?",
+    "choix": [
+      "Nix",
+      "Hydre",
+      "Charon",
+      "Éris"
+    ],
+    "reponse": 2,
+    "explication": "Découverte en 1978 par James Christy, elle est si grande que les deux astres tournent autour d'un point situé entre eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charon_(lune)",
+    "verif": [
+      "1978",
+      "Christy",
+      "Pluton"
+    ]
+  },
+  {
+    "id": "sci-5-0272",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant espagnol, prix Nobel en 1906, a montré que le système nerveux est fait de cellules séparées ?",
+    "choix": [
+      "Santiago Ramón y Cajal",
+      "Severo Ochoa",
+      "Miguel Servet",
+      "Gregorio Marañón"
+    ],
+    "reponse": 0,
+    "explication": "Il partagea le prix avec l'Italien Camillo Golgi, dont il avait amélioré la méthode de coloration ; ses dessins restent célèbres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+    "verif": [
+      "Golgi",
+      "1906",
+      "neurone"
+    ]
+  },
+  {
+    "id": "sci-5-0273",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel organe se trouvent les îlots de Langerhans ?",
+    "choix": [
+      "Le foie",
+      "Le pancréas",
+      "La rate",
+      "Le rein"
+    ],
+    "reponse": 1,
+    "explication": "Ces groupes de cellules, décrits en 1869, fabriquent notamment l'insuline et le glucagon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Elots_de_Langerhans",
+    "verif": [
+      "pancréas",
+      "glucagon"
+    ]
+  },
+  {
+    "id": "sci-5-0274",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle partie du corps se trouve l'os scaphoïde carpien ?",
+    "choix": [
+      "Le poignet",
+      "Le genou",
+      "L'épaule",
+      "L'oreille"
+    ],
+    "reponse": 0,
+    "explication": "Son nom signifie « en forme de barque » ; c'est l'os du carpe qui se fracture le plus souvent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Os_scapho%C3%AFde",
+    "verif": [
+      "carpe",
+      "poignet"
+    ]
+  },
+  {
+    "id": "sci-5-0275",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la perte de l'odorat ?",
+    "choix": [
+      "L'agueusie",
+      "L'anosmie",
+      "L'aphasie",
+      "L'ataxie"
+    ],
+    "reponse": 1,
+    "explication": "Elle peut accompagner un rhume ou un traumatisme, et a été très fréquente lors de la pandémie de Covid-19.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anosmie",
+    "verif": [
+      "odorat",
+      "Covid-19"
+    ]
+  },
+  {
+    "id": "sci-5-0276",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réseau informatique, lancé en 1969 aux États-Unis, est l'ancêtre d'Internet ?",
+    "choix": [
+      "Minitel",
+      "Usenet",
+      "ARPANET",
+      "Telenet"
+    ],
+    "reponse": 2,
+    "explication": "Le premier message, envoyé de l'université de Californie à Los Angeles vers Stanford, devait être « login » : seules deux lettres arrivèrent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ARPANET",
+    "verif": [
+      "1969",
+      "Stanford",
+      "Internet"
+    ]
+  },
+  {
+    "id": "sci-5-0277",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur allemand acheva en 1941 le Z3, calculateur programmable automatique ?",
+    "choix": [
+      "Wernher von Braun",
+      "Heinz Nixdorf",
+      "Konrad Zuse",
+      "Ernst Ruska"
+    ],
+    "reponse": 2,
+    "explication": "La machine, faite de relais téléphoniques, fut détruite dans un bombardement ; il en fit construire une réplique dans les années 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Konrad_Zuse",
+    "verif": [
+      "Z3",
+      "1941",
+      "relais"
+    ]
+  },
+  {
+    "id": "sci-5-0278",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel minéral rouge est le principal minerai de mercure et servait à fabriquer le vermillon ?",
+    "choix": [
+      "L'hématite",
+      "La malachite",
+      "Le réalgar",
+      "Le cinabre"
+    ],
+    "reponse": 3,
+    "explication": "Ce sulfure de mercure est toxique ; la mine d'Almadén, en Espagne, en fut longtemps le plus grand gisement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cinabre",
+    "verif": [
+      "mercure",
+      "vermillon",
+      "Almadén"
+    ]
+  },
+  {
+    "id": "sci-5-0279",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sismologue danoise a découvert en 1936 que la Terre possède un noyau interne solide ?",
+    "choix": [
+      "Marie Tharp",
+      "Inge Lehmann",
+      "Florence Bascom",
+      "Kirstine Meyer"
+    ],
+    "reponse": 1,
+    "explication": "Elle l'a déduit de la façon dont certaines ondes sismiques se réfléchissent ; elle a vécu 104 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inge_Lehmann",
+    "verif": [
+      "1936",
+      "graine",
+      "danoise"
+    ]
+  },
+  {
+    "id": "sci-5-0280",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom, tiré d'une région de Slovénie et d'Italie, désigne les paysages creusés dans le calcaire par l'eau ?",
+    "choix": [
+      "Le fjord",
+      "Le bocage",
+      "Le karst",
+      "Le loess"
+    ],
+    "reponse": 2,
+    "explication": "On y trouve des grottes, des gouffres et des dolines ; la région s'appelle Kras en slovène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karst",
+    "verif": [
+      "Kras",
+      "calcaire",
+      "dolines"
+    ]
+  },
+  {
+    "id": "sci-5-0281",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le bismuth a longtemps été considéré comme stable, mais son isotope 209 est très légèrement radioactif.",
+    "reponse": true,
+    "explication": "Des chercheurs français l'ont mesuré en 2003 : sa demi-vie dépasse un milliard de fois l'âge de l'Univers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bismuth",
+    "verif": [
+      "radioacti",
+      "2003",
+      "demi-vie"
+    ]
+  },
+  {
+    "id": "sci-5-0282",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel physicien français présenta en 1852 le gyroscope, instrument qui garde la même direction dans l'espace ?",
+    "reponse": "Léon Foucault",
+    "variantes": [
+      "Foucault",
+      "Jean Bernard Léon Foucault"
+    ],
+    "explication": "Un an plus tôt, il avait montré la rotation de la Terre avec un pendule. Il mesura aussi la vitesse de la lumière avec un miroir tournant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Foucault",
+    "verif": [
+      "gyroscope",
+      "vitesse de la lumière"
+    ]
   }
 ]

@@ -7924,5 +7924,471 @@
       "1900",
       "1992"
     ]
+  },
+  {
+    "id": "spo-5-0198",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Allemand a gagné la Coupe du monde de football comme capitaine en 1974 puis comme sélectionneur en 1990 ?",
+    "choix": [
+      "Franz Beckenbauer",
+      "Berti Vogts",
+      "Jürgen Klinsmann",
+      "Sepp Maier"
+    ],
+    "reponse": 0,
+    "explication": "Surnommé le « Kaiser », il a redéfini le poste de libéro au Bayern Munich.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Franz_Beckenbauer",
+    "verif": [
+      "1974",
+      "1990",
+      "Kaiser"
+    ]
+  },
+  {
+    "id": "spo-5-0199",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur anglais a marqué trois buts en finale de la Coupe du monde 1966 ?",
+    "choix": [
+      "Geoff Hurst",
+      "Bobby Charlton",
+      "Jimmy Greaves",
+      "Gordon Banks"
+    ],
+    "reponse": 0,
+    "explication": "L'Angleterre battit l'Allemagne de l'Ouest 4-2 à Wembley ; son deuxième but, sur la ligne, fait encore débat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Geoff_Hurst",
+    "verif": [
+      "1966",
+      "trois buts"
+    ]
+  },
+  {
+    "id": "spo-5-0200",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel âge le gardien italien Dino Zoff a-t-il remporté la Coupe du monde 1982 ?",
+    "choix": [
+      "36 ans",
+      "33 ans",
+      "43 ans",
+      "40 ans"
+    ],
+    "reponse": 3,
+    "explication": "Capitaine de l'équipe d'Italie, il est le plus vieux vainqueur du tournoi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dino_Zoff",
+    "verif": [
+      "40 ans",
+      "1982"
+    ]
+  },
+  {
+    "id": "spo-5-0201",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays la footballeuse Marta est-elle la joueuse la plus célèbre ?",
+    "choix": [
+      "Le Brésil",
+      "Le Portugal",
+      "L'Espagne",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Elle a été élue six fois meilleure joueuse du monde par la FIFA, dont cinq fois de suite de 2006 à 2010.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marta_(football)",
+    "verif": [
+      "Brésil",
+      "2006",
+      "2010"
+    ]
+  },
+  {
+    "id": "spo-5-0202",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur français devint champion du monde des poids moyens en 1948 en battant Tony Zale ?",
+    "choix": [
+      "Georges Carpentier",
+      "Robert Villemain",
+      "Marcel Thil",
+      "Marcel Cerdan"
+    ],
+    "reponse": 3,
+    "explication": "Surnommé le « bombardier marocain », il mourut en 1949 dans un accident d'avion aux Açores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marcel_Cerdan",
+    "verif": [
+      "Tony Zale",
+      "1948",
+      "Açores"
+    ]
+  },
+  {
+    "id": "spo-5-0203",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de titres du Grand Chelem en simple Margaret Court a-t-elle remportés, un record chez les femmes ?",
+    "choix": [
+      "18",
+      "22",
+      "24",
+      "20"
+    ],
+    "reponse": 2,
+    "explication": "L'Australienne a notamment gagné les quatre tournois la même année, en 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Margaret_Court",
+    "verif": [
+      "24",
+      "1970",
+      "australienne"
+    ]
+  },
+  {
+    "id": "spo-5-0204",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de jours a duré le match de tennis entre John Isner et Nicolas Mahut à Wimbledon, en 2010 ?",
+    "choix": [
+      "Deux jours",
+      "Quatre jours",
+      "Un seul jour",
+      "Trois jours"
+    ],
+    "reponse": 3,
+    "explication": "Il a fallu 11 heures et 5 minutes de jeu ; l'Américain s'est imposé 70-68 dans le dernier set.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Match_Isner_-_Mahut_lors_du_tournoi_de_Wimbledon_2010",
+    "verif": [
+      "70-68",
+      "trois jours"
+    ]
+  },
+  {
+    "id": "spo-5-0205",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville le perchiste Renaud Lavillenie est-il devenu champion olympique en 2012 ?",
+    "choix": [
+      "Pékin",
+      "Athènes",
+      "Londres",
+      "Rio de Janeiro"
+    ],
+    "reponse": 2,
+    "explication": "Deux ans plus tard, à Donetsk, il franchit 6,16 mètres et dépassa le record de Sergueï Bubka.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Renaud_Lavillenie",
+    "verif": [
+      "Londres",
+      "Donetsk"
+    ]
+  },
+  {
+    "id": "spo-5-0206",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve Edwin Moses est-il resté invaincu pendant près de dix ans, de 1977 à 1987 ?",
+    "choix": [
+      "Le 800 mètres",
+      "Le 110 mètres haies",
+      "Le 400 mètres haies",
+      "Le triple saut"
+    ],
+    "reponse": 2,
+    "explication": "L'Américain a gagné 122 courses de suite et deux titres olympiques, en 1976 et en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edwin_Moses",
+    "verif": [
+      "400 mètres haies",
+      "122"
+    ]
+  },
+  {
+    "id": "spo-5-0207",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve l'Américain Al Oerter a-t-il gagné quatre titres olympiques de suite, de 1956 à 1968 ?",
+    "choix": [
+      "Le lancer du disque",
+      "Le lancer du javelot",
+      "Le lancer du marteau",
+      "Le saut en hauteur"
+    ],
+    "reponse": 0,
+    "explication": "Il battit à chaque fois le record olympique, sans jamais être le grand favori.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Al_Oerter",
+    "verif": [
+      "disque",
+      "1956",
+      "1968"
+    ]
+  },
+  {
+    "id": "spo-5-0208",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Kényan a battu le record du monde du 800 mètres en finale des Jeux olympiques de Londres, en 2012 ?",
+    "choix": [
+      "David Rudisha",
+      "Wilson Kipketer",
+      "Noah Ngeny",
+      "Paul Tergat"
+    ],
+    "reponse": 0,
+    "explication": "En 1 min 40 s 91, il mena la course du début à la fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/David_Rudisha",
+    "verif": [
+      "2012",
+      "1 min 40 s 91"
+    ]
+  },
+  {
+    "id": "spo-5-0209",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Russe fut en 2005 la première femme à franchir 5 mètres au saut à la perche ?",
+    "choix": [
+      "Svetlana Feofanova",
+      "Anna Chicherova",
+      "Tatyana Lebedeva",
+      "Yelena Isinbayeva"
+    ],
+    "reponse": 3,
+    "explication": "Double championne olympique, en 2004 et en 2008, elle a battu de très nombreux records du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yelena_Isinbayeva",
+    "verif": [
+      "2005",
+      "2004",
+      "2008"
+    ]
+  },
+  {
+    "id": "spo-5-0210",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Français fut le premier cycliste à gagner trois Tours de France de suite, de 1953 à 1955 ?",
+    "choix": [
+      "Jean Robic",
+      "Louison Bobet",
+      "André Leducq",
+      "Roger Lapébie"
+    ],
+    "reponse": 1,
+    "explication": "Le Breton, originaire de Saint-Méen-le-Grand, fut aussi champion du monde en 1954.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louison_Bobet",
+    "verif": [
+      "1953",
+      "1955",
+      "Saint-Méen-le-Grand"
+    ]
+  },
+  {
+    "id": "spo-5-0211",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom portait l'Espagnol Federico Bahamontes, grand grimpeur et vainqueur du Tour de France 1959 ?",
+    "choix": [
+      "Le Cannibale",
+      "Le Pirate",
+      "Le Condor de Varèse",
+      "L'Aigle de Tolède"
+    ],
+    "reponse": 3,
+    "explication": "Il remporta six fois le classement de la montagne du Tour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Federico_Bahamontes",
+    "verif": [
+      "Aigle de Tolède",
+      "1959"
+    ]
+  },
+  {
+    "id": "spo-5-0212",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville américaine se sont déroulés les Jeux olympiques d'été de 1904, les premiers en Amérique ?",
+    "choix": [
+      "Saint-Louis",
+      "Chicago",
+      "New York",
+      "Los Angeles"
+    ],
+    "reponse": 0,
+    "explication": "Ils furent rattachés à une exposition universelle et attirèrent très peu d'athlètes européens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1904",
+    "verif": [
+      "Saint-Louis",
+      "exposition universelle",
+      "Chicago"
+    ]
+  },
+  {
+    "id": "spo-5-0213",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville finlandaise a organisé les Jeux olympiques d'été de 1952 ?",
+    "choix": [
+      "Turku",
+      "Helsinki",
+      "Tampere",
+      "Espoo"
+    ],
+    "reponse": 1,
+    "explication": "L'Union soviétique y participait pour la première fois ; Emil Zátopek y gagna le 5 000 m, le 10 000 m et le marathon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1952",
+    "verif": [
+      "Helsinki",
+      "Zátopek",
+      "Union soviétique"
+    ]
+  },
+  {
+    "id": "spo-5-0214",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment l'Australien Steven Bradbury a-t-il gagné l'or en patinage de vitesse sur piste courte aux Jeux de 2002 ?",
+    "choix": [
+      "Tous ses adversaires sont tombés devant lui",
+      "Il a battu le record du monde",
+      "Son rival a été disqualifié pour dopage",
+      "Il a gagné à la photo-finish"
+    ],
+    "reponse": 0,
+    "explication": "Dernier à l'entrée du dernier virage, il devint le premier champion olympique d'hiver de l'hémisphère sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steven_Bradbury",
+    "verif": [
+      "2002",
+      "chute",
+      "hémisphère sud"
+    ]
+  },
+  {
+    "id": "spo-5-0215",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se tinrent en 1960 les premiers Jeux paralympiques d'été ?",
+    "choix": [
+      "Stoke Mandeville",
+      "Tokyo",
+      "Rome",
+      "Tel Aviv"
+    ],
+    "reponse": 2,
+    "explication": "Ils prolongeaient les jeux créés à Stoke Mandeville par le médecin Ludwig Guttmann.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_paralympiques_d'%C3%A9t%C3%A9_de_1960",
+    "verif": [
+      "Rome",
+      "Stoke Mandeville"
+    ]
+  },
+  {
+    "id": "spo-5-0216",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote est le seul à avoir gagné le championnat du monde de Formule 1, les 24 Heures du Mans et les 500 miles d'Indianapolis ?",
+    "choix": [
+      "Jim Clark",
+      "Graham Hill",
+      "Jackie Stewart",
+      "Mario Andretti"
+    ],
+    "reponse": 1,
+    "explication": "Cette « triple couronne » est complétée par ses cinq victoires au Grand Prix de Monaco ; son fils Damon fut aussi champion du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Graham_Hill",
+    "verif": [
+      "Indianapolis",
+      "Monaco",
+      "Damon"
+    ]
+  },
+  {
+    "id": "spo-5-0217",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle navigatrice britannique battit en 2005 le record du tour du monde à la voile en solitaire ?",
+    "choix": [
+      "Samantha Davies",
+      "Dee Caffari",
+      "Ellen MacArthur",
+      "Clare Francis"
+    ],
+    "reponse": 2,
+    "explication": "Elle boucla son tour en un peu plus de 71 jours, quatre ans après sa deuxième place au Vendée Globe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ellen_MacArthur",
+    "verif": [
+      "2005",
+      "71 jours",
+      "Vendée Globe"
+    ]
+  },
+  {
+    "id": "spo-5-0218",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Suédois Ingemar Stenmark a gagné 86 épreuves de Coupe du monde de ski alpin.",
+    "reponse": true,
+    "explication": "Toutes ont été obtenues en slalom et en slalom géant ; Mikaela Shiffrin a dépassé ce total en 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ingemar_Stenmark",
+    "verif": [
+      "86",
+      "slalom géant"
+    ]
+  },
+  {
+    "id": "spo-5-0219",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel pays le bouzkachi, où des cavaliers se disputent une carcasse, est-il considéré comme le sport national ?",
+    "reponse": "Afghanistan",
+    "variantes": [
+      "l'Afghanistan",
+      "en Afghanistan"
+    ],
+    "explication": "On le pratique aussi dans d'autres pays d'Asie centrale ; Joseph Kessel l'a décrit dans son roman « Les Cavaliers ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouzkachi",
+    "verif": [
+      "Afghanistan",
+      "Kessel"
+    ]
   }
 ]

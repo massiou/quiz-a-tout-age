@@ -10071,5 +10071,421 @@
       "fractale",
       "Wacław Sierpiński"
     ]
+  },
+  {
+    "id": "math-5-0247",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte et géomètre lyonnais du XVIIe siècle est l'un des fondateurs de la géométrie projective ?",
+    "choix": [
+      "Gaspard Monge",
+      "Girard Desargues",
+      "Marin Mersenne",
+      "Gilles Personne de Roberval"
+    ],
+    "reponse": 1,
+    "explication": "Son théorème sur deux triangles en perspective porte son nom ; le jeune Blaise Pascal s'inspira de ses travaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Girard_Desargues",
+    "verif": [
+      "géométrie projective",
+      "Lyon"
+    ]
+  },
+  {
+    "id": "math-5-0248",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la courbe de largeur constante construite avec trois arcs de cercle centrés aux sommets d'un triangle équilatéral ?",
+    "choix": [
+      "Le triangle de Reuleaux",
+      "Le triangle de Sierpiński",
+      "Le trèfle de Brocard",
+      "La deltoïde de Steiner"
+    ],
+    "reponse": 0,
+    "explication": "Comme le cercle, il garde la même largeur dans toutes les directions : il peut rouler entre deux règles parallèles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triangle_de_Reuleaux",
+    "verif": [
+      "largeur constante",
+      "triangle équilatéral"
+    ]
+  },
+  {
+    "id": "math-5-0249",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient le plus ancien problème connu où l'on retrouve un nombre à partir des restes de ses divisions ?",
+    "choix": [
+      "L'Inde",
+      "La Grèce",
+      "La Chine",
+      "La Perse"
+    ],
+    "reponse": 2,
+    "explication": "Le problème figure dans le traité de Sun Zi (Sunzi Suanjing) ; on l'appelle le théorème des restes chinois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_restes_chinois",
+    "verif": [
+      "Sun Zi",
+      "chinois"
+    ]
+  },
+  {
+    "id": "math-5-0250",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel solide a la forme du ballon de football classique, avec 12 pentagones et 20 hexagones ?",
+    "choix": [
+      "Le dodécaèdre adouci",
+      "Le cuboctaèdre",
+      "L'octaèdre tronqué",
+      "L'icosaèdre tronqué"
+    ],
+    "reponse": 3,
+    "explication": "Il a 60 sommets ; la molécule de fullerène C60 a exactement la même structure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icosa%C3%A8dre_tronqu%C3%A9",
+    "verif": [
+      "pentagon",
+      "hexagon",
+      "football"
+    ]
+  },
+  {
+    "id": "math-5-0251",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien irlandais grava en 1843 la formule des quaternions sur un pont de Dublin ?",
+    "choix": [
+      "George Boole",
+      "George Gabriel Stokes",
+      "Arthur Cayley",
+      "William Rowan Hamilton"
+    ],
+    "reponse": 3,
+    "explication": "Il se promenait le long du Royal Canal quand il eut l'idée de la relation i² = j² = k² = ijk = −1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/William_Rowan_Hamilton",
+    "verif": [
+      "quaternions",
+      "1843",
+      "Dublin"
+    ]
+  },
+  {
+    "id": "math-5-0252",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel paradoxe montre qu'avec trois candidats, une majorité peut préférer A à B, B à C et pourtant C à A ?",
+    "choix": [
+      "Le paradoxe de Condorcet",
+      "Le paradoxe de Russell",
+      "Le paradoxe de Saint-Pétersbourg",
+      "Le paradoxe de Bertrand"
+    ],
+    "reponse": 0,
+    "explication": "Le marquis de Condorcet le décrit en 1785 ; Kenneth Arrow en a tiré un théorème général au XXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_de_Condorcet",
+    "verif": [
+      "1785",
+      "Arrow"
+    ]
+  },
+  {
+    "id": "math-5-0253",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que permet en théorie le paradoxe de Banach-Tarski à partir d'une boule découpée en un nombre fini de morceaux ?",
+    "choix": [
+      "Remplir tout l'espace",
+      "Former un cube de même volume",
+      "Reconstituer deux boules identiques à la première",
+      "Obtenir une boule de volume nul"
+    ],
+    "reponse": 2,
+    "explication": "Les morceaux ne sont pas mesurables : ils n'ont pas de volume, et la démonstration utilise l'axiome du choix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_de_Banach-Tarski",
+    "verif": [
+      "deux boules",
+      "axiome du choix"
+    ]
+  },
+  {
+    "id": "math-5-0254",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien et pasteur anglais est considéré comme l'inventeur de la règle à calcul, au XVIIe siècle ?",
+    "choix": [
+      "Isaac Barrow",
+      "William Oughtred",
+      "Henry Briggs",
+      "Edmund Halley"
+    ],
+    "reponse": 1,
+    "explication": "Elle transforme les multiplications en additions de longueurs grâce aux logarithmes ; on l'utilisa jusqu'aux années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A8gle_%C3%A0_calcul",
+    "verif": [
+      "William Oughtred"
+    ]
+  },
+  {
+    "id": "math-5-0255",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi servaient les quipus dans l'Empire inca ?",
+    "choix": [
+      "À mesurer les angles",
+      "À calculer avec des jetons",
+      "À tracer des cercles sur le sol",
+      "À enregistrer des nombres avec des nœuds"
+    ],
+    "reponse": 3,
+    "explication": "Ces cordelettes de couleur codaient les nombres en base dix, selon le type et la position des nœuds.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quipu",
+    "verif": [
+      "nœuds",
+      "cordelettes"
+    ]
+  },
+  {
+    "id": "math-5-0256",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien né en Australie a démontré en 2004, avec Ben Green, qu'il existe des suites arithmétiques de nombres premiers aussi longues qu'on veut ?",
+    "choix": [
+      "Terence Tao",
+      "Peter Scholze",
+      "James Maynard",
+      "Akshay Venkatesh"
+    ],
+    "reponse": 0,
+    "explication": "Enfant prodige, il a reçu la médaille Fields en 2006.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terence_Tao",
+    "verif": [
+      "Green",
+      "médaille Fields",
+      "2006"
+    ]
+  },
+  {
+    "id": "math-5-0257",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi la cardioïde, une courbe fermée, doit-elle son nom ?",
+    "choix": [
+      "À sa forme de chardon",
+      "À son inventeur, Cardan",
+      "À sa forme de cœur",
+      "À son usage dans les cadrans solaires"
+    ],
+    "reponse": 2,
+    "explication": "On l'obtient en faisant rouler un cercle autour d'un autre de même rayon ; on la voit au fond d'une tasse éclairée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cardio%C3%AFde",
+    "verif": [
+      "cœur",
+      "rayon"
+    ]
+  },
+  {
+    "id": "math-5-0258",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Vers quel nombre s'approche la constante d'Euler-Mascheroni, notée γ ?",
+    "choix": [
+      "0,693",
+      "0,577",
+      "1,202",
+      "1,414"
+    ],
+    "reponse": 1,
+    "explication": "C'est la limite de la différence entre la série harmonique et le logarithme naturel ; on ignore encore si elle est irrationnelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Constante_d'Euler-Mascheroni",
+    "verif": [
+      "0,577"
+    ]
+  },
+  {
+    "id": "math-5-0259",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mathématicien français Cédric Villani a reçu la médaille Fields en 2010.",
+    "reponse": true,
+    "explication": "Il a été récompensé notamment pour ses travaux sur l'équation de Boltzmann et l'amortissement Landau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Villani",
+    "verif": [
+      "médaille Fields",
+      "2010",
+      "Boltzmann"
+    ]
+  },
+  {
+    "id": "math-5-0260",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de x²·eˣ ?",
+    "choix": [
+      "2x·eˣ",
+      "(x² + 2)·eˣ",
+      "(x² + 2x)·eˣ",
+      "x³·eˣ"
+    ],
+    "reponse": 2,
+    "explication": "On dérive le produit : 2x·eˣ + x²·eˣ, puis on met eˣ en facteur.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0261",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur une grille, on va du coin en bas à gauche au coin en haut à droite d'un carré de 4 cases sur 4, en suivant les lignes, seulement vers la droite ou vers le haut. Combien de chemins existe-t-il ?",
+    "choix": [
+      "70",
+      "64",
+      "35",
+      "256"
+    ],
+    "reponse": 0,
+    "explication": "Il faut placer 4 pas vers la droite parmi 8 pas : 8 × 7 × 6 × 5 ÷ 24 = 70.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0262",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'entiers de 1 à 1 000 s'écrivent sans aucun chiffre 7 ?",
+    "choix": [
+      "700",
+      "729",
+      "900",
+      "810"
+    ],
+    "reponse": 1,
+    "explication": "De 000 à 999, il y a 9 choix pour chacun des trois chiffres : 9³ = 729. On enlève 0 et on ajoute 1 000 : toujours 729.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0263",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On tire deux cartes d'un jeu de 52, sans remise. Quelle est la probabilité d'obtenir deux as ?",
+    "choix": [
+      "1/221",
+      "1/169",
+      "1/26",
+      "1/132"
+    ],
+    "reponse": 0,
+    "explication": "4/52 × 3/51 = 1/13 × 1/17 = 1/221.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0264",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de 1/x entre 1 et e² ?",
+    "choix": [
+      "e",
+      "1",
+      "2",
+      "e² − 1"
+    ],
+    "reponse": 2,
+    "explication": "Une primitive de 1/x est ln(x) : ln(e²) − ln(1) = 2 − 0 = 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0265",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une boîte mesure 2 cm sur 3 cm sur 6 cm. Quelle est la longueur de sa grande diagonale intérieure ?",
+    "choix": [
+      "11 cm",
+      "6,7 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "reponse": 3,
+    "explication": "On applique Pythagore deux fois : 2² + 3² + 6² = 49, dont la racine carrée est 7.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0266",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un capital est placé à 10 % par an, intérêts composés. De combien a-t-il augmenté au bout de 3 ans ?",
+    "choix": [
+      "30 %",
+      "33,1 %",
+      "31 %",
+      "36,4 %"
+    ],
+    "reponse": 1,
+    "explication": "1,1 × 1,1 × 1,1 = 1,331 : les intérêts produisent à leur tour des intérêts.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0267",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On place 8 points sur un cercle. Combien de triangles différents peut-on tracer avec ces points pour sommets ?",
+    "choix": [
+      "56",
+      "24",
+      "336",
+      "28"
+    ],
+    "reponse": 0,
+    "explication": "On choisit 3 points parmi 8, sans tenir compte de l'ordre : 8 × 7 × 6 ÷ 6 = 56.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0268",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le reste de la division de 2 puissance 100 par 7 ?",
+    "reponse": "2",
+    "explication": "2³ = 8 donne pour reste 1. Comme 100 = 3 × 33 + 1, le reste est celui de 2¹, donc 2.",
+    "valide": true,
+    "source": "calcul"
   }
 ]

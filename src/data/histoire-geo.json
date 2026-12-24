@@ -9438,5 +9438,485 @@
       "britannique",
       "portugais"
     ]
+  },
+  {
+    "id": "geo-5-0234",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sultan ottoman écrasa l'armée hongroise à la bataille de Mohács, en 1526 ?",
+    "choix": [
+      "Mehmed II",
+      "Sélim Ier",
+      "Bajazet II",
+      "Soliman le Magnifique"
+    ],
+    "reponse": 3,
+    "explication": "Le roi Louis II de Hongrie y perdit la vie, et son royaume fut ensuite partagé entre Ottomans et Habsbourg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Moh%C3%A1cs_(1526)",
+    "verif": [
+      "Soliman",
+      "Louis II"
+    ]
+  },
+  {
+    "id": "geo-5-0235",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de Suède mourut à la bataille de Lützen, en 1632 ?",
+    "choix": [
+      "Charles XII",
+      "Gustave Vasa",
+      "Charles X Gustave",
+      "Gustave II Adolphe"
+    ],
+    "reponse": 3,
+    "explication": "Surnommé le Lion du Nord, il était intervenu dans la guerre de Trente Ans ; sa fille Christine lui succéda.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_L%C3%BCtzen_(1632)",
+    "verif": [
+      "Gustave II Adolphe"
+    ]
+  },
+  {
+    "id": "geo-5-0236",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel officier américain obtint par la convention de Kanagawa, en 1854, l'ouverture de ports japonais ?",
+    "choix": [
+      "Douglas MacArthur",
+      "George Dewey",
+      "Matthew Perry",
+      "Stephen Decatur"
+    ],
+    "reponse": 2,
+    "explication": "Ses « navires noirs » mirent fin à plus de deux siècles de fermeture du pays ; les ports de Shimoda et Hakodate furent ouverts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Convention_de_Kanagawa",
+    "verif": [
+      "Perry",
+      "Shimoda",
+      "Hakodate"
+    ]
+  },
+  {
+    "id": "geo-5-0237",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle guerre le traité de Portsmouth a-t-il conclue en 1905 ?",
+    "choix": [
+      "La guerre russo-japonaise",
+      "La guerre hispano-américaine",
+      "La guerre des Boers",
+      "La guerre sino-japonaise"
+    ],
+    "reponse": 0,
+    "explication": "Le président américain Theodore Roosevelt servit de médiateur, ce qui lui valut le prix Nobel de la paix en 1906.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Portsmouth",
+    "verif": [
+      "guerre russo-japonaise",
+      "Roosevelt"
+    ]
+  },
+  {
+    "id": "geo-5-0238",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ordre militaire fut battu en 1410 à Grunwald (Tannenberg) par les Polonais et les Lituaniens ?",
+    "choix": [
+      "L'ordre du Temple",
+      "L'ordre Teutonique",
+      "L'ordre de Calatrava",
+      "Les Hospitaliers"
+    ],
+    "reponse": 1,
+    "explication": "Le roi de Pologne Ladislas II Jagellon commandait les vainqueurs, avec le grand-duc de Lituanie Vytautas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Grunwald",
+    "verif": [
+      "Teutonique",
+      "1410",
+      "Ladislas II Jagellon"
+    ]
+  },
+  {
+    "id": "geo-5-0239",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle querelle le concordat de Worms de 1122 a-t-il apaisée ?",
+    "choix": [
+      "La querelle des Images",
+      "La querelle des Universaux",
+      "Le Grand Schisme d'Occident",
+      "La querelle des Investitures"
+    ],
+    "reponse": 3,
+    "explication": "L'empereur Henri V et le pape Calixte II s'accordèrent sur la nomination des évêques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Concordat_de_Worms",
+    "verif": [
+      "Investitures",
+      "1122",
+      "Calixte II"
+    ]
+  },
+  {
+    "id": "geo-5-0240",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quel roi Alexandre le Grand remporta-t-il la bataille de Gaugamèles, en 331 av. J.-C. ?",
+    "choix": [
+      "Xerxès Ier",
+      "Artaxerxès II",
+      "Cyrus II",
+      "Darius III"
+    ],
+    "reponse": 3,
+    "explication": "Cette victoire, dans l'actuel Irak, lui ouvrit les portes de Babylone et de tout l'Empire perse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Gaugam%C3%A8les",
+    "verif": [
+      "Darius III",
+      "331"
+    ]
+  },
+  {
+    "id": "geo-5-0241",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vainqueur de la bataille navale d'Actium devint ensuite le premier empereur romain ?",
+    "choix": [
+      "Marc Antoine",
+      "Agrippa",
+      "Lépide",
+      "Octave"
+    ],
+    "reponse": 3,
+    "explication": "En 31 av. J.-C., sa flotte menée par Agrippa battit celle de Marc Antoine et de Cléopâtre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'Actium",
+    "verif": [
+      "Octave",
+      "Marc Antoine",
+      "Cléopâtre"
+    ]
+  },
+  {
+    "id": "geo-5-0242",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef de la révolte des Taiping, en Chine, se disait le frère cadet de Jésus ?",
+    "choix": [
+      "Sun Yat-sen",
+      "Hong Xiuquan",
+      "Li Hongzhang",
+      "Zeng Guofan"
+    ],
+    "reponse": 1,
+    "explication": "Il fonda en 1851 un « Royaume céleste » dont Nankin fut la capitale jusqu'en 1864.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Taiping",
+    "verif": [
+      "Hong Xiuquan",
+      "Nankin",
+      "1864"
+    ]
+  },
+  {
+    "id": "geo-5-0243",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays l'URSS attaqua-t-elle le 30 novembre 1939, au début de la « guerre d'Hiver » ?",
+    "choix": [
+      "La Norvège",
+      "L'Estonie",
+      "La Finlande",
+      "La Roumanie"
+    ],
+    "reponse": 2,
+    "explication": "Malgré une forte résistance, la Finlande dut céder la Carélie au traité de Moscou, en mars 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_d'Hiver",
+    "verif": [
+      "Finlande",
+      "30 novembre 1939",
+      "traité de Moscou"
+    ]
+  },
+  {
+    "id": "geo-5-0244",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel peuple d'Afrique australe Chaka fut-il le souverain au début du XIXe siècle ?",
+    "choix": [
+      "Les Zoulous",
+      "Les Ashantis",
+      "Les Massaïs",
+      "Les Hereros"
+    ],
+    "reponse": 0,
+    "explication": "Il réorganisa l'armée et agrandit son royaume dans l'actuel KwaZulu-Natal ; il mourut en 1828.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chaka_(roi_zoulou)",
+    "verif": [
+      "zoulou",
+      "1828"
+    ]
+  },
+  {
+    "id": "geo-5-0245",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain khmer fit construire le temple du Bayon, au cœur d'Angkor Thom ?",
+    "choix": [
+      "Suryavarman II",
+      "Norodom Ier",
+      "Jayavarman VII",
+      "Jayavarman II"
+    ],
+    "reponse": 2,
+    "explication": "Roi bouddhiste de la fin du XIIe siècle, il fit aussi bâtir de nombreux hôpitaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jayavarman_VII",
+    "verif": [
+      "Bayon",
+      "Angkor Thom"
+    ]
+  },
+  {
+    "id": "geo-5-0246",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays appartient l'île Bouvet, l'une des îles les plus isolées du monde, dans l'Atlantique sud ?",
+    "choix": [
+      "La France",
+      "Le Royaume-Uni",
+      "L'Afrique du Sud",
+      "La Norvège"
+    ],
+    "reponse": 3,
+    "explication": "Elle porte le nom du navigateur français Jean-Baptiste Charles Bouvet de Lozier, qui l'aperçut en 1739.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_Bouvet",
+    "verif": [
+      "Norvège",
+      "1739"
+    ]
+  },
+  {
+    "id": "geo-5-0247",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Honduras ?",
+    "choix": [
+      "Managua",
+      "San Salvador",
+      "San José",
+      "Tegucigalpa"
+    ],
+    "reponse": 3,
+    "explication": "Fondée par les Espagnols en 1578 autour de mines d'argent, elle est entourée de montagnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tegucigalpa",
+    "verif": [
+      "capitale",
+      "Honduras",
+      "1578"
+    ]
+  },
+  {
+    "id": "geo-5-0248",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville est la capitale du Malawi depuis 1975 ?",
+    "choix": [
+      "Blantyre",
+      "Zomba",
+      "Lusaka",
+      "Lilongwe"
+    ],
+    "reponse": 3,
+    "explication": "Elle a remplacé Zomba ; Blantyre reste le grand centre économique du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lilongwe",
+    "verif": [
+      "Malawi",
+      "Zomba"
+    ]
+  },
+  {
+    "id": "geo-5-0249",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelait Podgorica, la capitale du Monténégro, entre 1946 et 1992 ?",
+    "choix": [
+      "Titograd",
+      "Cetinje",
+      "Karlovac",
+      "Titov Veles"
+    ],
+    "reponse": 0,
+    "explication": "Elle rendait ainsi hommage au maréchal Tito, dirigeant de la Yougoslavie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Podgorica",
+    "verif": [
+      "Titograd",
+      "1992"
+    ]
+  },
+  {
+    "id": "geo-5-0250",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le fleuve Okavango forme-t-il un immense delta intérieur ?",
+    "choix": [
+      "La Namibie",
+      "L'Angola",
+      "Le Botswana",
+      "La Zambie"
+    ],
+    "reponse": 2,
+    "explication": "Ses eaux se perdent dans le désert du Kalahari sans atteindre la mer ; le site est classé par l'UNESCO depuis 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Delta_de_l'Okavango",
+    "verif": [
+      "Botswana",
+      "2014",
+      "Kalahari"
+    ]
+  },
+  {
+    "id": "geo-5-0251",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit sépare l'Australie de la Nouvelle-Guinée ?",
+    "choix": [
+      "Le détroit de Bass",
+      "Le détroit de Cook",
+      "Le détroit de Lombok",
+      "Le détroit de Torrès"
+    ],
+    "reponse": 3,
+    "explication": "Il porte le nom du navigateur Luis Váez de Torres, qui le traversa en 1606.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Torr%C3%A8s",
+    "verif": [
+      "Nouvelle-Guinée",
+      "Australie"
+    ]
+  },
+  {
+    "id": "geo-5-0252",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve le Puncak Jaya, plus haut sommet d'Océanie ?",
+    "choix": [
+      "La Papouasie-Nouvelle-Guinée",
+      "La Nouvelle-Zélande",
+      "L'Indonésie",
+      "Les Philippines"
+    ],
+    "reponse": 2,
+    "explication": "Il culmine à 4 884 mètres, dans l'ouest de la Nouvelle-Guinée, et on y trouve encore de petits glaciers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Puncak_Jaya",
+    "verif": [
+      "Indonésie",
+      "Océanie"
+    ]
+  },
+  {
+    "id": "geo-5-0253",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel fleuve se trouvent les chutes Victoria ?",
+    "choix": [
+      "Le Limpopo",
+      "Le Congo",
+      "L'Orange",
+      "Le Zambèze"
+    ],
+    "reponse": 3,
+    "explication": "À la frontière de la Zambie et du Zimbabwe, elles sont surnommées Mosi-oa-Tunya, « la fumée qui gronde ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chutes_Victoria",
+    "verif": [
+      "Zambèze",
+      "Mosi-oa-Tunya"
+    ]
+  },
+  {
+    "id": "geo-5-0254",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La capitale officielle du Bénin est Cotonou.",
+    "reponse": false,
+    "explication": "C'est Porto-Novo ; Cotonou est la plus grande ville du pays et le siège du gouvernement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Porto-Novo",
+    "verif": [
+      "capitale",
+      "Bénin",
+      "Cotonou"
+    ]
+  },
+  {
+    "id": "geo-5-0255",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nom porte le canal, inauguré en 1681, qui relie Toulouse à l'étang de Thau ?",
+    "reponse": "Canal du Midi",
+    "variantes": [
+      "le canal du Midi",
+      "canal royal du Languedoc",
+      "midi"
+    ],
+    "explication": "Pierre-Paul Riquet en dirigea la construction sous Louis XIV et mourut quelques mois avant l'ouverture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canal_du_Midi",
+    "verif": [
+      "Riquet",
+      "Toulouse",
+      "étang de Thau"
+    ]
+  },
+  {
+    "id": "geo-5-0256",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le traité de San Stefano, en 1878, a mis fin à une guerre entre la Russie et l'Empire ottoman.",
+    "reponse": true,
+    "explication": "Ses clauses, qui créaient une grande Bulgarie, furent révisées la même année au congrès de Berlin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_San_Stefano",
+    "verif": [
+      "1878",
+      "Bulgarie",
+      "congrès de Berlin"
+    ]
   }
 ]

@@ -8611,5 +8611,450 @@
       "Gallimard",
       "1966"
     ]
+  },
+  {
+    "id": "fr-5-0220",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a publié « Les Faux-monnayeurs » en 1925 ?",
+    "choix": [
+      "Roger Martin du Gard",
+      "François Mauriac",
+      "Paul Morand",
+      "André Gide"
+    ],
+    "reponse": 3,
+    "explication": "Gide le présentait comme son seul « roman » et a publié à part le « Journal des Faux-monnayeurs ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Faux-monnayeurs",
+    "verif": [
+      "André Gide",
+      "1925"
+    ]
+  },
+  {
+    "id": "fr-5-0221",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le roman de François Mauriac, de quoi Thérèse Desqueyroux est-elle soupçonnée ?",
+    "choix": [
+      "D'avoir volé un héritage",
+      "D'avoir incendié une pinède",
+      "D'avoir trahi son frère",
+      "D'avoir tenté d'empoisonner son mari"
+    ],
+    "reponse": 3,
+    "explication": "Le roman, paru en 1927, se passe dans les Landes ; il s'ouvre sur le non-lieu dont elle bénéficie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Desqueyroux",
+    "verif": [
+      "empoisonn",
+      "1927"
+    ]
+  },
+  {
+    "id": "fr-5-0222",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel pseudonyme Jean Bruller publia-t-il clandestinement « Le Silence de la mer » en 1942 ?",
+    "choix": [
+      "Forez",
+      "Vercors",
+      "Colonel Berger",
+      "Mortagne"
+    ],
+    "reponse": 1,
+    "explication": "Le livre fut le premier publié par les Éditions de Minuit, qu'il avait fondées dans la clandestinité avec Pierre de Lescure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Silence_de_la_mer",
+    "verif": [
+      "Vercors",
+      "Éditions de Minuit",
+      "1942"
+    ]
+  },
+  {
+    "id": "fr-5-0223",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays l'écrivain Camara Laye situe-t-il son enfance dans « L'Enfant noir » ?",
+    "choix": [
+      "Le Sénégal",
+      "Le Cameroun",
+      "La Guinée",
+      "Le Mali"
+    ],
+    "reponse": 2,
+    "explication": "Le roman, paru en 1953, se passe à Kouroussa, où son père est forgeron et orfèvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Enfant_noir",
+    "verif": [
+      "Guinée",
+      "Kouroussa",
+      "1953"
+    ]
+  },
+  {
+    "id": "fr-5-0224",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain haïtien est l'auteur de « Gouverneurs de la rosée » ?",
+    "choix": [
+      "René Depestre",
+      "Jacques Roumain",
+      "Frankétienne",
+      "Jacques Stephen Alexis"
+    ],
+    "reponse": 1,
+    "explication": "Publié en 1944, après la mort de l'auteur, le roman raconte la quête de l'eau par Manuel, de retour de Cuba.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gouverneurs_de_la_ros%C3%A9e",
+    "verif": [
+      "Jacques Roumain",
+      "1944",
+      "Manuel"
+    ]
+  },
+  {
+    "id": "fr-5-0225",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète parnassien né à Cuba est l'auteur du recueil de sonnets « Les Trophées » ?",
+    "choix": [
+      "Leconte de Lisle",
+      "François Coppée",
+      "Théodore de Banville",
+      "José-Maria de Heredia"
+    ],
+    "reponse": 3,
+    "explication": "Le recueil, paru en 1893, contient « Les Conquérants » : « Comme un vol de gerfauts hors du charnier natal… »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Troph%C3%A9es",
+    "verif": [
+      "Heredia",
+      "1893"
+    ]
+  },
+  {
+    "id": "fr-5-0226",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman-feuilleton d'Eugène Sue passionna les lecteurs du Journal des débats en 1842 et 1843 ?",
+    "choix": [
+      "Le Bossu",
+      "Les Habits noirs",
+      "La Porteuse de pain",
+      "Les Mystères de Paris"
+    ],
+    "reponse": 3,
+    "explication": "On y suit le prince Rodolphe dans les bas-fonds de la capitale ; son succès inspira des « Mystères » dans toute l'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Myst%C3%A8res_de_Paris",
+    "verif": [
+      "Eugène Sue",
+      "Journal des débats",
+      "Rodolphe"
+    ]
+  },
+  {
+    "id": "fr-5-0227",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur romantique a écrit le drame « Chatterton », joué en 1835 ?",
+    "choix": [
+      "Alfred de Musset",
+      "Victor Hugo",
+      "Alfred de Vigny",
+      "Alexandre Dumas"
+    ],
+    "reponse": 2,
+    "explication": "La pièce s'inspire du poète anglais Thomas Chatterton et montre l'artiste incompris par la société.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chatterton_(Vigny)",
+    "verif": [
+      "Vigny",
+      "1835"
+    ]
+  },
+  {
+    "id": "fr-5-0228",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Zazie dans le métro » de Raymond Queneau, pourquoi Zazie ne peut-elle pas prendre le métro ?",
+    "choix": [
+      "Elle a perdu son ticket",
+      "Il est en grève",
+      "Elle est trop jeune",
+      "Il est inondé"
+    ],
+    "reponse": 1,
+    "explication": "Paru en 1959, le roman s'ouvre sur le célèbre « Doukipudonktan » ; Louis Malle l'a adapté au cinéma en 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zazie_dans_le_m%C3%A9tro",
+    "verif": [
+      "grève",
+      "1959",
+      "Louis Malle"
+    ]
+  },
+  {
+    "id": "fr-5-0229",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroule « Stupeur et Tremblements » d'Amélie Nothomb ?",
+    "choix": [
+      "Le Japon",
+      "La Chine",
+      "La Belgique",
+      "La Corée du Sud"
+    ],
+    "reponse": 0,
+    "explication": "Le récit d'une employée belge dans une grande entreprise a reçu le Grand prix du roman de l'Académie française en 1999.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stupeur_et_Tremblements",
+    "verif": [
+      "Japon",
+      "1999",
+      "Grand prix du roman de l'Académie française"
+    ]
+  },
+  {
+    "id": "fr-5-0230",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain belge est l'auteur du roman symboliste « Bruges-la-Morte » ?",
+    "choix": [
+      "Georges Rodenbach",
+      "Émile Verhaeren",
+      "Charles De Coster",
+      "Max Elskamp"
+    ],
+    "reponse": 0,
+    "explication": "Paru en 1892 et illustré de photographies, il a inspiré l'opéra « La Ville morte » de Korngold.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bruges-la-Morte",
+    "verif": [
+      "Georges Rodenbach",
+      "1892",
+      "Korngold"
+    ]
+  },
+  {
+    "id": "fr-5-0231",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète québécois, auteur du « Vaisseau d'or », cessa d'écrire son œuvre vers l'âge de 20 ans ?",
+    "choix": [
+      "Octave Crémazie",
+      "Gaston Miron",
+      "Émile Nelligan",
+      "Hector de Saint-Denys Garneau"
+    ],
+    "reponse": 2,
+    "explication": "Né à Montréal en 1879, il fut interné en 1899 et passa le reste de sa vie en institution.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89mile_Nelligan",
+    "verif": [
+      "Vaisseau d'or",
+      "1899",
+      "Montréal"
+    ]
+  },
+  {
+    "id": "fr-5-0232",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain belge a reçu le prix Nobel de littérature en 1911 ?",
+    "choix": [
+      "Émile Verhaeren",
+      "Michel de Ghelderode",
+      "Maurice Maeterlinck",
+      "Georges Simenon"
+    ],
+    "reponse": 2,
+    "explication": "Il est l'auteur de « L'Oiseau bleu » et de « La Vie des abeilles », en plus de « Pelléas et Mélisande ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maurice_Maeterlinck",
+    "verif": [
+      "prix Nobel de littérature",
+      "1911",
+      "L'Oiseau bleu"
+    ]
+  },
+  {
+    "id": "fr-5-0233",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Kamel Daoud donne la parole au frère de « l'Arabe » tué dans « L'Étranger » de Camus ?",
+    "choix": [
+      "Houris",
+      "Meursault, contre-enquête",
+      "Zabor ou les Psaumes",
+      "Le Village de l'Allemand"
+    ],
+    "reponse": 1,
+    "explication": "Publié en Algérie en 2013, il a reçu le prix Goncourt du premier roman en 2015.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Meursault,_contre-enqu%C3%AAte",
+    "verif": [
+      "Kamel Daoud",
+      "Goncourt du premier roman",
+      "2015"
+    ]
+  },
+  {
+    "id": "fr-5-0234",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pièce de Jules Romains montre un médecin qui persuade tout un village qu'il est malade ?",
+    "choix": [
+      "Knock ou le Triomphe de la médecine",
+      "Topaze",
+      "Volpone",
+      "Les Copains"
+    ],
+    "reponse": 0,
+    "explication": "Louis Jouvet créa le rôle en 1923 : « Ça vous chatouille, ou ça vous grattouille ? »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Knock_ou_le_Triomphe_de_la_m%C3%A9decine",
+    "verif": [
+      "Jules Romains",
+      "Louis Jouvet",
+      "1923"
+    ]
+  },
+  {
+    "id": "fr-5-0235",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La Vénus d'Ille » de Mérimée, qu'est-ce que la Vénus ?",
+    "choix": [
+      "Un tableau ancien",
+      "Une barque de pêche",
+      "Une cantatrice",
+      "Une statue de bronze"
+    ],
+    "reponse": 3,
+    "explication": "Cette nouvelle fantastique de 1837 se passe dans le Roussillon, à Ille-sur-Têt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_V%C3%A9nus_d'Ille",
+    "verif": [
+      "statue",
+      "bronze",
+      "1837"
+    ]
+  },
+  {
+    "id": "fr-5-0236",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on une rupture volontaire ou non dans la construction d'une phrase, comme « Le nez de Cléopâtre, s'il eût été plus court, toute la face de la terre aurait changé » ?",
+    "choix": [
+      "Une épanadiplose",
+      "Une prosopopée",
+      "Une anacoluthe",
+      "Une syllepse"
+    ],
+    "reponse": 2,
+    "explication": "La phrase est de Blaise Pascal. « Anacoluthe » est aussi l'une des injures favorites du capitaine Haddock.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anacoluthe",
+    "verif": [
+      "rupture",
+      "Pascal"
+    ]
+  },
+  {
+    "id": "fr-5-0237",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient l'expression « battre la chamade » ?",
+    "choix": [
+      "D'une danse rapide de Provence",
+      "Du signal d'une ville assiégée qui voulait négocier",
+      "Du bruit d'un marteau de forge",
+      "Du trot d'un cheval effrayé"
+    ],
+    "reponse": 1,
+    "explication": "Ce signal se donnait au tambour ou à la trompette ; le mot vient de l'italien « chiamata », appel. On le dit aujourd'hui d'un cœur qui bat très fort.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0238",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adverbe « compendieusement » ?",
+    "choix": [
+      "Avec beaucoup de détails",
+      "À grands frais",
+      "Avec orgueil",
+      "En abrégé"
+    ],
+    "reponse": 3,
+    "explication": "C'est un piège classique : le mot vient de « compendium », qui désigne un résumé.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0239",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne un « nycthémère » ?",
+    "choix": [
+      "Une nuit sans lune",
+      "Une durée de 24 heures",
+      "Un papillon de nuit",
+      "Une insomnie"
+    ],
+    "reponse": 1,
+    "explication": "Il réunit les mots grecs « nux » (nuit) et « hêmera » (jour) : une nuit et un jour entiers.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0240",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Au présent de l'indicatif, on écrit « vous contredisez », alors qu'on écrit « vous dites ».",
+    "reponse": true,
+    "explication": "Contredire, interdire, médire et prédire font « -disez » ; seuls « dire » et « redire » font « -dites ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0241",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « vaincre » au présent de l'indicatif : « L'équipe … tous ses adversaires. »",
+    "reponse": "vainc",
+    "variantes": [
+      "elle vainc"
+    ],
+    "explication": "Vaincre et convaincre gardent leur « c » et ne prennent pas de « t » à la 3e personne : il vainc, il convainc.",
+    "valide": true,
+    "source": "langue"
   }
 ]

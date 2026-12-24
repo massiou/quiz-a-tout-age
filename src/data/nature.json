@@ -9206,5 +9206,469 @@
       "fleurs",
       "algue"
     ]
+  },
+  {
+    "id": "nat-5-0231",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant marin, découvert en 1741 près du Kamtchatka, disparut moins de trente ans plus tard ?",
+    "choix": [
+      "La rhytine de Steller",
+      "Le phoque moine des Caraïbes",
+      "Le grand pingouin",
+      "Le vison de mer"
+    ],
+    "reponse": 0,
+    "explication": "Cousine du dugong, elle pouvait mesurer plus de 7 mètres ; le naturaliste Georg Steller fut le seul savant à l'observer vivante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhytine_de_Steller",
+    "verif": [
+      "1741",
+      "1768",
+      "dugong"
+    ]
+  },
+  {
+    "id": "nat-5-0232",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel animal le quagga, disparu à la fin du XIXe siècle, était-il une sous-espèce ?",
+    "choix": [
+      "L'âne sauvage",
+      "Le zèbre des plaines",
+      "L'antilope noire",
+      "La girafe"
+    ],
+    "reponse": 1,
+    "explication": "Rayé seulement à l'avant du corps, il vivait en Afrique du Sud ; le dernier mourut au zoo d'Amsterdam en 1883.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Equus_quagga_quagga",
+    "verif": [
+      "zèbre des plaines",
+      "Amsterdam",
+      "1883"
+    ]
+  },
+  {
+    "id": "nat-5-0233",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays vivaient les moas, de grands oiseaux sans ailes ?",
+    "choix": [
+      "Madagascar",
+      "L'Australie",
+      "L'île Maurice",
+      "La Nouvelle-Zélande"
+    ],
+    "reponse": 3,
+    "explication": "Les plus grands dépassaient 3 mètres le cou tendu ; ils disparurent peu après l'arrivée des Maoris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dinornithiformes",
+    "verif": [
+      "Nouvelle-Zélande",
+      "Maoris"
+    ]
+  },
+  {
+    "id": "nat-5-0234",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où mourut en 1627 le dernier aurochs connu ?",
+    "choix": [
+      "En Espagne",
+      "En Suède",
+      "En Écosse",
+      "En Pologne"
+    ],
+    "reponse": 3,
+    "explication": "Il vivait dans la forêt de Jaktorów ; l'aurochs est l'ancêtre sauvage de nos vaches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aurochs",
+    "verif": [
+      "1627",
+      "Pologne",
+      "Jaktorów"
+    ]
+  },
+  {
+    "id": "nat-5-0235",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel continent le cheval de Przewalski est-il originaire ?",
+    "choix": [
+      "L'Asie",
+      "L'Europe",
+      "L'Afrique",
+      "L'Amérique du Nord"
+    ],
+    "reponse": 0,
+    "explication": "Éteint à l'état sauvage dans les années 1960, il a été réintroduit en Mongolie, en partie grâce à des chevaux élevés en Lozère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cheval_de_Przewalski",
+    "verif": [
+      "Mongolie",
+      "réintrodu"
+    ]
+  },
+  {
+    "id": "nat-5-0236",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit surtout l'oryctérope du Cap ?",
+    "choix": [
+      "De racines",
+      "De petits rongeurs",
+      "De fruits tombés",
+      "De termites et de fourmis"
+    ],
+    "reponse": 3,
+    "explication": "Cet animal africain creuse très vite avec ses griffes ; il est le seul représentant vivant de l'ordre des Tubulidentés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oryct%C3%A9rope_du_Cap",
+    "verif": [
+      "termites",
+      "fourmis",
+      "Tubulident"
+    ]
+  },
+  {
+    "id": "nat-5-0237",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le coléoptère bombardier se défend-il ?",
+    "choix": [
+      "Il se roule en boule",
+      "Il produit de la lumière",
+      "Il projette un liquide brûlant",
+      "Il perd volontairement ses pattes"
+    ],
+    "reponse": 2,
+    "explication": "Deux substances se mélangent dans son abdomen et réagissent à près de 100 °C, avec un petit bruit d'explosion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bombardier_(insecte)",
+    "verif": [
+      "abdomen",
+      "réaction"
+    ]
+  },
+  {
+    "id": "nat-5-0238",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit insecte venu d'Amérique ravagea les vignes d'Europe à partir des années 1860 ?",
+    "choix": [
+      "Le doryphore",
+      "Le phylloxéra",
+      "La pyrale",
+      "La cicadelle"
+    ],
+    "reponse": 1,
+    "explication": "On sauva le vignoble en greffant les cépages européens sur des plants américains résistants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phyllox%C3%A9ra",
+    "verif": [
+      "vign",
+      "greff"
+    ]
+  },
+  {
+    "id": "nat-5-0239",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi servent les pointes croisées du bec du bec-croisé des sapins ?",
+    "choix": [
+      "À casser des noix",
+      "À extraire les graines des cônes",
+      "À attraper des poissons",
+      "À creuser le bois"
+    ],
+    "reponse": 1,
+    "explication": "Cet oiseau dépend tant des conifères qu'il peut nicher en plein hiver si les cônes sont abondants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bec-crois%C3%A9_des_sapins",
+    "verif": [
+      "cônes",
+      "graines",
+      "hiver"
+    ]
+  },
+  {
+    "id": "nat-5-0240",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit oiseau marche au fond des torrents pour chercher ses proies ?",
+    "choix": [
+      "Le martin-pêcheur",
+      "La bergeronnette des ruisseaux",
+      "Le chevalier guignette",
+      "Le cincle plongeur"
+    ],
+    "reponse": 3,
+    "explication": "Il se nourrit de larves aquatiques et préfère les eaux vives et propres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cincle_plongeur",
+    "verif": [
+      "larves",
+      "torrent"
+    ]
+  },
+  {
+    "id": "nat-5-0241",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel milieu vit la harpie féroce, l'un des plus puissants aigles du monde ?",
+    "choix": [
+      "Les steppes d'Asie centrale",
+      "Les savanes d'Afrique",
+      "Les forêts tropicales d'Amérique",
+      "Les falaises de Scandinavie"
+    ],
+    "reponse": 2,
+    "explication": "Elle capture des paresseux et des singes avec des serres comparables aux griffes d'un ours ; c'est l'oiseau national du Panama.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harpie_f%C3%A9roce",
+    "verif": [
+      "paresseux",
+      "Panama",
+      "singes"
+    ]
+  },
+  {
+    "id": "nat-5-0242",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Grâce à quoi le rémora se fixe-t-il aux requins et aux raies ?",
+    "choix": [
+      "Une ventouse sur la tête",
+      "Des crochets sur les nageoires",
+      "Une colle produite par sa peau",
+      "Ses dents recourbées"
+    ],
+    "reponse": 0,
+    "explication": "Cette ventouse est une nageoire dorsale transformée ; les Anciens croyaient qu'il pouvait arrêter les navires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Echeneidae",
+    "verif": [
+      "ventouse",
+      "nageoire dorsale"
+    ]
+  },
+  {
+    "id": "nat-5-0243",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment de nombreuses espèces de phasmes peuvent-elles se reproduire sans mâle ?",
+    "choix": [
+      "Par parthénogenèse",
+      "Par bouturage",
+      "Par bourgeonnement",
+      "Par scissiparité"
+    ],
+    "reponse": 0,
+    "explication": "Les œufs non fécondés donnent alors surtout des femelles. Les phasmes imitent des brindilles ou des feuilles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phasmatodea",
+    "verif": [
+      "parthénogenèse",
+      "femelles"
+    ]
+  },
+  {
+    "id": "nat-5-0244",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment les geckos tiennent-ils sur une vitre lisse ?",
+    "choix": [
+      "Grâce à des ventouses sous leurs pattes",
+      "Grâce à de minuscules poils sous leurs doigts",
+      "Grâce à une colle qu'ils sécrètent",
+      "Grâce à leurs seules griffes"
+    ],
+    "reponse": 1,
+    "explication": "Ces poils adhèrent par les forces de van der Waals ; ils inspirent des adhésifs sans colle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gekkota",
+    "verif": [
+      "van der Waals",
+      "poils"
+    ]
+  },
+  {
+    "id": "nat-5-0245",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie du corps le concombre de mer peut-il expulser pour se défendre ?",
+    "choix": [
+      "Ses yeux",
+      "Sa coquille",
+      "Ses tentacules venimeux",
+      "Une partie de ses organes internes"
+    ],
+    "reponse": 3,
+    "explication": "Cet échinoderme, cousin des oursins, régénère ensuite ce qu'il a perdu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Holothurie",
+    "verif": [
+      "éviscér",
+      "expulsion"
+    ]
+  },
+  {
+    "id": "nat-5-0246",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre indien développe des racines aériennes qui deviennent de nouveaux troncs ?",
+    "choix": [
+      "Le teck",
+      "Le figuier des banians",
+      "Le manguier",
+      "Le margousier"
+    ],
+    "reponse": 1,
+    "explication": "Un seul individu, dans le jardin botanique près de Calcutta, couvre plus d'un hectare et ressemble à une forêt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Figuier_des_banians",
+    "verif": [
+      "racines aériennes",
+      "Calcutta"
+    ]
+  },
+  {
+    "id": "nat-5-0247",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment les utriculaires, plantes carnivores aquatiques, capturent-elles leurs proies ?",
+    "choix": [
+      "Avec de petites outres qui aspirent",
+      "Avec des feuilles collantes",
+      "Avec des mâchoires dentées",
+      "Avec un poison dans leurs fleurs"
+    ],
+    "reponse": 0,
+    "explication": "Leurs pièges s'ouvrent et aspirent en moins d'une milliseconde de minuscules animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Utricularia",
+    "verif": [
+      "outre",
+      "aspir"
+    ]
+  },
+  {
+    "id": "nat-5-0248",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champignon des arbres servait autrefois à allumer et à transporter le feu ?",
+    "choix": [
+      "La langue-de-bœuf",
+      "Le pleurote",
+      "L'amadouvier",
+      "La girolle"
+    ],
+    "reponse": 2,
+    "explication": "On en tirait l'amadou ; Ötzi, l'homme des glaces, en portait sur lui il y a plus de 5 000 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amadouvier",
+    "verif": [
+      "amadou",
+      "Ötzi"
+    ]
+  },
+  {
+    "id": "nat-5-0249",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acarien parasite menace les colonies d'abeilles domestiques depuis qu'il est passé de l'abeille asiatique à l'abeille européenne ?",
+    "choix": [
+      "Sarcoptes scabiei",
+      "Varroa destructor",
+      "Ixodes ricinus",
+      "Demodex folliculorum"
+    ],
+    "reponse": 1,
+    "explication": "Il se développe dans les cellules du couvain et transmet des virus aux abeilles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Varroa_destructor",
+    "verif": [
+      "Apis cerana",
+      "couvain",
+      "virus"
+    ]
+  },
+  {
+    "id": "nat-5-0250",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle région du monde vient le quinoa, cultivé depuis des millénaires ?",
+    "choix": [
+      "Le Sahel",
+      "Le Caucase",
+      "L'Himalaya",
+      "Les Andes"
+    ],
+    "reponse": 3,
+    "explication": "Ce n'est pas une céréale : il est de la même famille que la betterave et l'épinard. L'ONU lui a consacré l'année 2013.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quinoa",
+    "verif": [
+      "Andes",
+      "2013",
+      "betterave"
+    ]
+  },
+  {
+    "id": "nat-5-0251",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le guépard ne sait pas rugir.",
+    "reponse": true,
+    "explication": "Il ronronne, siffle et pousse des petits cris qui rappellent un oiseau. Ses griffes ne se rétractent qu'en partie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard",
+    "verif": [
+      "rugir",
+      "hyoïde"
+    ]
+  },
+  {
+    "id": "nat-5-0252",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel oiseau fossile à plumes, découvert en Bavière vers 1861, montre le lien entre dinosaures et oiseaux ?",
+    "reponse": "Archéoptéryx",
+    "variantes": [
+      "archaeopteryx",
+      "archeopteryx",
+      "l'archéoptéryx"
+    ],
+    "explication": "Il avait des dents, des griffes aux ailes et une longue queue osseuse, il y a environ 150 millions d'années.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Archaeopteryx",
+    "verif": [
+      "Bavière",
+      "1861",
+      "dents"
+    ]
   }
 ]
