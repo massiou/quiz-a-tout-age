@@ -8457,5 +8457,481 @@
       "danse serpentine",
       "voiles"
     ]
+  },
+  {
+    "id": "div-5-0237",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle rivière franchit le viaduc de Garabit, construit par l'entreprise de Gustave Eiffel dans le Cantal ?",
+    "choix": [
+      "Le Lot",
+      "Le Tarn",
+      "L'Allier",
+      "La Truyère"
+    ],
+    "reponse": 3,
+    "explication": "Cet ouvrage ferroviaire en fer puddlé fut achevé quelques années avant la tour Eiffel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Viaduc_de_Garabit",
+    "verif": [
+      "Truyère",
+      "Eiffel",
+      "Cantal"
+    ]
+  },
+  {
+    "id": "div-5-0238",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île est né le peintre surnommé El Greco, qui fit carrière à Tolède ?",
+    "choix": [
+      "Corfou",
+      "Rhodes",
+      "Chypre",
+      "La Crète"
+    ],
+    "reponse": 3,
+    "explication": "Son vrai nom était Domínikos Theotokópoulos. « L'Enterrement du comte d'Orgaz » est l'un de ses chefs-d'œuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/El_Greco",
+    "verif": [
+      "Crète",
+      "Tolède",
+      "Orgaz"
+    ]
+  },
+  {
+    "id": "div-5-0239",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a peint « Les Raboteurs de parquet », en 1875 ?",
+    "choix": [
+      "Edgar Degas",
+      "Jean-François Millet",
+      "Gustave Courbet",
+      "Gustave Caillebotte"
+    ],
+    "reponse": 3,
+    "explication": "Le jury du Salon refusa ce tableau d'ouvriers au travail. Il est aujourd'hui au musée d'Orsay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Raboteurs_de_parquet",
+    "verif": [
+      "Caillebotte",
+      "1875",
+      "Orsay"
+    ]
+  },
+  {
+    "id": "div-5-0240",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le surnom de « Douanier » donné au peintre Henri Rousseau ?",
+    "choix": [
+      "Il travaillait à l'octroi de Paris",
+      "Il peignait des ports",
+      "Il vivait à la frontière suisse",
+      "Il collectionnait les uniformes"
+    ],
+    "reponse": 0,
+    "explication": "Peintre de jungles luxuriantes, il n'aurait jamais quitté la France et s'inspirait du Jardin des plantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henri_Rousseau",
+    "verif": [
+      "octroi",
+      "jungle",
+      "Jardin des plantes"
+    ]
+  },
+  {
+    "id": "div-5-0241",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a inspiré « Broadway Boogie-Woogie », l'une des dernières toiles de Piet Mondrian ?",
+    "choix": [
+      "La Nouvelle-Orléans",
+      "Amsterdam",
+      "New York",
+      "Chicago"
+    ],
+    "reponse": 2,
+    "explication": "Les lignes noires habituelles du peintre y laissent place à des bandes colorées, comme un plan de rues animé par le jazz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Broadway_Boogie-Woogie",
+    "verif": [
+      "Mondrian",
+      "New York"
+    ]
+  },
+  {
+    "id": "div-5-0242",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pont de Paris les artistes Christo et Jeanne-Claude ont-ils emballé en 1985 ?",
+    "choix": [
+      "Le pont Alexandre-III",
+      "Le pont Mirabeau",
+      "Le Pont-Neuf",
+      "Le pont des Arts"
+    ],
+    "reponse": 2,
+    "explication": "Leur projet d'emballer l'Arc de triomphe fut réalisé en 2021, après leur mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christo_et_Jeanne-Claude",
+    "verif": [
+      "Pont-Neuf",
+      "1985",
+      "2021"
+    ]
+  },
+  {
+    "id": "div-5-0243",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel musée peut-on voir les six tapisseries de « La Dame à la licorne » ?",
+    "choix": [
+      "Le musée Carnavalet",
+      "Le musée de Cluny",
+      "Le musée du Louvre",
+      "Le Petit Palais"
+    ],
+    "reponse": 1,
+    "explication": "Cinq d'entre elles représentent les sens. La sixième porte la devise « À mon seul désir ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Dame_%C3%A0_la_licorne",
+    "verif": [
+      "Cluny",
+      "Mon seul désir"
+    ]
+  },
+  {
+    "id": "div-5-0244",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu l'immense coupole de la cathédrale de Florence ?",
+    "choix": [
+      "Donato Bramante",
+      "Leon Battista Alberti",
+      "Andrea Palladio",
+      "Filippo Brunelleschi"
+    ],
+    "reponse": 3,
+    "explication": "Il est aussi célèbre pour ses expériences sur la perspective.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Filippo_Brunelleschi",
+    "verif": [
+      "coupole",
+      "Florence",
+      "perspective"
+    ]
+  },
+  {
+    "id": "div-5-0245",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chanteuse de jazz enregistra « Strange Fruit » en 1939 ?",
+    "choix": [
+      "Bessie Smith",
+      "Ella Fitzgerald",
+      "Sarah Vaughan",
+      "Billie Holiday"
+    ],
+    "reponse": 3,
+    "explication": "Écrite par Abel Meeropol, cette chanson dénonce le racisme dans le sud des États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Strange_Fruit",
+    "verif": [
+      "Billie Holiday",
+      "1939",
+      "Meeropol"
+    ]
+  },
+  {
+    "id": "div-5-0246",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien a reçu le prix Nobel de littérature en 2016 ?",
+    "choix": [
+      "Leonard Cohen",
+      "Paul Simon",
+      "Bruce Springsteen",
+      "Bob Dylan"
+    ],
+    "reponse": 3,
+    "explication": "Né Robert Zimmerman dans le Minnesota, il est l'auteur de « Blowin' in the Wind ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bob_Dylan",
+    "verif": [
+      "Nobel",
+      "2016",
+      "Zimmerman"
+    ]
+  },
+  {
+    "id": "div-5-0247",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit les paroles de la chanson « Le Temps des cerises », en 1866 ?",
+    "choix": [
+      "Eugène Pottier",
+      "Aristide Bruant",
+      "Jean-Baptiste Clément",
+      "Pierre-Jean de Béranger"
+    ],
+    "reponse": 2,
+    "explication": "L'auteur participa ensuite à la Commune de Paris, à laquelle la chanson est restée associée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Temps_des_cerises",
+    "verif": [
+      "Clément",
+      "1866",
+      "Commune"
+    ]
+  },
+  {
+    "id": "div-5-0248",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé « Le Guépard », Palme d'or 1963, avec Burt Lancaster, Alain Delon et Claudia Cardinale ?",
+    "choix": [
+      "Roberto Rossellini",
+      "Vittorio De Sica",
+      "Luchino Visconti",
+      "Michelangelo Antonioni"
+    ],
+    "reponse": 2,
+    "explication": "Le film adapte le roman de Giuseppe Tomasi di Lampedusa, qui se passe en Sicile à l'époque de l'unité italienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Gu%C3%A9pard_(film)",
+    "verif": [
+      "Visconti",
+      "Lampedusa",
+      "1963"
+    ]
+  },
+  {
+    "id": "div-5-0249",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur tient le rôle principal de « Lawrence d'Arabie », film de David Lean sorti en 1962 ?",
+    "choix": [
+      "Richard Burton",
+      "Peter O'Toole",
+      "Alec Guinness",
+      "Omar Sharif"
+    ],
+    "reponse": 1,
+    "explication": "Le film remporta sept Oscars, dont celui du meilleur film. La musique est de Maurice Jarre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lawrence_d'Arabie_(film)",
+    "verif": [
+      "O'Toole",
+      "1962",
+      "Jarre"
+    ]
+  },
+  {
+    "id": "div-5-0250",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a réalisé « In the Mood for Love », sorti en 2000 ?",
+    "choix": [
+      "Hou Hsiao-hsien",
+      "Zhang Yimou",
+      "Ang Lee",
+      "Wong Kar-wai"
+    ],
+    "reponse": 3,
+    "explication": "L'histoire se déroule dans le Hong Kong des années 1960. Tony Leung reçut le prix d'interprétation à Cannes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/In_the_Mood_for_Love",
+    "verif": [
+      "Wong Kar",
+      "2000",
+      "1962"
+    ]
+  },
+  {
+    "id": "div-5-0251",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste a réalisé « M le maudit », en 1931 ?",
+    "choix": [
+      "Friedrich Wilhelm Murnau",
+      "Josef von Sternberg",
+      "Georg Wilhelm Pabst",
+      "Fritz Lang"
+    ],
+    "reponse": 3,
+    "explication": "C'est son premier film parlant : le coupable est reconnu à l'air qu'il siffle, tiré de « Peer Gynt ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M_le_maudit",
+    "verif": [
+      "Lang",
+      "1931",
+      "Peer Gynt"
+    ]
+  },
+  {
+    "id": "div-5-0252",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel cinéaste indien « La Complainte du sentier » (« Pather Panchali ») est-il le premier film ?",
+    "choix": [
+      "Satyajit Ray",
+      "Mira Nair",
+      "Guru Dutt",
+      "Raj Kapoor"
+    ],
+    "reponse": 0,
+    "explication": "Sorti en 1955, il ouvre la « trilogie d'Apu ». La musique est de Ravi Shankar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Complainte_du_sentier",
+    "verif": [
+      "Ray",
+      "1955",
+      "Shankar"
+    ]
+  },
+  {
+    "id": "div-5-0253",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel aliment Wallace, l'ami du chien Gromit, aime-t-il plus que tout ?",
+    "reponse": "le fromage",
+    "variantes": [
+      "fromage",
+      "du fromage",
+      "wensleydale",
+      "cheddar"
+    ],
+    "explication": "Les personnages en pâte à modeler de Nick Park, du studio Aardman, vont même en chercher sur la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wallace_et_Gromit",
+    "verif": [
+      "fromage",
+      "Nick Park",
+      "Aardman"
+    ]
+  },
+  {
+    "id": "div-5-0254",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dessinateur argentin a créé Mafalda, une petite fille qui déteste la soupe ?",
+    "choix": [
+      "Quino",
+      "Alberto Breccia",
+      "Mordillo",
+      "Hugo Pratt"
+    ],
+    "reponse": 0,
+    "explication": "Ses aventures parurent en Argentine de 1964 à 1973.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mafalda",
+    "verif": [
+      "Quino",
+      "soupe",
+      "1964",
+      "1973"
+    ]
+  },
+  {
+    "id": "div-5-0255",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mangaka a créé « Monster » et « 20th Century Boys » ?",
+    "choix": [
+      "Katsuhiro Ōtomo",
+      "Jirō Taniguchi",
+      "Leiji Matsumoto",
+      "Naoki Urasawa"
+    ],
+    "reponse": 3,
+    "explication": "« Monster » suit le docteur Tenma, un neurochirurgien japonais installé en Allemagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monster_(manga)",
+    "verif": [
+      "Urasawa",
+      "Tenma",
+      "Allemagne"
+    ]
+  },
+  {
+    "id": "div-5-0256",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le manga « Fullmetal Alchemist » est l'œuvre d'une femme, Hiromu Arakawa.",
+    "reponse": true,
+    "explication": "Il raconte la quête des frères Edward et Alphonse Elric pour retrouver leur corps grâce à la pierre philosophale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fullmetal_Alchemist",
+    "verif": [
+      "Hiromu Arakawa",
+      "Alphonse",
+      "pierre philosophale"
+    ]
+  },
+  {
+    "id": "div-5-0257",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le butō, une danse souvent exécutée le corps peint en blanc, est-il né ?",
+    "choix": [
+      "L'Indonésie",
+      "Le Japon",
+      "Le Viêt Nam",
+      "La Corée"
+    ],
+    "reponse": 1,
+    "explication": "Tatsumi Hijikata et Kazuo Ōno en furent les fondateurs, à la fin des années 1950.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/But%C5%8D",
+    "verif": [
+      "Japon",
+      "Hijikata",
+      "blanc"
+    ]
+  },
+  {
+    "id": "div-5-0258",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville de France est né Marius Petipa, grand chorégraphe des ballets de Saint-Pétersbourg ?",
+    "choix": [
+      "Bordeaux",
+      "Marseille",
+      "Paris",
+      "Lyon"
+    ],
+    "reponse": 1,
+    "explication": "Il régla notamment « La Belle au bois dormant » et une version célèbre du « Lac des cygnes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marius_Petipa",
+    "verif": [
+      "Marseille",
+      "Belle au bois dormant"
+    ]
   }
 ]

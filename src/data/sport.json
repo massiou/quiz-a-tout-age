@@ -8390,5 +8390,480 @@
       "Afghanistan",
       "Kessel"
     ]
+  },
+  {
+    "id": "spo-5-0220",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport l'Allemande Birgit Fischer a-t-elle gagné huit titres olympiques entre 1980 et 2004 ?",
+    "choix": [
+      "La natation",
+      "Le canoë-kayak",
+      "L'aviron",
+      "L'escrime"
+    ],
+    "reponse": 1,
+    "explication": "Elle a remporté sa première médaille d'or à 18 ans et la dernière à 42 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Birgit_Fischer",
+    "verif": [
+      "kayak",
+      "1980",
+      "2004"
+    ]
+  },
+  {
+    "id": "spo-5-0221",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Britannique Steve Redgrave a-t-il été champion olympique à cinq Jeux consécutifs ?",
+    "choix": [
+      "La voile",
+      "Le cyclisme sur piste",
+      "Le tir",
+      "L'aviron"
+    ],
+    "reponse": 3,
+    "explication": "Il a été titré à chaque édition de 1984 à 2000, malgré un diabète diagnostiqué en 1997.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steve_Redgrave",
+    "verif": [
+      "aviron",
+      "1984",
+      "2000",
+      "diabète"
+    ]
+  },
+  {
+    "id": "spo-5-0222",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champion olympique de natation a fait connaître le surf dans le monde entier ?",
+    "choix": [
+      "Johnny Weissmuller",
+      "Duke Kahanamoku",
+      "Mark Spitz",
+      "Buster Crabbe"
+    ],
+    "reponse": 1,
+    "explication": "Né à Hawaï, il gagna le 100 m nage libre aux Jeux de 1912 et de 1920. Une statue le représente à Waikiki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Duke_Kahanamoku",
+    "verif": [
+      "surf",
+      "1912",
+      "Waikiki"
+    ]
+  },
+  {
+    "id": "spo-5-0223",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle distance Haile Gebreselassie a-t-il été deux fois champion olympique, en 1996 et 2000 ?",
+    "choix": [
+      "5 000 mètres",
+      "Marathon",
+      "1 500 mètres",
+      "10 000 mètres"
+    ],
+    "reponse": 3,
+    "explication": "L'Éthiopien a ensuite battu le record du monde du marathon à Berlin, en 2007 et en 2008.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Haile_Gebreselassie",
+    "verif": [
+      "10 000",
+      "1996",
+      "2000",
+      "2008"
+    ]
+  },
+  {
+    "id": "spo-5-0224",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Nawal El Moutawakel, championne olympique du 400 mètres haies en 1984 ?",
+    "choix": [
+      "Le Maroc",
+      "La Tunisie",
+      "L'Égypte",
+      "L'Algérie"
+    ],
+    "reponse": 0,
+    "explication": "Première femme de son pays titrée aux Jeux, elle devint ensuite ministre et vice-présidente du CIO.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nawal_El_Moutawakel",
+    "verif": [
+      "1984",
+      "haies",
+      "ministre",
+      "marocaine"
+    ]
+  },
+  {
+    "id": "spo-5-0225",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Russe Alexandre Kareline est-il resté invaincu pendant treize ans ?",
+    "choix": [
+      "L'haltérophilie",
+      "La boxe",
+      "Le judo",
+      "La lutte gréco-romaine"
+    ],
+    "reponse": 3,
+    "explication": "Triple champion olympique, il fut battu en finale des Jeux de Sydney, en 2000, par l'Américain Rulon Gardner.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexandre_Kareline",
+    "verif": [
+      "gréco-romaine",
+      "2000",
+      "Gardner"
+    ]
+  },
+  {
+    "id": "spo-5-0226",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays était le boxeur Teófilo Stevenson, trois fois champion olympique des poids lourds ?",
+    "choix": [
+      "Cuba",
+      "Porto Rico",
+      "Les États-Unis",
+      "La République dominicaine"
+    ],
+    "reponse": 0,
+    "explication": "Titré en 1972, 1976 et 1980, il refusa de passer professionnel malgré des offres énormes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Te%C3%B3filo_Stevenson",
+    "verif": [
+      "cubain",
+      "1972",
+      "1976",
+      "1980"
+    ]
+  },
+  {
+    "id": "spo-5-0227",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de tournois majeurs le golfeur Jack Nicklaus a-t-il remportés ?",
+    "reponse": "18",
+    "variantes": [
+      "dix-huit"
+    ],
+    "explication": "Surnommé « l'Ours d'or », il gagna son dernier Masters en 1986, à 46 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jack_Nicklaus",
+    "verif": [
+      "18",
+      "Ours",
+      "1986"
+    ]
+  },
+  {
+    "id": "spo-5-0228",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays est né le keirin, une course cycliste sur piste derrière un engin motorisé ?",
+    "choix": [
+      "Le Japon",
+      "L'Australie",
+      "La Belgique",
+      "Les Pays-Bas"
+    ],
+    "reponse": 0,
+    "explication": "Les paris y sont très populaires. L'épreuve est devenue olympique en 2000, à Sydney.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Keirin",
+    "verif": [
+      "Japon",
+      "paris",
+      "2000"
+    ]
+  },
+  {
+    "id": "spo-5-0229",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel lieu la course cycliste « à l'américaine », aussi appelée madison, tire-t-elle son nom ?",
+    "choix": [
+      "Un président américain",
+      "Un vélodrome de Londres",
+      "Une salle de New York",
+      "Une avenue de Chicago"
+    ],
+    "reponse": 2,
+    "explication": "Le Madison Square Garden accueillait des courses de six jours, où deux coureurs se relayaient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Course_%C3%A0_l'am%C3%A9ricaine",
+    "verif": [
+      "Madison Square Garden",
+      "New York"
+    ]
+  },
+  {
+    "id": "spo-5-0230",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "À l'ultimate, un sport de disque volant, la présence d'un arbitre central est obligatoire à chaque match.",
+    "reponse": false,
+    "explication": "Les joueurs s'arbitrent en principe eux-mêmes : c'est l'un des fondements du sport, appelé « esprit du jeu ». Un match oppose deux équipes de sept sur herbe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ultimate_(sport)",
+    "verif": [
+      "arbitr",
+      "sept"
+    ]
+  },
+  {
+    "id": "spo-5-0231",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs chaque équipe de football australien aligne-t-elle sur le terrain ?",
+    "choix": [
+      "18",
+      "11",
+      "15",
+      "13"
+    ],
+    "reponse": 0,
+    "explication": "Le terrain est ovale, et chaque but est marqué par quatre poteaux sans barre transversale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Football_australien",
+    "verif": [
+      "18",
+      "ovale",
+      "poteaux"
+    ]
+  },
+  {
+    "id": "spo-5-0232",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel public le goalball, un sport paralympique, est-il destiné ?",
+    "choix": [
+      "Aux déficients visuels",
+      "Aux sportifs sourds",
+      "Aux sportifs en fauteuil",
+      "Aux amputés d'un bras"
+    ],
+    "reponse": 0,
+    "explication": "Le ballon contient des clochettes : les joueurs, les yeux bandés, le repèrent à l'oreille, dans le silence du public.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goalball",
+    "verif": [
+      "visuel",
+      "clochettes",
+      "silence"
+    ]
+  },
+  {
+    "id": "spo-5-0233",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année le maillot à pois du meilleur grimpeur est-il apparu sur le Tour de France ?",
+    "choix": [
+      "1975",
+      "1953",
+      "1989",
+      "1933"
+    ],
+    "reponse": 0,
+    "explication": "Le classement existait depuis 1933. On relie souvent ses pois au chocolat Poulain, son sponsor, mais ils viendraient du maillot d'un pistard des années 1930, Henri Lemoine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Classement_de_la_montagne_du_Tour_de_France",
+    "verif": [
+      "1975",
+      "1933",
+      "Poulain",
+      "pois"
+    ]
+  },
+  {
+    "id": "spo-5-0234",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe nationale Ferenc Puskás mena-t-il jusqu'en finale de la Coupe du monde 1954 ?",
+    "choix": [
+      "L'Autriche",
+      "La Yougoslavie",
+      "La Hongrie",
+      "La Tchécoslovaquie"
+    ],
+    "reponse": 2,
+    "explication": "Surnommé « le Major galopant », il brilla ensuite au Real Madrid. Un prix de la FIFA pour le plus beau but porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+    "verif": [
+      "Hongrie",
+      "1954",
+      "Real Madrid",
+      "major galopant"
+    ]
+  },
+  {
+    "id": "spo-5-0235",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de quelle finale Antonín Panenka réussit-il le célèbre tir au but qui porte son nom ?",
+    "choix": [
+      "La Coupe du monde 1974",
+      "La Coupe du monde 1982",
+      "L'Euro 1976",
+      "L'Euro 1984"
+    ],
+    "reponse": 2,
+    "explication": "Son petit ballon piqué au centre donna la victoire à la Tchécoslovaquie contre l'Allemagne de l'Ouest.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panenka",
+    "verif": [
+      "1976",
+      "Tchécoslovaquie",
+      "centre"
+    ]
+  },
+  {
+    "id": "spo-5-0236",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef maori a composé vers 1820 « Ka mate », le haka le plus connu des All Blacks ?",
+    "choix": [
+      "Te Rauparaha",
+      "Te Kooti",
+      "Hone Heke",
+      "Hongi Hika"
+    ],
+    "reponse": 0,
+    "explication": "Il célèbre le fait d'avoir échappé à ses ennemis. Depuis 2005, l'équipe utilise parfois un autre haka, « Kapa o Pango ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ka_mate",
+    "verif": [
+      "Te Rauparaha",
+      "Kapa o Pango",
+      "1820"
+    ]
+  },
+  {
+    "id": "spo-5-0237",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est le seul pilote sacré champion du monde de Formule 1 à titre posthume ?",
+    "choix": [
+      "Ronnie Peterson",
+      "Jim Clark",
+      "Gilles Villeneuve",
+      "Jochen Rindt"
+    ],
+    "reponse": 3,
+    "explication": "L'Autrichien mourut à Monza en septembre 1970, mais aucun rival ne put rattraper ses points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jochen_Rindt",
+    "verif": [
+      "posthume",
+      "1970",
+      "Monza"
+    ]
+  },
+  {
+    "id": "spo-5-0238",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel navigateur réussit en 1969 le premier tour du monde à la voile en solitaire et sans escale ?",
+    "choix": [
+      "Bernard Moitessier",
+      "Robin Knox-Johnston",
+      "Alain Colas",
+      "Francis Chichester"
+    ],
+    "reponse": 1,
+    "explication": "Il fut le seul concurrent à terminer le Golden Globe Challenge, sur un petit voilier nommé Suhaili.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robin_Knox-Johnston",
+    "verif": [
+      "1969",
+      "Suhaili",
+      "escale"
+    ]
+  },
+  {
+    "id": "spo-5-0239",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel alpiniste italien fut le premier à gravir les quatorze sommets de plus de 8 000 mètres ?",
+    "choix": [
+      "Simone Moro",
+      "Reinhold Messner",
+      "Achille Compagnoni",
+      "Walter Bonatti"
+    ],
+    "reponse": 1,
+    "explication": "Il termina en 1986. En 1978, avec Peter Habeler, il avait gravi l'Everest sans bouteille d'oxygène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Reinhold_Messner",
+    "verif": [
+      "1986",
+      "Habeler",
+      "1978",
+      "quatorze"
+    ]
+  },
+  {
+    "id": "spo-5-0240",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi le marathonien Dorando Pietri, arrivé premier aux Jeux de Londres en 1908, fut-il disqualifié ?",
+    "choix": [
+      "Il courait pieds nus",
+      "Il avait pris une voiture",
+      "On l'avait aidé à franchir la ligne",
+      "Il était parti trop tôt"
+    ],
+    "reponse": 2,
+    "explication": "Épuisé, il était tombé plusieurs fois dans le stade. La reine Alexandra lui offrit une coupe en consolation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dorando_Pietri",
+    "verif": [
+      "1908",
+      "Alexandra",
+      "disqualifi"
+    ]
+  },
+  {
+    "id": "spo-5-0241",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Américain Eddie Eagan a été champion olympique aux Jeux d'été et aux Jeux d'hiver, dans deux sports différents.",
+    "reponse": true,
+    "explication": "Il gagna l'or en boxe en 1920, puis en bobsleigh à quatre en 1932.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eddie_Eagan",
+    "verif": [
+      "1920",
+      "1932",
+      "boxe",
+      "bobsleigh"
+    ]
   }
 ]

@@ -11618,5 +11618,493 @@
       "gyroscope",
       "vitesse de la lumière"
     ]
+  },
+  {
+    "id": "sci-5-0283",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique doit son nom au nom latin de la Russie ?",
+    "choix": [
+      "Le rhénium",
+      "Le ruthénium",
+      "Le scandium",
+      "Le thulium"
+    ],
+    "reponse": 1,
+    "explication": "Karl Ernst Claus l'isola en 1844 à Kazan, à partir de minerai de platine de l'Oural.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruth%C3%A9nium",
+    "verif": [
+      "1844",
+      "Kazan",
+      "Russie"
+    ]
+  },
+  {
+    "id": "sci-5-0284",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quels acides l'eau régale, capable de dissoudre l'or, est-elle le mélange ?",
+    "choix": [
+      "Acide sulfurique et acide acétique",
+      "Acide phosphorique et acide sulfurique",
+      "Acide nitrique et acide chlorhydrique",
+      "Acide citrique et acide nitrique"
+    ],
+    "reponse": 2,
+    "explication": "Son nom vient de l'or, le « roi » des métaux, qu'elle peut attaquer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eau_r%C3%A9gale",
+    "verif": [
+      "nitrique",
+      "chlorhydrique",
+      "or"
+    ]
+  },
+  {
+    "id": "sci-5-0285",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel effet explique qu'un aimant puisse léviter au-dessus d'un supraconducteur ?",
+    "choix": [
+      "L'effet Joule",
+      "L'effet Meissner",
+      "L'effet Hall",
+      "L'effet Compton"
+    ],
+    "reponse": 1,
+    "explication": "Un supraconducteur expulse le champ magnétique de son intérieur. Le phénomène fut découvert en 1933.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Meissner",
+    "verif": [
+      "1933",
+      "champ magnétique",
+      "supraconducteur"
+    ]
+  },
+  {
+    "id": "sci-5-0286",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels frères ont mis en évidence l'effet piézoélectrique en 1880 ?",
+    "choix": [
+      "Auguste et Louis Lumière",
+      "Orville et Wilbur Wright",
+      "Pierre et Jacques Curie",
+      "Jacob et Wilhelm Grimm"
+    ],
+    "reponse": 2,
+    "explication": "Certains cristaux, comme le quartz, s'électrisent quand on les comprime. On s'en sert dans les montres et les briquets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pi%C3%A9zo%C3%A9lectricit%C3%A9",
+    "verif": [
+      "1880",
+      "Jacques",
+      "quartz",
+      "briquet"
+    ]
+  },
+  {
+    "id": "sci-5-0287",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particule transmet l'interaction forte, qui lie les quarks entre eux ?",
+    "choix": [
+      "Le boson Z",
+      "Le gluon",
+      "Le muon",
+      "Le photon"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient de l'anglais « glue », la colle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gluon",
+    "verif": [
+      "interaction forte",
+      "quarks",
+      "glue"
+    ]
+  },
+  {
+    "id": "sci-5-0288",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel physicien indien les bosons tirent-ils leur nom ?",
+    "choix": [
+      "Homi Bhabha",
+      "Satyendranath Bose",
+      "Chandrashekhara Venkata Râman",
+      "Meghnad Saha"
+    ],
+    "reponse": 1,
+    "explication": "Einstein fit traduire et publier son article en 1924, ce qui donna naissance à la statistique de Bose-Einstein.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satyendranath_Bose",
+    "verif": [
+      "boson",
+      "1924",
+      "Einstein"
+    ]
+  },
+  {
+    "id": "sci-5-0289",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'un magnétar ?",
+    "choix": [
+      "Une galaxie naine",
+      "Une planète sans atmosphère",
+      "Une étoile à neutrons au champ magnétique extrême",
+      "Un trou noir en rotation"
+    ],
+    "reponse": 2,
+    "explication": "Ses éruptions émettent des rayons X et gamma si puissants qu'on les détecte à des milliers d'années-lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magn%C3%A9tar",
+    "verif": [
+      "étoile à neutrons",
+      "champ magnétique",
+      "gamma"
+    ]
+  },
+  {
+    "id": "sci-5-0290",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien existe-t-il de points de Lagrange dans un système formé de deux corps en orbite ?",
+    "reponse": "5",
+    "variantes": [
+      "cinq"
+    ],
+    "explication": "Le télescope James-Webb tourne autour du point L2 du système Soleil-Terre, à 1,5 million de kilomètres de nous.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Point_de_Lagrange",
+    "verif": [
+      "cinq",
+      "L2"
+    ]
+  },
+  {
+    "id": "sci-5-0291",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que risque un satellite naturel qui passe en dessous de la limite de Roche de sa planète ?",
+    "choix": [
+      "De devenir une étoile",
+      "De quitter le système solaire",
+      "D'être disloqué par les forces de marée",
+      "De perdre son magnétisme"
+    ],
+    "reponse": 2,
+    "explication": "Elle porte le nom d'Édouard Roche, qui la calcula en 1848. Elle aide à expliquer l'existence des anneaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limite_de_Roche",
+    "verif": [
+      "disloquer",
+      "Édouard Roche",
+      "anneaux"
+    ]
+  },
+  {
+    "id": "sci-5-0292",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde de la NASA s'est placée en orbite autour de Vesta, puis de Cérès ?",
+    "choix": [
+      "Juno",
+      "Dawn",
+      "Galileo",
+      "Messenger"
+    ],
+    "reponse": 1,
+    "explication": "Ses moteurs ioniques en ont fait le premier engin à se mettre en orbite autour de deux corps extraterrestres successifs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dawn_(sonde_spatiale)",
+    "verif": [
+      "Vesta",
+      "Cérès",
+      "ionique"
+    ]
+  },
+  {
+    "id": "sci-5-0293",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde soviétique fut la première, en 1970, à transmettre des données depuis la surface de Vénus ?",
+    "choix": [
+      "Venera 7",
+      "Vega 1",
+      "Mars 3",
+      "Luna 9"
+    ],
+    "reponse": 0,
+    "explication": "Elle a survécu une vingtaine de minutes à une température proche de 475 °C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Venera_7",
+    "verif": [
+      "1970",
+      "surface",
+      "475"
+    ]
+  },
+  {
+    "id": "sci-5-0294",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "En 2019, la sonde chinoise Chang'e 4 a réalisé le premier atterrissage en douceur sur la face cachée de la Lune.",
+    "reponse": true,
+    "explication": "Comme la Terre n'y est jamais visible, un satellite relais nommé Queqiao transmettait les communications.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chang'e_4",
+    "verif": [
+      "face cachée",
+      "2019",
+      "Queqiao"
+    ]
+  },
+  {
+    "id": "sci-5-0295",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nerf, le plus gros et le plus long du corps humain, parcourt l'arrière de la cuisse ?",
+    "choix": [
+      "Le nerf fémoral",
+      "Le nerf médian",
+      "Le nerf sciatique",
+      "Le nerf phrénique"
+    ],
+    "reponse": 2,
+    "explication": "Il est formé à partir de racines nerveuses qui sortent du bas de la colonne vertébrale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nerf_sciatique",
+    "verif": [
+      "long",
+      "cuisse"
+    ]
+  },
+  {
+    "id": "sci-5-0296",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle structure du cerveau, essentielle à la mémoire, porte le nom d'un animal marin ?",
+    "choix": [
+      "L'amygdale",
+      "L'hippocampe",
+      "Le thalamus",
+      "Le cervelet"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'une des premières régions touchées par la maladie d'Alzheimer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippocampe_(cerveau)",
+    "verif": [
+      "mémoire",
+      "Alzheimer",
+      "animal"
+    ]
+  },
+  {
+    "id": "sci-5-0297",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal s'accumule dans l'organisme en cas de maladie de Wilson ?",
+    "choix": [
+      "Le zinc",
+      "Le fer",
+      "Le cuivre",
+      "Le plomb"
+    ],
+    "reponse": 2,
+    "explication": "Cette maladie génétique touche surtout le foie et le cerveau. Un anneau coloré peut apparaître autour de la cornée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maladie_de_Wilson",
+    "verif": [
+      "cuivre",
+      "foie",
+      "anneau"
+    ]
+  },
+  {
+    "id": "sci-5-0298",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur américain eut l'idée du four à micro-ondes après avoir vu fondre une barre de chocolat près d'un magnétron ?",
+    "choix": [
+      "Clarence Birdseye",
+      "Willis Carrier",
+      "George Eastman",
+      "Percy Spencer"
+    ],
+    "reponse": 3,
+    "explication": "Il travaillait chez Raytheon, où il cherchait à améliorer ces tubes utilisés dans les radars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Percy_Spencer",
+    "verif": [
+      "Raytheon",
+      "magnétron",
+      "chocolat"
+    ]
+  },
+  {
+    "id": "sci-5-0299",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin relia en 1854 une épidémie de choléra de Londres à une pompe à eau de Broad Street ?",
+    "choix": [
+      "John Snow",
+      "Thomas Sydenham",
+      "Joseph Lister",
+      "Alexander Fleming"
+    ],
+    "reponse": 0,
+    "explication": "Sa carte des malades est un acte fondateur de l'épidémiologie. Il fut aussi un pionnier de l'anesthésie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Snow",
+    "verif": [
+      "1854",
+      "Broad Street",
+      "choléra"
+    ]
+  },
+  {
+    "id": "sci-5-0300",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle neurologue italienne reçut le prix Nobel en 1986 pour la découverte du facteur de croissance nerveuse ?",
+    "choix": [
+      "Elena Cattaneo",
+      "Maria Montessori",
+      "Rita Levi-Montalcini",
+      "Margherita Hack"
+    ],
+    "reponse": 2,
+    "explication": "Nommée sénatrice à vie en 2001, elle vécut jusqu'à 103 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rita_Levi-Montalcini",
+    "verif": [
+      "1986",
+      "facteur de croissance",
+      "sénatrice"
+    ]
+  },
+  {
+    "id": "sci-5-0301",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel informaticien britannique a inventé l'algorithme du tri rapide (« quicksort ») ?",
+    "choix": [
+      "Tim Berners-Lee",
+      "Tony Hoare",
+      "Alan Turing",
+      "Maurice Wilkes"
+    ],
+    "reponse": 1,
+    "explication": "L'algorithme choisit un « pivot », puis place d'un côté les éléments plus petits et de l'autre les plus grands.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tri_rapide",
+    "verif": [
+      "Hoare",
+      "pivot"
+    ]
+  },
+  {
+    "id": "sci-5-0302",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle roche volcanique, nommée d'après une ville d'Afrique du Sud, contient parfois des diamants ?",
+    "choix": [
+      "Le gabbro",
+      "La rhyolite",
+      "La kimberlite",
+      "L'andésite"
+    ],
+    "reponse": 2,
+    "explication": "Elle remonte très vite des profondeurs du manteau et forme des cheminées appelées « diatrèmes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kimberlite",
+    "verif": [
+      "Kimberley",
+      "diamant",
+      "manteau"
+    ]
+  },
+  {
+    "id": "sci-5-0303",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle éruption provoqua en 1816 une « année sans été » dans l'hémisphère nord ?",
+    "choix": [
+      "Celle du Tambora",
+      "Celle du Pinatubo",
+      "Celle du Vésuve",
+      "Celle du Krakatoa"
+    ],
+    "reponse": 0,
+    "explication": "Ce volcan indonésien explosa en avril 1815. Le voile de particules fit baisser les températures du globe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_Tambora_en_1815",
+    "verif": [
+      "1816",
+      "Indonésie",
+      "1815"
+    ]
+  },
+  {
+    "id": "sci-5-0304",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où est né, en 1943, le volcan Paricutín ?",
+    "choix": [
+      "Au milieu d'un lac du Chili",
+      "Dans un champ de maïs au Mexique",
+      "Sous la mer, au large de l'Islande",
+      "Dans une forêt du Japon"
+    ],
+    "reponse": 1,
+    "explication": "Un paysan vit le sol se fissurer devant lui. L'éruption dura jusqu'en 1952.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paricut%C3%ADn",
+    "verif": [
+      "1943",
+      "maïs",
+      "1952"
+    ]
+  },
+  {
+    "id": "sci-5-0305",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La galène est le principal minerai de fer.",
+    "reponse": false,
+    "explication": "C'est le principal minerai de plomb. Ses cristaux servaient aussi à détecter les ondes dans les premiers postes de radio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gal%C3%A8ne",
+    "verif": [
+      "plomb",
+      "poste"
+    ]
   }
 ]

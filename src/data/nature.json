@@ -9670,5 +9670,465 @@
       "1861",
       "dents"
     ]
+  },
+  {
+    "id": "nat-5-0253",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chèvre sauvage aux cornes en tire-bouchon est l'animal national du Pakistan ?",
+    "choix": [
+      "Le markhor",
+      "Le tahr",
+      "Le mouflon",
+      "Le bouquetin des Alpes"
+    ],
+    "reponse": 0,
+    "explication": "Elle vit dans les montagnes d'Asie centrale. Les cornes des vieux mâles peuvent dépasser 1,50 mètre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Markhor",
+    "verif": [
+      "Pakistan",
+      "cornes"
+    ]
+  },
+  {
+    "id": "nat-5-0254",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle antilope blanche, disparue à l'état sauvage dans les années 1970, a été réintroduite à Oman ?",
+    "choix": [
+      "Le springbok",
+      "L'oryx d'Arabie",
+      "L'addax",
+      "Le grand koudou"
+    ],
+    "reponse": 1,
+    "explication": "Vue de profil, elle semble n'avoir qu'une corne, ce qui l'a parfois fait relier à la légende de la licorne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oryx_d'Arabie",
+    "verif": [
+      "Oman",
+      "1972"
+    ]
+  },
+  {
+    "id": "nat-5-0255",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région du monde le saola, un grand mammifère inconnu des scientifiques jusqu'en 1992, vit-il ?",
+    "choix": [
+      "Les Andes du Pérou",
+      "Les hauts plateaux d'Éthiopie",
+      "Les forêts de Nouvelle-Guinée",
+      "Les montagnes du Viêt Nam et du Laos"
+    ],
+    "reponse": 3,
+    "explication": "Ce bovidé aux longues cornes presque droites est si rare que les observations se comptent sur les doigts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saola",
+    "verif": [
+      "1992",
+      "Laos"
+    ]
+  },
+  {
+    "id": "nat-5-0256",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel canidé d'Amérique du Sud, perché sur de très longues pattes, mange beaucoup de fruits ?",
+    "choix": [
+      "Le dhole",
+      "Le loup à crinière",
+      "Le coyote",
+      "Le lycaon"
+    ],
+    "reponse": 1,
+    "explication": "Il aime surtout la lobeira, surnommée « fruit du loup ». Ses pattes l'aident à voir au-dessus des hautes herbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loup_%C3%A0_crini%C3%A8re",
+    "verif": [
+      "fruit",
+      "pattes",
+      "herbes"
+    ]
+  },
+  {
+    "id": "nat-5-0257",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère du Grand Nord est aussi appelé « carcajou » ?",
+    "choix": [
+      "Le blaireau",
+      "Le lynx",
+      "Le renard polaire",
+      "Le glouton"
+    ],
+    "reponse": 3,
+    "explication": "C'est le plus gros mustélidé terrestre. Il peut tenir tête à des loups ou à des ours pour une carcasse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gulo_gulo",
+    "verif": [
+      "carcajou",
+      "mustélidé"
+    ]
+  },
+  {
+    "id": "nat-5-0258",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi le gélada, un singe des hauts plateaux d'Éthiopie, se nourrit-il surtout ?",
+    "choix": [
+      "D'œufs",
+      "De poissons",
+      "D'herbe",
+      "D'insectes"
+    ],
+    "reponse": 2,
+    "explication": "Il a sur la poitrine une plaque de peau rouge en forme de cœur ou de sablier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/G%C3%A9lada",
+    "verif": [
+      "herbe",
+      "Éthiopie",
+      "poitrine"
+    ]
+  },
+  {
+    "id": "nat-5-0259",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poison contient la morsure des pieuvres à anneaux bleus ?",
+    "choix": [
+      "La ricine",
+      "La tétrodotoxine",
+      "Le curare",
+      "La digitaline"
+    ],
+    "reponse": 1,
+    "explication": "C'est aussi le poison du fugu. Les anneaux bleus de l'animal s'illuminent quand il se sent menacé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9trodotoxine",
+    "verif": [
+      "anneaux bleus",
+      "fugu"
+    ]
+  },
+  {
+    "id": "nat-5-0260",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus gros coquillage bivalve vivant ?",
+    "choix": [
+      "L'huître creuse",
+      "La grande nacre",
+      "Le bénitier géant",
+      "La coquille Saint-Jacques"
+    ],
+    "reponse": 2,
+    "explication": "Il peut dépasser 200 kg et se nourrit en partie grâce à des algues qui vivent dans son manteau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tridacna_gigas",
+    "verif": [
+      "bénitier",
+      "250"
+    ]
+  },
+  {
+    "id": "nat-5-0261",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère peut vivre plus de 200 ans ?",
+    "choix": [
+      "La baleine boréale",
+      "L'éléphant d'Asie",
+      "Le morse",
+      "L'hippopotame"
+    ],
+    "reponse": 0,
+    "explication": "En 2007, on a retrouvé dans l'une d'elles, en Alaska, un projectile de chasse breveté en 1879.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baleine_bor%C3%A9ale",
+    "verif": [
+      "200 ans",
+      "1879"
+    ]
+  },
+  {
+    "id": "nat-5-0262",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau de montagne change trois fois de plumage par an et devient presque tout blanc en hiver ?",
+    "choix": [
+      "La perdrix bartavelle",
+      "Le lagopède alpin",
+      "Le chocard à bec jaune",
+      "Le tétras lyre"
+    ],
+    "reponse": 1,
+    "explication": "Ses pattes emplumées lui servent de raquettes. Il s'abrite dans la neige pour résister au froid.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lagop%C3%A8de_alpin",
+    "verif": [
+      "hiver",
+      "blanc",
+      "mue"
+    ]
+  },
+  {
+    "id": "nat-5-0263",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau du sud de l'Afrique construit d'immenses nids collectifs qui peuvent abriter des centaines d'individus ?",
+    "choix": [
+      "Le républicain social",
+      "Le guêpier nain",
+      "Le rollier à longs brins",
+      "La grue couronnée"
+    ],
+    "reponse": 0,
+    "explication": "Ces nids en paille restent occupés pendant des décennies et finissent parfois par casser l'arbre qui les porte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9publicain_social",
+    "verif": [
+      "nid",
+      "Namibie"
+    ]
+  },
+  {
+    "id": "nat-5-0264",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau a un bec plus long que son corps, sans compter la queue ?",
+    "choix": [
+      "La bécasse des bois",
+      "Le colibri porte-épée",
+      "Le courlis cendré",
+      "Le toucan toco"
+    ],
+    "reponse": 1,
+    "explication": "Il vit dans les Andes, où il butine des fleurs en très longs tubes comme certaines passiflores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colibri_porte-%C3%A9p%C3%A9e",
+    "verif": [
+      "bec",
+      "Andes",
+      "Passiflora"
+    ]
+  },
+  {
+    "id": "nat-5-0265",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le messager sagittaire, un rapace des savanes africaines, tue-t-il souvent les serpents ?",
+    "choix": [
+      "En les lâchant sur des rochers",
+      "En les noyant",
+      "À coups de pattes",
+      "Avec du venin"
+    ],
+    "reponse": 2,
+    "explication": "Haut sur pattes, ce rapace chasse surtout en marchant. Il figure sur les armoiries de l'Afrique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Messager_sagittaire",
+    "verif": [
+      "serpents",
+      "pattes",
+      "armoiries"
+    ]
+  },
+  {
+    "id": "nat-5-0266",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capacité rare possède la grenouille des bois d'Amérique du Nord ?",
+    "choix": [
+      "Elle vit sans jamais boire ni manger",
+      "Elle change de sexe chaque année",
+      "Elle vole sur de longues distances",
+      "Elle survit au gel d'une partie de son corps"
+    ],
+    "reponse": 3,
+    "explication": "Son foie libère du glucose, qui protège ses cellules comme un antigel pendant l'hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grenouille_des_bois",
+    "verif": [
+      "gel",
+      "glucose"
+    ]
+  },
+  {
+    "id": "nat-5-0267",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez l'alyte accoucheur, comment les œufs sont-ils protégés ?",
+    "choix": [
+      "Le mâle les porte enroulés autour de ses pattes",
+      "La femelle les avale",
+      "Ils sont collés sous un nénuphar",
+      "Ils sont enterrés dans le sable"
+    ],
+    "reponse": 0,
+    "explication": "Le mâle va les humidifier dans l'eau, puis y dépose les œufs quand les têtards sont prêts à éclore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alyte_accoucheur",
+    "verif": [
+      "mâle",
+      "pattes",
+      "œufs"
+    ]
+  },
+  {
+    "id": "nat-5-0268",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où vit le protée anguillard, un amphibien pâle presque aveugle ?",
+    "choix": [
+      "Dans les mares du Sahara",
+      "Dans les marais de Floride",
+      "Dans les lacs des Andes",
+      "Dans les eaux des grottes des Balkans"
+    ],
+    "reponse": 3,
+    "explication": "Cet amphibien peut jeûner pendant des années. En Slovénie, on le prenait autrefois pour un petit de dragon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Proteus_anguinus",
+    "verif": [
+      "grottes",
+      "Slovénie",
+      "dragon"
+    ]
+  },
+  {
+    "id": "nat-5-0269",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les périophtalmes sont des poissons capables de se déplacer hors de l'eau.",
+    "reponse": true,
+    "explication": "Ils se servent de leurs nageoires pour avancer sur la vase des mangroves, et peuvent respirer par la peau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Periophthalmus",
+    "verif": [
+      "mangrove",
+      "nageoires",
+      "peau"
+    ]
+  },
+  {
+    "id": "nat-5-0270",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Malgré son nom de « vampire des abysses », Vampyroteuthis infernalis se nourrit de sang.",
+    "reponse": false,
+    "explication": "Ce céphalopode des profondeurs mange surtout de la « neige marine », des débris qui tombent de la surface.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vampyroteuthis_infernalis",
+    "verif": [
+      "neige marine"
+    ]
+  },
+  {
+    "id": "nat-5-0271",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit la larve du ver luisant ?",
+    "choix": [
+      "De feuilles de chêne",
+      "D'escargots et de limaces",
+      "De nectar",
+      "De pucerons"
+    ],
+    "reponse": 1,
+    "explication": "Le ver luisant est un coléoptère : c'est surtout la femelle, sans ailes, qui brille pour attirer les mâles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lampyris_noctiluca",
+    "verif": [
+      "escargots",
+      "limaces",
+      "femelle"
+    ]
+  },
+  {
+    "id": "nat-5-0272",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi faut-il se méfier du mancenillier, un arbre des plages des Antilles ?",
+    "choix": [
+      "Sa sève et ses fruits sont très toxiques",
+      "Ses branches abritent des scorpions",
+      "Ses fleurs endorment",
+      "Ses racines attirent la foudre"
+    ],
+    "reponse": 0,
+    "explication": "Il ne faut même pas s'abriter dessous par temps de pluie : l'eau qui coule des feuilles peut brûler la peau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mancenillier",
+    "verif": [
+      "toxique",
+      "pluie",
+      "Antilles"
+    ]
+  },
+  {
+    "id": "nat-5-0273",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait la fleur de l'ophrys abeille, une orchidée sauvage d'Europe ?",
+    "choix": [
+      "Elle digère des mouches",
+      "Elle fleurit sous la neige",
+      "Elle ressemble à un insecte",
+      "Elle change de place"
+    ],
+    "reponse": 2,
+    "explication": "Chez les ophrys, ce leurre attire des mâles d'insectes qui transportent le pollen. L'ophrys abeille peut aussi se féconder elle-même.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ophrys_apifera",
+    "verif": [
+      "insecte",
+      "autogam"
+    ]
+  },
+  {
+    "id": "nat-5-0274",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que sépare la ligne Wallace, qui passe entre Bali et Lombok ?",
+    "choix": [
+      "Les deux hémisphères",
+      "Les eaux douces et salées",
+      "Les forêts et les déserts",
+      "Les faunes d'Asie et d'Australasie"
+    ],
+    "reponse": 3,
+    "explication": "Elle porte le nom du naturaliste qui imagina la sélection naturelle en même temps que Darwin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ligne_Wallace",
+    "verif": [
+      "Lombok",
+      "Bali",
+      "faune"
+    ]
   }
 ]

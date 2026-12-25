@@ -9056,5 +9056,444 @@
     "explication": "Vaincre et convaincre gardent leur « c » et ne prennent pas de « t » à la 3e personne : il vainc, il convainc.",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0242",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville commence « Zadig ou la Destinée », le conte de Voltaire ?",
+    "choix": [
+      "Constantinople",
+      "Ispahan",
+      "Babylone",
+      "Bagdad"
+    ],
+    "reponse": 2,
+    "explication": "Zadig y mène des enquêtes par déduction, ce qui en fait un ancêtre du détective de roman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zadig_(livre)",
+    "verif": [
+      "Babylone"
+    ]
+  },
+  {
+    "id": "fr-5-0243",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle bataille Fabrice del Dongo assiste-t-il sans y comprendre grand-chose, dans « La Chartreuse de Parme » ?",
+    "choix": [
+      "Leipzig",
+      "Marengo",
+      "Austerlitz",
+      "Waterloo"
+    ],
+    "reponse": 3,
+    "explication": "Stendhal dicta ce roman, paru en 1839, en moins de deux mois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Chartreuse_de_Parme",
+    "verif": [
+      "Waterloo",
+      "1839"
+    ]
+  },
+  {
+    "id": "fr-5-0244",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « Adolphe », roman d'analyse paru en 1816 sur un homme incapable de rompre ?",
+    "choix": [
+      "Chateaubriand",
+      "Alfred de Musset",
+      "Benjamin Constant",
+      "Senancour"
+    ],
+    "reponse": 2,
+    "explication": "L'auteur était aussi un homme politique et un théoricien du libéralisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adolphe_(roman)",
+    "verif": [
+      "Benjamin Constant",
+      "1816"
+    ]
+  },
+  {
+    "id": "fr-5-0245",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel roman de Balzac un officier laissé pour mort à Eylau revient-il réclamer son nom, sa fortune et sa femme ?",
+    "choix": [
+      "Le Médecin de campagne",
+      "Le Colonel Chabert",
+      "Les Chouans",
+      "César Birotteau"
+    ],
+    "reponse": 1,
+    "explication": "Il s'adresse à l'avoué Derville, personnage qui revient dans plusieurs livres de La Comédie humaine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Colonel_Chabert",
+    "verif": [
+      "Eylau",
+      "Derville"
+    ]
+  },
+  {
+    "id": "fr-5-0246",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom les enfants donnent-ils à leur mère dans « Vipère au poing », d'Hervé Bazin ?",
+    "choix": [
+      "Médusa",
+      "Folcoche",
+      "La Thénardier",
+      "Poil de Carotte"
+    ],
+    "reponse": 1,
+    "explication": "Ce mot-valise réunit « folle » et « cochonne ». Le roman, paru en 1948, est largement autobiographique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_au_poing",
+    "verif": [
+      "Folcoche",
+      "1948"
+    ]
+  },
+  {
+    "id": "fr-5-0247",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mythe Jean Cocteau reprend-il dans sa pièce « La Machine infernale », créée en 1934 ?",
+    "choix": [
+      "Celui d'Antigone",
+      "Celui d'Œdipe",
+      "Celui d'Orphée",
+      "Celui d'Électre"
+    ],
+    "reponse": 1,
+    "explication": "La machine du titre est celle que les dieux ont construite pour anéantir un mortel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Machine_infernale",
+    "verif": [
+      "Œdipe",
+      "1934"
+    ]
+  },
+  {
+    "id": "fr-5-0248",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est l'auteur de la pièce « Les Bonnes », créée par Louis Jouvet en 1947 ?",
+    "choix": [
+      "Jean Genet",
+      "Boris Vian",
+      "Arthur Adamov",
+      "Jean Anouilh"
+    ],
+    "reponse": 0,
+    "explication": "Deux sœurs, Claire et Solange, y jouent tour à tour le rôle de leur patronne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Bonnes",
+    "verif": [
+      "Genet",
+      "Jouvet",
+      "1947"
+    ]
+  },
+  {
+    "id": "fr-5-0249",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le personnage qui refuse de se transformer dans « Rhinocéros », de Ionesco ?",
+    "choix": [
+      "Bérenger",
+      "Botard",
+      "Jean",
+      "Dudard"
+    ],
+    "reponse": 0,
+    "explication": "La pièce est souvent lue comme une dénonciation de la montée des totalitarismes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_(Ionesco)",
+    "verif": [
+      "Bérenger",
+      "totalitar"
+    ]
+  },
+  {
+    "id": "fr-5-0250",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète breton, révélé par Verlaine dans « Les Poètes maudits », est l'auteur des « Amours jaunes » ?",
+    "choix": [
+      "Germain Nouveau",
+      "Max Jacob",
+      "Jules Laforgue",
+      "Tristan Corbière"
+    ],
+    "reponse": 3,
+    "explication": "Son unique recueil, paru en 1873, passa inaperçu de son vivant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_Corbi%C3%A8re",
+    "verif": [
+      "Amours jaunes",
+      "1873",
+      "maudits"
+    ]
+  },
+  {
+    "id": "fr-5-0251",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel inventeur réel devient un personnage de « L'Ève future », de Villiers de L'Isle-Adam ?",
+    "choix": [
+      "Samuel Morse",
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alexander Graham Bell"
+    ],
+    "reponse": 2,
+    "explication": "Il y crée une femme artificielle, une « andréide » : le roman a contribué à populariser le mot « androïde ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%88ve_future",
+    "verif": [
+      "Edison",
+      "andréide"
+    ]
+  },
+  {
+    "id": "fr-5-0252",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète du XIIIe siècle a écrit les vers « Que sont mes amis devenus », mis en musique par Léo Ferré ?",
+    "choix": [
+      "Thibaut de Champagne",
+      "Rutebeuf",
+      "Guillaume de Machaut",
+      "Jean Bodel"
+    ],
+    "reponse": 1,
+    "explication": "Dans ses poèmes, il se plaint avec humour de sa misère, du froid et du jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rutebeuf",
+    "verif": [
+      "Ferré",
+      "Que sont mes amis"
+    ]
+  },
+  {
+    "id": "fr-5-0253",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité présente « Aucassin et Nicolette », œuvre médiévale du début du XIIIe siècle ?",
+    "choix": [
+      "Elle alterne passages chantés et récit en prose",
+      "Elle n'a aucun dialogue",
+      "Elle se lit dans les deux sens",
+      "Elle est écrite en latin"
+    ],
+    "reponse": 0,
+    "explication": "L'auteur la nomme lui-même « chantefable » : c'est la seule œuvre connue qui porte ce nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aucassin_et_Nicolette",
+    "verif": [
+      "chantefable",
+      "prose"
+    ]
+  },
+  {
+    "id": "fr-5-0254",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle œuvre vient l'expression « revenons à nos moutons » ?",
+    "choix": [
+      "Le Roman de Renart",
+      "Les Fourberies de Scapin",
+      "Le Quart Livre",
+      "La Farce de maître Pathelin"
+    ],
+    "reponse": 3,
+    "explication": "Un juge y rappelle à l'ordre un drapier qui confond une affaire de moutons volés avec une affaire de tissu impayé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Farce_de_Ma%C3%AEtre_Pathelin",
+    "verif": [
+      "moutons",
+      "drapier"
+    ]
+  },
+  {
+    "id": "fr-5-0255",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète protestant est l'auteur des « Tragiques », vaste poème sur les guerres de Religion ?",
+    "choix": [
+      "Agrippa d'Aubigné",
+      "Guillaume du Bartas",
+      "Pierre de Ronsard",
+      "Clément Marot"
+    ],
+    "reponse": 0,
+    "explication": "Compagnon d'armes d'Henri IV, il était aussi le grand-père de Madame de Maintenon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Tragiques",
+    "verif": [
+      "Aubigné",
+      "Religion"
+    ]
+  },
+  {
+    "id": "fr-5-0256",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain surréaliste raconte dans « Nadja » sa rencontre avec une jeune femme dans les rues de Paris ?",
+    "choix": [
+      "Robert Desnos",
+      "André Breton",
+      "Louis Aragon",
+      "Philippe Soupault"
+    ],
+    "reponse": 1,
+    "explication": "Le livre, paru en 1928, remplace les descriptions par des photographies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nadja_(Andr%C3%A9_Breton)",
+    "verif": [
+      "Breton",
+      "1928",
+      "photographies"
+    ]
+  },
+  {
+    "id": "fr-5-0257",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel événement raconte « Les Bouts de bois de Dieu », roman d'Ousmane Sembène paru en 1960 ?",
+    "choix": [
+      "L'indépendance du Mali",
+      "La construction du canal de Suez",
+      "Le naufrage d'un navire",
+      "La grève des cheminots du Dakar-Niger"
+    ],
+    "reponse": 3,
+    "explication": "L'écrivain sénégalais fut aussi l'un des pionniers du cinéma africain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Bouts_de_bois_de_Dieu",
+    "verif": [
+      "grève",
+      "cheminots",
+      "1960"
+    ]
+  },
+  {
+    "id": "fr-5-0258",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel écrivain malien doit-on l'idée qu'en Afrique, un vieillard qui meurt est une bibliothèque qui brûle ?",
+    "choix": [
+      "Amadou Hampâté Bâ",
+      "Yambo Ouologuem",
+      "Seydou Badian",
+      "Massa Makan Diabaté"
+    ],
+    "reponse": 0,
+    "explication": "Il défendit à l'Unesco les traditions orales et raconta sa jeunesse dans « Amkoullel, l'enfant peul ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amadou_Hamp%C3%A2t%C3%A9_B%C3%A2",
+    "verif": [
+      "bibliothèque",
+      "vieillard",
+      "Amkoullel"
+    ]
+  },
+  {
+    "id": "fr-5-0259",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays est née Agota Kristof, qui a écrit en français « Le Grand Cahier » ?",
+    "choix": [
+      "En Roumanie",
+      "En Pologne",
+      "En Hongrie",
+      "En Suisse"
+    ],
+    "reponse": 2,
+    "explication": "Réfugiée en Suisse en 1956, elle y apprit le français en travaillant dans une usine d'horlogerie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Agota_Kristof",
+    "verif": [
+      "Hongrie",
+      "Grand Cahier",
+      "horlogerie"
+    ]
+  },
+  {
+    "id": "fr-5-0260",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces noms est féminin ?",
+    "choix": [
+      "Armistice",
+      "Pétale",
+      "Oasis",
+      "Hémisphère"
+    ],
+    "reponse": 2,
+    "explication": "On dit « une oasis », mais « un pétale », « un armistice » et « un hémisphère ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0261",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne aujourd'hui le mot « sycophante » dans la langue littéraire ?",
+    "choix": [
+      "Un joueur de flûte",
+      "Un délateur",
+      "Un malade imaginaire",
+      "Un grand voyageur"
+    ],
+    "reponse": 1,
+    "explication": "Dans la Grèce antique, le sycophante était un dénonciateur qui vivait des procès qu'il intentait.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0262",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "On écrit « des rideaux bleus clairs », en accordant les deux mots.",
+    "reponse": false,
+    "explication": "Il faut écrire « des rideaux bleu clair ». Quand un adjectif de couleur est précisé par un autre mot, l'ensemble reste invariable : « des yeux vert foncé ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0263",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « seoir » au présent de l'indicatif : « Ce chapeau vous … à merveille. »",
+    "reponse": "sied",
+    "explication": "« Seoir », au sens d'« aller bien », ne s'emploie plus qu'à la 3e personne. On le retrouve dans « seyant » et « malséant ».",
+    "valide": true,
+    "source": "langue"
   }
 ]

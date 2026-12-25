@@ -9918,5 +9918,488 @@
       "Bulgarie",
       "congrès de Berlin"
     ]
+  },
+  {
+    "id": "geo-5-0257",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle dynastie fut vaincue par les royaumes chrétiens d'Espagne à Las Navas de Tolosa, en 1212 ?",
+    "choix": [
+      "Les Omeyyades",
+      "Les Almohades",
+      "Les Mérinides",
+      "Les Almoravides"
+    ],
+    "reponse": 1,
+    "explication": "Cette bataille est considérée comme un tournant de la Reconquista.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Las_Navas_de_Tolosa",
+    "verif": [
+      "Almohades",
+      "1212",
+      "Reconquista"
+    ]
+  },
+  {
+    "id": "geo-5-0258",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sultan ottoman fut capturé par Tamerlan à la bataille d'Ankara, en 1402 ?",
+    "choix": [
+      "Sélim Ier",
+      "Bayezid Ier",
+      "Mourad II",
+      "Mehmed II"
+    ],
+    "reponse": 1,
+    "explication": "Sa défaite ouvrit une longue guerre de succession entre ses fils et offrit un répit à Constantinople.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'Ankara",
+    "verif": [
+      "Bayezid",
+      "1402"
+    ]
+  },
+  {
+    "id": "geo-5-0259",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peuple Otton Ier arrêta-t-il à la bataille du Lechfeld, en 955 ?",
+    "choix": [
+      "Les Vikings",
+      "Les Avars",
+      "Les Mongols",
+      "Les Magyars (Hongrois)"
+    ],
+    "reponse": 3,
+    "explication": "La bataille eut lieu près d'Augsbourg. Otton fut couronné empereur en 962.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_du_Lechfeld",
+    "verif": [
+      "955",
+      "Augsbourg",
+      "Hongrois"
+    ]
+  },
+  {
+    "id": "geo-5-0260",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels traités mirent fin aux guerres d'Italie en 1559 ?",
+    "choix": [
+      "Les traités du Cateau-Cambrésis",
+      "Les traités d'Utrecht",
+      "Les traités de Westphalie",
+      "Les traités de Madrid"
+    ],
+    "reponse": 0,
+    "explication": "Henri II fut blessé à mort lors d'un tournoi donné pour fêter les mariages liés à cette paix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_du_Cateau-Cambr%C3%A9sis",
+    "verif": [
+      "1559",
+      "Italie"
+    ]
+  },
+  {
+    "id": "geo-5-0261",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles puissances s'affrontèrent à la bataille de Talas, en 751 ?",
+    "choix": [
+      "Les Mongols et les Ottomans",
+      "Les Omeyyades et les Francs",
+      "Les Byzantins et les Perses",
+      "Les Abbassides et la Chine des Tang"
+    ],
+    "reponse": 3,
+    "explication": "Selon une tradition, des prisonniers chinois auraient alors transmis au monde musulman la fabrication du papier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Talas",
+    "verif": [
+      "751",
+      "Tang",
+      "Abbassides",
+      "papier"
+    ]
+  },
+  {
+    "id": "geo-5-0262",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la seule femme à avoir régné sur la Chine avec le titre d'empereur ?",
+    "choix": [
+      "Cixi",
+      "Yang Guifei",
+      "Lü Zhi",
+      "Wu Zetian"
+    ],
+    "reponse": 3,
+    "explication": "Elle prit le trône en 690 et fonda sa propre dynastie, les Zhou, au milieu de celle des Tang.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wu_Zetian",
+    "verif": [
+      "690",
+      "Zhou",
+      "Tang"
+    ]
+  },
+  {
+    "id": "geo-5-0263",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quelle puissance européenne la reine Njinga lutta-t-elle au XVIIe siècle, dans l'actuel Angola ?",
+    "choix": [
+      "L'Angleterre",
+      "Le Portugal",
+      "La France",
+      "L'Espagne"
+    ],
+    "reponse": 1,
+    "explication": "Reine du Ndongo et du Matamba, elle est restée un symbole de résistance en Angola.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Njinga_du_Ndongo_et_du_Matamba",
+    "verif": [
+      "Portugais",
+      "Ndongo",
+      "Matamba"
+    ]
+  },
+  {
+    "id": "geo-5-0264",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels accords secrets de 1916 prévoyaient de partager le Proche-Orient entre la France et le Royaume-Uni ?",
+    "choix": [
+      "Les accords de Rapallo",
+      "Les accords de Locarno",
+      "Les accords d'Évian",
+      "Les accords Sykes-Picot"
+    ],
+    "reponse": 3,
+    "explication": "Ils portent le nom des deux diplomates qui les ont négociés, Mark Sykes et François Georges-Picot.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accords_Sykes-Picot",
+    "verif": [
+      "1916",
+      "Mark Sykes"
+    ]
+  },
+  {
+    "id": "geo-5-0265",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays s'affrontèrent lors de la guerre du Chaco, de 1932 à 1935 ?",
+    "choix": [
+      "L'Argentine et l'Uruguay",
+      "Le Chili et le Pérou",
+      "La Bolivie et le Paraguay",
+      "Le Brésil et la Colombie"
+    ],
+    "reponse": 2,
+    "explication": "Ils se disputaient le Chaco boréal, une vaste plaine aride où l'on espérait trouver du pétrole.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_du_Chaco",
+    "verif": [
+      "1932",
+      "1935",
+      "Paraguay",
+      "pétrole"
+    ]
+  },
+  {
+    "id": "geo-5-0266",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays eut, en 1960, la première femme Première ministre du monde ?",
+    "choix": [
+      "Ceylan (aujourd'hui le Sri Lanka)",
+      "Israël",
+      "L'Inde",
+      "L'Islande"
+    ],
+    "reponse": 0,
+    "explication": "Il s'agit de Sirimavo Bandaranaike, qui fut trois fois à la tête du gouvernement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sirimavo_Bandaranaike",
+    "verif": [
+      "1960",
+      "Ceylan"
+    ]
+  },
+  {
+    "id": "geo-5-0267",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dramaturge devint président de la Tchécoslovaquie après la révolution de Velours, fin 1989 ?",
+    "choix": [
+      "Alexander Dubček",
+      "Milan Kundera",
+      "Lech Wałęsa",
+      "Václav Havel"
+    ],
+    "reponse": 3,
+    "explication": "Cette révolution doit son nom à son caractère presque sans violence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_Velours",
+    "verif": [
+      "Havel",
+      "1989"
+    ]
+  },
+  {
+    "id": "geo-5-0268",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville polonaise le syndicat Solidarność est-il né en 1980, autour des chantiers navals ?",
+    "choix": [
+      "Gdańsk",
+      "Cracovie",
+      "Poznań",
+      "Szczecin"
+    ],
+    "reponse": 0,
+    "explication": "Son chef, l'électricien Lech Wałęsa, reçut le prix Nobel de la paix en 1983 et devint président en 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solidarno%C5%9B%C4%87",
+    "verif": [
+      "Gdańsk",
+      "1980",
+      "Wałęsa"
+    ]
+  },
+  {
+    "id": "geo-5-0269",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle est la capitale des Comores ?",
+    "reponse": "Moroni",
+    "explication": "La ville se trouve sur l'île de Grande Comore, dominée par le volcan Karthala.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moroni_(Comores)",
+    "verif": [
+      "Grande Comore",
+      "Karthala",
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-5-0270",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De quel État Bandar Seri Begawan est-elle la capitale ?",
+    "reponse": "Brunei",
+    "variantes": [
+      "le Brunei",
+      "Brunéi",
+      "Brunei Darussalam"
+    ],
+    "explication": "Ce petit sultanat pétrolier se trouve sur la côte nord de l'île de Bornéo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bandar_Seri_Begawan",
+    "verif": [
+      "Brunei",
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-5-0271",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays le détroit de l'Øresund sépare-t-il ?",
+    "choix": [
+      "L'Allemagne et la Suède",
+      "La Finlande et l'Estonie",
+      "La Norvège et le Danemark",
+      "Le Danemark et la Suède"
+    ],
+    "reponse": 3,
+    "explication": "Un pont et un tunnel relient Copenhague à Malmö depuis 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%98resund",
+    "verif": [
+      "Danemark",
+      "Suède",
+      "Malmö"
+    ]
+  },
+  {
+    "id": "geo-5-0272",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve la plus grande partie du lac Turkana ?",
+    "choix": [
+      "Le Soudan",
+      "Le Kenya",
+      "La Tanzanie",
+      "L'Ouganda"
+    ],
+    "reponse": 1,
+    "explication": "C'est le plus grand lac désertique permanent du monde. Ses rives ont livré de nombreux fossiles d'hominidés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Turkana",
+    "verif": [
+      "Kenya",
+      "désertique"
+    ]
+  },
+  {
+    "id": "geo-5-0273",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se trouve le mont Erebus, un volcan actif ?",
+    "choix": [
+      "En Nouvelle-Zélande",
+      "Au Kamtchatka",
+      "En Islande",
+      "En Antarctique"
+    ],
+    "reponse": 3,
+    "explication": "Il abrite un lac de lave permanent et porte le nom d'un navire de l'explorateur James Clark Ross.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Erebus",
+    "verif": [
+      "Antarctique",
+      "Ross",
+      "lac de lave"
+    ]
+  },
+  {
+    "id": "geo-5-0274",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel était, avant 1946, le nom allemand de la ville de Kaliningrad ?",
+    "reponse": "Königsberg",
+    "variantes": [
+      "Konigsberg",
+      "Koenigsberg"
+    ],
+    "explication": "Cette enclave russe se trouve entre la Pologne et la Lituanie. Le philosophe Emmanuel Kant y passa presque toute sa vie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kaliningrad",
+    "verif": [
+      "Königsberg",
+      "Kant",
+      "1946"
+    ]
+  },
+  {
+    "id": "geo-5-0275",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel navire venaient les mutins qui s'installèrent sur l'île Pitcairn en 1790 ?",
+    "choix": [
+      "L'Endeavour",
+      "Le Beagle",
+      "Le Bounty",
+      "La Boussole"
+    ],
+    "reponse": 2,
+    "explication": "Une grande partie de la petite population actuelle descend de ces marins et de leurs compagnes polynésiennes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Pitcairn",
+    "verif": [
+      "Bounty",
+      "1790"
+    ]
+  },
+  {
+    "id": "geo-5-0276",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Klioutchevskoï, un volcan actif de plus de 4 600 mètres d'altitude, se trouve en Islande.",
+    "reponse": false,
+    "explication": "Il est le point culminant de la péninsule du Kamtchatka, dans l'Extrême-Orient russe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Klioutchevsko%C3%AF",
+    "verif": [
+      "Kamtchatka",
+      "actif"
+    ]
+  },
+  {
+    "id": "geo-5-0277",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles victoires la colonne Trajane, à Rome, raconte-t-elle ?",
+    "choix": [
+      "Celles de Scipion sur Carthage",
+      "Celles de Trajan sur les Daces",
+      "Celles de Titus en Judée",
+      "Celles de César sur les Gaulois"
+    ],
+    "reponse": 1,
+    "explication": "La Dacie correspond en gros à la Roumanie actuelle. La frise en spirale mesure environ 200 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colonne_Trajane",
+    "verif": [
+      "Daces",
+      "200"
+    ]
+  },
+  {
+    "id": "geo-5-0278",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que décida l'édit de Caracalla, en 212 ?",
+    "choix": [
+      "D'interdire l'esclavage",
+      "D'autoriser le christianisme",
+      "De partager l'Empire en deux",
+      "D'accorder la citoyenneté romaine aux hommes libres de l'Empire"
+    ],
+    "reponse": 3,
+    "explication": "On l'appelle aussi « Constitution antonine ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Caracalla",
+    "verif": [
+      "212",
+      "citoyenneté",
+      "libres"
+    ]
+  },
+  {
+    "id": "geo-5-0279",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel État est né des accords du Latran, signés en 1929 ?",
+    "choix": [
+      "Le Vatican",
+      "Saint-Marin",
+      "Monaco",
+      "Andorre"
+    ],
+    "reponse": 0,
+    "explication": "Ils furent signés par Mussolini et le cardinal Gasparri, représentant du pape Pie XI.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accords_du_Latran",
+    "verif": [
+      "1929",
+      "Vatican",
+      "Gasparri"
+    ]
   }
 ]

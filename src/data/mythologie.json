@@ -9438,5 +9438,476 @@
       "Ilmarinen",
       "moulin"
     ]
+  },
+  {
+    "id": "myt-5-0249",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui Énée porte-t-il sur ses épaules en fuyant l'incendie de Troie ?",
+    "choix": [
+      "Son père Anchise",
+      "Son fils Ascagne",
+      "Le devin Hélénos",
+      "Le roi Priam"
+    ],
+    "reponse": 0,
+    "explication": "Ce prince troyen avait été aimé d'Aphrodite, la mère d'Énée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anchise",
+    "verif": [
+      "Énée",
+      "épaules",
+      "Aphrodite"
+    ]
+  },
+  {
+    "id": "myt-5-0250",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel châtiment Érysichthon fut-il condamné pour avoir abattu un arbre sacré de Déméter ?",
+    "choix": [
+      "Un sommeil éternel",
+      "La transformation en arbre",
+      "Une faim insatiable",
+      "La cécité"
+    ],
+    "reponse": 2,
+    "explication": "Chez Ovide, il finit par se dévorer lui-même après avoir vendu tous ses biens, et même sa fille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89rysichthon_(Thessalie)",
+    "verif": [
+      "faim",
+      "Déméter",
+      "fille"
+    ]
+  },
+  {
+    "id": "myt-5-0251",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Pomone est-elle la divinité, chez les Romains ?",
+    "choix": [
+      "Des sources",
+      "Des fruits",
+      "Des tempêtes",
+      "Des chemins"
+    ],
+    "reponse": 1,
+    "explication": "Selon Ovide, le dieu Vertumne prit l'apparence d'une vieille femme pour l'approcher et la séduire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pomone",
+    "verif": [
+      "fruits",
+      "Vertumne",
+      "vieille"
+    ]
+  },
+  {
+    "id": "myt-5-0252",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle rivière Midas se lava-t-il pour perdre le don de tout changer en or ?",
+    "choix": [
+      "Le Méandre",
+      "L'Alphée",
+      "Le Pactole",
+      "Le Scamandre"
+    ],
+    "reponse": 2,
+    "explication": "Depuis, dit la légende, le sable de ce cours d'eau contient des paillettes d'or, d'où l'expression « toucher le pactole ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Midas",
+    "verif": [
+      "Pactole"
+    ]
+  },
+  {
+    "id": "myt-5-0253",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quoi fut fabriqué Gleipnir, le lien magique qui retient le loup Fenrir ?",
+    "choix": [
+      "Six choses impossibles, comme le bruit des pas d'un chat",
+      "Des chaînes d'or et d'argent",
+      "Les cheveux de Sif",
+      "Le cuir d'un dragon"
+    ],
+    "reponse": 0,
+    "explication": "Mince comme un ruban, il fut fabriqué par les nains après l'échec de deux chaînes très solides.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gleipnir",
+    "verif": [
+      "chat",
+      "Fenrir",
+      "ruban"
+    ]
+  },
+  {
+    "id": "myt-5-0254",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exerce Völund, aussi appelé Wieland, dans les légendes germaniques et nordiques ?",
+    "choix": [
+      "Berger",
+      "Barde",
+      "Forgeron",
+      "Marin"
+    ],
+    "reponse": 2,
+    "explication": "Retenu prisonnier par un roi qui convoitait ses œuvres, il s'échappa dans les airs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%B6lund",
+    "verif": [
+      "forgeron",
+      "Wieland",
+      "roi"
+    ]
+  },
+  {
+    "id": "myt-5-0255",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi servaient les ouchebtis placés dans les tombes égyptiennes ?",
+    "choix": [
+      "À compter les années",
+      "À travailler à la place du défunt dans l'au-delà",
+      "À nourrir les dieux",
+      "À éclairer la tombe"
+    ],
+    "reponse": 1,
+    "explication": "Certaines tombes contenaient plusieurs centaines de ces petites statuettes, une pour chaque jour de l'année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouchebti",
+    "verif": [
+      "statuettes",
+      "défunt",
+      "au-delà"
+    ]
+  },
+  {
+    "id": "myt-5-0256",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu retint dans ses cheveux la descente de la déesse Ganga sur la Terre, pour en amortir la chute ?",
+    "choix": [
+      "Krishna",
+      "Indra",
+      "Shiva",
+      "Brahma"
+    ],
+    "reponse": 2,
+    "explication": "Ganga personnifie le Gange. Elle descendit du ciel à la prière du roi Bhagiratha.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganga_(d%C3%A9esse)",
+    "verif": [
+      "Shiva",
+      "Gange",
+      "Bhagiratha"
+    ]
+  },
+  {
+    "id": "myt-5-0257",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme Vishnou apparaît-il dans son avatar Matsya ?",
+    "choix": [
+      "Un lion",
+      "Un sanglier",
+      "Une tortue",
+      "Un poisson"
+    ],
+    "reponse": 3,
+    "explication": "Il prévient Manu de l'arrivée d'un déluge et guide son bateau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Matsya",
+    "verif": [
+      "poisson",
+      "Manu",
+      "déluge"
+    ]
+  },
+  {
+    "id": "myt-5-0258",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment la déesse japonaise Ame-no-Uzume aida-t-elle à faire sortir Amaterasu de sa grotte ?",
+    "choix": [
+      "En dansant",
+      "En pleurant",
+      "En creusant un tunnel",
+      "En allumant un feu"
+    ],
+    "reponse": 0,
+    "explication": "Les rires des dieux intriguèrent la déesse du Soleil, qui entrouvrit la grotte et rendit la lumière au monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ame-no-Uzume",
+    "verif": [
+      "danse",
+      "Amaterasu",
+      "grotte"
+    ]
+  },
+  {
+    "id": "myt-5-0259",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Avec quel temps apparaît Yuki-onna, un esprit féminin du folklore japonais ?",
+    "reponse": "la neige",
+    "variantes": [
+      "neige",
+      "quand il neige",
+      "temps de neige",
+      "il neige",
+      "tempête de neige"
+    ],
+    "explication": "Son nom signifie « femme des neiges ». Lafcadio Hearn a fait connaître sa légende en Occident dans « Kwaidan ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yuki-onna",
+    "verif": [
+      "neige",
+      "Hearn"
+    ]
+  },
+  {
+    "id": "myt-5-0260",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quoi se déplace Nezha, jeune héros de la mythologie chinoise ?",
+    "choix": [
+      "Un tapis volant",
+      "Une carpe géante",
+      "Un char de jade",
+      "Des roues de feu"
+    ],
+    "reponse": 3,
+    "explication": "Ce dieu enfant est l'un des personnages du roman « L'Investiture des dieux ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nezha",
+    "verif": [
+      "roues",
+      "Investiture des dieux"
+    ]
+  },
+  {
+    "id": "myt-5-0261",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle religion chinoise les Huit Immortels appartiennent-ils ?",
+    "choix": [
+      "Le bouddhisme",
+      "Le confucianisme",
+      "Le manichéisme",
+      "Le taoïsme"
+    ],
+    "reponse": 3,
+    "explication": "On raconte comment ils traversèrent la mer, chacun à sa façon, à l'aide de son objet magique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huit_Immortels",
+    "verif": [
+      "taoïs",
+      "mer"
+    ]
+  },
+  {
+    "id": "myt-5-0262",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel domaine Manannan Mac Lir est-il le dieu, dans la mythologie irlandaise ?",
+    "choix": [
+      "Le feu",
+      "Les moissons",
+      "La mer",
+      "La forge"
+    ],
+    "reponse": 2,
+    "explication": "Son nom est souvent rapproché de celui de l'île de Man.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manannan_Mac_Lir",
+    "verif": [
+      "mer",
+      "Man"
+    ]
+  },
+  {
+    "id": "myt-5-0263",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quels traits le dieu aztèque Xolotl est-il souvent représenté ?",
+    "choix": [
+      "Avec une tête de chien",
+      "Avec des bois de cerf",
+      "Avec une queue de poisson",
+      "Avec des ailes de papillon"
+    ],
+    "reponse": 0,
+    "explication": "Frère jumeau de Quetzalcoatl, il aurait donné son nom à une race de chien, le xoloitzcuintle, et à l'axolotl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xolotl",
+    "verif": [
+      "chien",
+      "Quetzalcoatl",
+      "jumeau",
+      "axolotl"
+    ]
+  },
+  {
+    "id": "myt-5-0264",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel lac de Colombie un chef muisca couvert de poudre d'or se serait-il baigné, à l'origine de la légende de l'Eldorado ?",
+    "choix": [
+      "Le lac Maracaibo",
+      "Le lac Guatavita",
+      "Le lac Titicaca",
+      "Le lac Atitlán"
+    ],
+    "reponse": 1,
+    "explication": "« El Dorado » signifie « le doré » en espagnol : il désignait d'abord un homme, puis un pays rêvé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eldorado",
+    "verif": [
+      "Guatavita",
+      "Muisca",
+      "doré"
+    ]
+  },
+  {
+    "id": "myt-5-0265",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que sont les roussalki dans le folklore slave ?",
+    "choix": [
+      "Des oiseaux de feu",
+      "Des nains des mines",
+      "Des géants des montagnes",
+      "Des esprits féminins des eaux"
+    ],
+    "reponse": 3,
+    "explication": "Antonín Dvořák a tiré de ce thème un opéra célèbre, créé à Prague en 1901.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roussalka",
+    "verif": [
+      "eau",
+      "Dvořák"
+    ]
+  },
+  {
+    "id": "myt-5-0266",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans les récits de quel peuple du Mali trouve-t-on les Nommos, des génies liés à l'eau ?",
+    "choix": [
+      "Les Massaïs",
+      "Les Dogons",
+      "Les Touaregs",
+      "Les Zoulous"
+    ],
+    "reponse": 1,
+    "explication": "L'ethnologue Marcel Griaule les a fait connaître en Europe au XXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nommo",
+    "verif": [
+      "Dogon",
+      "eau",
+      "Griaule"
+    ]
+  },
+  {
+    "id": "myt-5-0267",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que représente Hawaiki dans les légendes polynésiennes ?",
+    "choix": [
+      "Un monstre marin",
+      "L'île d'origine des Polynésiens",
+      "La première pirogue",
+      "Le dieu des volcans"
+    ],
+    "reponse": 1,
+    "explication": "Selon ces récits, l'esprit des morts y retourne. Le nom de l'archipel d'Hawaï lui est souvent associé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hawaiki",
+    "verif": [
+      "île",
+      "origine",
+      "Polynésiens"
+    ]
+  },
+  {
+    "id": "myt-5-0268",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Que garde le Roi pêcheur dans la légende arthurienne ?",
+    "reponse": "le Graal",
+    "variantes": [
+      "Graal",
+      "le Saint-Graal",
+      "Saint Graal"
+    ],
+    "explication": "Il est blessé, et son royaume est stérile. Perceval le rencontre mais n'ose pas lui poser la question qui l'aurait guéri.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roi_p%C3%AAcheur",
+    "verif": [
+      "Graal",
+      "Perceval",
+      "blessé"
+    ]
+  },
+  {
+    "id": "myt-5-0269",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle épopée le héros Rostam, monté sur son cheval Rakhsh, est-il un personnage majeur ?",
+    "choix": [
+      "Le Ramayana",
+      "L'épopée de Gilgamesh",
+      "Les Mille et Une Nuits",
+      "Le Livre des rois de Ferdowsi"
+    ],
+    "reponse": 3,
+    "explication": "Sans le reconnaître, il combat et tue son propre fils, Sohrab.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rostam",
+    "verif": [
+      "Sohrab",
+      "Ferdowsi"
+    ]
+  },
+  {
+    "id": "myt-5-0270",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans un mythe mésopotamien, le roi Etana monte vers le ciel porté par un aigle.",
+    "reponse": true,
+    "explication": "Roi légendaire de Kish, il cherchait la plante qui lui permettrait d'avoir un fils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mythe_d'Etana",
+    "verif": [
+      "aigle",
+      "Kish",
+      "plante"
+    ]
   }
 ]

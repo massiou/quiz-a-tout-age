@@ -7539,5 +7539,472 @@
       "Ed Logg",
       "vectoriel"
     ]
+  },
+  {
+    "id": "jv-5-0222",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu, commercialisé en 1971, est considéré comme la première borne d'arcade vidéo vendue en série ?",
+    "choix": [
+      "Gun Fight",
+      "Computer Space",
+      "Pong",
+      "Space Invaders"
+    ],
+    "reponse": 1,
+    "explication": "Nolan Bushnell et Ted Dabney le créèrent en s'inspirant de Spacewar!, un an avant de fonder Atari.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Computer_Space",
+    "verif": [
+      "1971",
+      "Bushnell",
+      "Dabney"
+    ]
+  },
+  {
+    "id": "jv-5-0223",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel loisir de son créateur, William Crowther, a inspiré « Colossal Cave Adventure », pionnier du jeu d'aventure textuel ?",
+    "choix": [
+      "La spéléologie",
+      "La plongée",
+      "La chasse au trésor",
+      "L'astronomie"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu reprend le plan d'une vraie grotte du Kentucky, dans le réseau de Mammoth Cave.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colossal_Cave_Adventure",
+    "verif": [
+      "Crowther",
+      "spéléologie"
+    ]
+  },
+  {
+    "id": "jv-5-0224",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que cache la salle secrète d'« Adventure », sur Atari 2600 ?",
+    "choix": [
+      "Un message de paix",
+      "Un trésor infini",
+      "Le nom de son programmeur",
+      "Un mini-jeu de tennis"
+    ],
+    "reponse": 2,
+    "explication": "Warren Robinett protestait ainsi contre Atari, qui refusait de citer ses créateurs. C'est l'un des premiers « easter eggs ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Warren_Robinett",
+    "verif": [
+      "Adventure",
+      "easter egg",
+      "pièce secrète"
+    ]
+  },
+  {
+    "id": "jv-5-0225",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ordinateur français des années 1980 entra dans de nombreuses écoles avec le plan « Informatique pour tous » ?",
+    "choix": [
+      "L'Oric-1",
+      "Le Thomson MO5",
+      "Le Micral N",
+      "Le Goupil G3"
+    ],
+    "reponse": 1,
+    "explication": "On y jouait et programmait souvent avec un crayon optique posé sur l'écran.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomson_MO5",
+    "verif": [
+      "Informatique pour tous",
+      "crayon optique"
+    ]
+  },
+  {
+    "id": "jv-5-0226",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment Will Wright eut-il l'idée de « SimCity » ?",
+    "choix": [
+      "En créant des décors pour un jeu d'hélicoptère",
+      "En visitant Tokyo",
+      "En jouant au Monopoly",
+      "En travaillant dans une mairie"
+    ],
+    "reponse": 0,
+    "explication": "En préparant « Raid on Bungeling Bay », il trouva plus amusant de construire les villes que de les bombarder.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/SimCity_(jeu_vid%C3%A9o,_1989)",
+    "verif": [
+      "Raid on Bungeling Bay"
+    ]
+  },
+  {
+    "id": "jv-5-0227",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien, leader de Nine Inch Nails, a composé la bande-son de « Quake » en 1996 ?",
+    "choix": [
+      "Trent Reznor",
+      "Marilyn Manson",
+      "Dave Grohl",
+      "Moby"
+    ],
+    "reponse": 0,
+    "explication": "Quake fut l'un des premiers jeux de tir entièrement en 3D, avec des personnages en polygones.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quake_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Reznor",
+      "1996",
+      "polygones"
+    ]
+  },
+  {
+    "id": "jv-5-0228",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle ville se trouvent les souterrains du premier « Diablo », sorti par Blizzard ?",
+    "choix": [
+      "Dunwall",
+      "Hurlevent",
+      "Tristram",
+      "Rivia"
+    ],
+    "reponse": 2,
+    "explication": "Ses niveaux sont générés au hasard, une idée héritée du jeu Rogue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diablo_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Tristram",
+      "Rogue"
+    ]
+  },
+  {
+    "id": "jv-5-0229",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur américain dirigea la création de « Deus Ex », sorti en 2000 ?",
+    "choix": [
+      "Ken Levine",
+      "Warren Spector",
+      "Peter Molyneux",
+      "Tim Schafer"
+    ],
+    "reponse": 1,
+    "explication": "Ce jeu d'Ion Storm laisse choisir entre discrétion, dialogue et action pour atteindre un même objectif.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Deus_Ex_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Spector",
+      "Ion Storm",
+      "2000"
+    ]
+  },
+  {
+    "id": "jv-5-0230",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel roman classique chinois la série « Suikoden » s'inspire-t-elle ?",
+    "choix": [
+      "Au bord de l'eau",
+      "Les Trois Royaumes",
+      "La Pérégrination vers l'Ouest",
+      "Le Rêve dans le pavillon rouge"
+    ],
+    "reponse": 0,
+    "explication": "Comme dans le roman, le joueur peut réunir 108 compagnons, un pour chaque étoile du destin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suikoden",
+    "verif": [
+      "Au bord de l'eau",
+      "108"
+    ]
+  },
+  {
+    "id": "jv-5-0231",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel peintre le jeu musical « Rez » de Tetsuya Mizuguchi rend-il hommage ?",
+    "choix": [
+      "Claude Monet",
+      "Vassily Kandinsky",
+      "Paul Cézanne",
+      "Salvador Dalí"
+    ],
+    "reponse": 1,
+    "explication": "Dans ce jeu de tir de 2001, chaque ennemi touché ajoute un son à la musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rez",
+    "verif": [
+      "Kandinsky",
+      "Mizuguchi",
+      "2001"
+    ]
+  },
+  {
+    "id": "jv-5-0232",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le but du jeu « Factorio », créé par un studio tchèque ?",
+    "choix": [
+      "Construire une usine automatisée",
+      "Diriger un orchestre",
+      "Élever des dragons",
+      "Gérer un hôpital"
+    ],
+    "reponse": 0,
+    "explication": "Échoué sur une planète, on y fabrique machines et tapis roulants jusqu'à lancer une fusée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Factorio",
+    "verif": [
+      "usine",
+      "fusée",
+      "tchèque"
+    ]
+  },
+  {
+    "id": "jv-5-0233",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Colossal Order, le studio créateur de « Cities: Skylines » ?",
+    "choix": [
+      "Le Canada",
+      "La Finlande",
+      "Le Danemark",
+      "L'Allemagne"
+    ],
+    "reponse": 1,
+    "explication": "Ce jeu de construction de ville, sorti en 2015, fut édité par le suédois Paradox Interactive.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cities:_Skylines",
+    "verif": [
+      "finlandais",
+      "2015",
+      "Paradox"
+    ]
+  },
+  {
+    "id": "jv-5-0234",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel genre de personnage, humain, animal ou machine, dirige-t-on dans « Machinarium », jeu d'aventure d'Amanita Design ?",
+    "reponse": "un robot",
+    "variantes": [
+      "robot",
+      "un petit robot"
+    ],
+    "explication": "Ce jeu tchèque dessiné à la main, sorti en 2009, raconte son histoire sans dialogue écrit, avec des bulles animées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Machinarium",
+    "verif": [
+      "robot",
+      "Amanita",
+      "2009"
+    ]
+  },
+  {
+    "id": "jv-5-0235",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel animal incarne-t-on dans « Tunic », jeu d'aventure sorti en 2022 ?",
+    "reponse": "un renard",
+    "variantes": [
+      "renard",
+      "le renard"
+    ],
+    "explication": "On y reconstitue page après page un mode d'emploi écrit dans une langue inventée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tunic",
+    "verif": [
+      "renard",
+      "2022"
+    ]
+  },
+  {
+    "id": "jv-5-0236",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que doit faire le joueur dans « Chants of Sennaar », jeu français inspiré du mythe de Babel ?",
+    "choix": [
+      "Dresser des oiseaux",
+      "Accorder des instruments",
+      "Déchiffrer des langues inconnues",
+      "Construire des ponts"
+    ],
+    "reponse": 2,
+    "explication": "Le studio toulousain Rundisc a imaginé une tour où des peuples ne se comprennent plus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chants_of_Sennaar",
+    "verif": [
+      "Rundisc",
+      "Babel",
+      "langues"
+    ]
+  },
+  {
+    "id": "jv-5-0237",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier Dave exerce-t-il le soir dans « Dave the Diver », après avoir pêché en plongée ?",
+    "choix": [
+      "Il est chauffeur de taxi",
+      "Il répare des bateaux",
+      "Il travaille dans un restaurant de sushis",
+      "Il est gardien de phare"
+    ],
+    "reponse": 2,
+    "explication": "Ce jeu sud-coréen de Mintrocket, en pixel art, est sorti en 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dave_the_Diver",
+    "verif": [
+      "sushi",
+      "Mintrocket",
+      "2023"
+    ]
+  },
+  {
+    "id": "jv-5-0238",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Vampire Survivors », que fait le personnage sans que le joueur appuie sur un bouton ?",
+    "choix": [
+      "Il parle",
+      "Il se déplace",
+      "Il construit",
+      "Il attaque"
+    ],
+    "reponse": 3,
+    "explication": "Créé par l'Italien Luca Galante, ce jeu à tout petit prix a reçu le BAFTA du meilleur jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vampire_Survivors",
+    "verif": [
+      "automatique",
+      "Galante",
+      "BAFTA"
+    ]
+  },
+  {
+    "id": "jv-5-0239",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'action de « Subnautica » se déroule surtout sous l'eau, sur une planète extraterrestre.",
+    "reponse": true,
+    "explication": "Après le crash de son vaisseau, l'Aurora, le joueur doit explorer l'océan de la planète 4546B pour survivre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Subnautica",
+    "verif": [
+      "Aurora",
+      "4546B",
+      "océan"
+    ]
+  },
+  {
+    "id": "jv-5-0240",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle prouesse a rendu célèbre « No Man's Sky », du studio britannique Hello Games ?",
+    "choix": [
+      "Des milliards de milliards de planètes générées par calcul",
+      "Une partie qui dure une minute",
+      "Le premier jeu en réalité virtuelle",
+      "Un jeu entièrement sans image"
+    ],
+    "reponse": 0,
+    "explication": "Très critiqué à sa sortie en 2016, il a été profondément enrichi par des mises à jour gratuites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/No_Man's_Sky",
+    "verif": [
+      "Hello Games",
+      "2016",
+      "planètes"
+    ]
+  },
+  {
+    "id": "jv-5-0241",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville de France se trouve Arkane, le studio créateur de « Dishonored » ?",
+    "choix": [
+      "Annecy",
+      "Bordeaux",
+      "Montpellier",
+      "Lyon"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu de 2012 se déroule à Dunwall, une ville portuaire imaginaire qui vit de l'huile de baleine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dishonored",
+    "verif": [
+      "Arkane",
+      "Lyon",
+      "Dunwall",
+      "baleine",
+      "2012"
+    ]
+  },
+  {
+    "id": "jv-5-0242",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport la série lancée par Neversoft en 1999 avec Tony Hawk met-elle en scène ?",
+    "choix": [
+      "Le snowboard",
+      "Le skateboard",
+      "Le roller",
+      "Le BMX"
+    ],
+    "reponse": 1,
+    "explication": "Tony Hawk est aussi connu pour avoir réussi le premier « 900 » en compétition, deux tours et demi en l'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tony_Hawk's_Skateboarding",
+    "verif": [
+      "Neversoft",
+      "1999",
+      "skateboard"
+    ]
+  },
+  {
+    "id": "jv-5-0243",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est l'autre titre, utilisé en Occident, du jeu de Taito « Puzzle Bobble », où l'on tire des bulles colorées ?",
+    "reponse": "Bust-a-Move",
+    "variantes": [
+      "Bust a Move",
+      "Bustamove"
+    ],
+    "explication": "On y retrouve Bub et Bob, les petits dragons de Bubble Bobble.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Puzzle_Bobble",
+    "verif": [
+      "Bust-a-Move",
+      "Taito",
+      "Bub"
+    ]
   }
 ]

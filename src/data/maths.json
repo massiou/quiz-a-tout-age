@@ -10487,5 +10487,426 @@
     "explication": "2³ = 8 donne pour reste 1. Comme 100 = 3 × 33 + 1, le reste est celui de 2¹, donc 2.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-5-0269",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nombre minimal de chiffres donnés au départ pour qu'une grille de sudoku classique ait une solution unique ?",
+    "choix": [
+      "9",
+      "17",
+      "12",
+      "22"
+    ],
+    "reponse": 1,
+    "explication": "Au début des années 2010, une équipe menée par Gary McGuire a montré par ordinateur qu'aucune grille à 16 chiffres n'a une solution unique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Math%C3%A9matiques_du_sudoku",
+    "verif": [
+      "17",
+      "McGuire"
+    ]
+  },
+  {
+    "id": "math-5-0270",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien suisse, fasciné par la spirale logarithmique, voulut la faire graver sur sa tombe à Bâle ?",
+    "choix": [
+      "Jakob Steiner",
+      "Leonhard Euler",
+      "Jacques Bernoulli",
+      "Gabriel Cramer"
+    ],
+    "reponse": 2,
+    "explication": "Il l'appelait « spira mirabilis », la spirale merveilleuse, mais le graveur aurait tracé une spirale d'Archimède à la place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spirale_logarithmique",
+    "verif": [
+      "Bernoulli",
+      "mirabilis"
+    ]
+  },
+  {
+    "id": "math-5-0271",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle propriété étonnante possède la « trompette de Gabriel », étudiée par Torricelli ?",
+    "choix": [
+      "Son aire et son volume sont égaux",
+      "Son aire est infinie mais son volume est fini",
+      "Elle n'a qu'une seule face",
+      "Son aire est finie mais son volume est infini"
+    ],
+    "reponse": 1,
+    "explication": "On l'obtient en faisant tourner la courbe y = 1/x autour de l'axe des abscisses, à partir de x = 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trompette_de_Gabriel",
+    "verif": [
+      "Torricelli",
+      "infinie",
+      "volume"
+    ]
+  },
+  {
+    "id": "math-5-0272",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne américaine a joué un rôle décisif dans la résolution du dixième problème de Hilbert ?",
+    "choix": [
+      "Julia Robinson",
+      "Emmy Noether",
+      "Mary Cartwright",
+      "Karen Uhlenbeck"
+    ],
+    "reponse": 0,
+    "explication": "Elle fut aussi la première femme présidente de l'American Mathematical Society.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julia_Robinson",
+    "verif": [
+      "dixième problème",
+      "présidente"
+    ]
+  },
+  {
+    "id": "math-5-0273",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien allemand publia en 1872 le « programme d'Erlangen », qui classe les géométries grâce aux groupes de transformations ?",
+    "choix": [
+      "Richard Dedekind",
+      "Bernhard Riemann",
+      "David Hilbert",
+      "Felix Klein"
+    ],
+    "reponse": 3,
+    "explication": "Chaque géométrie y est définie par ce qui reste inchangé quand on applique ses transformations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Programme_d'Erlangen",
+    "verif": [
+      "Klein",
+      "1872"
+    ]
+  },
+  {
+    "id": "math-5-0274",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quoi porte la conjecture de Kepler, démontrée par Thomas Hales ?",
+    "choix": [
+      "La forme des orbites des planètes",
+      "Le nombre de couleurs d'une carte",
+      "L'empilement le plus dense de sphères",
+      "La répartition des nombres premiers"
+    ],
+    "reponse": 2,
+    "explication": "La disposition la plus dense est celle des oranges sur l'étal d'un marchand : elle remplit environ 74 % de l'espace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conjecture_de_Kepler",
+    "verif": [
+      "Hales",
+      "empilement",
+      "74"
+    ]
+  },
+  {
+    "id": "math-5-0275",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien, connu pour ses travaux sur la théorie des jeux, a inspiré le film « Un homme d'exception » ?",
+    "choix": [
+      "Norbert Wiener",
+      "John Forbes Nash",
+      "Oskar Morgenstern",
+      "John von Neumann"
+    ],
+    "reponse": 1,
+    "explication": "Il reçut le prix dit « Nobel d'économie » en 1994, puis le prix Abel en 2015.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Forbes_Nash",
+    "verif": [
+      "Un homme d'exception",
+      "1994",
+      "2015"
+    ]
+  },
+  {
+    "id": "math-5-0276",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays vécut Seki Takakazu, qui travailla sur les déterminants au XVIIe siècle ?",
+    "choix": [
+      "Au Japon",
+      "Au Viêt Nam",
+      "En Chine",
+      "En Corée"
+    ],
+    "reponse": 0,
+    "explication": "Il découvrit aussi les nombres de Bernoulli, indépendamment du savant suisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Seki_Takakazu",
+    "verif": [
+      "japonais",
+      "Bernoulli",
+      "déterminant"
+    ]
+  },
+  {
+    "id": "math-5-0277",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle civilisation proviennent « Les Neuf Chapitres sur l'art mathématique » ?",
+    "choix": [
+      "La Mésopotamie",
+      "L'Inde",
+      "La Chine",
+      "L'Égypte"
+    ],
+    "reponse": 2,
+    "explication": "Compilé au début de la dynastie Han, ce recueil de problèmes traite de proportions, d'aires, de volumes et d'équations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Neuf_Chapitres_sur_l'art_math%C3%A9matique",
+    "verif": [
+      "chinois",
+      "Han"
+    ]
+  },
+  {
+    "id": "math-5-0278",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne milanaise du XVIIIe siècle a donné son nom à une courbe surnommée la « sorcière » ?",
+    "choix": [
+      "Laura Bassi",
+      "Émilie du Châtelet",
+      "Sophie Germain",
+      "Maria Gaetana Agnesi"
+    ],
+    "reponse": 3,
+    "explication": "Ce surnom viendrait d'une erreur de traduction en anglais d'un mot italien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maria_Gaetana_Agnesi",
+    "verif": [
+      "sorcière",
+      "Milan"
+    ]
+  },
+  {
+    "id": "math-5-0279",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien né à Beaune est considéré comme l'inventeur de la géométrie descriptive ?",
+    "choix": [
+      "Jean-Victor Poncelet",
+      "Joseph Fourier",
+      "Gaspard Monge",
+      "Lazare Carnot"
+    ],
+    "reponse": 2,
+    "explication": "Il participa à la fondation de l'École polytechnique et à l'expédition d'Égypte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaspard_Monge",
+    "verif": [
+      "descriptive",
+      "Beaune",
+      "polytechnique"
+    ]
+  },
+  {
+    "id": "math-5-0280",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant de Bruges défendit l'usage des nombres décimaux dans « La Disme », en 1585 ?",
+    "choix": [
+      "Simon Stevin",
+      "Christian Huygens",
+      "Willebrord Snell",
+      "Gérard Mercator"
+    ],
+    "reponse": 0,
+    "explication": "Ingénieur, il contribua aussi, vers 1600, à améliorer le char à voile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Simon_Stevin",
+    "verif": [
+      "Bruges",
+      "Disme",
+      "char à voile"
+    ]
+  },
+  {
+    "id": "math-5-0281",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le polygone régulier à 17 côtés peut se construire à la règle et au compas.",
+    "reponse": true,
+    "explication": "Gauss le démontra en 1796, à l'âge de 19 ans : c'est l'heptadécagone régulier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heptad%C3%A9cagone",
+    "verif": [
+      "Gauss",
+      "1796"
+    ]
+  },
+  {
+    "id": "math-5-0282",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Pendant longtemps, le portrait attribué au mathématicien Adrien-Marie Legendre était en fait celui d'un homme politique.",
+    "reponse": true,
+    "explication": "On l'avait confondu avec le conventionnel Louis Legendre. L'erreur ne fut découverte qu'au XXIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adrien-Marie_Legendre",
+    "verif": [
+      "Louis Legendre",
+      "portrait"
+    ]
+  },
+  {
+    "id": "math-5-0283",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'entiers de 1 à 1 000 n'ont aucun diviseur commun avec 1 000, à part 1 ?",
+    "choix": [
+      "450",
+      "360",
+      "400",
+      "500"
+    ],
+    "reponse": 2,
+    "explication": "Il faut éviter les multiples de 2 et de 5 : 1 000 × 1/2 × 4/5 = 400. C'est l'indicatrice d'Euler de 1 000.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0284",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut (1 + i)¹⁰, où i² = −1 ?",
+    "choix": [
+      "−32i",
+      "32",
+      "1 024i",
+      "32i"
+    ],
+    "reponse": 3,
+    "explication": "Comme (1 + i)² = 2i, on a (1 + i)¹⁰ = (2i)⁵ = 32 × i⁵ = 32i.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0285",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de rectangles, carrés compris, peut-on compter sur un échiquier de 8 cases sur 8 ?",
+    "choix": [
+      "204",
+      "4 096",
+      "1 296",
+      "784"
+    ],
+    "reponse": 2,
+    "explication": "On choisit 2 lignes horizontales parmi 9 et 2 verticales parmi 9 : 36 × 36 = 1 296.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0286",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de x·eˣ entre 0 et 1 ?",
+    "choix": [
+      "1",
+      "e",
+      "1/2",
+      "e − 1"
+    ],
+    "reponse": 0,
+    "explication": "Une primitive de x·eˣ est (x − 1)·eˣ, qui vaut 0 en 1 et −1 en 0.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0287",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "On glisse au hasard 4 lettres dans 4 enveloppes à des adresses différentes. De combien de façons peut-on se tromper pour toutes les lettres ?",
+    "reponse": "9",
+    "variantes": [
+      "neuf"
+    ],
+    "explication": "Ces mélanges où rien n'est à sa place s'appellent des dérangements : il y en a 9 sur 24 rangements possibles.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0288",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance trois dés équilibrés. Quelle est la probabilité qu'au moins deux dés montrent le même nombre ?",
+    "choix": [
+      "4/9",
+      "1/6",
+      "5/12",
+      "1/2"
+    ],
+    "reponse": 0,
+    "explication": "La probabilité que les trois soient différents est 6/6 × 5/6 × 4/6 = 5/9, donc l'événement contraire vaut 4/9.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0289",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme 1/(1×2) + 1/(2×3) + 1/(3×4) + … + 1/(99×100) ?",
+    "choix": [
+      "98/99",
+      "99/100",
+      "1",
+      "1/2"
+    ],
+    "reponse": 1,
+    "explication": "Chaque terme s'écrit 1/n − 1/(n+1) : presque tout s'annule et il reste 1 − 1/100.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0290",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel angle, en degrés, forment les aiguilles d'une montre à 3 h 15 précises ?",
+    "reponse": "7,5",
+    "variantes": [
+      "7.5",
+      "7,5°",
+      "7,5 degrés",
+      "7 degrés et demi"
+    ],
+    "explication": "La grande aiguille est à 90°, mais la petite a déjà avancé d'un quart d'heure, soit 7,5°.",
+    "valide": true,
+    "source": "calcul"
   }
 ]
