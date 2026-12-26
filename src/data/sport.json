@@ -8865,5 +8865,468 @@
       "boxe",
       "bobsleigh"
     ]
+  },
+  {
+    "id": "spo-5-0242",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure Surya Bonaly a-t-elle réalisée aux Jeux de Nagano en 1998, alors qu'elle était interdite ?",
+    "choix": [
+      "Une pirouette sur les mains",
+      "Une vrille horizontale",
+      "Un salto arrière",
+      "Un quadruple axel"
+    ],
+    "reponse": 2,
+    "explication": "La patineuse française l'a réussie en retombant sur un seul pied. Son sport n'a réautorisé cette figure qu'en 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Surya_Bonaly",
+    "verif": [
+      "1998",
+      "arrière",
+      "Nagano"
+    ]
+  },
+  {
+    "id": "spo-5-0243",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle musique Jayne Torvill et Christopher Dean ont-ils obtenu leur titre olympique de danse sur glace en 1984 ?",
+    "choix": [
+      "Le Boléro de Ravel",
+      "Rhapsody in Blue de Gershwin",
+      "Le Lac des cygnes de Tchaïkovski",
+      "Carmen de Bizet"
+    ],
+    "reponse": 0,
+    "explication": "À Sarajevo, tous les juges leur donnèrent la note maximale de 6,0 pour l'impression artistique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jayne_Torvill",
+    "verif": [
+      "Boléro",
+      "1984"
+    ]
+  },
+  {
+    "id": "spo-5-0244",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-il arrivé au Finlandais Lasse Virén lors de la finale olympique du 10 000 m de Munich, en 1972 ?",
+    "choix": [
+      "Il a couru pieds nus",
+      "Il est tombé, puis a gagné en battant le record du monde",
+      "Il a terminé ex æquo avec un compatriote",
+      "Il s'est arrêté un tour trop tôt"
+    ],
+    "reponse": 1,
+    "explication": "Il remporta aussi le 5 000 m, puis réussit le même doublé quatre ans plus tard à Montréal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lasse_Vir%C3%A9n",
+    "verif": [
+      "1972",
+      "record du monde",
+      "Montréal"
+    ]
+  },
+  {
+    "id": "spo-5-0245",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve le Tchèque Jan Železný a-t-il remporté trois titres olympiques d'affilée, de 1992 à 2000 ?",
+    "choix": [
+      "Le décathlon",
+      "Le lancer du javelot",
+      "Le lancer du marteau",
+      "Le saut à la perche"
+    ],
+    "reponse": 1,
+    "explication": "En 1996, il a lancé à 98,48 m, un record du monde qui tenait encore 28 ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD",
+    "verif": [
+      "javelot",
+      "98.48",
+      "2000"
+    ]
+  },
+  {
+    "id": "spo-5-0246",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel doublé inédit chez les hommes Michael Johnson a-t-il réussi aux Jeux d'Atlanta en 1996, avec ses chaussures dorées ?",
+    "choix": [
+      "400 m et 400 m haies",
+      "100 m et 200 m",
+      "200 m et 400 m",
+      "400 m et 800 m"
+    ],
+    "reponse": 2,
+    "explication": "Il courut le 200 m en 19 s 32, un record du monde qui tint jusqu'à Usain Bolt en 2008.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Johnson",
+    "verif": [
+      "1996",
+      "200",
+      "400",
+      "19"
+    ]
+  },
+  {
+    "id": "spo-5-0247",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve l'Américaine Jackie Joyner-Kersee a-t-elle marqué 7 291 points à Séoul en 1988, un record du monde ?",
+    "choix": [
+      "Le pentathlon moderne",
+      "La gymnastique artistique",
+      "Le triathlon",
+      "L'heptathlon"
+    ],
+    "reponse": 3,
+    "explication": "Elle fut aussi championne olympique du saut en longueur aux mêmes Jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jackie_Joyner-Kersee",
+    "verif": [
+      "heptathlon",
+      "7291",
+      "longueur"
+    ]
+  },
+  {
+    "id": "spo-5-0248",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de médailles d'or la nageuse est-allemande Kristin Otto a-t-elle gagnées aux Jeux de Séoul en 1988 ?",
+    "choix": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "reponse": 0,
+    "explication": "Elle les obtint en dos, en papillon, en nage libre et en relais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kristin_Otto",
+    "verif": [
+      "six",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0249",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport l'Américain Greg Louganis a-t-il remporté deux doublés olympiques, en 1984 et en 1988 ?",
+    "choix": [
+      "Le plongeon",
+      "Le trampoline",
+      "La natation synchronisée",
+      "La gymnastique"
+    ],
+    "reponse": 0,
+    "explication": "À Séoul, il se cogna la tête contre le tremplin pendant les qualifications, puis gagna quand même les deux épreuves.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Greg_Louganis",
+    "verif": [
+      "plongeon",
+      "tremplin",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0250",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Finlandais Matti Nykänen a-t-il gagné quatre titres olympiques dans les années 1980 ?",
+    "choix": [
+      "Le patinage de vitesse",
+      "Le hockey sur glace",
+      "Le ski de fond",
+      "Le saut à ski"
+    ],
+    "reponse": 3,
+    "explication": "Il en gagna trois à Calgary en 1988 : petit tremplin, grand tremplin et épreuve par équipes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Matti_Nyk%C3%A4nen",
+    "verif": [
+      "saut à ski",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0251",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe les universitaires américains ont-ils battue lors du « Miracle sur glace », aux Jeux de Lake Placid en 1980 ?",
+    "choix": [
+      "Le Canada",
+      "L'URSS",
+      "La Tchécoslovaquie",
+      "La Suède"
+    ],
+    "reponse": 1,
+    "explication": "Les hockeyeurs américains gagnèrent 4 à 3, puis remportèrent l'or en battant la Finlande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miracle_sur_glace",
+    "verif": [
+      "1980",
+      "soviétique",
+      "Finlande",
+      "Lake Placid"
+    ]
+  },
+  {
+    "id": "spo-5-0252",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie en italien « catenaccio », nom d'un célèbre système de football très défensif ?",
+    "choix": [
+      "Bouclier",
+      "Chaîne de montagne",
+      "Verrou",
+      "Muraille"
+    ],
+    "reponse": 2,
+    "explication": "Un libéro y joue derrière les défenseurs. L'Inter Milan d'Helenio Herrera l'a rendu célèbre dans les années 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Catenaccio",
+    "verif": [
+      "verrou",
+      "Herrera",
+      "Inter"
+    ]
+  },
+  {
+    "id": "spo-5-0253",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle championne de tennis issue du peuple aborigène d'Australie a gagné Roland-Garros et Wimbledon en 1971 ?",
+    "choix": [
+      "Evonne Goolagong",
+      "Kerry Melville",
+      "Margaret Court",
+      "Lesley Turner"
+    ],
+    "reponse": 0,
+    "explication": "Elle gagna de nouveau Wimbledon en 1980, alors qu'elle était devenue mère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Evonne_Goolagong",
+    "verif": [
+      "aborigène",
+      "1971",
+      "1980"
+    ]
+  },
+  {
+    "id": "spo-5-0254",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de fois le Brésilien Gustavo Kuerten a-t-il remporté Roland-Garros ?",
+    "reponse": "3",
+    "variantes": [
+      "trois",
+      "3 fois"
+    ],
+    "explication": "Il gagna en 1997, 2000 et 2001. En 1997, il n'était que 66e joueur mondial avant le tournoi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gustavo_Kuerten",
+    "verif": [
+      "1997",
+      "2000",
+      "2001"
+    ]
+  },
+  {
+    "id": "spo-5-0255",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur a gagné Roland-Garros en 1989, à 17 ans, après avoir servi à la cuillère contre Ivan Lendl ?",
+    "choix": [
+      "Michael Chang",
+      "Mats Wilander",
+      "Jim Courier",
+      "Andre Agassi"
+    ],
+    "reponse": 0,
+    "explication": "Pris de crampes, il renversa le numéro un mondial en huitième de finale. Il battit ensuite Stefan Edberg en finale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michael_Chang",
+    "verif": [
+      "1989",
+      "Lendl",
+      "Edberg",
+      "cuillère"
+    ]
+  },
+  {
+    "id": "spo-5-0256",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles équipes de rugby se disputent la Calcutta Cup chaque année ?",
+    "choix": [
+      "Le pays de Galles et l'Écosse",
+      "L'Angleterre et l'Irlande",
+      "L'Angleterre et l'Écosse",
+      "L'Australie et la Nouvelle-Zélande"
+    ],
+    "reponse": 2,
+    "explication": "Le trophée fut fabriqué en faisant fondre les roupies d'argent d'un club de rugby de Calcutta dissous dans les années 1870.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calcutta_Cup",
+    "verif": [
+      "Angleterre",
+      "Écosse"
+    ]
+  },
+  {
+    "id": "spo-5-0257",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que dut faire le cycliste Eugène Christophe dans le Tour de France 1913, à Sainte-Marie-de-Campan ?",
+    "choix": [
+      "Réparer lui-même sa fourche dans une forge",
+      "Emprunter le vélo d'un facteur",
+      "Traverser une rivière à la nage",
+      "Finir l'étape à dos d'âne"
+    ],
+    "reponse": 0,
+    "explication": "Il avait marché plus de 10 km en portant son vélo. En 1919, il fut le premier coureur à porter le maillot jaune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Christophe",
+    "verif": [
+      "fourche",
+      "1913",
+      "1919",
+      "maillot jaune"
+    ]
+  },
+  {
+    "id": "spo-5-0258",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel circuit Niki Lauda eut-il un très grave accident en 1976, avant de reprendre la course six semaines plus tard ?",
+    "choix": [
+      "Silverstone",
+      "Zandvoort",
+      "Le Nürburgring",
+      "Monza"
+    ],
+    "reponse": 2,
+    "explication": "Il perdit le titre d'un seul point face à James Hunt, mais redevint champion du monde en 1977 et en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niki_Lauda",
+    "verif": [
+      "Nürburgring",
+      "1976",
+      "Hunt",
+      "1984"
+    ]
+  },
+  {
+    "id": "spo-5-0259",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le pilote britannique Stirling Moss n'a jamais été champion du monde de Formule 1.",
+    "reponse": true,
+    "explication": "Il fut vice-champion quatre années de suite, de 1955 à 1958. On l'appelle souvent le « champion sans couronne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stirling_Moss",
+    "verif": [
+      "1955",
+      "1958",
+      "vice-champion"
+    ]
+  },
+  {
+    "id": "spo-5-0260",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que boit traditionnellement le vainqueur des 500 miles d'Indianapolis ?",
+    "choix": [
+      "Du lait",
+      "De la bière",
+      "Du jus d'orange",
+      "Du champagne"
+    ],
+    "reponse": 0,
+    "explication": "La tradition remonte à Louis Meyer, qui avait demandé du babeurre après une victoire dans les années 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/500_miles_d'Indianapolis",
+    "verif": [
+      "lait",
+      "Meyer"
+    ]
+  },
+  {
+    "id": "spo-5-0261",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel peuple vient à l'origine la crosse, ou « lacrosse », jouée avec un bâton muni d'un filet ?",
+    "choix": [
+      "Les Mongols",
+      "Les Celtes",
+      "Les Vikings",
+      "Les Amérindiens"
+    ],
+    "reponse": 3,
+    "explication": "Les parties pouvaient réunir des centaines de joueurs. La crosse est devenue l'un des sports nationaux du Canada.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crosse_(sport)",
+    "verif": [
+      "Amérindiens",
+      "Canada"
+    ]
+  },
+  {
+    "id": "spo-5-0262",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle ville africaine Mohamed Ali a-t-il battu George Foreman en 1974 ?",
+    "reponse": "Kinshasa",
+    "explication": "Le combat est resté sous le nom de « Rumble in the Jungle ». Ali fatigua son adversaire en encaissant dans les cordes, puis gagna au 8e round.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+    "verif": [
+      "Kinshasa",
+      "Foreman",
+      "1974"
+    ]
+  },
+  {
+    "id": "spo-5-0263",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Au korfbal, sport né aux Pays-Bas, chaque équipe est composée à égalité de femmes et d'hommes.",
+    "reponse": true,
+    "explication": "Une équipe compte quatre femmes et quatre hommes. Le but est de lancer un ballon dans un panier sans planche, fixé à 3,50 m du sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Korfbal",
+    "verif": [
+      "femmes",
+      "hommes",
+      "Pays-Bas"
+    ]
   }
 ]

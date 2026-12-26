@@ -10401,5 +10401,487 @@
       "Vatican",
       "Gasparri"
     ]
+  },
+  {
+    "id": "geo-5-0280",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville était la capitale du royaume du Kongo, rebaptisée São Salvador par les Portugais ?",
+    "choix": [
+      "Mbanza-Kongo",
+      "Kinshasa",
+      "Luanda",
+      "Loango"
+    ],
+    "reponse": 0,
+    "explication": "Elle se trouve dans l'actuel Angola et son centre historique est inscrit au patrimoine mondial depuis 2017.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Royaume_du_Kongo",
+    "verif": [
+      "São Salvador",
+      "Angola"
+    ]
+  },
+  {
+    "id": "geo-5-0281",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville actuelle occupe le site de Chang'an, capitale de la Chine sous les Han et les Tang ?",
+    "choix": [
+      "Kaifeng",
+      "Luoyang",
+      "Nankin",
+      "Xi'an"
+    ],
+    "reponse": 3,
+    "explication": "Point de départ de la route de la soie, elle fut l'une des plus grandes villes du monde au VIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chang'an",
+    "verif": [
+      "Xi'an",
+      "Tang"
+    ]
+  },
+  {
+    "id": "geo-5-0282",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles îles japonaises le détroit de Tsugaru sépare-t-il ?",
+    "choix": [
+      "Kyūshū et Shikoku",
+      "Kyūshū et Okinawa",
+      "Honshū et Shikoku",
+      "Honshū et Hokkaidō"
+    ],
+    "reponse": 3,
+    "explication": "Le tunnel ferroviaire du Seikan passe sous ce détroit depuis 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Tsugaru",
+    "verif": [
+      "Honsh",
+      "Hokkaid",
+      "Seikan"
+    ]
+  },
+  {
+    "id": "geo-5-0283",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels peuples ont signé le traité de Waitangi en 1840 ?",
+    "choix": [
+      "Des chefs maoris et la Couronne britannique",
+      "Des chefs hawaïens et les États-Unis",
+      "Des chefs zoulous et les Boers",
+      "Des chefs aborigènes et les Pays-Bas"
+    ],
+    "reponse": 0,
+    "explication": "Ce texte est considéré comme l'acte fondateur de la Nouvelle-Zélande. Ses versions anglaise et maorie diffèrent sur des points importants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Waitangi",
+    "verif": [
+      "1840",
+      "maori",
+      "Couronne"
+    ]
+  },
+  {
+    "id": "geo-5-0284",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel conflit de 1896 est souvent cité comme la guerre la plus courte de l'histoire, avec moins d'une heure de combats ?",
+    "choix": [
+      "La guerre hispano-américaine",
+      "La guerre anglo-zanzibarite",
+      "La guerre anglo-népalaise",
+      "La guerre des Malouines"
+    ],
+    "reponse": 1,
+    "explication": "Elle éclata après la mort du sultan Hamad, quand le Royaume-Uni refusa le successeur qui s'était installé au palais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite",
+    "verif": [
+      "1896",
+      "minutes"
+    ]
+  },
+  {
+    "id": "geo-5-0285",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec le Liechtenstein, quel autre pays est « doublement enclavé », c'est-à-dire entouré uniquement de pays sans accès à l'océan ?",
+    "choix": [
+      "Le Tchad",
+      "Le Paraguay",
+      "L'Ouzbékistan",
+      "La Mongolie"
+    ],
+    "reponse": 2,
+    "explication": "Pour rejoindre l'océan, il faut y franchir au moins deux frontières, dans toutes les directions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouzb%C3%A9kistan",
+    "verif": [
+      "Liechtenstein",
+      "doublement enclavé"
+    ]
+  },
+  {
+    "id": "geo-5-0286",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Entre quels pays se trouve Bir Tawil, territoire désertique qu'aucun des deux ne revendique ?",
+    "choix": [
+      "L'Égypte et le Soudan",
+      "La Libye et le Tchad",
+      "L'Arabie saoudite et le Yémen",
+      "L'Algérie et le Mali"
+    ],
+    "reponse": 0,
+    "explication": "Chacun préfère réclamer le triangle de Halaïb, voisin et plus riche. Réclamer Bir Tawil reviendrait à y renoncer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bir_Tawil",
+    "verif": [
+      "Égypte",
+      "Soudan",
+      "Hala'ib"
+    ]
+  },
+  {
+    "id": "geo-5-0287",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels deux pays se partagent les chutes d'Iguazú ?",
+    "choix": [
+      "L'Argentine et le Brésil",
+      "Le Brésil et le Paraguay",
+      "Le Pérou et la Bolivie",
+      "L'Argentine et le Chili"
+    ],
+    "reponse": 0,
+    "explication": "Elles comptent plus de 250 cascades. La plus impressionnante s'appelle la « Gorge du Diable ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chutes_d'Iguaz%C3%BA",
+    "verif": [
+      "Argentine",
+      "Brésil",
+      "Gorge du Diable"
+    ]
+  },
+  {
+    "id": "geo-5-0288",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel bras de mer sépare le cap Horn de l'Antarctique ?",
+    "choix": [
+      "Le détroit de Bransfield",
+      "Le détroit de Magellan",
+      "Le passage de Drake",
+      "Le canal Beagle"
+    ],
+    "reponse": 2,
+    "explication": "Il porte le nom d'un corsaire anglais du XVIe siècle. Ses tempêtes en font l'une des mers les plus redoutées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Passage_de_Drake",
+    "verif": [
+      "cap Horn",
+      "Antarctique"
+    ]
+  },
+  {
+    "id": "geo-5-0289",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays Honiara est-elle la capitale ?",
+    "choix": [
+      "Le Vanuatu",
+      "Les Îles Salomon",
+      "La Micronésie",
+      "Les Tonga"
+    ],
+    "reponse": 1,
+    "explication": "La ville se trouve sur l'île de Guadalcanal, théâtre d'une grande bataille de la Seconde Guerre mondiale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Honiara",
+    "verif": [
+      "Salomon",
+      "Guadalcanal"
+    ]
+  },
+  {
+    "id": "geo-5-0290",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle est la capitale du Belize, construite à l'intérieur des terres après un ouragan de 1961 ?",
+    "reponse": "Belmopan",
+    "explication": "L'ouragan Hattie avait ravagé Belize City, l'ancienne capitale côtière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Belmopan",
+    "verif": [
+      "Hattie",
+      "1961"
+    ]
+  },
+  {
+    "id": "geo-5-0291",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capitale africaine est classée au patrimoine mondial pour son architecture moderniste de l'époque coloniale italienne ?",
+    "choix": [
+      "Tripoli",
+      "Djibouti",
+      "Mogadiscio",
+      "Asmara"
+    ],
+    "reponse": 3,
+    "explication": "La capitale de l'Érythrée, située à plus de 2 300 m d'altitude, conserve cinémas, garages et cafés des années 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asmara",
+    "verif": [
+      "patrimoine mondial",
+      "italien",
+      "Érythrée"
+    ]
+  },
+  {
+    "id": "geo-5-0292",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le point culminant du continent australien, nommé d'après un héros polonais ?",
+    "choix": [
+      "Le mont Ossa",
+      "Le mont Bogong",
+      "Uluru",
+      "Le mont Kosciuszko"
+    ],
+    "reponse": 3,
+    "explication": "Il culmine à 2 228 m. L'explorateur Paweł Strzelecki l'a baptisé en l'honneur de Tadeusz Kościuszko.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Kosciuszko",
+    "verif": [
+      "2228",
+      "Strzelecki"
+    ]
+  },
+  {
+    "id": "geo-5-0293",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où éclata en 1857 la révolte des cipayes ?",
+    "choix": [
+      "En Algérie",
+      "En Birmanie",
+      "En Inde",
+      "En Égypte"
+    ],
+    "reponse": 2,
+    "explication": "Ces soldats indiens servaient la Compagnie britannique des Indes orientales. Après la révolte, la Couronne prit directement le contrôle du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_cipayes",
+    "verif": [
+      "1857",
+      "Inde",
+      "Compagnie"
+    ]
+  },
+  {
+    "id": "geo-5-0294",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a rédigé en 1791 la « Déclaration des droits de la femme et de la citoyenne » ?",
+    "choix": [
+      "Olympe de Gouges",
+      "Charlotte Corday",
+      "Théroigne de Méricourt",
+      "Madame Roland"
+    ],
+    "reponse": 0,
+    "explication": "Son article premier affirme que « la femme naît libre et demeure égale à l'homme en droits ». Elle s'opposa aussi à l'esclavage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olympe_de_Gouges",
+    "verif": [
+      "Déclaration des droits de la femme",
+      "1791",
+      "esclavage"
+    ]
+  },
+  {
+    "id": "geo-5-0295",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef wisigoth s'empara de Rome en 410 ?",
+    "choix": [
+      "Genséric",
+      "Théodoric",
+      "Alaric",
+      "Attila"
+    ],
+    "reponse": 2,
+    "explication": "La ville n'avait pas été prise par un ennemi étranger depuis près de huit siècles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sac_de_Rome_(410)",
+    "verif": [
+      "Alaric",
+      "410",
+      "Wisigoths"
+    ]
+  },
+  {
+    "id": "geo-5-0296",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pendant quelle croisade eut lieu la bataille de Muret, où mourut le roi Pierre II d'Aragon en 1213 ?",
+    "choix": [
+      "La croisade des enfants",
+      "La première croisade",
+      "La croisade des albigeois",
+      "La huitième croisade"
+    ],
+    "reponse": 2,
+    "explication": "Simon de Montfort y vainquit le roi d'Aragon et le comte de Toulouse, ce qui mit fin aux ambitions aragonaises dans le Languedoc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Muret",
+    "verif": [
+      "albigeois",
+      "Simon de Montfort",
+      "1213"
+    ]
+  },
+  {
+    "id": "geo-5-0297",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville le marchand Jacques Cœur, grand argentier de Charles VII, fit-il bâtir son célèbre palais ?",
+    "choix": [
+      "Lyon",
+      "Dijon",
+      "Bourges",
+      "Tours"
+    ],
+    "reponse": 2,
+    "explication": "Sa devise était « À vaillans cuers riens impossible ». Tombé en disgrâce, il s'évada et mourut sur l'île de Chio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur",
+    "verif": [
+      "Bourges",
+      "palais",
+      "Chio"
+    ]
+  },
+  {
+    "id": "geo-5-0298",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays actuel Túpac Amaru II lança-t-il en 1780 une grande révolte contre l'administration espagnole ?",
+    "choix": [
+      "Le Mexique",
+      "Le Chili",
+      "Le Pérou",
+      "La Colombie"
+    ],
+    "reponse": 2,
+    "explication": "José Gabriel Condorcanqui se disait descendant du dernier Inca de Vilcabamba, dont il avait repris le nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%BApac_Amaru_II",
+    "verif": [
+      "Condorcanqui",
+      "1780",
+      "Pérou"
+    ]
+  },
+  {
+    "id": "geo-5-0299",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel pays Kwame Nkrumah a-t-il conduit à l'indépendance en 1957 ?",
+    "reponse": "Ghana",
+    "variantes": [
+      "le Ghana"
+    ],
+    "explication": "L'ancienne Côte-de-l'Or prit alors le nom d'un empire médiéval d'Afrique de l'Ouest. Nkrumah fut une grande figure du panafricanisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kwame_Nkrumah",
+    "verif": [
+      "Ghana",
+      "1957",
+      "Côte"
+    ]
+  },
+  {
+    "id": "geo-5-0300",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville la sédition Nika, partie des courses de chars, faillit-elle renverser Justinien en 532 ?",
+    "choix": [
+      "Ravenne",
+      "Alexandrie",
+      "Antioche",
+      "Constantinople"
+    ],
+    "reponse": 3,
+    "explication": "« Nika », qui signifie « victoire », était le cri des supporters. L'impératrice Théodora aurait convaincu Justinien de ne pas fuir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9dition_Nika",
+    "verif": [
+      "Constantinople",
+      "532",
+      "Théodora"
+    ]
+  },
+  {
+    "id": "geo-5-0301",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accord signé à Paris en 1928 prétendait mettre la guerre « hors la loi » ?",
+    "choix": [
+      "Le plan Dawes",
+      "Le pacte Briand-Kellogg",
+      "Le protocole de Genève",
+      "Le traité de Rapallo"
+    ],
+    "reponse": 1,
+    "explication": "Une soixantaine de pays y adhérèrent, mais aucune sanction n'était prévue contre ceux qui le violeraient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pacte_Briand-Kellogg",
+    "verif": [
+      "1928",
+      "Paris",
+      "Kellogg"
+    ]
+  },
+  {
+    "id": "geo-5-0302",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La mer des Sargasses n'est bordée par aucune côte continentale.",
+    "reponse": true,
+    "explication": "Dans l'Atlantique nord, elle est délimitée par quatre courants marins. Elle doit son nom aux algues brunes qui y flottent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mer_des_Sargasses",
+    "verif": [
+      "courants",
+      "algues"
+    ]
   }
 ]

@@ -10130,5 +10130,466 @@
       "Bali",
       "faune"
     ]
+  },
+  {
+    "id": "nat-5-0275",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus gros de tous les pinnipèdes, le groupe des phoques, otaries et morses ?",
+    "choix": [
+      "L'éléphant de mer austral",
+      "L'otarie de Steller",
+      "Le morse",
+      "Le léopard de mer"
+    ],
+    "reponse": 0,
+    "explication": "Le mâle peut dépasser 3 tonnes. Sa trompe lui sert de caisse de résonance pendant la saison des amours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_mer_austral",
+    "verif": [
+      "trompe",
+      "mâle"
+    ]
+  },
+  {
+    "id": "nat-5-0276",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment la gazelle de Waller, ou gérénuk, atteint-elle les feuilles les plus hautes ?",
+    "choix": [
+      "Elle se dresse sur ses pattes arrière",
+      "Elle fait tomber les branches à coups de cornes",
+      "Elle saute à plusieurs mètres",
+      "Elle grimpe dans les acacias"
+    ],
+    "reponse": 0,
+    "explication": "Son long cou lui vaut son nom : « gérénuk » veut dire « cou de girafe » en somali. Elle vit en Afrique de l'Est.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gazelle_de_Waller",
+    "verif": [
+      "girafe",
+      "somali"
+    ]
+  },
+  {
+    "id": "nat-5-0277",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'ont de particulier les canines supérieures du mâle babiroussa, un suidé d'Indonésie ?",
+    "choix": [
+      "Elles tombent chaque hiver",
+      "Elles sont creuses et venimeuses",
+      "Elles poussent vers le bas comme celles du morse",
+      "Elles traversent la peau du museau et se recourbent vers le front"
+    ],
+    "reponse": 3,
+    "explication": "Son nom signifie « cochon-cerf » en malais. Il vit à Célèbes et dans des îles voisines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Babiroussa",
+    "verif": [
+      "cerf",
+      "malais",
+      "canines"
+    ]
+  },
+  {
+    "id": "nat-5-0278",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit surtout le protèle, un proche parent des hyènes ?",
+    "choix": [
+      "De serpents",
+      "De termites",
+      "De charognes",
+      "De fruits"
+    ],
+    "reponse": 1,
+    "explication": "Il les lèche avec sa langue large et collante : jusqu'à 300 000 en une nuit, dit-on. Ses molaires sont minuscules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prot%C3%A8le",
+    "verif": [
+      "termites",
+      "hyène"
+    ]
+  },
+  {
+    "id": "nat-5-0279",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel camélidé sauvage des Andes fournit l'une des laines les plus fines et les plus chères du monde ?",
+    "choix": [
+      "La vigogne",
+      "Le guanaco",
+      "Le lama",
+      "Le chameau de Bactriane"
+    ],
+    "reponse": 0,
+    "explication": "Chassée jusqu'à frôler l'extinction, elle a été sauvée par la protection lancée dans les années 1960. L'alpaga en descend.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vigogne",
+    "verif": [
+      "laine",
+      "Andes",
+      "alpaga"
+    ]
+  },
+  {
+    "id": "nat-5-0280",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait le mâle de la frégate superbe pour séduire les femelles ?",
+    "choix": [
+      "Il gonfle une poche rouge sous sa gorge",
+      "Il construit un nid flottant",
+      "Il change la couleur de son bec",
+      "Il plonge du haut des falaises"
+    ],
+    "reponse": 0,
+    "explication": "Cet oiseau de mer se mouille rarement : il attrape ses proies en surface ou vole celles des autres oiseaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9gate_superbe",
+    "verif": [
+      "rouge",
+      "gonfl"
+    ]
+  },
+  {
+    "id": "nat-5-0281",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait la femelle du calao bicorne pendant qu'elle couve ?",
+    "choix": [
+      "Elle enterre ses œufs dans le sable chaud",
+      "Elle porte ses œufs sur ses pattes",
+      "Elle confie ses œufs à une autre espèce",
+      "Elle reste enfermée dans un tronc creux dont l'entrée est presque murée"
+    ],
+    "reponse": 3,
+    "explication": "Le mâle la nourrit par une fente étroite. Ce grand oiseau d'Asie porte un casque jaune sur le bec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calao_bicorne",
+    "verif": [
+      "femelle",
+      "casque",
+      "mâle"
+    ]
+  },
+  {
+    "id": "nat-5-0282",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel amphibien toxique, introduit en Australie en 1935 pour protéger la canne à sucre, y est devenu invasif ?",
+    "choix": [
+      "La grenouille taureau",
+      "La salamandre tachetée",
+      "Le crapaud buffle",
+      "Le crapaud calamite"
+    ],
+    "reponse": 2,
+    "explication": "Il n'a guère mangé les insectes visés, mais il empoisonne les prédateurs qui l'attrapent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhinella_marina",
+    "verif": [
+      "Australie",
+      "1935",
+      "canne à sucre"
+    ]
+  },
+  {
+    "id": "nat-5-0283",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment l'iguane marin des Galápagos se débarrasse-t-il de l'excès de sel ?",
+    "choix": [
+      "Il le rejette par sa crête",
+      "Il l'expulse par les narines",
+      "Il pèle entièrement chaque nuit",
+      "Il le stocke dans sa queue"
+    ],
+    "reponse": 1,
+    "explication": "C'est le seul lézard actuel qui se nourrit en mer, en broutant des algues. Darwin le trouvait très laid.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iguane_marin",
+    "verif": [
+      "sel",
+      "algues",
+      "glandes nasales"
+    ]
+  },
+  {
+    "id": "nat-5-0284",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson est le plus long de tous les poissons osseux ?",
+    "choix": [
+      "Le thon rouge",
+      "L'espadon",
+      "Le régalec",
+      "Le silure glane"
+    ],
+    "reponse": 2,
+    "explication": "Il dépasserait 10 m de long. Son corps en ruban argenté a sans doute inspiré des récits de serpents de mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9galec",
+    "verif": [
+      "long",
+      "osseux",
+      "serpent"
+    ]
+  },
+  {
+    "id": "nat-5-0285",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Chez les poissons-clowns, un mâle peut devenir femelle.",
+    "reponse": true,
+    "explication": "Quand la femelle dominante du groupe meurt, le mâle reproducteur change de sexe et prend sa place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amphiprioninae",
+    "verif": [
+      "femelle",
+      "mâle",
+      "sexe"
+    ]
+  },
+  {
+    "id": "nat-5-0286",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment les crevettes-pistolets étourdissent-elles leurs proies ?",
+    "choix": [
+      "En claquant leur pince, ce qui crée une bulle qui implose",
+      "En envoyant une décharge électrique",
+      "En les frappant avec leur queue",
+      "En projetant un jet d'encre"
+    ],
+    "reponse": 0,
+    "explication": "Le claquement compte parmi les bruits les plus forts de l'océan. L'effondrement de la bulle produit même un bref éclair.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alpheidae",
+    "verif": [
+      "bulle",
+      "pince"
+    ]
+  },
+  {
+    "id": "nat-5-0287",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel papillon, au dessin de crâne sur le thorax, s'introduit dans les ruches pour voler du miel ?",
+    "choix": [
+      "Le grand mars changeant",
+      "Le sphinx tête-de-mort",
+      "Le machaon",
+      "Le paon du jour"
+    ],
+    "reponse": 1,
+    "explication": "Il peut émettre un petit cri aigu quand on le dérange. Sa chenille mange notamment des feuilles de pomme de terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acherontia_atropos",
+    "verif": [
+      "miel",
+      "ruches",
+      "thora"
+    ]
+  },
+  {
+    "id": "nat-5-0288",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle plante tire-t-on une huile purgative célèbre, alors que ses graines contiennent un poison violent ?",
+    "choix": [
+      "Le colza",
+      "Le sésame",
+      "Le lin",
+      "Le ricin"
+    ],
+    "reponse": 3,
+    "explication": "La ricine, très toxique, ne passe pas dans l'huile correctement préparée. La plante est souvent cultivée comme ornement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ricin_commun",
+    "verif": [
+      "ricine",
+      "huile"
+    ]
+  },
+  {
+    "id": "nat-5-0289",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type de plante est le poivrier noir ?",
+    "choix": [
+      "Une herbe annuelle",
+      "Une liane",
+      "Un arbre à épines",
+      "Un cactus"
+    ],
+    "reponse": 1,
+    "explication": "Originaire de la côte de Malabar, en Inde, il donne le poivre vert, noir ou blanc selon la récolte et la préparation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poivrier_noir",
+    "verif": [
+      "liane",
+      "blanc",
+      "Inde"
+    ]
+  },
+  {
+    "id": "nat-5-0290",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le thé vert et le thé noir viennent de deux espèces de plantes différentes.",
+    "reponse": false,
+    "explication": "Les deux viennent de Camellia sinensis. La différence vient du traitement des feuilles, qui sont oxydées pour le thé noir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9ier",
+    "verif": [
+      "Camellia sinensis",
+      "vert",
+      "noir"
+    ]
+  },
+  {
+    "id": "nat-5-0291",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la plus haute de toutes les plantes à fleurs ?",
+    "choix": [
+      "Le kapokier",
+      "L'eucalyptus regnans",
+      "Le chêne pédonculé",
+      "Le baobab africain"
+    ],
+    "reponse": 1,
+    "explication": "Cet arbre d'Australie peut atteindre une centaine de mètres. Seuls des conifères comme le séquoia à feuilles d'if le dépassent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eucalyptus_regnans",
+    "verif": [
+      "Tasmanie",
+      "grand de tous les arbres"
+    ]
+  },
+  {
+    "id": "nat-5-0292",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi reconnaît-on souvent le cyprès chauve de Louisiane, quand il pousse au bord de l'eau ?",
+    "choix": [
+      "À des excroissances de ses racines qui sortent du sol",
+      "À ses épines longues de 20 cm",
+      "À ses fleurs rouges flottantes",
+      "À son écorce blanche qui pèle"
+    ],
+    "reponse": 0,
+    "explication": "Ces excroissances s'appellent des pneumatophores. C'est aussi un des rares conifères qui perdent leurs aiguilles l'hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taxodium_distichum",
+    "verif": [
+      "pneumatophores",
+      "Louisiane"
+    ]
+  },
+  {
+    "id": "nat-5-0293",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux le champignon Ophiocordyceps unilateralis manipule-t-il avant de se reproduire ?",
+    "choix": [
+      "Des grenouilles",
+      "Des fourmis",
+      "Des araignées",
+      "Des escargots"
+    ],
+    "reponse": 1,
+    "explication": "La fourmi infectée quitte sa colonie et se fixe à une feuille, à la hauteur idéale pour la croissance du champignon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+    "verif": [
+      "fourmi",
+      "feuille"
+    ]
+  },
+  {
+    "id": "nat-5-0294",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que le mimétisme batésien ?",
+    "choix": [
+      "Une espèce inoffensive imite une espèce dangereuse",
+      "Un animal imite le sol pour s'y cacher",
+      "Un petit imite le cri de ses parents",
+      "Deux espèces toxiques finissent par se ressembler"
+    ],
+    "reponse": 0,
+    "explication": "Il porte le nom d'Henry Walter Bates, qui étudiait les papillons d'Amazonie. Les syrphes, ces mouches rayées comme des guêpes, en sont un exemple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mim%C3%A9tisme_bat%C3%A9sien",
+    "verif": [
+      "Bates",
+      "papillons"
+    ]
+  },
+  {
+    "id": "nat-5-0295",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle œuvre vient le nom de l'« hypothèse de la reine rouge », selon laquelle une espèce doit évoluer sans cesse pour se maintenir ?",
+    "choix": [
+      "Le Livre de la jungle, de Rudyard Kipling",
+      "Peter Pan, de J. M. Barrie",
+      "De l'autre côté du miroir, de Lewis Carroll",
+      "Les Voyages de Gulliver, de Jonathan Swift"
+    ],
+    "reponse": 2,
+    "explication": "La reine y explique à Alice qu'il faut courir de toutes ses forces pour rester au même endroit. Leigh Van Valen a proposé l'idée en 1973.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hypoth%C3%A8se_de_la_reine_rouge",
+    "verif": [
+      "Van Valen",
+      "Lewis Carroll"
+    ]
+  },
+  {
+    "id": "nat-5-0296",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'était le Quetzalcoatlus, disparu il y a environ 66 millions d'années ?",
+    "choix": [
+      "Un dinosaure à plumes de la taille d'un coq",
+      "Un ptérosaure, l'un des plus grands animaux volants connus",
+      "Un reptile marin à long cou",
+      "Un serpent géant des marais"
+    ],
+    "reponse": 1,
+    "explication": "Son envergure atteignait une dizaine de mètres, comme un petit avion. Il a été découvert au Texas dans les années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quetzalcoatlus",
+    "verif": [
+      "ptérosaure",
+      "Texas",
+      "envergure"
+    ]
   }
 ]

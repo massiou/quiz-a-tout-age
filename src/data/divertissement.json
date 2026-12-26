@@ -8933,5 +8933,471 @@
       "Marseille",
       "Belle au bois dormant"
     ]
+  },
+  {
+    "id": "div-5-0259",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « Le Pèlerinage à l'île de Cythère », présenté à l'Académie en 1717 ?",
+    "choix": [
+      "François Boucher",
+      "Antoine Watteau",
+      "Jean Siméon Chardin",
+      "Nicolas Poussin"
+    ],
+    "reponse": 1,
+    "explication": "L'Académie créa pour lui le genre des « fêtes galantes ». Le tableau est au Louvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_P%C3%A8lerinage_%C3%A0_l'%C3%AEle_de_Cyth%C3%A8re",
+    "verif": [
+      "Watteau",
+      "1717",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0260",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que représente « Les Hasards heureux de l'escarpolette », tableau de Fragonard ?",
+    "choix": [
+      "Des joueurs de cartes dans une auberge",
+      "Un marin pris dans la tempête",
+      "Une chasse au cerf en forêt",
+      "Une jeune femme sur une balançoire"
+    ],
+    "reponse": 3,
+    "explication": "Peint vers 1767, le tableau est conservé à la Wallace Collection de Londres. « Escarpolette » est un mot ancien pour « balançoire ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Hasards_heureux_de_l'escarpolette",
+    "verif": [
+      "Fragonard",
+      "Wallace",
+      "1767"
+    ]
+  },
+  {
+    "id": "div-5-0261",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a décoré la « Chambre des Époux » du palais ducal de Mantoue, avec son plafond en trompe-l'œil ?",
+    "choix": [
+      "Piero della Francesca",
+      "Andrea Mantegna",
+      "Paolo Uccello",
+      "Fra Angelico"
+    ],
+    "reponse": 1,
+    "explication": "Au plafond, des personnages semblent se pencher au bord d'une ouverture sur le ciel. Mantegna y travailla de 1465 à 1474 pour les Gonzague.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Chambre_des_%C3%89poux",
+    "verif": [
+      "Mantegna",
+      "1465",
+      "Gonzague"
+    ]
+  },
+  {
+    "id": "div-5-0262",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel mouvement artistique, fondé sur les illusions d'optique, Victor Vasarely est-il considéré comme le père ?",
+    "choix": [
+      "L'op art",
+      "Le fauvisme",
+      "L'arte povera",
+      "Le pop art"
+    ],
+    "reponse": 0,
+    "explication": "Cet artiste d'origine hongroise a une fondation à Aix-en-Provence. Il a aussi redessiné le logo de Renault en 1972.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Vasarely",
+    "verif": [
+      "Renault",
+      "Aix-en-Provence",
+      "op art"
+    ]
+  },
+  {
+    "id": "div-5-0263",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre français a inventé l'expression « art brut » pour les œuvres créées en dehors du monde de l'art ?",
+    "choix": [
+      "Fernand Léger",
+      "Georges Braque",
+      "Jean Dubuffet",
+      "Nicolas de Staël"
+    ],
+    "reponse": 2,
+    "explication": "Sa grande collection d'art brut est conservée à Lausanne. Avant de se consacrer à l'art, il était négociant en vins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Dubuffet",
+    "verif": [
+      "art brut",
+      "Lausanne",
+      "vin"
+    ]
+  },
+  {
+    "id": "div-5-0264",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville l'architecte Victor Horta a-t-il construit ses célèbres maisons Art nouveau ?",
+    "choix": [
+      "Barcelone",
+      "Vienne",
+      "Bruxelles",
+      "Nancy"
+    ],
+    "reponse": 2,
+    "explication": "L'hôtel Tassel, achevé en 1893, est l'un des premiers bâtiments de ce style. Quatre de ses hôtels sont inscrits au patrimoine mondial.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victor_Horta",
+    "verif": [
+      "Tassel",
+      "Bruxelles",
+      "1893"
+    ]
+  },
+  {
+    "id": "div-5-0265",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a dessiné les entrées Art nouveau du métro de Paris ?",
+    "choix": [
+      "Auguste Perret",
+      "Robert Mallet-Stevens",
+      "Hector Guimard",
+      "Henri Sauvage"
+    ],
+    "reponse": 2,
+    "explication": "Ses fontes vertes aux formes de plantes furent d'abord moquées. Plusieurs sont aujourd'hui classées monuments historiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hector_Guimard",
+    "verif": [
+      "métro",
+      "Art nouveau"
+    ]
+  },
+  {
+    "id": "div-5-0266",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur a créé le Lion de Belfort, monument à la résistance de la ville en 1870-1871 ?",
+    "choix": [
+      "Jean-Baptiste Carpeaux",
+      "Antoine-Louis Barye",
+      "Auguste Rodin",
+      "Auguste Bartholdi"
+    ],
+    "reponse": 3,
+    "explication": "L'auteur de la statue de la Liberté l'a réalisé en grès rose, long de 22 m. Une copie se trouve place Denfert-Rochereau, à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lion_de_Belfort",
+    "verif": [
+      "Bartholdi",
+      "grès",
+      "Denfert"
+    ]
+  },
+  {
+    "id": "div-5-0267",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur mourut en 1880 en laissant inachevé son opéra « Les Contes d'Hoffmann » ?",
+    "choix": [
+      "Ambroise Thomas",
+      "Jacques Offenbach",
+      "Georges Bizet",
+      "Charles Gounod"
+    ],
+    "reponse": 1,
+    "explication": "On y entend la fameuse « Barcarolle ». Dans le premier récit, Hoffmann s'éprend d'une poupée automate, Olympia.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Contes_d'Hoffmann",
+    "verif": [
+      "Offenbach",
+      "Barcarolle",
+      "Olympia"
+    ]
+  },
+  {
+    "id": "div-5-0268",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel écrivain l'opéra « Eugène Onéguine » de Tchaïkovski adapte-t-il l'œuvre ?",
+    "choix": [
+      "Alexandre Pouchkine",
+      "Nicolas Gogol",
+      "Léon Tolstoï",
+      "Mikhaïl Lermontov"
+    ],
+    "reponse": 0,
+    "explication": "L'original est un roman en vers. La scène où Tatiana écrit sa lettre d'amour est le cœur de l'opéra, créé en 1879 à Moscou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_On%C3%A9guine_(op%C3%A9ra)",
+    "verif": [
+      "Pouchkine",
+      "1879",
+      "Tatiana"
+    ]
+  },
+  {
+    "id": "div-5-0269",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Peter Grimes, héros de l'opéra de Benjamin Britten créé en 1945 ?",
+    "choix": [
+      "Gardien de phare",
+      "Pêcheur",
+      "Professeur",
+      "Forgeron"
+    ],
+    "reponse": 1,
+    "explication": "L'opéra se passe dans un village de la côte anglaise. Ses interludes marins sont souvent joués en concert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peter_Grimes",
+    "verif": [
+      "pêcheur",
+      "1945",
+      "Britten"
+    ]
+  },
+  {
+    "id": "div-5-0270",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon la légende, comment le bluesman Robert Johnson aurait-il acquis son talent de guitariste ?",
+    "choix": [
+      "En rêvant ses morceaux pendant une maladie",
+      "En survivant à la foudre",
+      "Grâce à une guitare trouvée dans le Mississippi",
+      "Par un pacte avec le diable à un carrefour"
+    ],
+    "reponse": 3,
+    "explication": "Mort à 27 ans en 1938, il n'a enregistré que 29 chansons. Elles ont marqué les Rolling Stones et Eric Clapton.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robert_Johnson",
+    "verif": [
+      "diable",
+      "1938",
+      "Clapton"
+    ]
+  },
+  {
+    "id": "div-5-0271",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit et chanté « La Mer », en 1946, devenue « Beyond the Sea » en anglais ?",
+    "choix": [
+      "Jean Sablon",
+      "Tino Rossi",
+      "Charles Trenet",
+      "Yves Montand"
+    ],
+    "reponse": 2,
+    "explication": "Il en aurait composé les paroles dans un train longeant la côte méditerranéenne. La version anglaise fut un succès de Bobby Darin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Mer_(chanson_de_Charles_Trenet)",
+    "verif": [
+      "Trenet",
+      "Beyond the Sea",
+      "train"
+    ]
+  },
+  {
+    "id": "div-5-0272",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Zampanò dans « La strada », film de Federico Fellini sorti en 1954 ?",
+    "choix": [
+      "Pêcheur",
+      "Maçon",
+      "Chauffeur de taxi",
+      "Artiste de foire"
+    ],
+    "reponse": 3,
+    "explication": "Il brise des chaînes avec sa poitrine. Gelsomina, jouée par Giulietta Masina, l'accompagne sur les routes. Le film a reçu un Oscar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_strada",
+    "verif": [
+      "Zampan",
+      "Gelsomina",
+      "Masina"
+    ]
+  },
+  {
+    "id": "div-5-0273",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur a réalisé « La Nuit du chasseur », en 1955, le seul film qu'il ait signé ?",
+    "choix": [
+      "Charles Laughton",
+      "Laurence Olivier",
+      "Robert Mitchum",
+      "Orson Welles"
+    ],
+    "reponse": 0,
+    "explication": "L'échec du film à sa sortie le découragea d'en tourner un autre. L'œuvre est aujourd'hui considérée comme un chef-d'œuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Nuit_du_chasseur",
+    "verif": [
+      "Laughton",
+      "1955",
+      "Mitchum"
+    ]
+  },
+  {
+    "id": "div-5-0274",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que transportent les chauffeurs de camion dans « Le Salaire de la peur », de Henri-Georges Clouzot ?",
+    "choix": [
+      "Des lingots d'or",
+      "De l'uranium",
+      "De la nitroglycérine",
+      "Des animaux sauvages"
+    ],
+    "reponse": 2,
+    "explication": "Le film, avec Yves Montand et Charles Vanel, remporta en 1953 le Grand Prix à Cannes et l'Ours d'or à Berlin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Salaire_de_la_peur",
+    "verif": [
+      "nitroglycérine",
+      "Montand",
+      "1953"
+    ]
+  },
+  {
+    "id": "div-5-0275",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle prouesse technique Stanley Kubrick a-t-il réalisée pour certaines scènes de « Barry Lyndon » ?",
+    "choix": [
+      "Les peindre image par image",
+      "Les filmer entièrement sous l'eau",
+      "Les tourner en un seul plan d'une heure",
+      "Les filmer à la seule lumière des bougies"
+    ],
+    "reponse": 3,
+    "explication": "Il employa des objectifs Zeiss très lumineux, conçus pour la NASA.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barry_Lyndon",
+    "verif": [
+      "bougie",
+      "Zeiss",
+      "NASA"
+    ]
+  },
+  {
+    "id": "div-5-0276",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel cinéaste japonais a réalisé « Voyage à Tokyo », sorti en 1953 ?",
+    "reponse": "Yasujirō Ozu",
+    "variantes": [
+      "Yasujiro Ozu",
+      "Ozu"
+    ],
+    "explication": "Le film suit deux parents âgés venus voir leurs enfants trop occupés. Ozu plaçait souvent sa caméra très bas, près du sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Voyage_%C3%A0_Tokyo",
+    "verif": [
+      "Ozu",
+      "1953"
+    ]
+  },
+  {
+    "id": "div-5-0277",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel film Jane Campion est-elle devenue, en 1993, la première femme à recevoir la Palme d'or ?",
+    "choix": [
+      "Portrait de femme",
+      "La Leçon de piano",
+      "Bright Star",
+      "Un ange à ma table"
+    ],
+    "reponse": 1,
+    "explication": "Elle partagea la Palme avec Chen Kaige, réalisateur d'« Adieu ma concubine ». L'histoire se passe en Nouvelle-Zélande au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Le%C3%A7on_de_piano_(film)",
+    "verif": [
+      "Campion",
+      "1993",
+      "Adieu ma concubine"
+    ]
+  },
+  {
+    "id": "div-5-0278",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est l'auteur des « Passagers du vent », bande dessinée d'aventures maritimes au XVIIIe siècle ?",
+    "choix": [
+      "Jacques Tardi",
+      "André Juillard",
+      "Hugo Pratt",
+      "François Bourgeon"
+    ],
+    "reponse": 3,
+    "explication": "L'héroïne, Isa, découvre notamment la traite négrière. La série, commencée en 1979, a relancé la BD historique pour adultes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Passagers_du_vent",
+    "verif": [
+      "Bourgeon",
+      "Isa",
+      "1979"
+    ]
+  },
+  {
+    "id": "div-5-0279",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Quartier lointain », manga de Jirō Taniguchi, un homme de 48 ans se retrouve dans son corps de collégien.",
+    "reponse": true,
+    "explication": "Il revit l'année de ses 14 ans et tente de comprendre le départ de son père. L'album a été primé à Angoulême en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quartier_lointain",
+    "verif": [
+      "Taniguchi",
+      "48"
+    ]
+  },
+  {
+    "id": "div-5-0280",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le chorégraphe George Balanchine est le fondateur du Bolchoï de Moscou.",
+    "reponse": false,
+    "explication": "Né à Saint-Pétersbourg, il a cofondé le New York City Ballet en 1948. Le Bolchoï, lui, remonte au XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/George_Balanchine",
+    "verif": [
+      "New York City Ballet",
+      "1948"
+    ]
   }
 ]

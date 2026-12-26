@@ -9909,5 +9909,472 @@
       "Kish",
       "plante"
     ]
+  },
+  {
+    "id": "myt-5-0271",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cadeau Triptolème a-t-il reçu de Déméter pour l'apporter aux hommes ?",
+    "choix": [
+      "La vigne",
+      "Le feu",
+      "L'écriture",
+      "La culture du blé"
+    ],
+    "reponse": 3,
+    "explication": "Il parcourait la terre sur un char tiré par des serpents ailés. Il était honoré à Éleusis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triptol%C3%A8me",
+    "verif": [
+      "blé",
+      "Éleusis",
+      "char"
+    ]
+  },
+  {
+    "id": "myt-5-0272",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que devait protéger le Palladium, statue sacrée de Pallas Athéna ?",
+    "choix": [
+      "La Toison d'or",
+      "La ville de Troie",
+      "Le labyrinthe de Crète",
+      "Le tombeau d'Achille"
+    ],
+    "reponse": 1,
+    "explication": "Troie ne pouvait pas tomber tant qu'elle le possédait. Ulysse et Diomède s'en emparèrent donc par la ruse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palladium_(mythologie)",
+    "verif": [
+      "Troie",
+      "Diomède"
+    ]
+  },
+  {
+    "id": "myt-5-0273",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi ressemblait Cécrops, premier roi légendaire d'Athènes ?",
+    "choix": [
+      "Un géant à cent yeux",
+      "Un homme à tête de taureau",
+      "Un homme au corps terminé par une queue de serpent",
+      "Un vieillard ailé"
+    ],
+    "reponse": 2,
+    "explication": "Né de la terre, il fut pris pour juge ou témoin dans la dispute entre Athéna et Poséidon pour la possession de l'Attique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%A9crops",
+    "verif": [
+      "serpent",
+      "Athéna",
+      "Poséidon"
+    ]
+  },
+  {
+    "id": "myt-5-0274",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quel oiseau Alcyone fut-elle changée après la noyade de son mari Céyx ?",
+    "choix": [
+      "En martin-pêcheur",
+      "En hirondelle",
+      "En rossignol",
+      "En cygne"
+    ],
+    "reponse": 0,
+    "explication": "Les « jours alcyoniens » sont des jours de calme en plein hiver, pendant lesquels elle pouvait couver ses œufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alcyone_et_C%C3%A9yx",
+    "verif": [
+      "Céyx",
+      "alcyon"
+    ]
+  },
+  {
+    "id": "myt-5-0275",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vœu imprudent fit Idoménée, roi de Crète, pris dans une tempête à son retour de Troie ?",
+    "choix": [
+      "Sacrifier à Poséidon le premier être rencontré à terre",
+      "Bâtir un temple en un seul jour",
+      "Ne plus jamais prendre la mer",
+      "Donner son royaume à Ulysse"
+    ],
+    "reponse": 0,
+    "explication": "Le premier être qu'il rencontra fut son propre fils. Mozart en a tiré l'opéra « Idomeneo ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Idom%C3%A9n%C3%A9e",
+    "verif": [
+      "Poséidon",
+      "fils",
+      "Mozart"
+    ]
+  },
+  {
+    "id": "myt-5-0276",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel art Aristée, fils d'Apollon et de la nymphe Cyrène, enseigna-t-il aux hommes ?",
+    "choix": [
+      "La navigation",
+      "L'apiculture",
+      "La médecine",
+      "La poterie"
+    ],
+    "reponse": 1,
+    "explication": "Virgile raconte dans « Les Géorgiques » comment il perdit ses abeilles, puis en obtint de nouvelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arist%C3%A9e",
+    "verif": [
+      "abeilles",
+      "Cyrène",
+      "Géorgiques"
+    ]
+  },
+  {
+    "id": "myt-5-0277",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que protégeaient les lares dans la religion romaine ?",
+    "choix": [
+      "Les vignobles",
+      "Les juges et les tribunaux",
+      "La maison et la famille",
+      "Les navires de guerre"
+    ],
+    "reponse": 2,
+    "explication": "On leur faisait des offrandes devant un petit autel domestique, le laraire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lares_(mythologie)",
+    "verif": [
+      "laraire",
+      "famil"
+    ]
+  },
+  {
+    "id": "myt-5-0278",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Romaine légendaire livra la citadelle du Capitole aux Sabins ?",
+    "choix": [
+      "Tarpeia",
+      "Rhéa Silvia",
+      "Lucrèce",
+      "Clélie"
+    ],
+    "reponse": 0,
+    "explication": "Elle réclamait ce qu'ils portaient au bras gauche, leurs bracelets d'or, mais reçut leurs boucliers. La roche Tarpéienne porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tarpeia",
+    "verif": [
+      "Sabins",
+      "boucliers",
+      "roche Tarpéienne"
+    ]
+  },
+  {
+    "id": "myt-5-0279",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles villes les Horaces et les Curiaces représentaient-ils dans leur duel légendaire ?",
+    "choix": [
+      "Albe la Longue et Troie",
+      "Rome et Véies",
+      "Rome et Albe la Longue",
+      "Rome et Carthage"
+    ],
+    "reponse": 2,
+    "explication": "Resté seul face à trois adversaires blessés, le dernier Horace feignit de fuir pour les affronter un par un. Corneille en fit une tragédie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Combat_des_Horaces_et_des_Curiaces",
+    "verif": [
+      "Albe",
+      "Corneille"
+    ]
+  },
+  {
+    "id": "myt-5-0280",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que poursuit le loup Sköll dans la mythologie nordique ?",
+    "choix": [
+      "Le vent du nord",
+      "Le Soleil",
+      "Le cheval d'Odin",
+      "La Lune"
+    ],
+    "reponse": 1,
+    "explication": "Son compagnon Hati pourchasse la Lune. Au Ragnarök, les deux loups rattraperont leur proie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sk%C3%B6ll",
+    "verif": [
+      "Hati",
+      "Soleil",
+      "Lune"
+    ]
+  },
+  {
+    "id": "myt-5-0281",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle fleur est associé le dieu égyptien Néfertoum ?",
+    "choix": [
+      "Le lotus",
+      "Le papyrus",
+      "Le lys",
+      "Le coquelicot"
+    ],
+    "reponse": 0,
+    "explication": "Dieu des parfums, il est souvent représenté avec cette fleur sur la tête. À Memphis, il est le fils de Ptah et de Sekhmet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9fertoum",
+    "verif": [
+      "lotus",
+      "parfum",
+      "Ptah"
+    ]
+  },
+  {
+    "id": "myt-5-0282",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la monture de Kartikeya, dieu hindou de la guerre, aussi appelé Skanda ou Murugan ?",
+    "choix": [
+      "Un éléphant blanc",
+      "Un rat",
+      "Un paon",
+      "Un tigre"
+    ],
+    "reponse": 2,
+    "explication": "Fils de Shiva et frère de Ganesh, il est très vénéré chez les Tamouls.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/K%C3%A2rttikeya",
+    "verif": [
+      "paon",
+      "Shiva",
+      "Murugan"
+    ]
+  },
+  {
+    "id": "myt-5-0283",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Hachiman est-il le dieu au Japon ?",
+    "choix": [
+      "De la calligraphie",
+      "De la guerre et des guerriers",
+      "Des marées",
+      "De la cuisine"
+    ],
+    "reponse": 1,
+    "explication": "Le clan Minamoto en fit son protecteur. On l'identifie à l'empereur légendaire Ōjin, et la colombe est sa messagère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hachiman",
+    "verif": [
+      "guerr",
+      "Minamoto"
+    ]
+  },
+  {
+    "id": "myt-5-0284",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité a Issun-bōshi, héros d'un conte japonais ?",
+    "choix": [
+      "Il est grand comme un pouce",
+      "Il est né d'un bambou coupé",
+      "Il a deux visages",
+      "Il peut arrêter le temps"
+    ],
+    "reponse": 0,
+    "explication": "Il navigue dans un bol à riz, avec une aiguille pour épée. Un maillet magique lui donne finalement une taille normale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Issun-b%C5%8Dshi",
+    "verif": [
+      "aiguille",
+      "bol",
+      "maillet"
+    ]
+  },
+  {
+    "id": "myt-5-0285",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal géant provoque les tremblements de terre dans le folklore japonais ?",
+    "choix": [
+      "Un poisson-chat",
+      "Une tortue",
+      "Un crabe",
+      "Un dragon"
+    ],
+    "reponse": 0,
+    "explication": "Le dieu Kashima l'immobilise avec une lourde pierre. Quand il relâche son attention, Namazu s'agite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Namazu",
+    "verif": [
+      "poisson-chat",
+      "Kashima"
+    ]
+  },
+  {
+    "id": "myt-5-0286",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels fruits poussent dans le jardin de Xiwangmu, la reine mère de l'Ouest de la mythologie chinoise ?",
+    "choix": [
+      "Les grenades des enfers",
+      "Les pêches d'immortalité",
+      "Les prunes de sagesse",
+      "Les pommes d'or"
+    ],
+    "reponse": 1,
+    "explication": "Dans « La Pérégrination vers l'Ouest », le Roi-Singe en dérobe avant un grand banquet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xiwangmu",
+    "verif": [
+      "pêche",
+      "immortalité"
+    ]
+  },
+  {
+    "id": "myt-5-0287",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région l'Ankou, conducteur d'une charrette grinçante, personnifie-t-il la mort ?",
+    "choix": [
+      "En Corse",
+      "En Alsace",
+      "En Provence",
+      "En Bretagne"
+    ],
+    "reponse": 3,
+    "explication": "Selon la tradition, le dernier mort de l'année dans une paroisse devient l'Ankou de l'année suivante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ankou",
+    "verif": [
+      "Breta",
+      "charrette"
+    ]
+  },
+  {
+    "id": "myt-5-0288",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle princesse bretonne est rendue responsable de l'engloutissement de la ville d'Ys ?",
+    "choix": [
+      "Dahut",
+      "Guenièvre",
+      "Iseut",
+      "Énide"
+    ],
+    "reponse": 0,
+    "explication": "Fille du roi Gradlon, elle aurait fait ouvrir les portes qui protégeaient la ville de la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ys",
+    "verif": [
+      "Dahut",
+      "Gradlon"
+    ]
+  },
+  {
+    "id": "myt-5-0289",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi la Bête glatissante de la légende arthurienne porte-t-elle ce nom ?",
+    "choix": [
+      "Elle laisse de la glace sur son passage",
+      "Elle glisse sur l'eau sans s'enfoncer",
+      "Son ventre fait le bruit d'une meute qui aboie",
+      "Sa peau brille comme du verre"
+    ],
+    "reponse": 2,
+    "explication": "« Glatir » voulait dire « aboyer ». Le roi Pellinore, puis le chevalier Palamède la poursuivent en vain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%AAte_glatissante",
+    "verif": [
+      "Pellinore",
+      "Palamède"
+    ]
+  },
+  {
+    "id": "myt-5-0290",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le mythe mésopotamien, comment Adapa manque-t-il l'immortalité ?",
+    "choix": [
+      "Un serpent lui vole une plante",
+      "Il refuse la nourriture et l'eau offertes par le dieu Anu",
+      "Il s'endort avant la fin d'une épreuve",
+      "Il se retourne en sortant des Enfers"
+    ],
+    "reponse": 1,
+    "explication": "Le dieu Ea l'avait averti qu'on lui servirait un aliment de mort. C'est à Gilgamesh qu'un serpent dérobe une plante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Adapa",
+    "verif": [
+      "Anu",
+      "Ea",
+      "nourriture"
+    ]
+  },
+  {
+    "id": "myt-5-0291",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle plante Mayahuel est-elle la déesse chez les Aztèques ?",
+    "choix": [
+      "Le maïs",
+      "L'agave",
+      "Le cacao",
+      "Le tabac"
+    ],
+    "reponse": 1,
+    "explication": "On tire de cette plante le pulque, une boisson fermentée. Mayahuel est la mère des « quatre cents lapins », les dieux de l'ivresse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mayahuel",
+    "verif": [
+      "agave",
+      "Centzon"
+    ]
+  },
+  {
+    "id": "myt-5-0292",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Oiseau-tonnerre est une créature légendaire des peuples autochtones d'Amérique du Nord.",
+    "reponse": true,
+    "explication": "Ses battements d'ailes produiraient le tonnerre, et ses yeux, les éclairs. On le voit au sommet de certains totems.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oiseau-tonnerre",
+    "verif": [
+      "Amérique du Nord",
+      "ailes",
+      "éclairs"
+    ]
   }
 ]

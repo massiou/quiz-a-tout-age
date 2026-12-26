@@ -12106,5 +12106,482 @@
       "plomb",
       "poste"
     ]
+  },
+  {
+    "id": "sci-5-0306",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel minéral l'émeraude est-elle une variété verte ?",
+    "choix": [
+      "La topaze",
+      "Le béryl",
+      "Le quartz",
+      "Le corindon"
+    ],
+    "reponse": 1,
+    "explication": "Le chrome ou le vanadium lui donnent sa couleur. L'aigue-marine est une variété bleue du même minéral.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89meraude",
+    "verif": [
+      "béryl",
+      "chrome"
+    ]
+  },
+  {
+    "id": "sci-5-0307",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément, prédit par Mendeleïev sous le nom d'« ékasilicium », fut découvert par Clemens Winkler en 1886 ?",
+    "choix": [
+      "Le gallium",
+      "Le scandium",
+      "Le germanium",
+      "L'indium"
+    ],
+    "reponse": 2,
+    "explication": "Ses propriétés correspondaient presque exactement aux prédictions. Il servit à fabriquer les premiers transistors.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Germanium",
+    "verif": [
+      "Winkler",
+      "1886"
+    ]
+  },
+  {
+    "id": "sci-5-0308",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique tire son nom de l'appellation antique de Paris ?",
+    "choix": [
+      "Le gallium",
+      "Le francium",
+      "Le lutécium",
+      "L'hafnium"
+    ],
+    "reponse": 2,
+    "explication": "Le chimiste français Georges Urbain l'a isolé en 1907. C'est le dernier des lanthanides.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lut%C3%A9cium",
+    "verif": [
+      "Urbain",
+      "1907",
+      "Paris"
+    ]
+  },
+  {
+    "id": "sci-5-0309",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que produit une différence de température entre les jonctions de deux métaux différents, selon l'effet Seebeck ?",
+    "choix": [
+      "Une réaction chimique",
+      "Une tension électrique",
+      "Un champ gravitationnel",
+      "Un rayonnement ultraviolet"
+    ],
+    "reponse": 1,
+    "explication": "C'est le principe des thermocouples, utilisés pour mesurer la température. L'effet inverse porte le nom de Jean Peltier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Seebeck",
+    "verif": [
+      "thermocouple",
+      "Peltier"
+    ]
+  },
+  {
+    "id": "sci-5-0310",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particule ressemble à l'électron, mais avec une masse environ 207 fois plus grande ?",
+    "choix": [
+      "Le tau",
+      "Le muon",
+      "Le pion",
+      "Le proton"
+    ],
+    "reponse": 1,
+    "explication": "Instable, il vit environ 2 microsecondes. Il s'en forme sans cesse quand les rayons cosmiques frappent l'atmosphère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muon",
+    "verif": [
+      "électron",
+      "cosmiques"
+    ]
+  },
+  {
+    "id": "sci-5-0311",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien de planètes de taille comparable à la Terre ont été annoncées en 2017 autour de l'étoile TRAPPIST-1 ?",
+    "reponse": "7",
+    "variantes": [
+      "sept",
+      "7 planètes"
+    ],
+    "explication": "Ce système se trouve à une quarantaine d'années-lumière. Le nom de l'étoile vient d'un télescope de l'université de Liège, au Chili.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/TRAPPIST-1",
+    "verif": [
+      "sept",
+      "2017"
+    ]
+  },
+  {
+    "id": "sci-5-0312",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité présente Japet, un satellite de Saturne ?",
+    "choix": [
+      "Des volcans de soufre en éruption",
+      "Une atmosphère épaisse et orange",
+      "Une rotation inverse de celle de Saturne",
+      "Une moitié très sombre et l'autre très claire"
+    ],
+    "reponse": 3,
+    "explication": "Une curieuse crête de montagnes longe aussi son équateur. Cassini avait remarqué dès le XVIIe siècle ses variations d'éclat.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Japet_(lune)",
+    "verif": [
+      "sombre",
+      "crête",
+      "Cassini"
+    ]
+  },
+  {
+    "id": "sci-5-0313",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel engin a réussi le premier atterrissage en douceur sur la Lune, en février 1966 ?",
+    "choix": [
+      "La sonde soviétique Luna 9",
+      "Le module américain Apollo 8",
+      "La sonde américaine Surveyor 1",
+      "La sonde soviétique Luna 2"
+    ],
+    "reponse": 0,
+    "explication": "Elle envoya les premières photos prises depuis le sol lunaire. Luna 2 s'y était simplement écrasée, en 1959.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luna_9",
+    "verif": [
+      "1966",
+      "photo"
+    ]
+  },
+  {
+    "id": "sci-5-0314",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À bord de quel vaisseau Valentina Terechkova devint-elle, en 1963, la première femme dans l'espace ?",
+    "choix": [
+      "Vostok 6",
+      "Voskhod 2",
+      "Saliout 1",
+      "Soyouz 1"
+    ],
+    "reponse": 0,
+    "explication": "Elle resta près de trois jours en orbite et reste la seule femme à avoir volé en solo dans l'espace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valentina_Terechkova",
+    "verif": [
+      "Vostok 6",
+      "1963"
+    ]
+  },
+  {
+    "id": "sci-5-0315",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel conduit relie l'oreille moyenne au fond du nez et de la gorge ?",
+    "choix": [
+      "Le conduit auditif externe",
+      "Le nerf cochléaire",
+      "Le canal semi-circulaire",
+      "La trompe d'Eustache"
+    ],
+    "reponse": 3,
+    "explication": "En s'ouvrant quand on avale ou bâille, il équilibre la pression des deux côtés du tympan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trompe_d'Eustache",
+    "verif": [
+      "oreille moyenne",
+      "tympan",
+      "pression"
+    ]
+  },
+  {
+    "id": "sci-5-0316",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le tissu le plus dur du corps humain ?",
+    "choix": [
+      "La dentine",
+      "L'émail dentaire",
+      "L'ongle",
+      "L'os du fémur"
+    ],
+    "reponse": 1,
+    "explication": "Il est minéralisé à plus de 95 %. Comme les cellules qui le fabriquent disparaissent, il ne se reforme pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89mail_dentaire",
+    "verif": [
+      "minéral",
+      "dur"
+    ]
+  },
+  {
+    "id": "sci-5-0317",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'hémophilie touche surtout les garçons, car les gènes en cause se trouvent sur le chromosome X.",
+    "reponse": true,
+    "explication": "Les garçons n'ont qu'un chromosome X : une seule copie défectueuse suffit. La maladie a touché plusieurs familles royales d'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9mophilie",
+    "verif": [
+      "chromosome X",
+      "garçons"
+    ]
+  },
+  {
+    "id": "sci-5-0318",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pigment, issu de la dégradation de l'hémoglobine, donne à la peau sa teinte jaune en cas de jaunisse ?",
+    "choix": [
+      "La kératine",
+      "La mélanine",
+      "Le carotène",
+      "La bilirubine"
+    ],
+    "reponse": 3,
+    "explication": "Le foie l'élimine normalement dans la bile. C'est aussi elle qui jaunit certains hématomes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bilirubine",
+    "verif": [
+      "hémoglobine",
+      "bile",
+      "jaun"
+    ]
+  },
+  {
+    "id": "sci-5-0319",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a découvert le médecin militaire Alphonse Laveran en Algérie, en 1880 ?",
+    "choix": [
+      "Le virus de la fièvre jaune",
+      "Le bacille de la tuberculose",
+      "Le vaccin contre la rage",
+      "Le parasite responsable du paludisme"
+    ],
+    "reponse": 3,
+    "explication": "Il observa ce parasite dans le sang d'un malade à Constantine. Il reçut le prix Nobel de médecine en 1907.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alphonse_Laveran",
+    "verif": [
+      "paludisme",
+      "Constantine",
+      "1907"
+    ]
+  },
+  {
+    "id": "sci-5-0320",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant a découvert le bacille de la peste à Hong Kong en 1894 ?",
+    "choix": [
+      "Robert Koch",
+      "Émile Roux",
+      "Alexandre Yersin",
+      "Charles Nicolle"
+    ],
+    "reponse": 2,
+    "explication": "Élève de Pasteur, il passa l'essentiel de sa vie à Nha Trang, au Viêt Nam. Le bacille s'appelle aujourd'hui Yersinia pestis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alexandre_Yersin",
+    "verif": [
+      "peste",
+      "Hong Kong",
+      "1894"
+    ]
+  },
+  {
+    "id": "sci-5-0321",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle mathématicienne de la NASA vérifia à la main les calculs de l'orbite de John Glenn en 1962 ?",
+    "choix": [
+      "Sally Ride",
+      "Annie Easley",
+      "Margaret Hamilton",
+      "Katherine Johnson"
+    ],
+    "reponse": 3,
+    "explication": "Son histoire et celle de ses collègues afro-américaines sont racontées dans le film « Les Figures de l'ombre ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Katherine_Johnson",
+    "verif": [
+      "John Glenn",
+      "Figures de l'ombre"
+    ]
+  },
+  {
+    "id": "sci-5-0322",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation, destiné au calcul scientifique, l'équipe de John Backus a-t-elle créé chez IBM dans les années 1950 ?",
+    "choix": [
+      "Pascal",
+      "COBOL",
+      "BASIC",
+      "Fortran"
+    ],
+    "reponse": 3,
+    "explication": "Son nom vient de « formula translator ». Ce langage est encore utilisé pour la météo et la simulation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Backus",
+    "verif": [
+      "Fortran",
+      "IBM"
+    ]
+  },
+  {
+    "id": "sci-5-0323",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels protocoles, à la base d'Internet, Vint Cerf a-t-il conçus avec Bob Kahn ?",
+    "choix": [
+      "FTP et SMTP",
+      "Bluetooth et Wi-Fi",
+      "HTTP et HTML",
+      "TCP/IP"
+    ],
+    "reponse": 3,
+    "explication": "Présentés dans les années 1970, ils découpent les données en paquets et permettent de relier des réseaux différents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vint_Cerf",
+    "verif": [
+      "TCP/IP",
+      "Kahn"
+    ]
+  },
+  {
+    "id": "sci-5-0324",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve Hoba, la plus grosse météorite connue d'un seul bloc, d'environ 60 tonnes ?",
+    "choix": [
+      "L'Australie",
+      "La Namibie",
+      "Le Groenland",
+      "Le Mexique"
+    ],
+    "reponse": 1,
+    "explication": "Un fermier l'a découverte en labourant son champ en 1920. Elle n'a jamais été déplacée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orite_d'Hoba",
+    "verif": [
+      "Namibie",
+      "1920"
+    ]
+  },
+  {
+    "id": "sci-5-0325",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se trouvent les schistes de Burgess, célèbres pour leurs fossiles d'animaux à corps mou vieux d'environ 505 millions d'années ?",
+    "choix": [
+      "Dans les Andes péruviennes",
+      "Dans le désert de Gobi",
+      "Dans le massif de l'Atlas",
+      "Dans les Rocheuses canadiennes"
+    ],
+    "reponse": 3,
+    "explication": "Charles Walcott les découvrit en 1909. On y trouve des créatures étranges du Cambrien, comme Opabinia et ses cinq yeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Schistes_de_Burgess",
+    "verif": [
+      "Walcott",
+      "Rocheuses",
+      "1909"
+    ]
+  },
+  {
+    "id": "sci-5-0326",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "À quelle température, en degrés Fahrenheit, l'eau bout-elle sous une pression atmosphérique normale ?",
+    "reponse": "212",
+    "variantes": [
+      "212 °F",
+      "212°F",
+      "212 degrés"
+    ],
+    "explication": "Elle gèle à 32 °F : 180 degrés séparent donc les deux points, contre 100 sur l'échelle Celsius.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Degr%C3%A9_Fahrenheit",
+    "verif": [
+      "212",
+      "32"
+    ]
+  },
+  {
+    "id": "sci-5-0327",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel inventeur français a mis au point, vers 1795, la conservation des aliments par la chaleur dans des récipients fermés ?",
+    "choix": [
+      "Nicolas Appert",
+      "Philippe Lebon",
+      "Antoine Parmentier",
+      "Louis Pasteur"
+    ],
+    "reponse": 0,
+    "explication": "Il utilisait des bouteilles de verre à large goulot. Il publia son procédé en 1810 plutôt que de déposer un brevet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicolas_Appert",
+    "verif": [
+      "1810",
+      "conserv",
+      "brevet"
+    ]
+  },
+  {
+    "id": "sci-5-0328",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les ceintures de Van Allen sont deux anneaux d'astéroïdes situés entre Mars et Jupiter.",
+    "reponse": false,
+    "explication": "Ce sont des zones de particules très énergétiques piégées par le champ magnétique terrestre. Elles ont été mises en évidence en 1958 grâce au satellite Explorer 1.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ceinture_de_Van_Allen",
+    "verif": [
+      "Explorer 1",
+      "1958",
+      "magnétique"
+    ]
   }
 ]

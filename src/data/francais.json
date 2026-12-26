@@ -9495,5 +9495,420 @@
     "explication": "« Seoir », au sens d'« aller bien », ne s'emploie plus qu'à la 3e personne. On le retrouve dans « seyant » et « malséant ».",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0264",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un timbre-poste » ?",
+    "choix": [
+      "Des timbre-postes",
+      "Des timbres-poste",
+      "Des timbres-postes",
+      "Des timbre-poste"
+    ],
+    "reponse": 1,
+    "explication": "On sous-entend « des timbres pour la poste » : seul le premier nom prend la marque du pluriel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0265",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète : « Elles se sont … de ces difficultés. » (rire)",
+    "choix": [
+      "ris",
+      "rient",
+      "ries",
+      "ri"
+    ],
+    "reponse": 3,
+    "explication": "Le participe passé de « se rire de » est toujours invariable, comme ceux de « se plaire » ou de « se succéder ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0266",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le passé simple d'« acquérir » à la 3e personne du pluriel ?",
+    "choix": [
+      "Ils acquérirent",
+      "Ils acquerrent",
+      "Ils acquièrent",
+      "Ils acquirent"
+    ],
+    "reponse": 3,
+    "explication": "« Ils acquièrent » est le présent. « Conquérir » et « requérir » se conjuguent de la même façon.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0267",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « gésir » à l'imparfait : « Le trésor … au fond de l'océan. »",
+    "reponse": "gisait",
+    "explication": "« Gésir » n'existe plus qu'au présent, à l'imparfait et au participe présent. On le retrouve dans « ci-gît ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0268",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « captieux » ?",
+    "choix": [
+      "Qui retient l'attention du public",
+      "Qui se vexe facilement",
+      "Qui vit en captivité",
+      "Qui cherche à tromper sous une apparence de vérité"
+    ],
+    "reponse": 3,
+    "explication": "On parle d'un raisonnement captieux ou d'une question captieuse. Le mot a la même racine latine que « capter ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0269",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie, au sens traditionnel, l'expression « faire long feu » ?",
+    "choix": [
+      "Dépenser tout son argent",
+      "Parler avec passion",
+      "Durer très longtemps",
+      "Échouer, ne pas atteindre son but"
+    ],
+    "reponse": 3,
+    "explication": "Elle vient des armes à feu : quand la poudre brûlait trop lentement, le coup ne partait pas comme prévu.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0270",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "On écrit « quatre-vingt mille habitants » sans « s », mais « quatre-vingts millions d'habitants » avec un « s ».",
+    "reponse": true,
+    "explication": "« Mille » est un adjectif numéral, devant lequel « vingt » reste invariable. « Million » est un nom, et le « s » se maintient donc.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0271",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces noms est du genre masculin ?",
+    "choix": [
+      "Écritoire",
+      "Épitaphe",
+      "Hémisphère",
+      "Anagramme"
+    ],
+    "reponse": 2,
+    "explication": "On dit « un hémisphère », bien que « sphère » soit féminin. En revanche, on dit « une atmosphère » et « une stratosphère ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0272",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel roman de Madeleine de Scudéry trouve-t-on la « Carte de Tendre », pays imaginaire de l'amour ?",
+    "choix": [
+      "L'Astrée",
+      "Clélie, histoire romaine",
+      "Zaïde",
+      "La Princesse de Montpensier"
+    ],
+    "reponse": 1,
+    "explication": "On y voyage de Nouvelle-Amitié vers Tendre, en évitant le lac d'Indifférence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carte_de_Tendre",
+    "verif": [
+      "Clélie",
+      "lac d'Indifférence"
+    ]
+  },
+  {
+    "id": "fr-5-0273",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « L'Illusion comique » de Corneille, qui montre à Pridamant la vie de son fils disparu ?",
+    "choix": [
+      "Un roi, Don Fernand",
+      "Un valet, Scapin",
+      "Un magicien, Alcandre",
+      "Un fantôme, Géronte"
+    ],
+    "reponse": 2,
+    "explication": "Corneille parlait de sa pièce, créée vers 1635, comme d'un « étrange monstre ». C'est un brillant éloge du théâtre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Illusion_comique",
+    "verif": [
+      "Alcandre",
+      "Pridamant",
+      "monstre"
+    ]
+  },
+  {
+    "id": "fr-5-0274",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la pièce de Victor Hugo, quelle est la condition de Ruy Blas, amoureux de la reine d'Espagne ?",
+    "choix": [
+      "Moine",
+      "Peintre de cour",
+      "Laquais",
+      "Bandit"
+    ],
+    "reponse": 2,
+    "explication": "Victor Hugo résume ce drame de 1838 par une image : un « ver de terre amoureux d'une étoile ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruy_Blas",
+    "verif": [
+      "laquais",
+      "1838"
+    ]
+  },
+  {
+    "id": "fr-5-0275",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que se passe-t-il, dans le roman de Balzac, chaque fois que la peau de chagrin exauce un vœu de Raphaël ?",
+    "choix": [
+      "Elle devient plus lourde",
+      "Elle prend feu",
+      "Elle rétrécit",
+      "Elle change de couleur"
+    ],
+    "reponse": 2,
+    "explication": "La peau représente la durée de sa vie : chaque désir satisfait la raccourcit. Le « chagrin » est ici une sorte de cuir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Peau_de_chagrin",
+    "verif": [
+      "Raphaël",
+      "rétréci"
+    ]
+  },
+  {
+    "id": "fr-5-0276",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle autrice a publié en 1823 « Ourika », roman dont l'héroïne est une jeune Sénégalaise élevée dans l'aristocratie parisienne ?",
+    "choix": [
+      "Claire de Duras",
+      "George Sand",
+      "Delphine de Girardin",
+      "Sophie Cottin"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des premiers romans français dont la narratrice est une femme noire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ourika_(roman)",
+    "verif": [
+      "Claire de Duras",
+      "Sénégal"
+    ]
+  },
+  {
+    "id": "fr-5-0277",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel livre de Germaine de Staël fut saisi et mis au pilon en 1810 sur ordre de Napoléon ?",
+    "choix": [
+      "De la littérature",
+      "De l'Allemagne",
+      "Corinne ou l'Italie",
+      "Delphine"
+    ],
+    "reponse": 1,
+    "explication": "Le livre parut finalement à Londres en 1813. Il fit connaître le romantisme allemand aux Français.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/De_l'Allemagne",
+    "verif": [
+      "1810",
+      "1813",
+      "Londres"
+    ]
+  },
+  {
+    "id": "fr-5-0278",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain malien fut en 1968 le premier Africain à recevoir le prix Renaudot, pour « Le Devoir de violence » ?",
+    "choix": [
+      "Yambo Ouologuem",
+      "Amadou Hampâté Bâ",
+      "Massa Makan Diabaté",
+      "Seydou Badian"
+    ],
+    "reponse": 0,
+    "explication": "Accusé de plagiat, il quitta la vie littéraire. Son histoire a inspiré un roman de Mohamed Mbougar Sarr.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Devoir_de_violence",
+    "verif": [
+      "Yambo Ouologuem",
+      "Renaudot",
+      "1968"
+    ]
+  },
+  {
+    "id": "fr-5-0279",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel roman Mohamed Mbougar Sarr a-t-il remporté le prix Goncourt en 2021 ?",
+    "choix": [
+      "La Plus Secrète Mémoire des hommes",
+      "Terre ceinte",
+      "De purs hommes",
+      "Frère d'âme"
+    ],
+    "reponse": 0,
+    "explication": "Il fut le premier auteur d'Afrique subsaharienne à obtenir le prix. Le roman suit la trace d'un mystérieux écrivain des années 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Plus_Secr%C3%A8te_M%C3%A9moire_des_hommes",
+    "verif": [
+      "Goncourt",
+      "2021"
+    ]
+  },
+  {
+    "id": "fr-5-0280",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a défendu l'idée d'un « théâtre de la cruauté » dans « Le Théâtre et son double », paru en 1938 ?",
+    "choix": [
+      "Jean Vilar",
+      "Jacques Copeau",
+      "Antonin Artaud",
+      "Louis Jouvet"
+    ],
+    "reponse": 2,
+    "explication": "Par « cruauté », il entendait surtout un théâtre intense qui bouscule tous les sens du spectateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Th%C3%A9%C3%A2tre_et_son_double",
+    "verif": [
+      "Artaud",
+      "1938",
+      "cruauté"
+    ]
+  },
+  {
+    "id": "fr-5-0281",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel pseudonyme Boris Vian a-t-il publié « J'irai cracher sur vos tombes » en 1946 ?",
+    "choix": [
+      "Gérard Delteil",
+      "Émile Ajar",
+      "Paul Kenny",
+      "Vernon Sullivan"
+    ],
+    "reponse": 3,
+    "explication": "Il se présentait comme le simple traducteur d'un auteur américain, qu'il avait inventé de toutes pièces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J'irai_cracher_sur_vos_tombes",
+    "verif": [
+      "Vernon Sullivan",
+      "1946"
+    ]
+  },
+  {
+    "id": "fr-5-0282",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a composé « Les Aventures de Télémaque » pour l'éducation du duc de Bourgogne, petit-fils de Louis XIV ?",
+    "choix": [
+      "Charles Perrault",
+      "Fénelon",
+      "Saint-Simon",
+      "Bossuet"
+    ],
+    "reponse": 1,
+    "explication": "Le livre fut lu comme une critique du roi. Le personnage de Mentor, qui guide Télémaque, a donné un nom commun.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aventures_de_T%C3%A9l%C3%A9maque_(F%C3%A9nelon)",
+    "verif": [
+      "Fénelon",
+      "Mentor",
+      "duc de Bourgogne"
+    ]
+  },
+  {
+    "id": "fr-5-0283",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle culture vient le pantoum, forme poétique où des vers entiers reviennent d'une strophe à l'autre ?",
+    "choix": [
+      "Turque",
+      "Japonaise",
+      "Persane",
+      "Malaise"
+    ],
+    "reponse": 3,
+    "explication": "« Harmonie du soir » de Baudelaire reprend l'idée des vers répétés, sans suivre les règles du genre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pantoum",
+    "verif": [
+      "malais",
+      "Baudelaire"
+    ]
+  },
+  {
+    "id": "fr-5-0284",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel poète, ami de Picasso, a publié en 1917 le recueil de poèmes en prose « Le Cornet à dés » ?",
+    "reponse": "Max Jacob",
+    "variantes": [
+      "Jacob"
+    ],
+    "explication": "Il jouait avec les rêves, l'humour et les associations de mots. Il a partagé un temps une chambre avec Picasso à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Cornet_%C3%A0_d%C3%A9s",
+    "verif": [
+      "Max Jacob",
+      "1917"
+    ]
+  },
+  {
+    "id": "fr-5-0285",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Chanson douce », roman de Leïla Slimani, a reçu le prix Goncourt.",
+    "reponse": true,
+    "explication": "Le prix lui a été décerné en 2016. Le livre raconte la relation qui se noue puis se dégrade entre un couple parisien et la nourrice de ses enfants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chanson_douce",
+    "verif": [
+      "Goncourt",
+      "2016",
+      "Slimani"
+    ]
   }
 ]

@@ -8006,5 +8006,455 @@
       "Taito",
       "Bub"
     ]
+  },
+  {
+    "id": "jv-5-0244",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que doit protéger le joueur dans « Missile Command », jeu d'arcade d'Atari sorti en 1980 ?",
+    "choix": [
+      "Des villes",
+      "Une ferme",
+      "Un vaisseau spatial",
+      "Un train"
+    ],
+    "reponse": 0,
+    "explication": "On dirige ses tirs avec une trackball. Le jeu reflète les peurs de la guerre froide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Missile_Command",
+    "verif": [
+      "villes",
+      "1980",
+      "trackball"
+    ]
+  },
+  {
+    "id": "jv-5-0245",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel choix technique a rendu « Donkey Kong Country » si impressionnant sur Super Nintendo en 1994 ?",
+    "choix": [
+      "Des décors peints à l'aquarelle",
+      "Des images de synthèse précalculées",
+      "Des acteurs filmés en vidéo",
+      "Des lunettes 3D"
+    ],
+    "reponse": 1,
+    "explication": "Le studio Rare avait investi dans des stations de travail Silicon Graphics, alors très coûteuses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_Country",
+    "verif": [
+      "1994",
+      "Silicon Graphics",
+      "Rare"
+    ]
+  },
+  {
+    "id": "jv-5-0246",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « M.U.L.E. », jeu de gestion à plusieurs sorti en 1983, que sont les « mules » ?",
+    "choix": [
+      "Des vaisseaux de combat",
+      "Des monnaies échangeables",
+      "Des robots que l'on installe sur ses terrains",
+      "Des animaux de course"
+    ],
+    "reponse": 2,
+    "explication": "Le jeu de Dani Bunten a marqué l'histoire du multijoueur : quatre colons y rivalisent tout en devant faire survivre leur planète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M.U.L.E.",
+    "verif": [
+      "1983",
+      "Bunten"
+    ]
+  },
+  {
+    "id": "jv-5-0247",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel jeu d'aventure de Lucasfilm Games le moteur SCUMM a-t-il été créé, et lui doit-il son premier « M » ?",
+    "choix": [
+      "Loom",
+      "Full Throttle",
+      "Monkey Island",
+      "Maniac Mansion"
+    ],
+    "reponse": 3,
+    "explication": "SCUMM signifie « Script Creation Utility for Maniac Mansion ». Le moteur servit ensuite à de nombreux jeux du studio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/SCUMM",
+    "verif": [
+      "Script Creation Utility for Maniac Mansion"
+    ]
+  },
+  {
+    "id": "jv-5-0248",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île volcanique se déroule « The Elder Scrolls III: Morrowind » ?",
+    "choix": [
+      "Vvardenfell",
+      "Cyrodiil",
+      "Bordeciel",
+      "Solstheim"
+    ],
+    "reponse": 0,
+    "explication": "Au centre se dresse le Mont Écarlate, un volcan. Le jeu est sorti en 2002 sur PC et sur Xbox.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Elder_Scrolls_III:_Morrowind",
+    "verif": [
+      "Vvardenfell",
+      "2002"
+    ]
+  },
+  {
+    "id": "jv-5-0249",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel écrivain polonais les jeux « The Witcher » adaptent-ils l'univers ?",
+    "choix": [
+      "Andrzej Sapkowski",
+      "Henryk Sienkiewicz",
+      "Stanisław Lem",
+      "Olga Tokarczuk"
+    ],
+    "reponse": 0,
+    "explication": "Le héros, Geralt de Riv, est un « sorceleur » qui chasse des monstres contre de l'argent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Witcher_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Sapkowski",
+      "Geralt"
+    ]
+  },
+  {
+    "id": "jv-5-0250",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage le joueur dirige-t-il dans la première trilogie « Mass Effect » ?",
+    "choix": [
+      "Le commandant Shepard",
+      "Marcus Fenix",
+      "Le Major",
+      "Isaac Clarke"
+    ],
+    "reponse": 0,
+    "explication": "On choisit son genre, son visage et ses décisions, qui se répercutent d'un épisode à l'autre. La série est l'œuvre du studio BioWare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mass_Effect",
+    "verif": [
+      "Shepard",
+      "BioWare"
+    ]
+  },
+  {
+    "id": "jv-5-0251",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le nom « Tetris » ?",
+    "choix": [
+      "Du prénom de la fille de son auteur",
+      "De « texture » et « disque »",
+      "De « tetra » (quatre) et « tennis »",
+      "D'une ville de Russie"
+    ],
+    "reponse": 2,
+    "explication": "Chaque pièce est formée de quatre carrés, et le tennis était le sport préféré d'Alekseï Pajitnov.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "tennis",
+      "Pajitnov"
+    ]
+  },
+  {
+    "id": "jv-5-0252",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu à succès de Nintendo était vendu avec la console ColecoVision, sortie en 1982 ?",
+    "choix": [
+      "Excitebike",
+      "Mario Bros.",
+      "Duck Hunt",
+      "Donkey Kong"
+    ],
+    "reponse": 3,
+    "explication": "L'entreprise Coleco avait commencé dans le cuir. Elle est aussi connue pour les poupées Patouf.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ColecoVision",
+    "verif": [
+      "Donkey Kong",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0253",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle marque a lancé en 2003 la N-Gage, à la fois téléphone et console portable ?",
+    "choix": [
+      "Motorola",
+      "Sony Ericsson",
+      "Nokia",
+      "Siemens"
+    ],
+    "reponse": 2,
+    "explication": "On se moquait d'elle parce qu'il fallait la tenir sur la tranche pour téléphoner, comme un taco.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N-Gage",
+    "verif": [
+      "Nokia",
+      "2003"
+    ]
+  },
+  {
+    "id": "jv-5-0254",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Stadia, le service de jeu en streaming de Google, a fermé en janvier 2023, un peu plus de trois ans après son lancement.",
+    "reponse": true,
+    "explication": "Lancé en novembre 2019, il permettait de jouer sans console. Google a remboursé les achats de matériel et de jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Google_Stadia",
+    "verif": [
+      "2023",
+      "2019",
+      "rembours"
+    ]
+  },
+  {
+    "id": "jv-5-0255",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel peintre la jaquette européenne et japonaise du jeu « Ico » s'inspire-t-elle ?",
+    "choix": [
+      "Giorgio De Chirico",
+      "Paul Klee",
+      "René Magritte",
+      "Salvador Dalí"
+    ],
+    "reponse": 0,
+    "explication": "Elle rappelle ses places désertes aux ombres longues. Dans ce jeu de 2001, un garçon à cornes guide une jeune fille par la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ico_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Chirico",
+      "2001"
+    ]
+  },
+  {
+    "id": "jv-5-0256",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel événement de 1274 sert de point de départ au jeu « Ghost of Tsushima » ?",
+    "choix": [
+      "Le grand incendie d'Edo",
+      "La bataille de Sekigahara",
+      "L'arrivée des Portugais",
+      "L'invasion mongole du Japon"
+    ],
+    "reponse": 3,
+    "explication": "On y dirige le samouraï Jin Sakai. Les développeurs ont ajouté un filtre noir et blanc en hommage au cinéaste Akira Kurosawa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ghost_of_Tsushima",
+    "verif": [
+      "1274",
+      "mongol",
+      "Kurosawa"
+    ]
+  },
+  {
+    "id": "jv-5-0257",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle héroïne chasse des machines en forme d'animaux dans « Horizon Zero Dawn » ?",
+    "reponse": "Aloy",
+    "explication": "Le jeu a été conçu par Guerrilla Games, un studio d'Amsterdam. Il se déroule dans un futur lointain retourné à l'état tribal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horizon_Zero_Dawn",
+    "verif": [
+      "Aloy",
+      "Guerrilla"
+    ]
+  },
+  {
+    "id": "jv-5-0258",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le principe du jeu de réflexion « Baba Is You » ?",
+    "choix": [
+      "Deviner une phrase lettre par lettre",
+      "Élever un mouton virtuel",
+      "Déplacer des mots pour changer les règles du jeu",
+      "Répondre à des énigmes posées par un sphinx"
+    ],
+    "reponse": 2,
+    "explication": "En poussant des blocs de texte, on peut par exemple rendre les murs inoffensifs. Son auteur est le Finlandais Arvi Teikari.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baba_Is_You",
+    "verif": [
+      "Teikari",
+      "règles"
+    ]
+  },
+  {
+    "id": "jv-5-0259",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel animal turbulent dirige-t-on dans « Untitled Goose Game », où l'on sème la pagaille dans un village anglais ?",
+    "reponse": "Une oie",
+    "variantes": [
+      "oie",
+      "l'oie"
+    ],
+    "explication": "Ce jeu du studio australien House House utilise des préludes de Debussy qui s'adaptent à l'action.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Untitled_Goose_Game",
+    "verif": [
+      "oie",
+      "House House",
+      "Debussy"
+    ]
+  },
+  {
+    "id": "jv-5-0260",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur indépendant est l'auteur de « Spelunky », jeu de plateforme aux grottes générées au hasard ?",
+    "choix": [
+      "Edmund McMillen",
+      "Derek Yu",
+      "Jonathan Blow",
+      "Phil Fish"
+    ],
+    "reponse": 1,
+    "explication": "D'abord gratuit sur PC en 2008, le jeu a influencé toute une génération de jeux « roguelike ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spelunky",
+    "verif": [
+      "Derek Yu",
+      "2008"
+    ]
+  },
+  {
+    "id": "jv-5-0261",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'arme du héros de « Shovel Knight », jeu indépendant sorti en 2014 ?",
+    "choix": [
+      "Une poêle",
+      "Une pelle",
+      "Un parapluie",
+      "Un marteau"
+    ],
+    "reponse": 1,
+    "explication": "Financé par les joueurs sur Kickstarter, ce jeu de Yacht Club Games rend hommage à l'époque de la NES.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shovel_Knight",
+    "verif": [
+      "pelle",
+      "Kickstarter",
+      "2014"
+    ]
+  },
+  {
+    "id": "jv-5-0262",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel jeu de 1991 Chun-Li est-elle apparue, devenant l'une des premières héroïnes jouables du jeu de combat ?",
+    "choix": [
+      "Street Fighter II",
+      "Mortal Kombat",
+      "Tekken",
+      "Fatal Fury"
+    ],
+    "reponse": 0,
+    "explication": "Son nom signifie « belle du printemps » en mandarin. Son coup le plus connu est une rafale de coups de pied.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chun-Li",
+    "verif": [
+      "Street Fighter II",
+      "1991"
+    ]
+  },
+  {
+    "id": "jv-5-0263",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio français a créé « Flashback », jeu de science-fiction sorti en 1992 ?",
+    "choix": [
+      "Loriciels",
+      "Infogrames",
+      "Delphine Software",
+      "Cryo Interactive"
+    ],
+    "reponse": 2,
+    "explication": "Conçu par Paul Cuisset, il se distingue par ses animations très fluides, calquées sur les mouvements d'acteurs filmés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flashback_(jeu_vid%C3%A9o,_1992)",
+    "verif": [
+      "Delphine Software",
+      "Cuisset",
+      "1992"
+    ]
+  },
+  {
+    "id": "jv-5-0264",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros de « Little Big Adventure », jeu français sorti en 1994 ?",
+    "choix": [
+      "Raziel",
+      "Twinsen",
+      "Edward Carnby",
+      "Conrad"
+    ],
+    "reponse": 1,
+    "explication": "Il lutte contre le docteur FunFrock sur la planète Twinsun. Le jeu a été dirigé par Frédérick Raynal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Little_Big_Adventure",
+    "verif": [
+      "Twinsen",
+      "FunFrock",
+      "Raynal"
+    ]
+  },
+  {
+    "id": "jv-5-0265",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le jeu d'aventure « Les Chevaliers de Baphomet » commence par une explosion dans un café parisien.",
+    "reponse": true,
+    "explication": "George Stobbart, touriste américain, enquête alors sur les Templiers avec la journaliste Nicole Collard. Le jeu est sorti en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Chevaliers_de_Baphomet",
+    "verif": [
+      "Stobbart",
+      "café",
+      "1996"
+    ]
   }
 ]

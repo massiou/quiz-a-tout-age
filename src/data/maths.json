@@ -10908,5 +10908,416 @@
     "explication": "La grande aiguille est à 90°, mais la petite a déjà avancé d'un quart d'heure, soit 7,5°.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-5-0291",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien existe-t-il de nombres de 4 chiffres dont tous les chiffres sont différents ?",
+    "choix": [
+      "3 024",
+      "4 536",
+      "6 561",
+      "5 040"
+    ],
+    "reponse": 1,
+    "explication": "Le premier chiffre ne peut pas être 0 : 9 choix, puis 9, 8 et 7, soit 9 × 9 × 8 × 7 = 4 536.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0292",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de ln(x) entre 1 et e ?",
+    "choix": [
+      "1/e",
+      "e − 1",
+      "e",
+      "1"
+    ],
+    "reponse": 3,
+    "explication": "Une primitive de ln(x) est x·ln(x) − x. Entre 1 et e, on obtient (e − e) − (0 − 1) = 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0293",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un imprimeur numérote les pages d'un livre de 1 à 500. Combien de chiffres imprime-t-il en tout ?",
+    "choix": [
+      "1 392",
+      "1 203",
+      "1 500",
+      "1 389"
+    ],
+    "reponse": 0,
+    "explication": "9 pages à un chiffre, 90 pages à deux chiffres et 401 pages à trois chiffres : 9 + 180 + 1 203 = 1 392.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0294",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une famille a quatre enfants. Si filles et garçons sont équiprobables, quelle est la probabilité d'avoir exactement deux filles et deux garçons ?",
+    "choix": [
+      "3/8",
+      "1/2",
+      "5/16",
+      "1/4"
+    ],
+    "reponse": 0,
+    "explication": "Il y a 6 répartitions favorables sur 16 : c'est moins d'une chance sur deux, contrairement à l'intuition.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0295",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On peint l'extérieur d'un grand cube, puis on le découpe en 1 000 petits cubes identiques. Combien de petits cubes ont au moins une face peinte ?",
+    "choix": [
+      "512",
+      "600",
+      "488",
+      "400"
+    ],
+    "reponse": 2,
+    "explication": "Les cubes sans peinture forment un cube intérieur de 8 × 8 × 8 = 512. Il en reste 1 000 − 512 = 488.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0296",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'aire d'un triangle dont les côtés mesurent 13 cm, 14 cm et 15 cm ?",
+    "choix": [
+      "91 cm²",
+      "78 cm²",
+      "105 cm²",
+      "84 cm²"
+    ],
+    "reponse": 3,
+    "explication": "La hauteur relative au côté de 14 cm mesure exactement 12 cm : l'aire vaut 14 × 12 ÷ 2 = 84 cm².",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0297",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'années bissextiles compte-t-on de 1901 à 2100 inclus, dans le calendrier grégorien ?",
+    "choix": [
+      "49",
+      "51",
+      "48",
+      "50"
+    ],
+    "reponse": 0,
+    "explication": "On compte 50 multiples de 4, mais 2100 n'est pas bissextile, car elle est divisible par 100 sans l'être par 400.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0298",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de la fonction arctan(x) ?",
+    "choix": [
+      "1/(1 + x²)",
+      "1/cos²(x)",
+      "1/√(1 − x²)",
+      "−1/(1 + x²)"
+    ],
+    "reponse": 0,
+    "explication": "Cette dérivée explique pourquoi l'aire sous la courbe de 1/(1 + x²), sur toute la droite réelle, vaut π.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0299",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la valeur de √(2 + √(2 + √(2 + …))), avec une infinité de racines emboîtées ?",
+    "choix": [
+      "4",
+      "2",
+      "1 + √2",
+      "√2"
+    ],
+    "reponse": 1,
+    "explication": "Si x est cette valeur, alors x² = 2 + x. La seule solution positive de cette équation est 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0300",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Un tournoi de tennis à élimination directe réunit 128 joueurs. Combien de matchs faut-il jouer pour désigner le vainqueur ?",
+    "reponse": "127",
+    "variantes": [
+      "127 matchs"
+    ],
+    "explication": "Chaque match élimine un joueur, et il faut en éliminer 127 : inutile d'additionner les tours.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0301",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste suédois a dessiné dès 1934 le « triangle impossible », rendu célèbre plus tard par Roger Penrose ?",
+    "choix": [
+      "Victor Vasarely",
+      "Oscar Reutersvärd",
+      "Carl Larsson",
+      "M. C. Escher"
+    ],
+    "reponse": 1,
+    "explication": "Lionel et Roger Penrose l'ont redécouvert dans les années 1950. Cette figure se dessine mais ne peut pas exister comme un triangle ordinaire dans l'espace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triangle_de_Penrose",
+    "verif": [
+      "Reutersvärd",
+      "1934"
+    ]
+  },
+  {
+    "id": "math-5-0302",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français du XVe siècle a proposé une série de noms pour les grands nombres, comme « byllion » et « tryllion » ?",
+    "choix": [
+      "Nicole Oresme",
+      "Nicolas Chuquet",
+      "Pierre de La Ramée",
+      "Gerbert d'Aurillac"
+    ],
+    "reponse": 1,
+    "explication": "Son manuscrit « Triparty en la science des nombres », de 1484, n'a été imprimé qu'au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicolas_Chuquet",
+    "verif": [
+      "Triparty",
+      "1484",
+      "tryllion"
+    ]
+  },
+  {
+    "id": "math-5-0303",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle idée doit-on à Jean-Robert Argand, mathématicien amateur, dans un essai de 1806 ?",
+    "choix": [
+      "Représenter les nombres complexes par des points du plan",
+      "Calculer π avec une série infinie",
+      "Noter les fractions avec une virgule",
+      "Utiliser des lettres pour les inconnues"
+    ],
+    "reponse": 0,
+    "explication": "Le Danois Caspar Wessel avait eu la même idée quelques années plus tôt, mais son travail était resté ignoré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Robert_Argand",
+    "verif": [
+      "1806",
+      "complexes"
+    ]
+  },
+  {
+    "id": "math-5-0304",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a de surprenant le jeu de hasard du « paradoxe de Saint-Pétersbourg » ?",
+    "choix": [
+      "La banque et le joueur gagnent en même temps",
+      "Il est impossible d'en écrire les règles",
+      "Son gain moyen est infini, mais personne ne miserait gros pour y jouer",
+      "On y perd à coup sûr dès la première partie"
+    ],
+    "reponse": 2,
+    "explication": "Pour le résoudre, Daniel Bernoulli a proposé que la valeur ressentie de l'argent diminue quand on en possède plus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_de_Saint-P%C3%A9tersbourg",
+    "verif": [
+      "Bernoulli",
+      "infini"
+    ]
+  },
+  {
+    "id": "math-5-0305",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel domaine Edward Lorenz travaillait-il quand il a découvert, en 1963, l'attracteur en forme de papillon qui porte son nom ?",
+    "choix": [
+      "L'économie",
+      "La météorologie",
+      "L'architecture",
+      "La biologie"
+    ],
+    "reponse": 1,
+    "explication": "Son modèle simplifié de l'atmosphère montre qu'un écart infime au départ change tout par la suite : c'est l'effet papillon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Attracteur_de_Lorenz",
+    "verif": [
+      "météorolog",
+      "1963"
+    ]
+  },
+  {
+    "id": "math-5-0306",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On additionne un nombre et son renversé, puis on recommence jusqu'à obtenir un palindrome. Quel est le plus petit nombre pour lequel personne n'en a jamais trouvé ?",
+    "choix": [
+      "89",
+      "121",
+      "196",
+      "1 089"
+    ],
+    "reponse": 2,
+    "explication": "89 finit par donner un palindrome après 24 étapes, mais 196 a résisté à des millions d'itérations sur ordinateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_de_Lychrel",
+    "verif": [
+      "196",
+      "palindrome"
+    ]
+  },
+  {
+    "id": "math-5-0307",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment est construite la constante de Champernowne, publiée en 1933 ?",
+    "choix": [
+      "En divisant le périmètre d'un cercle par son rayon",
+      "En tirant chaque décimale au hasard",
+      "En additionnant les inverses de tous les nombres premiers",
+      "En écrivant à la suite tous les entiers après la virgule : 0,123456789101112…"
+    ],
+    "reponse": 3,
+    "explication": "Dans ce nombre, toutes les suites de chiffres apparaissent avec la fréquence attendue : on dit qu'il est « normal » en base 10.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Constante_de_Champernowne",
+    "verif": [
+      "1933",
+      "normal"
+    ]
+  },
+  {
+    "id": "math-5-0308",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle infirmière britannique, pionnière des statistiques, a popularisé un diagramme circulaire pour montrer les causes de décès pendant la guerre de Crimée ?",
+    "choix": [
+      "Edith Cavell",
+      "Mary Seacole",
+      "Elizabeth Blackwell",
+      "Florence Nightingale"
+    ],
+    "reponse": 3,
+    "explication": "Ses graphiques ont aidé à convaincre les autorités d'améliorer l'hygiène des hôpitaux militaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Florence_Nightingale",
+    "verif": [
+      "statisti",
+      "Crimée",
+      "diagramme"
+    ]
+  },
+  {
+    "id": "math-5-0309",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien existe-t-il de pentominos, ces pièces formées de cinq carrés accolés, si l'on ne distingue pas les rotations ni les symétries ?",
+    "reponse": "12",
+    "variantes": [
+      "douze"
+    ],
+    "explication": "On les désigne souvent par des lettres auxquelles ils ressemblent. Ensemble, ils peuvent remplir un rectangle de 6 cases sur 10.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pentamino",
+    "verif": [
+      "douze"
+    ]
+  },
+  {
+    "id": "math-5-0310",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fit graver Ludolph van Ceulen, mort en 1610, sur sa pierre tombale ?",
+    "choix": [
+      "Un heptadécagone",
+      "35 décimales de π",
+      "Le théorème de Pythagore",
+      "Un carré magique"
+    ],
+    "reponse": 1,
+    "explication": "Il avait passé une grande partie de sa vie à ce calcul. En Allemagne, π a longtemps été appelé « nombre de Ludolph ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ludolph_van_Ceulen",
+    "verif": [
+      "décimales",
+      "tomb"
+    ]
+  },
+  {
+    "id": "math-5-0311",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où viennent les prénoms de Jean Le Rond d'Alembert, mathématicien et coauteur de l'Encyclopédie ?",
+    "choix": [
+      "De son goût pour l'étude du cercle",
+      "De son parrain, un amiral",
+      "De la chapelle près de laquelle il fut abandonné bébé",
+      "D'un village natal des Alpes"
+    ],
+    "reponse": 2,
+    "explication": "Il fut trouvé sur les marches de Saint-Jean-le-Rond, une chapelle voisine de Notre-Dame de Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Le_Rond_d'Alembert",
+    "verif": [
+      "Saint-Jean-le-Rond",
+      "chapelle"
+    ]
+  },
+  {
+    "id": "math-5-0312",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le gömböc, objet mathématique construit par des Hongrois en 2006, revient toujours à la même position quand on le pose sur une surface plane.",
+    "reponse": true,
+    "explication": "Il est homogène et convexe, avec un seul équilibre stable et un seul instable. Sa forme rappelle la carapace de certaines tortues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/G%C3%B6mb%C3%B6c",
+    "verif": [
+      "stable",
+      "instable"
+    ]
   }
 ]
