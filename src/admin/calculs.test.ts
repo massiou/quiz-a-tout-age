@@ -64,3 +64,16 @@ describe('lien de connexion', async () => {
     expect(emailDuJeton('pas un jeton')).toBe('')
   })
 })
+
+describe('top questions', async () => {
+  const { classementQuestions } = await import('./calculs')
+  const p = (id: string, qs: number, bs: number, qm: number, bm: number, q: number, b: number) => ({
+    id, parties_semaine: 1, questions_semaine: qs, bonnes_semaine: bs, parties_mois: 1, questions_mois: qm, bonnes_mois: bm, parties: 1, questions: q, bonnes: b,
+  })
+  const tous = [p('a', 10, 5, 30, 20, 100, 50), p('b', 20, 10, 20, 10, 20, 10), p('c', 10, 5, 0, 0, 200, 100), p('d', 0, 0, 0, 0, 5, 5)]
+  it('classe par questions sur chaque période, avec les ex aequo', () => {
+    expect(classementQuestions(tous, 'semaine').map((l) => [l.profil.id, l.rang])).toEqual([['b', 1], ['a', 2], ['c', 2]])
+    expect(classementQuestions(tous, 'mois').map((l) => l.profil.id)).toEqual(['a', 'b'])
+    expect(classementQuestions(tous, 'total').map((l) => [l.profil.id, l.questions])).toEqual([['c', 200], ['a', 100], ['b', 20], ['d', 5]])
+  })
+})

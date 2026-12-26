@@ -33,7 +33,9 @@ Un projet Supabase gratuit se met en pause après une semaine sans aucune requê
 - **🛡️ Joueurs** : tous les inscrits, avec recherche et tri ; imposer un pseudo (l'appareil ne peut plus le changer), effacer les parties de la semaine (score suspect), bannir (retiré avec ses scores, et son identifiant ne peut plus s'inscrire) ou lever un bannissement.
 - **👀 Visites** : visiteurs et parties comptés par GoatCounter (tous les joueurs, pas seulement les 16 ans et plus), et lien vers son tableau de bord.
 - **📰 Questions** : questions d'actualité du jour, des 7 derniers jours et à venir, avec la réponse et la source ; nombre de questions de la banque par thème et par niveau.
-- **Tous les joueurs, tous âges** : à la fin de chaque partie, le jeu envoie pour chaque joueur des statistiques anonymes (niveau, sorte de partie, questions et bonnes réponses par thème ; ni nom ni identifiant, `stats_envoyer` dans `supabase/classement.sql`, gardées un an). Le tableau de bord et l'onglet Réussite les utilisent ; l'onglet Joueurs ne liste que les inscrits au classement (16 ans et plus).
+- **Tous les joueurs, tous âges** : à la fin de chaque partie, le jeu envoie pour chaque joueur ses statistiques (niveau, sorte de partie, questions et bonnes réponses par thème) avec un numéro de profil tiré au hasard sur l'appareil (`quiz.profils`), l'avatar et sa couleur ; jamais le prénom ni l'âge (`stats_envoyer` dans `supabase/classement.sql`, gardées un an). Supprimer un joueur ou Tout effacer efface aussi son profil chez le service (`stats_oublier`).
+- **🏅 Top questions** : profils classés au nombre de questions répondues, sur la semaine, le mois ou depuis le début, tous niveaux ou par niveau.
+- **👥 Profils** : tous les profils de tous les niveaux (« Profil 3F2A », avatar, niveau, parties, taux), filtrables par niveau ; l'onglet **🛡️ Classement** garde la modération des inscrits au classement (16 ans et plus).
 
 Mise en route (une fois) :
 

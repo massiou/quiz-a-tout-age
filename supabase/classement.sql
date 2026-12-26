@@ -160,7 +160,7 @@ language sql stable security definer set search_path = '' as $$
   limit 120
 $$;
 
--- Statistiques anonymes de toutes les parties, tous âges (page admin) : ni nom, ni identifiant de joueur ou d'appareil.
+-- Statistiques de toutes les parties, tous âges (page admin) : ni nom ni âge ; le profil (numéro au hasard) est facultatif.
 -- Une ligne par joueur et par thème joué ; gardées un an.
 create table if not exists public.stats_parties (
   id bigint generated always as identity primary key,
@@ -176,12 +176,31 @@ create index if not exists stats_parties_jouee on public.stats_parties (jouee_le
 alter table public.stats_parties enable row level security;
 revoke all on public.stats_parties from anon, authenticated;
 
--- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout).
--- Sans identifiant, pas de limite par joueur : au plus 600 résultats par minute pour tout le site.
-create or replace function public.stats_envoyer(p_niveau int, p_sorte text, p_themes jsonb)
+-- Profils de jeu, tous âges (page admin) : un numéro tiré au hasard sur l'appareil pour chaque profil, son avatar et son niveau.
+-- Ni prénom, ni âge, et aucun lien avec l'inscription au classement. Effacés après un an sans partie.
+create table if not exists public.stats_profils (
+  id uuid primary key,
+  avatar text not null check (char_length(avatar) between 1 and 8),
+  couleur text check (couleur ~ '^[a-z-]{1,20}$'),
+  niveau smallint not null check (niveau between 1 and 5),
+  cree_le timestamptz not null default now(),
+  vu_le timestamptz not null default now()
+);
+alter table public.stats_parties add column if not exists profil uuid references public.stats_profils (id) on delete set null;
+create index if not exists stats_parties_profil on public.stats_parties (profil, jouee_le);
+alter table public.stats_profils enable row level security;
+revoke all on public.stats_profils from anon, authenticated;
+
+-- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout),
+-- avec son profil s'il est donné (p_profil, p_avatar, p_couleur). Au plus 600 résultats par minute pour tout le site,
+-- et 20 parties par heure pour un même profil.
+drop function if exists public.stats_envoyer(int, text, jsonb);
+create or replace function public.stats_envoyer(p_niveau int, p_sorte text, p_themes jsonb,
+  p_profil uuid default null, p_avatar text default null, p_couleur text default null)
 returns boolean language plpgsql security definer set search_path = '' as $$
 declare
   v_valide boolean;
+  v_profil uuid := null;
 begin
   if p_niveau not between 1 and 5 or p_sorte not in ('famille', 'solo', 'defi', 'distance') then return false; end if;
   if jsonb_typeof(p_themes) <> 'array' or jsonb_array_length(p_themes) not between 1 and 15 then return false; end if;
@@ -197,18 +216,38 @@ begin
   if not coalesce(v_valide, false) then return false; end if;
   if (select sum((t->>'total')::int) from jsonb_array_elements(p_themes) t) > 15 then return false; end if;
   if (select count(distinct partie) from public.stats_parties where jouee_le > now() - interval '1 minute') >= 600 then return false; end if;
-  insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total)
-  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int
+  -- Profil : gardé seulement si l'avatar et la couleur sont valables ; sinon la partie reste anonyme.
+  if p_profil is not null and char_length(coalesce(p_avatar, '')) between 1 and 8
+     and (p_couleur is null or p_couleur ~ '^[a-z-]{1,20}$') then
+    if (select count(distinct partie) from public.stats_parties where profil = p_profil and jouee_le > now() - interval '1 hour') >= 20 then
+      return false;
+    end if;
+    insert into public.stats_profils (id, avatar, couleur, niveau) values (p_profil, p_avatar, p_couleur, p_niveau)
+    on conflict (id) do update set avatar = excluded.avatar, couleur = excluded.couleur, niveau = excluded.niveau, vu_le = now();
+    v_profil := p_profil;
+  end if;
+  insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total, profil)
+  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int, v_profil
   from jsonb_array_elements(p_themes) t, (select gen_random_uuid() as id) v;
   if random() < 0.01 then
     delete from public.stats_parties where jouee_le < now() - interval '1 year';
+    delete from public.stats_profils where vu_le < now() - interval '1 year';
   end if;
   return true;
 end $$;
 
+-- Retire un profil et efface ses parties (profil supprimé sur l'appareil, ou « Tout effacer »).
+create or replace function public.stats_oublier(p_profil uuid)
+returns boolean language plpgsql security definer set search_path = '' as $$
+begin
+  delete from public.stats_parties where profil = p_profil;
+  delete from public.stats_profils where id = p_profil;
+  return found;
+end $$;
+
 revoke all on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb) from public;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text), public.stats_oublier(uuid) from public;
 grant execute on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb) to anon;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text), public.stats_oublier(uuid) to anon;

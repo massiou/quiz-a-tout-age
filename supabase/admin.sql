@@ -47,7 +47,9 @@ begin
     'tous_parties_semaine', (select count(distinct partie) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
     'tous_questions_semaine', (select coalesce(sum(total), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
     'tous_bonnes_semaine', (select coalesce(sum(bonnes), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
-    'tous_depuis', (select min(jouee_le) from public.stats_parties)
+    'tous_depuis', (select min(jouee_le) from public.stats_parties),
+    'profils', (select count(*) from public.stats_profils),
+    'profils_actifs_semaine', (select count(distinct profil) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi)
   ) into r;
   return r;
 end $$;
@@ -163,9 +165,48 @@ begin
   return found;
 end $$;
 
+-- Tous les profils de jeu, tous niveaux (sans prénom), avec leur semaine et leur total, les plus récents d'abord.
+-- (Mois : depuis le 1er du mois, heure de Paris. Total : depuis le début, les parties étant gardées un an.)
+drop function if exists public.admin_profils();
+create or replace function public.admin_profils()
+returns table (id uuid, avatar text, couleur text, niveau smallint, cree_le timestamptz, vu_le timestamptz,
+               parties_semaine bigint, questions_semaine bigint, bonnes_semaine bigint,
+               parties_mois bigint, questions_mois bigint, bonnes_mois bigint, parties bigint, questions bigint, bonnes bigint)
+language plpgsql stable security definer set search_path = '' as $$
+declare
+  lundi date := public.classement_lundi();
+  premier date := date_trunc('month', now() at time zone 'Europe/Paris')::date;
+begin
+  perform public.admin_verifier();
+  return query
+    select f.id, f.avatar, f.couleur, f.niveau, f.cree_le, f.vu_le,
+           count(distinct p.partie) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= lundi),
+           coalesce(sum(p.total) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= lundi), 0)::bigint,
+           coalesce(sum(p.bonnes) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= lundi), 0)::bigint,
+           count(distinct p.partie) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier),
+           coalesce(sum(p.total) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier), 0)::bigint,
+           coalesce(sum(p.bonnes) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier), 0)::bigint,
+           count(distinct p.partie), coalesce(sum(p.total), 0)::bigint, coalesce(sum(p.bonnes), 0)::bigint
+    from public.stats_profils f left join public.stats_parties p on p.profil = f.id
+    group by f.id order by f.vu_le desc
+    limit 5000;
+end $$;
+
+-- Supprime un profil et ses parties (profil de test, ou valeurs absurdes).
+create or replace function public.admin_supprimer_profil(p_id uuid) returns boolean
+language plpgsql security definer set search_path = '' as $$
+begin
+  perform public.admin_verifier();
+  delete from public.stats_parties where profil = p_id;
+  delete from public.stats_profils where id = p_id;
+  return found;
+end $$;
+
 revoke all on function public.admin_ok(), public.admin_verifier(), public.admin_resume(), public.admin_par_jour(int),
   public.admin_reussite(int), public.admin_joueurs(), public.admin_bannis(), public.admin_renommer(uuid, text),
-  public.admin_effacer_semaine(uuid), public.admin_bannir(uuid), public.admin_debannir(uuid) from public, anon;
+  public.admin_effacer_semaine(uuid), public.admin_bannir(uuid), public.admin_debannir(uuid),
+  public.admin_profils(), public.admin_supprimer_profil(uuid) from public, anon;
 grant execute on function public.admin_ok(), public.admin_resume(), public.admin_par_jour(int),
   public.admin_reussite(int), public.admin_joueurs(), public.admin_bannis(), public.admin_renommer(uuid, text),
-  public.admin_effacer_semaine(uuid), public.admin_bannir(uuid), public.admin_debannir(uuid) to authenticated;
+  public.admin_effacer_semaine(uuid), public.admin_bannir(uuid), public.admin_debannir(uuid),
+  public.admin_profils(), public.admin_supprimer_profil(uuid) to authenticated;

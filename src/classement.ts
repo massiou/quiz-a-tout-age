@@ -272,17 +272,64 @@ export function joursRestants(maintenant = new Date()): number {
 /** Sorte de partie pour les statistiques anonymes. */
 export type Sorte = 'famille' | 'solo' | 'defi' | 'distance'
 
+const CLE_PROFILS = 'quiz.profils'
+
+/** Numéros de profil des joueurs de cet appareil (tirés au hasard, sans lien avec le prénom ni le classement). */
+function chargerProfils(): Record<string, string> {
+  try {
+    const brut = JSON.parse(localStorage.getItem(CLE_PROFILS) ?? '{}') as unknown
+    return typeof brut === 'object' && brut !== null && !Array.isArray(brut) ? (brut as Record<string, string>) : {}
+  } catch {
+    return {}
+  }
+}
+function sauverProfils(p: Record<string, string>) {
+  try {
+    if (Object.keys(p).length) localStorage.setItem(CLE_PROFILS, JSON.stringify(p))
+    else localStorage.removeItem(CLE_PROFILS)
+  } catch {
+    /* stockage indisponible : la partie reste anonyme */
+  }
+}
+/** Numéro de profil du joueur, créé à sa première partie. null si le stockage est indisponible. */
+export function profilDe(joueurId: string): string | null {
+  const tous = chargerProfils()
+  if (tous[joueurId]) return tous[joueurId]
+  const id = crypto.randomUUID()
+  sauverProfils({ ...tous, [joueurId]: id })
+  return chargerProfils()[joueurId] === id ? id : null
+}
+
+/** Oublie le profil d'un joueur (supprimé de l'appareil) ou de tous (Tout effacer), et efface ses parties chez le service. */
+export function oublierProfils(joueurIds?: string[]) {
+  const tous = chargerProfils()
+  const ids = joueurIds ?? Object.keys(tous)
+  for (const j of ids) {
+    const profil = tous[j]
+    delete tous[j]
+    if (profil && classementActif) void appeler('stats_oublier', { p_profil: profil }).catch(() => {})
+  }
+  sauverProfils(tous)
+}
+
 /**
- * Statistiques anonymes, pour tous les joueurs quel que soit leur âge (page admin) : le niveau, la sorte de partie et,
- * pour chaque thème, le nombre de questions et de bonnes réponses. Ni nom, ni identifiant de joueur ou d'appareil.
- * Les erreurs sont ignorées : le jeu continue.
+ * Statistiques de jeu, pour tous les joueurs quel que soit leur âge (page admin) : le niveau, la sorte de partie et,
+ * pour chaque thème, le nombre de questions et de bonnes réponses, avec le profil du joueur (numéro tiré au hasard,
+ * avatar et couleur). Jamais le prénom ni l'âge. Les erreurs sont ignorées : le jeu continue.
  */
-export async function envoyerStats(niveau: Niveau, sorte: Sorte, parTheme: PartieJouee['parTheme']): Promise<void> {
+export async function envoyerStats(
+  joueur: Pick<Joueur, 'id' | 'avatar' | 'couleur'>,
+  niveau: Niveau,
+  sorte: Sorte,
+  parTheme: PartieJouee['parTheme'],
+): Promise<void> {
   const themes = detailThemes(parTheme)
   const total = themes.reduce((s, t) => s + t.total, 0)
   if (!classementActif || themes.length === 0 || total > 15) return
+  const base = { p_niveau: niveau, p_sorte: sorte, p_themes: themes }
+  const profil = profilDe(joueur.id)
   try {
-    await appeler('stats_envoyer', { p_niveau: niveau, p_sorte: sorte, p_themes: themes })
+    await appeler('stats_envoyer', profil ? { ...base, p_profil: profil, p_avatar: joueur.avatar, p_couleur: joueur.couleur ?? null } : base)
   } catch {
     /* hors ligne, ou service pas encore mis à jour */
   }
