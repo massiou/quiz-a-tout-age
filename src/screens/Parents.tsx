@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { ClavierPin } from '../ui/Pin'
 import { definirPin, pinActif, pinValide, retirerPin } from '../securite/parental'
-import { classementActif } from '../classement'
+import { classementActif, oublierProfils } from '../classement'
 import type { Joueur } from '../types'
 import { ParentsClassement } from './Classement'
 import { effacerTout, exporter, nomFichier, restaurer, verifierSauvegarde } from '../securite/sauvegarde'
@@ -71,7 +71,10 @@ export function Parents({ joueurs, onDonneesChangees, onConfidentialite, onRetou
           <Bouton
             onClick={() => {
               if (etape.kind === 'restaurer') restaurer(etape.donnees)
-              else effacerTout()
+              else {
+                oublierProfils() // profils des statistiques de jeu, effacés chez le service
+                effacerTout()
+              }
               onDonneesChangees()
               setMessage(restauration ? '✓ Sauvegarde restaurée.' : '✓ Toutes les données du jeu ont été effacées.')
               setEtape({ kind: 'menu' })

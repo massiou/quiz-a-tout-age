@@ -78,3 +78,30 @@ export function banque(questions: Question[]): Map<string, number[]> {
 }
 
 export const pourcent = (bonnes: number, total: number) => (total ? `${Math.round((100 * bonnes) / total)} %` : '–')
+
+export type Periode = 'semaine' | 'mois' | 'total'
+
+/** Chiffres d'un profil sur une période (semaine depuis lundi, mois depuis le 1er, total depuis le début). */
+export function surPeriode(
+  p: { parties_semaine: number; questions_semaine: number; bonnes_semaine: number; parties_mois: number; questions_mois: number; bonnes_mois: number; parties: number; questions: number; bonnes: number },
+  periode: Periode,
+): { parties: number; questions: number; bonnes: number } {
+  if (periode === 'semaine') return { parties: p.parties_semaine, questions: p.questions_semaine, bonnes: p.bonnes_semaine }
+  if (periode === 'mois') return { parties: p.parties_mois, questions: p.questions_mois, bonnes: p.bonnes_mois }
+  return { parties: p.parties, questions: p.questions, bonnes: p.bonnes }
+}
+
+/** Classement par nombre de questions répondues sur la période (à égalité, le plus de bonnes réponses), rangs ex aequo. */
+export function classementQuestions<T extends Parameters<typeof surPeriode>[0]>(profils: T[], periode: Periode, max = 50): { rang: number; profil: T; parties: number; questions: number; bonnes: number }[] {
+  const lignes = profils
+    .map((profil) => ({ profil, ...surPeriode(profil, periode) }))
+    .filter((l) => l.questions > 0)
+    .sort((a, b) => b.questions - a.questions || b.bonnes - a.bonnes)
+    .slice(0, max)
+  let rang = 0
+  return lignes.map((l, i) => {
+    const avant = lignes[i - 1]
+    if (!avant || avant.questions !== l.questions || avant.bonnes !== l.bonnes) rang = i + 1
+    return { ...l, rang }
+  })
+}

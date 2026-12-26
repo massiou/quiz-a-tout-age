@@ -193,6 +193,25 @@ export interface Resume {
   tous_questions_semaine?: number
   tous_bonnes_semaine?: number
   tous_depuis?: string | null
+  profils?: number
+  profils_actifs_semaine?: number
+}
+export interface Profil {
+  id: string
+  avatar: string
+  couleur: string | null
+  niveau: number
+  cree_le: string
+  vu_le: string
+  parties_semaine: number
+  questions_semaine: number
+  bonnes_semaine: number
+  parties_mois: number
+  questions_mois: number
+  bonnes_mois: number
+  parties: number
+  questions: number
+  bonnes: number
 }
 export interface Jour { jour: string; parties: number; joueurs: number; questions: number; bonnes: number }
 export interface Reussite { niveau: number; theme: string | null; joueurs: number; parties: number; questions: number; bonnes: number }
@@ -234,6 +253,13 @@ export const admin = {
       l.map((j) => nombres(j, ['parties_semaine', 'questions_semaine', 'bonnes_semaine', 'parties', 'questions', 'bonnes'])),
     ),
   bannis: () => rpc<Banni[]>('admin_bannis'),
+  profils: () =>
+    rpc<Profil[]>('admin_profils').then((l) =>
+      l.map((p) =>
+        nombres(p, ['niveau', 'parties_semaine', 'questions_semaine', 'bonnes_semaine', 'parties_mois', 'questions_mois', 'bonnes_mois', 'parties', 'questions', 'bonnes']),
+      ),
+    ),
+  supprimerProfil: (id: string) => rpc<boolean>('admin_supprimer_profil', { p_id: id }),
   renommer: (id: string, pseudo: string) => rpc<boolean>('admin_renommer', { p_id: id, p_pseudo: pseudo }),
   effacerSemaine: (id: string) => rpc<number>('admin_effacer_semaine', { p_id: id }),
   bannir: (id: string) => rpc<boolean>('admin_bannir', { p_id: id }),

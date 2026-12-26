@@ -257,12 +257,12 @@ export default function App() {
     for (const r of rs) (posees[r.joueurId] ??= []).push(r.questionId)
     retenirQuestions(posees)
     // Toutes les parties comptent au classement de la semaine, défis compris.
-    // Statistiques anonymes : chaque joueur, tous âges.
+    // Statistiques de jeu : chaque joueur, tous âges, sous un numéro de profil (jamais le prénom).
     const sorte = parcours === 'defi' ? 'defi' : parcours === 'enligne' ? 'distance' : mode
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
       if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total, p.parTheme)
-      void envoyerStats(p.niveau, sorte, p.parTheme)
+      void envoyerStats(j ?? { id: p.joueurId, avatar: '❓' }, p.niveau, sorte, p.parTheme)
     }
   }
   function terminer(rs: Reponse[]) {

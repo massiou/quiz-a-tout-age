@@ -9,9 +9,9 @@ import { LONGUEUR_PSEUDO, nettoyerPseudo } from '../securite/pseudo'
 import type { Question } from '../types'
 import {
   accepterLien, admin, chargerSession, deconnecter, demanderCode, ErreurService, serviceActif, verifierCode,
-  type Banni, type Jour, type JoueurAdmin, type Resume, type Reussite,
+  type Banni, type Jour, type JoueurAdmin, type Profil, type Resume, type Reussite,
 } from './service'
-import { actualiteParJour, banque, decaler, jourParis, parNiveau, parTheme, plusDifficiles, pourcent } from './calculs'
+import { actualiteParJour, banque, classementQuestions, decaler, jourParis, parNiveau, parTheme, plusDifficiles, pourcent, type Periode } from './calculs'
 
 const nomTheme = (id: string | null) => {
   const t = THEMES.find((x) => x.id === id)
@@ -164,7 +164,9 @@ function TableauDeBord() {
   return (
     <>
       <Carte titre="Cette semaine, tous les joueurs">
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+          <Chiffre valeur={resume.profils_actifs_semaine ?? '–'} legende="profils actifs" />
+          <Chiffre valeur={resume.profils ?? '–'} legende="profils en tout" />
           <Chiffre valeur={resume.tous_parties_semaine ?? '–'} legende="parties (une par joueur)" />
           <Chiffre valeur={resume.tous_questions_semaine ?? '–'} legende="questions" />
           <Chiffre valeur={resume.tous_questions_semaine ? pourcent(resume.tous_bonnes_semaine ?? 0, resume.tous_questions_semaine) : '–'} legende="de bonnes réponses" />
@@ -386,7 +388,7 @@ function Joueurs() {
 
   return (
     <>
-      <Carte titre={`Joueurs inscrits (${joueurs.length})`}>
+      <Carte titre={`Inscrits au classement, 16 ans et plus (${joueurs.length})`}>
         <div className="mb-2 flex flex-wrap gap-2">
           <input
             placeholder="Chercher un pseudo" value={filtre} onChange={(e) => setFiltre(e.target.value)}
@@ -424,6 +426,154 @@ function Joueurs() {
         </Carte>
       )}
     </>
+  )
+}
+
+// ---------------------------------------------------------------- Profils (tous niveaux, sans prénom)
+
+/** Nom court d'un profil : les 4 premiers caractères de son numéro tiré au hasard. */
+const nomProfil = (id: string) => `Profil ${id.slice(0, 4).toUpperCase()}`
+
+function Profils() {
+  const [profils, setProfils] = useState<Profil[] | null>(null)
+  const [erreur, setErreur] = useState<string | null>(null)
+  const [niveau, setNiveau] = useState<number | null>(null)
+  const [tri, setTri] = useState<'recents' | 'semaine' | 'total' | 'taux'>('recents')
+
+  const charger = useCallback(() => {
+    admin.profils().then(setProfils).catch((e: unknown) => setErreur(message(e)))
+  }, [])
+  useEffect(charger, [charger])
+
+  const liste = useMemo(() => {
+    const l = (profils ?? []).filter((p) => niveau === null || p.niveau === niveau)
+    if (tri === 'semaine') return [...l].sort((a, b) => b.questions_semaine - a.questions_semaine)
+    if (tri === 'total') return [...l].sort((a, b) => b.questions - a.questions)
+    if (tri === 'taux') {
+      const taux = (p: Profil) => (p.questions >= 20 ? p.bonnes / p.questions : -1)
+      return [...l].sort((a, b) => taux(b) - taux(a))
+    }
+    return l
+  }, [profils, niveau, tri])
+
+  if (erreur) return <p className="font-bold text-red-600">{erreur}</p>
+  if (!profils) return <p>Chargement…</p>
+  const parNiveau = (n: number) => profils.filter((p) => p.niveau === n).length
+
+  return (
+    <Carte titre={`Tous les profils (${profils.length})`}>
+      <p className="mb-3 text-sm text-indigo-900/70">
+        Chaque profil de jeu, tous niveaux, sous un numéro tiré au hasard sur son appareil : ni prénom ni âge.
+        Un profil apparaît à sa première partie terminée depuis la mise à jour du site.
+      </p>
+      <div role="tablist" aria-label="Niveau" className="mb-2 flex flex-wrap gap-1.5">
+        <button role="tab" aria-selected={niveau === null} onClick={() => setNiveau(null)}
+          className={`rounded-full px-3 py-1 text-sm font-bold ${niveau === null ? 'bg-indigo-600 text-white' : 'bg-indigo-50'}`}>
+          Tous
+        </button>
+        {NIVEAUX.map((n) => (
+          <button key={n.niveau} role="tab" aria-selected={niveau === n.niveau} onClick={() => setNiveau(n.niveau)}
+            className={`rounded-full px-3 py-1 text-sm font-bold ${niveau === n.niveau ? 'bg-indigo-600 text-white' : 'bg-indigo-50'}`}>
+            Niv. {n.niveau} ({parNiveau(n.niveau)})
+          </button>
+        ))}
+      </div>
+      <select value={tri} onChange={(e) => setTri(e.target.value as typeof tri)} className="mb-2 rounded-lg border-2 border-indigo-200 px-2 py-1" aria-label="Trier">
+        <option value="recents">Vus récemment</option>
+        <option value="semaine">Plus actifs cette semaine</option>
+        <option value="total">Plus de questions jouées</option>
+        <option value="taux">Meilleur taux (20 questions et plus)</option>
+      </select>
+      {liste.length === 0 && <p>Aucun profil pour l’instant.</p>}
+      <ul>
+        {liste.map((p) => (
+          <li key={p.id} className="flex items-center gap-3 border-b border-indigo-100 py-2 last:border-0">
+            <Avatar joueur={{ avatar: p.avatar, couleur: p.couleur ?? undefined }} taille="sm" />
+            <div className="min-w-0 flex-1">
+              <div className="font-bold">{nomProfil(p.id)} <span className="rounded bg-indigo-100 px-1.5 text-xs">Niv. {p.niveau}</span></div>
+              <div className="text-xs text-indigo-900/60">
+                Semaine : {p.parties_semaine} parties, {pourcent(p.bonnes_semaine, p.questions_semaine)} · Total : {p.parties} parties,{' '}
+                {pourcent(p.bonnes, p.questions)} de {p.questions} questions · vu le {dateCourte(p.vu_le)}
+              </div>
+            </div>
+            <button
+              onClick={() => confirm(`Supprimer ${nomProfil(p.id)} et ses parties des statistiques ?`) &&
+                void admin.supprimerProfil(p.id).then(charger).catch((e: unknown) => setErreur(message(e)))}
+              className="rounded-lg bg-red-50 px-2 py-1 text-sm font-bold text-red-700" aria-label={`Supprimer ${nomProfil(p.id)}`}
+            >
+              🗑️
+            </button>
+          </li>
+        ))}
+      </ul>
+    </Carte>
+  )
+}
+
+// ---------------------------------------------------------------- Top questions (semaine, mois, tous les temps)
+
+const PERIODES: { id: Periode; nom: string }[] = [
+  { id: 'semaine', nom: 'Semaine' },
+  { id: 'mois', nom: 'Mois' },
+  { id: 'total', nom: 'Tous les temps' },
+]
+const MEDAILLES = ['🥇', '🥈', '🥉']
+
+function TopQuestions() {
+  const [profils, setProfils] = useState<Profil[] | null>(null)
+  const [erreur, setErreur] = useState<string | null>(null)
+  const [periode, setPeriode] = useState<Periode>('semaine')
+  const [niveau, setNiveau] = useState<number | null>(null)
+
+  useEffect(() => {
+    admin.profils().then(setProfils).catch((e: unknown) => setErreur(message(e)))
+  }, [])
+
+  if (erreur) return <p className="font-bold text-red-600">{erreur}</p>
+  if (!profils) return <p>Chargement…</p>
+  const lignes = classementQuestions(profils.filter((p) => niveau === null || p.niveau === niveau), periode)
+
+  return (
+    <Carte titre="🏅 Qui répond au plus de questions">
+      <p className="mb-3 text-sm text-indigo-900/70">
+        Tous les profils, tous niveaux, classés au nombre de questions répondues. Semaine depuis lundi, mois depuis le 1er (heure de Paris),
+        tous les temps depuis la mise en place des profils (les parties sont gardées un an).
+      </p>
+      <div role="tablist" aria-label="Période" className="mb-2 flex flex-wrap gap-2">
+        {PERIODES.map((p) => (
+          <button key={p.id} role="tab" aria-selected={periode === p.id} onClick={() => setPeriode(p.id)}
+            className={`rounded-full px-4 py-2 font-bold shadow ${periode === p.id ? 'bg-indigo-600 text-white' : 'bg-white'}`}>
+            {p.nom}
+          </button>
+        ))}
+      </div>
+      <div role="tablist" aria-label="Niveau" className="mb-3 flex flex-wrap gap-1.5">
+        <button role="tab" aria-selected={niveau === null} onClick={() => setNiveau(null)}
+          className={`rounded-full px-3 py-1 text-sm font-bold ${niveau === null ? 'bg-indigo-600 text-white' : 'bg-indigo-50'}`}>
+          Tous niveaux
+        </button>
+        {NIVEAUX.map((n) => (
+          <button key={n.niveau} role="tab" aria-selected={niveau === n.niveau} onClick={() => setNiveau(n.niveau)}
+            className={`rounded-full px-3 py-1 text-sm font-bold ${niveau === n.niveau ? 'bg-indigo-600 text-white' : 'bg-indigo-50'}`}>
+            Niv. {n.niveau}
+          </button>
+        ))}
+      </div>
+      {lignes.length === 0 && <p>Personne n’a encore joué sur cette période.</p>}
+      <ol>
+        {lignes.map((l) => (
+          <li key={l.profil.id} className="flex items-center gap-3 border-b border-indigo-100 py-2 last:border-0">
+            <span className="w-9 text-center text-lg font-extrabold">{MEDAILLES[l.rang - 1] ?? l.rang}</span>
+            <Avatar joueur={{ avatar: l.profil.avatar, couleur: l.profil.couleur ?? undefined }} taille="sm" />
+            <div className="min-w-0 flex-1">
+              <div className="font-bold">{nomProfil(l.profil.id)} <span className="rounded bg-indigo-100 px-1.5 text-xs">Niv. {l.profil.niveau}</span></div>
+              <div className="text-xs text-indigo-900/60">{l.parties} parties · {pourcent(l.bonnes, l.questions)} de bonnes réponses</div>
+            </div>
+            <div className="text-right"><div className="text-xl font-extrabold text-indigo-700">{l.questions}</div><div className="text-xs">questions</div></div>
+          </li>
+        ))}
+      </ol>
+    </Carte>
   )
 }
 
@@ -544,7 +694,9 @@ function Questions() {
 const ONGLETS = [
   { id: 'bord', nom: '📊 Tableau de bord' },
   { id: 'difficiles', nom: '🎯 Réussite' },
-  { id: 'joueurs', nom: '🛡️ Joueurs' },
+  { id: 'top', nom: '🏅 Top questions' },
+  { id: 'profils', nom: '👥 Profils' },
+  { id: 'joueurs', nom: '🛡️ Classement' },
   { id: 'visites', nom: '👀 Visites' },
   { id: 'questions', nom: '📰 Questions' },
 ] as const
@@ -609,6 +761,8 @@ export function Admin() {
           </nav>
           {onglet === 'bord' && <TableauDeBord />}
           {onglet === 'difficiles' && <Difficultes />}
+          {onglet === 'top' && <TopQuestions />}
+          {onglet === 'profils' && <Profils />}
           {onglet === 'joueurs' && <Joueurs />}
           {onglet === 'visites' && <Visites />}
           {onglet === 'questions' && <Questions />}
