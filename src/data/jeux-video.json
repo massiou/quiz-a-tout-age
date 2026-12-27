@@ -8456,5 +8456,479 @@
       "café",
       "1996"
     ]
+  },
+  {
+    "id": "jv-5-0266",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi le Vietnamien Dong Nguyen a-t-il retiré Flappy Bird des boutiques en 2014 ?",
+    "choix": [
+      "Il n'avait plus d'argent",
+      "Son jeu avait trop de bogues",
+      "Son éditeur avait fait faillite",
+      "Il trouvait le jeu trop addictif"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu lui aurait rapporté environ 50 000 dollars par jour en publicité. Il l'avait développé seul en quelques jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flappy_Bird",
+    "verif": [
+      "2014",
+      "addictive"
+    ]
+  },
+  {
+    "id": "jv-5-0267",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a créé en 2014 le jeu 2048, où l'on fait glisser des nombres pour les additionner ?",
+    "choix": [
+      "Zach Gage",
+      "Markus Persson",
+      "Gabriele Cirulli",
+      "Josh Wardle"
+    ],
+    "reponse": 2,
+    "explication": "Cet Italien avait alors 19 ans et l'a écrit en un week-end. Son jeu s'inspirait d'autres jeux, dont Threes!.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/2048_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Cirulli",
+      "2014",
+      "Threes"
+    ]
+  },
+  {
+    "id": "jv-5-0268",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour qui le Gallois Josh Wardle a-t-il d'abord créé le jeu de mots Wordle ?",
+    "choix": [
+      "Pour un journal",
+      "Pour un concours",
+      "Pour sa compagne",
+      "Pour ses élèves"
+    ],
+    "reponse": 2,
+    "explication": "Le New York Times a racheté le jeu en janvier 2022. On y cherche un mot de cinq lettres en six essais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wordle",
+    "verif": [
+      "Wardle",
+      "New York Times",
+      "2022"
+    ]
+  },
+  {
+    "id": "jv-5-0269",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que porte le héros de Sekiro à la place d'un bras perdu ?",
+    "choix": [
+      "Une prothèse pleine d'outils",
+      "Une aile",
+      "Un crochet d'or",
+      "Un gant invisible"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu du studio FromSoftware se passe dans le Japon du XVIe siècle. Il a été élu jeu de l'année aux Game Awards 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice",
+    "verif": [
+      "prothèse",
+      "FromSoftware",
+      "2019"
+    ]
+  },
+  {
+    "id": "jv-5-0270",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal dirige-t-on dans Stray, sorti en 2022 ?",
+    "choix": [
+      "Un corbeau",
+      "Un chien",
+      "Un renard",
+      "Un chat"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu se passe dans une ville peuplée de robots. Il a été créé à Montpellier par BlueTwelve Studio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stray",
+    "verif": [
+      "chat",
+      "BlueTwelve",
+      "robots",
+      "Montpellier"
+    ]
+  },
+  {
+    "id": "jv-5-0271",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que doit-on faire sur l'île de The Witness, un jeu de Jonathan Blow ?",
+    "choix": [
+      "Dresser des animaux",
+      "Tracer des lignes sur des panneaux",
+      "Interroger des témoins",
+      "Construire un bateau"
+    ],
+    "reponse": 1,
+    "explication": "L'île compte plusieurs centaines d'énigmes. Aucun texte n'explique les règles, on les comprend en observant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Witness_(jeu_vid%C3%A9o,_2016)",
+    "verif": [
+      "Blow",
+      "panneaux",
+      "île"
+    ]
+  },
+  {
+    "id": "jv-5-0272",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel moyen de transport dirige-t-on dans Spiritfarer, un jeu de 2020 du studio québécois Thunder Lotus ?",
+    "choix": [
+      "Une caravane",
+      "Un bateau",
+      "Un dirigeable",
+      "Un train"
+    ],
+    "reponse": 1,
+    "explication": "L'héroïne, Stella, prend la suite de Charon. Elle recueille des esprits et prend soin d'eux avant leur départ vers l'au-delà.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spiritfarer",
+    "verif": [
+      "Thunder Lotus",
+      "Stella",
+      "Charon"
+    ]
+  },
+  {
+    "id": "jv-5-0273",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exerce Andreas Maler, le héros de Pentiment, dans la Bavière du XVIe siècle ?",
+    "choix": [
+      "Forgeron",
+      "Médecin",
+      "Marchand",
+      "Artiste"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu d'Obsidian, sorti en 2022, imite les manuscrits enluminés et les gravures de l'époque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pentiment",
+    "verif": [
+      "Obsidian",
+      "Bavière",
+      "artiste"
+    ]
+  },
+  {
+    "id": "jv-5-0274",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que sont les deux héros de la série Ratchet and Clank ?",
+    "choix": [
+      "Un Lombax et un robot",
+      "Un dragon et une libellule",
+      "Un renard et un oiseau",
+      "Un loup et un raton laveur"
+    ],
+    "reponse": 0,
+    "explication": "La série est l'œuvre du studio Insomniac Games. Elle est connue pour ses armes farfelues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ratchet_and_Clank",
+    "verif": [
+      "Lombax",
+      "robot",
+      "Insomniac"
+    ]
+  },
+  {
+    "id": "jv-5-0275",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ressource les camps se disputent-ils dans le premier Command & Conquer, sorti en 1995 ?",
+    "choix": [
+      "L'épice",
+      "Le tiberium",
+      "Le mithril",
+      "Le vespène"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu est de Westwood Studios, déjà auteur de Dune II. Deux camps s'y opposent : le GDI et la confrérie du Nod.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Command_and_Conquer",
+    "verif": [
+      "tiberium",
+      "Westwood",
+      "Nod"
+    ]
+  },
+  {
+    "id": "jv-5-0276",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle console est sorti GoldenEye 007, développé par Rare, en 1997 ?",
+    "choix": [
+      "La Nintendo 64",
+      "La Dreamcast",
+      "La PlayStation",
+      "La Saturn"
+    ],
+    "reponse": 0,
+    "explication": "Son mode à quatre joueurs sur écran partagé a beaucoup compté dans son succès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/GoldenEye_007",
+    "verif": [
+      "Nintendo 64",
+      "Rare",
+      "1997"
+    ]
+  },
+  {
+    "id": "jv-5-0277",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que font les héros de Jet Set Radio, un jeu de Sega de l'an 2000 ?",
+    "choix": [
+      "Ils taguent la ville en rollers",
+      "Ils courent sur des toits à cheval",
+      "Ils pilotent des avions",
+      "Ils animent une radio pirate en mer"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu a popularisé le rendu façon dessin animé, ou cel-shading.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jet_Set_Radio",
+    "verif": [
+      "roller",
+      "graffiti",
+      "cel"
+    ]
+  },
+  {
+    "id": "jv-5-0278",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier du vrai docteur Kawashima, vedette d'un jeu d'entraînement cérébral de la Nintendo DS ?",
+    "choix": [
+      "Pédiatre",
+      "Chercheur en neurosciences",
+      "Acteur",
+      "Dentiste"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu calcule un « âge cérébral » avec des exercices de calcul, de mémoire et de lecture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ryuta_Kawashima",
+    "verif": [
+      "Kawashima",
+      "neuro"
+    ]
+  },
+  {
+    "id": "jv-5-0279",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a composé la musique de Secret of Mana, sorti en 1993 sur Super Nintendo ?",
+    "choix": [
+      "Koji Kondo",
+      "Hiroki Kikuta",
+      "Michiru Yamane",
+      "Yoko Shimomura"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu permettait de jouer à trois en même temps, ce qui était rare pour un jeu de rôle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Secret_of_Mana",
+    "verif": [
+      "Kikuta",
+      "1993",
+      "trois"
+    ]
+  },
+  {
+    "id": "jv-5-0280",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que faut-il protéger dans Defender, un jeu d'arcade de Williams de 1981 ?",
+    "choix": [
+      "Des réserves d'or",
+      "Une princesse",
+      "Des œufs de dragon",
+      "Des humains enlevés par des extraterrestres"
+    ],
+    "reponse": 3,
+    "explication": "Il a été créé par Eugene Jarvis. Un radar montre ce qui se passe hors de l'écran.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Defender_(jeu_vid%C3%A9o,_1981)",
+    "verif": [
+      "Jarvis",
+      "Williams",
+      "humains"
+    ]
+  },
+  {
+    "id": "jv-5-0281",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exerce-t-on dans Paperboy, un jeu d'arcade d'Atari de 1984 ?",
+    "choix": [
+      "Livreur de journaux",
+      "Facteur",
+      "Éboueur",
+      "Laveur de vitres"
+    ],
+    "reponse": 0,
+    "explication": "La borne d'origine se jouait avec un guidon de vélo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paperboy",
+    "verif": [
+      "journaux",
+      "guidon",
+      "Atari"
+    ]
+  },
+  {
+    "id": "jv-5-0282",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel ordinateur Dungeon Master est-il d'abord sorti, en 1987 ?",
+    "choix": [
+      "Le Commodore 64",
+      "L'Atari ST",
+      "L'Apple II",
+      "Le ZX Spectrum"
+    ],
+    "reponse": 1,
+    "explication": "Son action en temps réel et en vue à la première personne a marqué le jeu de rôle. Il a été la meilleure vente de cette machine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dungeon_Master",
+    "verif": [
+      "Atari ST",
+      "1987",
+      "temps réel"
+    ]
+  },
+  {
+    "id": "jv-5-0283",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux sont les deux enquêteurs de Sam & Max ?",
+    "choix": [
+      "Un ours et un renard",
+      "Un chat et une souris",
+      "Un canard et un cochon",
+      "Un chien et un lapin"
+    ],
+    "reponse": 3,
+    "explication": "Ils viennent d'une bande dessinée de Steve Purcell. Leur premier jeu est sorti chez LucasArts en 1993.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sam_and_Max_Hit_the_Road",
+    "verif": [
+      "chien",
+      "lapin",
+      "Purcell",
+      "1993"
+    ]
+  },
+  {
+    "id": "jv-5-0284",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que guide-t-on dans Marble Madness, un jeu d'arcade d'Atari de 1984 ?",
+    "choix": [
+      "Une toupie",
+      "Un skateur",
+      "Un ballon de plage",
+      "Une bille"
+    ],
+    "reponse": 3,
+    "explication": "Son créateur, Mark Cerny, était encore adolescent. Il a plus tard dirigé la conception de la PlayStation 4.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marble_Madness",
+    "verif": [
+      "bille",
+      "Cerny",
+      "1984"
+    ]
+  },
+  {
+    "id": "jv-5-0285",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Avant Sonic, le personnage d'Alex Kidd a servi de mascotte à Sega.",
+    "reponse": true,
+    "explication": "Une aventure d'Alex Kidd était même incluse dans la mémoire de certaines Master System.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alex_Kidd",
+    "verif": [
+      "mascotte",
+      "Master System",
+      "Sonic"
+    ]
+  },
+  {
+    "id": "jv-5-0286",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La console Neo-Geo a été créée par Nintendo.",
+    "reponse": false,
+    "explication": "Elle a été lancée par SNK en 1990. Ses jeux étaient très proches de ceux des salles d'arcade, mais très chers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neo-Geo_AES",
+    "verif": [
+      "SNK",
+      "1990",
+      "arcade"
+    ]
+  },
+  {
+    "id": "jv-5-0287",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans Vib-Ribbon, sorti en 1999 sur PlayStation, un lapin marche sur une ligne qui suit la musique. De quel support pouvait-on charger ses propres morceaux ?",
+    "reponse": "CD",
+    "variantes": [
+      "un CD",
+      "CD audio",
+      "un CD audio",
+      "disque compact",
+      "compact disc",
+      "ses CD"
+    ],
+    "explication": "Le jeu tenait dans la mémoire de la console, ce qui permettait de changer de disque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vib-Ribbon",
+    "verif": [
+      "CD",
+      "lapin",
+      "1999"
+    ]
   }
 ]

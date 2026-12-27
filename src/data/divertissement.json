@@ -9399,5 +9399,468 @@
       "New York City Ballet",
       "1948"
     ]
+  },
+  {
+    "id": "div-5-0281",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a couvert de fresques la chapelle des Scrovegni, à Padoue, vers 1305 ?",
+    "choix": [
+      "Masaccio",
+      "Cimabue",
+      "Fra Angelico",
+      "Giotto"
+    ],
+    "reponse": 3,
+    "explication": "Il y raconte notamment la vie de la Vierge et celle du Christ, sous une voûte bleue semée d'étoiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chapelle_des_Scrovegni",
+    "verif": [
+      "Giotto",
+      "Padoue",
+      "1305"
+    ]
+  },
+  {
+    "id": "div-5-0282",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi sont composés les plus célèbres portraits de Giuseppe Arcimboldo ?",
+    "choix": [
+      "De papiers découpés",
+      "De fruits, de fleurs et de légumes",
+      "De petits morceaux de verre",
+      "De lettres et de chiffres"
+    ],
+    "reponse": 1,
+    "explication": "Ce peintre milanais du XVIe siècle travaillait pour la cour des Habsbourg. Il a peint une célèbre série des Saisons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giuseppe_Arcimboldo",
+    "verif": [
+      "fruits",
+      "Habsbourg",
+      "Saisons"
+    ]
+  },
+  {
+    "id": "div-5-0283",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui franchit un pont dans Pluie, Vapeur et Vitesse, un tableau de Turner de 1844 ?",
+    "choix": [
+      "Un train",
+      "Une diligence",
+      "Un troupeau",
+      "Une armée"
+    ],
+    "reponse": 0,
+    "explication": "Un lièvre, à peine visible, court devant la locomotive. Le tableau est à la National Gallery de Londres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pluie,_Vapeur_et_Vitesse",
+    "verif": [
+      "1844",
+      "National Gallery",
+      "lièvre"
+    ]
+  },
+  {
+    "id": "div-5-0284",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sujets ont rendu célèbre la peintre française Rosa Bonheur au XIXe siècle ?",
+    "choix": [
+      "Les batailles navales",
+      "Les portraits de rois",
+      "Les animaux",
+      "Les natures mortes"
+    ],
+    "reponse": 2,
+    "explication": "Son grand tableau Le Marché aux chevaux est exposé à New York. Elle fut la première femme artiste à recevoir la Légion d'honneur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rosa_Bonheur",
+    "verif": [
+      "animal",
+      "Marché aux chevaux",
+      "Légion d'honneur"
+    ]
+  },
+  {
+    "id": "div-5-0285",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a fondé l'école du Bauhaus à Weimar, en 1919 ?",
+    "choix": [
+      "Adolf Loos",
+      "Walter Gropius",
+      "Alvar Aalto",
+      "Le Corbusier"
+    ],
+    "reponse": 1,
+    "explication": "L'école réunissait architecture, art et artisanat. Paul Klee et Kandinsky y ont enseigné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bauhaus",
+    "verif": [
+      "Gropius",
+      "1919",
+      "Weimar",
+      "Klee"
+    ]
+  },
+  {
+    "id": "div-5-0286",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville américaine se dresse la Gateway Arch, une arche d'acier de 192 mètres ?",
+    "choix": [
+      "Saint-Louis",
+      "Chicago",
+      "Denver",
+      "La Nouvelle-Orléans"
+    ],
+    "reponse": 0,
+    "explication": "Dessinée par Eero Saarinen, elle célèbre la conquête de l'Ouest. On peut monter au sommet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gateway_Arch",
+    "verif": [
+      "Saarinen",
+      "Saint-Louis",
+      "192"
+    ]
+  },
+  {
+    "id": "div-5-0287",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a dessiné le bâtiment en zigzag du Musée juif de Berlin, ouvert en 2001 ?",
+    "choix": [
+      "Norman Foster",
+      "Peter Zumthor",
+      "Daniel Libeskind",
+      "Santiago Calatrava"
+    ],
+    "reponse": 2,
+    "explication": "Des espaces vides traversent le bâtiment pour évoquer l'absence. Ses façades sont couvertes de zinc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_juif_de_Berlin",
+    "verif": [
+      "Libeskind",
+      "2001",
+      "zinc"
+    ]
+  },
+  {
+    "id": "div-5-0288",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se passe l'opéra Cavalleria rusticana, de Pietro Mascagni ?",
+    "choix": [
+      "À Venise",
+      "En Toscane",
+      "En Sardaigne",
+      "En Sicile"
+    ],
+    "reponse": 3,
+    "explication": "Cet opéra en un acte fut créé à Rome en 1890. On le joue souvent dans la même soirée que Pagliacci, de Leoncavallo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cavalleria_rusticana",
+    "verif": [
+      "Sicile",
+      "1890",
+      "Mascagni"
+    ]
+  },
+  {
+    "id": "div-5-0289",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment dansait l'Américaine Isadora Duncan, pionnière de la danse moderne ?",
+    "choix": [
+      "Avec des claquettes",
+      "Pieds nus, en tunique à la grecque",
+      "Masquée",
+      "Sur pointes, en tutu long"
+    ],
+    "reponse": 1,
+    "explication": "Elle s'inspirait des vases et des statues antiques et refusait les règles du ballet classique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Isadora_Duncan",
+    "verif": [
+      "pieds nus",
+      "grecque"
+    ]
+  },
+  {
+    "id": "div-5-0290",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Le Festin de Babette, Oscar du meilleur film étranger en 1988 ?",
+    "choix": [
+      "La Suède",
+      "La Belgique",
+      "La Hongrie",
+      "Le Danemark"
+    ],
+    "reponse": 3,
+    "explication": "Stéphane Audran y joue une cuisinière française réfugiée. Le film est tiré d'une nouvelle de Karen Blixen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Festin_de_Babette",
+    "verif": [
+      "Danemark",
+      "Audran",
+      "Blixen"
+    ]
+  },
+  {
+    "id": "div-5-0291",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle actrice chante Le Tourbillon dans Jules et Jim, de François Truffaut ?",
+    "choix": [
+      "Catherine Deneuve",
+      "Jeanne Moreau",
+      "Anna Karina",
+      "Brigitte Bardot"
+    ],
+    "reponse": 1,
+    "explication": "Le film, sorti en 1962, adapte un roman de Henri-Pierre Roché.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jules_et_Jim_(film)",
+    "verif": [
+      "Moreau",
+      "Tourbillon",
+      "Roché"
+    ]
+  },
+  {
+    "id": "div-5-0292",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville les anges des Ailes du désir, de Wim Wenders, écoutent-ils les pensées des habitants ?",
+    "choix": [
+      "Vienne",
+      "Berlin",
+      "Hambourg",
+      "Munich"
+    ],
+    "reponse": 1,
+    "explication": "L'un d'eux veut devenir humain par amour pour une trapéziste. Le film passe du noir et blanc à la couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Ailes_du_d%C3%A9sir",
+    "verif": [
+      "Berlin",
+      "ange",
+      "trapéziste"
+    ]
+  },
+  {
+    "id": "div-5-0293",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel exploit fou accomplit le héros de Fitzcarraldo, un film de Werner Herzog ?",
+    "choix": [
+      "Bâtir une pyramide",
+      "Voler au-dessus des Andes en ballon",
+      "Traverser l'Atlantique à la rame",
+      "Faire passer un bateau par-dessus une colline"
+    ],
+    "reponse": 3,
+    "explication": "Il veut construire un opéra en pleine Amazonie. Le réalisateur a vraiment fait hisser un bateau, sans trucage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fitzcarraldo",
+    "verif": [
+      "bateau",
+      "opéra",
+      "Herzog"
+    ]
+  },
+  {
+    "id": "div-5-0294",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste mauritanien a réalisé Timbuktu, César du meilleur film en 2015 ?",
+    "choix": [
+      "Ousmane Sembène",
+      "Abderrahmane Sissako",
+      "Mahamat-Saleh Haroun",
+      "Souleymane Cissé"
+    ],
+    "reponse": 1,
+    "explication": "Le film a reçu sept César cette année-là. Une partie de football jouée sans ballon est restée célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Timbuktu_(film)",
+    "verif": [
+      "Sissako",
+      "César"
+    ]
+  },
+  {
+    "id": "div-5-0295",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle série de Peyo les Schtroumpfs sont-ils apparus pour la première fois, en 1958 ?",
+    "choix": [
+      "Johan et Pirlouit",
+      "Poussy",
+      "Benoît Brisefer",
+      "Spirou et Fantasio"
+    ],
+    "reponse": 0,
+    "explication": "C'était dans une histoire intitulée La Flûte à six trous, devenue La Flûte à six schtroumpfs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Schtroumpfs",
+    "verif": [
+      "Johan et Pirlouit",
+      "1958",
+      "La Flûte à six"
+    ]
+  },
+  {
+    "id": "div-5-0296",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a créé la bande dessinée Adèle Blanc-Sec, dont l'héroïne enquête dans le Paris d'avant 1914 ?",
+    "choix": [
+      "Enki Bilal",
+      "André Juillard",
+      "Christophe Blain",
+      "Jacques Tardi"
+    ],
+    "reponse": 3,
+    "explication": "Les premiers albums sont parus en 1976. Luc Besson en a tiré un film en 2010.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aventures_extraordinaires_d'Ad%C3%A8le_Blanc-Sec",
+    "verif": [
+      "Tardi",
+      "1976",
+      "Besson"
+    ]
+  },
+  {
+    "id": "div-5-0297",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit le scénario de la bande dessinée Watchmen, dessinée par Dave Gibbons ?",
+    "choix": [
+      "Alan Moore",
+      "Neil Gaiman",
+      "Frank Miller",
+      "Stan Lee"
+    ],
+    "reponse": 0,
+    "explication": "Son symbole est un badge jaune au sourire taché. Elle parut en douze numéros chez DC Comics en 1986 et 1987.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Watchmen",
+    "verif": [
+      "Moore",
+      "Gibbons",
+      "1986"
+    ]
+  },
+  {
+    "id": "div-5-0298",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit Andy Warhol a-t-il dessiné pour la pochette du premier album du Velvet Underground ?",
+    "choix": [
+      "Une pomme",
+      "Une orange",
+      "Une banane",
+      "Une cerise"
+    ],
+    "reponse": 2,
+    "explication": "Sur les premiers exemplaires, on pouvait décoller la peau. L'album date de 1967.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Velvet_Underground_and_Nico",
+    "verif": [
+      "banane",
+      "Warhol",
+      "1967"
+    ]
+  },
+  {
+    "id": "div-5-0299",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment joue-t-on du thérémine, un instrument électronique inventé en Russie vers 1920 ?",
+    "choix": [
+      "En frottant une corde avec un archet",
+      "En soufflant dans un tube",
+      "En frappant des lames de métal",
+      "En bougeant les mains sans le toucher"
+    ],
+    "reponse": 3,
+    "explication": "Une main règle la hauteur du son, l'autre le volume. Il porte le nom francisé de son inventeur, Lev Termen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A9mine",
+    "verif": [
+      "antenne",
+      "mains"
+    ]
+  },
+  {
+    "id": "div-5-0300",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle chanson brésilienne d'Antônio Carlos Jobim parle d'une passante d'une plage de Rio : « The Girl from … » ?",
+    "reponse": "Ipanema",
+    "explication": "Elle est devenue le plus grand succès mondial de la bossa nova, dans une version de 1964 chantée en partie par Astrud Gilberto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Girl_from_Ipanema",
+    "verif": [
+      "Ipanema",
+      "Jobim",
+      "Gilberto"
+    ]
+  },
+  {
+    "id": "div-5-0301",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Pablo Picasso a peint Guernica pour le pavillon espagnol de l'Exposition de Paris de 1937.",
+    "reponse": true,
+    "explication": "Le tableau est resté longtemps à New York. Il n'est arrivé en Espagne qu'en 1981, après le retour de la démocratie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guernica_(Picasso)",
+    "verif": [
+      "1937",
+      "pavillon",
+      "1981"
+    ]
+  },
+  {
+    "id": "div-5-0302",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le kathakali est une forme de théâtre dansé née dans le sud de l'Inde.",
+    "reponse": true,
+    "explication": "Il vient du Kerala. Les acteurs portent des maquillages très colorés et racontent des épisodes du Mahabharata et du Ramayana.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kathakali",
+    "verif": [
+      "Kerala",
+      "maquillage"
+    ]
   }
 ]

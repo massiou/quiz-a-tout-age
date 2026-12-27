@@ -10376,5 +10376,470 @@
       "ailes",
       "éclairs"
     ]
+  },
+  {
+    "id": "myt-5-0293",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel talent Autolycos, grand-père d'Ulysse, avait-il reçu de son père Hermès ?",
+    "choix": [
+      "Guérir les blessures",
+      "Voler sans se faire prendre",
+      "Voir dans la nuit",
+      "Prédire les tempêtes"
+    ],
+    "reponse": 1,
+    "explication": "C'est lui qui choisit le nom d'Ulysse. Sisyphe finit par le démasquer en marquant les sabots de ses bêtes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Autolycos_(mythologie)",
+    "verif": [
+      "Ulysse",
+      "Hermès",
+      "vol",
+      "Sisyphe"
+    ]
+  },
+  {
+    "id": "myt-5-0294",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par quelle ruse Palamède prouve-t-il qu'Ulysse fait semblant d'être fou pour ne pas aller à Troie ?",
+    "choix": [
+      "Il pose le petit Télémaque devant sa charrue",
+      "Il met le feu à son navire",
+      "Il lui annonce la mort de Pénélope",
+      "Il lui vole son arc"
+    ],
+    "reponse": 0,
+    "explication": "Ulysse évite l'enfant et se trahit. On attribuait aussi à Palamède l'invention de plusieurs lettres et du jeu de dés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9maque",
+    "verif": [
+      "Télémaque",
+      "Ulysse",
+      "charrue"
+    ]
+  },
+  {
+    "id": "myt-5-0295",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel couple Astyanax est-il le fils, dans L'Iliade ?",
+    "choix": [
+      "Priam et Hécube",
+      "Ulysse et Pénélope",
+      "Hector et Andromaque",
+      "Pâris et Hélène"
+    ],
+    "reponse": 2,
+    "explication": "Le petit prend peur devant le casque à crinière de son père, qui l'enlève en riant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Astyanax",
+    "verif": [
+      "Hector",
+      "Andromaque",
+      "casque"
+    ]
+  },
+  {
+    "id": "myt-5-0296",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quel animal la nymphe Callisto est-elle changée avant de rejoindre le ciel ?",
+    "choix": [
+      "Une louve",
+      "Une biche",
+      "Un aigle",
+      "Une ourse"
+    ],
+    "reponse": 3,
+    "explication": "Zeus en fit la constellation de la Grande Ourse. Un satellite de Jupiter porte aussi son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Callisto_(mythologie)",
+    "verif": [
+      "ourse",
+      "Grande Ourse"
+    ]
+  },
+  {
+    "id": "myt-5-0297",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle reine de Lydie Héraclès dut-il filer la laine, habillé en femme ?",
+    "choix": [
+      "Déjanire",
+      "Omphale",
+      "Sémiramis",
+      "Hippolyte"
+    ],
+    "reponse": 1,
+    "explication": "Il était son esclave en punition d'un meurtre. Pendant ce temps, elle portait la peau du lion de Némée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Omphale",
+    "verif": [
+      "Lydie",
+      "Héraclès",
+      "peau"
+    ]
+  },
+  {
+    "id": "myt-5-0298",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'était-il prédit à celui qui dénouerait le nœud gordien ?",
+    "choix": [
+      "Il deviendrait le maître de l'Asie",
+      "Il parlerait aux dieux",
+      "Il vivrait cent ans",
+      "Il trouverait la Toison d'or"
+    ],
+    "reponse": 0,
+    "explication": "D'après la légende, Alexandre le Grand le trancha d'un coup d'épée en 333 av. J.-C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C5%93ud_gordien",
+    "verif": [
+      "Asie",
+      "Alexandre",
+      "333"
+    ]
+  },
+  {
+    "id": "myt-5-0299",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel roi de Rome la Sibylle aurait-elle vendu les Livres sibyllins, après en avoir brûlé une partie ?",
+    "choix": [
+      "Romulus",
+      "Numa Pompilius",
+      "Tarquin",
+      "Ancus Marcius"
+    ],
+    "reponse": 2,
+    "explication": "À chaque refus du roi, elle brûlait trois livres et demandait le même prix. Les Romains consultaient les livres restants en cas de crise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Livres_sibyllins",
+    "verif": [
+      "Tarquin",
+      "Sibylle"
+    ]
+  },
+  {
+    "id": "myt-5-0300",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal aux soies d'or, forgé par des nains, tire le char du dieu nordique Freyr ?",
+    "choix": [
+      "Le sanglier Gullinbursti",
+      "Le cheval Gullfaxi",
+      "Le bouc Tanngnjóstr",
+      "Le loup Geri"
+    ],
+    "reponse": 0,
+    "explication": "Freyr est le frère jumeau de Freyja et un dieu de la fertilité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gullinbursti",
+    "verif": [
+      "Gullinbursti",
+      "sanglier",
+      "soies"
+    ]
+  },
+  {
+    "id": "myt-5-0301",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait la déesse nordique Sigyn pour soulager Loki, enchaîné sous un serpent ?",
+    "choix": [
+      "Elle endort le serpent en chantant",
+      "Elle recueille le venin dans une coupe",
+      "Elle coupe ses liens chaque nuit",
+      "Elle le change en saumon"
+    ],
+    "reponse": 1,
+    "explication": "Quand elle va vider le récipient, le venin tombe sur Loki et ses secousses font trembler la terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sigyn",
+    "verif": [
+      "venin",
+      "Loki",
+      "serpent"
+    ]
+  },
+  {
+    "id": "myt-5-0302",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Seshat était-elle la déesse dans l'Égypte ancienne ?",
+    "choix": [
+      "De la chasse",
+      "De la bière",
+      "De l'écriture",
+      "Des serpents"
+    ],
+    "reponse": 2,
+    "explication": "On la représente vêtue d'une peau de panthère. Elle aidait aussi le pharaon à tracer les plans des temples.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Seshat",
+    "verif": [
+      "écriture",
+      "panthère"
+    ]
+  },
+  {
+    "id": "myt-5-0303",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que contenaient les vases canopes, dans les tombes égyptiennes ?",
+    "choix": [
+      "Des grains de blé",
+      "Les organes du défunt",
+      "Des parfums",
+      "Des cendres"
+    ],
+    "reponse": 1,
+    "explication": "Quatre dieux, les fils d'Horus, les protégeaient. Chacun avait une tête différente : homme, singe, chacal et faucon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vase_canope",
+    "verif": [
+      "viscères",
+      "Horus",
+      "faucon"
+    ]
+  },
+  {
+    "id": "myt-5-0304",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal est Nandi, la monture du dieu hindou Shiva ?",
+    "choix": [
+      "Un taureau",
+      "Un éléphant",
+      "Un tigre",
+      "Un aigle"
+    ],
+    "reponse": 0,
+    "explication": "Sa statue est souvent placée face au sanctuaire, tournée vers le dieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nandi_(mythologie)",
+    "verif": [
+      "taureau",
+      "Shiva",
+      "monture"
+    ]
+  },
+  {
+    "id": "myt-5-0305",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel dieu Karna, héros tragique du Mahabharata, est-il le fils ?",
+    "choix": [
+      "Indra, la foudre",
+      "Vayu, le vent",
+      "Surya, le Soleil",
+      "Yama, la mort"
+    ],
+    "reponse": 2,
+    "explication": "Il est né avec une armure collée au corps. Il combat ses propres demi-frères, les Pandava.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karna",
+    "verif": [
+      "Surya",
+      "Pandava"
+    ]
+  },
+  {
+    "id": "myt-5-0306",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui se retrouve une seule fois par an, d'après la légende de la fête japonaise de Tanabata ?",
+    "choix": [
+      "Deux dragons jumeaux",
+      "Un pêcheur et une tortue",
+      "Deux amants séparés par la Voie lactée",
+      "Le Soleil et la Lune"
+    ],
+    "reponse": 2,
+    "explication": "On accroche ce jour-là des vœux écrits sur des papiers colorés à des bambous. La légende vient de Chine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tanabata",
+    "verif": [
+      "Voie lactée",
+      "bambou"
+    ]
+  },
+  {
+    "id": "myt-5-0307",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où le vieux coupeur du conte japonais trouve-t-il la minuscule princesse Kaguya ?",
+    "choix": [
+      "Dans une pêche",
+      "Dans une tige de bambou",
+      "Dans une perle",
+      "Dans un nid de grue"
+    ],
+    "reponse": 1,
+    "explication": "Elle vient en fait de la Lune, où elle finit par retourner. Le studio Ghibli en a fait un film en 2013.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kaguya-hime",
+    "verif": [
+      "bambou",
+      "Lune"
+    ]
+  },
+  {
+    "id": "myt-5-0308",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne le qilin, dans la mythologie chinoise ?",
+    "choix": [
+      "Une épée magique",
+      "Un esprit des eaux",
+      "Un animal fabuleux de bon augure",
+      "Une montagne sacrée"
+    ],
+    "reponse": 2,
+    "explication": "Son apparition annonce la naissance ou la mort d'un sage. Au Japon, il s'appelle kirin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Qilin",
+    "verif": [
+      "Kirin",
+      "sage",
+      "corne"
+    ]
+  },
+  {
+    "id": "myt-5-0309",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Pazuzu était-il le roi, dans la mythologie mésopotamienne ?",
+    "choix": [
+      "Des étoiles",
+      "Des démons du vent",
+      "Des poissons",
+      "Des scribes"
+    ],
+    "reponse": 1,
+    "explication": "Ses amulettes protégeaient pourtant les mères et les bébés contre une autre démone, Lamashtu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pazuzu",
+    "verif": [
+      "vent",
+      "Lamashtu",
+      "amulettes"
+    ]
+  },
+  {
+    "id": "myt-5-0310",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal est associé à Rhiannon, héroïne galloise du Mabinogion ?",
+    "choix": [
+      "Le cheval",
+      "Le corbeau",
+      "Le saumon",
+      "Le cerf"
+    ],
+    "reponse": 0,
+    "explication": "Elle apparaît sur une monture que personne ne peut rattraper. On la rapproche souvent de la déesse gauloise Epona.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhiannon",
+    "verif": [
+      "Mabinogi",
+      "cheval",
+      "Epona"
+    ]
+  },
+  {
+    "id": "myt-5-0311",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel animal la reine Medb veut-elle s'emparer dans la Razzia des vaches de Cooley ?",
+    "choix": [
+      "D'un cheval blanc",
+      "D'un sanglier géant",
+      "D'un taureau brun",
+      "D'un cerf d'or"
+    ],
+    "reponse": 2,
+    "explication": "Le jeune héros Cúchulainn défend presque seul la province d'Ulster. C'est le grand récit épique de l'Irlande ancienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Razzia_des_vaches_de_Cooley",
+    "verif": [
+      "Medb",
+      "Ulster",
+      "taureau",
+      "Cúchulainn"
+    ]
+  },
+  {
+    "id": "myt-5-0312",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans le folklore slave, le leshy est l'esprit de la forêt.",
+    "reponse": true,
+    "explication": "Il peut changer de taille à volonté et égarer les voyageurs. Il protège les animaux sauvages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leshy",
+    "verif": [
+      "forêt",
+      "gardien"
+    ]
+  },
+  {
+    "id": "myt-5-0313",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le cyclope Polyphème est le fils de Zeus.",
+    "reponse": false,
+    "explication": "Il est le fils de Poséidon et de la nymphe Thoosa. C'est pour le venger que Poséidon s'acharne sur Ulysse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polyph%C3%A8me",
+    "verif": [
+      "Poséidon",
+      "Thoosa",
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-5-0314",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle créature affamée des légendes algonquiennes hante les forêts du Canada en hiver ?",
+    "reponse": "wendigo",
+    "variantes": [
+      "windigo",
+      "le wendigo",
+      "le windigo"
+    ],
+    "explication": "Plus il mange, plus il grandit, si bien qu'il a toujours faim. Il servait à mettre en garde contre l'avidité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wendigo",
+    "verif": [
+      "algonqui",
+      "Canada"
+    ]
   }
 ]

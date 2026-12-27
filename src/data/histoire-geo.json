@@ -10883,5 +10883,491 @@
       "courants",
       "algues"
     ]
+  },
+  {
+    "id": "geo-5-0303",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel stratège athénien attira la flotte perse dans le détroit de Salamine en 480 av. J.-C. ?",
+    "choix": [
+      "Thémistocle",
+      "Alcibiade",
+      "Périclès",
+      "Miltiade"
+    ],
+    "reponse": 0,
+    "explication": "Le roi Xerxès Ier regardait la bataille depuis la côte. La victoire grecque a marqué un tournant des guerres médiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Salamine",
+    "verif": [
+      "Thémistocle",
+      "480",
+      "Xerxès"
+    ]
+  },
+  {
+    "id": "geo-5-0304",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel territoire le Danemark cède-t-il au roi de Suède par le traité de Kiel, en 1814 ?",
+    "choix": [
+      "La Finlande",
+      "La Norvège",
+      "Le Groenland",
+      "L'Islande"
+    ],
+    "reponse": 1,
+    "explication": "Le Danemark garda l'Islande, le Groenland et les îles Féroé, pourtant liés à la Norvège depuis le Moyen Âge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Kiel",
+    "verif": [
+      "Norvège",
+      "1814",
+      "Islande"
+    ]
+  },
+  {
+    "id": "geo-5-0305",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle armée arrête l'avancée des Mongols en 1260 à Aïn Djalout, en Palestine ?",
+    "choix": [
+      "Les Ottomans",
+      "Les Templiers",
+      "Les Byzantins",
+      "Les Mamelouks"
+    ],
+    "reponse": 3,
+    "explication": "L'armée venue d'Égypte était menée par le sultan Qutuz et par Baybars, qui prit ensuite le pouvoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'A%C3%AFn_Djalout",
+    "verif": [
+      "Mamelouks",
+      "1260",
+      "Baybars"
+    ]
+  },
+  {
+    "id": "geo-5-0306",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui remporte en 1600 la bataille de Sekigahara, qui décide du sort du Japon ?",
+    "choix": [
+      "Oda Nobunaga",
+      "Takeda Shingen",
+      "Toyotomi Hideyoshi",
+      "Tokugawa Ieyasu"
+    ],
+    "reponse": 3,
+    "explication": "Trois ans plus tard, le vainqueur devint shogun. Sa famille gouverna le pays pendant plus de 250 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Sekigahara",
+    "verif": [
+      "Ieyasu",
+      "1600"
+    ]
+  },
+  {
+    "id": "geo-5-0307",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays actuel se dressent les pyramides de Méroé, ancienne capitale du royaume de Koush ?",
+    "choix": [
+      "Le Soudan",
+      "La Libye",
+      "L'Égypte",
+      "L'Éthiopie"
+    ],
+    "reponse": 0,
+    "explication": "Elles sont plus petites et plus pointues que celles de Gizeh, mais bien plus nombreuses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9ro%C3%A9",
+    "verif": [
+      "Soudan",
+      "Koush"
+    ]
+  },
+  {
+    "id": "geo-5-0308",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle partie de l'Asie s'étendait l'empire de Vijayanagara, fondé au XIVe siècle ?",
+    "choix": [
+      "Le plateau iranien",
+      "Le nord de la Chine",
+      "Le sud de l'Inde",
+      "L'île de Java"
+    ],
+    "reponse": 2,
+    "explication": "Les ruines de sa capitale, à Hampi, sont classées au patrimoine mondial de l'UNESCO.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Royaume_de_Vijayanagara",
+    "verif": [
+      "Inde du Sud",
+      "Hampi"
+    ]
+  },
+  {
+    "id": "geo-5-0309",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve Nan Madol, cité bâtie sur des îlots artificiels en basalte ?",
+    "choix": [
+      "Les États fédérés de Micronésie",
+      "Les Fidji",
+      "Les Tonga",
+      "Les Philippines"
+    ],
+    "reponse": 0,
+    "explication": "Elle se trouve au bord de l'île de Pohnpei. On la surnomme parfois la « Venise du Pacifique ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nan_Madol",
+    "verif": [
+      "Pohnpei",
+      "Micronésie",
+      "basalt"
+    ]
+  },
+  {
+    "id": "geo-5-0310",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peuple a bâti Chan Chan, immense cité de terre crue sur la côte du Pérou ?",
+    "choix": [
+      "Les Olmèques",
+      "Les Mayas",
+      "Les Chimús",
+      "Les Aztèques"
+    ],
+    "reponse": 2,
+    "explication": "Les Incas ont conquis le royaume chimú vers 1470. La cité est classée à l'UNESCO depuis 1986.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chan_Chan",
+    "verif": [
+      "Chim",
+      "Incas",
+      "1986"
+    ]
+  },
+  {
+    "id": "geo-5-0311",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel petit État du Pacifique Ngerulmud est-elle la capitale depuis 2006 ?",
+    "choix": [
+      "Les Tuvalu",
+      "Les Palaos",
+      "Les Samoa",
+      "Les Kiribati"
+    ],
+    "reponse": 1,
+    "explication": "Elle a remplacé Koror, bien plus peuplée. C'est l'une des capitales les moins peuplées du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ngerulmud",
+    "verif": [
+      "Palaos",
+      "Koror",
+      "2006"
+    ]
+  },
+  {
+    "id": "geo-5-0312",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cours d'eau sort du lac Tana, en Éthiopie ?",
+    "choix": [
+      "Le Nil Bleu",
+      "Le Congo",
+      "Le Nil Blanc",
+      "Le Niger"
+    ],
+    "reponse": 0,
+    "explication": "Le lac Tana est le plus grand du pays. Ses îles abritent d'anciens monastères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Tana",
+    "verif": [
+      "Nil Bleu",
+      "Éthiopie",
+      "monastères"
+    ]
+  },
+  {
+    "id": "geo-5-0313",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays sont séparés par le détroit de Palk ?",
+    "choix": [
+      "L'Indonésie et la Malaisie",
+      "L'Iran et Oman",
+      "L'Inde et le Sri Lanka",
+      "Le Japon et la Corée du Sud"
+    ],
+    "reponse": 2,
+    "explication": "Au sud s'étire le pont d'Adam, une chaîne de bancs de sable et de petites îles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Palk",
+    "verif": [
+      "Inde",
+      "Sri Lanka"
+    ]
+  },
+  {
+    "id": "geo-5-0314",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve arrose à la fois Cracovie et Varsovie ?",
+    "choix": [
+      "Le Dniepr",
+      "L'Elbe",
+      "La Vistule",
+      "L'Oder"
+    ],
+    "reponse": 2,
+    "explication": "C'est le plus long fleuve de Pologne. Il se jette dans la Baltique près de Gdańsk.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vistule",
+    "verif": [
+      "Cracovie",
+      "Varsovie",
+      "Baltique"
+    ]
+  },
+  {
+    "id": "geo-5-0315",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays appartient l'île de Sakhaline, dont le Japon a longtemps possédé la moitié sud ?",
+    "choix": [
+      "Les États-Unis",
+      "La Chine",
+      "La Russie",
+      "La Corée du Nord"
+    ],
+    "reponse": 2,
+    "explication": "La partie japonaise s'appelait Karafuto. Tchekhov a visité le bagne de l'île en 1890.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sakhaline",
+    "verif": [
+      "Karafuto",
+      "Tchekhov",
+      "Russie"
+    ]
+  },
+  {
+    "id": "geo-5-0316",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays l'île de Bioko, située au large du Cameroun, fait-elle partie ?",
+    "choix": [
+      "Sao Tomé-et-Principe",
+      "La Guinée équatoriale",
+      "Le Nigeria",
+      "Le Gabon"
+    ],
+    "reponse": 1,
+    "explication": "Elle porte la ville de Malabo. À l'époque coloniale, elle s'appelait Fernando Poo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bioko",
+    "verif": [
+      "Guinée équatoriale",
+      "Malabo",
+      "Fernando"
+    ]
+  },
+  {
+    "id": "geo-5-0317",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville le roi de Pologne Jean III Sobieski a-t-il secourue contre les Ottomans en 1683 ?",
+    "choix": [
+      "Prague",
+      "Vienne",
+      "Belgrade",
+      "Budapest"
+    ],
+    "reponse": 1,
+    "explication": "Il commandait l'armée de secours qui l'emporta à la bataille du Kahlenberg, sur une hauteur voisine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_III_Sobieski",
+    "verif": [
+      "Vienne",
+      "1683"
+    ]
+  },
+  {
+    "id": "geo-5-0318",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays Vigdís Finnbogadóttir a-t-elle présidé de 1980 à 1996 ?",
+    "choix": [
+      "L'Islande",
+      "L'Estonie",
+      "La Finlande",
+      "La Norvège"
+    ],
+    "reponse": 0,
+    "explication": "Elle fut la première femme du monde élue présidente de la République au suffrage universel direct.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vigd%C3%ADs_Finnbogad%C3%B3ttir",
+    "verif": [
+      "1980",
+      "1996",
+      "Islande"
+    ]
+  },
+  {
+    "id": "geo-5-0319",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel président donna au pays africain de Haute-Volta le nom de Burkina Faso, en 1984 ?",
+    "choix": [
+      "Félix Houphouët-Boigny",
+      "Modibo Keïta",
+      "Blaise Compaoré",
+      "Thomas Sankara"
+    ],
+    "reponse": 3,
+    "explication": "Le nouveau nom veut dire « pays des hommes intègres ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Sankara",
+    "verif": [
+      "1984",
+      "intègres"
+    ]
+  },
+  {
+    "id": "geo-5-0320",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi fit bâtir Château-Gaillard, la forteresse qui domine la Seine aux Andelys ?",
+    "choix": [
+      "Charles V",
+      "Saint Louis",
+      "Philippe Auguste",
+      "Richard Cœur de Lion"
+    ],
+    "reponse": 3,
+    "explication": "Elle devait protéger la Normandie. Philippe Auguste la prit dès 1204, après un long siège.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)",
+    "verif": [
+      "Richard",
+      "1204",
+      "Seine"
+    ]
+  },
+  {
+    "id": "geo-5-0321",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel type de monuments la ville éthiopienne de Lalibela est-elle célèbre ?",
+    "choix": [
+      "Des églises taillées dans la roche",
+      "Des pyramides à degrés",
+      "Des palais de corail",
+      "Des aqueducs romains"
+    ],
+    "reponse": 0,
+    "explication": "Onze églises monolithiques y ont été creusées. La plus connue, Saint-Georges, a la forme d'une croix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lalibela",
+    "verif": [
+      "églises",
+      "roc",
+      "Onze",
+      "Saint-Georges"
+    ]
+  },
+  {
+    "id": "geo-5-0322",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville naquit en 1332 l'historien Ibn Khaldoun, souvent vu comme un précurseur de la sociologie ?",
+    "choix": [
+      "Damas",
+      "Cordoue",
+      "Tunis",
+      "Tombouctou"
+    ],
+    "reponse": 2,
+    "explication": "Son œuvre la plus célèbre, la Muqaddima, sert d'introduction à son histoire universelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ibn_Khaldoun",
+    "verif": [
+      "Tunis",
+      "1332",
+      "Muqaddima"
+    ]
+  },
+  {
+    "id": "geo-5-0323",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Le mont Tahat, point culminant de l'Algérie, se trouve dans quel massif du Sahara ?",
+    "reponse": "Hoggar",
+    "variantes": [
+      "Le Hoggar",
+      "Ahaggar",
+      "L'Ahaggar",
+      "le massif du Hoggar"
+    ],
+    "explication": "Il dépasse 2 900 mètres. Tamanrasset est la grande ville la plus proche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tahat",
+    "verif": [
+      "Hoggar",
+      "Algérie"
+    ]
+  },
+  {
+    "id": "geo-5-0324",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le lac Vostok, en Antarctique, est caché sous des kilomètres de glace.",
+    "reponse": true,
+    "explication": "Il se trouve sous près de 4 000 mètres de glace. Il porte le nom de la base russe installée au-dessus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Vostok",
+    "verif": [
+      "glace",
+      "Antarctique"
+    ]
+  },
+  {
+    "id": "geo-5-0325",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La paix d'Augsbourg, signée en 1555, mettait fin à la guerre de Cent Ans.",
+    "reponse": false,
+    "explication": "Elle réglait la coexistence des catholiques et des luthériens dans le Saint-Empire : chaque prince choisissait la religion de son État.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paix_d'Augsbourg",
+    "verif": [
+      "1555",
+      "luthéri"
+    ]
   }
 ]

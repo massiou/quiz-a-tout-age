@@ -12583,5 +12583,498 @@
       "1958",
       "magnétique"
     ]
+  },
+  {
+    "id": "sci-5-0329",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient le village qui a donné son nom au strontium ?",
+    "choix": [
+      "La Suisse",
+      "La Norvège",
+      "L'Écosse",
+      "La Suède"
+    ],
+    "reponse": 2,
+    "explication": "Le minerai fut trouvé dans les mines de plomb de Strontian. Le strontium colore en rouge les feux d'artifice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Strontium",
+    "verif": [
+      "Strontian",
+      "Écosse",
+      "rouge"
+    ]
+  },
+  {
+    "id": "sci-5-0330",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le nom de l'indium, métal découvert en 1863 ?",
+    "choix": [
+      "De la raie indigo de son spectre",
+      "De l'Indiana",
+      "Du fleuve Indus",
+      "De l'Inde"
+    ],
+    "reponse": 0,
+    "explication": "On l'utilise surtout aujourd'hui dans les écrans tactiles et les écrans plats.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Indium",
+    "verif": [
+      "indigo",
+      "1863"
+    ]
+  },
+  {
+    "id": "sci-5-0331",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où l'einsteinium a-t-il été identifié pour la première fois, en 1952 ?",
+    "choix": [
+      "Dans une météorite",
+      "Dans une mine d'uranium",
+      "Dans l'atmosphère du Soleil",
+      "Dans les débris d'un essai de bombe H"
+    ],
+    "reponse": 3,
+    "explication": "L'essai s'appelait Ivy Mike et eut lieu dans le Pacifique. Le nom rend hommage à Albert Einstein.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Einsteinium",
+    "verif": [
+      "1952",
+      "thermonucléaire"
+    ]
+  },
+  {
+    "id": "sci-5-0332",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astre le Danois Ole Rømer observait-il quand il montra, en 1676, que la lumière a une vitesse finie ?",
+    "choix": [
+      "L'étoile Sirius",
+      "Titan, une lune de Saturne",
+      "Io, une lune de Jupiter",
+      "La Lune"
+    ],
+    "reponse": 2,
+    "explication": "Les éclipses de cette lune semblaient en avance ou en retard selon la distance entre la Terre et Jupiter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ole_Christensen_R%C3%B8mer",
+    "verif": [
+      "Io",
+      "Jupiter",
+      "1676"
+    ]
+  },
+  {
+    "id": "sci-5-0333",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que peut-on lire sur la tombe du physicien Ludwig Boltzmann, à Vienne ?",
+    "choix": [
+      "Le tableau des éléments",
+      "La formule de l'entropie S = k log W",
+      "La formule E = mc²",
+      "Une page de son journal"
+    ],
+    "reponse": 1,
+    "explication": "Cette formule relie l'entropie au nombre d'états possibles d'un système. Boltzmann défendait l'existence des atomes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ludwig_Boltzmann",
+    "verif": [
+      "Tombe de Boltzmann",
+      "entropie",
+      "Vienne"
+    ]
+  },
+  {
+    "id": "sci-5-0334",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle pièce Richard Feynman plongea-t-il dans l'eau glacée pour expliquer l'accident de la navette Challenger ?",
+    "choix": [
+      "Un câble électrique",
+      "Un boulon en titane",
+      "Un joint torique",
+      "Une tuile de protection"
+    ],
+    "reponse": 2,
+    "explication": "Le froid avait rendu les joints trop rigides. Feynman avait reçu le prix Nobel de physique en 1965.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Richard_Feynman",
+    "verif": [
+      "joint",
+      "Challenger",
+      "1965"
+    ]
+  },
+  {
+    "id": "sci-5-0335",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel satellite de Saturne le Néerlandais Christiaan Huygens a-t-il découvert en 1655 ?",
+    "choix": [
+      "Encelade",
+      "Rhéa",
+      "Titan",
+      "Hypérion"
+    ],
+    "reponse": 2,
+    "explication": "Il a aussi compris que Saturne est entourée d'un anneau et construit la première horloge à pendule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christiaan_Huygens",
+    "verif": [
+      "Titan",
+      "1655",
+      "pendule",
+      "anneau"
+    ]
+  },
+  {
+    "id": "sci-5-0336",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle science le savant arabe Ibn al-Haytham, ou Alhazen, a-t-il été un pionnier vers l'an 1000 ?",
+    "choix": [
+      "La chirurgie",
+      "La botanique",
+      "L'optique",
+      "La géologie"
+    ],
+    "reponse": 2,
+    "explication": "Il soutenait que l'œil reçoit la lumière au lieu d'en émettre. Son traité fut traduit en latin au Moyen Âge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ibn_al-Haytham",
+    "verif": [
+      "optique",
+      "latin"
+    ]
+  },
+  {
+    "id": "sci-5-0337",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle discipline Frederick Sanger a-t-il reçu deux prix Nobel, en 1958 et en 1980 ?",
+    "choix": [
+      "La chimie",
+      "La paix",
+      "La médecine",
+      "La physique"
+    ],
+    "reponse": 0,
+    "explication": "Il a établi la structure de l'insuline, puis une méthode pour lire l'ADN.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frederick_Sanger",
+    "verif": [
+      "1958",
+      "1980",
+      "insuline",
+      "chimie"
+    ]
+  },
+  {
+    "id": "sci-5-0338",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle découverte valut à l'Autrichien Karl Landsteiner le prix Nobel de médecine en 1930 ?",
+    "choix": [
+      "Les rayons X",
+      "Le vaccin contre la rage",
+      "La circulation du sang",
+      "Les groupes sanguins"
+    ],
+    "reponse": 3,
+    "explication": "Sa découverte, faite vers 1900, rendit les transfusions bien plus sûres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karl_Landsteiner",
+    "verif": [
+      "groupes sanguins",
+      "1930"
+    ]
+  },
+  {
+    "id": "sci-5-0339",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle idée la biologiste Lynn Margulis a-t-elle défendue sur l'origine des mitochondries ?",
+    "choix": [
+      "Elles sont arrivées par des météorites",
+      "Elles naissent dans le noyau",
+      "Ce sont d'anciennes bactéries intégrées à la cellule",
+      "Elles viennent de virus géants"
+    ],
+    "reponse": 2,
+    "explication": "Sa théorie, d'abord accueillie avec froideur, est aujourd'hui largement acceptée. Elle explique pourquoi les mitochondries ont leur propre ADN.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lynn_Margulis",
+    "verif": [
+      "mitochondries",
+      "bactéries",
+      "endosymbio"
+    ]
+  },
+  {
+    "id": "sci-5-0340",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel produit le chirurgien Joseph Lister désinfectait-il les plaies à partir des années 1860 ?",
+    "choix": [
+      "Le phénol",
+      "L'eau oxygénée",
+      "L'eau de Javel",
+      "Le vinaigre"
+    ],
+    "reponse": 0,
+    "explication": "Il s'appuyait sur les travaux de Pasteur sur les microbes. Les morts par infection après une opération ont fortement baissé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joseph_Lister",
+    "verif": [
+      "phénol",
+      "Pasteur"
+    ]
+  },
+  {
+    "id": "sci-5-0341",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi l'œil humain a-t-il une tache aveugle ?",
+    "choix": [
+      "Les larmes s'y accumulent",
+      "Le cristallin y est trop épais",
+      "Le nerf optique quitte la rétine à cet endroit",
+      "La pupille y fait de l'ombre"
+    ],
+    "reponse": 2,
+    "explication": "Cette zone ne contient aucun photorécepteur. Le cerveau comble le manque, si bien qu'on ne s'en aperçoit pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tache_aveugle",
+    "verif": [
+      "nerf optique",
+      "rétine",
+      "photorécepteur"
+    ]
+  },
+  {
+    "id": "sci-5-0342",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal se trouve au centre de la molécule de vitamine B12 ?",
+    "choix": [
+      "Le cobalt",
+      "Le fer",
+      "Le magnésium",
+      "Le cuivre"
+    ],
+    "reponse": 0,
+    "explication": "On l'appelle d'ailleurs aussi cobalamine. Les plantes n'en fabriquent pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitamine_B12",
+    "verif": [
+      "cobalt",
+      "cobalamine"
+    ]
+  },
+  {
+    "id": "sci-5-0343",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle planète la comète Shoemaker-Levy 9 s'est-elle écrasée en juillet 1994 ?",
+    "choix": [
+      "Saturne",
+      "Mars",
+      "Vénus",
+      "Jupiter"
+    ],
+    "reponse": 3,
+    "explication": "Elle s'était brisée en une vingtaine de morceaux. Les impacts ont laissé des taches sombres visibles pendant des mois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Com%C3%A8te_Shoemaker-Levy_9",
+    "verif": [
+      "Jupiter",
+      "1994",
+      "fragments"
+    ]
+  },
+  {
+    "id": "sci-5-0344",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle question simple pose le paradoxe d'Olbers ?",
+    "choix": [
+      "Pourquoi les planètes sont-elles rondes ?",
+      "Pourquoi la nuit est-elle noire ?",
+      "Pourquoi la Lune ne tombe-t-elle pas ?",
+      "Pourquoi le Soleil est-il jaune ?"
+    ],
+    "reponse": 1,
+    "explication": "Un univers infini, éternel et plein d'étoiles devrait avoir un ciel brillant. La réponse tient surtout à l'âge fini de l'Univers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradoxe_d'Olbers",
+    "verif": [
+      "nuit",
+      "Univers",
+      "âge"
+    ]
+  },
+  {
+    "id": "sci-5-0345",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a réussi l'engin Ingenuity sur Mars, en avril 2021 ?",
+    "choix": [
+      "Le premier retour d'échantillons",
+      "La première photo en couleur",
+      "Le premier forage profond",
+      "Le premier vol motorisé sur une autre planète"
+    ],
+    "reponse": 3,
+    "explication": "Ce petit hélicoptère avait voyagé avec l'astromobile Perseverance. Prévu pour cinq vols, il en a fait 72.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ingenuity_(h%C3%A9licopt%C3%A8re)",
+    "verif": [
+      "2021",
+      "Perseverance",
+      "72",
+      "vol"
+    ]
+  },
+  {
+    "id": "sci-5-0346",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel roi scandinave du Xe siècle la technologie Bluetooth tire-t-elle son nom ?",
+    "choix": [
+      "Knut le Grand",
+      "Éric le Rouge",
+      "Harald à la dent bleue",
+      "Olaf II"
+    ],
+    "reponse": 2,
+    "explication": "Il avait réuni des tribus danoises et norvégiennes. Le logo combine les runes de ses initiales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bluetooth",
+    "verif": [
+      "Harald",
+      "run"
+    ]
+  },
+  {
+    "id": "sci-5-0347",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que simulait ELIZA, un des premiers programmes de conversation, créé par Joseph Weizenbaum dans les années 1960 ?",
+    "choix": [
+      "Un psychothérapeute",
+      "Un pilote d'avion",
+      "Un vendeur",
+      "Un professeur de mathématiques"
+    ],
+    "reponse": 0,
+    "explication": "Le programme reformulait surtout les phrases de l'utilisateur en questions. Beaucoup de gens s'y sont pourtant attachés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/ELIZA",
+    "verif": [
+      "Weizenbaum",
+      "psychothérapeute"
+    ]
+  },
+  {
+    "id": "sci-5-0348",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui crée une fulgurite, sorte de tube de verre naturel ?",
+    "choix": [
+      "Le gel dans une grotte",
+      "La foudre qui frappe le sable",
+      "Le vent du désert",
+      "La lave qui coule dans la mer"
+    ],
+    "reponse": 1,
+    "explication": "La chaleur fait fondre le sable d'un coup. Le nom vient du latin fulgur, qui veut dire foudre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fulgurite",
+    "verif": [
+      "foudre",
+      "sable",
+      "fulgur"
+    ]
+  },
+  {
+    "id": "sci-5-0349",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est considéré comme le créateur du langage de programmation Java ?",
+    "choix": [
+      "James Gosling",
+      "Bjarne Stroustrup",
+      "Brendan Eich",
+      "Guido van Rossum"
+    ],
+    "reponse": 0,
+    "explication": "Il l'a créé chez Sun Microsystems. Le langage s'est d'abord appelé Oak, c'est-à-dire « chêne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Java_(langage)",
+    "verif": [
+      "Gosling",
+      "Sun Microsystems",
+      "Oak"
+    ]
+  },
+  {
+    "id": "sci-5-0350",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel minéral jaune et brillant, fait de fer et de soufre, est surnommé « l'or des fous » ?",
+    "reponse": "pyrite",
+    "variantes": [
+      "la pyrite"
+    ],
+    "explication": "Son nom vient du grec et veut dire « pierre de feu », car elle fait des étincelles quand on la frappe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pyrite",
+    "verif": [
+      "or des fous",
+      "soufre",
+      "fer"
+    ]
+  },
+  {
+    "id": "sci-5-0351",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Louis de Broglie a reçu le prix Nobel de physique pour avoir montré que les électrons peuvent se comporter comme des ondes.",
+    "reponse": true,
+    "explication": "Il avait proposé cette idée dans sa thèse de 1924. Il a reçu le prix en 1929.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Louis_de_Broglie",
+    "verif": [
+      "1924",
+      "1929",
+      "électron",
+      "ondulatoire"
+    ]
   }
 ]

@@ -10591,5 +10591,462 @@
       "Texas",
       "envergure"
     ]
+  },
+  {
+    "id": "nat-5-0297",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le métaséquoia, connu d'abord par des fossiles, fut-il retrouvé vivant dans les années 1940 ?",
+    "choix": [
+      "Le Chili",
+      "La Nouvelle-Zélande",
+      "Le Canada",
+      "La Chine"
+    ],
+    "reponse": 3,
+    "explication": "C'est l'un des rares conifères qui perdent leurs aiguilles en hiver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Metasequoia_glyptostroboides",
+    "verif": [
+      "Chine",
+      "fossile"
+    ]
+  },
+  {
+    "id": "nat-5-0298",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île vit le nasique, un singe dont le mâle porte un très grand nez ?",
+    "choix": [
+      "Ceylan",
+      "Sumatra",
+      "Bornéo",
+      "Madagascar"
+    ],
+    "reponse": 2,
+    "explication": "C'est un bon nageur, qui vit près des rivières et des mangroves et se nourrit surtout de feuilles et de fruits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nasalis_larvatus",
+    "verif": [
+      "Bornéo",
+      "mangrove",
+      "nez"
+    ]
+  },
+  {
+    "id": "nat-5-0299",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert l'étrange « étoile » de chair que le condylure étoilé, une taupe d'Amérique du Nord, porte au bout du nez ?",
+    "choix": [
+      "À respirer sous la neige",
+      "À toucher et reconnaître ses proies",
+      "À effrayer les prédateurs",
+      "À attirer les insectes"
+    ],
+    "reponse": 1,
+    "explication": "Elle est formée de 22 petits tentacules très sensibles. L'animal est presque aveugle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Condylure_%C3%A9toil%C3%A9",
+    "verif": [
+      "22",
+      "tactile"
+    ]
+  },
+  {
+    "id": "nat-5-0300",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité rare chez les mammifères possède le solénodon, qui vit à Cuba et à Hispaniola ?",
+    "choix": [
+      "Une morsure venimeuse",
+      "Des écailles",
+      "Six pattes",
+      "Une carapace"
+    ],
+    "reponse": 0,
+    "explication": "Son venin s'écoule par un sillon dans une dent du bas. L'animal ressemble à une grosse musaraigne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solenodon",
+    "verif": [
+      "venin",
+      "Cuba"
+    ]
+  },
+  {
+    "id": "nat-5-0301",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit félin au pelage très épais, aussi appelé chat de Pallas, vit dans les steppes froides d'Asie centrale ?",
+    "choix": [
+      "L'ocelot",
+      "Le manul",
+      "Le serval",
+      "Le caracal"
+    ],
+    "reponse": 1,
+    "explication": "Ses pupilles restent rondes en se contractant, alors que celles du chat domestique deviennent des fentes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manul",
+    "verif": [
+      "Pallas",
+      "pupille"
+    ]
+  },
+  {
+    "id": "nat-5-0302",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le guacharo des cavernes, un oiseau d'Amérique du Sud, s'oriente-t-il dans le noir des grottes ?",
+    "choix": [
+      "En touchant les parois du bec",
+      "En suivant des odeurs de sève",
+      "Par écholocation",
+      "Grâce à des plumes lumineuses"
+    ],
+    "reponse": 2,
+    "explication": "Il pousse des petits cris et écoute leur écho. La nuit, il sort manger des fruits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guacharo_des_cavernes",
+    "verif": [
+      "écholocation",
+      "fruits"
+    ]
+  },
+  {
+    "id": "nat-5-0303",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel territoire le cagou, oiseau gris huppé qui vole très mal, est-il l'emblème ?",
+    "choix": [
+      "Hawaï",
+      "La Nouvelle-Calédonie",
+      "La Guyane",
+      "La Réunion"
+    ],
+    "reponse": 1,
+    "explication": "Son cri rappelle l'aboiement d'un chien. Les chiens et les rats introduits par l'homme le menacent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kagou_hupp%C3%A9",
+    "verif": [
+      "Nouvelle-Calédonie",
+      "emblème",
+      "aboie"
+    ]
+  },
+  {
+    "id": "nat-5-0304",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médicament a été inspiré par la salive venimeuse du monstre de Gila, un lézard d'Amérique ?",
+    "choix": [
+      "Un traitement de la grippe",
+      "Un remède contre le mal de mer",
+      "Un anesthésique dentaire",
+      "Un traitement du diabète"
+    ],
+    "reponse": 3,
+    "explication": "Une molécule de sa salive, l'exendine-4, a mené à l'exénatide. Le lézard vit dans les déserts des États-Unis et du Mexique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heloderma_suspectum",
+    "verif": [
+      "diabète",
+      "salive"
+    ]
+  },
+  {
+    "id": "nat-5-0305",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel groupe d'animaux appartient l'orvet, souvent pris pour un serpent ?",
+    "choix": [
+      "Les lézards",
+      "Les serpents",
+      "Les amphibiens",
+      "Les vers"
+    ],
+    "reponse": 0,
+    "explication": "Contrairement aux serpents, il a des paupières mobiles et peut perdre sa queue pour échapper à un prédateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orvet_fragile",
+    "verif": [
+      "lézard",
+      "queue"
+    ]
+  },
+  {
+    "id": "nat-5-0306",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel groupe appartient le cloporte, qu'on trouve sous les pierres et le bois humide ?",
+    "choix": [
+      "Les crustacés",
+      "Les insectes",
+      "Les mille-pattes",
+      "Les arachnides"
+    ],
+    "reponse": 0,
+    "explication": "C'est un cousin terrestre des crabes et des crevettes. Il respire en partie grâce à des branchies, d'où son besoin d'humidité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cloporte",
+    "verif": [
+      "crustacés",
+      "humid"
+    ]
+  },
+  {
+    "id": "nat-5-0307",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui rend les dipneustes remarquables parmi les poissons ?",
+    "choix": [
+      "Ils produisent du lait",
+      "Ils volent au-dessus des rivières",
+      "Ils ont des poumons et peuvent respirer de l'air",
+      "Ils n'ont pas de cœur"
+    ],
+    "reponse": 2,
+    "explication": "Certaines espèces africaines s'enfouissent dans la vase pendant la saison sèche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dipneuste",
+    "verif": [
+      "poumon",
+      "vase"
+    ]
+  },
+  {
+    "id": "nat-5-0308",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel insecte actuel ressemblait Meganeura, un géant du Carbonifère d'environ 70 cm d'envergure ?",
+    "choix": [
+      "Une sauterelle",
+      "Un scarabée",
+      "Une libellule",
+      "Un papillon"
+    ],
+    "reponse": 2,
+    "explication": "Ses fossiles ont été trouvés à Commentry, en France. L'air plus riche en oxygène de l'époque a peut-être permis cette taille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Meganeura",
+    "verif": [
+      "libellule",
+      "Commentry",
+      "71"
+    ]
+  },
+  {
+    "id": "nat-5-0309",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelles feuilles se nourrit la chenille du bombyx, qu'on élève pour la soie ?",
+    "choix": [
+      "Celles du chêne",
+      "Celles du mûrier",
+      "Celles du tilleul",
+      "Celles du figuier"
+    ],
+    "reponse": 1,
+    "explication": "Le papillon adulte ne vole presque plus après des millénaires d'élevage. Un cocon est fait d'un seul fil très long.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bombyx_mori",
+    "verif": [
+      "mûrier",
+      "soie",
+      "cocon"
+    ]
+  },
+  {
+    "id": "nat-5-0310",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez quel animal trouve-t-on la « lanterne d'Aristote » ?",
+    "choix": [
+      "L'éponge",
+      "Le homard",
+      "L'oursin",
+      "La méduse"
+    ],
+    "reponse": 2,
+    "explication": "C'est son appareil à mâcher, muni de cinq dents. Aristote l'avait comparé à une lanterne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lanterne_d'Aristote",
+    "verif": [
+      "oursin",
+      "cinq"
+    ]
+  },
+  {
+    "id": "nat-5-0311",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille de plantes appartient le houblon, qui donne son amertume à la bière ?",
+    "choix": [
+      "Les Cannabacées, comme le chanvre",
+      "Les Rosacées, comme le pommier",
+      "Les Solanacées, comme la tomate",
+      "Les Poacées, comme l'orge"
+    ],
+    "reponse": 0,
+    "explication": "C'est une liane qui peut grimper sur plusieurs mètres. Les brasseurs utilisent les cônes des plants femelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Houblon",
+    "verif": [
+      "Cannab",
+      "cônes",
+      "bière"
+    ]
+  },
+  {
+    "id": "nat-5-0312",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre d'Amérique tropicale fournit un bois si léger qu'il sert aux maquettes ?",
+    "choix": [
+      "Le teck",
+      "L'ébène",
+      "Le palissandre",
+      "Le balsa"
+    ],
+    "reponse": 3,
+    "explication": "En 1947, le radeau Kon-Tiki de Thor Heyerdahl était fait de troncs de balsa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ochroma_pyramidale",
+    "verif": [
+      "balsa",
+      "léger",
+      "Kon-Tiki"
+    ]
+  },
+  {
+    "id": "nat-5-0313",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels milieux naturels la convention de Ramsar, signée en Iran en 1971, protège-t-elle ?",
+    "choix": [
+      "Les déserts",
+      "Les glaciers",
+      "Les grottes",
+      "Les zones humides"
+    ],
+    "reponse": 3,
+    "explication": "Marais, tourbières, deltas et mangroves en font partie. En France, la Camargue figure sur la liste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Convention_de_Ramsar",
+    "verif": [
+      "zones humides",
+      "1971",
+      "Iran"
+    ]
+  },
+  {
+    "id": "nat-5-0314",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'ont fait huit personnes dans Biosphère II, en Arizona, de 1991 à 1993 ?",
+    "choix": [
+      "Vivre dans un monde clos avec ses plantes et ses animaux",
+      "Reboiser un désert",
+      "Élever des loups",
+      "Compter les oiseaux migrateurs"
+    ],
+    "reponse": 0,
+    "explication": "La baisse de l'oxygène obligea à en ajouter de l'extérieur. Le site sert aujourd'hui à la recherche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Biosph%C3%A8re_II",
+    "verif": [
+      "1991",
+      "Arizona",
+      "oxygène"
+    ]
+  },
+  {
+    "id": "nat-5-0315",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel groupe d'animaux appartiennent les solifuges, coureurs rapides des déserts ?",
+    "choix": [
+      "Les crustacés",
+      "Les insectes",
+      "Les reptiles",
+      "Les arachnides"
+    ],
+    "reponse": 3,
+    "explication": "Malgré leur surnom d'araignées-chameaux, ce ne sont pas de vraies araignées. Ils n'ont pas de venin mais de puissantes mâchoires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solifugae",
+    "verif": [
+      "arachnide",
+      "araignées"
+    ]
+  },
+  {
+    "id": "nat-5-0316",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'orque appartient à la famille des dauphins.",
+    "reponse": true,
+    "explication": "C'est le plus grand des Delphinidés. Les groupes d'orques sont dirigés par les femelles et chacun a ses propres cris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orque",
+    "verif": [
+      "Delphinid",
+      "dauphin"
+    ]
+  },
+  {
+    "id": "nat-5-0317",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le loir gris reste actif tout l'hiver dans nos forêts.",
+    "reponse": false,
+    "explication": "Il hiberne environ sept mois par an, d'où l'expression « dormir comme un loir ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loir_gris",
+    "verif": [
+      "hibern"
+    ]
+  },
+  {
+    "id": "nat-5-0318",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on l'association entre un champignon et les racines d'une plante ?",
+    "reponse": "mycorhize",
+    "variantes": [
+      "la mycorhize",
+      "une mycorhize",
+      "mycorhizes",
+      "symbiose mycorhizienne"
+    ],
+    "explication": "Le champignon apporte de l'eau et des sels minéraux, la plante lui donne des sucres. La grande majorité des plantes terrestres en profite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mycorhize",
+    "verif": [
+      "champignon",
+      "racines"
+    ]
   }
 ]

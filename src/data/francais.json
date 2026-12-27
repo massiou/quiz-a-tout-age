@@ -9910,5 +9910,456 @@
       "2016",
       "Slimani"
     ]
+  },
+  {
+    "id": "fr-5-0286",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve le cimetière marin chanté par Paul Valéry ?",
+    "choix": [
+      "Saint-Malo",
+      "Cassis",
+      "Menton",
+      "Sète"
+    ],
+    "reponse": 3,
+    "explication": "Valéry y est né en 1871 et il y est enterré. Le poème parut en 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Cimeti%C3%A8re_marin",
+    "verif": [
+      "Sète",
+      "1920"
+    ]
+  },
+  {
+    "id": "fr-5-0287",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain, mort à 20 ans, est l'auteur du roman Le Diable au corps, publié en 1923 ?",
+    "choix": [
+      "René Crevel",
+      "Boris Vian",
+      "Raymond Radiguet",
+      "Alain-Fournier"
+    ],
+    "reponse": 2,
+    "explication": "L'histoire se passe pendant la Première Guerre mondiale. Jean Cocteau avait soutenu le jeune auteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Diable_au_corps_(Radiguet)",
+    "verif": [
+      "Radiguet",
+      "1923"
+    ]
+  },
+  {
+    "id": "fr-5-0288",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit L'Homme qui plantait des arbres, l'histoire du berger Elzéard Bouffier ?",
+    "choix": [
+      "Henri Bosco",
+      "Marcel Pagnol",
+      "Jean Giono",
+      "Jean Carrière"
+    ],
+    "reponse": 2,
+    "explication": "Le film d'animation tiré de ce texte par Frédéric Back a gagné un Oscar en 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Homme_qui_plantait_des_arbres",
+    "verif": [
+      "Giono",
+      "Bouffier",
+      "Back"
+    ]
+  },
+  {
+    "id": "fr-5-0289",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exercent les principaux personnages du Roman comique de Paul Scarron ?",
+    "choix": [
+      "Comédiens ambulants",
+      "Mousquetaires",
+      "Marchands de tissus",
+      "Médecins"
+    ],
+    "reponse": 0,
+    "explication": "La troupe arrive au Mans au début du récit. Scarron est mort avant d'avoir achevé son roman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roman_comique",
+    "verif": [
+      "comédiens",
+      "Mans"
+    ]
+  },
+  {
+    "id": "fr-5-0290",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroulent les aventures de Gil Blas, le héros de Lesage ?",
+    "choix": [
+      "L'Espagne",
+      "L'Italie",
+      "La France",
+      "Le Portugal"
+    ],
+    "reponse": 0,
+    "explication": "Ce roman picaresque a paru en plusieurs tomes entre 1715 et 1735.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Histoire_de_Gil_Blas_de_Santillane",
+    "verif": [
+      "Lesage",
+      "1715",
+      "1735",
+      "Espagne"
+    ]
+  },
+  {
+    "id": "fr-5-0291",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros de L'Enfant, Le Bachelier et L'Insurgé, la trilogie de Jules Vallès ?",
+    "choix": [
+      "Lucien Leuwen",
+      "Jacques Vingtras",
+      "Étienne Lantier",
+      "Frédéric Moreau"
+    ],
+    "reponse": 1,
+    "explication": "Vallès y raconte en grande partie sa propre vie. Il fonda aussi le journal Le Cri du peuple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jules_Vall%C3%A8s",
+    "verif": [
+      "Vingtras",
+      "Le Cri du peuple"
+    ]
+  },
+  {
+    "id": "fr-5-0292",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né le poète français Jules Supervielle, comme Lautréamont et Jules Laforgue ?",
+    "choix": [
+      "La Havane",
+      "Montevideo",
+      "Buenos Aires",
+      "Alger"
+    ],
+    "reponse": 1,
+    "explication": "Il a partagé sa vie entre la France et l'Uruguay. Gravitations est l'un de ses recueils les plus connus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jules_Supervielle",
+    "verif": [
+      "Montevideo",
+      "Gravitations"
+    ]
+  },
+  {
+    "id": "fr-5-0293",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète, chef de maquis pendant la guerre, a tiré de ses carnets de résistant les Feuillets d'Hypnos ?",
+    "choix": [
+      "Louis Aragon",
+      "René Char",
+      "Robert Desnos",
+      "Pierre Reverdy"
+    ],
+    "reponse": 1,
+    "explication": "Le recueil a paru en 1946 et il est dédié à Albert Camus. Hypnos fait écho à son nom de résistant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Feuillets_d'Hypnos",
+    "verif": [
+      "Char",
+      "1946",
+      "Camus"
+    ]
+  },
+  {
+    "id": "fr-5-0294",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays était l'écrivain Charles Ferdinand Ramuz, auteur de La Grande Peur dans la montagne ?",
+    "choix": [
+      "La Belgique",
+      "La Suisse",
+      "Le Canada",
+      "Le Luxembourg"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi écrit le texte de l'Histoire du soldat, sur une musique d'Igor Stravinsky.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charles_Ferdinand_Ramuz",
+    "verif": [
+      "suisse",
+      "Stravinsky",
+      "La Grande Peur dans la montagne"
+    ]
+  },
+  {
+    "id": "fr-5-0295",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel retour raconte Pélagie-la-Charrette, le roman d'Antonine Maillet qui obtint le prix Goncourt en 1979 ?",
+    "choix": [
+      "Celui de marins bretons vers Terre-Neuve",
+      "Celui de chercheurs d'or vers le Québec",
+      "Celui d'Acadiens déportés vers leur pays",
+      "Celui de soldats de Napoléon vers la France"
+    ],
+    "reponse": 2,
+    "explication": "Antonine Maillet fut la première personnalité non européenne à recevoir ce prix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9lagie-la-Charrette",
+    "verif": [
+      "Goncourt",
+      "1979",
+      "acadienne"
+    ]
+  },
+  {
+    "id": "fr-5-0296",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur de La Route des Flandres, rattaché au Nouveau Roman, a reçu le prix Nobel de littérature en 1985 ?",
+    "choix": [
+      "Alain Robbe-Grillet",
+      "Michel Butor",
+      "Claude Simon",
+      "Robert Pinget"
+    ],
+    "reponse": 2,
+    "explication": "Il s'est inspiré de sa propre expérience de cavalier pendant la débâcle de 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Claude_Simon",
+    "verif": [
+      "1985",
+      "Nobel",
+      "La Route des Flandres"
+    ]
+  },
+  {
+    "id": "fr-5-0297",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ami de Montaigne a écrit, très jeune, le Discours de la servitude volontaire ?",
+    "choix": [
+      "Jean Bodin",
+      "Étienne de La Boétie",
+      "Guillaume Budé",
+      "Michel de L'Hospital"
+    ],
+    "reponse": 1,
+    "explication": "L'auteur y demande pourquoi des peuples entiers obéissent à un seul homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Discours_de_la_servitude_volontaire",
+    "verif": [
+      "La Boétie",
+      "Montaigne"
+    ]
+  },
+  {
+    "id": "fr-5-0298",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel auteur Les Plaideurs est-elle la seule comédie ?",
+    "choix": [
+      "Voltaire",
+      "Pierre Corneille",
+      "Jean Racine",
+      "Robert Garnier"
+    ],
+    "reponse": 2,
+    "explication": "Elle date de 1668 et s'inspire des Guêpes d'Aristophane. On y juge un chien voleur de chapon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Plaideurs",
+    "verif": [
+      "Racine",
+      "Aristophane",
+      "1668"
+    ]
+  },
+  {
+    "id": "fr-5-0299",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain camerounais a publié en 1956 Une vie de boy, écrit comme le journal d'un domestique nommé Toundi ?",
+    "choix": [
+      "Camara Laye",
+      "Ferdinand Oyono",
+      "Sony Labou Tansi",
+      "Mongo Beti"
+    ],
+    "reponse": 1,
+    "explication": "L'auteur a ensuite été diplomate et ministre dans son pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Une_vie_de_boy",
+    "verif": [
+      "Oyono",
+      "Toundi",
+      "1956"
+    ]
+  },
+  {
+    "id": "fr-5-0300",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros de L'Aventure ambiguë, le roman du Sénégalais Cheikh Hamidou Kane ?",
+    "choix": [
+      "Fama Doumbouya",
+      "Oumar Faye",
+      "Birahima",
+      "Samba Diallo"
+    ],
+    "reponse": 3,
+    "explication": "Il quitte l'école coranique pour l'école française, puis part étudier la philosophie à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Aventure_ambigu%C3%AB",
+    "verif": [
+      "Samba Diallo",
+      "Kane"
+    ]
+  },
+  {
+    "id": "fr-5-0301",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ouvrage d'Ambrogio Calepino a donné le mot « calepin » au français ?",
+    "choix": [
+      "Un carnet de voyage",
+      "Un recueil de prières",
+      "Un livre de comptes",
+      "Un dictionnaire"
+    ],
+    "reponse": 3,
+    "explication": "Son gros dictionnaire de latin parut en 1502. Le mot a fini par désigner un petit carnet de poche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ambrogio_Calepino",
+    "verif": [
+      "dictionnaire",
+      "1502",
+      "calepin"
+    ]
+  },
+  {
+    "id": "fr-5-0302",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet courant doit son nom à la ville algérienne de Béjaïa, qui exportait de la cire ?",
+    "choix": [
+      "La babouche",
+      "La bougie",
+      "Le savon",
+      "La cire à cacheter"
+    ],
+    "reponse": 1,
+    "explication": "Le nom français de la ville était Bougie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+    "verif": [
+      "bougie",
+      "cire"
+    ]
+  },
+  {
+    "id": "fr-5-0303",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on un texte dont tous les mots commencent par la même lettre ?",
+    "reponse": "tautogramme",
+    "variantes": [
+      "un tautogramme",
+      "le tautogramme"
+    ],
+    "explication": "À ne pas confondre avec le lipogramme, qui interdit une lettre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tautogramme",
+    "verif": [
+      "lettre"
+    ]
+  },
+  {
+    "id": "fr-5-0304",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure consiste à reprendre au début d'une phrase le dernier mot de la phrase précédente ?",
+    "choix": [
+      "L'épanorthose",
+      "L'anaphore",
+      "L'ellipse",
+      "L'anadiplose"
+    ],
+    "reponse": 3,
+    "explication": "On peut enchaîner plusieurs anadiploses : la figure s'appelle alors une concaténation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anadiplose",
+    "verif": [
+      "reprise",
+      "dernier mot"
+    ]
+  },
+  {
+    "id": "fr-5-0305",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « valétudinaire » ?",
+    "choix": [
+      "Qui sert un maître",
+      "D'une grande richesse",
+      "Souvent malade, de santé fragile",
+      "Très courageux"
+    ],
+    "reponse": 2,
+    "explication": "Le mot vient du latin valetudo, la santé, bonne ou mauvaise.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0306",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le futur simple du verbe « échoir » à la 3e personne du singulier ?",
+    "choix": [
+      "Il échouera",
+      "Il échera",
+      "Il échoiera",
+      "Il écherra"
+    ],
+    "reponse": 3,
+    "explication": "On trouve aussi la forme « échoira », plus récente, mais l'usage soigné garde « écherra », comme « verra ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0307",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "On écrit correctement « elles se sont plu à Rome », sans accorder « plu ».",
+    "reponse": true,
+    "explication": "« Se plaire » se construit avec un complément indirect : on plaît à quelqu'un. Le participe reste donc invariable.",
+    "valide": true,
+    "source": "langue"
   }
 ]

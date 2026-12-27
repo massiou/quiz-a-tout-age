@@ -9328,5 +9328,479 @@
       "hommes",
       "Pays-Bas"
     ]
+  },
+  {
+    "id": "spo-5-0264",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel exploit la nageuse américaine Gertrude Ederle a-t-elle été la première femme à réussir, en 1926 ?",
+    "choix": [
+      "Traverser le détroit de Gibraltar",
+      "Traverser la Manche à la nage",
+      "Descendre le Mississippi",
+      "Nager autour de l'île de Manhattan"
+    ],
+    "reponse": 1,
+    "explication": "Elle a mis un peu plus de 14 heures et battu le record des hommes. Elle avait déjà gagné une médaille d'or aux Jeux de 1924.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gertrude_Ederle",
+    "verif": [
+      "Manche",
+      "1926",
+      "1924"
+    ]
+  },
+  {
+    "id": "spo-5-0265",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quels sports la Tchèque Ester Ledecká a-t-elle gagné l'or aux mêmes Jeux d'hiver, en 2018 ?",
+    "choix": [
+      "Le biathlon et le ski de fond",
+      "La luge et le skeleton",
+      "Le patinage et le hockey",
+      "Le ski alpin et le snowboard"
+    ],
+    "reponse": 3,
+    "explication": "Personne ne l'attendait en super-G, où elle courait avec des skis empruntés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ester_Ledeck%C3%A1",
+    "verif": [
+      "2018",
+      "super-G",
+      "snowboard"
+    ]
+  },
+  {
+    "id": "spo-5-0266",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fit le navigateur Bernard Moitessier en 1969, alors qu'il pouvait gagner un tour du monde en solitaire ?",
+    "choix": [
+      "Il vendit son bateau au Cap",
+      "Il fit demi-tour à cause d'une tempête",
+      "Il renonça à rentrer et continua vers Tahiti",
+      "Il s'arrêta pour sauver un concurrent"
+    ],
+    "reponse": 2,
+    "explication": "Il raconte ce voyage dans La Longue Route. Son bateau s'appelait Joshua.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bernard_Moitessier",
+    "verif": [
+      "Tahiti",
+      "La Longue Route",
+      "Joshua"
+    ]
+  },
+  {
+    "id": "spo-5-0267",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sommet Maurice Herzog et Louis Lachenal atteignent-ils le 3 juin 1950 ?",
+    "choix": [
+      "Le Nanga Parbat",
+      "L'Annapurna",
+      "L'Everest",
+      "Le K2"
+    ],
+    "reponse": 1,
+    "explication": "C'était le premier sommet de plus de 8 000 mètres jamais gravi. L'Everest ne l'a été que trois ans plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Annapurna",
+    "verif": [
+      "Herzog",
+      "Lachenal",
+      "1950"
+    ]
+  },
+  {
+    "id": "spo-5-0268",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fut, en 1975, la première femme à atteindre le sommet de l'Everest ?",
+    "choix": [
+      "Chantal Mauduit",
+      "Gerlinde Kaltenbrunner",
+      "Junko Tabei",
+      "Wanda Rutkiewicz"
+    ],
+    "reponse": 2,
+    "explication": "Cette alpiniste japonaise a ensuite gravi le plus haut sommet de chaque continent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Junko_Tabei",
+    "verif": [
+      "1975",
+      "Everest",
+      "première femme"
+    ]
+  },
+  {
+    "id": "spo-5-0269",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe, favorite et invaincue depuis quatre ans, perd la finale de la Coupe du monde de football 1954 ?",
+    "choix": [
+      "L'Uruguay",
+      "L'Autriche",
+      "Le Brésil",
+      "La Hongrie"
+    ],
+    "reponse": 3,
+    "explication": "L'Allemagne de l'Ouest l'emporta 3 à 2 après avoir été menée 2 à 0. On parle du « miracle de Berne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1954",
+    "verif": [
+      "Hongrie",
+      "miracle de Berne",
+      "3"
+    ]
+  },
+  {
+    "id": "spo-5-0270",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité physique avait Garrincha, ailier du Brésil champion du monde en 1958 et 1962 ?",
+    "choix": [
+      "Un seul œil valide",
+      "Six doigts à une main",
+      "Une taille de plus de deux mètres",
+      "Des jambes tordues, l'une plus courte que l'autre"
+    ],
+    "reponse": 3,
+    "explication": "Cela ne l'empêchait pas d'être l'un des meilleurs dribbleurs de l'histoire. Son surnom est le nom d'un petit oiseau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garrincha",
+    "verif": [
+      "jambe",
+      "1958",
+      "1962",
+      "oiseau"
+    ]
+  },
+  {
+    "id": "spo-5-0271",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays ont organisé ensemble la Coupe du monde de football 2002 ?",
+    "choix": [
+      "L'Afrique du Sud et le Maroc",
+      "La Corée du Sud et le Japon",
+      "La Chine et le Japon",
+      "La Belgique et les Pays-Bas"
+    ],
+    "reponse": 1,
+    "explication": "C'était la première organisée en Asie et la première partagée entre deux pays. Le Brésil l'a gagnée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2002",
+    "verif": [
+      "Corée du Sud",
+      "Japon",
+      "Brésil"
+    ]
+  },
+  {
+    "id": "spo-5-0272",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur des « Quatre Mousquetaires » du tennis français était surnommé « le Basque bondissant » ?",
+    "choix": [
+      "Jean Borotra",
+      "René Lacoste",
+      "Henri Cochet",
+      "Jacques Brugnon"
+    ],
+    "reponse": 0,
+    "explication": "Il a notamment gagné Wimbledon en 1924 et 1926. On le reconnaissait à son béret.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Borotra",
+    "verif": [
+      "Basque bondissant",
+      "1924",
+      "1926"
+    ]
+  },
+  {
+    "id": "spo-5-0273",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel pays Monica Seles, née en Yougoslavie, a-t-elle joué à partir de 1994 ?",
+    "choix": [
+      "Les États-Unis",
+      "Le Canada",
+      "La Hongrie",
+      "L'Allemagne"
+    ],
+    "reponse": 0,
+    "explication": "Elle avait gagné huit tournois du Grand Chelem avant ses 20 ans. Elle en gagna un neuvième en Australie en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monica_Seles",
+    "verif": [
+      "1994",
+      "américaine",
+      "1996",
+      "Novi Sad"
+    ]
+  },
+  {
+    "id": "spo-5-0274",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle place unique l'Italienne Lella Lombardi occupe-t-elle dans l'histoire de la Formule 1 ?",
+    "choix": [
+      "C'est la seule femme à y avoir marqué des points",
+      "C'est la plus jeune pilote au départ",
+      "C'est la seule femme à avoir gagné une course",
+      "C'est la première directrice d'écurie"
+    ],
+    "reponse": 0,
+    "explication": "Elle a pris la 6e place du Grand Prix d'Espagne 1975, arrêté avant la fin. Elle n'a donc reçu qu'un demi-point.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lella_Lombardi",
+    "verif": [
+      "Espagne",
+      "1975",
+      "demi"
+    ]
+  },
+  {
+    "id": "spo-5-0275",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote écossais de Lotus fut champion du monde de Formule 1 en 1963 et 1965 ?",
+    "choix": [
+      "Jackie Stewart",
+      "Jim Clark",
+      "David Coulthard",
+      "John Surtees"
+    ],
+    "reponse": 1,
+    "explication": "En 1965, il gagna aussi les 500 miles d'Indianapolis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jim_Clark",
+    "verif": [
+      "1963",
+      "1965",
+      "Lotus",
+      "Indianapolis"
+    ]
+  },
+  {
+    "id": "spo-5-0276",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le padel est-il né, vers 1969 ?",
+    "choix": [
+      "L'Argentine",
+      "L'Espagne",
+      "Les États-Unis",
+      "Le Mexique"
+    ],
+    "reponse": 3,
+    "explication": "Enrique Corcuera avait fait entourer son terrain de murs, à Acapulco. Le jeu s'est ensuite répandu en Espagne et en Argentine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Padel",
+    "verif": [
+      "Mexicain",
+      "Corcuera",
+      "Acapulco"
+    ]
+  },
+  {
+    "id": "spo-5-0277",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays nordique le pesäpallo, un cousin du baseball, est-il considéré comme le sport national ?",
+    "choix": [
+      "Le Danemark",
+      "La Norvège",
+      "La Finlande",
+      "L'Islande"
+    ],
+    "reponse": 2,
+    "explication": "Le lanceur envoie la balle à la verticale, juste devant le batteur. Le jeu a été mis au point par Lauri Pihkala dans les années 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pes%C3%A4pallo",
+    "verif": [
+      "Finlande",
+      "Pihkala",
+      "vertical"
+    ]
+  },
+  {
+    "id": "spo-5-0278",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville italienne joue-t-on chaque année au calcio storico, un jeu de balle en costume Renaissance ?",
+    "choix": [
+      "Sienne",
+      "Rome",
+      "Venise",
+      "Florence"
+    ],
+    "reponse": 3,
+    "explication": "Quatre équipes, une par quartier historique, s'affrontent en juin sur la place Santa Croce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calcio_florentin",
+    "verif": [
+      "Florence",
+      "Santa Croce",
+      "quartier"
+    ]
+  },
+  {
+    "id": "spo-5-0279",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exerçait Ludwig Guttmann, à l'origine des Jeux paralympiques ?",
+    "choix": [
+      "Professeur de gymnastique",
+      "Neurologue",
+      "Architecte",
+      "Avocat"
+    ],
+    "reponse": 1,
+    "explication": "Il organisa dès 1948 des épreuves pour les anciens combattants soignés à l'hôpital de Stoke Mandeville, en Angleterre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ludwig_Guttmann",
+    "verif": [
+      "neurolog",
+      "1948",
+      "Stoke Mandeville"
+    ]
+  },
+  {
+    "id": "spo-5-0280",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays venait Éric Moussambani, le nageur qui finit seul son 100 mètres aux Jeux de Sydney ?",
+    "choix": [
+      "Le Togo",
+      "La Guinée équatoriale",
+      "Le Cap-Vert",
+      "Le Gabon"
+    ],
+    "reponse": 1,
+    "explication": "Il n'avait appris à nager que quelques mois plus tôt. Le public l'applaudit jusqu'au bout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ric_Moussambani",
+    "verif": [
+      "Guinée équatoriale",
+      "2000",
+      "Sydney"
+    ]
+  },
+  {
+    "id": "spo-5-0281",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel comité d'organisation l'ancien champion de demi-fond Sebastian Coe fut-il le président ?",
+    "choix": [
+      "Celui de l'Euro 1996",
+      "Celui des Jeux de Londres 2012",
+      "Celui des Jeux d'Athènes 2004",
+      "Celui du Tour de France"
+    ],
+    "reponse": 1,
+    "explication": "Il avait gagné l'or du 1 500 mètres en 1980 et en 1984. Il préside la fédération internationale d'athlétisme depuis 2015.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sebastian_Coe",
+    "verif": [
+      "2012",
+      "1980",
+      "1984",
+      "2015"
+    ]
+  },
+  {
+    "id": "spo-5-0282",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'ont décidé Gianmarco Tamberi et Mutaz Essa Barshim, à égalité en finale du saut en hauteur aux Jeux de Tokyo ?",
+    "choix": [
+      "De donner le titre au troisième",
+      "De sauter jusqu'à ce que l'un échoue",
+      "De partager la médaille d'or",
+      "De tirer au sort"
+    ],
+    "reponse": 2,
+    "explication": "Ils avaient tous les deux franchi 2,37 mètres. L'Italien et le Qatarien étaient amis de longue date.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gianmarco_Tamberi",
+    "verif": [
+      "Barshim",
+      "ex aequo"
+    ]
+  },
+  {
+    "id": "spo-5-0283",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le tir à la corde a déjà été une épreuve des Jeux olympiques.",
+    "reponse": true,
+    "explication": "Il a figuré au programme de 1900 à 1920. Des équipes de policiers britanniques y ont brillé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tir_%C3%A0_la_corde_aux_Jeux_olympiques",
+    "verif": [
+      "1900",
+      "1920"
+    ]
+  },
+  {
+    "id": "spo-5-0284",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Alberto Tomba était un champion italien de ski de fond.",
+    "reponse": false,
+    "explication": "C'était un skieur alpin, spécialiste du slalom et du slalom géant. Il a gagné trois titres olympiques, en 1988 et en 1992.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alberto_Tomba",
+    "verif": [
+      "slalom",
+      "1988",
+      "1992",
+      "alpin"
+    ]
+  },
+  {
+    "id": "spo-5-0285",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Le trophée Jules-Verne récompense un tour du monde à la voile. En moins de combien de jours fallait-il d'abord le boucler ?",
+    "reponse": "80",
+    "variantes": [
+      "80 jours",
+      "quatre-vingts",
+      "quatre-vingts jours"
+    ],
+    "explication": "Bruno Peyron y parvint le premier, en 1993, en un peu plus de 79 jours. C'est un clin d'œil au roman de Jules Verne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Troph%C3%A9e_Jules-Verne",
+    "verif": [
+      "80",
+      "Peyron",
+      "1993"
+    ]
   }
 ]

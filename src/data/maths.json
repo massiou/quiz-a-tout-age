@@ -11319,5 +11319,451 @@
       "stable",
       "instable"
     ]
+  },
+  {
+    "id": "math-5-0313",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien polonais a percé dès 1932 le secret de la machine à chiffrer allemande Enigma ?",
+    "choix": [
+      "Wacław Sierpiński",
+      "Stefan Banach",
+      "Alfred Tarski",
+      "Marian Rejewski"
+    ],
+    "reponse": 3,
+    "explication": "Il s'est servi de la théorie des permutations. La Pologne a transmis ses résultats aux Français et aux Britanniques en 1939.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marian_Rejewski",
+    "verif": [
+      "Enigma",
+      "1932",
+      "permutations"
+    ]
+  },
+  {
+    "id": "math-5-0314",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on placer huit dames sur un échiquier sans qu'aucune n'en menace une autre ?",
+    "choix": [
+      "64",
+      "8",
+      "256",
+      "92"
+    ],
+    "reponse": 3,
+    "explication": "Sans compter les symétries et les rotations, il ne reste que 12 solutions différentes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_huit_dames",
+    "verif": [
+      "92",
+      "12"
+    ]
+  },
+  {
+    "id": "math-5-0315",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien existe-t-il de solides d'Archimède, ces polyèdres faits de plusieurs sortes de polygones réguliers ?",
+    "choix": [
+      "9",
+      "13",
+      "5",
+      "20"
+    ],
+    "reponse": 1,
+    "explication": "Le compte laisse de côté les prismes et les antiprismes. Le ballon de football classique en est un : c'est l'icosaèdre tronqué.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solide_d'Archim%C3%A8de",
+    "verif": [
+      "13"
+    ]
+  },
+  {
+    "id": "math-5-0316",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au plus, combien de cercles sont tangents à la fois à trois cercles donnés, dans le problème d'Apollonius ?",
+    "choix": [
+      "8",
+      "12",
+      "6",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Le traité d'Apollonios de Perga sur ce problème est perdu. François Viète en a donné une solution à la règle et au compas vers 1600.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_contacts",
+    "verif": [
+      "Apollonius",
+      "huit",
+      "Viète"
+    ]
+  },
+  {
+    "id": "math-5-0317",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel art du spectacle le mathématicien américain Ronald Graham, connu pour un nombre gigantesque, pratiquait-il au point de présider l'association internationale ?",
+    "choix": [
+      "La ventriloquie",
+      "Le mime",
+      "La jonglerie",
+      "La danse sur glace"
+    ],
+    "reponse": 2,
+    "explication": "Le nombre de Graham est si grand qu'on ne peut pas l'écrire avec les puissances ordinaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ronald_Graham",
+    "verif": [
+      "jongl"
+    ]
+  },
+  {
+    "id": "math-5-0318",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'après la conjecture de Catalan, démontrée en 2002, quels sont les deux seuls nombres consécutifs, après 0 et 1, qui sont des puissances parfaites ?",
+    "choix": [
+      "24 et 25",
+      "27 et 28",
+      "15 et 16",
+      "8 et 9"
+    ],
+    "reponse": 3,
+    "explication": "8 est le cube de 2 et 9 est le carré de 3. La preuve est due au mathématicien roumain Preda Mihăilescu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conjecture_de_Catalan",
+    "verif": [
+      "Mihăilescu",
+      "2002"
+    ]
+  },
+  {
+    "id": "math-5-0319",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle dimension la mathématicienne ukrainienne Maryna Viazovska a-t-elle d'abord résolu le problème de l'empilement compact des sphères, en 2016 ?",
+    "choix": [
+      "La dimension 8",
+      "La dimension 11",
+      "La dimension 4",
+      "La dimension 100"
+    ],
+    "reponse": 0,
+    "explication": "La dimension 24 a suivi peu après, avec d'autres chercheurs. Elle a reçu la médaille Fields en 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maryna_Viazovska",
+    "verif": [
+      "dimension 8",
+      "Fields",
+      "2022"
+    ]
+  },
+  {
+    "id": "math-5-0320",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur de casse-tête américain promit 1 000 dollars à qui résoudrait un taquin où seuls le 14 et le 15 étaient échangés ?",
+    "choix": [
+      "Martin Gardner",
+      "Henry Dudeney",
+      "Sam Loyd",
+      "Ernő Rubik"
+    ],
+    "reponse": 2,
+    "explication": "Il ne risquait rien : aucune suite de déplacements ne permet d'échanger seulement deux pièces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taquin",
+    "verif": [
+      "Loyd",
+      "1000"
+    ]
+  },
+  {
+    "id": "math-5-0321",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a montré que le nombre de Fermat 2³² + 1, soit 4 294 967 297, n'est pas premier ?",
+    "choix": [
+      "Blaise Pascal",
+      "Leonhard Euler",
+      "Isaac Newton",
+      "Marin Mersenne"
+    ],
+    "reponse": 1,
+    "explication": "Il a trouvé le diviseur 641 en 1732. Fermat croyait que tous les nombres de cette famille étaient premiers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_de_Fermat",
+    "verif": [
+      "Euler",
+      "641"
+    ]
+  },
+  {
+    "id": "math-5-0322",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle œuvre majeure Émilie du Châtelet a-t-elle traduite du latin en français ?",
+    "choix": [
+      "L'Ars magna de Cardan",
+      "Les Principia de Newton",
+      "Les Éléments d'Euclide",
+      "L'Almageste de Ptolémée"
+    ],
+    "reponse": 1,
+    "explication": "Sa traduction parut après sa mort, survenue en 1749. Elle est longtemps restée la traduction française de référence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet",
+    "verif": [
+      "Newton",
+      "Principia",
+      "1749"
+    ]
+  },
+  {
+    "id": "math-5-0323",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel sujet surprenant Ladislaus Bortkiewicz appliqua-t-il la loi de Poisson dans un livre de 1898 ?",
+    "choix": [
+      "Des accidents dus à des coups de sabot dans l'armée prussienne",
+      "Les gains au casino de Monte-Carlo",
+      "Les éclipses de Lune",
+      "Les naufrages dans la Manche"
+    ],
+    "reponse": 0,
+    "explication": "Cette loi décrit bien les événements rares et indépendants. Elle porte le nom du Français Siméon Denis Poisson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Poisson",
+    "verif": [
+      "Bortkiewicz",
+      "coups de pied de cheval"
+    ]
+  },
+  {
+    "id": "math-5-0324",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie le surnom « Tartaglia », donné au mathématicien italien Niccolò Fontana ?",
+    "choix": [
+      "Le tricheur",
+      "Le borgne",
+      "Le bègue",
+      "Le boiteux"
+    ],
+    "reponse": 2,
+    "explication": "Une blessure au visage reçue enfant lui avait laissé des difficultés à parler. Il a trouvé une méthode pour résoudre des équations du troisième degré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niccol%C3%B2_Fontana_Tartaglia",
+    "verif": [
+      "bègue",
+      "troisième degré"
+    ]
+  },
+  {
+    "id": "math-5-0325",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le nom de la méthode de Monte-Carlo, qui calcule des valeurs grâce au hasard ?",
+    "choix": [
+      "D'un théorème démontré à Monaco",
+      "De la ville natale de son inventeur",
+      "Des jeux de hasard du casino de Monaco",
+      "D'un rallye automobile"
+    ],
+    "reponse": 2,
+    "explication": "Elle a été mise au point dans les années 1940 par des savants comme Stanislaw Ulam et John von Neumann.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo",
+    "verif": [
+      "hasard",
+      "Ulam",
+      "Neumann"
+    ]
+  },
+  {
+    "id": "math-5-0326",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En dimension 3, combien de boules identiques peuvent toucher en même temps une même boule centrale ?",
+    "choix": [
+      "6",
+      "12",
+      "20",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "Isaac Newton et David Gregory en débattaient déjà : Newton disait 12, Gregory pensait que 13 était peut-être possible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_de_contact",
+    "verif": [
+      "Newton",
+      "Gregory",
+      "12"
+    ]
+  },
+  {
+    "id": "math-5-0327",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel talent l'Indienne Shakuntala Devi était-elle mondialement connue ?",
+    "choix": [
+      "La fabrication d'instruments d'astronomie",
+      "Le jeu d'échecs",
+      "Le calcul mental",
+      "La démonstration de théorèmes"
+    ],
+    "reponse": 2,
+    "explication": "On la surnommait « l'ordinateur humain ». En 1980, elle a multiplié de tête deux nombres de 13 chiffres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shakuntala_Devi",
+    "verif": [
+      "calcul",
+      "1980"
+    ]
+  },
+  {
+    "id": "math-5-0328",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant de Bagdad du IXe siècle a décrit l'analyse fréquentielle, qui casse un code en comptant les lettres ?",
+    "choix": [
+      "Avicenne",
+      "Ibn Khaldoun",
+      "Al-Kindi",
+      "Averroès"
+    ],
+    "reponse": 2,
+    "explication": "Il a compris que chaque lettre garde sa fréquence même quand elle est remplacée par une autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Al-Kindi",
+    "verif": [
+      "cryptanalyse",
+      "analyse fréquentielle"
+    ]
+  },
+  {
+    "id": "math-5-0329",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'arêtes a un tesseract, l'équivalent du cube en dimension 4 ?",
+    "choix": [
+      "32",
+      "24",
+      "12",
+      "16"
+    ],
+    "reponse": 0,
+    "explication": "Il a aussi 16 sommets, 24 faces carrées et 8 cellules cubiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tesseract",
+    "verif": [
+      "32",
+      "16",
+      "24"
+    ]
+  },
+  {
+    "id": "math-5-0330",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Il existe des fonctions continues partout, mais qui n'ont de dérivée en aucun point.",
+    "reponse": true,
+    "explication": "Karl Weierstrass en a présenté un exemple en 1872, à la surprise des mathématiciens de son temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fonction_de_Weierstrass",
+    "verif": [
+      "1872",
+      "dérivable",
+      "continue"
+    ]
+  },
+  {
+    "id": "math-5-0331",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Un robinet remplit une cuve en 3 heures, un autre en 6 heures. En combien d'heures la remplissent-ils ensemble ?",
+    "reponse": "2",
+    "variantes": [
+      "2 heures",
+      "deux",
+      "deux heures",
+      "2 h"
+    ],
+    "explication": "En une heure, ils remplissent 1/3 + 1/6 = 1/2 de la cuve.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0332",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de sin(x) entre 0 et π ?",
+    "choix": [
+      "2",
+      "1",
+      "π",
+      "0"
+    ],
+    "reponse": 0,
+    "explication": "Une primitive de sin(x) est −cos(x), donc l'intégrale vaut −cos(π) + cos(0) = 1 + 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0333",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Vers quelle limite tend √(n² + n) − n quand n tend vers l'infini ?",
+    "choix": [
+      "1/2",
+      "0",
+      "+∞",
+      "1"
+    ],
+    "reponse": 0,
+    "explication": "En multipliant par la quantité conjuguée, on obtient n / (√(n² + n) + n), qui tend vers 1/2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0334",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance un dé équilibré jusqu'à obtenir un 6. Combien de lancers faut-il en moyenne ?",
+    "choix": [
+      "6",
+      "3,5",
+      "12",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Quand un événement a une probabilité p, il faut en moyenne 1/p essais pour le voir arriver.",
+    "valide": true,
+    "source": "calcul"
   }
 ]
