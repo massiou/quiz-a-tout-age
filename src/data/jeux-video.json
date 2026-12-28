@@ -8930,5 +8930,470 @@
       "lapin",
       "1999"
     ]
+  },
+  {
+    "id": "jv-5-0288",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur dirigea la conception de la Fairchild Channel F, première console à cartouches interchangeables ?",
+    "choix": [
+      "Jay Miner",
+      "Steve Russell",
+      "Jerry Lawson",
+      "Allan Alcorn"
+    ],
+    "reponse": 2,
+    "explication": "C'était l'un des rares ingénieurs afro-américains de l'industrie du jeu vidéo dans les années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jerry_Lawson",
+    "verif": [
+      "Channel F",
+      "cartouches"
+    ]
+  },
+  {
+    "id": "jv-5-0289",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle programmeuse a créé « River Raid », paru en 1982 sur Atari 2600 ?",
+    "choix": [
+      "Brenda Romero",
+      "Carol Shaw",
+      "Dona Bailey",
+      "Roberta Williams"
+    ],
+    "reponse": 1,
+    "explication": "On la considère comme l'une des premières femmes conceptrices de jeux vidéo.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carol_Shaw",
+    "verif": [
+      "River Raid",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0290",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cofondateur d'Atari créa aussi la chaîne de restaurants-spectacles Chuck E. Cheese ?",
+    "choix": [
+      "Jack Tramiel",
+      "Nolan Bushnell",
+      "Ted Dabney",
+      "Trip Hawkins"
+    ],
+    "reponse": 1,
+    "explication": "Steve Jobs travailla chez Atari sous sa direction, avant de fonder Apple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nolan_Bushnell",
+    "verif": [
+      "Chuck E. Cheese",
+      "Atari"
+    ]
+  },
+  {
+    "id": "jv-5-0291",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur britannique, cofondateur de Bullfrog, a ensuite dirigé Lionhead et créé la série « Fable » ?",
+    "choix": [
+      "Peter Molyneux",
+      "David Braben",
+      "Julian Gollop",
+      "Chris Sawyer"
+    ],
+    "reponse": 0,
+    "explication": "Il est connu pour les « god games », où le joueur tient le rôle d'un dieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peter_Molyneux",
+    "verif": [
+      "Bullfrog",
+      "Lionhead",
+      "Fable"
+    ]
+  },
+  {
+    "id": "jv-5-0292",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur de Sega a conçu « Hang-On », « Out Run » et « Virtua Fighter » ?",
+    "choix": [
+      "Toshihiro Nagoshi",
+      "Yu Suzuki",
+      "Yuji Naka",
+      "Tetsuya Mizuguchi"
+    ],
+    "reponse": 1,
+    "explication": "Il a poursuivi avec la série d'aventure « Shenmue ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Y%C5%AB_Suzuki",
+    "verif": [
+      "Hang-On",
+      "Virtua Fighter",
+      "Shenmue"
+    ]
+  },
+  {
+    "id": "jv-5-0293",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur français a imaginé Rayman et « Beyond Good and Evil » ?",
+    "choix": [
+      "David Cage",
+      "Frédérick Raynal",
+      "Éric Chahi",
+      "Michel Ancel"
+    ],
+    "reponse": 3,
+    "explication": "En 2020, il a annoncé quitter le jeu vidéo pour se consacrer à un sanctuaire pour animaux sauvages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michel_Ancel",
+    "verif": [
+      "Rayman",
+      "Beyond Good",
+      "2020"
+    ]
+  },
+  {
+    "id": "jv-5-0294",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio parisien, fondé par David Cage, a créé « Heavy Rain » et « Fahrenheit » ?",
+    "choix": [
+      "Dontnod Entertainment",
+      "Cyanide",
+      "Quantic Dream",
+      "Arkane Studios"
+    ],
+    "reponse": 2,
+    "explication": "Le premier jeu du studio, « The Nomad Soul », comportait des chansons de David Bowie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quantic_Dream",
+    "verif": [
+      "Heavy Rain",
+      "David Cage",
+      "Paris"
+    ]
+  },
+  {
+    "id": "jv-5-0295",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur français, fondé en 1983 par Bruno Bonnell et Christophe Sapet, avait un tatou pour logo ?",
+    "choix": [
+      "Infogrames",
+      "Loriciel",
+      "Cryo Interactive",
+      "Titus Interactive"
+    ],
+    "reponse": 0,
+    "explication": "Après avoir racheté la marque Atari, la société a pris le nom d'Atari SA en 2009.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Infogrames_Entertainment",
+    "verif": [
+      "tatou",
+      "1983",
+      "Bonnell"
+    ]
+  },
+  {
+    "id": "jv-5-0296",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de tir spatial d'Irem, sorti en 1987, donne au joueur un module appelé « Force » ?",
+    "choix": [
+      "Darius",
+      "Gradius",
+      "R-Type",
+      "Xevious"
+    ],
+    "reponse": 2,
+    "explication": "Le joueur y affronte l'empire Bydo à bord d'un vaisseau qui peut concentrer son tir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R-Type",
+    "verif": [
+      "Irem",
+      "1987"
+    ]
+  },
+  {
+    "id": "jv-5-0297",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de tir de Konami, sorti en 1985, popularisa une barre d'améliorations que l'on choisit en ramassant des capsules ?",
+    "choix": [
+      "Zaxxon",
+      "Galaxian",
+      "Gradius",
+      "1942"
+    ],
+    "reponse": 2,
+    "explication": "Le vaisseau du joueur s'appelle Vic Viper. Le code Konami est né dans sa version NES.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gradius_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Konami",
+      "1985",
+      "capsules"
+    ]
+  },
+  {
+    "id": "jv-5-0298",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Bomberman », comment le héros détruit-il les murs et les ennemis ?",
+    "choix": [
+      "En tirant des flèches",
+      "En lançant des boomerangs",
+      "En sautant dessus à pieds joints",
+      "En posant des bombes à retardement"
+    ],
+    "reponse": 3,
+    "explication": "Hudson Soft a créé la série au début des années 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bomberman",
+    "verif": [
+      "bombes",
+      "Hudson Soft"
+    ]
+  },
+  {
+    "id": "jv-5-0299",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Dig Dug », de Namco, comment le héros élimine-t-il ses ennemis souterrains ?",
+    "choix": [
+      "Il les gèle",
+      "Il les arrose d'eau",
+      "Il les mange",
+      "Il les gonfle avec une pompe"
+    ],
+    "reponse": 3,
+    "explication": "Il peut aussi faire tomber des rochers sur eux. Le jeu est sorti dans les salles d'arcade en 1982.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dig_Dug",
+    "verif": [
+      "pompe",
+      "Namco",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0300",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de Lucas Pope place le joueur à un poste de contrôle de l'immigration, dans l'État fictif d'Arstotzka ?",
+    "choix": [
+      "This War of Mine",
+      "Not Tonight",
+      "Return of the Obra Dinn",
+      "Papers, Please"
+    ],
+    "reponse": 3,
+    "explication": "Il faut vérifier passeports et visas selon des règles qui changent chaque jour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papers%2C_Please",
+    "verif": [
+      "Arstotzka",
+      "Pope"
+    ]
+  },
+  {
+    "id": "jv-5-0301",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de réflexion de 2D Boy, sorti en 2008, demande de bâtir des ponts et des tours avec des boules de matière vivante ?",
+    "choix": [
+      "Crayon Physics",
+      "Cut the Rope",
+      "World of Goo",
+      "Osmos"
+    ],
+    "reponse": 2,
+    "explication": "Deux anciens employés d'Electronic Arts l'ont réalisé presque seuls.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/World_of_Goo",
+    "verif": [
+      "2D Boy",
+      "2008"
+    ]
+  },
+  {
+    "id": "jv-5-0302",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Super Meat Boy », qui le héros doit-il sauver des griffes du Dr. Fetus ?",
+    "choix": [
+      "Brownie",
+      "Steak Lady",
+      "Bandage Girl",
+      "Princess Peach"
+    ],
+    "reponse": 2,
+    "explication": "Edmund McMillen et Tommy Refenes ont créé ce jeu de plateforme très difficile, sorti en 2010.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Meat_Boy",
+    "verif": [
+      "Bandage Girl",
+      "McMillen",
+      "2010"
+    ]
+  },
+  {
+    "id": "jv-5-0303",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur a publié « Plantes contre Zombies » en 2009 ?",
+    "choix": [
+      "Zynga",
+      "PopCap Games",
+      "Rovio",
+      "King"
+    ],
+    "reponse": 1,
+    "explication": "Les joueurs y défendent leur maison avec des tournesols et des pistopois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plantes_contre_zombies",
+    "verif": [
+      "PopCap",
+      "2009"
+    ]
+  },
+  {
+    "id": "jv-5-0304",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a développé la série de jeux de rôle « Persona » ?",
+    "choix": [
+      "Square Enix",
+      "Level-5",
+      "Atlus",
+      "Nihon Falcom"
+    ],
+    "reponse": 2,
+    "explication": "Elle est dérivée d'une autre série du même studio, « Megami Tensei ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Persona_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "Atlus",
+      "Megami Tensei"
+    ]
+  },
+  {
+    "id": "jv-5-0305",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle province se passe « The Elder Scrolls V », sorti en 2011 ?",
+    "reponse": "Bordeciel",
+    "variantes": [
+      "Skyrim",
+      "Bordeciel (Skyrim)"
+    ],
+    "explication": "Le joueur y incarne l'Enfant de dragon, capable d'absorber l'âme des dragons et d'utiliser leurs cris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+    "verif": [
+      "Bordeciel",
+      "2011",
+      "dragon"
+    ]
+  },
+  {
+    "id": "jv-5-0306",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console 8 bits de Sega eut un grand succès en Europe et au Brésil, face à la NES ?",
+    "choix": [
+      "La Game Gear",
+      "La Master System",
+      "La Saturn",
+      "La Dreamcast"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu « Alex Kidd in Miracle World » était intégré à certains modèles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Master_System",
+    "verif": [
+      "Brésil",
+      "Europe",
+      "Alex Kidd"
+    ]
+  },
+  {
+    "id": "jv-5-0307",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle console d'Atari, sortie en 1993, était vendue comme une machine « 64 bits » ?",
+    "choix": [
+      "L'Atari 5200",
+      "L'Atari 7800",
+      "La Lynx",
+      "La Jaguar"
+    ],
+    "reponse": 3,
+    "explication": "Son échec commercial poussa Atari à quitter le marché des consoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atari_Jaguar",
+    "verif": [
+      "64 bits",
+      "1993"
+    ]
+  },
+  {
+    "id": "jv-5-0308",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le jeu éducatif « The Oregon Trail » a été créé en 1971 par des enseignants.",
+    "reponse": true,
+    "explication": "Don Rawitsch l'imagina avec deux collègues pour un cours d'histoire sur les pionniers américains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Oregon_Trail_(jeu_vid%C3%A9o)",
+    "verif": [
+      "1971",
+      "Rawitsch"
+    ]
+  },
+  {
+    "id": "jv-5-0309",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle société édite « Candy Crush Saga », lancé en 2012 sur Facebook puis sur téléphone ?",
+    "choix": [
+      "Supercell",
+      "Playrix",
+      "Zynga",
+      "King"
+    ],
+    "reponse": 3,
+    "explication": "Le but est d'aligner au moins trois bonbons identiques, comme dans d'autres jeux dits « match-3 ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Candy_Crush_Saga",
+    "verif": [
+      "King",
+      "2012",
+      "Facebook"
+    ]
   }
 ]

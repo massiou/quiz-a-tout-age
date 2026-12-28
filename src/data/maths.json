@@ -11765,5 +11765,423 @@
     "explication": "Quand un événement a une probabilité p, il faut en moyenne 1/p essais pour le voir arriver.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-5-0335",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On écrit 2 puissance 15 en base 10. Combien vaut la somme de ses chiffres ?",
+    "choix": [
+      "24",
+      "32",
+      "26",
+      "20"
+    ],
+    "reponse": 2,
+    "explication": "2 puissance 15 vaut 32 768, et 3 + 2 + 7 + 6 + 8 = 26.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0336",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de diviseurs positifs le nombre 1 000 possède-t-il ?",
+    "choix": [
+      "16",
+      "8",
+      "20",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "1 000 = 2³ × 5³ : on a 4 choix d'exposant pour 2 et 4 pour 5, soit 4 × 4 = 16 diviseurs.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0337",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance deux dés équilibrés. Quelle est la probabilité que leur somme soit un nombre premier ?",
+    "choix": [
+      "5/12",
+      "1/3",
+      "1/2",
+      "4/9"
+    ],
+    "reponse": 0,
+    "explication": "Les sommes 2, 3, 5, 7 et 11 s'obtiennent de 1, 2, 4, 6 et 2 façons, soit 15 cas sur 36.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0338",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Un train de 200 m de long roule à 72 km/h. Combien de secondes met-il pour traverser entièrement un tunnel de 800 m ?",
+    "reponse": "50",
+    "variantes": [
+      "50 s",
+      "50 secondes",
+      "cinquante"
+    ],
+    "explication": "72 km/h font 20 m/s. Pour sortir complètement, le train doit parcourir 800 + 200 = 1 000 m.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0339",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'anagrammes, avec ou sans signification, peut-on former avec toutes les lettres du mot « ANANAS » ?",
+    "choix": [
+      "60",
+      "30",
+      "120",
+      "720"
+    ],
+    "reponse": 0,
+    "explication": "On divise 6! = 720 par 3! (les trois A) et par 2! (les deux N) : 720 ÷ 12 = 60.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0340",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de la fonction racine carrée de (1 + x²) ?",
+    "choix": [
+      "2x/√(1 + x²)",
+      "1/(2√(1 + x²))",
+      "2x·√(1 + x²)",
+      "x/√(1 + x²)"
+    ],
+    "reponse": 3,
+    "explication": "On applique la formule (√u)′ = u′/(2√u) avec u = 1 + x² et u′ = 2x.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0341",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de la racine carrée de x entre 0 et 1 ?",
+    "choix": [
+      "1/2",
+      "1/3",
+      "3/2",
+      "2/3"
+    ],
+    "reponse": 3,
+    "explication": "Une primitive de √x est (2/3)·x·√x, qui vaut 2/3 en 1 et 0 en 0.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0342",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Vers quelle limite tend (1 − cos x)/x² quand x tend vers 0 ?",
+    "choix": [
+      "1",
+      "0",
+      "+∞",
+      "1/2"
+    ],
+    "reponse": 3,
+    "explication": "Près de 0, cos x se comporte comme 1 − x²/2 : le quotient se rapproche donc de 1/2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0343",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut la somme infinie 1/2 + 2/4 + 3/8 + 4/16 + 5/32 + … ?",
+    "choix": [
+      "3/2",
+      "1",
+      "2",
+      "Elle est infinie"
+    ],
+    "reponse": 2,
+    "explication": "Si S est cette somme, S − S/2 = 1/2 + 1/4 + 1/8 + … = 1, donc S = 2.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0344",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus petit nombre premier p pour lequel 2ᵖ − 1 n'est pas premier ?",
+    "choix": [
+      "23",
+      "11",
+      "7",
+      "13"
+    ],
+    "reponse": 1,
+    "explication": "2¹¹ − 1 = 2 047 = 23 × 89. Pour p = 2, 3, 5 et 7, on obtient bien des nombres premiers : 3, 7, 31 et 127.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0345",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel domaine l'Américaine Marjorie Rice, sans formation supérieure en mathématiques, fit-elle des découvertes à partir de 1975 ?",
+    "choix": [
+      "Les pavages du plan par des pentagones",
+      "Les décimales du nombre pi",
+      "La théorie des nœuds",
+      "Les nombres premiers géants"
+    ],
+    "reponse": 0,
+    "explication": "Elle avait découvert le sujet dans la rubrique de Martin Gardner, dans la revue « Scientific American ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marjorie_Rice",
+    "verif": [
+      "pentagon",
+      "amatrice",
+      "Gardner"
+    ]
+  },
+  {
+    "id": "math-5-0346",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant hongro-américain a publié en 1944, avec Oskar Morgenstern, l'ouvrage fondateur de la théorie des jeux ?",
+    "choix": [
+      "George Pólya",
+      "John von Neumann",
+      "Eugene Wigner",
+      "Paul Erdős"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi donné son nom à l'architecture utilisée par presque tous les ordinateurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_von_Neumann",
+    "verif": [
+      "1944",
+      "Morgenstern"
+    ]
+  },
+  {
+    "id": "math-5-0347",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que cherche-t-on dans le « problème du voyageur de commerce » ?",
+    "choix": [
+      "Le moyen de remplir au mieux un sac à dos",
+      "Le prix de vente qui rapporte le plus",
+      "Le plus court circuit passant une fois par chaque ville",
+      "Le nombre minimal de couleurs d'une carte"
+    ],
+    "reponse": 2,
+    "explication": "Son énoncé est simple, mais on ne connaît aucun algorithme qui le résolve rapidement dans tous les cas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_voyageur_de_commerce",
+    "verif": [
+      "plus court",
+      "ville"
+    ]
+  },
+  {
+    "id": "math-5-0348",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Selon le théorème démontré par Lagrange en 1770, combien de carrés parfaits suffisent toujours pour écrire un entier naturel comme leur somme ?",
+    "reponse": "4",
+    "variantes": [
+      "quatre",
+      "4 carrés",
+      "quatre carrés"
+    ],
+    "explication": "Par exemple, 7 = 4 + 1 + 1 + 1 : trois carrés ne suffiraient pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_quatre_carr%C3%A9s_de_Lagrange",
+    "verif": [
+      "1770",
+      "quatre carrés"
+    ]
+  },
+  {
+    "id": "math-5-0349",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien grec a donné leurs noms à l'ellipse, à la parabole et à l'hyperbole dans son traité des Coniques ?",
+    "choix": [
+      "Pappus d'Alexandrie",
+      "Ménélaos d'Alexandrie",
+      "Apollonios de Perga",
+      "Euclide"
+    ],
+    "reponse": 2,
+    "explication": "Sept des huit livres de son traité nous sont parvenus, dont trois seulement grâce à des traductions arabes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apollonios_de_Perga",
+    "verif": [
+      "Coniques",
+      "ellipse",
+      "hyperbole"
+    ]
+  },
+  {
+    "id": "math-5-0350",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel moine italien, ami de Léonard de Vinci, a publié en 1494 un livre célèbre pour sa présentation de la comptabilité en partie double ?",
+    "choix": [
+      "Giordano Bruno",
+      "Matteo Ricci",
+      "Bonaventura Cavalieri",
+      "Luca Pacioli"
+    ],
+    "reponse": 3,
+    "explication": "Léonard de Vinci a dessiné les polyèdres d'un autre de ses livres, « De divina proportione ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luca_Pacioli",
+    "verif": [
+      "1494",
+      "partie double",
+      "Vinci"
+    ]
+  },
+  {
+    "id": "math-5-0351",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien italien du XVIe siècle a énoncé le premier, dans son « Algebra », des règles de calcul sur les nombres imaginaires ?",
+    "choix": [
+      "Ludovico Ferrari",
+      "Scipione del Ferro",
+      "Evangelista Torricelli",
+      "Raphaël Bombelli"
+    ],
+    "reponse": 3,
+    "explication": "Son traité d'algèbre paraît en 1572, l'année de sa mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Bombelli",
+    "verif": [
+      "Algebra",
+      "1572"
+    ]
+  },
+  {
+    "id": "math-5-0352",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel problème consiste à trouver la place du dernier survivant d'un cercle dont on élimine une personne à intervalles réguliers ?",
+    "choix": [
+      "Le problème de Josèphe",
+      "Le problème de Bâle",
+      "Le problème de Waring",
+      "Le problème de Dirichlet"
+    ],
+    "reponse": 0,
+    "explication": "Il doit son nom à l'historien Flavius Josèphe, qui raconte avoir survécu ainsi à un siège.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Jos%C3%A8phe",
+    "verif": [
+      "Flavius Josèphe"
+    ]
+  },
+  {
+    "id": "math-5-0353",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La base du système de numération maya est le nombre 20.",
+    "reponse": true,
+    "explication": "Les Mayas écrivaient les nombres avec des points (1), des traits (5) et un signe pour le zéro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_maya",
+    "verif": [
+      "vingt",
+      "points",
+      "traits"
+    ]
+  },
+  {
+    "id": "math-5-0354",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet fractal obtient-on en perçant un cube de trous carrés, puis en recommençant sur chaque petit cube restant ?",
+    "choix": [
+      "La courbe de Hilbert",
+      "L'éponge de Menger",
+      "Le tapis de Sierpiński",
+      "La poussière de Cantor"
+    ],
+    "reponse": 1,
+    "explication": "Son volume tend vers zéro alors que sa surface devient infinie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ponge_de_Menger",
+    "verif": [
+      "Menger",
+      "Cantor"
+    ]
+  },
+  {
+    "id": "math-5-0355",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe en forme de huit couché porte le nom d'un mathématicien suisse qui l'a étudiée en 1694 ?",
+    "choix": [
+      "La lemniscate de Bernoulli",
+      "Le limaçon de Pascal",
+      "La cissoïde de Dioclès",
+      "Le folium de Descartes"
+    ],
+    "reponse": 0,
+    "explication": "Elle ressemble au symbole de l'infini ; son nom vient d'un mot latin qui désigne un ruban.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lemniscate_de_Bernoulli",
+    "verif": [
+      "1694",
+      "ruban"
+    ]
+  },
+  {
+    "id": "math-5-0356",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant persan, installé à Samarcande, a calculé en 1424 seize décimales exactes de pi ?",
+    "choix": [
+      "Avicenne",
+      "Al-Kashi",
+      "Nasir ad-Din at-Tusi",
+      "Al-Biruni"
+    ],
+    "reponse": 1,
+    "explication": "En France, la loi des cosinus porte son nom ; il travaillait à l'observatoire d'Ulugh Beg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Al-Kashi",
+    "verif": [
+      "Samarcande",
+      "Ulugh Beg",
+      "décimales"
+    ]
   }
 ]

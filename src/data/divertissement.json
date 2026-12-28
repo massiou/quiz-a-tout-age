@@ -9862,5 +9862,473 @@
       "Kerala",
       "maquillage"
     ]
+  },
+  {
+    "id": "div-5-0303",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle station balnéaire Jacques Tati a-t-il tourné « Les Vacances de monsieur Hulot » ?",
+    "choix": [
+      "Saint-Marc-sur-Mer",
+      "Étretat",
+      "Royan",
+      "Le Touquet"
+    ],
+    "reponse": 0,
+    "explication": "Une statue de monsieur Hulot, penché en avant, y regarde aujourd'hui la plage, près de Saint-Nazaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Vacances_de_monsieur_Hulot",
+    "verif": [
+      "Saint-Marc-sur-Mer"
+    ]
+  },
+  {
+    "id": "div-5-0304",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de Jean Cocteau, sorti en 1946, réunit Jean Marais et Josette Day dans un conte de fées ?",
+    "choix": [
+      "Peau d'âne",
+      "La Belle et la Bête",
+      "L'Éternel Retour",
+      "Orphée"
+    ],
+    "reponse": 1,
+    "explication": "Le maquillage de la Bête demandait plusieurs heures de travail à Jean Marais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte_(film%2C_1946)",
+    "verif": [
+      "Cocteau",
+      "Marais",
+      "Josette Day"
+    ]
+  },
+  {
+    "id": "div-5-0305",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit le scénario d'« Hiroshima mon amour », film d'Alain Resnais sorti en 1959 ?",
+    "choix": [
+      "Alain Robbe-Grillet",
+      "Marguerite Duras",
+      "Françoise Sagan",
+      "Jean Cayrol"
+    ],
+    "reponse": 1,
+    "explication": "Emmanuelle Riva et Eiji Okada y tiennent les deux rôles principaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hiroshima%2C_mon_amour",
+    "verif": [
+      "Duras",
+      "1959",
+      "Riva"
+    ]
+  },
+  {
+    "id": "div-5-0306",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Fenêtre sur cour » d'Hitchcock, quel est le métier du héros immobilisé, joué par James Stewart ?",
+    "choix": [
+      "Architecte",
+      "Détective",
+      "Photographe",
+      "Avocat"
+    ],
+    "reponse": 2,
+    "explication": "La jambe dans le plâtre, il observe ses voisins ; Grace Kelly joue sa fiancée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fen%C3%AAtre_sur_cour",
+    "verif": [
+      "photographe",
+      "Grace Kelly"
+    ]
+  },
+  {
+    "id": "div-5-0307",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel roman de Joseph Conrad « Apocalypse Now » de Coppola est-il librement adapté ?",
+    "choix": [
+      "Typhon",
+      "Au cœur des ténèbres",
+      "Nostromo",
+      "Lord Jim"
+    ],
+    "reponse": 1,
+    "explication": "Coppola a transposé l'histoire du Congo colonial à la guerre du Viêt Nam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apocalypse_Now",
+    "verif": [
+      "Conrad",
+      "Au cœur des ténèbres"
+    ]
+  },
+  {
+    "id": "div-5-0308",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Philip K. Dick a inspiré le film « Blade Runner » de Ridley Scott ?",
+    "choix": [
+      "Substance Mort",
+      "Les androïdes rêvent-ils de moutons électriques ?",
+      "Le Maître du Haut Château",
+      "Ubik"
+    ],
+    "reponse": 1,
+    "explication": "Le compositeur grec Vangelis a signé la musique du film, sorti en 1982.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blade_Runner_(film)",
+    "verif": [
+      "moutons électriques",
+      "Vangelis",
+      "1982"
+    ]
+  },
+  {
+    "id": "div-5-0309",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le film « Huit et demi » de Fellini, quel est le métier de Guido, le héros joué par Marcello Mastroianni ?",
+    "choix": [
+      "Écrivain",
+      "Médecin",
+      "Journaliste",
+      "Réalisateur"
+    ],
+    "reponse": 3,
+    "explication": "Le titre fait allusion au nombre de films que Fellini estimait avoir tournés jusque-là.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huit_et_demi",
+    "verif": [
+      "Guido",
+      "réalisateur",
+      "Mastroianni"
+    ]
+  },
+  {
+    "id": "div-5-0310",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur autrichien a tiré l'opéra « Wozzeck », créé à Berlin en 1925, d'une pièce de Georg Büchner ?",
+    "choix": [
+      "Arnold Schönberg",
+      "Kurt Weill",
+      "Anton Webern",
+      "Alban Berg"
+    ],
+    "reponse": 3,
+    "explication": "La pièce, restée inachevée, raconte la chute d'un soldat pauvre et humilié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wozzeck",
+    "verif": [
+      "Berg",
+      "1925",
+      "Büchner"
+    ]
+  },
+  {
+    "id": "div-5-0311",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le dernier opéra de Verdi, une comédie créée à la Scala en 1893 ?",
+    "choix": [
+      "Simon Boccanegra",
+      "Falstaff",
+      "Otello",
+      "Don Carlos"
+    ],
+    "reponse": 1,
+    "explication": "Verdi avait près de 80 ans ; le livret d'Arrigo Boito s'inspire de Shakespeare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Falstaff_(op%C3%A9ra)",
+    "verif": [
+      "1893",
+      "Boito",
+      "Scala"
+    ]
+  },
+  {
+    "id": "div-5-0312",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « Le Chevalier à la rose », opéra créé à Dresde en 1911 ?",
+    "choix": [
+      "Franz Lehár",
+      "Richard Strauss",
+      "Gustav Mahler",
+      "Engelbert Humperdinck"
+    ],
+    "reponse": 1,
+    "explication": "Le livret est de l'écrivain Hugo von Hofmannsthal. L'histoire se passe à Vienne, au XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Der_Rosenkavalier",
+    "verif": [
+      "Strauss",
+      "Hofmannsthal",
+      "1911"
+    ]
+  },
+  {
+    "id": "div-5-0313",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a peint « Le Serment des Horaces », achevé en 1785 ?",
+    "choix": [
+      "Nicolas Poussin",
+      "Antoine-Jean Gros",
+      "Jacques-Louis David",
+      "Jean-Auguste-Dominique Ingres"
+    ],
+    "reponse": 2,
+    "explication": "Peint à Rome, ce tableau devint un manifeste du néoclassicisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Serment_des_Horaces",
+    "verif": [
+      "David",
+      "1785",
+      "Rome"
+    ]
+  },
+  {
+    "id": "div-5-0314",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel village Van Gogh a-t-il peint « Les Mangeurs de pommes de terre » en 1885 ?",
+    "choix": [
+      "Nuenen",
+      "Auvers-sur-Oise",
+      "Zundert",
+      "Arles"
+    ],
+    "reponse": 0,
+    "explication": "Le tableau montre un repas de paysans du Brabant, à la lumière d'une lampe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Mangeurs_de_pommes_de_terre",
+    "verif": [
+      "Nuenen",
+      "1885"
+    ]
+  },
+  {
+    "id": "div-5-0315",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre lorrain a réalisé « Le Tricheur à l'as de carreau » ?",
+    "choix": [
+      "Georges de La Tour",
+      "Claude Gellée",
+      "Jacques Callot",
+      "Simon Vouet"
+    ],
+    "reponse": 0,
+    "explication": "Le tableau est au Louvre ; une version proche, avec un as de trèfle, se trouve à Fort Worth, au Texas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Tricheur_%C3%A0_l'as_de_carreau",
+    "verif": [
+      "La Tour",
+      "Fort Worth",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0316",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a imaginé « Habitat 67 », un ensemble de cubes empilés construit à Montréal ?",
+    "choix": [
+      "Buckminster Fuller",
+      "Moshe Safdie",
+      "Louis Kahn",
+      "Frei Otto"
+    ],
+    "reponse": 1,
+    "explication": "Il l'a conçu à partir de son projet d'étudiant, et l'a réalisé pour l'Exposition universelle de 1967.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Habitat_67",
+    "verif": [
+      "Safdie",
+      "Montréal"
+    ]
+  },
+  {
+    "id": "div-5-0317",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte italien de la Renaissance a dessiné la villa Rotonda, près de Vicence ?",
+    "choix": [
+      "Giulio Romano",
+      "Donato Bramante",
+      "Andrea Palladio",
+      "Leon Battista Alberti"
+    ],
+    "reponse": 2,
+    "explication": "Son style a inspiré le « palladianisme », très présent en Angleterre et aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andrea_Palladio",
+    "verif": [
+      "Rotonda",
+      "Vicence",
+      "palladianisme"
+    ]
+  },
+  {
+    "id": "div-5-0318",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la BD « Iznogoud », quel est le but constant du grand vizir ?",
+    "choix": [
+      "Épouser la fille du sultan",
+      "Conquérir la Perse",
+      "Retrouver la lampe d'Aladin",
+      "Devenir calife à la place du calife"
+    ],
+    "reponse": 3,
+    "explication": "Goscinny et Tabary ont créé la série en 1962. Le nom évoque l'anglais « is no good ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iznogoud",
+    "verif": [
+      "calife à la place du calife",
+      "Tabary",
+      "Goscinny"
+    ]
+  },
+  {
+    "id": "div-5-0319",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle série de BD suit un Viking recueilli bébé dans une capsule et surnommé l'« enfant des étoiles » ?",
+    "choix": [
+      "Hägar Dünor",
+      "Lanfeust de Troy",
+      "Le Scrameustache",
+      "Thorgal"
+    ],
+    "reponse": 3,
+    "explication": "Le Belge Jean Van Hamme et le Polonais Grzegorz Rosiński l'ont créée en 1977.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thorgal",
+    "verif": [
+      "Van Hamme",
+      "Rosiński",
+      "1977"
+    ]
+  },
+  {
+    "id": "div-5-0320",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la BD « Blacksad », quel animal est le détective John Blacksad ?",
+    "choix": [
+      "Un renard",
+      "Un chat",
+      "Un loup",
+      "Un ours"
+    ],
+    "reponse": 1,
+    "explication": "Les auteurs, Juan Díaz Canales et Juanjo Guarnido, sont espagnols ; l'histoire se passe dans l'Amérique des années 1950.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blacksad",
+    "verif": [
+      "chat",
+      "Canales",
+      "Guarnido"
+    ]
+  },
+  {
+    "id": "div-5-0321",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel dessinateur a créé Achille Talon, héros bavard au gros nez apparu dans « Pilote » en 1963 ?",
+    "reponse": "Greg",
+    "variantes": [
+      "Michel Greg",
+      "Michel Régnier"
+    ],
+    "explication": "Il a aussi été rédacteur en chef du journal « Tintin » et scénariste de nombreuses séries.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Achille_Talon",
+    "verif": [
+      "Greg",
+      "1963",
+      "Pilote"
+    ]
+  },
+  {
+    "id": "div-5-0322",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le parc Güell, à Barcelone, devait à l'origine être une cité-jardin avec des maisons à vendre.",
+    "reponse": true,
+    "explication": "Le projet d'Eusebi Güell et de Gaudí fut un échec commercial ; le parc devint public dans les années 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parc_G%C3%BCell",
+    "verif": [
+      "cité-jardin",
+      "Gaudí"
+    ]
+  },
+  {
+    "id": "div-5-0323",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur italien a écrit « Pagliacci », opéra sur une troupe de comédiens ambulants ?",
+    "choix": [
+      "Ruggero Leoncavallo",
+      "Pietro Mascagni",
+      "Umberto Giordano",
+      "Gaetano Donizetti"
+    ],
+    "reponse": 0,
+    "explication": "On le joue souvent dans la même soirée que « Cavalleria rusticana ». Son air le plus connu est « Vesti la giubba ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pagliacci",
+    "verif": [
+      "Leoncavallo",
+      "Cavalleria rusticana",
+      "Vesti la giubba"
+    ]
+  },
+  {
+    "id": "div-5-0324",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel manga raconte l'histoire de Light Yagami, lycéen qui trouve un carnet aux pouvoirs surnaturels ?",
+    "choix": [
+      "Bakuman",
+      "Bleach",
+      "Hunter × Hunter",
+      "Death Note"
+    ],
+    "reponse": 3,
+    "explication": "Tsugumi Ōba en a écrit le scénario et Takeshi Obata l'a dessiné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Death_Note",
+    "verif": [
+      "Light Yagami",
+      "Obata"
+    ]
   }
 ]

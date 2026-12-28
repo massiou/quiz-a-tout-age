@@ -9802,5 +9802,479 @@
       "Peyron",
       "1993"
     ]
+  },
+  {
+    "id": "spo-5-0286",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville accueillit les Jeux olympiques d'été de 1912, où l'on utilisa un chronométrage électrique semi-automatique ?",
+    "choix": [
+      "Stockholm",
+      "Londres",
+      "Anvers",
+      "Amsterdam"
+    ],
+    "reponse": 0,
+    "explication": "Le pentathlon moderne y fit ses débuts, tout comme les concours d'art.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1912",
+    "verif": [
+      "Stockholm",
+      "pentathlon moderne"
+    ]
+  },
+  {
+    "id": "spo-5-0287",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année la flamme olympique brûla-t-elle pour la première fois pendant des Jeux d'été, à Amsterdam ?",
+    "choix": [
+      "1932",
+      "1920",
+      "1928",
+      "1936"
+    ],
+    "reponse": 2,
+    "explication": "Les femmes purent aussi y participer pour la première fois à des épreuves d'athlétisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1928",
+    "verif": [
+      "flamme",
+      "Amsterdam",
+      "athlétisme"
+    ]
+  },
+  {
+    "id": "spo-5-0288",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville accueillit les Jeux d'été de 1948, les premiers après douze ans d'interruption ?",
+    "choix": [
+      "Helsinki",
+      "Melbourne",
+      "Londres",
+      "Rome"
+    ],
+    "reponse": 2,
+    "explication": "On les surnomma les « Jeux de l'austérité » : les athlètes logèrent dans des casernes et des écoles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1948",
+    "verif": [
+      "Londres",
+      "austérité"
+    ]
+  },
+  {
+    "id": "spo-5-0289",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel décathlonien britannique fut champion olympique en 1980 et en 1984 ?",
+    "choix": [
+      "Linford Christie",
+      "Daley Thompson",
+      "Colin Jackson",
+      "Steve Ovett"
+    ],
+    "reponse": 1,
+    "explication": "Il eut pour grand rival l'Allemand de l'Ouest Jürgen Hingsen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daley_Thompson",
+    "verif": [
+      "1980",
+      "1984",
+      "Hingsen"
+    ]
+  },
+  {
+    "id": "spo-5-0290",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle nageuse australienne remporta le 100 m nage libre lors de trois Jeux olympiques de suite, de 1956 à 1964 ?",
+    "choix": [
+      "Shane Gould",
+      "Dawn Fraser",
+      "Lorraine Crapp",
+      "Susie O'Neill"
+    ],
+    "reponse": 1,
+    "explication": "Elle fut aussi la première femme à nager cette distance en moins d'une minute, en 1962.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dawn_Fraser",
+    "verif": [
+      "1956",
+      "1964",
+      "minute"
+    ]
+  },
+  {
+    "id": "spo-5-0291",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle gymnaste tchécoslovaque gagna quatre médailles d'or aux Jeux de Mexico, en 1968 ?",
+    "choix": [
+      "Ludmila Tourischeva",
+      "Věra Čáslavská",
+      "Olga Korbut",
+      "Ágnes Keleti"
+    ],
+    "reponse": 1,
+    "explication": "Opposée à l'invasion de son pays, elle détourna la tête sur le podium pendant l'hymne soviétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1",
+    "verif": [
+      "1968",
+      "Mexico",
+      "quatre"
+    ]
+  },
+  {
+    "id": "spo-5-0292",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gymnaste japonais fut champion du monde du concours général six fois de suite, entre 2009 et 2015 ?",
+    "choix": [
+      "Sawao Katō",
+      "Kenzō Shirai",
+      "Daiki Hashimoto",
+      "Kōhei Uchimura"
+    ],
+    "reponse": 3,
+    "explication": "Il fut aussi champion olympique du concours général en 2012 et en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/K%C5%8Dhei_Uchimura",
+    "verif": [
+      "2009",
+      "2015",
+      "2012"
+    ]
+  },
+  {
+    "id": "spo-5-0293",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste français mit fin au règne d'Eddy Merckx en gagnant le Tour de France 1975 ?",
+    "choix": [
+      "Lucien Van Impe",
+      "Roger Pingeon",
+      "Bernard Thévenet",
+      "Laurent Fignon"
+    ],
+    "reponse": 2,
+    "explication": "Il prit le maillot jaune à Pra-Loup, puis gagna de nouveau le Tour en 1977.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bernard_Th%C3%A9venet",
+    "verif": [
+      "1975",
+      "1977",
+      "Pra-Loup"
+    ]
+  },
+  {
+    "id": "spo-5-0294",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel coureur est devenu en 2011 le premier Australien à remporter le Tour de France ?",
+    "choix": [
+      "Cadel Evans",
+      "Phil Anderson",
+      "Stuart O'Grady",
+      "Richie Porte"
+    ],
+    "reponse": 0,
+    "explication": "Il avait commencé par le VTT, discipline dont il a gagné deux fois la Coupe du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cadel_Evans",
+    "verif": [
+      "2011",
+      "Australien",
+      "VTT"
+    ]
+  },
+  {
+    "id": "spo-5-0295",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course cycliste est surnommée la « classique des feuilles mortes » ?",
+    "choix": [
+      "Paris-Tours",
+      "La Flèche wallonne",
+      "Le Tour de Lombardie",
+      "L'Amstel Gold Race"
+    ],
+    "reponse": 2,
+    "explication": "Créée en 1905, cette course italienne clôt la saison des cinq « monuments » du cyclisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_Lombardie",
+    "verif": [
+      "feuilles mortes",
+      "1905"
+    ]
+  },
+  {
+    "id": "spo-5-0296",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle compétition de golf oppose tous les deux ans une équipe d'Europe à une équipe des États-Unis ?",
+    "reponse": "Ryder Cup",
+    "variantes": [
+      "la Ryder Cup",
+      "coupe Ryder",
+      "la coupe Ryder"
+    ],
+    "explication": "Créée en 1927, elle opposait d'abord les États-Unis à la seule Grande-Bretagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ryder_Cup",
+    "verif": [
+      "Europe",
+      "États-Unis",
+      "1927"
+    ]
+  },
+  {
+    "id": "spo-5-0297",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays organisa et remporta la Coupe du monde de football 1934 ?",
+    "choix": [
+      "L'Italie",
+      "La France",
+      "L'Uruguay",
+      "La Hongrie"
+    ],
+    "reponse": 0,
+    "explication": "L'Italie battit la Tchécoslovaquie 2 à 1 après prolongation. L'Uruguay, tenant du titre, avait refusé de venir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1934",
+    "verif": [
+      "Italie",
+      "Tchécoslovaquie",
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "spo-5-0298",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays accueillit la Coupe du monde de football 1962, la deuxième gagnée par le Brésil ?",
+    "choix": [
+      "Le Mexique",
+      "L'Argentine",
+      "La Suède",
+      "Le Chili"
+    ],
+    "reponse": 3,
+    "explication": "Pelé se blessa dès le deuxième match ; Garrincha mena l'équipe jusqu'au titre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1962",
+    "verif": [
+      "Chili",
+      "Pelé",
+      "Garrincha"
+    ]
+  },
+  {
+    "id": "spo-5-0299",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel attaquant allemand, buteur en finale de la Coupe du monde 1974, était surnommé « der Bomber » ?",
+    "choix": [
+      "Karl-Heinz Rummenigge",
+      "Uwe Seeler",
+      "Jürgen Klinsmann",
+      "Gerd Müller"
+    ],
+    "reponse": 3,
+    "explication": "Avec le Bayern Munich, il marqua 365 buts en championnat d'Allemagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gerd_M%C3%BCller",
+    "verif": [
+      "der Bomber",
+      "365",
+      "1974"
+    ]
+  },
+  {
+    "id": "spo-5-0300",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel footballeur français, joueur du Stade de Reims et du Real Madrid, reçut le Ballon d'or en 1958 ?",
+    "choix": [
+      "Larbi Benbarek",
+      "Roger Piantoni",
+      "Raymond Kopa",
+      "Jean Vincent"
+    ],
+    "reponse": 2,
+    "explication": "Fils d'immigrés polonais, il avait travaillé à la mine dans sa jeunesse, à Nœux-les-Mines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raymond_Kopa",
+    "verif": [
+      "1958",
+      "Reims",
+      "mine"
+    ]
+  },
+  {
+    "id": "spo-5-0301",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel troisième-ligne et capitaine néo-zélandais souleva la Coupe du monde de rugby en 2011 et en 2015 ?",
+    "choix": [
+      "Kieran Read",
+      "Richie McCaw",
+      "Sean Fitzpatrick",
+      "Dan Carter"
+    ],
+    "reponse": 1,
+    "explication": "Il termina sa carrière avec 148 sélections chez les All Blacks.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Richie_McCaw",
+    "verif": [
+      "2011",
+      "2015",
+      "148"
+    ]
+  },
+  {
+    "id": "spo-5-0302",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui marqua le drop de la victoire anglaise à la dernière minute de la finale de la Coupe du monde de rugby 2003 ?",
+    "choix": [
+      "Jonny Wilkinson",
+      "Jason Robinson",
+      "Mike Catt",
+      "Martin Johnson"
+    ],
+    "reponse": 0,
+    "explication": "L'Angleterre battit l'Australie 20 à 17, à Sydney, après prolongation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_2003",
+    "verif": [
+      "Wilkinson",
+      "Australie",
+      "drop"
+    ]
+  },
+  {
+    "id": "spo-5-0303",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur gagna le tournoi de Wimbledon en 1985, à 17 ans, sans être tête de série ?",
+    "choix": [
+      "Boris Becker",
+      "Mats Wilander",
+      "Pat Cash",
+      "Stefan Edberg"
+    ],
+    "reponse": 0,
+    "explication": "Il gagna encore à Wimbledon en 1986 et en 1989.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boris_Becker",
+    "verif": [
+      "1985",
+      "1986",
+      "1989"
+    ]
+  },
+  {
+    "id": "spo-5-0304",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de cricket indien, né à Bombay, a débuté en équipe nationale à 16 ans, en 1989 ?",
+    "choix": [
+      "Sunil Gavaskar",
+      "Virat Kohli",
+      "Rahul Dravid",
+      "Sachin Tendulkar"
+    ],
+    "reponse": 3,
+    "explication": "Ce batteur a marqué plus de 15 000 « runs » en test-matchs, un total que personne n'avait atteint avant lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sachin_Tendulkar",
+    "verif": [
+      "1989",
+      "Bombay",
+      "cricket"
+    ]
+  },
+  {
+    "id": "spo-5-0305",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle escrimeuse italienne gagna le titre olympique individuel au fleuret en 2000, 2004 et 2008 ?",
+    "choix": [
+      "Giovanna Trillini",
+      "Valentina Vezzali",
+      "Elisa Di Francisca",
+      "Arianna Errigo"
+    ],
+    "reponse": 1,
+    "explication": "Elle a porté le drapeau italien aux Jeux de Londres, en 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Valentina_Vezzali",
+    "verif": [
+      "fleuret",
+      "2000",
+      "2004",
+      "2008"
+    ]
+  },
+  {
+    "id": "spo-5-0306",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel skieur autrichien remporta les trois épreuves de ski alpin aux Jeux d'hiver de 1956 ?",
+    "choix": [
+      "Franz Klammer",
+      "Karl Schranz",
+      "Toni Sailer",
+      "Hermann Maier"
+    ],
+    "reponse": 2,
+    "explication": "Né à Kitzbühel, il devint ensuite acteur et chanteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toni_Sailer",
+    "verif": [
+      "1956",
+      "Kitzbühel",
+      "acteur"
+    ]
+  },
+  {
+    "id": "spo-5-0307",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Au skeleton, l'athlète descend la piste sur le dos, les pieds en avant.",
+    "reponse": false,
+    "explication": "Il est à plat ventre, la tête en avant. C'est en luge que l'on descend sur le dos, les pieds en avant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skeleton",
+    "verif": [
+      "ventre",
+      "tête"
+    ]
   }
 ]

@@ -10841,5 +10841,472 @@
       "algonqui",
       "Canada"
     ]
+  },
+  {
+    "id": "myt-5-0315",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, quel dieu aveugle lance, trompé par Loki, la branche de gui qui frappe Baldr ?",
+    "choix": [
+      "Höd",
+      "Forseti",
+      "Vali",
+      "Hermod"
+    ],
+    "reponse": 0,
+    "explication": "Après le Ragnarök, Baldr et lui reviennent ensemble du royaume des morts, réconciliés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%B6d",
+    "verif": [
+      "aveugle",
+      "gui",
+      "Baldr"
+    ]
+  },
+  {
+    "id": "myt-5-0316",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu nordique est associé au tir à l'arc et au ski ?",
+    "choix": [
+      "Mani",
+      "Ull",
+      "Ægir",
+      "Forseti"
+    ],
+    "reponse": 1,
+    "explication": "Beau-fils de Thor, il habite un lieu appelé Ydalir, « la vallée des ifs ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ull",
+    "verif": [
+      "arc",
+      "ski",
+      "vallée des ifs"
+    ]
+  },
+  {
+    "id": "myt-5-0317",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant vole le marteau de Thor et réclame la déesse Freyja en échange ?",
+    "choix": [
+      "Skrymir",
+      "Hymir",
+      "Hrungnir",
+      "Thrym"
+    ],
+    "reponse": 3,
+    "explication": "Pour le reprendre, Thor se déguise en mariée, accompagné de Loki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%9Erymr",
+    "verif": [
+      "Thor",
+      "Freyja",
+      "marteau"
+    ]
+  },
+  {
+    "id": "myt-5-0318",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, à quel nain Loki prend-il un trésor et un anneau, que sa victime maudit aussitôt ?",
+    "choix": [
+      "Brokk",
+      "Alviss",
+      "Andvari",
+      "Dvalin"
+    ],
+    "reponse": 2,
+    "explication": "Il se changeait en brochet pour pêcher ; Loki l'attrapa avec le filet de la déesse Rán.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andvari",
+    "verif": [
+      "anneau",
+      "brochet",
+      "maudit"
+    ]
+  },
+  {
+    "id": "myt-5-0319",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la légende irlandaise, comment s'appelle la « terre de l'éternelle jeunesse » où part Oisín ?",
+    "choix": [
+      "Mag Tuired",
+      "Annwn",
+      "Emain Macha",
+      "Tír na nÓg"
+    ],
+    "reponse": 3,
+    "explication": "Oisín croit y rester trois ans, mais trois siècles se sont écoulés à son retour en Irlande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%ADr_na_n%C3%93g",
+    "verif": [
+      "Oisín",
+      "jeunesse"
+    ]
+  },
+  {
+    "id": "myt-5-0320",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans les légendes arthuriennes, qui est le père du roi Arthur ?",
+    "choix": [
+      "Ector",
+      "Le roi Lot",
+      "Uther Pendragon",
+      "Vortigern"
+    ],
+    "reponse": 2,
+    "explication": "Il prit l'apparence du duc de Cornouailles grâce à la magie de Merlin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uther_Pendragon",
+    "verif": [
+      "Arthur",
+      "Merlin",
+      "Cornouailles"
+    ]
+  },
+  {
+    "id": "myt-5-0321",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chevalier rend Excalibur au lac sur ordre du roi Arthur mourant, dans « Le Morte d'Arthur » de Malory ?",
+    "choix": [
+      "Bédivère",
+      "Bohort",
+      "Yvain",
+      "Keu"
+    ],
+    "reponse": 0,
+    "explication": "Il désobéit deux fois avant de jeter l'épée, qu'une main sortie de l'eau rattrape.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9div%C3%A8re",
+    "verif": [
+      "Excalibur",
+      "Malory"
+    ]
+  },
+  {
+    "id": "myt-5-0322",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie hindoue, sous la forme de quel animal Vishnou soutient-il le mont Mandara pendant le barattage de la mer de lait ?",
+    "choix": [
+      "Un taureau",
+      "Un éléphant",
+      "Un serpent",
+      "Une tortue"
+    ],
+    "reponse": 3,
+    "explication": "Cet avatar s'appelle Kûrma. Le barattage permit aux dieux et aux démons d'obtenir le nectar d'immortalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/K%C3%BBrma",
+    "verif": [
+      "tortue",
+      "Mandara",
+      "barattage"
+    ]
+  },
+  {
+    "id": "myt-5-0323",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel avatar de Vishnou conseille le guerrier Arjuna dans le « Mahabharata » et joue de la flûte parmi les gardiennes de vaches ?",
+    "reponse": "Krishna",
+    "variantes": [
+      "Krisna",
+      "Krichna"
+    ],
+    "explication": "Enfant, il aurait soulevé le mont Govardhana pour protéger les villageois d'un déluge envoyé par Indra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krishna",
+    "verif": [
+      "Arjuna",
+      "flûte",
+      "Govardhana"
+    ]
+  },
+  {
+    "id": "myt-5-0324",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu de la Perse antique, cité dans les inscriptions de Darius Ier, est au centre de l'enseignement de Zoroastre ?",
+    "choix": [
+      "Zurvan",
+      "Ahura Mazda",
+      "Anahita",
+      "Mithra"
+    ],
+    "reponse": 1,
+    "explication": "Son nom est souvent traduit par « Seigneur de la sagesse » ; le mazdéisme en tire le sien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ahura_Mazda",
+    "verif": [
+      "Darius",
+      "Zoroastre"
+    ]
+  },
+  {
+    "id": "myt-5-0325",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu japonais du vent est représenté avec un grand sac d'air sur les épaules ?",
+    "choix": [
+      "Fūjin",
+      "Ebisu",
+      "Hotei",
+      "Raijin"
+    ],
+    "reponse": 0,
+    "explication": "On le montre souvent à côté de Raijin, dieu du tonnerre, comme sur les paravents de Sōtatsu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C5%ABjin_(divinit%C3%A9)",
+    "verif": [
+      "vent",
+      "sac",
+      "Raijin"
+    ]
+  },
+  {
+    "id": "myt-5-0326",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu japonais de la pêche, l'un des sept dieux du bonheur, tient une canne à pêche et une daurade ?",
+    "choix": [
+      "Ebisu",
+      "Fukurokuju",
+      "Daikokuten",
+      "Jurōjin"
+    ],
+    "reponse": 0,
+    "explication": "Il est le seul des sept à être vraiment d'origine japonaise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ebisu_(divinit%C3%A9)",
+    "verif": [
+      "pêche",
+      "daurade"
+    ]
+  },
+  {
+    "id": "myt-5-0327",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel géant de la mythologie chinoise poursuivit le Soleil et mourut de soif ?",
+    "choix": [
+      "Gonggong",
+      "Kuafu",
+      "Xingtian",
+      "Zhurong"
+    ],
+    "reponse": 1,
+    "explication": "Il but le fleuve Jaune et la Wei sans étancher sa soif ; son bâton devint un bois de pêchers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kuafu_(mythologie)",
+    "verif": [
+      "Soleil",
+      "soif"
+    ]
+  },
+  {
+    "id": "myt-5-0328",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain légendaire chinois, surnommé l'« Empereur jaune », est considéré comme l'ancêtre des Han ?",
+    "choix": [
+      "Huangdi",
+      "Yao",
+      "Shun",
+      "Fuxi"
+    ],
+    "reponse": 0,
+    "explication": "On lui attribue de nombreuses inventions, et un célèbre traité de médecine porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hu%C3%A1ngd%C3%AC",
+    "verif": [
+      "Empereur jaune",
+      "médecine"
+    ]
+  },
+  {
+    "id": "myt-5-0329",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu cananéen de l'orage affronte le dieu de la mer Yam dans les textes d'Ougarit ?",
+    "choix": [
+      "Réshep",
+      "Baal",
+      "Dagon",
+      "El"
+    ],
+    "reponse": 1,
+    "explication": "Ces récits nous sont parvenus sur des tablettes d'argile trouvées en Syrie à partir de 1929.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baal",
+    "verif": [
+      "Yam",
+      "Ougarit"
+    ]
+  },
+  {
+    "id": "myt-5-0330",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu sumérien du vent, maître de Nippur, déclenche le Déluge parce que les hommes font trop de bruit ?",
+    "choix": [
+      "Enlil",
+      "Ningirsu",
+      "Nanna",
+      "An"
+    ],
+    "reponse": 0,
+    "explication": "Son temple de Nippur s'appelait l'Ekur, « maison-montagne ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Enlil",
+    "verif": [
+      "Nippur",
+      "Déluge",
+      "Ekur"
+    ]
+  },
+  {
+    "id": "myt-5-0331",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse maya est associée à la lune, au tissage et à la maternité ?",
+    "choix": [
+      "Chantico",
+      "Mama Ocllo",
+      "Ixchel",
+      "Xochiquetzal"
+    ],
+    "reponse": 2,
+    "explication": "L'île de Cozumel, au large du Yucatán, abritait un grand lieu de pèlerinage en son honneur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ixchel",
+    "verif": [
+      "Cozumel",
+      "Lune",
+      "Maternité"
+    ]
+  },
+  {
+    "id": "myt-5-0332",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle orisha des Yorubas est la déesse des eaux et de la mer, fêtée au Brésil sous le nom d'Iemanjá ?",
+    "choix": [
+      "Oshun",
+      "Oya",
+      "Nana Buruku",
+      "Yemoja"
+    ],
+    "reponse": 3,
+    "explication": "À Salvador de Bahia, le 2 février, on lui offre des fleurs lancées à la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Iemanja",
+    "verif": [
+      "Yoruba",
+      "Salvador de Bahia",
+      "Yemoja"
+    ]
+  },
+  {
+    "id": "myt-5-0333",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros grec découvrit la ruse d'Ulysse, qui feignait la folie pour ne pas partir à la guerre de Troie ?",
+    "choix": [
+      "Diomède",
+      "Nestor",
+      "Ménélas",
+      "Palamède"
+    ],
+    "reponse": 3,
+    "explication": "Selon le récit le plus connu, il plaça le petit Télémaque devant la charrue d'Ulysse, qui s'arrêta net. Ulysse se vengea plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palam%C3%A8de_(mythologie)",
+    "verif": [
+      "folie",
+      "Ulysse"
+    ]
+  },
+  {
+    "id": "myt-5-0334",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel monstre aux cent têtes, fils de Gaïa, fut enseveli par Zeus sous l'Etna ?",
+    "choix": [
+      "Python",
+      "Géryon",
+      "Typhon",
+      "Briarée"
+    ],
+    "reponse": 2,
+    "explication": "Avec Échidna, il engendra Cerbère, l'hydre de Lerne et la Chimère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Typhon_(mythologie)",
+    "verif": [
+      "Etna",
+      "Gaïa",
+      "Échidna"
+    ]
+  },
+  {
+    "id": "myt-5-0335",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Amphitrite, déesse de la mer, est l'épouse de Poséidon et la mère de Triton.",
+    "reponse": true,
+    "explication": "Elle s'était d'abord enfuie ; un dauphin la persuada d'accepter ce mariage et devint une constellation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amphitrite",
+    "verif": [
+      "Poséidon",
+      "Triton",
+      "dauphin"
+    ]
+  },
+  {
+    "id": "myt-5-0336",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans l'« Énéide », quel roi des Rutules affronte Énée pour la main de Lavinia ?",
+    "choix": [
+      "Latinus",
+      "Turnus",
+      "Mézence",
+      "Évandre"
+    ],
+    "reponse": 1,
+    "explication": "Leur duel termine le poème de Virgile, juste après la mort du jeune Pallas, qu'Énée veut venger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Turnus",
+    "verif": [
+      "Rutules",
+      "Lavinia"
+    ]
   }
 ]

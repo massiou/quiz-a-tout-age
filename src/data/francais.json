@@ -10361,5 +10361,439 @@
     "explication": "« Se plaire » se construit avec un complément indirect : on plaît à quelqu'un. Le participe reste donc invariable.",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0308",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle phrase est correctement écrite ?",
+    "choix": [
+      "Quels que bons qu'ils soient, ils perdront.",
+      "Quelque bons qu'ils soient, ils perdront.",
+      "Quel que bons qu'ils soient, ils perdront.",
+      "Quelques bons qu'ils soient, ils perdront."
+    ],
+    "reponse": 1,
+    "explication": "Devant un adjectif, « quelque » est un adverbe qui signifie « si » : il reste invariable.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0309",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « abstème » ?",
+    "choix": [
+      "Qui refuse de voter",
+      "Qui vit loin du monde",
+      "Qui ne boit pas d'alcool",
+      "Qui parle très peu"
+    ],
+    "reponse": 2,
+    "explication": "Il vient du latin « abstemius », formé sur « temetum », le vin pur.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0310",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « clore » au présent de l'indicatif : « Le président … la séance. »",
+    "reponse": "clôt",
+    "explication": "Le verbe prend un accent circonflexe devant le t : « il clôt », mais « je clos ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0311",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'expression « être Gros-Jean comme devant » ?",
+    "choix": [
+      "Être plus riche qu'avant",
+      "Avoir trop mangé",
+      "Être le premier de la file",
+      "Se retrouver au même point, ses espoirs déçus"
+    ],
+    "reponse": 3,
+    "explication": "On la trouve à la fin de « La Laitière et le Pot au lait » de La Fontaine ; « devant » y a le sens ancien d'« avant ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0312",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un seul de ces noms s'emploie au féminin. Lequel ?",
+    "choix": [
+      "Écritoire",
+      "Armistice",
+      "Pétale",
+      "Tentacule"
+    ],
+    "reponse": 0,
+    "explication": "On dit « une écritoire », mais « un pétale », « un tentacule » et « un armistice ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0313",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel roman de Balzac un père avare tyrannise-t-il sa femme et sa fille à Saumur ?",
+    "choix": [
+      "Eugénie Grandet",
+      "Ursule Mirouët",
+      "Le Lys dans la vallée",
+      "La Cousine Bette"
+    ],
+    "reponse": 0,
+    "explication": "Le père Grandet, ancien tonnelier, a fait fortune pendant la Révolution.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eug%C3%A9nie_Grandet",
+    "verif": [
+      "Saumur",
+      "avar"
+    ]
+  },
+  {
+    "id": "fr-5-0314",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se déroule l'action des « Travailleurs de la mer » de Victor Hugo ?",
+    "choix": [
+      "À Guernesey",
+      "À Ouessant",
+      "À Saint-Malo",
+      "À Belle-Île"
+    ],
+    "reponse": 0,
+    "explication": "Hugo, exilé sur l'île, lui dédie ce roman de 1866 ; on y voit le pêcheur Gilliatt lutter contre une pieuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Travailleurs_de_la_mer",
+    "verif": [
+      "Guernesey",
+      "Gilliatt",
+      "pieuvre"
+    ]
+  },
+  {
+    "id": "fr-5-0315",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le dernier roman de Victor Hugo, paru en 1874, qui a pour cadre la Révolution et la guerre de Vendée ?",
+    "choix": [
+      "Quatrevingt-treize",
+      "Bug-Jargal",
+      "L'Homme qui rit",
+      "Han d'Islande"
+    ],
+    "reponse": 0,
+    "explication": "Il oppose le marquis de Lantenac à son petit-neveu Gauvain, chef républicain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quatrevingt-treize",
+    "verif": [
+      "1874",
+      "Lantenac",
+      "Gauvain"
+    ]
+  },
+  {
+    "id": "fr-5-0316",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la fin de quelle pièce de Sartre entend-on « L'enfer, c'est les autres » ?",
+    "choix": [
+      "Les Mains sales",
+      "Les Mouches",
+      "Nekrassov",
+      "Huis clos"
+    ],
+    "reponse": 3,
+    "explication": "Créée en 1944, elle réunit trois morts, Garcin, Inès et Estelle, dans un salon sans issue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huis_clos_(Sartre)",
+    "verif": [
+      "1944",
+      "Garcin",
+      "Estelle"
+    ]
+  },
+  {
+    "id": "fr-5-0317",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Le roi se meurt » d'Ionesco, comment s'appelle le roi ?",
+    "choix": [
+      "Ubu",
+      "Ferrante",
+      "Christophe",
+      "Bérenger Ier"
+    ],
+    "reponse": 3,
+    "explication": "Ionesco a donné le nom de Bérenger au héros de plusieurs pièces, dont « Rhinocéros ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_roi_se_meurt",
+    "verif": [
+      "Bérenger"
+    ]
+  },
+  {
+    "id": "fr-5-0318",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Georges Perec, prix Renaudot 1965, suit un jeune couple, Jérôme et Sylvie, qui rêve de richesse et de beaux objets ?",
+    "choix": [
+      "Un homme qui dort",
+      "W ou le Souvenir d'enfance",
+      "Les Revenentes",
+      "Les Choses"
+    ],
+    "reponse": 3,
+    "explication": "C'est le premier roman publié de Perec. Ses deux héros gagnent leur vie en faisant des enquêtes d'opinion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Choses",
+    "verif": [
+      "Renaudot",
+      "Jérôme",
+      "Sylvie"
+    ]
+  },
+  {
+    "id": "fr-5-0319",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Alain Robbe-Grillet, paru en 1957, joue sur le double sens de son titre, un sentiment et un type de volet ?",
+    "choix": [
+      "Les Gommes",
+      "La Jalousie",
+      "Le Voyeur",
+      "Dans le labyrinthe"
+    ],
+    "reponse": 1,
+    "explication": "Un narrateur qui ne se nomme jamais y épie sa femme « A… » dans une plantation de bananes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Jalousie_(Robbe-Grillet)",
+    "verif": [
+      "1957",
+      "Robbe-Grillet",
+      "banan"
+    ]
+  },
+  {
+    "id": "fr-5-0320",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Michel Tournier, prix Goncourt 1970, suit un garagiste français nommé Abel Tiffauges ?",
+    "choix": [
+      "La Goutte d'or",
+      "Vendredi ou les Limbes du Pacifique",
+      "Les Météores",
+      "Le Roi des aulnes"
+    ],
+    "reponse": 3,
+    "explication": "Son titre reprend celui d'une célèbre ballade de Goethe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_des_Aulnes_(roman)",
+    "verif": [
+      "1970",
+      "Tiffauges"
+    ]
+  },
+  {
+    "id": "fr-5-0321",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel long roman pastoral d'Honoré d'Urfé raconte les amours d'une bergère et de Céladon ?",
+    "choix": [
+      "L'Astrée",
+      "La Sylvie",
+      "Clélie",
+      "Les Bergeries"
+    ],
+    "reponse": 0,
+    "explication": "L'histoire se passe dans le Forez, au Ve siècle. Le nom de Céladon désigne aussi un vert pâle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Astr%C3%A9e",
+    "verif": [
+      "Céladon",
+      "Forez"
+    ]
+  },
+  {
+    "id": "fr-5-0322",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel recueil de Théophile Gautier, publié en 1852, contient le poème « L'Art » ?",
+    "choix": [
+      "Poèmes antiques",
+      "Romances sans paroles",
+      "Émaux et Camées",
+      "Les Cariatides"
+    ],
+    "reponse": 2,
+    "explication": "Par son culte de la forme, le recueil a annoncé le mouvement du Parnasse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89maux_et_Cam%C3%A9es",
+    "verif": [
+      "1852",
+      "L'Art"
+    ]
+  },
+  {
+    "id": "fr-5-0323",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle pièce de Molière Arnolphe élève-t-il la jeune Agnès dans l'ignorance pour l'épouser ?",
+    "choix": [
+      "George Dandin",
+      "L'École des femmes",
+      "Les Femmes savantes",
+      "L'École des maris"
+    ],
+    "reponse": 1,
+    "explication": "Le succès et la querelle furent tels que Molière répondit par une autre pièce, « La Critique de l'École des femmes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%89cole_des_femmes",
+    "verif": [
+      "Arnolphe",
+      "Agnès"
+    ]
+  },
+  {
+    "id": "fr-5-0324",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle tragédie de Racine contient les vers sur « l'horreur d'une profonde nuit », prononcés dans un songe célèbre ?",
+    "choix": [
+      "Bajazet",
+      "Athalie",
+      "Iphigénie",
+      "Esther"
+    ],
+    "reponse": 1,
+    "explication": "C'est sa dernière tragédie, écrite pour les demoiselles de Saint-Cyr.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Athalie_(Racine)",
+    "verif": [
+      "Saint-Cyr",
+      "Racine"
+    ]
+  },
+  {
+    "id": "fr-5-0325",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nom donne-t-on au poème dont les premières lettres de chaque vers, lues de haut en bas, forment un mot ?",
+    "reponse": "acrostiche",
+    "variantes": [
+      "un acrostiche",
+      "l'acrostiche",
+      "accrostiche"
+    ],
+    "explication": "Apollinaire en écrivit pour Lou ; Villon signait déjà ainsi certaines de ses ballades.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acrostiche",
+    "verif": [
+      "vers",
+      "initiales"
+    ]
+  },
+  {
+    "id": "fr-5-0326",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mot « mansarde » vient du nom d'un architecte français.",
+    "reponse": true,
+    "explication": "François Mansart, au XVIIe siècle, a rendu populaires ces toits brisés, sans en être l'inventeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mansarde",
+    "verif": [
+      "François Mansart"
+    ]
+  },
+  {
+    "id": "fr-5-0327",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le verbe « limoger », qui signifie « priver quelqu'un de son poste » ?",
+    "choix": [
+      "D'une ville où l'on assigna des officiers en 1914",
+      "Du nom d'un ministre renvoyé par Louis XV",
+      "D'un vieux mot d'argot des marins",
+      "D'un outil utilisé par les menuisiers"
+    ],
+    "reponse": 0,
+    "explication": "Au début de la guerre, Joffre écarta des généraux jugés incapables et les envoya dans la région militaire de Limoges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limogeage",
+    "verif": [
+      "Joffre",
+      "Limoges",
+      "1914"
+    ]
+  },
+  {
+    "id": "fr-5-0328",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman historique de Maryse Condé suit une famille noble bambara, les Traoré, à partir de la fin du XVIIIe siècle ?",
+    "choix": [
+      "La Vie scélérate",
+      "Moi, Tituba sorcière",
+      "Traversée de la mangrove",
+      "Ségou"
+    ],
+    "reponse": 3,
+    "explication": "L'action se situe dans un ancien royaume de l'actuel Mali, à l'époque de la traite et de l'arrivée de l'islam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%A9gou_(roman)",
+    "verif": [
+      "Condé",
+      "bambara",
+      "Traoré"
+    ]
+  },
+  {
+    "id": "fr-5-0329",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style consiste à interrompre brusquement une phrase et à laisser l'auditeur deviner la suite ?",
+    "choix": [
+      "L'hendiadys",
+      "L'épanorthose",
+      "L'épiphore",
+      "L'aposiopèse"
+    ],
+    "reponse": 3,
+    "explication": "Neptune l'emploie dans l'« Énéide » pour menacer les vents : « Quos ego… ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aposiop%C3%A8se",
+    "verif": [
+      "Quos ego",
+      "Virgile"
+    ]
   }
 ]

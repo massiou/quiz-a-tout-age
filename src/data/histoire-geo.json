@@ -11369,5 +11369,489 @@
       "1555",
       "luthéri"
     ]
+  },
+  {
+    "id": "geo-5-0326",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1919 règle le sort de l'Autriche après la Première Guerre mondiale ?",
+    "choix": [
+      "Le traité de Neuilly",
+      "Le traité de Trianon",
+      "Le traité de Saint-Germain-en-Laye",
+      "Le traité de Sèvres"
+    ],
+    "reponse": 2,
+    "explication": "Il interdit à l'Autriche de s'unir à l'Allemagne sans l'accord de la Société des Nations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Germain-en-Laye_(1919)",
+    "verif": [
+      "Autriche",
+      "1919"
+    ]
+  },
+  {
+    "id": "geo-5-0327",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par quel traité la France perd-elle l'Alsace et une partie de la Lorraine en mai 1871 ?",
+    "choix": [
+      "Le traité de Bâle",
+      "Le traité de Francfort",
+      "Le traité de Prague",
+      "Le traité de Vienne"
+    ],
+    "reponse": 1,
+    "explication": "La France doit aussi verser une indemnité de cinq milliards de francs-or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort",
+    "verif": [
+      "1871",
+      "Alsace",
+      "cinq milliards"
+    ]
+  },
+  {
+    "id": "geo-5-0328",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité met fin en 1895 à la première guerre sino-japonaise et cède Taïwan au Japon ?",
+    "choix": [
+      "Le traité de Kanghwa",
+      "Le traité de Tientsin",
+      "Le traité de Portsmouth",
+      "Le traité de Shimonoseki"
+    ],
+    "reponse": 3,
+    "explication": "La Chine y reconnaît aussi l'indépendance de la Corée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Shimonoseki",
+    "verif": [
+      "1895",
+      "Corée",
+      "Pescadores"
+    ]
+  },
+  {
+    "id": "geo-5-0329",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1721 met fin à la grande guerre du Nord et donne à la Russie un accès à la Baltique ?",
+    "choix": [
+      "Le traité d'Oliva",
+      "Le traité d'Åbo",
+      "Le traité de Kiel",
+      "Le traité de Nystad"
+    ],
+    "reponse": 3,
+    "explication": "La Suède y cède la Livonie, l'Estonie et l'Ingrie. Pierre le Grand prend la même année le titre d'empereur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Nystad",
+    "verif": [
+      "1721",
+      "Livonie",
+      "Estonie"
+    ]
+  },
+  {
+    "id": "geo-5-0330",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle victoire de 1526 permet à Babur de fonder l'Empire moghol ?",
+    "choix": [
+      "La première bataille de Panipat",
+      "La bataille de Talikota",
+      "La bataille de Plassey",
+      "La bataille de Tchaldiran"
+    ],
+    "reponse": 0,
+    "explication": "Il y bat le sultan de Delhi, Ibrahim Lodi, notamment grâce à son artillerie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_bataille_de_Panipat",
+    "verif": [
+      "Lodi",
+      "artillerie"
+    ]
+  },
+  {
+    "id": "geo-5-0331",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville du Pérou Pizarro captura-t-il l'empereur inca Atahualpa en novembre 1532 ?",
+    "choix": [
+      "Trujillo",
+      "Cuzco",
+      "Cajamarca",
+      "Arequipa"
+    ],
+    "reponse": 2,
+    "explication": "L'Inca offrit pour sa rançon de remplir une pièce d'or, mais il fut exécuté en 1533.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Cajamarca",
+    "verif": [
+      "Atahualpa",
+      "1532"
+    ]
+  },
+  {
+    "id": "geo-5-0332",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel daimyo entreprit d'unifier le Japon au XVIe siècle, avant de mourir au temple Honnō-ji en 1582 ?",
+    "choix": [
+      "Toyotomi Hideyoshi",
+      "Oda Nobunaga",
+      "Tokugawa Ieyasu",
+      "Takeda Shingen"
+    ],
+    "reponse": 1,
+    "explication": "Trahi par son vassal Akechi Mitsuhide, il fut vengé par Hideyoshi, qui poursuivit son œuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oda_Nobunaga",
+    "verif": [
+      "Honnō-ji",
+      "1582",
+      "Akechi"
+    ]
+  },
+  {
+    "id": "geo-5-0333",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fut la dernière reine de Madagascar, exilée par la France en 1897 ?",
+    "choix": [
+      "Ranavalona III",
+      "Ranavalona Ire",
+      "Rasoherina",
+      "Rasalama"
+    ],
+    "reponse": 0,
+    "explication": "Déportée à La Réunion puis à Alger, elle mourut dans cette ville en 1917.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ranavalona_III",
+    "verif": [
+      "1897",
+      "Alger",
+      "1917"
+    ]
+  },
+  {
+    "id": "geo-5-0334",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville était la capitale de l'Empire hittite, dans l'actuelle Turquie ?",
+    "choix": [
+      "Kültepe",
+      "Hattusa",
+      "Gordion",
+      "Éphèse"
+    ],
+    "reponse": 1,
+    "explication": "On y a trouvé des milliers de tablettes, dont une version du traité de paix conclu avec Ramsès II.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hattusa",
+    "verif": [
+      "hittite",
+      "tablettes"
+    ]
+  },
+  {
+    "id": "geo-5-0335",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel fleuve se trouvait Mohenjo-daro, grande cité de l'âge du bronze ?",
+    "choix": [
+      "Le Gange",
+      "L'Indus",
+      "L'Euphrate",
+      "L'Amou-Daria"
+    ],
+    "reponse": 1,
+    "explication": "Ce site du Pakistan est célèbre pour son « Grand Bain » et ses égouts, vers 2500 avant J.-C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mohenjo-daro",
+    "verif": [
+      "Indus",
+      "Grand Bain"
+    ]
+  },
+  {
+    "id": "geo-5-0336",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel archipel l'Argentine et le Royaume-Uni se disputèrent-ils par les armes d'avril à juin 1982 ?",
+    "choix": [
+      "Les Orcades du Sud",
+      "Les Shetland",
+      "Tristan da Cunha",
+      "Les Malouines"
+    ],
+    "reponse": 3,
+    "explication": "La défaite précipita la chute de la dictature militaire argentine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_des_Malouines",
+    "verif": [
+      "1982",
+      "Argentine"
+    ]
+  },
+  {
+    "id": "geo-5-0337",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef de guerre malinké, fondateur de l'empire du Wassoulou, résista aux Français jusqu'à sa capture en 1898 ?",
+    "choix": [
+      "El Hadj Oumar Tall",
+      "Béhanzin",
+      "Samory Touré",
+      "Lat Dior"
+    ],
+    "reponse": 2,
+    "explication": "Exilé au Gabon, il y mourut en 1900. Son empire s'étendait sur une partie de la Guinée, du Mali et de la Côte d'Ivoire actuels.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Samory_Tour%C3%A9",
+    "verif": [
+      "Wassoulou",
+      "1898",
+      "Gabon"
+    ]
+  },
+  {
+    "id": "geo-5-0338",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle cité précolombienne du Mexique abrite la pyramide du Soleil et la chaussée des Morts ?",
+    "choix": [
+      "Monte Albán",
+      "Teotihuacan",
+      "Palenque",
+      "Chichén Itzá"
+    ],
+    "reponse": 1,
+    "explication": "Déjà abandonnée depuis des siècles, elle reçut des Aztèques son nom, souvent traduit par « lieu où sont créés les dieux ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Teotihuacan",
+    "verif": [
+      "pyramide du Soleil",
+      "Aztèques"
+    ]
+  },
+  {
+    "id": "geo-5-0339",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale des Samoa ?",
+    "choix": [
+      "Pago Pago",
+      "Port-Vila",
+      "Nukuʻalofa",
+      "Apia"
+    ],
+    "reponse": 3,
+    "explication": "Elle se trouve sur l'île d'Upolu, où est enterré l'écrivain Robert Louis Stevenson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Apia",
+    "verif": [
+      "Upolu",
+      "Samoa"
+    ]
+  },
+  {
+    "id": "geo-5-0340",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle est la capitale de la Moldavie ?",
+    "reponse": "Chișinău",
+    "variantes": [
+      "Chisinau",
+      "Chisinău",
+      "Kichinev"
+    ],
+    "explication": "Sous l'époque soviétique, on l'appelait surtout par son nom russe, Kichinev.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+    "verif": [
+      "Moldavie",
+      "Kichinev"
+    ]
+  },
+  {
+    "id": "geo-5-0341",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Timor oriental ?",
+    "choix": [
+      "Dili",
+      "Honiara",
+      "Kupang",
+      "Denpasar"
+    ],
+    "reponse": 0,
+    "explication": "Ancienne colonie portugaise, le pays est redevenu indépendant en 2002.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dili",
+    "verif": [
+      "Timor oriental"
+    ]
+  },
+  {
+    "id": "geo-5-0342",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit relie la mer Noire à la mer d'Azov ?",
+    "choix": [
+      "Le détroit d'Otrante",
+      "Le détroit de La Pérouse",
+      "Le détroit des Dardanelles",
+      "Le détroit de Kertch"
+    ],
+    "reponse": 3,
+    "explication": "Il sépare la péninsule de Crimée, à l'ouest, de celle de Taman, à l'est.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Kertch",
+    "verif": [
+      "mer d'Azov",
+      "mer Noire",
+      "Taman"
+    ]
+  },
+  {
+    "id": "geo-5-0343",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel océan se trouvent les îles Kerguelen ?",
+    "choix": [
+      "L'océan Pacifique",
+      "L'océan Atlantique",
+      "L'océan Arctique",
+      "L'océan Indien"
+    ],
+    "reponse": 3,
+    "explication": "Cet archipel français, surnommé « îles de la Désolation », n'a pas d'habitants permanents, seulement des scientifiques à Port-aux-Français.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Kerguelen",
+    "verif": [
+      "océan Indien",
+      "Désolation",
+      "Port-aux-Français"
+    ]
+  },
+  {
+    "id": "geo-5-0344",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve se jette dans l'océan Indien au Mozambique après avoir alimenté le lac de Kariba ?",
+    "choix": [
+      "Le Limpopo",
+      "Le Zambèze",
+      "L'Orange",
+      "Le Rufiji"
+    ],
+    "reponse": 1,
+    "explication": "Entre la Zambie et le Zimbabwe, il forme aussi les chutes Victoria.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zamb%C3%A8ze",
+    "verif": [
+      "Mozambique",
+      "Kariba",
+      "Victoria"
+    ]
+  },
+  {
+    "id": "geo-5-0345",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le fleuve Niger se jette dans la mer Méditerranée.",
+    "reponse": false,
+    "explication": "Né en Guinée, il fait une grande boucle vers le Sahara puis finit dans le golfe de Guinée, au Nigeria.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niger_(fleuve)",
+    "verif": [
+      "golfe de Guinée",
+      "Nigeria"
+    ]
+  },
+  {
+    "id": "geo-5-0346",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel archipel arctique russe sépare la mer de Barents de la mer de Kara ?",
+    "choix": [
+      "La Nouvelle-Sibérie",
+      "La Nouvelle-Zemble",
+      "L'archipel Alexandre",
+      "Le Svalbard"
+    ],
+    "reponse": 1,
+    "explication": "L'explorateur néerlandais Willem Barents y passa l'hiver 1596-1597.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nouvelle-Zemble",
+    "verif": [
+      "Kara",
+      "Barents"
+    ]
+  },
+  {
+    "id": "geo-5-0347",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fleuve, long d'environ 2 500 km, est le plus long d'Australie ?",
+    "choix": [
+      "La Snowy",
+      "Le Murray",
+      "Le Swan",
+      "Le Fitzroy"
+    ],
+    "reponse": 1,
+    "explication": "Il prend sa source dans les Alpes australiennes et marque la frontière entre la Nouvelle-Galles du Sud et l'État de Victoria.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Murray_(fleuve)",
+    "verif": [
+      "plus long",
+      "Alpes australiennes"
+    ]
+  },
+  {
+    "id": "geo-5-0348",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville du Mali, célèbre pour ses manuscrits et la mosquée Djingareyber, est surnommée « la ville aux 333 saints » ?",
+    "choix": [
+      "Mopti",
+      "Djenné",
+      "Tombouctou",
+      "Gao"
+    ],
+    "reponse": 2,
+    "explication": "Fondée par des Touaregs, elle fut un grand centre du commerce de l'or et du sel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tombouctou",
+    "verif": [
+      "333 saints",
+      "Djingareyber"
+    ]
   }
 ]

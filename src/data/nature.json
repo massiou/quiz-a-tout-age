@@ -11048,5 +11048,464 @@
       "champignon",
       "racines"
     ]
+  },
+  {
+    "id": "nat-5-0319",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand lémurien noir et blanc de Madagascar est connu pour ses chants puissants et sa queue presque inexistante ?",
+    "choix": [
+      "Le vari noir et blanc",
+      "Le propithèque de Verreaux",
+      "L'indri",
+      "Le maki catta"
+    ],
+    "reponse": 2,
+    "explication": "Le couple chante en chœur pour marquer son territoire, et s'entend à plus d'un kilomètre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Indri_indri",
+    "verif": [
+      "Madagascar",
+      "chant",
+      "queue"
+    ]
+  },
+  {
+    "id": "nat-5-0320",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel canidé africain au pelage tacheté chasse en meute et n'a pas d'ergot, contrairement aux autres canidés ?",
+    "choix": [
+      "Le protèle",
+      "Le lycaon",
+      "Le dhole",
+      "Le chacal doré"
+    ],
+    "reponse": 1,
+    "explication": "On l'appelle aussi loup peint. Il est classé en danger par l'UICN.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lycaon_(animal)",
+    "verif": [
+      "ergot",
+      "meute"
+    ]
+  },
+  {
+    "id": "nat-5-0321",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère de l'Arctique forme un cercle de défense, cornes vers l'extérieur, quand des loups menacent ses petits ?",
+    "choix": [
+      "Le renne",
+      "Le yack",
+      "Le mouflon de Dall",
+      "Le bœuf musqué"
+    ],
+    "reponse": 3,
+    "explication": "Malgré son nom, il est plus proche des chèvres et des moutons que des bœufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C5%93uf_musqu%C3%A9",
+    "verif": [
+      "cercle",
+      "petits",
+      "arctique"
+    ]
+  },
+  {
+    "id": "nat-5-0322",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel cétacé blanc de l'Arctique est surnommé le « canari des mers » à cause de ses vocalises ?",
+    "reponse": "béluga",
+    "variantes": [
+      "le béluga",
+      "beluga",
+      "bélouga",
+      "belouga"
+    ],
+    "explication": "Contrairement à la plupart des cétacés, il peut tourner la tête, car ses vertèbres du cou ne sont pas soudées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Delphinapterus_leucas",
+    "verif": [
+      "canari",
+      "Arctique"
+    ]
+  },
+  {
+    "id": "nat-5-0323",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau australien construit un énorme monticule de végétaux en décomposition pour couver ses œufs à sa place ?",
+    "choix": [
+      "L'émeu d'Australie",
+      "Le cacatoès funèbre",
+      "Le martin-chasseur géant",
+      "Le talégalle de Latham"
+    ],
+    "reponse": 3,
+    "explication": "Le mâle surveille la température du tas et ajoute ou retire des feuilles pour la garder stable.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tal%C3%A9galle_de_Latham",
+    "verif": [
+      "mâle",
+      "température"
+    ]
+  },
+  {
+    "id": "nat-5-0324",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau australien est célèbre pour son cri qui ressemble à un éclat de rire humain ?",
+    "choix": [
+      "Le martin-chasseur géant",
+      "Le cassican flûteur",
+      "Le podarge gris",
+      "Le guêpier arc-en-ciel"
+    ],
+    "reponse": 0,
+    "explication": "On l'appelle aussi kookaburra. Malgré sa parenté avec le martin-pêcheur, il mange surtout des insectes, des lézards et des serpents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martin-chasseur_g%C3%A9ant",
+    "verif": [
+      "rire",
+      "kookaburra"
+    ]
+  },
+  {
+    "id": "nat-5-0325",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau de montagne cache chaque automne des dizaines de milliers de graines de pin, ce qui aide la forêt à se régénérer ?",
+    "choix": [
+      "Le cassenoix moucheté",
+      "Le merle à plastron",
+      "Le chocard à bec jaune",
+      "Le tichodrome échelette"
+    ],
+    "reponse": 0,
+    "explication": "Dans les Alpes, le pin cembro, ou arolle, dépend beaucoup de lui pour se disperser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cassenoix_mouchet%C3%A9",
+    "verif": [
+      "graines",
+      "cembro"
+    ]
+  },
+  {
+    "id": "nat-5-0326",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Chez le nandou d'Amérique, c'est le mâle qui couve les œufs et élève les poussins.",
+    "reponse": true,
+    "explication": "Plusieurs femelles pondent dans le même nid, puis vont s'accoupler avec d'autres mâles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nandou_d'Am%C3%A9rique",
+    "verif": [
+      "mâle",
+      "couvaison"
+    ]
+  },
+  {
+    "id": "nat-5-0327",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment les petits du crapaud Pipa pipa, du bassin amazonien, se développent-ils ?",
+    "choix": [
+      "Dans le sac vocal du mâle",
+      "Dans l'estomac de la femelle",
+      "Dans des alvéoles sur le dos de la femelle",
+      "Dans un nid d'écume sur une branche"
+    ],
+    "reponse": 2,
+    "explication": "Les œufs s'enfoncent dans la peau du dos, et de petits crapauds déjà formés en sortent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pipa_pipa",
+    "verif": [
+      "dos",
+      "femelle"
+    ]
+  },
+  {
+    "id": "nat-5-0328",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où le mâle de la grenouille de Darwin, au Chili et en Argentine, abrite-t-il ses têtards ?",
+    "choix": [
+      "Dans une feuille roulée",
+      "Sous ses pattes arrière",
+      "Dans son sac vocal",
+      "Dans une poche ventrale"
+    ],
+    "reponse": 2,
+    "explication": "Charles Darwin décrivit l'espèce lors de son voyage sur le Beagle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhinoderma_darwinii",
+    "verif": [
+      "sac vocal",
+      "Darwin"
+    ]
+  },
+  {
+    "id": "nat-5-0329",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson sans mâchoires, muni d'une ventouse garnie de dents, remonte les rivières européennes pour se reproduire ?",
+    "choix": [
+      "La lamproie marine",
+      "La grande alose",
+      "L'esturgeon",
+      "Le congre"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'un des derniers représentants d'une lignée très ancienne de vertébrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Petromyzon_marinus",
+    "verif": [
+      "mâchoire",
+      "ventouse"
+    ]
+  },
+  {
+    "id": "nat-5-0330",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus gros et le plus lourd serpent du monde, sans être le plus long ?",
+    "choix": [
+      "Le python de Seba",
+      "Le python molure",
+      "Le boa constricteur",
+      "L'anaconda vert"
+    ],
+    "reponse": 3,
+    "explication": "Bon nageur, il passe une grande partie de sa vie dans les eaux calmes d'Amérique du Sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eunectes_murinus",
+    "verif": [
+      "plus gros",
+      "plus lourd"
+    ]
+  },
+  {
+    "id": "nat-5-0331",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment la tortue alligator attire-t-elle les poissons dans sa gueule ?",
+    "choix": [
+      "Avec un appendice de la langue en forme de ver",
+      "Avec une odeur de fruit mûr",
+      "Avec des bulles colorées",
+      "Avec des lumières produites par ses yeux"
+    ],
+    "reponse": 0,
+    "explication": "Elle reste immobile au fond de l'eau, la bouche ouverte, et agite ce leurre rose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Macrochelys_temminckii",
+    "verif": [
+      "langue",
+      "ver"
+    ]
+  },
+  {
+    "id": "nat-5-0332",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel papillon d'Asie du Sud-Est, parmi les plus grands du monde, a des extrémités d'ailes qui font penser à une tête de serpent ?",
+    "choix": [
+      "Le machaon",
+      "Le grand monarque",
+      "L'atlas",
+      "Le morpho bleu"
+    ],
+    "reponse": 2,
+    "explication": "L'adulte n'a pas de bouche fonctionnelle : il vit quelques jours sur ses réserves.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Attacus_atlas",
+    "verif": [
+      "serpent",
+      "atrophié"
+    ]
+  },
+  {
+    "id": "nat-5-0333",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans les clans de quel carnivore africain les femelles, plus grandes que les mâles, dominent-elles le groupe ?",
+    "choix": [
+      "La hyène tachetée",
+      "Le guépard",
+      "Le chacal à chabraque",
+      "Le lion"
+    ],
+    "reponse": 0,
+    "explication": "Ses cris, qui évoquent un rire, servent à communiquer avec le clan. Elle chasse elle-même une grande partie de ses proies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hy%C3%A8ne_tachet%C3%A9e",
+    "verif": [
+      "matriarcal",
+      "clan",
+      "rire"
+    ]
+  },
+  {
+    "id": "nat-5-0334",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom donne-t-on aux Lithops, plantes grasses d'Afrique australe ?",
+    "choix": [
+      "Plantes-cailloux",
+      "Plantes-ressorts",
+      "Plantes-parapluies",
+      "Plantes-chandelles"
+    ],
+    "reponse": 0,
+    "explication": "Leurs deux feuilles soudées ressemblent aux galets qui les entourent, ce qui les cache des herbivores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lithops",
+    "verif": [
+      "cailloux",
+      "Afrique"
+    ]
+  },
+  {
+    "id": "nat-5-0335",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle plante toxique fournit l'atropine, utilisée pour dilater la pupille ?",
+    "reponse": "belladone",
+    "variantes": [
+      "la belladone",
+      "Atropa belladonna",
+      "belladonne"
+    ],
+    "explication": "Son nom italien signifie « belle dame » : des femmes s'en servaient pour agrandir leurs pupilles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Belladone",
+    "verif": [
+      "atropine",
+      "pupille"
+    ]
+  },
+  {
+    "id": "nat-5-0336",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante des sous-bois a fourni la digitaline, un médicament pour le cœur ?",
+    "choix": [
+      "L'ancolie commune",
+      "Le muguet",
+      "La digitale pourpre",
+      "L'hellébore noir"
+    ],
+    "reponse": 2,
+    "explication": "Son nom vient de ses fleurs en forme de doigt de gant. Le médecin William Withering étudia ses effets au XVIIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Digitalis_purpurea",
+    "verif": [
+      "Withering",
+      "tonicardiaques"
+    ]
+  },
+  {
+    "id": "nat-5-0337",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champignon noircit et se liquéfie en vieillissant, au point qu'on en tirait de l'encre ?",
+    "choix": [
+      "La vesse-de-loup géante",
+      "Le bolet Satan",
+      "Le coprin chevelu",
+      "La trompette de la mort"
+    ],
+    "reponse": 2,
+    "explication": "Jeune et encore blanc, il est comestible, mais il doit être cuisiné très vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coprin_chevelu",
+    "verif": [
+      "encre",
+      "blanc"
+    ]
+  },
+  {
+    "id": "nat-5-0338",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel félin aux longues oreilles terminées par des pinceaux noirs peut sauter pour attraper des oiseaux en vol ?",
+    "choix": [
+      "Le margay",
+      "Le jaguarondi",
+      "Le chat des sables",
+      "Le caracal"
+    ],
+    "reponse": 3,
+    "explication": "Son nom vient du turc « karakulak », qui signifie « oreilles noires ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caracal",
+    "verif": [
+      "oreilles",
+      "oiseaux",
+      "turc"
+    ]
+  },
+  {
+    "id": "nat-5-0339",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rongeur des Andes a une fourrure si dense qu'il a failli disparaître à cause de la chasse ?",
+    "choix": [
+      "Le chinchilla",
+      "Le ragondin",
+      "Le mara",
+      "Le cobaye"
+    ],
+    "reponse": 0,
+    "explication": "Plus de cinquante poils poussent dans un même follicule. À l'état sauvage, il reste en danger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chinchilla",
+    "verif": [
+      "Andes",
+      "follicule"
+    ]
+  },
+  {
+    "id": "nat-5-0340",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel insecte des jardins, malgré sa mauvaise réputation, ne perce pas les oreilles et protège ses œufs avec soin ?",
+    "choix": [
+      "La blatte",
+      "Le carabe",
+      "Le grillon",
+      "Le forficule"
+    ],
+    "reponse": 3,
+    "explication": "On l'appelle perce-oreille. La femelle nettoie ses œufs et veille sur ses petits, ce qui est rare chez les insectes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Forficula_auricularia",
+    "verif": [
+      "perce-oreille",
+      "femelle"
+    ]
   }
 ]

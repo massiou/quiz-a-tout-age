@@ -13076,5 +13076,485 @@
       "électron",
       "ondulatoire"
     ]
+  },
+  {
+    "id": "sci-5-0352",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien a prouvé vers 1887 l'existence des ondes électromagnétiques prévues par Maxwell ?",
+    "choix": [
+      "Nikola Tesla",
+      "Guglielmo Marconi",
+      "Heinrich Hertz",
+      "Hendrik Lorentz"
+    ],
+    "reponse": 2,
+    "explication": "Il ne voyait aucune utilité pratique à sa découverte ; il mourut à 36 ans, avant l'essor de la radio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heinrich_Hertz",
+    "verif": [
+      "Maxwell",
+      "1887"
+    ]
+  },
+  {
+    "id": "sci-5-0353",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste britannique reçut le prix Nobel de chimie en 1904 pour la découverte des gaz inertes de l'air, comme l'argon ?",
+    "choix": [
+      "Henry Moseley",
+      "William Crookes",
+      "Frederick Soddy",
+      "William Ramsay"
+    ],
+    "reponse": 3,
+    "explication": "Le mot « argon » vient d'un terme grec qui signifie « inactif », car ce gaz ne réagit presque avec rien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/William_Ramsay",
+    "verif": [
+      "argon",
+      "1904",
+      "inactif"
+    ]
+  },
+  {
+    "id": "sci-5-0354",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chimiste britannique isola le sodium et le potassium par électrolyse en 1807 ?",
+    "choix": [
+      "Joseph Black",
+      "William Ramsay",
+      "Henry Cavendish",
+      "Humphry Davy"
+    ],
+    "reponse": 3,
+    "explication": "Il mit aussi au point une lampe de sûreté pour les mineurs et engagea Michael Faraday comme assistant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Humphry_Davy",
+    "verif": [
+      "potassium",
+      "Faraday",
+      "lampe"
+    ]
+  },
+  {
+    "id": "sci-5-0355",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pharmacien suédois isola l'oxygène avant Priestley, mais publia sa découverte trop tard ?",
+    "choix": [
+      "Jöns Jacob Berzelius",
+      "Carl Gustaf Mosander",
+      "Carl Wilhelm Scheele",
+      "Georg Brandt"
+    ],
+    "reponse": 2,
+    "explication": "Il découvrit aussi le chlore, et goûtait les produits qu'il étudiait.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carl_Wilhelm_Scheele",
+    "verif": [
+      "oxygène",
+      "chlore",
+      "Priestley"
+    ]
+  },
+  {
+    "id": "sci-5-0356",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel métal, dont le nom de minerai a fait croire à du cuivre ensorcelé, porte le symbole Ni ?",
+    "reponse": "nickel",
+    "variantes": [
+      "le nickel"
+    ],
+    "explication": "Des mineurs allemands l'appelaient « Kupfernickel », le cuivre du diable. Axel Cronstedt l'isola en 1751.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nickel",
+    "verif": [
+      "Cronstedt",
+      "1751"
+    ]
+  },
+  {
+    "id": "sci-5-0357",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz noble radioactif, issu de la désintégration du radium, peut s'accumuler dans les caves des régions granitiques ?",
+    "choix": [
+      "Le néon",
+      "Le krypton",
+      "Le xénon",
+      "Le radon"
+    ],
+    "reponse": 3,
+    "explication": "C'est une cause reconnue de cancer du poumon ; il suffit souvent de bien aérer pour en réduire la concentration.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Radon",
+    "verif": [
+      "radium",
+      "granit"
+    ]
+  },
+  {
+    "id": "sci-5-0358",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur le rayonnement de quel atome repose la définition officielle de la seconde depuis 1967 ?",
+    "choix": [
+      "Le césium 133",
+      "Le rubidium 87",
+      "Le carbone 14",
+      "L'hydrogène 1"
+    ],
+    "reponse": 0,
+    "explication": "Une seconde correspond à 9 192 631 770 périodes du rayonnement choisi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/C%C3%A9sium",
+    "verif": [
+      "133",
+      "seconde",
+      "1967"
+    ]
+  },
+  {
+    "id": "sci-5-0359",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom de l'élément chimique de numéro atomique 4, présent dans l'émeraude ?",
+    "choix": [
+      "Le scandium",
+      "Le zirconium",
+      "Le bore",
+      "Le béryllium"
+    ],
+    "reponse": 3,
+    "explication": "Le chimiste français Vauquelin le découvrit en 1798. On l'appela d'abord glucinium, à cause du goût sucré de ses sels.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9ryllium",
+    "verif": [
+      "Vauquelin",
+      "1798",
+      "émeraude"
+    ]
+  },
+  {
+    "id": "sci-5-0360",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle constellation se trouve l'étoile Véga ?",
+    "choix": [
+      "L'Aigle",
+      "Le Bouvier",
+      "La Lyre",
+      "Le Cygne"
+    ],
+    "reponse": 2,
+    "explication": "Avec Deneb et Altaïr, elle forme le Triangle d'été. Elle était l'étoile polaire il y a environ 14 000 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9ga",
+    "verif": [
+      "Lyre",
+      "Deneb",
+      "Altaïr"
+    ]
+  },
+  {
+    "id": "sci-5-0361",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel satellite de Jupiter cache probablement un océan d'eau salée sous une surface de glace très lisse, striée de lignes sombres ?",
+    "choix": [
+      "Io",
+      "Callisto",
+      "Europe",
+      "Amalthée"
+    ],
+    "reponse": 2,
+    "explication": "La sonde Europa Clipper a été lancée vers elle en octobre 2024.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Europe_(lune)",
+    "verif": [
+      "océan",
+      "Europa Clipper"
+    ]
+  },
+  {
+    "id": "sci-5-0362",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle galaxie proche a explosé la supernova observée à l'œil nu en février 1987 ?",
+    "choix": [
+      "La galaxie d'Andromède",
+      "Le Grand Nuage de Magellan",
+      "La galaxie du Triangle",
+      "Le Petit Nuage de Magellan"
+    ],
+    "reponse": 1,
+    "explication": "Cette galaxie satellite de la Voie lactée se trouve à environ 160 000 années-lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Nuage_de_Magellan",
+    "verif": [
+      "1987",
+      "supernova"
+    ]
+  },
+  {
+    "id": "sci-5-0363",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le satellite le plus petit et le plus éloigné de Mars ?",
+    "choix": [
+      "Déimos",
+      "Miranda",
+      "Phobos",
+      "Triton"
+    ],
+    "reponse": 0,
+    "explication": "Asaph Hall le découvrit en août 1877, quelques jours avant l'autre lune de la planète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9imos_(lune)",
+    "verif": [
+      "Asaph Hall",
+      "1877"
+    ]
+  },
+  {
+    "id": "sci-5-0364",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organe stocke et concentre la bile produite par le foie ?",
+    "choix": [
+      "Le pancréas",
+      "Le duodénum",
+      "La vésicule biliaire",
+      "La rate"
+    ],
+    "reponse": 2,
+    "explication": "On peut vivre sans elle : la bile s'écoule alors directement dans l'intestin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9sicule_biliaire",
+    "verif": [
+      "bile",
+      "foie"
+    ]
+  },
+  {
+    "id": "sci-5-0365",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plus grand os sésamoïde du corps humain ?",
+    "choix": [
+      "La rotule",
+      "Le calcanéum",
+      "Le pisiforme",
+      "Le talus"
+    ],
+    "reponse": 0,
+    "explication": "Un os sésamoïde est enchâssé dans un tendon : ici, celui du muscle quadriceps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patella_(os)",
+    "verif": [
+      "sésamoïde",
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "sci-5-0366",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie transparente de l'œil, sans vaisseaux sanguins, assure la plus grande part de sa puissance optique ?",
+    "choix": [
+      "Le cristallin",
+      "La cornée",
+      "Le corps vitré",
+      "La rétine"
+    ],
+    "reponse": 1,
+    "explication": "Elle tire surtout son oxygène de l'air, par l'intermédiaire des larmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corn%C3%A9e",
+    "verif": [
+      "transparente",
+      "larmes"
+    ]
+  },
+  {
+    "id": "sci-5-0367",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle hormone, produite surtout par l'estomac, stimule l'appétit ?",
+    "choix": [
+      "La leptine",
+      "La ghréline",
+      "La calcitonine",
+      "La sécrétine"
+    ],
+    "reponse": 1,
+    "explication": "Son taux augmente avant les repas ; la leptine a l'effet inverse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ghr%C3%A9line",
+    "verif": [
+      "appétit",
+      "leptine",
+      "estomac"
+    ]
+  },
+  {
+    "id": "sci-5-0368",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle crise, il y a environ 252 millions d'années, est la plus grave extinction de masse connue ?",
+    "choix": [
+      "Celle de la fin de l'Ordovicien",
+      "Celle de la fin du Crétacé",
+      "Celle de la fin du Dévonien",
+      "Celle de la fin du Permien"
+    ],
+    "reponse": 3,
+    "explication": "Elle a sans doute été provoquée par les immenses éruptions des trapps de Sibérie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Extinction_Permien-Trias",
+    "verif": [
+      "252",
+      "Sibérie"
+    ]
+  },
+  {
+    "id": "sci-5-0369",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation, dont le nom évoque les affaires, fut créé en 1959 pour les logiciels de gestion ?",
+    "choix": [
+      "COBOL",
+      "ALGOL",
+      "Prolog",
+      "Lisp"
+    ],
+    "reponse": 0,
+    "explication": "Son nom est le sigle de « COmmon Business Oriented Language ». Des banques l'utilisent encore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cobol",
+    "verif": [
+      "1959",
+      "Business"
+    ]
+  },
+  {
+    "id": "sci-5-0370",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel système d'exploitation est né en 1969 aux laboratoires Bell, grâce à Ken Thompson et Dennis Ritchie ?",
+    "choix": [
+      "CP/M",
+      "OS/2",
+      "Multics",
+      "Unix"
+    ],
+    "reponse": 3,
+    "explication": "Linux, macOS et Android en sont les héritiers directs ou indirects.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Unix",
+    "verif": [
+      "1969",
+      "Ken Thompson",
+      "Dennis Ritchie"
+    ]
+  },
+  {
+    "id": "sci-5-0371",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel neurotransmetteur, lié à la motivation, manque dans le cerveau des personnes atteintes de la maladie de Parkinson ?",
+    "reponse": "dopamine",
+    "variantes": [
+      "la dopamine"
+    ],
+    "explication": "La maladie détruit peu à peu les neurones qui produisent cette molécule, ce qui gêne les mouvements.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dopamine",
+    "verif": [
+      "Parkinson",
+      "motivation"
+    ]
+  },
+  {
+    "id": "sci-5-0372",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant italien a énoncé en 1811 que des volumes égaux de gaz différents contiennent le même nombre de molécules, dans les mêmes conditions ?",
+    "choix": [
+      "Stanislao Cannizzaro",
+      "Luigi Galvani",
+      "Amedeo Avogadro",
+      "Giovanni Battista Venturi"
+    ],
+    "reponse": 2,
+    "explication": "Ses contemporains l'ignorèrent largement ; son idée s'imposa après sa mort, grâce à Cannizzaro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amedeo_Avogadro",
+    "verif": [
+      "1811",
+      "volumes égaux"
+    ]
+  },
+  {
+    "id": "sci-5-0373",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mercure est le seul métal à avoir été nommé d'après un objet du ciel.",
+    "reponse": false,
+    "explication": "L'uranium, par exemple, doit son nom à la planète Uranus, découverte en 1781, huit ans avant lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uranium",
+    "verif": [
+      "planète Uranus",
+      "Klaproth"
+    ]
+  },
+  {
+    "id": "sci-5-0374",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel météorologue américain a popularisé l'idée d'« effet papillon » dans une conférence de 1972 ?",
+    "choix": [
+      "Robert FitzRoy",
+      "Edward Lorenz",
+      "Jule Charney",
+      "Tetsuya Fujita"
+    ],
+    "reponse": 1,
+    "explication": "Il se demandait si le battement d'ailes d'un papillon au Brésil pouvait provoquer une tornade au Texas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_papillon",
+    "verif": [
+      "Lorenz",
+      "1972",
+      "Texas"
+    ]
   }
 ]
