@@ -10276,5 +10276,479 @@
       "ventre",
       "tête"
     ]
+  },
+  {
+    "id": "spo-5-0308",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle double victoire olympique le Cubain Alberto Juantorena a-t-il réussie à Montréal en 1976 ?",
+    "choix": [
+      "100 m et 200 m",
+      "1 500 m et 5 000 m",
+      "400 m et 800 m",
+      "200 m et 400 m"
+    ],
+    "reponse": 2,
+    "explication": "Surnommé « El Caballo » (le cheval), il avait d'abord joué au basket-ball.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alberto_Juantorena",
+    "verif": [
+      "400",
+      "800",
+      "Montréal",
+      "Caballo"
+    ]
+  },
+  {
+    "id": "spo-5-0309",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel attaquant allemand a porté en 2014 à 16 le record de buts en phase finale de Coupe du monde ?",
+    "choix": [
+      "Miroslav Klose",
+      "Thomas Müller",
+      "Rudi Völler",
+      "Jürgen Klinsmann"
+    ],
+    "reponse": 0,
+    "explication": "Il a dépassé le Brésilien Ronaldo lors de la demi-finale gagnée 7-1 contre le Brésil ; il est né en Pologne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miroslav_Klose",
+    "verif": [
+      "16",
+      "Ronaldo",
+      "Pologne"
+    ]
+  },
+  {
+    "id": "spo-5-0310",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe, repêchée au dernier moment pour remplacer la Yougoslavie, a gagné l'Euro 1992 ?",
+    "choix": [
+      "Les Pays-Bas",
+      "Le Danemark",
+      "La Suède",
+      "L'Écosse"
+    ],
+    "reponse": 1,
+    "explication": "Elle a battu l'Allemagne 2-0 en finale, à Göteborg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Championnat_d'Europe_de_football_1992",
+    "verif": [
+      "Danemark",
+      "Yougoslavie",
+      "Göteborg"
+    ]
+  },
+  {
+    "id": "spo-5-0311",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur né à Buenos Aires, vedette du Real Madrid des années 1950, était surnommé « la Flèche blonde » ?",
+    "choix": [
+      "Francisco Gento",
+      "Omar Sívori",
+      "Héctor Rial",
+      "Alfredo Di Stéfano"
+    ],
+    "reponse": 3,
+    "explication": "Il a marqué dans les cinq premières finales de la Coupe d'Europe, de 1956 à 1960.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+    "verif": [
+      "Buenos Aires",
+      "Flèche blonde",
+      "cinq"
+    ]
+  },
+  {
+    "id": "spo-5-0312",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de médailles d'or le gymnaste biélorusse Vitaly Scherbo a-t-il gagnées aux seuls Jeux de Barcelone, en 1992 ?",
+    "choix": [
+      "6",
+      "4",
+      "8",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Il en a remporté quatre dans la seule journée du 2 août ; il concourait pour l'Équipe unifiée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vitaly_Scherbo",
+    "verif": [
+      "six",
+      "1992",
+      "Barcelone"
+    ]
+  },
+  {
+    "id": "spo-5-0313",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle championne française, sacrée au poids et au disque aux Jeux de 1948, était aussi une pianiste de concert ?",
+    "choix": [
+      "Suzanne Lenglen",
+      "Micheline Ostermeyer",
+      "Christine Caron",
+      "Colette Besson"
+    ],
+    "reponse": 1,
+    "explication": "Elle gagna aussi le bronze au saut en hauteur ; elle avait obtenu un premier prix de piano au Conservatoire de Paris en 1946.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Micheline_Ostermeyer",
+    "verif": [
+      "poids",
+      "disque",
+      "pianiste",
+      "Conservatoire"
+    ]
+  },
+  {
+    "id": "spo-5-0314",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur poids lourd a pris sa retraite invaincu, avec 49 victoires en 49 combats ?",
+    "choix": [
+      "Joe Louis",
+      "Joe Frazier",
+      "Rocky Marciano",
+      "Jack Dempsey"
+    ],
+    "reponse": 2,
+    "explication": "Fils d'immigrés italiens, il fut champion du monde de 1952 à 1956.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rocky_Marciano",
+    "verif": [
+      "49",
+      "1952",
+      "1956"
+    ]
+  },
+  {
+    "id": "spo-5-0315",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pilote est le seul champion du monde de Formule 1 sacré au volant d'une voiture portant son propre nom ?",
+    "choix": [
+      "Bruce McLaren",
+      "Jack Brabham",
+      "John Surtees",
+      "Jackie Stewart"
+    ],
+    "reponse": 1,
+    "explication": "L'Australien a gagné ce troisième titre en 1966, après ceux de 1959 et 1960 chez Cooper.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jack_Brabham",
+    "verif": [
+      "1966",
+      "Cooper",
+      "australien"
+    ]
+  },
+  {
+    "id": "spo-5-0316",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est le seul champion du monde à la fois en Grand Prix moto (500 cm³) et en Formule 1 ?",
+    "choix": [
+      "John Surtees",
+      "Johnny Cecotto",
+      "Damon Hill",
+      "Mike Hailwood"
+    ],
+    "reponse": 0,
+    "explication": "Quadruple champion du monde moto en 500 cm³ avec MV Agusta, il fut titré en F1 avec Ferrari en 1964.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Surtees",
+    "verif": [
+      "1964",
+      "Ferrari",
+      "MV Agusta"
+    ]
+  },
+  {
+    "id": "spo-5-0317",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel petit pays la skieuse Hanni Wenzel a-t-elle gagné deux titres olympiques en 1980 ?",
+    "choix": [
+      "Le Luxembourg",
+      "Monaco",
+      "Andorre",
+      "Le Liechtenstein"
+    ],
+    "reponse": 3,
+    "explication": "Elle s'imposa en slalom et en slalom géant à Lake Placid ; son frère Andreas y fut médaillé d'argent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hanni_Wenzel",
+    "verif": [
+      "Liechtenstein",
+      "Lake Placid",
+      "Andreas"
+    ]
+  },
+  {
+    "id": "spo-5-0318",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle musique la patineuse est-allemande Katarina Witt a-t-elle gagné l'or olympique à Calgary, en 1988 ?",
+    "choix": [
+      "Le Boléro, de Ravel",
+      "Casse-Noisette, de Tchaïkovski",
+      "Carmen, de Bizet",
+      "Le Lac des cygnes, de Tchaïkovski"
+    ],
+    "reponse": 2,
+    "explication": "L'Américaine Debi Thomas avait choisi le même opéra : on parla de « bataille des Carmen ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Debi_Thomas",
+    "verif": [
+      "Carmen",
+      "Witt",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0319",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle classique cycliste belge emprunte des monts pavés comme le Vieux Quaremont et le Paterberg ?",
+    "choix": [
+      "Le Tour des Flandres",
+      "Liège-Bastogne-Liège",
+      "Paris-Tours",
+      "La Flèche wallonne"
+    ],
+    "reponse": 0,
+    "explication": "Créé en 1913 par le journaliste Karel Van Wijnendaele, c'est l'un des cinq « monuments » du cyclisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_des_Flandres",
+    "verif": [
+      "1913",
+      "Paterberg",
+      "Wijnendaele"
+    ]
+  },
+  {
+    "id": "spo-5-0320",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de secondes ont manqué à Laurent Fignon pour gagner le Tour de France 1989 face à Greg LeMond ?",
+    "choix": [
+      "2",
+      "8",
+      "21",
+      "58"
+    ],
+    "reponse": 1,
+    "explication": "C'est le plus petit écart de l'histoire du Tour ; Fignon l'avait déjà gagné en 1983 et 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laurent_Fignon",
+    "verif": [
+      "huit secondes",
+      "1983",
+      "1984"
+    ]
+  },
+  {
+    "id": "spo-5-0321",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel joueur de tennis australien n'a jamais gagné Wimbledon malgré quatre finales, dont la dernière à 39 ans ?",
+    "choix": [
+      "Ken Rosewall",
+      "Lew Hoad",
+      "John Newcombe",
+      "Roy Emerson"
+    ],
+    "reponse": 0,
+    "explication": "Surnommé par ironie « Muscles », il a gagné huit titres du Grand Chelem en simple.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ken_Rosewall",
+    "verif": [
+      "Muscles",
+      "1974",
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "spo-5-0322",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel tournoi du Grand Chelem Li Na a-t-elle remporté en 2011, devenant la première personne née en Asie sacrée en simple ?",
+    "choix": [
+      "L'Open d'Australie",
+      "Roland-Garros",
+      "Wimbledon",
+      "L'US Open"
+    ],
+    "reponse": 1,
+    "explication": "La championne chinoise a ensuite gagné l'Open d'Australie en 2014.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Li_Na_(tennis)",
+    "verif": [
+      "Roland-Garros",
+      "2011",
+      "2014"
+    ]
+  },
+  {
+    "id": "spo-5-0323",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles nations du rugby se disputent chaque année la Bledisloe Cup ?",
+    "choix": [
+      "L'Afrique du Sud et l'Argentine",
+      "Les Fidji et les Samoa",
+      "L'Australie et la Nouvelle-Zélande",
+      "L'Angleterre et l'Irlande"
+    ],
+    "reponse": 2,
+    "explication": "Elle porte le nom de lord Bledisloe, gouverneur général de Nouvelle-Zélande dans les années 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bledisloe_Cup",
+    "verif": [
+      "Australie",
+      "gouverneur général"
+    ]
+  },
+  {
+    "id": "spo-5-0324",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays est né le sambo, sport de combat proche du judo et de la lutte ?",
+    "choix": [
+      "Le Japon",
+      "La Turquie",
+      "Le Brésil",
+      "L'URSS"
+    ],
+    "reponse": 3,
+    "explication": "Son nom est l'abréviation d'une expression russe qui signifie « autodéfense sans arme ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sambo",
+    "verif": [
+      "russe",
+      "autodéfense",
+      "soviétique"
+    ]
+  },
+  {
+    "id": "spo-5-0325",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport se joue sur glace à onze contre onze, avec des crosses courbes et une petite balle ?",
+    "choix": [
+      "Le curling",
+      "Le bandy",
+      "La ringuette",
+      "Le broomball"
+    ],
+    "reponse": 1,
+    "explication": "Le terrain a presque la taille d'un terrain de football ; la Suède et la Russie y dominent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bandy",
+    "verif": [
+      "onze",
+      "balle",
+      "Suède"
+    ]
+  },
+  {
+    "id": "spo-5-0326",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était, dans sa jeunesse, le métier d'Edmund Hillary, vainqueur de l'Everest en 1953 avec Tensing Norgay ?",
+    "choix": [
+      "Apiculteur",
+      "Charpentier",
+      "Berger",
+      "Facteur"
+    ],
+    "reponse": 0,
+    "explication": "Ce Néo-Zélandais figure de son vivant sur les billets de 5 dollars de son pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edmund_Hillary",
+    "verif": [
+      "apicult",
+      "1953",
+      "dollars"
+    ]
+  },
+  {
+    "id": "spo-5-0327",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le judoka japonais Yasuhiro Yamashita a arrêté sa carrière après 203 combats sans défaite.",
+    "reponse": true,
+    "explication": "Il fut champion olympique toutes catégories en 1984 malgré une blessure à la jambe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yasuhiro_Yamashita",
+    "verif": [
+      "203",
+      "1984"
+    ]
+  },
+  {
+    "id": "spo-5-0328",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Jean Bouin, médaillé d'argent du 5 000 mètres aux Jeux de 1912, était un athlète belge.",
+    "reponse": false,
+    "explication": "Ce coureur français, né à Marseille, fut battu d'un dixième de seconde par le Finlandais Hannes Kolehmainen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Bouin",
+    "verif": [
+      "Marseille",
+      "1912",
+      "Kolehmainen"
+    ]
+  },
+  {
+    "id": "spo-5-0329",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel sport fait alterner les rounds de boxe avec un célèbre jeu de réflexion ? (nom anglais ou français)",
+    "reponse": "chessboxing",
+    "variantes": [
+      "chess-boxing",
+      "chess boxing",
+      "le chessboxing",
+      "boxe-échecs",
+      "échecs-boxe",
+      "échecs et boxe"
+    ],
+    "explication": "L'idée vient d'une bande dessinée d'Enki Bilal, « Froid Équateur », et fut mise en pratique par Iepe Rubingh en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chessboxing",
+    "verif": [
+      "Bilal",
+      "Rubingh",
+      "2003"
+    ]
   }
 ]

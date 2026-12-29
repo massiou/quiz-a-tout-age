@@ -11308,5 +11308,471 @@
       "Rutules",
       "Lavinia"
     ]
+  },
+  {
+    "id": "myt-5-0337",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de filles, les Néréides, le dieu marin Nérée a-t-il eues avec l'Océanide Doris ?",
+    "choix": [
+      "50",
+      "7",
+      "9",
+      "12"
+    ],
+    "reponse": 0,
+    "explication": "Thétis, la mère d'Achille, et Amphitrite, l'épouse de Poséidon, comptent parmi elles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9r%C3%A9ides",
+    "verif": [
+      "cinquante",
+      "Doris",
+      "Thétis"
+    ]
+  },
+  {
+    "id": "myt-5-0338",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel dieu le vieux Silène, souvent ivre et monté sur un âne, fut-il le père adoptif et le précepteur ?",
+    "choix": [
+      "Dionysos",
+      "Arès",
+      "Apollon",
+      "Hermès"
+    ],
+    "reponse": 0,
+    "explication": "C'est pour l'avoir bien accueilli que Midas reçut le don de tout changer en or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sil%C3%A8ne_(mythologie)",
+    "verif": [
+      "Dionysos",
+      "âne",
+      "Midas"
+    ]
+  },
+  {
+    "id": "myt-5-0339",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi le héros grec Protésilas est-il resté célèbre dans la guerre de Troie ?",
+    "choix": [
+      "Il construisit le cheval de bois",
+      "Il vola le corps d'Hector",
+      "Il fut le premier Grec à débarquer, et le premier tué",
+      "Il refusa de combattre jusqu'à la fin"
+    ],
+    "reponse": 2,
+    "explication": "Un oracle avait prédit la mort du premier à toucher le sol troyen ; sa femme Laodamie obtint de le revoir quelques heures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prot%C3%A9silas",
+    "verif": [
+      "premier",
+      "oracle",
+      "Laodamie"
+    ]
+  },
+  {
+    "id": "myt-5-0340",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rôle jouent Minos, Éaque et Rhadamanthe après leur mort ?",
+    "choix": [
+      "Ils jugent les morts aux Enfers",
+      "Ils gardent les pommes d'or",
+      "Ils guident les marins perdus",
+      "Ils portent la voûte du ciel"
+    ],
+    "reponse": 0,
+    "explication": "Fils de Zeus et d'Europe, Rhadamanthe était réputé pour sa justice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhadamanthe",
+    "verif": [
+      "juge",
+      "Éaque",
+      "Europe"
+    ]
+  },
+  {
+    "id": "myt-5-0341",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel monstre Pasiphaé, épouse du roi Minos, est-elle la mère ?",
+    "choix": [
+      "Le lion de Némée",
+      "Le Sphinx",
+      "Le Minotaure",
+      "La Chimère"
+    ],
+    "reponse": 2,
+    "explication": "Fille d'Hélios, elle est aussi la mère d'Ariane et de Phèdre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pasipha%C3%A9",
+    "verif": [
+      "Minotaure",
+      "Hélios",
+      "Phèdre"
+    ]
+  },
+  {
+    "id": "myt-5-0342",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Kagutsuchi, dernier fils d'Izanagi et d'Izanami, est-il le dieu au Japon ?",
+    "choix": [
+      "Du riz",
+      "De la Lune",
+      "De la mer",
+      "Du feu"
+    ],
+    "reponse": 3,
+    "explication": "Sa naissance brûla mortellement sa mère Izanami, qui partit pour le pays des morts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kagutsuchi",
+    "verif": [
+      "feu",
+      "Izanami"
+    ]
+  },
+  {
+    "id": "myt-5-0343",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros tua Cacus, le géant qui lui avait volé des bœufs sur le futur site de Rome ?",
+    "choix": [
+      "Romulus",
+      "Hercule",
+      "Énée",
+      "Thésée"
+    ],
+    "reponse": 1,
+    "explication": "Cacus les avait fait marcher à reculons pour brouiller les pistes ; il habitait une grotte de l'Aventin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cacus",
+    "verif": [
+      "Hercule",
+      "Aventin",
+      "reculons"
+    ]
+  },
+  {
+    "id": "myt-5-0344",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, comment la déesse Gefjon crée-t-elle l'île danoise de Seeland ?",
+    "choix": [
+      "En jetant une pierre dans la mer",
+      "En labourant la terre avec ses fils changés en bœufs",
+      "En pleurant des larmes d'or",
+      "En endormant un géant sous les vagues"
+    ],
+    "reponse": 1,
+    "explication": "Le roi suédois Gylfi lui avait promis la terre qu'elle pourrait labourer en un jour et une nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gefjon",
+    "verif": [
+      "Gylfi",
+      "Seeland",
+      "bœufs"
+    ]
+  },
+  {
+    "id": "myt-5-0345",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, qui est Garm ?",
+    "choix": [
+      "Un cheval à huit pattes",
+      "Un chien qui garde l'entrée du royaume des morts",
+      "Un aigle perché sur Yggdrasil",
+      "Un serpent qui entoure le monde"
+    ],
+    "reponse": 1,
+    "explication": "Lors du Ragnarök, il doit affronter le dieu Týr, et les deux s'entretuent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garm_(mythologie)",
+    "verif": [
+      "chien",
+      "Týr",
+      "Ragnar"
+    ]
+  },
+  {
+    "id": "myt-5-0346",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle punition Odin inflige-t-il à la valkyrie Brunehilde dans la « Völsunga saga » ?",
+    "choix": [
+      "L'exil au fond de la mer",
+      "Un sommeil derrière un cercle de flammes",
+      "Le port d'un fardeau éternel",
+      "La transformation en corbeau"
+    ],
+    "reponse": 1,
+    "explication": "Le héros Sigurd la réveille ; Wagner s'en est inspiré pour « La Walkyrie » et « Siegfried ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brunehilde_(mythologie)",
+    "verif": [
+      "Sigurd",
+      "Wagner",
+      "flammes"
+    ]
+  },
+  {
+    "id": "myt-5-0347",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène attire les foules aux équinoxes sur la pyramide de Kukulcan, le serpent à plumes maya, à Chichén Itzá ?",
+    "choix": [
+      "Un rayon de soleil allume un feu au sommet",
+      "Le vent fait siffler les marches",
+      "La pyramide semble changer de couleur",
+      "Une ombre en forme de serpent descend l'escalier"
+    ],
+    "reponse": 3,
+    "explication": "Kukulcan est l'équivalent maya du dieu aztèque Quetzalcoatl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kukulkan",
+    "verif": [
+      "Chichén Itzá",
+      "équinoxe",
+      "ombre"
+    ]
+  },
+  {
+    "id": "myt-5-0348",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi Tefnout, sœur et épouse de Shou, est-elle la déesse en Égypte ancienne ?",
+    "choix": [
+      "De l'humidité",
+      "De la musique",
+      "De la moisson",
+      "De l'écriture"
+    ],
+    "reponse": 0,
+    "explication": "Avec Shou, dieu de l'air, elle est la mère de Geb et de Nout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tefnout",
+    "verif": [
+      "air humide",
+      "Shou"
+    ]
+  },
+  {
+    "id": "myt-5-0349",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le mythe hindou du barattage de la mer de lait, que cherchent à obtenir les dieux et les démons ?",
+    "choix": [
+      "Les textes des Védas",
+      "Un arc invincible",
+      "L'amrita, le nectar d'immortalité",
+      "Le feu sacré"
+    ],
+    "reponse": 2,
+    "explication": "Le serpent Vasuki sert de corde et le mont Mandara de bâton à baratter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barattage_de_la_Mer_de_lait",
+    "verif": [
+      "amrita",
+      "Vasuki",
+      "Mandara"
+    ]
+  },
+  {
+    "id": "myt-5-0350",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle arme donne son nom à Parashurama, sixième avatar de Vishnou ?",
+    "choix": [
+      "La massue",
+      "L'arc",
+      "Le trident",
+      "La hache"
+    ],
+    "reponse": 3,
+    "explication": "Il l'avait reçue du dieu Shiva.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parashurama",
+    "verif": [
+      "hache",
+      "sixième"
+    ]
+  },
+  {
+    "id": "myt-5-0351",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage du mythe japonais descend du ciel avec les trois trésors sacrés que lui confie sa grand-mère Amaterasu ?",
+    "choix": [
+      "Izanagi",
+      "Okuninushi",
+      "Susanoo",
+      "Ninigi"
+    ],
+    "reponse": 3,
+    "explication": "L'empereur légendaire Jinmu serait son arrière-petit-fils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ninigi-no-Mikoto",
+    "verif": [
+      "Amaterasu",
+      "trois trésors",
+      "Jinmu"
+    ]
+  },
+  {
+    "id": "myt-5-0352",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros chinois, souvent représenté avec une queue de serpent aux côtés de Nüwa, aurait inventé les huit trigrammes du Yi Jing ?",
+    "choix": [
+      "Fuxi",
+      "Gonggong",
+      "Shennong",
+      "Hou Yi"
+    ],
+    "reponse": 0,
+    "explication": "On lui attribue aussi l'invention de la pêche au filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fuxi",
+    "verif": [
+      "Nüwa",
+      "trigrammes",
+      "pêche"
+    ]
+  },
+  {
+    "id": "myt-5-0353",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse irlandaise, fille du Dagda, protège les poètes, les forgerons et les médecins ?",
+    "choix": [
+      "Ériu",
+      "Brigit",
+      "Macha",
+      "Morrigan"
+    ],
+    "reponse": 1,
+    "explication": "Sainte Brigitte de Kildare a hérité de plusieurs de ses traits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brigit",
+    "verif": [
+      "Dagda",
+      "forgerons"
+    ]
+  },
+  {
+    "id": "myt-5-0354",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal accompagne Yvain, chevalier de la Table ronde, après qu'il l'a sauvé d'un serpent ?",
+    "choix": [
+      "Un lion",
+      "Un loup",
+      "Un cerf",
+      "Un faucon"
+    ],
+    "reponse": 0,
+    "explication": "Chrétien de Troyes raconte ses aventures dans un roman écrit vers 1176.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yvain_ou_le_Chevalier_au_lion",
+    "verif": [
+      "lion",
+      "serpent",
+      "Chrétien de Troyes"
+    ]
+  },
+  {
+    "id": "myt-5-0355",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez les Aztèques, de quoi Chalchiuhtlicue, « celle à la jupe de jade », est-elle la déesse ?",
+    "choix": [
+      "Des eaux douces, lacs et rivières",
+      "De la guerre",
+      "Du maïs",
+      "Du feu"
+    ],
+    "reponse": 0,
+    "explication": "Elle est souvent présentée comme l'épouse ou la sœur du dieu de la pluie Tlaloc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chalchiuhtlicue",
+    "verif": [
+      "jade",
+      "Tlaloc",
+      "rivières"
+    ]
+  },
+  {
+    "id": "myt-5-0356",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie maorie, c'est Tāne, dieu des forêts, qui parvient à séparer le Ciel et la Terre.",
+    "reponse": true,
+    "explication": "Allongé sur le dos, il pousse le Ciel avec ses pieds, et la lumière entre dans le monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C4%81ne",
+    "verif": [
+      "forêt",
+      "Rangi"
+    ]
+  },
+  {
+    "id": "myt-5-0357",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la légende, le golem de Prague est une créature d'argile animée par un rabbin.",
+    "reponse": true,
+    "explication": "On attribue sa création au Maharal, le rabbin Loew, qui vécut au XVIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golem",
+    "verif": [
+      "argile",
+      "Prague",
+      "Maharal"
+    ]
+  },
+  {
+    "id": "myt-5-0358",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle créature féminine du folklore irlandais annonce une mort prochaine par ses cris ?",
+    "reponse": "banshee",
+    "variantes": [
+      "la banshee",
+      "banshie",
+      "bansidh"
+    ],
+    "explication": "Son nom vient du gaélique et signifie à peu près « femme du monde des fées ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Banshee",
+    "verif": [
+      "irland",
+      "mort",
+      "cri"
+    ]
   }
 ]

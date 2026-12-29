@@ -13556,5 +13556,489 @@
       "1972",
       "Texas"
     ]
+  },
+  {
+    "id": "sci-5-0375",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal, isolé en 1803 par William Wollaston, doit son nom à un astéroïde découvert peu avant ?",
+    "choix": [
+      "Le palladium",
+      "L'uranium",
+      "Le rhodium",
+      "Le cérium"
+    ],
+    "reponse": 0,
+    "explication": "L'astéroïde Pallas avait été découvert en 1802 ; ce métal sert beaucoup dans les pots catalytiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palladium",
+    "verif": [
+      "Wollaston",
+      "Pallas",
+      "catalytiques"
+    ]
+  },
+  {
+    "id": "sci-5-0376",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays a été découvert l'élément 113, dont le nom signifie « pays du Soleil levant » ?",
+    "choix": [
+      "Le Japon",
+      "L'Allemagne",
+      "La Russie",
+      "Les États-Unis"
+    ],
+    "reponse": 0,
+    "explication": "Le nihonium a été obtenu au laboratoire Riken ; son nom a été adopté en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nihonium",
+    "verif": [
+      "Japon",
+      "Riken",
+      "2016"
+    ]
+  },
+  {
+    "id": "sci-5-0377",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gaz noble a un nom qui vient du grec et signifie « caché » ?",
+    "choix": [
+      "Le xénon",
+      "Le néon",
+      "L'argon",
+      "Le krypton"
+    ],
+    "reponse": 3,
+    "explication": "William Ramsay et Morris Travers l'ont découvert en 1898 dans les restes d'air liquide évaporé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krypton",
+    "verif": [
+      "caché",
+      "Ramsay",
+      "1898"
+    ]
+  },
+  {
+    "id": "sci-5-0378",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément, découvert par William Crookes en 1861, doit son nom à la raie verte de son spectre, qui évoque un jeune rameau ?",
+    "choix": [
+      "Le césium",
+      "Le rubidium",
+      "Le thallium",
+      "L'indium"
+    ],
+    "reponse": 2,
+    "explication": "Du grec « thallos », rameau vert ; ses sels sont très toxiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thallium",
+    "verif": [
+      "Crookes",
+      "1861"
+    ]
+  },
+  {
+    "id": "sci-5-0379",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel type d'astre l'atterrisseur européen Philae s'est-il posé en novembre 2014 ?",
+    "choix": [
+      "Un astéroïde",
+      "Une lune de Jupiter",
+      "Une comète",
+      "Une planète naine"
+    ],
+    "reponse": 2,
+    "explication": "Il a rebondi sur la comète Tchourioumov-Guérassimenko avant de s'immobiliser dans une zone mal éclairée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Philae_(atterrisseur)",
+    "verif": [
+      "2014",
+      "comète",
+      "rebond"
+    ]
+  },
+  {
+    "id": "sci-5-0380",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi l'objet ʻOumuamua, repéré en 2017 depuis Hawaï, a-t-il passionné les astronomes ?",
+    "choix": [
+      "Il était entouré d'anneaux de glace",
+      "C'est le premier objet interstellaire observé dans le Système solaire",
+      "C'est la plus petite planète connue",
+      "Il a frôlé la Lune à quelques kilomètres"
+    ],
+    "reponse": 1,
+    "explication": "Son nom hawaïen évoque un messager venu de loin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/1I/%CA%BBOumuamua",
+    "verif": [
+      "interstellaire",
+      "2017",
+      "Hawaï"
+    ]
+  },
+  {
+    "id": "sci-5-0381",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelles œuvres viennent les noms de la plupart des lunes d'Uranus, comme Titania et Obéron ?",
+    "choix": [
+      "Des fables d'Ésope",
+      "Des pièces de Shakespeare",
+      "Des poèmes d'Homère",
+      "Des opéras de Wagner"
+    ],
+    "reponse": 1,
+    "explication": "Titania est la plus grande lune d'Uranus ; William Herschel l'a découverte en 1787.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Titania_(lune)",
+    "verif": [
+      "Shakespeare",
+      "Herschel",
+      "1787"
+    ]
+  },
+  {
+    "id": "sci-5-0382",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet du ciel, source puissante de rayons X, fut l'un des premiers candidats sérieux au titre de trou noir ?",
+    "choix": [
+      "Cygnus X-1",
+      "La nébuleuse de la Lyre",
+      "Proxima du Centaure",
+      "L'étoile polaire"
+    ],
+    "reponse": 0,
+    "explication": "Stephen Hawking avait parié contre son ami Kip Thorne qu'il n'en était pas un ; il a reconnu sa défaite en 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cygnus_X-1",
+    "verif": [
+      "Hawking",
+      "Thorne"
+    ]
+  },
+  {
+    "id": "sci-5-0383",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour prouver qu'une bactérie provoquait des gastrites, que fit le médecin australien Barry Marshall en 1984 ?",
+    "choix": [
+      "Il vaccina tous ses étudiants",
+      "Il vécut un mois sans manger de viande",
+      "Il avala lui-même une culture de la bactérie",
+      "Il congela des échantillons pendant dix ans"
+    ],
+    "reponse": 2,
+    "explication": "Avec Robin Warren, il reçut le prix Nobel de médecine en 2005 pour leurs travaux sur Helicobacter pylori.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barry_Marshall",
+    "verif": [
+      "1984",
+      "avale",
+      "gastrite"
+    ]
+  },
+  {
+    "id": "sci-5-0384",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel agent infectieux, à l'origine de la maladie de la vache folle, est fait uniquement d'une protéine mal repliée ?",
+    "choix": [
+      "Un plasmide",
+      "Un prion",
+      "Un virus",
+      "Une levure"
+    ],
+    "reponse": 1,
+    "explication": "L'Américain Stanley Prusiner a reçu le prix Nobel de médecine en 1997 pour ses recherches sur les prions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prion_(prot%C3%A9ine)",
+    "verif": [
+      "Prusiner",
+      "vache folle",
+      "protéine"
+    ]
+  },
+  {
+    "id": "sci-5-0385",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui s'applique le score d'Apgar, mis au point en 1952 par une anesthésiste américaine ?",
+    "choix": [
+      "Aux sportifs de haut niveau",
+      "Aux personnes âgées",
+      "Aux nouveau-nés",
+      "Aux brûlés"
+    ],
+    "reponse": 2,
+    "explication": "On note de 0 à 2 cinq critères, comme le rythme cardiaque ou la couleur de la peau, dans les minutes qui suivent la naissance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Score_d'Apgar",
+    "verif": [
+      "1952",
+      "Virginia Apgar",
+      "nouveau-né"
+    ]
+  },
+  {
+    "id": "sci-5-0386",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel organe produit la plus grande partie de l'érythropoïétine (EPO), l'hormone qui stimule la fabrication des globules rouges ?",
+    "choix": [
+      "Le foie",
+      "Le rein",
+      "La rate",
+      "Le pancréas"
+    ],
+    "reponse": 1,
+    "explication": "En altitude, où l'oxygène est plus rare, l'organisme en fabrique davantage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89rythropo%C3%AF%C3%A9tine",
+    "verif": [
+      "rein",
+      "globules rouges"
+    ]
+  },
+  {
+    "id": "sci-5-0387",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que relie le corps calleux ?",
+    "choix": [
+      "La rétine et le cerveau",
+      "Le fémur et le bassin",
+      "Les deux hémisphères du cerveau",
+      "Le cœur et les poumons"
+    ],
+    "reponse": 2,
+    "explication": "Ce large faisceau de fibres nerveuses permet aux deux moitiés du cerveau de communiquer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corps_calleux",
+    "verif": [
+      "hémisphères",
+      "fibres"
+    ]
+  },
+  {
+    "id": "sci-5-0388",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation Brendan Eich a-t-il créé en 1995 pour le navigateur de Netscape ?",
+    "choix": [
+      "Ruby",
+      "JavaScript",
+      "PHP",
+      "Python"
+    ],
+    "reponse": 1,
+    "explication": "Malgré son nom, il est très différent de Java ; une première version fut écrite en une dizaine de jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/JavaScript",
+    "verif": [
+      "Brendan Eich",
+      "Netscape",
+      "1995"
+    ]
+  },
+  {
+    "id": "sci-5-0389",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle industrie l'entreprise japonaise Denso-Wave a-t-elle créé le code QR en 1994 ?",
+    "choix": [
+      "La presse",
+      "La musique",
+      "La pharmacie",
+      "L'automobile"
+    ],
+    "reponse": 3,
+    "explication": "Il servait à suivre les pièces détachées dans les usines de Toyota.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Code_QR",
+    "verif": [
+      "1994",
+      "Denso",
+      "Toyota"
+    ]
+  },
+  {
+    "id": "sci-5-0390",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel informaticien américain, auteur de « The Art of Computer Programming », a créé le logiciel TeX pour composer les formules mathématiques ?",
+    "choix": [
+      "Dennis Ritchie",
+      "Edsger Dijkstra",
+      "Donald Knuth",
+      "John McCarthy"
+    ],
+    "reponse": 2,
+    "explication": "Il envoie un chèque de 2,56 dollars à qui trouve une erreur dans ses livres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donald_Knuth",
+    "verif": [
+      "TeX",
+      "Art of Computer Programming"
+    ]
+  },
+  {
+    "id": "sci-5-0391",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel lieu la bauxite, principal minerai d'aluminium, tire-t-elle son nom ?",
+    "choix": [
+      "Beaune, en Bourgogne",
+      "Les Baux-de-Provence",
+      "Bozen, en Italie",
+      "Bautzen, en Allemagne"
+    ],
+    "reponse": 1,
+    "explication": "Le chimiste Pierre Berthier l'y a étudiée en 1821.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bauxite",
+    "verif": [
+      "Baux-de-Provence",
+      "Berthier",
+      "1821"
+    ]
+  },
+  {
+    "id": "sci-5-0392",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels êtres vivants construisent la plupart des stromatolithes, parmi les plus anciennes traces de vie connues ?",
+    "choix": [
+      "Des mousses",
+      "Des coraux",
+      "Des cyanobactéries",
+      "Des éponges"
+    ],
+    "reponse": 2,
+    "explication": "On peut encore en voir se former dans la baie Shark, en Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stromatolithe",
+    "verif": [
+      "cyanobactéries",
+      "Shark"
+    ]
+  },
+  {
+    "id": "sci-5-0393",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel effet physique explique la trajectoire courbe d'un ballon frappé en rotation ?",
+    "choix": [
+      "L'effet Doppler",
+      "L'effet Joule",
+      "L'effet Zeeman",
+      "L'effet Magnus"
+    ],
+    "reponse": 3,
+    "explication": "Le physicien allemand Heinrich Gustav Magnus l'a décrit au XIXe siècle ; il a même servi à propulser des bateaux à rotors.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Magnus",
+    "verif": [
+      "Heinrich Gustav Magnus",
+      "rotation"
+    ]
+  },
+  {
+    "id": "sci-5-0394",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien britannique a prédit l'existence de l'antimatière grâce à une équation écrite en 1928 ?",
+    "choix": [
+      "William Bragg",
+      "Arthur Eddington",
+      "Paul Dirac",
+      "James Chadwick"
+    ],
+    "reponse": 2,
+    "explication": "Il partagea le prix Nobel de physique 1933 avec Erwin Schrödinger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Dirac",
+    "verif": [
+      "1928",
+      "antimatière",
+      "1933"
+    ]
+  },
+  {
+    "id": "sci-5-0395",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'effet Leidenfrost explique pourquoi une goutte d'eau peut glisser sur une plaque très chaude au lieu de s'évaporer aussitôt.",
+    "reponse": true,
+    "explication": "Une fine couche de vapeur isole la goutte de la plaque et la fait flotter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Leidenfrost",
+    "verif": [
+      "vapeur",
+      "goutte"
+    ]
+  },
+  {
+    "id": "sci-5-0396",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Hadéen est la période géologique la plus récente de l'histoire de la Terre.",
+    "reponse": false,
+    "explication": "C'est au contraire le premier éon, celui de la formation de la Terre ; son nom vient d'Hadès, dieu grec des enfers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Had%C3%A9en",
+    "verif": [
+      "Hadès",
+      "premier"
+    ]
+  },
+  {
+    "id": "sci-5-0397",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle unité, qui porte le nom d'un physicien suédois, mesure l'effet des rayonnements sur le corps humain ?",
+    "reponse": "sievert",
+    "variantes": [
+      "le sievert",
+      "Sv",
+      "sieverts"
+    ],
+    "explication": "Rolf Sievert fut un pionnier de la radioprotection ; le gray, lui, mesure l'énergie absorbée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sievert",
+    "verif": [
+      "suédois",
+      "Rolf",
+      "gray"
+    ]
   }
 ]

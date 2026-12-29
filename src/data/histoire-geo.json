@@ -11853,5 +11853,490 @@
       "333 saints",
       "Djingareyber"
     ]
+  },
+  {
+    "id": "geo-5-0349",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1955, quelle ville d'Indonésie accueillit la conférence où 29 pays d'Afrique et d'Asie affirmèrent leur place sur la scène mondiale ?",
+    "choix": [
+      "Jakarta",
+      "Bandung",
+      "Surabaya",
+      "Medan"
+    ],
+    "reponse": 1,
+    "explication": "Nehru, Nasser et Zhou Enlai y participaient ; elle annonçait le mouvement des non-alignés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Bandung",
+    "verif": [
+      "1955",
+      "Nehru",
+      "Nasser"
+    ]
+  },
+  {
+    "id": "geo-5-0350",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel traité de 1920, jamais appliqué, démembrait l'Empire ottoman ?",
+    "choix": [
+      "Le traité de Trianon",
+      "Le traité de Neuilly",
+      "Le traité de Lausanne",
+      "Le traité de Sèvres"
+    ],
+    "reponse": 3,
+    "explication": "Il fut signé dans la manufacture de porcelaine de la ville ; le traité de Lausanne le remplaça en 1923.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_S%C3%A8vres",
+    "verif": [
+      "1920",
+      "manufacture",
+      "Lausanne"
+    ]
+  },
+  {
+    "id": "geo-5-0351",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de Corée fit créer au XVe siècle le hangul, l'alphabet coréen ?",
+    "choix": [
+      "Taejo",
+      "Gwanggaeto le Grand",
+      "Sejong le Grand",
+      "Gojong"
+    ],
+    "reponse": 2,
+    "explication": "Son portrait figure sur les billets de 10 000 wons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sejong_le_Grand",
+    "verif": [
+      "hangul",
+      "alphabet"
+    ]
+  },
+  {
+    "id": "geo-5-0352",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1077, devant quel pape l'empereur Henri IV vint-il s'humilier dans la neige, à Canossa ?",
+    "choix": [
+      "Boniface VIII",
+      "Urbain II",
+      "Grégoire VII",
+      "Innocent III"
+    ],
+    "reponse": 2,
+    "explication": "L'épisode a donné l'expression « aller à Canossa », c'est-à-dire se soumettre à son adversaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9nitence_de_Canossa",
+    "verif": [
+      "1077",
+      "Grégoire VII",
+      "Canossa"
+    ]
+  },
+  {
+    "id": "geo-5-0353",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel général remporta en 216 av. J.-C. la bataille de Cannes, dans les Pouilles, contre une armée romaine plus nombreuse ?",
+    "choix": [
+      "Pyrrhus",
+      "Spartacus",
+      "Hannibal Barca",
+      "Scipion l'Africain"
+    ],
+    "reponse": 2,
+    "explication": "Sa manœuvre d'encerclement est encore étudiée dans les écoles militaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Cannes",
+    "verif": [
+      "Hannibal",
+      "Pouilles",
+      "encerclement"
+    ]
+  },
+  {
+    "id": "geo-5-0354",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De 1864 à 1870, quel pays affronta à la fois le Brésil, l'Argentine et l'Uruguay ?",
+    "choix": [
+      "La Bolivie",
+      "Le Chili",
+      "Le Paraguay",
+      "Le Pérou"
+    ],
+    "reponse": 2,
+    "explication": "Le Paraguay, dirigé par Francisco Solano López, en sortit ruiné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_de_la_Triple-Alliance",
+    "verif": [
+      "Paraguay",
+      "Solano López",
+      "1870"
+    ]
+  },
+  {
+    "id": "geo-5-0355",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel chef viking le roi Charles le Simple céda-t-il en 911 les terres qui allaient devenir la Normandie ?",
+    "choix": [
+      "Harald à la dent bleue",
+      "Rollon",
+      "Knut le Grand",
+      "Ragnar Lodbrok"
+    ],
+    "reponse": 1,
+    "explication": "L'accord, conclu à Saint-Clair-sur-Epte, demandait en échange de protéger le royaume contre d'autres raids.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte",
+    "verif": [
+      "Rollon",
+      "911",
+      "Charles le Simple"
+    ]
+  },
+  {
+    "id": "geo-5-0356",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1879, à Isandhlwana, quel peuple africain infligea une lourde défaite à l'armée britannique ?",
+    "choix": [
+      "Les Zoulous",
+      "Les Xhosas",
+      "Les Ashantis",
+      "Les Masaïs"
+    ],
+    "reponse": 0,
+    "explication": "Leur royaume, alors dirigé par Cetshwayo, fut pourtant vaincu quelques mois plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'Isandhlwana",
+    "verif": [
+      "1879",
+      "zoulou",
+      "Cetshwayo"
+    ]
+  },
+  {
+    "id": "geo-5-0357",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine bretonne souleva son peuple, les Icènes, contre les Romains vers l'an 60 ?",
+    "choix": [
+      "Boudicca (ou Boadicée)",
+      "Cartimandua",
+      "Zénobie",
+      "Guenièvre"
+    ],
+    "reponse": 0,
+    "explication": "Ses troupes incendièrent Londinium, la future Londres, avant d'être battues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boudica",
+    "verif": [
+      "Icènes",
+      "Londinium"
+    ]
+  },
+  {
+    "id": "geo-5-0358",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète anglais est mort à Missolonghi en 1824, alors qu'il soutenait la Grèce en lutte pour son indépendance ?",
+    "choix": [
+      "Percy Shelley",
+      "William Wordsworth",
+      "Lord Byron",
+      "John Keats"
+    ],
+    "reponse": 2,
+    "explication": "La bataille navale de Navarin, en 1827, fut décisive pour l'indépendance grecque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_d'ind%C3%A9pendance_grecque",
+    "verif": [
+      "Byron",
+      "Missolonghi",
+      "Navarin"
+    ]
+  },
+  {
+    "id": "geo-5-0359",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empire recula nettement en Europe centrale avec le traité de Karlowitz, signé en 1699 ?",
+    "choix": [
+      "L'Empire ottoman",
+      "L'Empire russe",
+      "Le Saint-Empire",
+      "L'Empire suédois"
+    ],
+    "reponse": 0,
+    "explication": "Il perdit notamment la plus grande partie de la Hongrie au profit des Habsbourg.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Karlowitz",
+    "verif": [
+      "1699",
+      "ottoman",
+      "Hongrie"
+    ]
+  },
+  {
+    "id": "geo-5-0360",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel épisode de 1934-1935 conduisit l'Armée rouge chinoise à travers des milliers de kilomètres pour échapper aux troupes de Tchang Kaï-chek ?",
+    "choix": [
+      "La révolution culturelle",
+      "La Longue Marche",
+      "Le Grand Bond en avant",
+      "La révolte des Boxers"
+    ],
+    "reponse": 1,
+    "explication": "Mao Zedong s'y imposa comme l'un des principaux chefs du Parti communiste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Longue_Marche",
+    "verif": [
+      "1934",
+      "Mao Zedong"
+    ]
+  },
+  {
+    "id": "geo-5-0361",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays Bernardo O'Higgins, fils d'un gouverneur d'origine irlandaise, est-il considéré comme le père de l'indépendance ?",
+    "choix": [
+      "Le Chili",
+      "La Colombie",
+      "L'Argentine",
+      "Le Pérou"
+    ],
+    "reponse": 0,
+    "explication": "Il dirigea le pays de 1817 à 1823 avec le titre de directeur suprême.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bernardo_O'Higgins",
+    "verif": [
+      "Chili",
+      "directeur suprême",
+      "1817"
+    ]
+  },
+  {
+    "id": "geo-5-0362",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Praia est la capitale de quel pays ?",
+    "choix": [
+      "Sao Tomé-et-Principe",
+      "Les Seychelles",
+      "La Guinée-Bissau",
+      "Le Cap-Vert"
+    ],
+    "reponse": 3,
+    "explication": "La ville se trouve sur Santiago, la plus grande île de l'archipel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Praia",
+    "verif": [
+      "Cap-Vert",
+      "Santiago"
+    ]
+  },
+  {
+    "id": "geo-5-0363",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capitale africaine est bâtie sur la rive de l'Oubangui, face à la République démocratique du Congo ?",
+    "choix": [
+      "N'Djaména",
+      "Brazzaville",
+      "Bangui",
+      "Bujumbura"
+    ],
+    "reponse": 2,
+    "explication": "C'est la capitale de la République centrafricaine, fondée en 1889 comme poste français.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bangui",
+    "verif": [
+      "Oubangui",
+      "1889",
+      "centrafricaine"
+    ]
+  },
+  {
+    "id": "geo-5-0364",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Nukuʻalofa est la capitale de quel royaume du Pacifique ?",
+    "choix": [
+      "Les Samoa",
+      "Les Tonga",
+      "Les Tuvalu",
+      "Le Vanuatu"
+    ],
+    "reponse": 1,
+    "explication": "Elle se trouve sur l'île de Tongatapu, où se dresse le palais royal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nuku%CA%BBalofa",
+    "verif": [
+      "Tongatapu",
+      "palais royal"
+    ]
+  },
+  {
+    "id": "geo-5-0365",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détroit, où se trouve le volcan Krakatoa, sépare les îles de Java et de Sumatra ?",
+    "choix": [
+      "Le détroit de Lombok",
+      "Le détroit de la Sonde",
+      "Le détroit de Macassar",
+      "Le détroit de Malacca"
+    ],
+    "reponse": 1,
+    "explication": "Il relie la mer de Java à l'océan Indien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_la_Sonde",
+    "verif": [
+      "Java",
+      "Sumatra",
+      "Krakatoa"
+    ]
+  },
+  {
+    "id": "geo-5-0366",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur le territoire de quel pays se dresse le mont Ararat, symbole national de l'Arménie ?",
+    "choix": [
+      "L'Iran",
+      "La Géorgie",
+      "La Turquie",
+      "L'Azerbaïdjan"
+    ],
+    "reponse": 2,
+    "explication": "Ce volcan de plus de 5 000 mètres figure pourtant sur les armoiries arméniennes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Ararat",
+    "verif": [
+      "Turquie",
+      "Arménie",
+      "armoiries"
+    ]
+  },
+  {
+    "id": "geo-5-0367",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays abrite le salar d'Uyuni, le plus vaste désert de sel du monde ?",
+    "choix": [
+      "L'Argentine",
+      "Le Chili",
+      "Le Pérou",
+      "La Bolivie"
+    ],
+    "reponse": 3,
+    "explication": "Il s'étend à plus de 3 600 mètres d'altitude et contient d'énormes réserves de lithium.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salar_d'Uyuni",
+    "verif": [
+      "Bolivie",
+      "lithium"
+    ]
+  },
+  {
+    "id": "geo-5-0368",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville espagnole est entièrement entourée par le territoire français, dans les Pyrénées-Orientales ?",
+    "choix": [
+      "Puigcerdà",
+      "Jaca",
+      "Llívia",
+      "Figueras"
+    ],
+    "reponse": 2,
+    "explication": "Le traité des Pyrénées cédait à la France des « villages » ; or Llívia avait le titre de ville.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ll%C3%ADvia",
+    "verif": [
+      "enclave",
+      "traité des Pyrénées"
+    ]
+  },
+  {
+    "id": "geo-5-0369",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'Ojos del Salado, à la frontière de l'Argentine et du Chili, est le plus haut volcan du monde.",
+    "reponse": true,
+    "explication": "Il culmine à près de 6 900 mètres et n'est dépassé dans les Andes que par l'Aconcagua.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nevado_Ojos_del_Salado",
+    "verif": [
+      "plus haut volcan",
+      "Aconcagua"
+    ]
+  },
+  {
+    "id": "geo-5-0370",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "En 378, la bataille d'Andrinople fut une grande victoire de l'empereur romain Valens sur les Goths.",
+    "reponse": false,
+    "explication": "Les Goths l'emportèrent et l'empereur Valens y perdit la vie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_d'Andrinople_(378)",
+    "verif": [
+      "Valens",
+      "Goths",
+      "378"
+    ]
+  },
+  {
+    "id": "geo-5-0371",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle rivière traverse Prague et a inspiré un célèbre poème symphonique de Smetana ? (nom tchèque ou allemand)",
+    "reponse": "Vltava",
+    "variantes": [
+      "la Vltava",
+      "Moldau",
+      "la Moldau"
+    ],
+    "explication": "C'est la plus longue rivière de Tchéquie ; elle rejoint l'Elbe à Mělník.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moldau",
+    "verif": [
+      "Prague",
+      "Smetana",
+      "Mělník"
+    ]
   }
 ]

@@ -11507,5 +11507,466 @@
       "perce-oreille",
       "femelle"
     ]
+  },
+  {
+    "id": "nat-5-0341",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel archipel breton, réserve ornithologique depuis 1912, abrite la principale colonie de macareux moines de France ?",
+    "choix": [
+      "L'archipel de Molène",
+      "Les Sept-Îles",
+      "Les îles Chausey",
+      "Les Glénan"
+    ],
+    "reponse": 1,
+    "explication": "La réserve fut créée pour mettre fin aux chasses qui décimaient ces oiseaux ; on y trouve aussi une grande colonie de fous de Bassan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sept-%C3%8Eles_(C%C3%B4tes-d'Armor)",
+    "verif": [
+      "macareux",
+      "1912",
+      "réserve"
+    ]
+  },
+  {
+    "id": "nat-5-0342",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau de l'Atlantique Nord, incapable de voler, a disparu au milieu du XIXe siècle ?",
+    "choix": [
+      "Le manchot royal",
+      "Le petit pingouin",
+      "Le grand pingouin",
+      "Le macareux moine"
+    ],
+    "reponse": 2,
+    "explication": "Les derniers connus ont été tués en 1844 sur l'îlot d'Eldey, au large de l'Islande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Pingouin",
+    "verif": [
+      "1844",
+      "Eldey",
+      "Islande"
+    ]
+  },
+  {
+    "id": "nat-5-0343",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle espèce de cerf, disparue à l'état sauvage, a survécu grâce à un troupeau élevé par le duc de Bedford en Angleterre ?",
+    "choix": [
+      "Le daim de Mésopotamie",
+      "Le cerf axis",
+      "Le cerf du père David",
+      "Le cerf sika"
+    ],
+    "reponse": 2,
+    "explication": "Le missionnaire français Armand David l'avait découvert en 1865 dans un parc impérial près de Pékin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerf_du_p%C3%A8re_David",
+    "verif": [
+      "Bedford",
+      "Armand David",
+      "1865"
+    ]
+  },
+  {
+    "id": "nat-5-0344",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel lac vit le nerpa, l'un des rares phoques à ne vivre qu'en eau douce ?",
+    "choix": [
+      "Le lac Baïkal",
+      "Le lac Ladoga",
+      "Le lac Onega",
+      "Le lac Balkhach"
+    ],
+    "reponse": 0,
+    "explication": "On ignore encore exactement comment ses ancêtres ont atteint ce lac si éloigné de la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pusa_sibirica",
+    "verif": [
+      "Baïkal",
+      "eau douce"
+    ]
+  },
+  {
+    "id": "nat-5-0345",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la particularité anatomique la plus frappante du tarsier, petit primate d'Asie du Sud-Est ?",
+    "choix": [
+      "Sa langue est plus longue que son corps",
+      "Il n'a pas d'oreilles externes",
+      "Il possède six doigts à chaque main",
+      "Chacun de ses yeux est à peu près aussi gros que son cerveau"
+    ],
+    "reponse": 3,
+    "explication": "Ne pouvant pas bouger ses yeux, il tourne la tête à près de 180° de chaque côté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tarsier",
+    "verif": [
+      "yeux",
+      "cerveau",
+      "180"
+    ]
+  },
+  {
+    "id": "nat-5-0346",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait la pie-grièche écorcheur avec ses proies, quand elle fait des réserves ?",
+    "choix": [
+      "Elle les empale sur des épines",
+      "Elle les noie dans une mare",
+      "Elle les colle avec sa salive",
+      "Elle les enterre sous la mousse"
+    ],
+    "reponse": 0,
+    "explication": "Ce « garde-manger » lui permet de conserver des insectes ou de petits vertébrés sur des buissons épineux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pie-gri%C3%A8che_%C3%A9corcheur",
+    "verif": [
+      "empal",
+      "épin"
+    ]
+  },
+  {
+    "id": "nat-5-0347",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau des roselières, cousin du héron, pousse un cri grave qui rappelle le mugissement d'un taureau ?",
+    "choix": [
+      "Le râle d'eau",
+      "Le grèbe huppé",
+      "Le butor étoilé",
+      "La spatule blanche"
+    ],
+    "reponse": 2,
+    "explication": "Quand il se sent menacé, il se fige, le bec vers le ciel, et se confond avec les roseaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Butor_%C3%A9toil%C3%A9",
+    "verif": [
+      "mugissement",
+      "taureau",
+      "roseaux"
+    ]
+  },
+  {
+    "id": "nat-5-0348",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit le requin pèlerin, deuxième plus grand poisson du monde ?",
+    "choix": [
+      "De calmars géants",
+      "De plancton",
+      "De phoques",
+      "De tortues"
+    ],
+    "reponse": 1,
+    "explication": "Il nage la gueule grande ouverte et filtre l'eau de mer avec ses branchies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Requin_p%C3%A8lerin",
+    "verif": [
+      "plancton",
+      "filtre"
+    ]
+  },
+  {
+    "id": "nat-5-0349",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capacité étonnante possède la limace de mer Elysia chlorotica ?",
+    "choix": [
+      "Elle vole hors de l'eau avec ses nageoires",
+      "Elle survit plusieurs jours dans le vide",
+      "Elle produit de l'électricité pour chasser",
+      "Elle utilise les chloroplastes des algues qu'elle mange pour capter la lumière"
+    ],
+    "reponse": 3,
+    "explication": "Verte et en forme de feuille, elle peut rester des mois sans se nourrir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Elysia_chlorotica",
+    "verif": [
+      "chloroplastes",
+      "algue"
+    ]
+  },
+  {
+    "id": "nat-5-0350",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment la larve du fourmilion capture-t-elle les fourmis ?",
+    "choix": [
+      "Elle imite l'odeur de leur reine",
+      "Elle creuse un piège en entonnoir dans le sable",
+      "Elle projette un jet de colle",
+      "Elle tisse une toile entre deux herbes"
+    ],
+    "reponse": 1,
+    "explication": "Tapie au fond, elle lance des grains de sable pour faire tomber sa proie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Myrmeleontidae",
+    "verif": [
+      "entonnoir",
+      "sable"
+    ]
+  },
+  {
+    "id": "nat-5-0351",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi le bernard-l'ermite doit-il régulièrement changer de coquille ?",
+    "choix": [
+      "Parce qu'il en mange une par mois",
+      "Parce qu'il l'abandonne à ses petits",
+      "Parce qu'il grandit et que la coquille, elle, ne grandit pas",
+      "Parce que sa coquille se dissout dans l'eau salée"
+    ],
+    "reponse": 2,
+    "explication": "Son abdomen mou n'est pas protégé : il le loge dans une coquille vide de mollusque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pagure",
+    "verif": [
+      "abdomen",
+      "coquille"
+    ]
+  },
+  {
+    "id": "nat-5-0352",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante ancienne, aussi appelée « queue-de-cheval », est si riche en silice qu'on s'en servait pour récurer la vaisselle ?",
+    "choix": [
+      "Le roseau",
+      "La fougère aigle",
+      "La prêle",
+      "Le lierre"
+    ],
+    "reponse": 2,
+    "explication": "Des parentes géantes de la prêle formaient des forêts au Carbonifère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Equisetum",
+    "verif": [
+      "prêle",
+      "silice",
+      "Carbonifère"
+    ]
+  },
+  {
+    "id": "nat-5-0353",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante tinctoriale a fait la fortune de la région de Toulouse à la Renaissance ?",
+    "choix": [
+      "Le pastel",
+      "Le safran",
+      "La garance",
+      "La gaude"
+    ],
+    "reponse": 0,
+    "explication": "Ses feuilles donnaient un bleu, avant d'être concurrencées par l'indigo venu d'Asie et d'Amérique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pastel_des_teinturiers",
+    "verif": [
+      "Toulouse",
+      "indigo",
+      "bleu"
+    ]
+  },
+  {
+    "id": "nat-5-0354",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelles îles d'Indonésie le muscadier, arbre qui donne la noix de muscade, est-il originaire ?",
+    "choix": [
+      "Les îles Banda",
+      "Les îles de la Sonde",
+      "Les îles Talaud",
+      "Les îles Mentawai"
+    ],
+    "reponse": 0,
+    "explication": "L'enveloppe rouge de la graine fournit une seconde épice, le macis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muscadier",
+    "verif": [
+      "Banda",
+      "macis"
+    ]
+  },
+  {
+    "id": "nat-5-0355",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre est le partenaire habituel de la truffe noire du Périgord, qui pousse au contact de ses racines ?",
+    "choix": [
+      "Le chêne",
+      "Le bouleau",
+      "Le sapin",
+      "L'aulne"
+    ],
+    "reponse": 0,
+    "explication": "Champignon et arbre échangent eau, sels minéraux et sucres : c'est une mycorhize. Le noisetier convient aussi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Truffe_noire",
+    "verif": [
+      "chêne",
+      "noisetier",
+      "mycorhiz"
+    ]
+  },
+  {
+    "id": "nat-5-0356",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom donne-t-on, en Amérique du Sud, à la loutre géante, qui peut dépasser 1,70 m de long ?",
+    "choix": [
+      "Loup de rivière",
+      "Tigre des marais",
+      "Lion d'eau",
+      "Renard des lacs"
+    ],
+    "reponse": 0,
+    "explication": "Elle vit en groupes familiaux très bruyants, dans les bassins de l'Amazone et du Pantanal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loutre_g%C3%A9ante",
+    "verif": [
+      "loup",
+      "rivière",
+      "Pantanal"
+    ]
+  },
+  {
+    "id": "nat-5-0357",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal d'Amazonie, à la tête plate et triangulaire qui évoque une feuille morte, aspire ses proies d'un coup ?",
+    "choix": [
+      "L'iguane vert",
+      "Le caïman noir",
+      "Le boa émeraude",
+      "La tortue matamata"
+    ],
+    "reponse": 3,
+    "explication": "Immobile au fond de l'eau, elle respire par un long nez en forme de tuba.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Matamata",
+    "verif": [
+      "matamata",
+      "aspir"
+    ]
+  },
+  {
+    "id": "nat-5-0358",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a pour oiseau national un coq-de-roche, dont les mâles à la huppe orange vif paradent en groupe devant les femelles ?",
+    "choix": [
+      "Le Pérou",
+      "Le Venezuela",
+      "Le Brésil",
+      "Le Costa Rica"
+    ],
+    "reponse": 0,
+    "explication": "Les mâles se rassemblent sur une aire de parade appelée « lek ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coq-de-roche_p%C3%A9ruvien",
+    "verif": [
+      "Pérou",
+      "national",
+      "lek"
+    ]
+  },
+  {
+    "id": "nat-5-0359",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille de plantes appartient le papyrus, dont les Égyptiens tiraient un support d'écriture ?",
+    "choix": [
+      "Les Graminées (Poacées)",
+      "Les Cypéracées",
+      "Les Liliacées",
+      "Les Palmiers (Arécacées)"
+    ],
+    "reponse": 1,
+    "explication": "C'est un proche parent des laîches ; sa tige a une section triangulaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyperus_papyrus",
+    "verif": [
+      "Cyperaceae",
+      "triangulaire"
+    ]
+  },
+  {
+    "id": "nat-5-0360",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les paresseux descendent en général au sol pour faire leurs besoins, environ une fois par semaine.",
+    "reponse": true,
+    "explication": "Ils y sont pourtant très exposés aux prédateurs ; des algues verdissent aussi leur pelage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paresseux",
+    "verif": [
+      "semaine",
+      "algues"
+    ]
+  },
+  {
+    "id": "nat-5-0361",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le plus grand papillon diurne du monde vit en Papouasie-Nouvelle-Guinée.",
+    "reponse": true,
+    "explication": "C'est l'ornithoptère de la reine Alexandra : la femelle peut atteindre près de 30 cm d'envergure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ornithoptera_alexandrae",
+    "verif": [
+      "plus grand papillon",
+      "Papouasie",
+      "300"
+    ]
+  },
+  {
+    "id": "nat-5-0362",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle plante donnait la teinture rouge des pantalons des soldats français jusqu'au début de la Première Guerre mondiale ?",
+    "reponse": "garance",
+    "variantes": [
+      "la garance",
+      "garance des teinturiers",
+      "la garance des teinturiers"
+    ],
+    "explication": "Sa matière colorante, l'alizarine, se trouve dans ses racines et ses rhizomes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garance_des_teinturiers",
+    "verif": [
+      "garance",
+      "alizarine",
+      "pantalon"
+    ]
   }
 ]

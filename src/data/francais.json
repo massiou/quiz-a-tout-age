@@ -10795,5 +10795,444 @@
       "Quos ego",
       "Virgile"
     ]
+  },
+  {
+    "id": "fr-5-0330",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain né en Sibérie a reçu en 1995 le prix Goncourt et le prix Médicis pour « Le Testament français » ?",
+    "choix": [
+      "Romain Gary",
+      "Henri Troyat",
+      "Andreï Makine",
+      "Joseph Kessel"
+    ],
+    "reponse": 2,
+    "explication": "Il a été élu à l'Académie française en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Makine",
+    "verif": [
+      "1995",
+      "Médicis",
+      "Académie française"
+    ]
+  },
+  {
+    "id": "fr-5-0331",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroule « La Tragédie du roi Christophe », pièce d'Aimé Césaire ?",
+    "choix": [
+      "Haïti",
+      "La Martinique",
+      "Le Congo",
+      "Le Sénégal"
+    ],
+    "reponse": 0,
+    "explication": "Henri Christophe, ancien esclave, se fit couronner roi du nord d'Haïti en 1811.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Trag%C3%A9die_du_roi_Christophe",
+    "verif": [
+      "Haïti",
+      "Césaire"
+    ]
+  },
+  {
+    "id": "fr-5-0332",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle nouvelle de Marcel Aymé l'employé Dutilleul découvre-t-il un don extraordinaire ?",
+    "choix": [
+      "Le Passe-muraille",
+      "La Vouivre",
+      "La Jument verte",
+      "Les Bottes de sept lieues"
+    ],
+    "reponse": 0,
+    "explication": "Il finit figé dans un mur de Montmartre, où une sculpture de Jean Marais lui rend hommage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Passe-muraille",
+    "verif": [
+      "Dutilleul",
+      "Montmartre"
+    ]
+  },
+  {
+    "id": "fr-5-0333",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au bord de quel lac se passe l'essentiel de « Julie ou la Nouvelle Héloïse », roman de Rousseau ?",
+    "choix": [
+      "Le lac du Bourget",
+      "Le lac Léman",
+      "Le lac de Constance",
+      "Le lac d'Annecy"
+    ],
+    "reponse": 1,
+    "explication": "Ce roman par lettres, publié en 1761, fut l'un des plus grands succès de librairie du siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julie_ou_la_Nouvelle_H%C3%A9lo%C3%AFse",
+    "verif": [
+      "1761",
+      "lac Léman",
+      "Clarens"
+    ]
+  },
+  {
+    "id": "fr-5-0334",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville part Lucien de Rubempré, le héros d'« Illusions perdues » de Balzac, pour tenter sa chance à Paris ?",
+    "choix": [
+      "Besançon",
+      "Tours",
+      "Angoulême",
+      "Limoges"
+    ],
+    "reponse": 2,
+    "explication": "Son ami David Séchard y dirige une imprimerie, un métier que Balzac avait lui-même exercé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Illusions_perdues",
+    "verif": [
+      "Angoulême",
+      "Séchard",
+      "imprimerie"
+    ]
+  },
+  {
+    "id": "fr-5-0335",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ligne de chemin de fer sert de décor à « La Bête humaine » d'Émile Zola ?",
+    "choix": [
+      "Lyon – Grenoble",
+      "Paris – Marseille",
+      "Paris – Le Havre",
+      "Paris – Lille"
+    ],
+    "reponse": 2,
+    "explication": "Le mécanicien Jacques Lantier y conduit une locomotive qu'il a baptisée la Lison.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_B%C3%AAte_humaine",
+    "verif": [
+      "Havre",
+      "Lison",
+      "Lantier"
+    ]
+  },
+  {
+    "id": "fr-5-0336",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le narrateur de « La Nausée », roman de Jean-Paul Sartre ?",
+    "choix": [
+      "Joseph Garcin",
+      "Antoine Roquentin",
+      "Bernard Rieux",
+      "Mathieu Delarue"
+    ],
+    "reponse": 1,
+    "explication": "Il tient son journal à Bouville, une ville imaginaire inspirée du Havre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Naus%C3%A9e",
+    "verif": [
+      "Roquentin",
+      "Bouville",
+      "Havre"
+    ]
+  },
+  {
+    "id": "fr-5-0337",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Zénon, héros de « L'Œuvre au noir » de Marguerite Yourcenar ?",
+    "choix": [
+      "Juge et poète",
+      "Peintre et graveur",
+      "Médecin et alchimiste",
+      "Navigateur et marchand"
+    ],
+    "reponse": 2,
+    "explication": "Le titre désigne la première phase du travail des alchimistes ; le roman a reçu le prix Femina en 1968.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C5%92uvre_au_noir",
+    "verif": [
+      "Zénon",
+      "alchimiste",
+      "médecin",
+      "Femina"
+    ]
+  },
+  {
+    "id": "fr-5-0338",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand magasin parisien, développé par Aristide Boucicaut, Zola a-t-il étudié pour écrire « Au Bonheur des Dames » ?",
+    "choix": [
+      "Les Galeries Lafayette",
+      "Le Bon Marché",
+      "La Samaritaine",
+      "Le Bazar de l'Hôtel de Ville"
+    ],
+    "reponse": 1,
+    "explication": "L'héroïne, Denise Baudu, arrive de Valognes pour devenir vendeuse chez Octave Mouret.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames",
+    "verif": [
+      "Bon Marché",
+      "Denise",
+      "Mouret"
+    ]
+  },
+  {
+    "id": "fr-5-0339",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est Birahima, le narrateur du roman « Allah n'est pas obligé » d'Ahmadou Kourouma ?",
+    "choix": [
+      "Un enfant-soldat",
+      "Un vieux griot",
+      "Un roi déchu",
+      "Un instituteur"
+    ],
+    "reponse": 0,
+    "explication": "Il raconte son histoire à l'aide de quatre dictionnaires ; le livre a reçu le prix Renaudot en 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Allah_n'est_pas_oblig%C3%A9",
+    "verif": [
+      "Birahima",
+      "dictionnaires",
+      "Renaudot"
+    ]
+  },
+  {
+    "id": "fr-5-0340",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle île se passe « La Rue Cases-Nègres », roman de Joseph Zobel ?",
+    "choix": [
+      "La Martinique",
+      "La Réunion",
+      "Haïti",
+      "La Guadeloupe"
+    ],
+    "reponse": 0,
+    "explication": "Euzhan Palcy l'a adapté au cinéma en 1983.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Rue_Cases-N%C3%A8gres",
+    "verif": [
+      "Martinique",
+      "Zobel",
+      "Palcy"
+    ]
+  },
+  {
+    "id": "fr-5-0341",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville Joachim du Bellay vivait-il quand il composa une grande partie des « Regrets » ?",
+    "choix": [
+      "Venise",
+      "Lyon",
+      "Florence",
+      "Rome"
+    ],
+    "reponse": 3,
+    "explication": "Il y accompagnait son parent le cardinal Jean du Bellay ; le recueil contient « Heureux qui, comme Ulysse… ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Regrets",
+    "verif": [
+      "Rome",
+      "Heureux qui, comme Ulysse"
+    ]
+  },
+  {
+    "id": "fr-5-0342",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète lyonnais de la Renaissance a publié en 1544 le recueil « Délie » ?",
+    "choix": [
+      "Maurice Scève",
+      "Rémy Belleau",
+      "Clément Marot",
+      "Jean-Antoine de Baïf"
+    ],
+    "reponse": 0,
+    "explication": "Il est composé de dizains, des strophes de dix vers de dix syllabes ; on a souvent lu dans « Délie » l'anagramme de « l'idée ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9lie,_objet_de_plus_haute_vertu",
+    "verif": [
+      "Scève",
+      "1544",
+      "dizains"
+    ]
+  },
+  {
+    "id": "fr-5-0343",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style consiste à revenir sur ce qu'on vient de dire pour le corriger ou le renforcer, comme « C'est un cap ! Que dis-je, c'est un cap ? C'est une péninsule ! » ?",
+    "choix": [
+      "L'hendiadys",
+      "L'épiphore",
+      "L'épanorthose",
+      "L'asyndète"
+    ],
+    "reponse": 2,
+    "explication": "Son nom vient d'un mot grec qui signifie « redressement ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89panorthose",
+    "verif": [
+      "péninsule"
+    ]
+  },
+  {
+    "id": "fr-5-0344",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité présente la phrase « Portez ce vieux whisky au juge blond qui fume » ?",
+    "choix": [
+      "Elle ne contient aucun mot d'origine latine",
+      "Elle se lit dans les deux sens",
+      "Elle contient toutes les lettres de l'alphabet",
+      "Elle n'utilise que des mots d'une syllabe"
+    ],
+    "reponse": 2,
+    "explication": "On appelle ce type de phrase un pangramme ; elle sert à tester les claviers et les polices de caractères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pangramme",
+    "verif": [
+      "Portez ce vieux whisky",
+      "toutes les lettres"
+    ]
+  },
+  {
+    "id": "fr-5-0345",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel bonbon aux amandes et au sucre cuit doit son nom à un maréchal de France du XVIIe siècle, le comte de Plessis-Praslin ?",
+    "reponse": "praline",
+    "variantes": [
+      "la praline",
+      "pralines",
+      "les pralines"
+    ],
+    "explication": "L'invention est attribuée à son cuisinier, Clément Lassagne ; le maréchal se retira ensuite à Montargis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pralin%C3%A9",
+    "verif": [
+      "Praslin",
+      "Lassagne",
+      "Montargis"
+    ]
+  },
+  {
+    "id": "fr-5-0346",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'expression « à l'envi », écrite sans « e » ?",
+    "choix": [
+      "À contrecœur",
+      "Selon son désir du moment",
+      "En rivalisant, à qui mieux mieux",
+      "Avec jalousie"
+    ],
+    "reponse": 2,
+    "explication": "Elle vient de l'ancien verbe « envier », au sens de défier au jeu, et n'a rien à voir avec l'envie.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0347",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un seul de ces noms, souvent mal employés, est du masculin. Lequel ?",
+    "choix": [
+      "Apogée",
+      "Anagramme",
+      "Épithète",
+      "Oriflamme"
+    ],
+    "reponse": 0,
+    "explication": "On dit « un apogée », comme « un périgée », mais « une épithète », « une oriflamme » et « une anagramme ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0348",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe « maudire » au présent, à la 2e personne du pluriel ?",
+    "choix": [
+      "Vous maudites",
+      "Vous maudissez",
+      "Vous maudîtes",
+      "Vous maudisez"
+    ],
+    "reponse": 1,
+    "explication": "Contrairement aux autres dérivés de « dire », « maudire » se conjugue comme « finir », sauf au participe passé « maudit ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0349",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « amphigourique » ?",
+    "choix": [
+      "Qui sert à deux usages",
+      "Trop généreux",
+      "Qui vit dans l'eau et sur terre",
+      "Embrouillé, confus jusqu'à l'incompréhensible"
+    ],
+    "reponse": 3,
+    "explication": "Un « amphigouri » est un discours ou un écrit volontairement obscur, un genre comique en vogue au XVIIIe siècle.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0350",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "On écrit « des chefs-d'œuvre », avec un « s » à « chefs » et aucun à « œuvre ».",
+    "reponse": true,
+    "explication": "Seul le premier nom prend la marque du pluriel, comme dans « des arcs-en-ciel ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0351",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « vêtir » au présent de l'indicatif : « Chaque matin, il … son fils d'un manteau. »",
+    "reponse": "vêt",
+    "variantes": [
+      "vet"
+    ],
+    "explication": "On écrit « il vêt » et non « il vêtit », qui est la forme du passé simple.",
+    "valide": true,
+    "source": "langue"
   }
 ]

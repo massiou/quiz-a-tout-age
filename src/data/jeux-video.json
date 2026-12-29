@@ -9395,5 +9395,473 @@
       "2012",
       "Facebook"
     ]
+  },
+  {
+    "id": "jv-5-0310",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel éditeur japonais publie « Monster Hunter », la série où des équipes de joueurs traquent d'énormes créatures ?",
+    "choix": [
+      "Bandai Namco",
+      "Konami",
+      "Square Enix",
+      "Capcom"
+    ],
+    "reponse": 3,
+    "explication": "Le premier épisode est sorti sur PlayStation 2 en 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monster_Hunter",
+    "verif": [
+      "Capcom",
+      "2004"
+    ]
+  },
+  {
+    "id": "jv-5-0311",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la règle originale du jeu « Superhot », sorti en 2016 ?",
+    "choix": [
+      "La partie se joue les yeux fermés, à l'oreille",
+      "Le décor change de couleur à chaque saut",
+      "Le temps n'avance que lorsque le joueur bouge",
+      "Chaque erreur fait rétrécir le personnage"
+    ],
+    "reponse": 2,
+    "explication": "Ce système transforme un jeu d'action en casse-tête ; tout est dessiné en blanc, gris et rouge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Superhot",
+    "verif": [
+      "cours du temps",
+      "rouge",
+      "minimaliste"
+    ]
+  },
+  {
+    "id": "jv-5-0312",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment progresse-t-on dans « Gorogoa », le jeu dessiné à la main par Jason Roberts et sorti en 2017 ?",
+    "choix": [
+      "En jouant des mélodies au piano",
+      "En écrivant des lettres à des personnages",
+      "En déplaçant et en superposant des images dans une grille",
+      "En lançant des dés sur un plateau"
+    ],
+    "reponse": 2,
+    "explication": "Les quatre cases s'emboîtent comme les pièces d'un livre d'images ; Jason Roberts y a travaillé plusieurs années.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gorogoa",
+    "verif": [
+      "Roberts",
+      "quatre images",
+      "grille"
+    ]
+  },
+  {
+    "id": "jv-5-0313",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chanteur a composé des chansons et prêté ses traits à des personnages dans « The Nomad Soul », le premier jeu de Quantic Dream ?",
+    "choix": [
+      "Sting",
+      "David Bowie",
+      "Peter Gabriel",
+      "Prince"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu, sorti en 1999, mélange aventure, combat et tir dans la cité d'Omikron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Nomad_Soul",
+    "verif": [
+      "Bowie",
+      "1999",
+      "Omikron"
+    ]
+  },
+  {
+    "id": "jv-5-0314",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur français, auteur d'« Another World », a imaginé « From Dust », où l'on déplace sable, eau et lave ?",
+    "choix": [
+      "Éric Chahi",
+      "David Cage",
+      "Michel Ancel",
+      "Frédérick Raynal"
+    ],
+    "reponse": 0,
+    "explication": "Publié par Ubisoft en 2011, le jeu donne au joueur les pouvoirs d'un dieu qui protège une tribu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/From_Dust",
+    "verif": [
+      "Chahi",
+      "2011",
+      "Ubisoft"
+    ]
+  },
+  {
+    "id": "jv-5-0315",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel archipel s'inspire le jeu « Tchia », sorti en 2023 ?",
+    "choix": [
+      "Les Antilles",
+      "La Nouvelle-Calédonie",
+      "Les Marquises",
+      "Les Fidji"
+    ],
+    "reponse": 1,
+    "explication": "Awaceb, le studio qui l'a créé, a été fondé par des Calédoniens ; on y joue de l'ukulélé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tchia",
+    "verif": [
+      "Awaceb",
+      "Nouvelle-Calédonie",
+      "2023"
+    ]
+  },
+  {
+    "id": "jv-5-0316",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que découvre-t-on, pièce après pièce, dans « What Remains of Edith Finch » ?",
+    "choix": [
+      "Les plans d'une machine à voyager dans le temps",
+      "Les indices d'un cambriolage",
+      "Les souvenirs d'un robot",
+      "Les histoires des membres d'une même famille"
+    ],
+    "reponse": 3,
+    "explication": "Ce jeu de Giant Sparrow, sorti en 2017, se passe dans une étrange maison de l'État de Washington.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/What_Remains_of_Edith_Finch",
+    "verif": [
+      "famille",
+      "Giant Sparrow",
+      "2017"
+    ]
+  },
+  {
+    "id": "jv-5-0317",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment progresse-t-on dans « Her Story », le jeu de Sam Barlow sorti en 2015 ?",
+    "choix": [
+      "En dressant un chien policier",
+      "En tapant des mots-clés pour retrouver des extraits vidéo",
+      "En pilotant un drone",
+      "En dessinant des plans sur un tableau"
+    ],
+    "reponse": 1,
+    "explication": "Les séquences filmées montrent les interrogatoires d'une femme, jouée par Viva Seifert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Her_Story_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Barlow",
+      "Seifert",
+      "mots-clés"
+    ]
+  },
+  {
+    "id": "jv-5-0318",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel créateur d'Atari a conçu « Tempest » et « Missile Command » ?",
+    "choix": [
+      "Dave Theurer",
+      "Ed Logg",
+      "Howard Scott Warshaw",
+      "Al Alcorn"
+    ],
+    "reponse": 0,
+    "explication": "« Tempest », sorti en 1981, utilise un affichage vectoriel en couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tempest_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Theurer",
+      "1981",
+      "vectoriel"
+    ]
+  },
+  {
+    "id": "jv-5-0319",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueurs pouvaient jouer en même temps sur la borne d'arcade « Gauntlet » d'Atari, en 1985 ?",
+    "choix": [
+      "4",
+      "2",
+      "8",
+      "3"
+    ],
+    "reponse": 0,
+    "explication": "Chacun choisissait un héros : guerrier, valkyrie, magicien ou elfe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gauntlet_(jeu_vid%C3%A9o,_1985)",
+    "verif": [
+      "quatre",
+      "Valkyrie",
+      "1985"
+    ]
+  },
+  {
+    "id": "jv-5-0320",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel jeu plus ancien « Arkanoid », sorti par Taito en 1986, reprend-il le principe ?",
+    "choix": [
+      "Asteroids",
+      "Space Invaders",
+      "Pac-Man",
+      "Breakout"
+    ],
+    "reponse": 3,
+    "explication": "La « raquette » qui renvoie la bille est en fait un vaisseau spatial, le Vaus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arkanoid_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Taito",
+      "1986",
+      "Breakout",
+      "Vaus"
+    ]
+  },
+  {
+    "id": "jv-5-0321",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe de Sega, déjà à l'origine de Sonic, a créé « Nights into Dreams » sur Saturn en 1996 ?",
+    "choix": [
+      "AM2",
+      "Overworks",
+      "Smilebit",
+      "La Sonic Team"
+    ],
+    "reponse": 3,
+    "explication": "On y vole dans le monde des rêves ; une manette analogique fut lancée en même temps que le jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nights_into_Dreams",
+    "verif": [
+      "Sonic Team",
+      "1996",
+      "manette"
+    ]
+  },
+  {
+    "id": "jv-5-0322",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quoi le jeu de course futuriste « WipEout », sorti sur PlayStation en 1995, a-t-il marqué les esprits ?",
+    "choix": [
+      "Par sa bande-son électronique et son graphisme signé The Designers Republic",
+      "Par ses commentaires dits par un pilote célèbre",
+      "Par ses voitures anciennes fidèlement reproduites",
+      "Par ses circuits tracés dans de vraies villes"
+    ],
+    "reponse": 0,
+    "explication": "Le studio Psygnosis, de Liverpool, y fait s'affronter des vaisseaux antigravité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wipeout_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "Psygnosis",
+      "Designers Republic",
+      "1995"
+    ]
+  },
+  {
+    "id": "jv-5-0323",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se déroulent les courses de « Micro Machines », sorti en 1991 ?",
+    "choix": [
+      "Sur les anneaux de Saturne",
+      "Dans des décors du quotidien, à l'échelle humaine, comme une table",
+      "Sur des pistes de ski enneigées",
+      "Dans les couloirs du métro"
+    ],
+    "reponse": 1,
+    "explication": "Les voitures y sont minuscules, comme les jouets du même nom ; le jeu est l'œuvre du studio britannique Codemasters.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Micro_Machines_(jeu_vid%C3%A9o,_1991)",
+    "verif": [
+      "Codemasters",
+      "échelle humaine",
+      "miniatures"
+    ]
+  },
+  {
+    "id": "jv-5-0324",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio Sid Meier, futur créateur de « Civilization », a-t-il cofondé en 1982 avec Bill Stealey ?",
+    "choix": [
+      "Electronic Arts",
+      "MicroProse",
+      "Origin Systems",
+      "Sierra On-Line"
+    ],
+    "reponse": 1,
+    "explication": "Il y a conçu des simulateurs de vol, puis « Pirates! », avant « Civilization » en 1991.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sid_Meier",
+    "verif": [
+      "MicroProse",
+      "Stealey",
+      "1982"
+    ]
+  },
+  {
+    "id": "jv-5-0325",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dirigeant de Nintendo, en poste de 1949 à 2002, a transformé un fabricant de cartes à jouer en géant du jeu vidéo ?",
+    "choix": [
+      "Shigeru Miyamoto",
+      "Hiroshi Yamauchi",
+      "Satoru Iwata",
+      "Genyo Takeda"
+    ],
+    "reponse": 1,
+    "explication": "Il fut aussi longtemps le propriétaire majoritaire d'un club de baseball, les Mariners de Seattle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hiroshi_Yamauchi",
+    "verif": [
+      "1949",
+      "2002",
+      "Mariners"
+    ]
+  },
+  {
+    "id": "jv-5-0326",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Martiniquaise, créatrice chez Coktel Vision de « Méwilo » et de « Freedom », est une pionnière du jeu vidéo français ?",
+    "choix": [
+      "Jade Raymond",
+      "Brenda Laurel",
+      "Muriel Tramis",
+      "Roberta Williams"
+    ],
+    "reponse": 2,
+    "explication": "Elle a travaillé sur « Méwilo » avec l'écrivain Patrick Chamoiseau et a reçu la Légion d'honneur en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muriel_Tramis",
+    "verif": [
+      "Méwilo",
+      "Chamoiseau",
+      "Légion d'honneur"
+    ]
+  },
+  {
+    "id": "jv-5-0327",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle compositrice japonaise a signé les musiques de « Street Fighter II » et de « Kingdom Hearts » ?",
+    "choix": [
+      "Manami Matsumae",
+      "Yoko Shimomura",
+      "Yoko Kanno",
+      "Michiru Yamane"
+    ],
+    "reponse": 1,
+    "explication": "Pianiste de formation, elle a débuté chez Capcom avant de rejoindre Square.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoko_Shimomura",
+    "verif": [
+      "Street Fighter II",
+      "Kingdom Hearts",
+      "Capcom"
+    ]
+  },
+  {
+    "id": "jv-5-0328",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type de jeu trouve-t-on au cœur d'« Inscryption », créé par Daniel Mullins en 2021 ?",
+    "choix": [
+      "Un jeu d'échecs",
+      "Un jeu de rythme",
+      "Un jeu de pêche",
+      "Un jeu de cartes"
+    ],
+    "reponse": 3,
+    "explication": "La partie se joue dans une cabane, contre un mystérieux adversaire tapi dans l'ombre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Inscryption",
+    "verif": [
+      "cartes",
+      "Mullins",
+      "2021"
+    ]
+  },
+  {
+    "id": "jv-5-0329",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Power Glove était un gant servant de manette pour la console NES.",
+    "reponse": true,
+    "explication": "Fabriqué par Mattel et sorti en 1989, il fut un échec commercial.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Power_Glove",
+    "verif": [
+      "Mattel",
+      "1989"
+    ]
+  },
+  {
+    "id": "jv-5-0330",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Apple a lancé dans les années 1990 une console de jeux, la Pippin, qui s'est très bien vendue.",
+    "reponse": false,
+    "explication": "Fabriquée avec Bandai, elle ne s'est écoulée qu'à quelques dizaines de milliers d'exemplaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pipp!n",
+    "verif": [
+      "Bandai",
+      "42 000"
+    ]
+  },
+  {
+    "id": "jv-5-0331",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel jeu de 2020 oppose des dizaines de petits personnages en forme de haricot dans des courses d'obstacles ?",
+    "reponse": "Fall Guys",
+    "variantes": [
+      "Fall Guys: Ultimate Knockout",
+      "Fall Guys Ultimate Knockout"
+    ],
+    "explication": "Le studio Mediatonic s'est inspiré d'émissions comme « Takeshi's Castle » et « Intervilles ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fall_Guys",
+    "verif": [
+      "Mediatonic",
+      "2020",
+      "Takeshi"
+    ]
   }
 ]

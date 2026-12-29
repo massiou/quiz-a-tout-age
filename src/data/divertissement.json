@@ -10330,5 +10330,470 @@
       "Light Yagami",
       "Obata"
     ]
+  },
+  {
+    "id": "div-5-0325",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville belge peut-on voir « L'Agneau mystique », le grand retable des frères Van Eyck ?",
+    "choix": [
+      "Gand",
+      "Bruges",
+      "Anvers",
+      "Louvain"
+    ],
+    "reponse": 0,
+    "explication": "Un de ses panneaux, « Les Juges intègres », volé en 1934, n'a jamais été retrouvé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Agneau_mystique",
+    "verif": [
+      "Gand",
+      "1934",
+      "Juges intègres"
+    ]
+  },
+  {
+    "id": "div-5-0326",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé en 1964 le nouveau plafond de la salle de l'opéra Garnier ?",
+    "choix": [
+      "Georges Braque",
+      "Joan Miró",
+      "Marc Chagall",
+      "Raoul Dufy"
+    ],
+    "reponse": 2,
+    "explication": "Né près de Vitebsk, il l'a peint à la demande d'André Malraux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marc_Chagall",
+    "verif": [
+      "1964",
+      "Vitebsk",
+      "Malraux"
+    ]
+  },
+  {
+    "id": "div-5-0327",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville de Toscane est né Amedeo Modigliani, le peintre des visages allongés aux yeux en amande ?",
+    "choix": [
+      "Sienne",
+      "Pise",
+      "Livourne",
+      "Lucques"
+    ],
+    "reponse": 2,
+    "explication": "Mort à Paris à 35 ans, en 1920, il voulait d'abord être sculpteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amedeo_Modigliani",
+    "verif": [
+      "Livourne",
+      "1920"
+    ]
+  },
+  {
+    "id": "div-5-0328",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que représente le socle de la « Victoire de Samothrace », exposée au Louvre ?",
+    "choix": [
+      "Un temple miniature",
+      "Un rocher de l'Olympe",
+      "La proue d'un navire",
+      "Un char de guerre"
+    ],
+    "reponse": 2,
+    "explication": "Le consul Charles Champoiseau a découvert la statue en 1863 sur cette île de la mer Égée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Victoire_de_Samothrace",
+    "verif": [
+      "proue",
+      "Champoiseau",
+      "1863"
+    ]
+  },
+  {
+    "id": "div-5-0329",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel instrument de musique le peintre Paul Klee pratiquait-il depuis l'enfance, au point d'hésiter entre musique et peinture ?",
+    "choix": [
+      "La trompette",
+      "Le violon",
+      "Le piano",
+      "La flûte"
+    ],
+    "reponse": 1,
+    "explication": "Né près de Berne, il a enseigné au Bauhaus dans les années 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Klee",
+    "verif": [
+      "violon",
+      "Bauhaus",
+      "Berne"
+    ]
+  },
+  {
+    "id": "div-5-0330",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays était l'architecte Alvar Aalto, aussi connu pour un vase aux contours ondulés ?",
+    "choix": [
+      "La Finlande",
+      "Le Danemark",
+      "La Suède",
+      "L'Estonie"
+    ],
+    "reponse": 0,
+    "explication": "Il a dessiné des meubles en bois courbé et la maison de la culture d'Helsinki, le palais Finlandia.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alvar_Aalto",
+    "verif": [
+      "finlandais",
+      "vase",
+      "Finlandia"
+    ]
+  },
+  {
+    "id": "div-5-0331",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par quel instrument débute « Rhapsody in Blue » de George Gershwin, avec un célèbre glissando ?",
+    "choix": [
+      "Le violon",
+      "Le saxophone",
+      "La trompette",
+      "La clarinette"
+    ],
+    "reponse": 3,
+    "explication": "L'œuvre fut créée à New York en 1924 par l'orchestre de Paul Whiteman, avec Gershwin au piano.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhapsody_in_Blue",
+    "verif": [
+      "clarinette",
+      "glissando",
+      "Whiteman"
+    ]
+  },
+  {
+    "id": "div-5-0332",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel instrument soliste Joaquín Rodrigo a-t-il composé le « Concerto d'Aranjuez » ?",
+    "choix": [
+      "La harpe",
+      "La guitare",
+      "La flûte",
+      "Le violoncelle"
+    ],
+    "reponse": 1,
+    "explication": "Aveugle depuis l'enfance, Rodrigo l'a écrit à Paris en 1939 ; il évoque les jardins d'un palais royal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Concerto_d'Aranjuez",
+    "verif": [
+      "guitare",
+      "1939",
+      "Rodrigo"
+    ]
+  },
+  {
+    "id": "div-5-0333",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle chanteuse et pianiste américaine, qui rêvait d'être concertiste classique, a écrit « Mississippi Goddam » ?",
+    "choix": [
+      "Nina Simone",
+      "Ella Fitzgerald",
+      "Sarah Vaughan",
+      "Aretha Franklin"
+    ],
+    "reponse": 0,
+    "explication": "Engagée pour les droits civiques, elle a fini sa vie en France, à Carry-le-Rouet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nina_Simone",
+    "verif": [
+      "Mississippi Goddam",
+      "Carry-le-Rouet"
+    ]
+  },
+  {
+    "id": "div-5-0334",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle chanteuse suédoise le Sénégalais Youssou N'Dour a-t-il enregistré « 7 Seconds » en 1994 ?",
+    "choix": [
+      "Robyn",
+      "Neneh Cherry",
+      "Agnetha Fältskog",
+      "Lykke Li"
+    ],
+    "reponse": 1,
+    "explication": "Il a popularisé le mbalax, une musique de danse sénégalaise, et fut ministre de la Culture en 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Youssou_N'Dour",
+    "verif": [
+      "Neneh Cherry",
+      "mbalax",
+      "ministre"
+    ]
+  },
+  {
+    "id": "div-5-0335",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman anglais a inspiré à Kate Bush son premier succès, en 1978 ?",
+    "choix": [
+      "Orgueil et Préjugés",
+      "Jane Eyre",
+      "Rebecca",
+      "Les Hauts de Hurlevent"
+    ],
+    "reponse": 3,
+    "explication": "Elle avait 18 ans lorsqu'elle a écrit cette chanson, chantée du point de vue de Catherine Earnshaw.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wuthering_Heights_(chanson)",
+    "verif": [
+      "1978",
+      "Hurlevent",
+      "Catherine"
+    ]
+  },
+  {
+    "id": "div-5-0336",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle pièce de Shakespeare Akira Kurosawa s'est-il inspiré pour son film « Ran » ?",
+    "choix": [
+      "Othello",
+      "Le Roi Lear",
+      "Macbeth",
+      "Hamlet"
+    ],
+    "reponse": 1,
+    "explication": "Sorti en 1985, le film remplace les trois filles du roi par trois fils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ran_(film)",
+    "verif": [
+      "Roi Lear",
+      "1985",
+      "trois fils"
+    ]
+  },
+  {
+    "id": "div-5-0337",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « L'Atalante », film de Jean Vigo sorti en 1934, qu'est-ce que l'Atalante ?",
+    "choix": [
+      "Un cabaret",
+      "Un cheval de course",
+      "Une péniche",
+      "Un avion"
+    ],
+    "reponse": 2,
+    "explication": "Michel Simon y joue le père Jules, un vieux marinier ; Vigo mourut à 29 ans peu après la sortie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Atalante_(film)",
+    "verif": [
+      "péniche",
+      "Michel Simon",
+      "1934"
+    ]
+  },
+  {
+    "id": "div-5-0338",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que décide Oskar, le jeune héros du film « Le Tambour » de Volker Schlöndorff ?",
+    "choix": [
+      "De partir en Amérique",
+      "De ne plus parler",
+      "De devenir roi",
+      "De ne plus grandir"
+    ],
+    "reponse": 3,
+    "explication": "Tiré du roman de Günter Grass, il partagea la Palme d'or 1979 avec « Apocalypse Now ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Tambour_(film)",
+    "verif": [
+      "grandir",
+      "Günter Grass",
+      "Apocalypse Now"
+    ]
+  },
+  {
+    "id": "div-5-0339",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Stalker » d'Andreï Tarkovski, comment s'appelle le territoire interdit où un passeur guide ses clients ?",
+    "choix": [
+      "La Frontière",
+      "Le Labyrinthe",
+      "La Zone",
+      "Le Cercle"
+    ],
+    "reponse": 2,
+    "explication": "Le film s'inspire d'un roman des frères Strougatski ; on y trouverait une chambre qui exauce les vœux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stalker_(film,_1979)",
+    "verif": [
+      "Zone",
+      "Strougatski",
+      "chambre"
+    ]
+  },
+  {
+    "id": "div-5-0340",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Yoko Tsuno, l'héroïne de bande dessinée créée par Roger Leloup ?",
+    "choix": [
+      "Électronicienne",
+      "Journaliste",
+      "Médecin",
+      "Architecte"
+    ],
+    "reponse": 0,
+    "explication": "Japonaise installée en Belgique, elle est apparue dans le journal « Spirou » en 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoko_Tsuno",
+    "verif": [
+      "électroni",
+      "Spirou",
+      "1970"
+    ]
+  },
+  {
+    "id": "div-5-0341",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel scénariste belge a créé Largo Winch, d'abord héros de romans avant de passer à la bande dessinée ?",
+    "choix": [
+      "Jean Van Hamme",
+      "Raoul Cauvin",
+      "André-Paul Duchâteau",
+      "Yvan Delporte"
+    ],
+    "reponse": 0,
+    "explication": "Philippe Francq dessine les aventures de ce jeune héritier du Groupe W.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Largo_Winch",
+    "verif": [
+      "Van Hamme",
+      "Francq",
+      "romans"
+    ]
+  },
+  {
+    "id": "div-5-0342",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelait la série de dessins que Charles Schulz publiait avant de lancer « Peanuts » en 1950 ?",
+    "choix": [
+      "Calvin and Hobbes",
+      "Krazy Kat",
+      "Bloom County",
+      "Li'l Folks"
+    ],
+    "reponse": 3,
+    "explication": "Elle paraissait dans un journal de Saint Paul, dans le Minnesota ; la dernière planche de « Peanuts » date du 13 février 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peanuts",
+    "verif": [
+      "Li'l Folks",
+      "1950",
+      "2000"
+    ]
+  },
+  {
+    "id": "div-5-0343",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur fut le compagnon et le principal collaborateur du chorégraphe Merce Cunningham ?",
+    "choix": [
+      "Aaron Copland",
+      "Steve Reich",
+      "John Cage",
+      "Philip Glass"
+    ],
+    "reponse": 2,
+    "explication": "Tous deux aimaient confier au hasard une partie de leurs créations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Merce_Cunningham",
+    "verif": [
+      "John Cage",
+      "hasard"
+    ]
+  },
+  {
+    "id": "div-5-0344",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le danseur Rudolf Noureev est né dans un train, le Transsibérien.",
+    "reponse": true,
+    "explication": "Il demanda l'asile à la France en 1961, à l'aéroport du Bourget, puis dirigea le ballet de l'Opéra de Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rudolf_Noureev",
+    "verif": [
+      "Transsibérien",
+      "1961",
+      "Bourget"
+    ]
+  },
+  {
+    "id": "div-5-0345",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Carl Orff a composé « Carmina Burana » à partir de poèmes écrits au Moyen Âge.",
+    "reponse": true,
+    "explication": "Ils viennent d'un manuscrit retrouvé dans une abbaye de Bavière ; « O Fortuna » en est le chœur le plus connu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carmina_Burana_(cantate)",
+    "verif": [
+      "Fortuna",
+      "médiév"
+    ]
+  },
+  {
+    "id": "div-5-0346",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle ville indienne, capitale commune du Pendjab et de l'Haryana, a été conçue dans les années 1950 par Le Corbusier ?",
+    "reponse": "Chandigarh",
+    "variantes": [
+      "Chandigar"
+    ],
+    "explication": "On y trouve son monument de la « Main ouverte », devenu l'emblème de la ville.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chandigarh",
+    "verif": [
+      "Corbusier",
+      "Haryana",
+      "Pendjab"
+    ]
   }
 ]

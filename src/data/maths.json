@@ -12183,5 +12183,425 @@
       "Ulugh Beg",
       "décimales"
     ]
+  },
+  {
+    "id": "math-5-0357",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1963, un mathématicien qui s'ennuyait pendant une conférence écrivit les entiers en spirale. Quels nombres vit-il alors s'aligner sur des diagonales ?",
+    "choix": [
+      "Les puissances de 2",
+      "Les nombres premiers",
+      "Les nombres de Fibonacci",
+      "Les carrés parfaits"
+    ],
+    "reponse": 1,
+    "explication": "Stanislaw Ulam venait de découvrir la spirale qui porte son nom ; ces alignements ne sont pas encore totalement expliqués.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spirale_d'Ulam",
+    "verif": [
+      "1963",
+      "premiers",
+      "diagonales"
+    ]
+  },
+  {
+    "id": "math-5-0358",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans un triangle dont tous les angles font moins de 120°, quelle propriété a le point de Fermat ?",
+    "choix": [
+      "La somme de ses distances aux trois sommets est la plus petite possible",
+      "Il est à égale distance des trois sommets",
+      "Il partage chaque hauteur en deux parties égales",
+      "Il est à égale distance des trois côtés"
+    ],
+    "reponse": 0,
+    "explication": "Fermat avait posé le problème à Torricelli, qui le résolut : depuis ce point, on voit chaque côté sous un angle de 120°.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Point_de_Fermat",
+    "verif": [
+      "Torricelli",
+      "120",
+      "somme"
+    ]
+  },
+  {
+    "id": "math-5-0359",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que décrit à l'origine la loi de Zipf, observée notamment dans le roman « Ulysse » de James Joyce ?",
+    "choix": [
+      "La fréquence des mots dans un texte",
+      "La vitesse de lecture d'un adulte",
+      "La taille des chiffres dans un tableau",
+      "La longueur des phrases d'un auteur"
+    ],
+    "reponse": 0,
+    "explication": "Le mot le plus courant revient environ dix fois plus souvent que le dixième, et cent fois plus que le centième.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_de_Zipf",
+    "verif": [
+      "Ulysse",
+      "fréquence",
+      "mots"
+    ]
+  },
+  {
+    "id": "math-5-0360",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français, huguenot exilé à Londres, a donné son nom à la formule (cos x + i sin x)ⁿ = cos(nx) + i sin(nx) ?",
+    "choix": [
+      "Pierre Varignon",
+      "Guillaume de L'Hôpital",
+      "Michel Rolle",
+      "Abraham de Moivre"
+    ],
+    "reponse": 3,
+    "explication": "Ami de Newton, il fut aussi un pionnier du calcul des probabilités avec « The Doctrine of Chances ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abraham_de_Moivre",
+    "verif": [
+      "Londres",
+      "Newton",
+      "Doctrine of Chances"
+    ]
+  },
+  {
+    "id": "math-5-0361",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu de plateau à cases hexagonales fut inventé par le Danois Piet Hein, puis retrouvé par le mathématicien John Nash ?",
+    "choix": [
+      "Le go",
+      "Le reversi",
+      "L'othello",
+      "Le hex"
+    ],
+    "reponse": 3,
+    "explication": "Une partie de hex ne peut jamais se terminer par un match nul.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hex",
+    "verif": [
+      "Piet Hein",
+      "John",
+      "Nash"
+    ]
+  },
+  {
+    "id": "math-5-0362",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'invités faut-il réunir au minimum pour être sûr que trois d'entre eux se connaissent tous, ou que trois d'entre eux ne se connaissent pas du tout ?",
+    "choix": [
+      "5",
+      "3",
+      "9",
+      "6"
+    ],
+    "reponse": 3,
+    "explication": "C'est l'exemple le plus simple du théorème de Ramsey : dans un ensemble assez grand, un certain ordre apparaît toujours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Ramsey",
+    "verif": [
+      "six",
+      "Ramsey"
+    ]
+  },
+  {
+    "id": "math-5-0363",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant né à Mulhouse a démontré le premier, dans les années 1760, que le nombre π est irrationnel ?",
+    "choix": [
+      "Daniel Bernoulli",
+      "Joseph Liouville",
+      "Leonhard Euler",
+      "Johann Heinrich Lambert"
+    ],
+    "reponse": 3,
+    "explication": "Autodidacte, il a aussi étudié la lumière et les projections cartographiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean-Henri_Lambert",
+    "verif": [
+      "Mulhouse",
+      "irrationalité"
+    ]
+  },
+  {
+    "id": "math-5-0364",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La mathématicienne belge Ingrid Daubechies est célèbre pour ses travaux sur un outil utilisé pour compresser les images. Lequel ?",
+    "choix": [
+      "Les fractales",
+      "Les graphes",
+      "Les ondelettes",
+      "Les quaternions"
+    ],
+    "reponse": 2,
+    "explication": "Ses ondelettes servent notamment dans le format d'image JPEG 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ingrid_Daubechies",
+    "verif": [
+      "ondelettes",
+      "belge",
+      "JPEG 2000"
+    ]
+  },
+  {
+    "id": "math-5-0365",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1950, qui fut le premier Français à recevoir la médaille Fields, pour sa théorie des distributions ?",
+    "choix": [
+      "René Thom",
+      "Laurent Schwartz",
+      "André Weil",
+      "Jean-Pierre Serre"
+    ],
+    "reponse": 1,
+    "explication": "Il fut aussi un passionné de papillons, dont il possédait une immense collection.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Laurent_Schwartz_(math%C3%A9maticien)",
+    "verif": [
+      "1950",
+      "Fields",
+      "distributions",
+      "papillons"
+    ]
+  },
+  {
+    "id": "math-5-0366",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment construit-on l'ensemble triadique de Cantor à partir d'un segment ?",
+    "choix": [
+      "On enlève le tiers central, puis on recommence sur les morceaux restants",
+      "On prolonge le segment d'un tiers à chaque étape",
+      "On remplace le tiers central par deux côtés d'un triangle",
+      "On coupe le segment en deux et on ne garde que la moitié gauche"
+    ],
+    "reponse": 0,
+    "explication": "Au bout du compte, sa longueur totale est nulle, mais il contient autant de points que le segment de départ.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ensemble_de_Cantor",
+    "verif": [
+      "tiers central",
+      "Cantor"
+    ]
+  },
+  {
+    "id": "math-5-0367",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville a choisi une superellipse, dessinée par Piet Hein, pour aménager sa place Sergels torg ?",
+    "choix": [
+      "Helsinki",
+      "Copenhague",
+      "Oslo",
+      "Stockholm"
+    ],
+    "reponse": 3,
+    "explication": "Cette courbe, étudiée par Gabriel Lamé, est à mi-chemin entre l'ellipse et le rectangle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sergels_torg",
+    "verif": [
+      "Stockholm",
+      "Piet Hein"
+    ]
+  },
+  {
+    "id": "math-5-0368",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans le jeu de cartes Dobble, deux cartes quelconques ont toujours exactement un symbole en commun.",
+    "reponse": true,
+    "explication": "Le jeu repose sur une structure mathématique, le plan projectif fini, où deux droites se coupent toujours en un seul point.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dobble",
+    "verif": [
+      "projectif",
+      "symbole"
+    ]
+  },
+  {
+    "id": "math-5-0369",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "1³ + 5³ + 3³ redonne le nombre de départ. Quel est ce nombre à trois chiffres, dit « narcissique » ?",
+    "reponse": "153",
+    "explication": "Les autres nombres narcissiques à trois chiffres sont 370, 371 et 407.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nombre_narcissique",
+    "verif": [
+      "153",
+      "371",
+      "407"
+    ]
+  },
+  {
+    "id": "math-5-0370",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'anagrammes différentes, avec ou sans signification, peut-on former avec les lettres de MISSISSIPPI ?",
+    "choix": [
+      "11 880",
+      "34 650",
+      "39 916 800",
+      "69 300"
+    ],
+    "reponse": 1,
+    "explication": "11! divisé par (4! × 4! × 2!), car le I et le S reviennent chacun quatre fois et le P deux fois.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0371",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En combien de régions, au maximum, cinq droites peuvent-elles partager le plan ?",
+    "choix": [
+      "16",
+      "32",
+      "10",
+      "15"
+    ],
+    "reponse": 0,
+    "explication": "La n-ième droite ajoute au plus n régions : 1 + 1 + 2 + 3 + 4 + 5 = 16.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0372",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une maladie touche 1 % de la population. Un test détecte 99 % des malades et se trompe pour 1 % des personnes saines. Si votre test est positif, quelle est la probabilité que vous soyez malade ?",
+    "choix": [
+      "90 %",
+      "1 %",
+      "50 %",
+      "99 %"
+    ],
+    "reponse": 2,
+    "explication": "Sur 10 000 personnes, on compte 99 malades détectés et 99 personnes saines signalées par erreur : une chance sur deux.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0373",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de 1/(1 + x²) entre 0 et 1 ?",
+    "choix": [
+      "π/2",
+      "1/2",
+      "π/4",
+      "ln(2)"
+    ],
+    "reponse": 2,
+    "explication": "Une primitive est arctan(x), et arctan(1) vaut π/4.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0374",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles sont les solutions de l'équation 4ˣ − 5 × 2ˣ + 4 = 0 ?",
+    "choix": [
+      "1 et 4",
+      "0 et 4",
+      "0 et 2",
+      "1 et 2"
+    ],
+    "reponse": 2,
+    "explication": "En posant X = 2ˣ, on trouve X² − 5X + 4 = 0, donc X = 1 ou X = 4.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0375",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut le produit log₂(3) × log₃(8) ?",
+    "choix": [
+      "8",
+      "3",
+      "24",
+      "log₂(24)"
+    ],
+    "reponse": 1,
+    "explication": "Le changement de base simplifie tout : il reste log₂(8), soit 3.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0376",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le rayon du cercle inscrit dans un triangle rectangle de côtés 3 cm, 4 cm et 5 cm ?",
+    "choix": [
+      "1,5 cm",
+      "2,5 cm",
+      "2 cm",
+      "1 cm"
+    ],
+    "reponse": 3,
+    "explication": "Le rayon est l'aire divisée par le demi-périmètre : 6 ÷ 6 = 1. Le cercle circonscrit, lui, a un rayon de 2,5 cm.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0377",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance trois dés équilibrés. Quelle est la probabilité que la somme soit égale à 10 ?",
+    "choix": [
+      "1/8",
+      "1/10",
+      "1/6",
+      "1/18"
+    ],
+    "reponse": 0,
+    "explication": "27 combinaisons sur 216 donnent 10, contre 25 seulement pour 9 : Galilée avait déjà étudié ce problème.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0378",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Un polygone régulier convexe a des angles intérieurs de 162°. Combien a-t-il de côtés ?",
+    "reponse": "20",
+    "variantes": [
+      "vingt"
+    ],
+    "explication": "L'angle extérieur vaut 180 − 162 = 18°, et 360 ÷ 18 = 20.",
+    "valide": true,
+    "source": "calcul"
   }
 ]
