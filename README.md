@@ -179,6 +179,7 @@ Format d'une question : `id`, `theme`, `niveau`, `type` (`qcm`, `vf`, `saisie`),
 
 ```bash
 NODE_USE_ENV_PROXY=1 npm run verifier   # vérifie toutes les réponses dans Wikipédia (articles en cache dans .cache/)
+NODE_USE_ENV_PROXY=1 npm run verifier -- --nouvelles   # seulement les questions ajoutées ou modifiées depuis le dernier commit
 ```
 
 ## Nouveautés V2

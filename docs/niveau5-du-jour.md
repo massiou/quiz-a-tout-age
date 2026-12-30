@@ -63,9 +63,9 @@ Les ids suivent le plus grand numéro déjà utilisé pour ce préfixe et ce niv
 ## Contrôles avant publication
 
 ```bash
-NODE_USE_ENV_PROXY=1 node scripts/verifier-sources.mjs --strict
+NODE_USE_ENV_PROXY=1 node scripts/verifier-sources.mjs --nouvelles --strict
 node scripts/verifier-doublons.mjs --strict
 npm test && npm run build
 ```
 
-Les quatre doivent passer. `verifier-doublons.mjs` refuse une nouvelle question qui reprend le texte d'une question existante, ou la même source avec la même bonne réponse : la remplacer par une question sur un autre sujet. Une question qui échoue à la vérification Wikipédia est corrigée (meilleur article, meilleurs mots de `verif`) ou remplacée ; ne jamais publier une question non vérifiée.
+Les quatre doivent passer. À lancer **avant le commit** : `--nouvelles` ne vérifie que les questions ajoutées ou modifiées depuis le dernier commit (relire toute la base prendrait près d'une heure, car Wikipédia limite le débit). Après un commit, ajouter `--depuis origin/main`. `verifier-doublons.mjs` refuse une nouvelle question qui reprend le texte d'une question existante, ou la même source avec la même bonne réponse : la remplacer par une question sur un autre sujet. Une question qui échoue à la vérification Wikipédia est corrigée (meilleur article, meilleurs mots de `verif`) ou remplacée ; ne jamais publier une question non vérifiée.

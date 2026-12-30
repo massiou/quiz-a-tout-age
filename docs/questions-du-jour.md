@@ -48,10 +48,10 @@ Phrases courtes, vocabulaire de l'âge, mauvaises réponses plausibles mais clai
 ## Contrôles avant publication
 
 ```bash
-NODE_USE_ENV_PROXY=1 node scripts/verifier-sources.mjs --fichier actualite.json --strict
+NODE_USE_ENV_PROXY=1 node scripts/verifier-sources.mjs --nouvelles --strict
 npm test && npm run build
 ```
 
-Les trois doivent passer. Si une question échoue, la corriger ou la remplacer ; ne jamais publier une question non vérifiée.
+Les trois doivent passer. À lancer **avant le commit** : `--nouvelles` ne vérifie que les questions ajoutées ou modifiées depuis le dernier commit. Après un commit, ajouter `--depuis origin/main`. Si une question échoue, la corriger ou la remplacer ; ne jamais publier une question non vérifiée.
 
 Dans l'appli, les questions des 30 derniers jours sortent en priorité dans le thème Actualité ; les plus anciennes restent jouables en renfort.
