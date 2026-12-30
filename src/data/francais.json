@@ -11234,5 +11234,419 @@
     "explication": "On écrit « il vêt » et non « il vêtit », qui est la forme du passé simple.",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0352",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la tragédie « Bérénice » de Racine, quel empereur romain renonce à épouser la reine de Palestine ?",
+    "choix": [
+      "Néron",
+      "Auguste",
+      "Vespasien",
+      "Titus"
+    ],
+    "reponse": 3,
+    "explication": "Corneille fit jouer la même histoire, « Tite et Bérénice », une semaine plus tard, avec bien moins de succès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9r%C3%A9nice_(Racine)",
+    "verif": [
+      "Titus"
+    ]
+  },
+  {
+    "id": "fr-5-0353",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Horace » de Corneille, qui lance l'imprécation « Rome, l'unique objet de mon ressentiment ! » ?",
+    "choix": [
+      "Camille",
+      "Sabine",
+      "Curiace",
+      "Julie"
+    ],
+    "reponse": 0,
+    "explication": "Camille, sœur d'Horace, pleure son fiancé Curiace. Son frère la tue pour ces paroles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horace_(Corneille)",
+    "verif": [
+      "Camille",
+      "Curiace"
+    ]
+  },
+  {
+    "id": "fr-5-0354",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le conte de Voltaire, le géant Micromégas vient d'une planète qui tourne autour de quelle étoile ?",
+    "choix": [
+      "Véga",
+      "Bételgeuse",
+      "L'étoile Polaire",
+      "Sirius"
+    ],
+    "reponse": 3,
+    "explication": "Il voyage avec un « nain » de Saturne, qui mesure tout de même mille toises.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas",
+    "verif": [
+      "Sirius"
+    ]
+  },
+  {
+    "id": "fr-5-0355",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « L'Île des esclaves » de Marivaux, quelle règle s'applique aux naufragés ?",
+    "choix": [
+      "Seuls les poètes ont le droit de parler",
+      "Chacun doit épouser un inconnu",
+      "Les hommes et les femmes vivent séparés",
+      "Maîtres et valets échangent leurs rôles"
+    ],
+    "reponse": 3,
+    "explication": "La pièce date de 1725. Iphicrate doit servir son esclave Arlequin, avant que chacun ne reprenne sa place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%8Ele_des_esclaves",
+    "verif": [
+      "Iphicrate",
+      "Arlequin"
+    ]
+  },
+  {
+    "id": "fr-5-0356",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur a écrit « Turcaret », comédie de 1709 qui se moque d'un financier sans scrupules ?",
+    "choix": [
+      "Jean-François Regnard",
+      "Dancourt",
+      "Alain-René Lesage",
+      "Philippe Néricault Destouches"
+    ],
+    "reponse": 2,
+    "explication": "Les milieux de la finance tentèrent d'empêcher les représentations. Lesage est aussi l'auteur de « Gil Blas ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Turcaret",
+    "verif": [
+      "Lesage"
+    ]
+  },
+  {
+    "id": "fr-5-0357",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle femme de lettres a écrit « Corinne ou l'Italie », publié en 1807 ?",
+    "choix": [
+      "George Sand",
+      "Germaine de Staël",
+      "Madame de La Fayette",
+      "Claire de Duras"
+    ],
+    "reponse": 1,
+    "explication": "Le roman raconte l'amour d'une poétesse italienne et d'un lord britannique, tout en faisant visiter l'Italie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corinne_ou_l'Italie",
+    "verif": [
+      "Germaine de Staël"
+    ]
+  },
+  {
+    "id": "fr-5-0358",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain romantique a publié en 1826 « Cinq-Mars », souvent présenté comme le premier roman historique français ?",
+    "choix": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Théophile Gautier",
+      "Alfred de Vigny"
+    ],
+    "reponse": 3,
+    "explication": "Le marquis de Cinq-Mars, favori de Louis XIII, fut exécuté à Lyon en 1642 pour avoir comploté contre Richelieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cinq-Mars_(roman)",
+    "verif": [
+      "Vigny",
+      "premier roman historique"
+    ]
+  },
+  {
+    "id": "fr-5-0359",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région se déroule « Colomba », la nouvelle de Mérimée sur une vendetta ?",
+    "choix": [
+      "La Sicile",
+      "La Corse",
+      "La Sardaigne",
+      "La Catalogne"
+    ],
+    "reponse": 1,
+    "explication": "Colomba pousse son frère Orso à venger leur père. Mérimée avait visité l'île comme inspecteur des monuments historiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colomba_(nouvelle)",
+    "verif": [
+      "Corse"
+    ]
+  },
+  {
+    "id": "fr-5-0360",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "« La Cousine Bette » de Balzac forme un diptyque, « Les Parents pauvres », avec quel autre roman ?",
+    "choix": [
+      "Le Curé de Tours",
+      "Ursule Mirouët",
+      "Le Cousin Pons",
+      "César Birotteau"
+    ],
+    "reponse": 2,
+    "explication": "Bette est une parente pauvre qui se venge ; Pons, un parent pauvre victime de la cupidité de sa famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Cousine_Bette",
+    "verif": [
+      "Le Cousin Pons"
+    ]
+  },
+  {
+    "id": "fr-5-0361",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le roman de Jules Verne, vers quelle ville de Sibérie le courrier du tsar Michel Strogoff doit-il porter un message ?",
+    "choix": [
+      "Vladivostok",
+      "Tomsk",
+      "Irkoutsk",
+      "Omsk"
+    ],
+    "reponse": 2,
+    "explication": "Il doit prévenir le frère du tsar de la trahison d'Ivan Ogareff, allié aux Tartares.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Michel_Strogoff",
+    "verif": [
+      "Irkoutsk"
+    ]
+  },
+  {
+    "id": "fr-5-0362",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Un cœur simple », l'un des « Trois Contes » de Flaubert, quel animal la servante Félicité vénère-t-elle ?",
+    "choix": [
+      "Un perroquet",
+      "Un chat",
+      "Un agneau",
+      "Un chien"
+    ],
+    "reponse": 0,
+    "explication": "Il s'appelle Loulou. Flaubert avait posé un perroquet empaillé, prêté par le muséum de Rouen, sur son bureau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trois_Contes",
+    "verif": [
+      "perroquet",
+      "Félicité"
+    ]
+  },
+  {
+    "id": "fr-5-0363",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel penseur Jean Giono emprunte-t-il le titre « Un roi sans divertissement » ?",
+    "choix": [
+      "Michel de Montaigne",
+      "René Descartes",
+      "Blaise Pascal",
+      "Jean de La Bruyère"
+    ],
+    "reponse": 2,
+    "explication": "La phrase complète est : « Un roi sans divertissement est un homme plein de misères. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un_roi_sans_divertissement",
+    "verif": [
+      "Pascal"
+    ]
+  },
+  {
+    "id": "fr-5-0364",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Marguerite Duras, paru en 1958, commence par une leçon de piano ?",
+    "choix": [
+      "Un barrage contre le Pacifique",
+      "Moderato cantabile",
+      "Le Ravissement de Lol V. Stein",
+      "Hiroshima mon amour"
+    ],
+    "reponse": 1,
+    "explication": "Le titre est l'indication qu'un enfant refuse de traduire à son professeur, en jouant une sonatine de Diabelli.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moderato_cantabile",
+    "verif": [
+      "Diabelli"
+    ]
+  },
+  {
+    "id": "fr-5-0365",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le métier de Renée, l'une des deux narratrices de « L'Élégance du hérisson » de Muriel Barbery ?",
+    "choix": [
+      "Bibliothécaire",
+      "Infirmière",
+      "Concierge",
+      "Couturière"
+    ],
+    "reponse": 2,
+    "explication": "Très cultivée, elle cache ses lectures aux riches habitants de son immeuble parisien, au 7 rue de Grenelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'%C3%89l%C3%A9gance_du_h%C3%A9risson",
+    "verif": [
+      "concierge",
+      "Renée"
+    ]
+  },
+  {
+    "id": "fr-5-0366",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Victor Hugo a publié « Le Dernier Jour d'un condamné » avant « Notre-Dame de Paris ».",
+    "reponse": true,
+    "explication": "Ce plaidoyer contre la peine de mort date de 1829, « Notre-Dame de Paris » de 1831.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Dernier_Jour_d'un_condamn%C3%A9",
+    "verif": [
+      "1829",
+      "peine de mort"
+    ]
+  },
+  {
+    "id": "fr-5-0367",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel roman de Kamel Daoud, sur la « décennie noire » algérienne, a reçu le prix Goncourt en 2024 ?",
+    "reponse": "Houris",
+    "variantes": [
+      "Houri"
+    ],
+    "explication": "L'héroïne, Aube, a perdu sa voix lors d'un massacre et raconte son histoire à l'enfant qu'elle porte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Houris_(roman)",
+    "verif": [
+      "Houris",
+      "Goncourt"
+    ]
+  },
+  {
+    "id": "fr-5-0368",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La Mare au diable » de George Sand, quel est le métier de Germain ?",
+    "choix": [
+      "Meunier",
+      "Forgeron",
+      "Laboureur",
+      "Colporteur"
+    ],
+    "reponse": 2,
+    "explication": "Le « fin laboureur », veuf, s'éprend de la petite Marie. L'action se passe dans le Berry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Mare_au_diable",
+    "verif": [
+      "laboureur"
+    ]
+  },
+  {
+    "id": "fr-5-0369",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « céruléen » ?",
+    "choix": [
+      "D'un bleu de ciel",
+      "Qui a la consistance de la cire",
+      "Relatif au cerveau",
+      "Couvert de cerisiers"
+    ],
+    "reponse": 0,
+    "explication": "Il vient du latin « caeruleus », de la même famille que « caelum », le ciel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0370",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne le mot « thuriféraire » au sens figuré ?",
+    "choix": [
+      "Un voleur de grand chemin",
+      "Un collectionneur de pierres",
+      "Un flatteur, un admirateur excessif",
+      "Un orateur ennuyeux"
+    ],
+    "reponse": 2,
+    "explication": "Au sens propre, c'est la personne qui porte l'encensoir pendant une cérémonie religieuse.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0371",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète avec le verbe « bouillir » au futur simple : « Quand l'eau …, tu ajouteras le sel. »",
+    "choix": [
+      "bouillera",
+      "bouera",
+      "boudra",
+      "bouillira"
+    ],
+    "reponse": 3,
+    "explication": "Le verbe garde « -ir- » au futur et au conditionnel : elle bouillira, elle bouillirait.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0372",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans l'expression « faire amende honorable », on écrit bien « amende » avec un « e », et non « amande ».",
+    "reponse": true,
+    "explication": "L'« amande » est le fruit. L'amende honorable était autrefois une peine qui consistait à avouer sa faute en public.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0373",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Écris le verbe « mouvoir » au participe passé, au masculin singulier.",
+    "reponse": "mû",
+    "variantes": [
+      "mu"
+    ],
+    "explication": "L'accent circonflexe n'apparaît qu'au masculin singulier : « mû », mais « mue ». L'orthographe de 1990 accepte « mu ».",
+    "valide": true,
+    "source": "langue"
   }
 ]

@@ -10750,5 +10750,452 @@
       "Rubingh",
       "2003"
     ]
+  },
+  {
+    "id": "spo-5-0330",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Française a organisé en 1922 à Paris les premiers Jeux mondiaux féminins ?",
+    "choix": [
+      "Suzanne Lenglen",
+      "Alice Milliat",
+      "Marie Marvingt",
+      "Violette Morris"
+    ],
+    "reponse": 1,
+    "explication": "Le CIO refusait alors l'athlétisme aux femmes ; elles y furent admises aux Jeux de 1928.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alice_Milliat",
+    "verif": [
+      "1922",
+      "féminins"
+    ]
+  },
+  {
+    "id": "spo-5-0331",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle distance le Kényan Kipchoge Keino battit-il l'Américain Jim Ryun aux Jeux de Mexico en 1968 ?",
+    "choix": [
+      "1 500 mètres",
+      "800 mètres",
+      "10 000 mètres",
+      "Marathon"
+    ],
+    "reponse": 0,
+    "explication": "Il a aussi été champion olympique du 3 000 m steeple en 1972, à Munich.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kipchoge_Keino",
+    "verif": [
+      "1500",
+      "1968"
+    ]
+  },
+  {
+    "id": "spo-5-0332",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel pays la sprinteuse Irena Szewińska a-t-elle gagné sept médailles olympiques entre 1964 et 1976 ?",
+    "choix": [
+      "La Hongrie",
+      "La Pologne",
+      "La RDA",
+      "La Tchécoslovaquie"
+    ],
+    "reponse": 1,
+    "explication": "Elle a détenu le record du monde du 100 m, du 200 m et du 400 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Irena_Szewi%C5%84ska",
+    "verif": [
+      "polonaise"
+    ]
+  },
+  {
+    "id": "spo-5-0333",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle distance l'Éthiopienne Derartu Tulu fut-elle championne olympique à Barcelone en 1992 ?",
+    "choix": [
+      "3 000 mètres",
+      "800 mètres",
+      "10 000 mètres",
+      "Marathon"
+    ],
+    "reponse": 2,
+    "explication": "Son tour d'honneur main dans la main avec la Sud-Africaine Elana Meyer reste une image forte de ces Jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Derartu_Tulu",
+    "verif": [
+      "10000",
+      "1992"
+    ]
+  },
+  {
+    "id": "spo-5-0334",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur américain le Français Georges Carpentier affronta-t-il en 1921 pour le titre mondial des poids lourds ?",
+    "choix": [
+      "Gene Tunney",
+      "Jack Dempsey",
+      "Joe Louis",
+      "Jack Johnson"
+    ],
+    "reponse": 1,
+    "explication": "Battu au quatrième round, il était champion du monde des mi-lourds. Ce fut le premier combat à dépasser un million de dollars de recettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Georges_Carpentier",
+    "verif": [
+      "Dempsey",
+      "1921"
+    ]
+  },
+  {
+    "id": "spo-5-0335",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel adversaire allemand Joe Louis mit-il K.-O. dès le premier round en 1938, à New York ?",
+    "choix": [
+      "Hein ten Hoff",
+      "Primo Carnera",
+      "Karl Mildenberger",
+      "Max Schmeling"
+    ],
+    "reponse": 3,
+    "explication": "Schmeling l'avait battu deux ans plus tôt. Les deux boxeurs devinrent amis après la guerre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joe_Louis",
+    "verif": [
+      "Schmeling",
+      "1938"
+    ]
+  },
+  {
+    "id": "spo-5-0336",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport l'Américaine Babe Didrikson, double championne olympique d'athlétisme en 1932, fit-elle ensuite carrière ?",
+    "choix": [
+      "Le tennis",
+      "Le golf",
+      "La natation",
+      "L'escrime"
+    ],
+    "reponse": 1,
+    "explication": "Elle a gagné dix tournois majeurs. Aux Jeux de Los Angeles, elle avait remporté le javelot et le 80 m haies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Babe_Zaharias",
+    "verif": [
+      "golf",
+      "javelot"
+    ]
+  },
+  {
+    "id": "spo-5-0337",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel club français Jonny Wilkinson a-t-il gagné la Coupe d'Europe de rugby en 2013 et 2014 ?",
+    "choix": [
+      "Toulouse",
+      "Toulon",
+      "Clermont",
+      "Le Racing 92"
+    ],
+    "reponse": 1,
+    "explication": "Il a terminé sa carrière en 2014 par un doublé avec le Top 14.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jonny_Wilkinson",
+    "verif": [
+      "Toulon",
+      "2014"
+    ]
+  },
+  {
+    "id": "spo-5-0338",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel numéro de maillot est resté associé au footballeur néerlandais Johan Cruyff ?",
+    "choix": [
+      "Le 14",
+      "Le 9",
+      "Le 7",
+      "Le 11"
+    ],
+    "reponse": 0,
+    "explication": "Il le portait même en Coupe du monde 1974, à une époque où les titulaires avaient plutôt un numéro de 1 à 11.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Johan_Cruyff",
+    "verif": [
+      "numéro 14"
+    ]
+  },
+  {
+    "id": "spo-5-0339",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe le Brésil de Pelé bat-il 4 à 1 en finale de la Coupe du monde 1970, à Mexico ?",
+    "choix": [
+      "L'Allemagne de l'Ouest",
+      "L'Italie",
+      "L'Uruguay",
+      "L'Angleterre"
+    ],
+    "reponse": 1,
+    "explication": "Avec ce troisième titre, le Brésil conserva définitivement la coupe Jules-Rimet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1970",
+    "verif": [
+      "Italie",
+      "Jules"
+    ]
+  },
+  {
+    "id": "spo-5-0340",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel Italien fut le meilleur buteur de la Coupe du monde de football 1982, avec six buts ?",
+    "choix": [
+      "Marco Tardelli",
+      "Paolo Rossi",
+      "Dino Zoff",
+      "Roberto Bettega"
+    ],
+    "reponse": 1,
+    "explication": "Il marqua trois fois contre le Brésil et reçut le Ballon d'or la même année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paolo_Rossi_(football)",
+    "verif": [
+      "1982",
+      "Ballon d'or"
+    ]
+  },
+  {
+    "id": "spo-5-0341",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La finale de la Coupe du monde de football 1994 fut la première à se décider aux tirs au but.",
+    "reponse": true,
+    "explication": "À Pasadena, le Brésil battit l'Italie après un match nul 0-0. Roberto Baggio manqua le dernier tir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1994",
+    "verif": [
+      "tirs au but",
+      "Baggio"
+    ]
+  },
+  {
+    "id": "spo-5-0342",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville de Yougoslavie eurent lieu les Jeux olympiques d'hiver de 1984 ?",
+    "choix": [
+      "Sarajevo",
+      "Ljubljana",
+      "Belgrade",
+      "Zagreb"
+    ],
+    "reponse": 0,
+    "explication": "Torvill et Dean y dansèrent sur le « Boléro » de Ravel. La mascotte était un petit loup nommé Vučko.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1984",
+    "verif": [
+      "Sarajevo"
+    ]
+  },
+  {
+    "id": "spo-5-0343",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal était Cobi, la mascotte des Jeux olympiques de Barcelone en 1992 ?",
+    "choix": [
+      "Un chat",
+      "Un taureau",
+      "Un chien",
+      "Un lynx"
+    ],
+    "reponse": 2,
+    "explication": "Ce chien de berger catalan au style cubiste a été dessiné par Javier Mariscal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1992",
+    "verif": [
+      "Cobi",
+      "chien"
+    ]
+  },
+  {
+    "id": "spo-5-0344",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal était Micha, la mascotte des Jeux olympiques de Moscou en 1980 ?",
+    "choix": [
+      "Un ours",
+      "Un loup",
+      "Un tigre",
+      "Un renard"
+    ],
+    "reponse": 0,
+    "explication": "À la cérémonie de clôture, un ours géant s'envola du stade, porté par des ballons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1980",
+    "verif": [
+      "Misha",
+      "ours"
+    ]
+  },
+  {
+    "id": "spo-5-0345",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel patineur japonais fut champion olympique en 2014 et en 2018 ?",
+    "choix": [
+      "Shōma Uno",
+      "Daisuke Takahashi",
+      "Yuma Kagiyama",
+      "Yuzuru Hanyū"
+    ],
+    "reponse": 3,
+    "explication": "Aucun homme n'avait gardé son titre olympique en patinage individuel depuis l'Américain Dick Button, en 1952.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yuzuru_Hany%C5%AB",
+    "verif": [
+      "champion olympique 2014"
+    ]
+  },
+  {
+    "id": "spo-5-0346",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sports le combiné nordique réunit-il ?",
+    "choix": [
+      "Saut à ski et ski de fond",
+      "Ski de fond et tir",
+      "Descente et slalom",
+      "Saut à ski et patinage"
+    ],
+    "reponse": 0,
+    "explication": "Dans la formule actuelle, les écarts du saut deviennent des écarts de temps au départ de la course de fond.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Combin%C3%A9_nordique",
+    "verif": [
+      "saut à ski",
+      "ski de fond"
+    ]
+  },
+  {
+    "id": "spo-5-0347",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport paralympique ressemble à la pétanque et se joue avec des balles en cuir, parfois à l'aide d'une rampe ?",
+    "choix": [
+      "Le goalball",
+      "Le torball",
+      "Le croquet",
+      "La boccia"
+    ],
+    "reponse": 3,
+    "explication": "Avec le goalball, c'est l'un des rares sports paralympiques sans équivalent aux Jeux olympiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boccia",
+    "verif": [
+      "pétanque",
+      "handicap"
+    ]
+  },
+  {
+    "id": "spo-5-0348",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île italienne se courait la Targa Florio, une célèbre course automobile créée en 1906 ?",
+    "choix": [
+      "La Sardaigne",
+      "La Sicile",
+      "Capri",
+      "L'île d'Elbe"
+    ],
+    "reponse": 1,
+    "explication": "Elle empruntait les routes sinueuses des Madonies. Un rallye en garde aujourd'hui le nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Targa_Florio",
+    "verif": [
+      "Sicile",
+      "1906"
+    ]
+  },
+  {
+    "id": "spo-5-0349",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle côte belge très raide sert d'arrivée à la Flèche wallonne ?",
+    "choix": [
+      "Le Vieux Quaremont",
+      "La côte de la Redoute",
+      "Le mur de Huy",
+      "Le mur de Grammont"
+    ],
+    "reponse": 2,
+    "explication": "Elle présente des passages à plus de 20 %. Valverde y a gagné cinq fois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fl%C3%A8che_wallonne",
+    "verif": [
+      "mur de Huy"
+    ]
+  },
+  {
+    "id": "spo-5-0350",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle course cycliste par étapes, disputée en mars, est surnommée la « course au soleil » ?",
+    "reponse": "Paris-Nice",
+    "variantes": [
+      "Paris Nice"
+    ],
+    "explication": "L'Irlandais Sean Kelly l'a gagnée sept fois de suite, de 1982 à 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paris-Nice",
+    "verif": [
+      "soleil"
+    ]
+  },
+  {
+    "id": "spo-5-0351",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au snooker, combien de points vaut la bille noire ?",
+    "choix": [
+      "5",
+      "7",
+      "6",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Les couleurs valent de 2 points pour la jaune à 7 pour la noire. Chaque rouge vaut 1 point.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snooker",
+    "verif": [
+      "noire",
+      "sept"
+    ]
   }
 ]

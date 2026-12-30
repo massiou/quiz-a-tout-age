@@ -12338,5 +12338,463 @@
       "Smetana",
       "Mělník"
     ]
+  },
+  {
+    "id": "geo-5-0372",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se trouvait à l'origine le trésor commun de la ligue de Délos, avant son transfert à Athènes en 454 av. J.-C. ?",
+    "choix": [
+      "À Corinthe",
+      "À Delphes",
+      "À Olympie",
+      "Sur l'île de Délos"
+    ],
+    "reponse": 3,
+    "explication": "Le transfert marqua la transformation de l'alliance en empire athénien ; Périclès utilisa une partie de l'argent pour l'Acropole.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ligue_de_D%C3%A9los",
+    "verif": [
+      "trésor",
+      "454"
+    ]
+  },
+  {
+    "id": "geo-5-0373",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel général romain affronta Attila à la bataille des champs Catalauniques en 451 ?",
+    "choix": [
+      "Stilicon",
+      "Bélisaire",
+      "Aetius",
+      "Scipion"
+    ],
+    "reponse": 2,
+    "explication": "Les Wisigoths de Théodoric Ier combattaient à ses côtés ; leur roi y perdit la vie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_des_champs_Catalauniques_(451)",
+    "verif": [
+      "Aetius",
+      "Attila"
+    ]
+  },
+  {
+    "id": "geo-5-0374",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Contre quel souverain les Siciliens se soulevèrent-ils en 1282 lors des « Vêpres siciliennes » ?",
+    "choix": [
+      "Charles d'Anjou",
+      "Frédéric II",
+      "Pierre III d'Aragon",
+      "Robert Guiscard"
+    ],
+    "reponse": 0,
+    "explication": "Frère de Saint Louis, il perdit l'île au profit du roi d'Aragon mais garda Naples.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%AApres_siciliennes",
+    "verif": [
+      "Charles d'Anjou",
+      "1282"
+    ]
+  },
+  {
+    "id": "geo-5-0375",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays Skanderbeg, qui résista aux Ottomans au XVe siècle, est-il le héros national ?",
+    "choix": [
+      "L'Albanie",
+      "La Bulgarie",
+      "La Serbie",
+      "La Macédoine du Nord"
+    ],
+    "reponse": 0,
+    "explication": "L'aigle noir à deux têtes de ses armoiries figure sur le drapeau albanais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skanderbeg",
+    "verif": [
+      "albanais",
+      "Ottomans"
+    ]
+  },
+  {
+    "id": "geo-5-0376",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Entre quels souverains fut signée la paix de Vervins en 1598 ?",
+    "choix": [
+      "Louis XIII et Philippe IV d'Espagne",
+      "François Ier et Charles Quint",
+      "Henri IV et Philippe II d'Espagne",
+      "Henri II et Élisabeth Ire"
+    ],
+    "reponse": 2,
+    "explication": "Elle fut conclue peu après l'édit de Nantes, qui mettait fin aux guerres de Religion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paix_de_Vervins",
+    "verif": [
+      "Henri IV",
+      "Philippe II"
+    ]
+  },
+  {
+    "id": "geo-5-0377",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel document du 13 juillet 1870, remanié par Bismarck, servit de prétexte à la guerre franco-allemande ?",
+    "choix": [
+      "La dépêche d'Ems",
+      "Le télégramme Zimmermann",
+      "La lettre de Gastein",
+      "La note de Potsdam"
+    ],
+    "reponse": 0,
+    "explication": "Le roi de Prusse prenait les eaux à Bad Ems, où il avait rencontré l'ambassadeur de France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9p%C3%AAche_d'Ems",
+    "verif": [
+      "télégramme",
+      "Bismarck"
+    ]
+  },
+  {
+    "id": "geo-5-0378",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les accords d'Évian, qui mènent à l'indépendance de l'Algérie, ont été signés en mars 1962.",
+    "reponse": true,
+    "explication": "Signés le 18 mars, ils prévoient un cessez-le-feu pour le lendemain. Les Français les approuvèrent par référendum en avril.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accords_d'%C3%89vian",
+    "verif": [
+      "18 mars 1962"
+    ]
+  },
+  {
+    "id": "geo-5-0379",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pays signèrent en 1978 les accords de Camp David, sous la médiation de Jimmy Carter ?",
+    "choix": [
+      "La Jordanie et Israël",
+      "L'Iran et l'Irak",
+      "L'Inde et le Pakistan",
+      "L'Égypte et Israël"
+    ],
+    "reponse": 3,
+    "explication": "Ils menèrent au traité de paix de 1979. Sadate et Begin reçurent le prix Nobel de la paix en 1978.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accords_de_Camp_David",
+    "verif": [
+      "égyptien",
+      "israélien"
+    ]
+  },
+  {
+    "id": "geo-5-0380",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se trouvait le cœur de l'empire de Majapahit, à son apogée au XIVe siècle ?",
+    "choix": [
+      "Bornéo",
+      "Sumatra",
+      "Luçon",
+      "Java"
+    ],
+    "reponse": 3,
+    "explication": "Son Premier ministre Gajah Mada aurait juré de ne pas goûter d'épices avant d'avoir unifié l'archipel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Majapahit",
+    "verif": [
+      "Java",
+      "Hayam Wuruk"
+    ]
+  },
+  {
+    "id": "geo-5-0381",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville est généralement considérée comme la capitale de l'empire médiéval du Ghana ?",
+    "choix": [
+      "Djenné",
+      "Koumbi Saleh",
+      "Gao",
+      "Agadez"
+    ],
+    "reponse": 1,
+    "explication": "Ses ruines se trouvent en Mauritanie actuelle, et non dans l'État moderne du Ghana.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Empire_du_Ghana",
+    "verif": [
+      "Koumbi Saleh"
+    ]
+  },
+  {
+    "id": "geo-5-0382",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année fut fondée la Compagnie néerlandaise des Indes orientales, la VOC ?",
+    "choix": [
+      "1602",
+      "1498",
+      "1664",
+      "1720"
+    ],
+    "reponse": 0,
+    "explication": "Elle est souvent citée comme la première société à avoir vendu des actions au public, à la Bourse d'Amsterdam.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Compagnie_n%C3%A9erlandaise_des_Indes_orientales",
+    "verif": [
+      "1602"
+    ]
+  },
+  {
+    "id": "geo-5-0383",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle impératrice douairière dirigeait de fait la Chine pendant la révolte des Boxers ?",
+    "choix": [
+      "Cixi",
+      "Wu Zetian",
+      "Longyu",
+      "Xiaozhuang"
+    ],
+    "reponse": 0,
+    "explication": "Elle quitta Pékin pour Xi'an en 1900, à l'arrivée des troupes de l'alliance des huit nations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Boxers",
+    "verif": [
+      "Cixi"
+    ]
+  },
+  {
+    "id": "geo-5-0384",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle victoire de 338 av. J.-C. donna à Philippe II de Macédoine la domination sur la Grèce ?",
+    "choix": [
+      "Marathon",
+      "Chéronée",
+      "Leuctres",
+      "Issos"
+    ],
+    "reponse": 1,
+    "explication": "Son fils Alexandre, âgé de 18 ans, y commandait la cavalerie. Thèbes et Athènes furent vaincues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Philippe_II_(roi_de_Mac%C3%A9doine)",
+    "verif": [
+      "Chéronée"
+    ]
+  },
+  {
+    "id": "geo-5-0385",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels empereurs romains sont associés à l'édit de Milan de 313, qui accorde la liberté de culte ?",
+    "choix": [
+      "Dioclétien et Maximien",
+      "Théodose et Gratien",
+      "Constantin et Licinius",
+      "Marc Aurèle et Lucius Verus"
+    ],
+    "reponse": 2,
+    "explication": "Le christianisme devint autorisé, mais il ne fut religion officielle qu'avec Théodose, en 380.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Milan",
+    "verif": [
+      "Licinius",
+      "Constantin"
+    ]
+  },
+  {
+    "id": "geo-5-0386",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dirigeant incarna le « socialisme à visage humain » du Printemps de Prague en 1968 ?",
+    "choix": [
+      "Gustáv Husák",
+      "Alexander Dubček",
+      "Klement Gottwald",
+      "Imre Nagy"
+    ],
+    "reponse": 1,
+    "explication": "Les troupes du pacte de Varsovie envahirent le pays dans la nuit du 20 au 21 août 1968.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Printemps_de_Prague",
+    "verif": [
+      "Dubček",
+      "visage humain"
+    ]
+  },
+  {
+    "id": "geo-5-0387",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle ville est la capitale de la Namibie ?",
+    "reponse": "Windhoek",
+    "variantes": [
+      "Windhuk",
+      "Windoek"
+    ],
+    "explication": "Située au centre du pays, à environ 1 700 m d'altitude, elle garde des bâtiments de l'époque coloniale allemande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Windhoek",
+    "verif": [
+      "Namibie"
+    ]
+  },
+  {
+    "id": "geo-5-0388",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel État du Pacifique l'atoll de Funafuti est-il la capitale ?",
+    "choix": [
+      "Les Kiribati",
+      "Les Tuvalu",
+      "Les Îles Marshall",
+      "Les Tonga"
+    ],
+    "reponse": 1,
+    "explication": "Ce pays d'environ 26 km² est l'un des plus menacés par la montée des eaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Funafuti",
+    "verif": [
+      "Tuvalu"
+    ]
+  },
+  {
+    "id": "geo-5-0389",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le cap de Bonne-Espérance est le point le plus au sud du continent africain.",
+    "reponse": false,
+    "explication": "C'est le cap des Aiguilles, environ 150 km plus au sud-est. On y fixe la limite entre l'Atlantique et l'océan Indien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cap_des_Aiguilles",
+    "verif": [
+      "plus méridional"
+    ]
+  },
+  {
+    "id": "geo-5-0390",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel grand lac africain, anciennement appelé lac Nyassa, touche le Malawi, le Mozambique et la Tanzanie ?",
+    "choix": [
+      "Le lac Rukwa",
+      "Le lac Kivu",
+      "Le lac Malawi",
+      "Le lac Kariba"
+    ],
+    "reponse": 2,
+    "explication": "Il abrite des centaines d'espèces de poissons cichlidés, dont la plupart n'existent nulle part ailleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Malawi",
+    "verif": [
+      "Nyassa",
+      "Mozambique"
+    ]
+  },
+  {
+    "id": "geo-5-0391",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au bord de quel passage maritime se trouve la ville argentine d'Ushuaïa ?",
+    "choix": [
+      "Le détroit de Magellan",
+      "Le passage de Drake",
+      "Le canal de Moraleda",
+      "Le canal Beagle"
+    ],
+    "reponse": 3,
+    "explication": "Il porte le nom du navire sur lequel Charles Darwin fit son tour du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canal_Beagle",
+    "verif": [
+      "Ushuaia"
+    ]
+  },
+  {
+    "id": "geo-5-0392",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle mer de l'océan Arctique se jette le fleuve sibérien Ob, au bout d'un très long golfe ?",
+    "choix": [
+      "La mer de Laptev",
+      "La mer de Barents",
+      "La mer de Kara",
+      "La mer d'Okhotsk"
+    ],
+    "reponse": 2,
+    "explication": "Son principal affluent est l'Irtych, plus long que lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ob",
+    "verif": [
+      "mer de Kara"
+    ]
+  },
+  {
+    "id": "geo-5-0393",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle chaîne de montagnes appartient le K2, deuxième sommet du monde ?",
+    "choix": [
+      "L'Hindou Kouch",
+      "Le Pamir",
+      "Le Karakoram",
+      "Le Tian Shan"
+    ],
+    "reponse": 2,
+    "explication": "Le « K » de K2 vient justement de Karakoram : c'était un simple numéro de relevé topographique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karakoram",
+    "verif": [
+      "K2"
+    ]
+  },
+  {
+    "id": "geo-5-0394",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle maison régna sur l'Angleterre après la guerre des Deux-Roses ?",
+    "choix": [
+      "Les Tudors",
+      "Les Stuarts",
+      "Les Plantagenêts",
+      "Les Hanovre"
+    ],
+    "reponse": 0,
+    "explication": "Henri VII Tudor, lié aux Lancastre, épousa Élisabeth d'York et réunit les deux roses, rouge et blanche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guerre_des_Deux-Roses",
+    "verif": [
+      "Tudor",
+      "Lancastre"
+    ]
   }
 ]

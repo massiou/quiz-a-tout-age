@@ -14040,5 +14040,464 @@
       "Rolf",
       "gray"
     ]
+  },
+  {
+    "id": "sci-5-0398",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui provoque l'effet Zeeman, la séparation d'une raie spectrale en plusieurs raies ?",
+    "choix": [
+      "Une forte pression",
+      "Une vitesse élevée",
+      "Un champ de gravité",
+      "Un champ magnétique"
+    ],
+    "reponse": 3,
+    "explication": "Il a permis de découvrir en 1908 que les taches solaires ont un puissant champ magnétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Zeeman",
+    "verif": [
+      "champ magnétique"
+    ]
+  },
+  {
+    "id": "sci-5-0399",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec des atomes de quel élément le premier condensat de Bose-Einstein gazeux a-t-il été obtenu en 1995 ?",
+    "choix": [
+      "L'uranium",
+      "Le rubidium",
+      "Le mercure",
+      "Le carbone"
+    ],
+    "reponse": 1,
+    "explication": "Eric Cornell et Carl Wieman avaient refroidi le gaz à moins d'un millionième de degré du zéro absolu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Condensat_de_Bose-Einstein",
+    "verif": [
+      "rubidium",
+      "1995"
+    ]
+  },
+  {
+    "id": "sci-5-0400",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel numéro porte la nébuleuse d'Orion dans le catalogue de Messier ?",
+    "choix": [
+      "M1",
+      "M42",
+      "M31",
+      "M87"
+    ],
+    "reponse": 1,
+    "explication": "Située à environ 1 300 années-lumière, cette pouponnière d'étoiles se voit à l'œil nu sous le Baudrier d'Orion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9buleuse_d'Orion",
+    "verif": [
+      "M42"
+    ]
+  },
+  {
+    "id": "sci-5-0401",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle la lune connue de la planète naine Éris ?",
+    "choix": [
+      "Charon",
+      "Hydra",
+      "Dysnomie",
+      "Vanth"
+    ],
+    "reponse": 2,
+    "explication": "Dans la mythologie grecque, Dysnomie, l'esprit de l'anarchie, est la fille d'Éris, la discorde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ris_(plan%C3%A8te_naine)",
+    "verif": [
+      "Dysnomie"
+    ]
+  },
+  {
+    "id": "sci-5-0402",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la seule sonde à avoir survolé Uranus et Neptune ?",
+    "choix": [
+      "Pioneer 10",
+      "Cassini",
+      "New Horizons",
+      "Voyager 2"
+    ],
+    "reponse": 3,
+    "explication": "Elle est passée près d'Uranus en 1986 et de Neptune en 1989, grâce à un alignement favorable des planètes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Voyager_2",
+    "verif": [
+      "Uranus",
+      "Neptune"
+    ]
+  },
+  {
+    "id": "sci-5-0403",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type d'astres Caroline Herschel, sœur de William, s'est-elle rendue célèbre en découvrant ?",
+    "choix": [
+      "Des astéroïdes",
+      "Des comètes",
+      "Des quasars",
+      "Des lunes de Jupiter"
+    ],
+    "reponse": 1,
+    "explication": "Payée par le roi George III pour assister son frère, elle est l'une des premières femmes scientifiques salariées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caroline_Herschel",
+    "verif": [
+      "comètes"
+    ]
+  },
+  {
+    "id": "sci-5-0404",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a classé l'astronome américaine Annie Jump Cannon, avec la célèbre suite O, B, A, F, G, K, M ?",
+    "choix": [
+      "Les galaxies selon leur forme",
+      "Les planètes selon leur masse",
+      "Les météorites selon leur composition",
+      "Les étoiles selon leur spectre"
+    ],
+    "reponse": 3,
+    "explication": "Elle a classé à la main plusieurs centaines de milliers d'étoiles à l'observatoire de Harvard. Le Soleil est de type G.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Annie_Jump_Cannon",
+    "verif": [
+      "classification",
+      "étoiles"
+    ]
+  },
+  {
+    "id": "sci-5-0405",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi le métal rhodium doit-il son nom, tiré du grec « rhodon » ?",
+    "choix": [
+      "À l'île de Rhodes, où il fut trouvé",
+      "À la couleur rose de ses sels",
+      "À son odeur de fleur",
+      "À la forme de ses cristaux"
+    ],
+    "reponse": 1,
+    "explication": "Découvert par William Hyde Wollaston au début du XIXe siècle, il sert surtout dans les pots catalytiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhodium",
+    "verif": [
+      "rose",
+      "Wollaston"
+    ]
+  },
+  {
+    "id": "sci-5-0406",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel produit chimique appelait-on autrefois « huile de vitriol » ?",
+    "choix": [
+      "L'acide nitrique",
+      "L'ammoniaque",
+      "L'acide sulfurique",
+      "La soude"
+    ],
+    "reponse": 2,
+    "explication": "C'est l'un des produits chimiques les plus fabriqués au monde, surtout pour faire des engrais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acide_sulfurique",
+    "verif": [
+      "vitriol"
+    ]
+  },
+  {
+    "id": "sci-5-0407",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant isola le benzène en 1825, à partir de résidus de gaz d'éclairage ?",
+    "choix": [
+      "Louis Pasteur",
+      "Michael Faraday",
+      "John Dalton",
+      "Antoine Lavoisier"
+    ],
+    "reponse": 1,
+    "explication": "La structure en anneau de cette molécule de six carbones fut proposée quarante ans plus tard par Kekulé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Benz%C3%A8ne",
+    "verif": [
+      "Faraday",
+      "1825"
+    ]
+  },
+  {
+    "id": "sci-5-0408",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels pharmaciens français isolèrent la quinine en 1820 ?",
+    "choix": [
+      "Parmentier et Cadet",
+      "Fourcroy et Vauquelin",
+      "Pelletier et Caventou",
+      "Robiquet et Derosne"
+    ],
+    "reponse": 2,
+    "explication": "Tirée de l'écorce de quinquina, elle fut longtemps le principal remède contre le paludisme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quinine",
+    "verif": [
+      "Pelletier",
+      "Caventou"
+    ]
+  },
+  {
+    "id": "sci-5-0409",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour la synthèse de quelle substance Fritz Haber a-t-il reçu le prix Nobel de chimie 1918 ?",
+    "choix": [
+      "L'aspirine",
+      "Le caoutchouc",
+      "Le nylon",
+      "L'ammoniac"
+    ],
+    "reponse": 3,
+    "explication": "Le procédé Haber-Bosch, qui permet de fabriquer des engrais azotés, contribue à nourrir une grande partie de l'humanité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fritz_Haber",
+    "verif": [
+      "synthèse de l'ammoniac"
+    ]
+  },
+  {
+    "id": "sci-5-0410",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Linus Pauling a reçu à la fois le prix Nobel de chimie et le prix Nobel de la paix.",
+    "reponse": true,
+    "explication": "Il a reçu celui de chimie en 1954 et celui de la paix pour 1962, pour son combat contre les essais nucléaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Linus_Pauling",
+    "verif": [
+      "Nobel de chimie",
+      "Nobel de la paix"
+    ]
+  },
+  {
+    "id": "sci-5-0411",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel usage Augustin Fresnel mit-il au point ses lentilles à échelons ?",
+    "choix": [
+      "Les microscopes",
+      "Les phares maritimes",
+      "Les lunettes de vue",
+      "Les appareils photo"
+    ],
+    "reponse": 1,
+    "explication": "Bien plus légère qu'une lentille classique, la première fut installée au phare de Cordouan en 1823.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Augustin_Fresnel",
+    "verif": [
+      "phares",
+      "Cordouan"
+    ]
+  },
+  {
+    "id": "sci-5-0412",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant français publia en 1824 les « Réflexions sur la puissance motrice du feu » ?",
+    "choix": [
+      "Denis Papin",
+      "Siméon Denis Poisson",
+      "Pierre-Simon de Laplace",
+      "Sadi Carnot"
+    ],
+    "reponse": 3,
+    "explication": "Ce livre fonde la thermodynamique. Son auteur mourut du choléra à 36 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sadi_Carnot_(physicien)",
+    "verif": [
+      "puissance motrice du feu"
+    ]
+  },
+  {
+    "id": "sci-5-0413",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal provoque le saturnisme ?",
+    "choix": [
+      "Le plomb",
+      "Le mercure",
+      "L'aluminium",
+      "Le cadmium"
+    ],
+    "reponse": 0,
+    "explication": "Les alchimistes associaient ce métal à la planète Saturne, d'où le nom de la maladie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saturnisme",
+    "verif": [
+      "plomb",
+      "Saturne"
+    ]
+  },
+  {
+    "id": "sci-5-0414",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie de l'œil perd sa souplesse avec l'âge, ce qui cause la presbytie ?",
+    "choix": [
+      "Le cristallin",
+      "La rétine",
+      "La cornée",
+      "L'iris"
+    ],
+    "reponse": 0,
+    "explication": "L'œil ne peut plus accommoder pour voir net de près, en général à partir de 45 ans environ.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Presbytie",
+    "verif": [
+      "cristallin"
+    ]
+  },
+  {
+    "id": "sci-5-0415",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel modèle de bases de données l'informaticien Edgar F. Codd proposa-t-il en 1970, chez IBM ?",
+    "choix": [
+      "Le modèle relationnel",
+      "Le modèle hiérarchique",
+      "Le modèle orienté objet",
+      "Le modèle en étoile"
+    ],
+    "reponse": 0,
+    "explication": "Le langage SQL est directement issu de ses travaux, qui lui valurent le prix Turing en 1981.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edgar_Frank_Codd",
+    "verif": [
+      "modèle relationnel",
+      "IBM"
+    ]
+  },
+  {
+    "id": "sci-5-0416",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle organisation a d'abord soutenu le développement du langage de programmation Rust ?",
+    "choix": [
+      "Microsoft",
+      "Apple",
+      "Mozilla",
+      "Oracle"
+    ],
+    "reponse": 2,
+    "explication": "Il avait commencé comme projet personnel de Graydon Hoare. Il est réputé pour éviter les erreurs de gestion de la mémoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rust_(langage)",
+    "verif": [
+      "Mozilla"
+    ]
+  },
+  {
+    "id": "sci-5-0417",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Entre quelles périodes géologiques se place le Silurien ?",
+    "choix": [
+      "Le Cambrien et l'Ordovicien",
+      "Le Trias et le Crétacé",
+      "L'Ordovicien et le Dévonien",
+      "Le Carbonifère et le Permien"
+    ],
+    "reponse": 2,
+    "explication": "C'est à cette époque que les plantes à vaisseaux, comme Cooksonia, commencent à coloniser la terre ferme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Silurien",
+    "verif": [
+      "Ordovicien",
+      "Dévonien"
+    ]
+  },
+  {
+    "id": "sci-5-0418",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel animal Luigi Galvani observa-t-il des contractions qu'il attribua à une « électricité animale » ?",
+    "choix": [
+      "La grenouille",
+      "Le lapin",
+      "L'anguille",
+      "Le pigeon"
+    ],
+    "reponse": 0,
+    "explication": "Alessandro Volta contesta son explication et inventa la pile électrique en cherchant à le réfuter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi_Galvani",
+    "verif": [
+      "grenouille"
+    ]
+  },
+  {
+    "id": "sci-5-0419",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le chirurgien Ambroise Paré remplaça la cautérisation au fer rouge par la ligature des artères lors des amputations.",
+    "reponse": true,
+    "explication": "Ce chirurgien du XVIe siècle, qui servit quatre rois de France, est aussi l'auteur de la phrase « Je le pansai, Dieu le guérit ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+    "verif": [
+      "ligature",
+      "artères"
+    ]
+  },
+  {
+    "id": "sci-5-0420",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel médecin grec, né à Pergame au IIe siècle, a dominé la médecine occidentale pendant plus de mille ans ?",
+    "reponse": "Galien",
+    "variantes": [
+      "Claude Galien",
+      "Galen"
+    ],
+    "explication": "Il soigna les gladiateurs de Pergame puis l'empereur Marc Aurèle à Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Claude_Galien",
+    "verif": [
+      "Pergame",
+      "Galien"
+    ]
   }
 ]

@@ -11774,5 +11774,448 @@
       "mort",
       "cri"
     ]
+  },
+  {
+    "id": "myt-5-0359",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle déesse le héros grec Diomède blesse-t-il à la main pendant la guerre de Troie ?",
+    "choix": [
+      "Aphrodite",
+      "Héra",
+      "Artémis",
+      "Déméter"
+    ],
+    "reponse": 0,
+    "explication": "Aidé par Athéna, il blesse aussi le dieu Arès dans le même chant de l'« Iliade ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diom%C3%A8de",
+    "verif": [
+      "Aphrodite",
+      "Arès"
+    ]
+  },
+  {
+    "id": "myt-5-0360",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Troyenne est l'épouse d'Hector et la mère d'Astyanax ?",
+    "choix": [
+      "Hécube",
+      "Créuse",
+      "Andromaque",
+      "Polyxène"
+    ],
+    "reponse": 2,
+    "explication": "Après la chute de Troie, elle devient la captive de Néoptolème, le fils d'Achille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andromaque",
+    "verif": [
+      "Hector",
+      "Néoptolème"
+    ]
+  },
+  {
+    "id": "myt-5-0361",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon l'« Iliade », la voix du guerrier Stentor était aussi forte que celle de combien d'hommes ?",
+    "choix": [
+      "Dix",
+      "Vingt",
+      "Cinquante",
+      "Mille"
+    ],
+    "reponse": 2,
+    "explication": "On dit encore « une voix de stentor ». D'après une tradition, il mourut après avoir défié Hermès à qui crierait le plus fort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stentor",
+    "verif": [
+      "cinquante"
+    ]
+  },
+  {
+    "id": "myt-5-0362",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île la déesse Léto, pourchassée par Héra, mit-elle au monde Apollon ?",
+    "choix": [
+      "Naxos",
+      "Rhodes",
+      "Lesbos",
+      "Délos"
+    ],
+    "reponse": 3,
+    "explication": "L'île flottait à la dérive ; elle fut ensuite fixée au fond de la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A9to",
+    "verif": [
+      "Délos"
+    ]
+  },
+  {
+    "id": "myt-5-0363",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, pourquoi le dieu Hermod chevauche-t-il jusqu'au royaume de Hel ?",
+    "choix": [
+      "Pour voler l'hydromel des géants",
+      "Pour délivrer le loup Fenrir",
+      "Pour défier Loki en duel",
+      "Pour demander le retour de Baldr"
+    ],
+    "reponse": 3,
+    "explication": "Il emprunte Sleipnir, le cheval à huit pattes d'Odin, et voyage neuf nuits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hermod",
+    "verif": [
+      "Baldr",
+      "Sleipnir"
+    ]
+  },
+  {
+    "id": "myt-5-0364",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle déesse des Enfers le dieu mésopotamien Nergal devient-il l'époux ?",
+    "choix": [
+      "Ereshkigal",
+      "Inanna",
+      "Ninhursag",
+      "Nanshe"
+    ],
+    "reponse": 0,
+    "explication": "Un mythe retrouvé jusqu'en Égypte, à Amarna, raconte comment il partage avec elle le trône du monde souterrain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nergal",
+    "verif": [
+      "Ereshkigal"
+    ]
+  },
+  {
+    "id": "myt-5-0365",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme représente-t-on Ouadjet, la déesse protectrice de la Basse-Égypte ?",
+    "choix": [
+      "Une lionne ailée",
+      "Un cobra",
+      "Un scorpion",
+      "Une oie"
+    ],
+    "reponse": 1,
+    "explication": "Elle se dresse sur le front du pharaon : c'est l'uræus de sa couronne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouadjet",
+    "verif": [
+      "cobra"
+    ]
+  },
+  {
+    "id": "myt-5-0366",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme représente-t-on Nekhbet, la déesse protectrice de la Haute-Égypte ?",
+    "choix": [
+      "Un ibis",
+      "Un hippopotame",
+      "Un vautour",
+      "Une grenouille"
+    ],
+    "reponse": 2,
+    "explication": "Avec le cobra Ouadjet, elle forme les « Deux Maîtresses » qui veillent sur le roi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nekhbet",
+    "verif": [
+      "vautour"
+    ]
+  },
+  {
+    "id": "myt-5-0367",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le rôle de Goibniu parmi les Tuatha Dé Danann de la mythologie irlandaise ?",
+    "choix": [
+      "Dieu de la mer",
+      "Dieu des morts",
+      "Dieu forgeron",
+      "Dieu des moissons"
+    ],
+    "reponse": 2,
+    "explication": "Il fabrique les armes de la bataille de Mag Tured et sert un festin qui protège de la vieillesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goibniu",
+    "verif": [
+      "forgeron"
+    ]
+  },
+  {
+    "id": "myt-5-0368",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu-médecin irlandais fabrique une main d'argent pour le roi Nuada ?",
+    "choix": [
+      "Ogme",
+      "Lug",
+      "Diancecht",
+      "Bres"
+    ],
+    "reponse": 2,
+    "explication": "Son fils Miach fait mieux encore en rendant au roi sa vraie main ; jaloux, le père le tue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diancecht",
+    "verif": [
+      "Nuada",
+      "argent"
+    ]
+  },
+  {
+    "id": "myt-5-0369",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel barde légendaire gallois serait né de l'enchanteresse Ceridwen, après avoir goûté sa potion magique ?",
+    "choix": [
+      "Aneirin",
+      "Taliesin",
+      "Pryderi",
+      "Gwydion"
+    ],
+    "reponse": 1,
+    "explication": "Le jeune Gwion Bach avait avalé trois gouttes de la potion d'inspiration ; elle l'avait poursuivi en changeant de forme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ceridwen",
+    "verif": [
+      "Taliesin"
+    ]
+  },
+  {
+    "id": "myt-5-0370",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le « Mahabharata », quel dieu est le père de l'archer Arjuna ?",
+    "choix": [
+      "Vayu",
+      "Surya",
+      "Yama",
+      "Indra"
+    ],
+    "reponse": 3,
+    "explication": "Arjuna est le troisième des cinq frères Pandava. Ses frères Yudhishthira et Bhima ont pour pères Yama, aussi appelé Dharma, et Vayu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arjuna",
+    "verif": [
+      "Indra"
+    ]
+  },
+  {
+    "id": "myt-5-0371",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel être Vishnou repose-t-il entre deux créations du monde ?",
+    "choix": [
+      "L'aigle Garuda",
+      "Le serpent Shesha",
+      "L'éléphant Airavata",
+      "La tortue Akupara"
+    ],
+    "reponse": 1,
+    "explication": "Son autre nom, Ananta, signifie « sans fin ». Ses nombreuses têtes forment un dais au-dessus du dieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shesha",
+    "verif": [
+      "Vishnou",
+      "serpent"
+    ]
+  },
+  {
+    "id": "myt-5-0372",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle déesse hindoue vient Benzaiten, la divinité japonaise de la musique et de l'éloquence ?",
+    "choix": [
+      "Sarasvati",
+      "Lakshmi",
+      "Durga",
+      "Parvati"
+    ],
+    "reponse": 0,
+    "explication": "Elle joue du biwa, un luth, et c'est la seule femme parmi les sept divinités du bonheur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Benzaiten",
+    "verif": [
+      "Sarasvat"
+    ]
+  },
+  {
+    "id": "myt-5-0373",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon la légende chinoise, quelle couleur effraie le monstre Nian, qui surgit au Nouvel An ?",
+    "choix": [
+      "Le blanc",
+      "Le vert",
+      "Le noir",
+      "Le rouge"
+    ],
+    "reponse": 3,
+    "explication": "Il craint aussi le bruit et le feu, d'où les pétards et les décorations de la fête du Printemps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nian",
+    "verif": [
+      "rouge",
+      "bruit"
+    ]
+  },
+  {
+    "id": "myt-5-0374",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui la déesse chinoise Mazu protège-t-elle avant tout ?",
+    "choix": [
+      "Les cuisiniers",
+      "Les tisserands",
+      "Les marins et les pêcheurs",
+      "Les soldats"
+    ],
+    "reponse": 2,
+    "explication": "Elle serait à l'origine une jeune femme du Fujian nommée Lin Moniang. Son nom se retrouverait dans celui de Macao.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mazu",
+    "verif": [
+      "marins",
+      "Fujian"
+    ]
+  },
+  {
+    "id": "myt-5-0375",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle déesse mésopotamienne le berger Dumuzi, appelé aussi Tammuz, est-il l'époux ?",
+    "choix": [
+      "Ereshkigal",
+      "Inanna",
+      "Tiamat",
+      "Nisaba"
+    ],
+    "reponse": 1,
+    "explication": "Il passe la moitié de l'année aux Enfers, remplacé le reste du temps par sa sœur Geshtinanna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dumuzi",
+    "verif": [
+      "Inanna",
+      "berger"
+    ]
+  },
+  {
+    "id": "myt-5-0376",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel dieu maya, souvent représenté en vieillard, dit-on qu'il a inventé l'écriture ?",
+    "choix": [
+      "Chaac",
+      "Kukulkan",
+      "Itzamna",
+      "Ah Puch"
+    ],
+    "reponse": 2,
+    "explication": "Maître du ciel, du jour et de la nuit, il est souvent donné pour époux à la déesse Ixchel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Itzamna",
+    "verif": [
+      "écriture",
+      "vieillard"
+    ]
+  },
+  {
+    "id": "myt-5-0377",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature velue des forêts pyrénéennes la mythologie basque appelle-t-elle « seigneur sauvage » ?",
+    "choix": [
+      "Tartalo",
+      "Olentzero",
+      "Basajaun",
+      "Akerbeltz"
+    ],
+    "reponse": 2,
+    "explication": "Il protège les troupeaux des bergers en criant à l'approche des tempêtes ou des loups.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basajaun",
+    "verif": [
+      "troupeaux",
+      "sauvage"
+    ]
+  },
+  {
+    "id": "myt-5-0378",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où le bunyip, créature des légendes aborigènes d'Australie, est-il censé vivre ?",
+    "choix": [
+      "Au sommet des montagnes",
+      "Dans les marais et les points d'eau",
+      "Dans les dunes du désert",
+      "Dans les nuages d'orage"
+    ],
+    "reponse": 1,
+    "explication": "Des explorateurs du XIXe siècle crurent en trouver des traces, peut-être à cause de fossiles de grands marsupiaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bunyip",
+    "verif": [
+      "marais"
+    ]
+  },
+  {
+    "id": "myt-5-0379",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Ukko est le dieu du ciel et du tonnerre dans la mythologie finlandaise.",
+    "reponse": true,
+    "explication": "En finnois, le mot « ukkonen », qui signifie « tonnerre », vient de son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ukko",
+    "verif": [
+      "Dieu du ciel",
+      "tonnerre"
+    ]
+  },
+  {
+    "id": "myt-5-0380",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel dieu romain formait la plus ancienne triade du Capitole avec Jupiter et Mars, et fut identifié à Romulus divinisé ?",
+    "reponse": "Quirinus",
+    "variantes": [
+      "Quirinius"
+    ],
+    "explication": "Il a donné son nom au Quirinal, l'une des sept collines de Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quirinus",
+    "verif": [
+      "triade précapitoline",
+      "Romulus"
+    ]
   }
 ]

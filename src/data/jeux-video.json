@@ -9863,5 +9863,435 @@
       "2020",
       "Takeshi"
     ]
+  },
+  {
+    "id": "jv-5-0332",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année « Street Fighter II » est-il sorti en salle d'arcade ?",
+    "choix": [
+      "1991",
+      "1985",
+      "1997",
+      "2001"
+    ],
+    "reponse": 0,
+    "explication": "Sa mécanique des combos vient d'une bizarrerie du programme que les développeurs ont décidé de garder.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Street_Fighter_II",
+    "verif": [
+      "1991"
+    ]
+  },
+  {
+    "id": "jv-5-0333",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Uncharted », de quel navigateur célèbre le chasseur de trésors Nathan Drake dit-il être le descendant ?",
+    "choix": [
+      "Francis Drake",
+      "James Cook",
+      "Walter Raleigh",
+      "Henry Hudson"
+    ],
+    "reponse": 0,
+    "explication": "Il porte autour du cou une bague de cet explorateur anglais du XVIe siècle. Le premier épisode est sorti en 2007 sur PlayStation 3.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Uncharted:_Drake's_Fortune",
+    "verif": [
+      "Francis Drake"
+    ]
+  },
+  {
+    "id": "jv-5-0334",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que faut-il ramasser dans les cavernes de « Boulder Dash » en évitant les chutes de rochers ?",
+    "choix": [
+      "Des champignons",
+      "Des clés",
+      "Des diamants",
+      "Des cerises"
+    ],
+    "reponse": 2,
+    "explication": "Le héros s'appelle Rockford. Le jeu est sorti en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boulder_Dash_(jeu_vid%C3%A9o)",
+    "verif": [
+      "diamants"
+    ]
+  },
+  {
+    "id": "jv-5-0335",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel ordinateur « Manic Miner » de Matthew Smith est-il sorti d'abord, en 1983 ?",
+    "choix": [
+      "L'Apple II",
+      "Le ZX Spectrum",
+      "Le Commodore 64",
+      "L'Amstrad CPC"
+    ],
+    "reponse": 1,
+    "explication": "Matthew Smith n'avait que 17 ans environ. On y entendait déjà de la musique pendant le jeu, un exploit pour cette machine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manic_Miner",
+    "verif": [
+      "ZX Spectrum",
+      "Matthew Smith"
+    ]
+  },
+  {
+    "id": "jv-5-0336",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio californien a créé la série de jeux d'aventure « King's Quest » ?",
+    "choix": [
+      "LucasArts",
+      "Infocom",
+      "Sierra On-Line",
+      "Westwood"
+    ],
+    "reponse": 2,
+    "explication": "Le premier épisode, conçu par Roberta Williams, montrait en 1984 un personnage animé qui se déplace dans le décor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/King's_Quest",
+    "verif": [
+      "Sierra"
+    ]
+  },
+  {
+    "id": "jv-5-0337",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Maniac Mansion », sorti en 1987, qui Dave et ses amis viennent-ils sauver dans le manoir des Edison ?",
+    "choix": [
+      "Bernard, le frère de Dave",
+      "Le chien de la famille",
+      "Sandy, la petite amie de Dave",
+      "Un professeur d'université"
+    ],
+    "reponse": 2,
+    "explication": "Le joueur choisit deux équipiers pour accompagner Dave : selon l'équipe, les énigmes et la fin changent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maniac_Mansion",
+    "verif": [
+      "Sandy",
+      "Dave"
+    ]
+  },
+  {
+    "id": "jv-5-0338",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé le jeu de tir « Xevious » ?",
+    "choix": [
+      "Konami",
+      "Namco",
+      "Taito",
+      "Irem"
+    ],
+    "reponse": 1,
+    "explication": "Conçu par Masanobu Endō, c'est l'un des premiers jeux de tir à défilement vertical avec des cibles en l'air et au sol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xevious",
+    "verif": [
+      "Namco"
+    ]
+  },
+  {
+    "id": "jv-5-0339",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le jeu d'arcade « Joust », sorti en 1982, sur quel animal volant le chevalier est-il monté ?",
+    "choix": [
+      "Une autruche",
+      "Un dragon",
+      "Un cheval ailé",
+      "Un hibou"
+    ],
+    "reponse": 0,
+    "explication": "Un second joueur peut l'accompagner, sur le dos d'une cigogne. Il faut percuter ses ennemis de plus haut qu'eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joust",
+    "verif": [
+      "autruche"
+    ]
+  },
+  {
+    "id": "jv-5-0340",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le premier « Fallout », sorti en 1997, que doit trouver le héros pour sauver les habitants de son abri souterrain ?",
+    "choix": [
+      "Une graine de blé non irradiée",
+      "Une puce pour purifier l'eau",
+      "Un vaccin contre un virus",
+      "Une carte des étoiles"
+    ],
+    "reponse": 1,
+    "explication": "L'Abri 13 dépend de cette puce électronique tombée en panne. Le jeu se passe en Californie, au XXIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fallout_(jeu_vid%C3%A9o)",
+    "verif": [
+      "puce électronique",
+      "Abri 13"
+    ]
+  },
+  {
+    "id": "jv-5-0341",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Half-Life 2 », quel outil permet à Gordon Freeman d'attraper et de projeter des objets ?",
+    "choix": [
+      "Le grappin magnétique",
+      "Le pistolet antigravité",
+      "Le gant de téléportation",
+      "La clé sonique"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu de Valve, sorti en 2004, fut remarqué pour son moteur physique, Source.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Half-Life_2",
+    "verif": [
+      "antigravité"
+    ]
+  },
+  {
+    "id": "jv-5-0342",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio japonais a développé la série « Dark Souls » ?",
+    "choix": [
+      "FromSoftware",
+      "PlatinumGames",
+      "Level-5",
+      "Atlus"
+    ],
+    "reponse": 0,
+    "explication": "Elle est dirigée par Hidetaka Miyazaki, qui créera ensuite « Bloodborne » et « Elden Ring ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dark_Souls",
+    "verif": [
+      "FromSoftware"
+    ]
+  },
+  {
+    "id": "jv-5-0343",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise a créé « League of Legends », sorti en 2009 ?",
+    "choix": [
+      "Valve",
+      "Epic Games",
+      "Riot Games",
+      "Blizzard"
+    ],
+    "reponse": 2,
+    "explication": "Son championnat du monde est l'un des tournois d'e-sport les plus suivis. L'univers a inspiré la série animée « Arcane ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/League_of_Legends",
+    "verif": [
+      "Riot Games"
+    ]
+  },
+  {
+    "id": "jv-5-0344",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel univers de Blizzard sont tirés les personnages du jeu de cartes « Hearthstone » ?",
+    "choix": [
+      "Diablo",
+      "StarCraft",
+      "Warcraft",
+      "Overwatch"
+    ],
+    "reponse": 2,
+    "explication": "Le jeu est sorti en 2014. Son nom vient de la « pierre de foyer » qui ramène les héros à l'auberge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hearthstone",
+    "verif": [
+      "Warcraft"
+    ]
+  },
+  {
+    "id": "jv-5-0345",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que dirige-t-on dans « Super Monkey Ball » en inclinant le décor ?",
+    "choix": [
+      "Une bille de verre poursuivie par un gorille",
+      "Un ballon lancé par un chimpanzé",
+      "Une boule contenant un petit singe",
+      "Un wagonnet conduit par un singe"
+    ],
+    "reponse": 2,
+    "explication": "Le premier jeu, « Monkey Ball », était une borne d'arcade avec une manette en forme de banane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Monkey_Ball",
+    "verif": [
+      "singe"
+    ]
+  },
+  {
+    "id": "jv-5-0346",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le jeu de rôle « Skies of Arcadia » de Sega, quel métier exercent le héros Vyse et ses amis ?",
+    "choix": [
+      "Chasseurs de dragons",
+      "Marchands d'étoiles",
+      "Gardiens de phare",
+      "Pirates du ciel"
+    ],
+    "reponse": 3,
+    "explication": "Sorti en 2000 sur Dreamcast, le jeu se passe sur des îles flottantes reliées par des navires volants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skies_of_Arcadia",
+    "verif": [
+      "pirates",
+      "Vyse"
+    ]
+  },
+  {
+    "id": "jv-5-0347",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur prête ses traits à Sam Porter Bridges, le livreur de « Death Stranding » ?",
+    "choix": [
+      "Mads Mikkelsen",
+      "Norman Reedus",
+      "Keanu Reeves",
+      "Willem Dafoe"
+    ],
+    "reponse": 1,
+    "explication": "Léa Seydoux et Mads Mikkelsen jouent aussi dans ce jeu de Hideo Kojima sorti en 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Death_Stranding",
+    "verif": [
+      "Norman Reedus"
+    ]
+  },
+  {
+    "id": "jv-5-0348",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que doit gérer le joueur dans « Theme Hospital », sorti en 1997 ?",
+    "choix": [
+      "Un hôpital aux maladies farfelues",
+      "Un parc d'attractions hanté",
+      "Une école de magie",
+      "Un zoo de dinosaures"
+    ],
+    "reponse": 0,
+    "explication": "On y soigne par exemple la « grosse tête », que l'on dégonfle. « Two Point Hospital » lui a rendu hommage en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Theme_Hospital",
+    "verif": [
+      "hôpital"
+    ]
+  },
+  {
+    "id": "jv-5-0349",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment s'appelle le petit boxeur que l'on dirige dans « Punch-Out!! » de Nintendo ?",
+    "reponse": "Little Mac",
+    "variantes": [
+      "Mac"
+    ],
+    "explication": "Sur NES, son dernier adversaire fut d'abord Mike Tyson, remplacé plus tard par Mr. Dream.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Punch-Out!!",
+    "verif": [
+      "Little Mac"
+    ]
+  },
+  {
+    "id": "jv-5-0350",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la série « Kid Icarus », le héros s'appelle Icare.",
+    "reponse": false,
+    "explication": "C'est Pit, un jeune ange au service de la déesse Palutena. On le retrouve dans « Super Smash Bros. ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kid_Icarus",
+    "verif": [
+      "Pit",
+      "Palutena"
+    ]
+  },
+  {
+    "id": "jv-5-0351",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que se passe-t-il dans « Excitebike » si l'on utilise trop longtemps le turbo ?",
+    "choix": [
+      "Les pneus éclatent",
+      "Le moteur surchauffe",
+      "Le réservoir se vide",
+      "Le guidon se bloque"
+    ],
+    "reponse": 1,
+    "explication": "Sorti en 1984, ce jeu de motocross permettait aussi de créer ses propres pistes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Excitebike",
+    "verif": [
+      "surchauffe"
+    ]
+  },
+  {
+    "id": "jv-5-0352",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Dordogne », sorti en 2023, se distingue par ses décors peints à l'aquarelle.",
+    "reponse": true,
+    "explication": "On y suit Mimi, qui retrouve ses souvenirs d'enfance dans la maison de sa grand-mère. Le jeu vient d'un studio de Bordeaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dordogne_(jeu_vid%C3%A9o)",
+    "verif": [
+      "aquarelle"
+    ]
+  },
+  {
+    "id": "jv-5-0353",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fabricant a commercialisé la famille d'ordinateurs Amiga à partir de 1985 ?",
+    "choix": [
+      "Atari",
+      "Sinclair",
+      "Commodore",
+      "Texas Instruments"
+    ],
+    "reponse": 2,
+    "explication": "L'Amiga 500 fut le grand rival de l'Atari ST auprès des joueurs européens de la fin des années 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amiga",
+    "verif": [
+      "Commodore"
+    ]
   }
 ]

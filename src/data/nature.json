@@ -11968,5 +11968,444 @@
       "alizarine",
       "pantalon"
     ]
+  },
+  {
+    "id": "nat-5-0363",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel milieu vit l'addax, une antilope aux cornes en spirale au bord de l'extinction ?",
+    "choix": [
+      "La forêt du Congo",
+      "Le désert du Sahara",
+      "Les plateaux tibétains",
+      "Les marais du Nil"
+    ],
+    "reponse": 1,
+    "explication": "Presque blanc en été, il peut se passer de boire très longtemps en tirant l'eau des plantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Addax",
+    "verif": [
+      "Sahara"
+    ]
+  },
+  {
+    "id": "nat-5-0364",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel continent vit à l'état sauvage le dhole, un canidé roux qui chasse en meute ?",
+    "choix": [
+      "L'Afrique",
+      "L'Amérique du Sud",
+      "L'Asie",
+      "L'Australie"
+    ],
+    "reponse": 2,
+    "explication": "Il communique par des sifflements. Ce sont les « chiens rouges » que Mowgli affronte dans « Le Second Livre de la jungle ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dhole",
+    "verif": [
+      "Asie",
+      "canidés"
+    ]
+  },
+  {
+    "id": "nat-5-0365",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle prouesse rare chez les félins le margay peut-il accomplir grâce à ses chevilles très souples ?",
+    "choix": [
+      "Descendre d'un arbre la tête en bas",
+      "Nager sous l'eau pendant dix minutes",
+      "Courir à plus de 100 km/h",
+      "Marcher sur ses seules pattes arrière"
+    ],
+    "reponse": 0,
+    "explication": "Ses pattes arrière peuvent tourner à 180 degrés. Ce petit félin vit dans les forêts d'Amérique latine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Margay",
+    "verif": [
+      "tête",
+      "arbres"
+    ]
+  },
+  {
+    "id": "nat-5-0366",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Laquelle des cinq espèces de rhinocéros est la plus petite, et la plus poilue ?",
+    "choix": [
+      "Le rhinocéros indien",
+      "Le rhinocéros de Sumatra",
+      "Le rhinocéros noir",
+      "Le rhinocéros de Java"
+    ],
+    "reponse": 1,
+    "explication": "Il est le plus proche parent vivant du rhinocéros laineux de l'époque glaciaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_de_Sumatra",
+    "verif": [
+      "plus petit"
+    ]
+  },
+  {
+    "id": "nat-5-0367",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où le macareux moine pond-il en général son unique œuf ?",
+    "choix": [
+      "Sur une branche d'arbre",
+      "Au fond d'un terrier",
+      "Sur un nid flottant",
+      "Sur la banquise"
+    ],
+    "reponse": 1,
+    "explication": "Il creuse dans le sol des pentes herbeuses ou occupe un terrier de lapin. En France, il niche aux Sept-Îles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Macareux_moine",
+    "verif": [
+      "terrier"
+    ]
+  },
+  {
+    "id": "nat-5-0368",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lac artificiel de Champagne accueille chaque automne des dizaines de milliers de grues cendrées en migration ?",
+    "choix": [
+      "Le lac de Serre-Ponçon",
+      "Le lac de Vassivière",
+      "Le lac du Der",
+      "Le lac de Sainte-Croix"
+    ],
+    "reponse": 2,
+    "explication": "Créé en 1974 pour réguler la Marne, il est une étape majeure entre la Scandinavie et l'Espagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grue_cendr%C3%A9e",
+    "verif": [
+      "lac du Der"
+    ]
+  },
+  {
+    "id": "nat-5-0369",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel camélidé sauvage d'Amérique du Sud est considéré comme l'ancêtre du lama ?",
+    "choix": [
+      "Le guanaco",
+      "L'alpaga",
+      "Le tapir",
+      "Le pudu"
+    ],
+    "reponse": 0,
+    "explication": "Il vit des Andes à la Terre de Feu. L'alpaga, lui, descend de la vigogne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guanaco",
+    "verif": [
+      "lama",
+      "sauvage"
+    ]
+  },
+  {
+    "id": "nat-5-0370",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel serpent venimeux possède les crochets les plus longs, jusqu'à environ 5 cm ?",
+    "choix": [
+      "Le crotale diamantin",
+      "La vipère du Gabon",
+      "Le mamba vert",
+      "Le taïpan du désert"
+    ],
+    "reponse": 1,
+    "explication": "Malgré ce record, cette vipère au corps massif est plutôt placide et mord rarement l'homme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_du_Gabon",
+    "verif": [
+      "crochets"
+    ]
+  },
+  {
+    "id": "nat-5-0371",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Près de quel fleuve vit le petit alligator de Chine, très menacé à l'état sauvage ?",
+    "choix": [
+      "Le Mékong",
+      "Le Yangzi",
+      "Le fleuve Jaune",
+      "Le fleuve Amour"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'une des deux seules espèces d'alligators, avec l'alligator d'Amérique. Il dépasse rarement 2 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alligator_de_Chine",
+    "verif": [
+      "Yang"
+    ]
+  },
+  {
+    "id": "nat-5-0372",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi la tortue imbriquée se nourrit-elle principalement ?",
+    "choix": [
+      "D'algues brunes",
+      "De méduses",
+      "D'éponges",
+      "De petits requins"
+    ],
+    "reponse": 2,
+    "explication": "Peu d'animaux mangent des éponges, souvent toxiques. Sa carapace fut longtemps recherchée pour faire de l'écaille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tortue_imbriqu%C3%A9e",
+    "verif": [
+      "éponges"
+    ]
+  },
+  {
+    "id": "nat-5-0373",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la phase où le criquet pèlerin change de couleur et forme d'immenses essaims ?",
+    "choix": [
+      "La phase nymphale",
+      "La phase larvaire",
+      "La phase grégaire",
+      "La phase solitaire"
+    ],
+    "reponse": 2,
+    "explication": "Les frottements entre individus trop nombreux déclenchent le passage à cette forme voyageuse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Criquet_p%C3%A8lerin",
+    "verif": [
+      "phase grégaire"
+    ]
+  },
+  {
+    "id": "nat-5-0374",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle maladie humaine la mouche tsé-tsé peut-elle transmettre ?",
+    "choix": [
+      "La maladie du sommeil",
+      "Le paludisme",
+      "La fièvre jaune",
+      "La dengue"
+    ],
+    "reponse": 0,
+    "explication": "Elle est due à un parasite, le trypanosome. La mouche ne vit qu'en Afrique subsaharienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Glossina",
+    "verif": [
+      "maladie du sommeil"
+    ]
+  },
+  {
+    "id": "nat-5-0375",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Les gerris, qui marchent à la surface des mares, sont des araignées.",
+    "reponse": false,
+    "explication": "Malgré leur surnom d'« araignées d'eau », ce sont des insectes, des punaises à six pattes. Leurs poils repoussent l'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gerridae",
+    "verif": [
+      "insectes",
+      "punaises"
+    ]
+  },
+  {
+    "id": "nat-5-0376",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel aliment en petites perles fabrique-t-on à partir de l'amidon du manioc ?",
+    "choix": [
+      "Le tapioca",
+      "Le sagou",
+      "La polenta",
+      "Le boulgour"
+    ],
+    "reponse": 0,
+    "explication": "Les variétés amères de manioc contiennent des composés du cyanure et doivent être trempées puis cuites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manioc",
+    "verif": [
+      "tapioca"
+    ]
+  },
+  {
+    "id": "nat-5-0377",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle céréale à grains minuscules sert à préparer l'injera, la grande galette éthiopienne ?",
+    "choix": [
+      "Le sorgho",
+      "Le fonio",
+      "L'épeautre",
+      "Le teff"
+    ],
+    "reponse": 3,
+    "explication": "Son grain mesure environ 1 mm et ne contient pas de gluten.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Teff",
+    "verif": [
+      "injera"
+    ]
+  },
+  {
+    "id": "nat-5-0378",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays pousse le fynbos, une végétation méditerranéenne d'une richesse exceptionnelle ?",
+    "choix": [
+      "L'Australie",
+      "Le Chili",
+      "L'Afrique du Sud",
+      "Le Maroc"
+    ],
+    "reponse": 2,
+    "explication": "On y trouve les protées, dont la protée royale, fleur nationale du pays, et de nombreuses bruyères.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fynbos",
+    "verif": [
+      "Afrique du Sud",
+      "Cap"
+    ]
+  },
+  {
+    "id": "nat-5-0379",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve la caatinga, une région de végétation épineuse et sèche ?",
+    "choix": [
+      "Le Brésil",
+      "Le Mexique",
+      "L'Argentine",
+      "Le Pérou"
+    ],
+    "reponse": 0,
+    "explication": "En langue tupi, son nom signifie « forêt blanche », car les arbres y perdent leurs feuilles à la saison sèche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caatinga",
+    "verif": [
+      "Brésil",
+      "blanche"
+    ]
+  },
+  {
+    "id": "nat-5-0380",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels insectes transmettent aux ormes la graphiose, un champignon qui en a tué des millions en Europe ?",
+    "choix": [
+      "Des pucerons",
+      "Des scolytes",
+      "Des termites",
+      "Des chenilles processionnaires"
+    ],
+    "reponse": 1,
+    "explication": "Ces petits coléoptères creusent des galeries sous l'écorce et y transportent les spores.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Graphiose_de_l'orme",
+    "verif": [
+      "scolytes"
+    ]
+  },
+  {
+    "id": "nat-5-0381",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle région du monde vient la pyrale du buis, dont les chenilles ravagent les buis en Europe ?",
+    "choix": [
+      "L'Amérique du Nord",
+      "L'Afrique australe",
+      "L'Australie",
+      "L'Asie de l'Est"
+    ],
+    "reponse": 3,
+    "explication": "Ce papillon est arrivé dans les années 2000 avec des plantes importées ; il a été signalé pour la première fois en Allemagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pyrale_du_buis",
+    "verif": [
+      "Asie",
+      "Allemagne"
+    ]
+  },
+  {
+    "id": "nat-5-0382",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel parc national italien, ancienne réserve de chasse royale, a sauvé le bouquetin des Alpes ?",
+    "choix": [
+      "Les Abruzzes",
+      "Le Grand-Paradis",
+      "Les Dolomites",
+      "Le Stelvio"
+    ],
+    "reponse": 1,
+    "explication": "Il ne restait plus qu'une petite population au XIXe siècle ; tous les bouquetins des Alpes actuels en descendent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouquetin_des_Alpes",
+    "verif": [
+      "Paradis"
+    ]
+  },
+  {
+    "id": "nat-5-0383",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel vautour, réintroduit dans les Grands Causses au début des années 1980, est le plus répandu en France ?",
+    "reponse": "Vautour fauve",
+    "variantes": [
+      "Le vautour fauve",
+      "Gyps fulvus"
+    ],
+    "explication": "Il peut dépasser 2,50 m d'envergure et repère les carcasses en surveillant aussi le vol de ses voisins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vautour_fauve",
+    "verif": [
+      "Causses"
+    ]
+  },
+  {
+    "id": "nat-5-0384",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle famille de plantes, celle du gingembre, le curcuma fait-il partie ?",
+    "choix": [
+      "Les Zingibéracées",
+      "Les Liliacées",
+      "Les Apiacées",
+      "Les Solanacées"
+    ],
+    "reponse": 0,
+    "explication": "L'épice jaune vient de son rhizome, une tige souterraine. Elle entre dans la composition du curry.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curcuma",
+    "verif": [
+      "Zingibéracées"
+    ]
   }
 ]

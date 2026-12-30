@@ -12603,5 +12603,408 @@
     "explication": "L'angle extérieur vaut 180 − 162 = 18°, et 360 ÷ 18 = 20.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-5-0379",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la conséquence pratique la plus connue du theorema egregium de Gauss ?",
+    "choix": [
+      "On ne peut pas colorier toute carte avec trois couleurs",
+      "On ne peut pas dessiner une carte plane de la Terre sans déformer les distances",
+      "On ne peut pas tracer un cercle de même aire qu'un carré donné",
+      "On ne peut pas paver un plan avec des pentagones réguliers"
+    ],
+    "reponse": 1,
+    "explication": "La courbure d'une sphère n'est jamais nulle, celle d'un plan l'est toujours : aucune projection cartographique ne conserve donc toutes les distances.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Theorema_egregium",
+    "verif": [
+      "carte",
+      "sphere"
+    ]
+  },
+  {
+    "id": "math-5-0380",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle propriété de la multiplication perd-on en passant des nombres complexes aux quaternions ?",
+    "choix": [
+      "L'associativité",
+      "La commutativité",
+      "L'existence d'un élément neutre",
+      "La distributivité sur l'addition"
+    ],
+    "reponse": 1,
+    "explication": "Avec les quaternions, i × j = k mais j × i = −k. L'associativité, elle, n'est perdue qu'avec les octonions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quaternion",
+    "verif": [
+      "commutative"
+    ]
+  },
+  {
+    "id": "math-5-0381",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien britannique a découvert les « nombres surréels », en étudiant des jeux de stratégie ?",
+    "choix": [
+      "Roger Penrose",
+      "John Horton Conway",
+      "Michael Atiyah",
+      "Andrew Wiles"
+    ],
+    "reponse": 1,
+    "explication": "Le nom de « nombres surréels » a été popularisé par Donald Knuth dans un petit livre en forme de conte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Horton_Conway",
+    "verif": [
+      "surréels",
+      "jeux"
+    ]
+  },
+  {
+    "id": "math-5-0382",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mathématicien André Weil, cofondateur du groupe Bourbaki, était le frère de quelle philosophe ?",
+    "choix": [
+      "Simone Weil",
+      "Simone de Beauvoir",
+      "Hannah Arendt",
+      "Jeanne Hersch"
+    ],
+    "reponse": 0,
+    "explication": "Simone Weil, autrice de « La Pesanteur et la Grâce », est morte en 1943 à 34 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Weil",
+    "verif": [
+      "philosophe",
+      "Simone"
+    ]
+  },
+  {
+    "id": "math-5-0383",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La Britannique Mary Cartwright est considérée comme une pionnière de quelle théorie mathématique ?",
+    "choix": [
+      "La théorie des jeux",
+      "La théorie des nœuds",
+      "La théorie du chaos",
+      "La théorie des graphes"
+    ],
+    "reponse": 2,
+    "explication": "Avec John Littlewood, elle a étudié pendant la Seconde Guerre mondiale des équations liées aux radars au comportement imprévisible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mary_Cartwright",
+    "verif": [
+      "théorie du chaos"
+    ]
+  },
+  {
+    "id": "math-5-0384",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel type de calcul utilise-t-on la règle de L'Hôpital ?",
+    "choix": [
+      "Extraire une racine cubique",
+      "Lever une forme indéterminée dans une limite",
+      "Trouver le PGCD de deux polynômes",
+      "Calculer le déterminant d'une matrice"
+    ],
+    "reponse": 1,
+    "explication": "Le marquis l'a publiée en 1696 dans le premier manuel de calcul différentiel ; elle est en grande partie due à Jean Bernoulli.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guillaume_de_L'H%C3%B4pital",
+    "verif": [
+      "règle de L'Hôpital",
+      "limite"
+    ]
+  },
+  {
+    "id": "math-5-0385",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle surface obtient-on en faisant tourner une tractrice autour de son asymptote ?",
+    "choix": [
+      "Un paraboloïde",
+      "Un tore",
+      "Une pseudosphère",
+      "Une caténoïde"
+    ],
+    "reponse": 2,
+    "explication": "Sa courbure est constante et négative : elle sert de modèle partiel à la géométrie non euclidienne de Lobatchevski.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tractrice",
+    "verif": [
+      "pseudosphère"
+    ]
+  },
+  {
+    "id": "math-5-0386",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe à quatre pointes décrit un point d'un cercle qui roule à l'intérieur d'un cercle quatre fois plus grand ?",
+    "choix": [
+      "L'astroïde",
+      "La cardioïde",
+      "La néphroïde",
+      "La lemniscate"
+    ],
+    "reponse": 0,
+    "explication": "C'est aussi la courbe à laquelle reste tangente une échelle qui glisse le long d'un mur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Astro%C3%AFde",
+    "verif": [
+      "hypocycloïde"
+    ]
+  },
+  {
+    "id": "math-5-0387",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon le théorème de Cayley-Hamilton, quel polynôme une matrice carrée annule-t-elle toujours ?",
+    "choix": [
+      "Le polynôme de sa transposée au carré",
+      "Tout polynôme de degré 2",
+      "Son polynôme caractéristique",
+      "Le polynôme dérivé de sa trace"
+    ],
+    "reponse": 2,
+    "explication": "Ce résultat permet par exemple de calculer l'inverse ou les puissances d'une matrice sans multiplications inutiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Cayley-Hamilton",
+    "verif": [
+      "polynôme caractéristique"
+    ]
+  },
+  {
+    "id": "math-5-0388",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Selon les lois de De Morgan, quelle est la négation de « A et B » ?",
+    "choix": [
+      "« non A et non B »",
+      "« A ou B »",
+      "« non A ou non B »",
+      "« non A et B »"
+    ],
+    "reponse": 2,
+    "explication": "Augustus De Morgan les a formulées au XIXe siècle ; elles servent tous les jours aux programmeurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lois_de_De_Morgan",
+    "verif": [
+      "négation",
+      "conjonction"
+    ]
+  },
+  {
+    "id": "math-5-0389",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une fonction est continue sur [a ; b], dérivable entre a et b, et prend la même valeur en a et en b. Quel théorème affirme que sa dérivée s'annule au moins une fois entre les deux ?",
+    "choix": [
+      "Le théorème de Bolzano",
+      "Le théorème de Fubini",
+      "Le théorème de Green",
+      "Le théorème de Rolle"
+    ],
+    "reponse": 3,
+    "explication": "Le théorème des accroissements finis en est une généralisation directe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Rolle",
+    "verif": [
+      "accroissements finis"
+    ]
+  },
+  {
+    "id": "math-5-0390",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Hongrois János Bolyai est l'un des fondateurs de la géométrie non euclidienne.",
+    "reponse": true,
+    "explication": "Il publia ses travaux en 1832, en appendice d'un livre de son père Farkas, indépendamment de Lobatchevski.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J%C3%A1nos_Bolyai",
+    "verif": [
+      "géométrie non euclidienne"
+    ]
+  },
+  {
+    "id": "math-5-0391",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien vaut l'intégrale de x·sin(x) entre 0 et π ?",
+    "choix": [
+      "2",
+      "π²/2",
+      "1",
+      "π"
+    ],
+    "reponse": 3,
+    "explication": "Une intégration par parties donne la primitive sin(x) − x·cos(x), qui vaut π en π et 0 en 0.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0392",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien existe-t-il de nombres palindromes à cinq chiffres, comme 12 321 ?",
+    "choix": [
+      "1 000",
+      "900",
+      "810",
+      "90"
+    ],
+    "reponse": 1,
+    "explication": "On choisit librement les trois premiers chiffres, le premier n'étant pas nul : 9 × 10 × 10 = 900.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0393",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le reste de la division de 10 puissance 2026 par 7 ?",
+    "choix": [
+      "4",
+      "1",
+      "3",
+      "6"
+    ],
+    "reponse": 0,
+    "explication": "Les restes des puissances de 10 se répètent toutes les 6 puissances : 2026 = 6 × 337 + 4, et 10⁴ = 10 000 a pour reste 4.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0394",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Combien d'entiers de 1 à 1 000 sont à la fois un carré parfait et un cube parfait ?",
+    "reponse": "3",
+    "variantes": [
+      "trois"
+    ],
+    "explication": "Ce sont les puissances sixièmes : 1, 64 et 729.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0395",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En combien de régions, au maximum, quatre plans peuvent-ils partager l'espace ?",
+    "choix": [
+      "16",
+      "14",
+      "15",
+      "12"
+    ],
+    "reponse": 2,
+    "explication": "Trois plans donnent 8 régions ; le quatrième est coupé en 7 morceaux par les trois autres et ajoute donc 7 régions.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0396",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On lance une pièce équilibrée jusqu'à obtenir deux fois pile de suite. Combien de lancers faut-il en moyenne ?",
+    "choix": [
+      "4",
+      "6",
+      "8",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "Pour obtenir pile puis face, il ne faut en moyenne que 4 lancers, bien que les deux suites aient la même probabilité.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0397",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le rayon du cercle circonscrit à un triangle équilatéral de côté 6 cm ?",
+    "choix": [
+      "3√3 cm",
+      "2√3 cm",
+      "√3 cm",
+      "3 cm"
+    ],
+    "reponse": 1,
+    "explication": "Il vaut le côté divisé par √3. Le cercle inscrit a un rayon deux fois plus petit, √3 cm.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0398",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'aire latérale (sans la base) d'un cône de révolution de rayon 3 cm et de hauteur 4 cm ?",
+    "choix": [
+      "12π cm²",
+      "15π cm²",
+      "24π cm²",
+      "9π cm²"
+    ],
+    "reponse": 1,
+    "explication": "La génératrice mesure 5 cm d'après Pythagore, et l'aire latérale vaut π × 3 × 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0399",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Le nombre 2F est écrit en hexadécimal (base 16). Combien vaut-il en base 10 ?",
+    "reponse": "47",
+    "variantes": [
+      "quarante-sept"
+    ],
+    "explication": "2 × 16 + 15 = 47, car F représente 15.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0400",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la somme de la série infinie 1 − 1/2 + 1/3 − 1/4 + 1/5 − … ?",
+    "choix": [
+      "π/4",
+      "ln 2",
+      "1/2",
+      "e − 2"
+    ],
+    "reponse": 1,
+    "explication": "Si on change tous les signes « − » en « + », on obtient la série harmonique, qui tend vers l'infini.",
+    "valide": true,
+    "source": "calcul"
   }
 ]

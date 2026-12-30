@@ -10795,5 +10795,443 @@
       "Haryana",
       "Pendjab"
     ]
+  },
+  {
+    "id": "div-5-0347",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film allemand de 1920, aux décors peints tout de travers, est un modèle du cinéma expressionniste ?",
+    "choix": [
+      "Le Cabinet du docteur Caligari",
+      "Le Golem",
+      "L'Ange bleu",
+      "Docteur Mabuse le joueur"
+    ],
+    "reponse": 0,
+    "explication": "Réalisé par Robert Wiene, il met en scène un hypnotiseur et son somnambule, Cesare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Cabinet_du_docteur_Caligari",
+    "verif": [
+      "Wiene",
+      "expressionniste"
+    ]
+  },
+  {
+    "id": "div-5-0348",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur a tourné « Nanouk l'Esquimau » en 1922, souvent cité comme le premier long documentaire ?",
+    "choix": [
+      "Robert Flaherty",
+      "Jean Rouch",
+      "Dziga Vertov",
+      "Buster Keaton"
+    ],
+    "reponse": 0,
+    "explication": "Certaines scènes étaient rejouées : pour filmer l'intérieur d'un igloo, on en construisit un sans la moitié du toit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nanouk_l'Esquimau",
+    "verif": [
+      "Flaherty"
+    ]
+  },
+  {
+    "id": "div-5-0349",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste allemand a tourné « L'Aurore » à Hollywood en 1927 ?",
+    "choix": [
+      "Fritz Lang",
+      "Ernst Lubitsch",
+      "Georg Wilhelm Pabst",
+      "Friedrich Wilhelm Murnau"
+    ],
+    "reponse": 3,
+    "explication": "Le film a été récompensé lors de la toute première cérémonie des Oscars, en 1929.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Aurore_(film,_1927)",
+    "verif": [
+      "Murnau"
+    ]
+  },
+  {
+    "id": "div-5-0350",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel film Hattie McDaniel fut-elle la première actrice noire à recevoir un Oscar ?",
+    "choix": [
+      "Autant en emporte le vent",
+      "Casablanca",
+      "La Couleur pourpre",
+      "Mirage de la vie"
+    ],
+    "reponse": 0,
+    "explication": "Lors de la cérémonie de 1940, à cause de la ségrégation, elle dut s'asseoir à une table à part.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Autant_en_emporte_le_vent_(film)",
+    "verif": [
+      "Hattie McDaniel",
+      "Oscar"
+    ]
+  },
+  {
+    "id": "div-5-0351",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de Roberto Rossellini, sorti en 1945, est l'un des actes fondateurs du néoréalisme italien ?",
+    "choix": [
+      "Riz amer",
+      "Rome, ville ouverte",
+      "Umberto D.",
+      "Les Nuits de Cabiria"
+    ],
+    "reponse": 1,
+    "explication": "Il fut tourné avec très peu de moyens, juste après la libération de la ville. Anna Magnani y joue le rôle de Pina.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rome,_ville_ouverte",
+    "verif": [
+      "Rossellini",
+      "néoréaliste"
+    ]
+  },
+  {
+    "id": "div-5-0352",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film d'Orson Welles s'ouvre sur un célèbre plan-séquence qui suit une voiture piégée à la frontière mexicaine ?",
+    "choix": [
+      "La Dame de Shanghai",
+      "Le Procès",
+      "La Soif du mal",
+      "La Splendeur des Amberson"
+    ],
+    "reponse": 2,
+    "explication": "Orson Welles y joue aussi le policier corrompu Hank Quinlan, face à Charlton Heston et Janet Leigh.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Soif_du_mal",
+    "verif": [
+      "plans-séquences",
+      "Welles"
+    ]
+  },
+  {
+    "id": "div-5-0353",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musicien a signé la musique à la guitare slide de « Paris, Texas », Palme d'or en 1984 ?",
+    "choix": [
+      "Mark Knopfler",
+      "Ry Cooder",
+      "Eric Clapton",
+      "J. J. Cale"
+    ],
+    "reponse": 1,
+    "explication": "Son thème s'inspire d'un blues de Blind Willie Johnson. Le film est réalisé par l'Allemand Wim Wenders.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paris,_Texas",
+    "verif": [
+      "Ry Cooder",
+      "Wenders"
+    ]
+  },
+  {
+    "id": "div-5-0354",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur taïwanais a signé le film d'arts martiaux « Tigre et Dragon », sorti en 2000 ?",
+    "choix": [
+      "John Woo",
+      "Ang Lee",
+      "Zhang Yimou",
+      "Hou Hsiao-hsien"
+    ],
+    "reponse": 1,
+    "explication": "Le film a remporté quatre Oscars, dont celui du meilleur film en langue étrangère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tigre_et_Dragon",
+    "verif": [
+      "Ang Lee"
+    ]
+  },
+  {
+    "id": "div-5-0355",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Princesse Mononoké » de Hayao Miyazaki, par quels animaux San a-t-elle été élevée ?",
+    "choix": [
+      "Des sangliers",
+      "Des loups",
+      "Des cerfs",
+      "Des ours"
+    ],
+    "reponse": 1,
+    "explication": "Sa mère adoptive, la déesse-louve Moro, défend la forêt contre les forges de dame Eboshi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Mononok%C3%A9",
+    "verif": [
+      "San",
+      "Moro"
+    ]
+  },
+  {
+    "id": "div-5-0356",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel réalisateur japonais a signé les films d'animation « Perfect Blue » et « Paprika » ?",
+    "reponse": "Satoshi Kon",
+    "variantes": [
+      "Kon",
+      "Kon Satoshi"
+    ],
+    "explication": "Il est mort en 2010, à 46 ans, en n'ayant achevé que quatre longs métrages et une série.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Perfect_Blue",
+    "verif": [
+      "Satoshi Kon"
+    ]
+  },
+  {
+    "id": "div-5-0357",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel opéra de Bellini est tiré l'air « Casta diva » ?",
+    "choix": [
+      "La sonnambula",
+      "I puritani",
+      "Il pirata",
+      "Norma"
+    ],
+    "reponse": 3,
+    "explication": "La prêtresse gauloise Norma y prie la Lune. Maria Callas a chanté ce rôle près de 90 fois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Norma_(op%C3%A9ra)",
+    "verif": [
+      "Casta diva"
+    ]
+  },
+  {
+    "id": "div-5-0358",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur a écrit « L'Élixir d'amour », avec l'air « Una furtiva lagrima » ?",
+    "choix": [
+      "Gaetano Donizetti",
+      "Vincenzo Bellini",
+      "Giacomo Puccini",
+      "Giuseppe Verdi"
+    ],
+    "reponse": 0,
+    "explication": "L'élixir vendu par le charlatan Dulcamara n'est en réalité que du vin de Bordeaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'elisir_d'amore",
+    "verif": [
+      "Donizetti",
+      "furtiva lagrima"
+    ]
+  },
+  {
+    "id": "div-5-0359",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel opéra de Gounod Marguerite chante-t-elle l'« Air des bijoux » ?",
+    "choix": [
+      "Faust",
+      "Roméo et Juliette",
+      "Mireille",
+      "Sapho"
+    ],
+    "reponse": 0,
+    "explication": "Dans les albums de Tintin, c'est l'air fétiche de la Castafiore : « Ah ! je ris de me voir si belle… »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Faust_(Gounod)",
+    "verif": [
+      "bijoux",
+      "Marguerite"
+    ]
+  },
+  {
+    "id": "div-5-0360",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Fidelio » est le seul opéra composé par Beethoven.",
+    "reponse": true,
+    "explication": "Leonore s'y déguise en homme, sous le nom de Fidelio, pour sauver son mari emprisonné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fidelio",
+    "verif": [
+      "unique opéra"
+    ]
+  },
+  {
+    "id": "div-5-0361",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain a rédigé le livret de « Così fan tutte », ainsi que ceux des « Noces de Figaro » et de « Don Giovanni » ?",
+    "choix": [
+      "Emanuel Schikaneder",
+      "Pietro Metastasio",
+      "Lorenzo Da Ponte",
+      "Beaumarchais"
+    ],
+    "reponse": 2,
+    "explication": "Il finit sa vie à New York, où il enseigna la littérature italienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cos%C3%AC_fan_tutte",
+    "verif": [
+      "Da Ponte"
+    ]
+  },
+  {
+    "id": "div-5-0362",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle danseuse a rendu célèbre la danse sur pointes dans « La Sylphide », en 1832 ?",
+    "choix": [
+      "Carlotta Grisi",
+      "Fanny Elssler",
+      "Anna Pavlova",
+      "Marie Taglioni"
+    ],
+    "reponse": 3,
+    "explication": "Le ballet fut créé pour elle par son père Filippo. Son costume blanc et vaporeux est l'ancêtre du tutu romantique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Sylphide",
+    "verif": [
+      "Marie Taglioni"
+    ]
+  },
+  {
+    "id": "div-5-0363",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage est le héros de « Petrouchka », le ballet de Stravinsky créé en 1911 ?",
+    "choix": [
+      "Un oiseau magique",
+      "Un soldat déserteur",
+      "Une marionnette de foire",
+      "Un jeune berger"
+    ],
+    "reponse": 2,
+    "explication": "Le pantin Petrouchka, joué à la création par Nijinski, aime la Ballerine, qui lui préfère le Maure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Petrouchka",
+    "verif": [
+      "marionnette",
+      "Nijinski"
+    ]
+  },
+  {
+    "id": "div-5-0364",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte a conçu la mosquée Süleymaniye d'Istanbul, achevée en 1557 pour Soliman le Magnifique ?",
+    "choix": [
+      "Sinan",
+      "Anthémius de Tralles",
+      "Mehmed Ağa",
+      "Davud Ağa"
+    ],
+    "reponse": 0,
+    "explication": "Architecte en chef de trois sultans, il considérait la mosquée Selimiye d'Edirne comme son chef-d'œuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_S%C3%BCleymaniye",
+    "verif": [
+      "Sinan"
+    ]
+  },
+  {
+    "id": "div-5-0365",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre flamand a représenté en 1514 « Le Prêteur et sa femme », où un petit miroir reflète une fenêtre ?",
+    "choix": [
+      "Jan van Eyck",
+      "Quentin Metsys",
+      "Hans Memling",
+      "Rogier van der Weyden"
+    ],
+    "reponse": 1,
+    "explication": "La femme se laisse distraire de son livre de prières par les pièces que pèse son mari. Le tableau est au Louvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Pr%C3%AAteur_et_sa_femme",
+    "verif": [
+      "Metsys"
+    ]
+  },
+  {
+    "id": "div-5-0366",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la bande dessinée « Krazy Kat » de George Herriman, que lance sans cesse la souris Ignatz à la tête de Krazy ?",
+    "choix": [
+      "Une brique",
+      "Un fromage",
+      "Une tarte à la crème",
+      "Un réveil"
+    ],
+    "reponse": 0,
+    "explication": "Krazy, amoureux de la souris, prend chaque brique pour une preuve d'affection.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krazy_Kat",
+    "verif": [
+      "brique",
+      "Ignatz"
+    ]
+  },
+  {
+    "id": "div-5-0367",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trio de filous de la bande dessinée, créé par Louis Forton en 1908, réunit Croquignol, Filochard et Ribouldingue ?",
+    "choix": [
+      "Les Pieds nickelés",
+      "Les Pim Pam Poum",
+      "Les Bidochon",
+      "Les Tuniques bleues"
+    ],
+    "reponse": 0,
+    "explication": "L'expression « avoir les pieds nickelés » signifiait refuser de marcher, donc de travailler.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Pieds_nickel%C3%A9s",
+    "verif": [
+      "Croquignol",
+      "Filochard"
+    ]
+  },
+  {
+    "id": "div-5-0368",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mangaka Keiji Nakazawa, auteur de « Gen d'Hiroshima », était lui-même un survivant du bombardement de la ville.",
+    "reponse": true,
+    "explication": "Il avait six ans en août 1945. Son manga fut l'un des premiers traduits en français.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gen_d'Hiroshima",
+    "verif": [
+      "Nakazawa",
+      "survivant"
+    ]
   }
 ]
