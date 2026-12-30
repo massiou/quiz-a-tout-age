@@ -6,6 +6,9 @@
 //   node scripts/verifier-sources.mjs            rapport complet
 //   node scripts/verifier-sources.mjs --strict   code de sortie 1 s'il reste des échecs
 //   node scripts/verifier-sources.mjs --fichier actualite.json   un seul fichier de src/data/
+//   node scripts/verifier-sources.mjs --nouvelles   seulement les questions ajoutées ou modifiées depuis le dernier commit
+//   node scripts/verifier-sources.mjs --nouvelles --depuis origin/main   depuis une autre référence git
+import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -89,7 +92,27 @@ const titreDe = (q) => decodeURIComponent(q.source.slice(PREFIXE.length)).replac
 
 const iFichier = process.argv.indexOf('--fichier')
 const fichiers = iFichier > 0 ? [process.argv[iFichier + 1]] : readdirSync(DATA).filter((f) => f.endsWith('.json'))
-const questions = fichiers.flatMap((f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')))
+const lire = (f) => JSON.parse(readFileSync(join(DATA, f), 'utf8'))
+const nouvellesSeulement = process.argv.includes('--nouvelles')
+const iDepuis = process.argv.indexOf('--depuis')
+const ref = iDepuis > 0 ? process.argv[iDepuis + 1] : 'HEAD'
+const git = (...args) => execFileSync('git', args, { cwd: DATA, encoding: 'utf8', maxBuffer: 1 << 28 })
+
+/** Questions d'un fichier absentes de la référence git, ou différentes de leur version d'alors. */
+function nouvelles(f) {
+  // Un fichier absent de la référence est entièrement nouveau ; toute autre erreur de git arrête le script.
+  const existait = git('ls-tree', '--name-only', ref, '--', f).trim() !== ''
+  const anciennes = new Map((existait ? JSON.parse(git('show', `${ref}:./${f}`)) : []).map((q) => [q.id, JSON.stringify(q)]))
+  return lire(f).filter((q) => anciennes.get(q.id) !== JSON.stringify(q))
+}
+const questions = fichiers.flatMap(nouvellesSeulement ? nouvelles : lire)
+if (nouvellesSeulement) {
+  console.log(`${questions.length} questions ajoutées ou modifiées depuis ${ref}`)
+  if (!questions.length && process.argv.includes('--strict')) {
+    console.error('Rien à vérifier : lancer ce contrôle avant le commit, ou indiquer --depuis <référence>.')
+    process.exit(1)
+  }
+}
 const res = { ok: [], ko: [], calcul: [], sansSource: [], aRelire: [] }
 await precharger(questions.filter((q) => q.source?.startsWith(PREFIXE)).map(titreDe))
 const file = [...questions]
