@@ -21,6 +21,7 @@ import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
 import { DefiIntro, DefiResultat } from './screens/Defi'
 import { ajouterScore, lireDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
+import { envoyerRetour } from './retours'
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { construirePartie, preparerTour, scores } from './game'
@@ -289,6 +290,7 @@ export default function App() {
       const moi = { nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }
       setDefi(ajouterScore(defi, moi))
       setMonScoreDefi(moi)
+      void envoyerRetour(defi.id, moi)
       setEcran('defi-resultat')
       return
     }
