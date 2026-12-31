@@ -314,19 +314,22 @@ export function oublierProfils(joueurIds?: string[]) {
 
 /**
  * Statistiques de jeu, pour tous les joueurs quel que soit leur âge (page admin) : le niveau, la sorte de partie et,
- * pour chaque thème, le nombre de questions et de bonnes réponses, avec le profil du joueur (numéro tiré au hasard,
- * avatar et couleur). Jamais le prénom ni l'âge. Les erreurs sont ignorées : le jeu continue.
+ * pour chaque thème, le nombre de questions et de bonnes réponses, le temps passé en secondes, avec le profil du joueur
+ * (numéro tiré au hasard, avatar et couleur). Jamais le prénom ni l'âge. Les erreurs sont ignorées : le jeu continue.
  */
 export async function envoyerStats(
   joueur: Pick<Joueur, 'id' | 'avatar' | 'couleur'>,
   niveau: Niveau,
   sorte: Sorte,
   parTheme: PartieJouee['parTheme'],
+  /** Secondes passées par ce joueur sur la partie (null : inconnu, par exemple à distance). */
+  duree: number | null = null,
 ): Promise<void> {
   const themes = detailThemes(parTheme)
   const total = themes.reduce((s, t) => s + t.total, 0)
   if (!classementActif || themes.length === 0 || total > 15) return
-  const base = { p_niveau: niveau, p_sorte: sorte, p_themes: themes }
+  const secondes = duree !== null && Number.isFinite(duree) && duree >= 1 && duree <= 7200 ? Math.round(duree) : null
+  const base = { p_niveau: niveau, p_sorte: sorte, p_themes: themes, ...(secondes ? { p_duree: secondes } : {}) }
   const profil = profilDe(joueur.id)
   try {
     await appeler('stats_envoyer', profil ? { ...base, p_profil: profil, p_avatar: joueur.avatar, p_couleur: joueur.couleur ?? null } : base)

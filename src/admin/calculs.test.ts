@@ -20,7 +20,7 @@ describe('page admin', () => {
 
   it('regroupe par niveau et par thème', () => {
     const l = [r(5, 'nba', 10, 5), r(5, 'maths', 20, 10), r(3, 'maths', 10, 10), r(1, null, 4, 4)]
-    expect(parNiveau(l)).toEqual([{ niveau: 1, questions: 4, bonnes: 4 }, { niveau: 3, questions: 10, bonnes: 10 }, { niveau: 5, questions: 30, bonnes: 15 }])
+    expect(parNiveau(l).map(({ niveau, questions, bonnes }) => ({ niveau, questions, bonnes }))).toEqual([{ niveau: 1, questions: 4, bonnes: 4 }, { niveau: 3, questions: 10, bonnes: 10 }, { niveau: 5, questions: 30, bonnes: 15 }])
     expect(parTheme(l)).toEqual([{ theme: 'maths', questions: 30, bonnes: 20 }, { theme: 'nba', questions: 10, bonnes: 5 }])
   })
 
@@ -75,5 +75,18 @@ describe('top questions', async () => {
     expect(classementQuestions(tous, 'semaine').map((l) => [l.profil.id, l.rang])).toEqual([['b', 1], ['a', 2], ['c', 2]])
     expect(classementQuestions(tous, 'mois').map((l) => l.profil.id)).toEqual(['a', 'b'])
     expect(classementQuestions(tous, 'total').map((l) => [l.profil.id, l.questions])).toEqual([['c', 200], ['a', 100], ['b', 20], ['d', 5]])
+  })
+})
+
+describe('temps passé', async () => {
+  const { duree, parQuestion, parNiveau } = await import('./calculs')
+  it('écrit les durées', () => {
+    expect([duree(0), duree(45), duree(720), duree(3900), duree(undefined)]).toEqual(['–', '45 s', '12 min', '1 h 05', '–'])
+    expect(parQuestion(100, 10)).toBe('10 s/question')
+    expect(parQuestion(0, 10)).toBe('–')
+  })
+  it('additionne le temps par niveau', () => {
+    const l = [{ niveau: 2, theme: 'maths', joueurs: 1, parties: 1, questions: 6, bonnes: 3, duree: 60, questions_minutees: 6 }, { niveau: 2, theme: 'nature', joueurs: 1, parties: 1, questions: 4, bonnes: 2 }]
+    expect(parNiveau(l)).toEqual([{ niveau: 2, questions: 10, bonnes: 5, duree: 60, minutees: 6 }])
   })
 })

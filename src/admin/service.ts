@@ -195,6 +195,8 @@ export interface Resume {
   tous_depuis?: string | null
   profils?: number
   profils_actifs_semaine?: number
+  tous_duree_semaine?: number
+  tous_questions_minutees_semaine?: number
 }
 export interface Profil {
   id: string
@@ -209,12 +211,17 @@ export interface Profil {
   parties_mois: number
   questions_mois: number
   bonnes_mois: number
+  /** Secondes jouées (0 si inconnues). */
+  duree_semaine?: number
+  duree_mois?: number
+  duree?: number
   parties: number
   questions: number
   bonnes: number
 }
-export interface Jour { jour: string; parties: number; joueurs: number; questions: number; bonnes: number }
-export interface Reussite { niveau: number; theme: string | null; joueurs: number; parties: number; questions: number; bonnes: number }
+/** duree : secondes jouées ; questions_minutees : questions dont la durée est connue (0 avant la mesure du temps). */
+export interface Jour { jour: string; parties: number; joueurs: number; questions: number; bonnes: number; duree?: number; questions_minutees?: number }
+export interface Reussite { niveau: number; theme: string | null; joueurs: number; parties: number; questions: number; bonnes: number; duree?: number; questions_minutees?: number }
 export interface JoueurAdmin {
   id: string
   pseudo: string
@@ -235,7 +242,7 @@ export interface Banni { id: string; pseudo: string; banni_le: string }
 /** PostgREST renvoie les bigint comme des nombres ; on force quand même la conversion (au cas où ce sont des chaînes). */
 export function nombres<T extends object>(ligne: T, champs: (keyof T)[]): T {
   const copie = { ...ligne }
-  for (const c of champs) copie[c] = Number(copie[c]) as T[keyof T]
+  for (const c of champs) if (copie[c] !== undefined && copie[c] !== null) copie[c] = Number(copie[c]) as T[keyof T]
   return copie
 }
 
@@ -243,10 +250,12 @@ export const admin = {
   ok: () => rpc<boolean>('admin_ok'),
   resume: () => rpc<Resume>('admin_resume'),
   parJour: (jours = 28) =>
-    rpc<Jour[]>('admin_par_jour', { p_jours: jours }).then((l) => l.map((j) => nombres(j, ['parties', 'joueurs', 'questions', 'bonnes']))),
+    rpc<Jour[]>('admin_par_jour', { p_jours: jours }).then((l) =>
+      l.map((j) => nombres(j, ['parties', 'joueurs', 'questions', 'bonnes', 'duree', 'questions_minutees'])),
+    ),
   reussite: (semaines = 8) =>
     rpc<Reussite[]>('admin_reussite', { p_semaines: semaines }).then((l) =>
-      l.map((r) => nombres(r, ['niveau', 'joueurs', 'parties', 'questions', 'bonnes'])),
+      l.map((r) => nombres(r, ['niveau', 'joueurs', 'parties', 'questions', 'bonnes', 'duree', 'questions_minutees'])),
     ),
   joueurs: () =>
     rpc<JoueurAdmin[]>('admin_joueurs').then((l) =>
@@ -256,7 +265,10 @@ export const admin = {
   profils: () =>
     rpc<Profil[]>('admin_profils').then((l) =>
       l.map((p) =>
-        nombres(p, ['niveau', 'parties_semaine', 'questions_semaine', 'bonnes_semaine', 'parties_mois', 'questions_mois', 'bonnes_mois', 'parties', 'questions', 'bonnes']),
+        nombres(p, [
+          'niveau', 'parties_semaine', 'questions_semaine', 'bonnes_semaine', 'parties_mois', 'questions_mois', 'bonnes_mois', 'parties', 'questions', 'bonnes',
+          'duree_semaine', 'duree_mois', 'duree',
+        ]),
       ),
     ),
   supprimerProfil: (id: string) => rpc<boolean>('admin_supprimer_profil', { p_id: id }),

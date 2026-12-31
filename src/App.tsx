@@ -133,7 +133,10 @@ export default function App() {
   const avantQuotidien = useRef<R | null>(null)
   /** Médailles de chaque joueur au début de la partie : le défi du jour avance à chaque réponse, le gain s'annonce à la fin. */
   const medaillesDebut = useRef<Record<string, number>>({})
+  /** Début de la partie sur cet appareil, pour le temps passé (statistiques de jeu). null pour une partie à distance. */
+  const debutPartie = useRef<number | null>(null)
   function noterMedailles(groupe: Joueur[]) {
+    debutPartie.current = Date.now()
     medaillesDebut.current = Object.fromEntries(groupe.map(j => [j.id, chargerProgression(j.id).quotidien?.medailles ?? 0]))
   }
   function retourAccueil() {
@@ -158,6 +161,7 @@ export default function App() {
     setSelection([j.id])
     setParcours('revision')
     setPartieId(n => n + 1)
+    debutPartie.current = Date.now()
     setEcran('jeu')
   }
   function lancerQuotidien(joueur: Joueur) {
@@ -259,10 +263,15 @@ export default function App() {
     // Toutes les parties comptent au classement de la semaine, défis compris.
     // Statistiques de jeu : chaque joueur, tous âges, sous un numéro de profil (jamais le prénom).
     const sorte = parcours === 'defi' ? 'defi' : parcours === 'enligne' ? 'distance' : mode
+    // Temps passé : la durée de la partie, partagée entre les joueurs selon leur nombre de questions (on se passe l'appareil).
+    const duree = parcours !== 'enligne' && debutPartie.current ? (Date.now() - debutPartie.current) / 1000 : null
+    debutPartie.current = null
+    const questions = parties.reduce((n, p) => n + p.total, 0)
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
       if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total, p.parTheme)
-      void envoyerStats(j ?? { id: p.joueurId, avatar: '❓' }, p.niveau, sorte, p.parTheme)
+      const part = duree && questions ? Math.round((duree * p.total) / questions) : null
+      void envoyerStats(j ?? { id: p.joueurId, avatar: '❓' }, p.niveau, sorte, p.parTheme, part)
     }
   }
   function terminer(rs: Reponse[]) {

@@ -86,7 +86,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
         <Bloc titre="Statistiques de jeu">
           <p>
             À la fin de chaque partie, pour chaque joueur quel que soit son âge, le jeu envoie le niveau, la sorte de partie (en famille,
-            solo, défi, à distance) et, pour chaque thème, le nombre de questions et de bonnes réponses, avec un numéro de profil tiré au
+            solo, défi, à distance) et, pour chaque thème, le nombre de questions et de bonnes réponses, le temps passé sur la partie, avec un numéro de profil tiré au
             hasard sur cet appareil, l'avatar et sa couleur. Jamais le prénom, l'âge, ni les questions elles-mêmes, et ce numéro n'a aucun
             lien avec le classement. Elles servent au créateur du jeu à voir quels niveaux et thèmes sont joués, lesquels sont trop durs,
             et combien de questions chaque profil a répondu. Gardées un an chez Supabase. Supprimer un joueur, ou Tout effacer dans

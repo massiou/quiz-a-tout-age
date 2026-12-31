@@ -47,6 +47,9 @@ begin
     'tous_parties_semaine', (select count(distinct partie) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
     'tous_questions_semaine', (select coalesce(sum(total), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
     'tous_bonnes_semaine', (select coalesce(sum(bonnes), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
+    -- Temps passé (secondes) et questions dont la durée est connue (les parties d'avant la mesure n'en ont pas).
+    'tous_duree_semaine', (select coalesce(sum(duree), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
+    'tous_questions_minutees_semaine', (select coalesce(sum(total) filter (where duree is not null), 0) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi),
     'tous_depuis', (select min(jouee_le) from public.stats_parties),
     'profils', (select count(*) from public.stats_profils),
     'profils_actifs_semaine', (select count(distinct profil) from public.stats_parties where (jouee_le at time zone 'Europe/Paris')::date >= lundi)
@@ -58,7 +61,7 @@ end $$;
 -- joueurs : joueurs du classement (16 ans et plus) ce jour-là, les seuls qu'on peut distinguer.
 drop function if exists public.admin_par_jour(int);
 create or replace function public.admin_par_jour(p_jours int default 28)
-returns table (jour date, parties bigint, joueurs bigint, questions bigint, bonnes bigint)
+returns table (jour date, parties bigint, joueurs bigint, questions bigint, bonnes bigint, duree bigint, questions_minutees bigint)
 language plpgsql stable security definer set search_path = '' as $$
 declare
   debut timestamptz := now() - make_interval(days => least(greatest(p_jours, 1), 366));
@@ -67,25 +70,29 @@ begin
   return query
     with s as (
       select (p.jouee_le at time zone 'Europe/Paris')::date as jour, count(distinct p.partie) as parties,
-             sum(p.total)::bigint as questions, sum(p.bonnes)::bigint as bonnes
+             sum(p.total)::bigint as questions, sum(p.bonnes)::bigint as bonnes,
+             coalesce(sum(p.duree), 0)::bigint as duree, coalesce(sum(p.total) filter (where p.duree is not null), 0)::bigint as minutees
       from public.stats_parties p where p.jouee_le > debut group by 1
     ), c as (
       select (p.jouee_le at time zone 'Europe/Paris')::date as jour, count(distinct p.joueur) as joueurs
       from public.classement_parties p where p.jouee_le > debut group by 1
     )
-    select coalesce(s.jour, c.jour), coalesce(s.parties, 0), coalesce(c.joueurs, 0), coalesce(s.questions, 0), coalesce(s.bonnes, 0)
+    select coalesce(s.jour, c.jour), coalesce(s.parties, 0), coalesce(c.joueurs, 0), coalesce(s.questions, 0), coalesce(s.bonnes, 0),
+           coalesce(s.duree, 0), coalesce(s.minutees, 0)
     from s full join c on c.jour = s.jour order by 1;
 end $$;
 
 -- Réussite par niveau et par thème, tous joueurs (statistiques anonymes), sur les p_semaines dernières semaines (52 au plus).
 -- La semaine en cours compte depuis lundi (heure de Paris). joueurs : parties distinctes (le nombre de joueurs n'est pas connu).
+drop function if exists public.admin_reussite(int);
 create or replace function public.admin_reussite(p_semaines int default 8)
-returns table (niveau smallint, theme text, joueurs bigint, parties bigint, questions bigint, bonnes bigint)
+returns table (niveau smallint, theme text, joueurs bigint, parties bigint, questions bigint, bonnes bigint, duree bigint, questions_minutees bigint)
 language plpgsql stable security definer set search_path = '' as $$
 begin
   perform public.admin_verifier();
   return query
-    select p.niveau, p.theme, count(distinct p.partie), count(distinct p.partie), sum(p.total)::bigint, sum(p.bonnes)::bigint
+    select p.niveau, p.theme, count(distinct p.partie), count(distinct p.partie), sum(p.total)::bigint, sum(p.bonnes)::bigint,
+           coalesce(sum(p.duree), 0)::bigint, coalesce(sum(p.total) filter (where p.duree is not null), 0)::bigint
     from public.stats_parties p
     where (p.jouee_le at time zone 'Europe/Paris')::date >= public.classement_lundi() - 7 * (least(greatest(p_semaines, 1), 52) - 1)
     group by 1, 2 order by 1, 2;
@@ -171,7 +178,8 @@ drop function if exists public.admin_profils();
 create or replace function public.admin_profils()
 returns table (id uuid, avatar text, couleur text, niveau smallint, cree_le timestamptz, vu_le timestamptz,
                parties_semaine bigint, questions_semaine bigint, bonnes_semaine bigint,
-               parties_mois bigint, questions_mois bigint, bonnes_mois bigint, parties bigint, questions bigint, bonnes bigint)
+               parties_mois bigint, questions_mois bigint, bonnes_mois bigint, parties bigint, questions bigint, bonnes bigint,
+               duree_semaine bigint, duree_mois bigint, duree bigint)
 language plpgsql stable security definer set search_path = '' as $$
 declare
   lundi date := public.classement_lundi();
@@ -186,7 +194,10 @@ begin
            count(distinct p.partie) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier),
            coalesce(sum(p.total) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier), 0)::bigint,
            coalesce(sum(p.bonnes) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier), 0)::bigint,
-           count(distinct p.partie), coalesce(sum(p.total), 0)::bigint, coalesce(sum(p.bonnes), 0)::bigint
+           count(distinct p.partie), coalesce(sum(p.total), 0)::bigint, coalesce(sum(p.bonnes), 0)::bigint,
+           coalesce(sum(p.duree) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= lundi), 0)::bigint,
+           coalesce(sum(p.duree) filter (where (p.jouee_le at time zone 'Europe/Paris')::date >= premier), 0)::bigint,
+           coalesce(sum(p.duree), 0)::bigint
     from public.stats_profils f left join public.stats_parties p on p.profil = f.id
     group by f.id order by f.vu_le desc
     limit 5000;
