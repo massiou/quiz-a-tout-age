@@ -142,7 +142,10 @@ Sans la variable, rien n'est envoyé et la page Confidentialité dit toujours qu
 - **Partie à distance** (« 📱 Jouer à distance ») : chacun joue sur son téléphone, où qu'il soit. Un joueur crée la partie et envoie le lien ou le code à 6 lettres, puis accepte chaque joueur ; à chaque manche, tout le monde répond en même temps à une question de son niveau, et les joueurs du même niveau ont la même question (mêmes choix, dans le même ordre). Un joueur dont la connexion coupe peut revenir (en rouvrant le lien) et garde ses points.
 - **Défi par lien** (« ⚔️ Défier un proche », en fin de partie solo) : envoie la même série de 10 questions avec ton score. Celui qui relève le défi joue les mêmes questions, voit le classement et peut renvoyer le lien avec son score à son tour.
 
-Le défi tient entièrement dans le lien : aucun serveur. Le lien est court (`#d=…`, une centaine de caractères) car chaque question y est réduite à une empreinte de 3 octets ; les anciens liens (`#defi=…`) marchent toujours. La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
+Le défi tient entièrement dans le lien : aucun serveur. Le lien est court (`#d=…`, une centaine de caractères) car chaque question y est réduite à une empreinte de 3 octets ; les anciens liens (`#defi=…`) marchent toujours.
+
+**Résultat du défi** : si Supabase est configuré, celui qui a envoyé le lien voit sur l'accueil, à l'ouverture du jeu, l'avatar et le score de ceux qui l'ont terminé (`src/retours.ts`). Mise en route : *SQL Editor › New query*, coller `supabase/defis.sql`, puis *Run*. Le service garde ces résultats 7 jours, sans prénom ; seul l'appareil qui a envoyé le lien a le jeton pour les lire (`quiz.defis`). Un tricheur peut envoyer un faux score. Sans ce script, le défi marche, mais sans retour.
+ La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
 
 ### Relais TURN (indispensable entre deux réseaux différents)
 
@@ -218,6 +221,6 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 ## Choix par défaut pris pour le MVP
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
-- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores) et pour le classement (nom ou pseudo, avatar, niveau et bonnes réponses).
+- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores), pour le résultat d'un défi (avatar et score) et pour le classement (nom ou pseudo, avatar, niveau et bonnes réponses).
 - Questions rédigées par Claude et vérifiées dans Wikipédia ; une relecture humaine reste conseillée rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

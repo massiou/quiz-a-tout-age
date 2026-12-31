@@ -25,6 +25,8 @@ export interface Defi {
    * (ou vient d'une ancienne version sans signature). Jamais mis dans le lien.
    */
   scoresRetires?: boolean
+  /** Numéro qui permet de renvoyer son résultat à l'expéditeur (voir src/retours.ts). Lien court seulement. */
+  id?: string
 }
 
 const MAX_SCORES = 12
@@ -96,12 +98,13 @@ export function decoderDefi(code: string): Defi | null {
 }
 
 /**
- * Code court (#d=…), en octets : réglages, nombre de questions, empreinte de chaque question (3 octets),
+ * Code court (#d=…), en octets : réglages, nombre de questions, numéro du défi (9 octets, facultatif), empreinte de chaque question (3 octets),
  * puis pour chaque score l'avatar, le nom (précédés de leur longueur), les points et le total, et enfin la signature.
  * Ne pas changer ce format ni `empreinte` : les liens déjà envoyés ne marcheraient plus.
  */
 const OCTETS_EMPREINTE = 3
 const OCTETS_SIGNATURE = 6
+const OCTETS_NUMERO = 9
 
 /** Empreinte d'une question : FNV-1a sur 32 bits, repliée sur 24. */
 export function empreinte(id: string): string {
@@ -123,7 +126,9 @@ export function encoderDefiCourt(defi: Defi, banque: readonly Question[] = banqu
   }
   if (ids.some((id) => ambigu(id, empreinte(id))) || banque.some((q) => ambigu(q.id, empreinte(q.id)))) return null
 
-  const octets = [niveau | (chrono ? 8 : 0) | (bonus ? 16 : 0), ids.length]
+  const numero = defi.id ? octetsDepuisBase64Url(defi.id) : []
+  if (defi.id && numero.length !== OCTETS_NUMERO) return null
+  const octets = [niveau | (chrono ? 8 : 0) | (bonus ? 16 : 0) | (defi.id ? 32 : 0), ids.length, ...numero]
   for (const id of ids) {
     const n = parseInt(empreinte(id).slice(1), 16)
     octets.push(n >>> 16, (n >>> 8) & 255, n & 255)
@@ -155,6 +160,7 @@ export function decoderDefiCourt(code: string): Defi | null {
     }
     const lireTexte = () => new TextDecoder('utf-8', { fatal: true }).decode(lire(lire(1)[0]))
     const [reglages, nb] = lire(2)
+    const id = reglages & 32 ? octetsVersBase64Url(lire(OCTETS_NUMERO)) : null
     const ids = Array.from({ length: nb }, () => `~${Array.from(lire(OCTETS_EMPREINTE), (o) => o.toString(16).padStart(2, '0')).join('')}`)
     const scores: ScoreDefi[] = []
     while (i < contenu.length) {
@@ -163,7 +169,8 @@ export function decoderDefiCourt(code: string): Defi | null {
       const [points, total] = lire(2)
       scores.push({ nom, avatar, points, total })
     }
-    return verifierDefi({ v: 1, niveau: reglages & 7, ids, chrono: !!(reglages & 8), bonus: !!(reglages & 16), scores }, signe)
+    const defi = verifierDefi({ v: 1, niveau: reglages & 7, ids, chrono: !!(reglages & 8), bonus: !!(reglages & 16), scores }, signe)
+    return defi && signe && id ? { ...defi, id } : defi
   } catch {
     return null
   }

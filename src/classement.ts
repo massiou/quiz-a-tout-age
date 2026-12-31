@@ -130,7 +130,7 @@ export function pointsClassement(bonnes: number, total: number): { bonnes: numbe
   return { bonnes, total }
 }
 
-async function appeler<T>(fonction: string, corps: Record<string, unknown>): Promise<T> {
+export async function appeler<T>(fonction: string, corps: Record<string, unknown>): Promise<T> {
   if (!SERVICE || !CLE) throw new Error('classement non configuré')
   const r = await fetch(`${SERVICE}/rest/v1/rpc/${fonction}`, {
     method: 'POST',

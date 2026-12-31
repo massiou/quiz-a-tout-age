@@ -105,7 +105,7 @@ export function Fin({ revision, joueurs, reponses, tours, record, gains, defi, o
       <div className="flex justify-end"><BoutonSon /></div>
       <div className="mt-auto flex flex-col gap-3 lg:flex-row lg:justify-center lg:gap-4 lg:[&>*]:min-w-64">
         {defi && defi.scores[0] && (
-          <BoutonPartageDefi defi={defi} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
+          <BoutonPartageDefi defi={defi} moi={defi.scores[0]} texte={texteDefi(defi.scores[0], defi.niveau)}>⚔️ Défier un proche</BoutonPartageDefi>
         )}
         {!revision && <Bouton variante={defi ? 'secondaire' : 'principal'} onClick={onRejouer}>🔁 Rejouer</Bouton>}
         <Bouton variante="secondaire" onClick={onAccueil}>Accueil</Bouton>

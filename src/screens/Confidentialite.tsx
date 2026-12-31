@@ -49,8 +49,15 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       <Bloc titre="Défi par lien">
         <p>
           Le lien de défi contient les questions, et le pseudo, l'avatar et le score de chaque joueur qui l'a relevé. Toute personne qui reçoit
-          le lien les voit. Rien d'autre n'y est mis.
+          le lien les voit. {classementActif ? "S'y ajoute un numéro tiré au hasard, qui sert à renvoyer le résultat." : "Rien d'autre n'y est mis."}
         </p>
+        {classementActif && (
+          <p>
+            Quand quelqu'un termine le défi, quel que soit son âge, son avatar et son score sont envoyés à Supabase, pour que la personne qui a
+            envoyé le lien les voie en ouvrant le jeu. Jamais le prénom, l'âge ni les questions. Seul l'appareil qui a envoyé le lien peut
+            les lire, et ils sont effacés après 7 jours. Comme pour tout service en ligne, l'hébergeur voit l'adresse IP de l'appareil.
+          </p>
+        )}
       </Bloc>
 
       <Bloc titre="Hébergement">
@@ -100,7 +107,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
           <p>
             Le classement est réservé aux joueurs de 16 ans et plus (selon l'âge indiqué, ou le niveau 5 « 16 ans et + » si l'âge ne
             l'est pas). Ils y apparaissent dès leur première partie, sous leur nom (ou le pseudo choisi dans l'espace parents).
-            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes, à part les statistiques de jeu ci-dessus.
+            Le classement est visible par tous les joueurs du site, niveau par niveau. Rien n'est envoyé pour les plus jeunes, à part les statistiques de jeu et les résultats de défi décrits ci-dessus.
           </p>
           <ul className="list-disc pl-5">
             <li>

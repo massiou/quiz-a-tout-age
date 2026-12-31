@@ -9,6 +9,7 @@ import { Logo } from '../ui/Logo'
 import { useEffect, useState } from 'react'
 import { lireChiffres, type Chiffres } from '../stats'
 import { classementActif } from '../classement'
+import { RetoursDefi } from './Defi'
 
 export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onRejouer, onSurvie, onDistance, onAller }: {
   banque: Question[]
@@ -60,6 +61,7 @@ export function Accueil({ banque, joueurs, onReviser, onQuotidien, onJouer, onRe
           </div>
         </div>
         <div className="flex w-full flex-col items-center gap-8 lg:rounded-3xl lg:bg-white/60 lg:p-8 lg:shadow-sm">
+          <RetoursDefi />
           <div className="flex w-full max-w-sm flex-col gap-4 lg:max-w-none">
             {groupe.length > 0 && (
               <Bouton onClick={() => onRejouer(groupe, mode)}>

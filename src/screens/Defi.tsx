@@ -1,24 +1,29 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { NIVEAUX } from '../themes'
 import { classementDefi, lienDefi, partagerLien, texteDefi, type Defi, type ScoreDefi } from '../defi'
+import { lireRetours, marquerVus, retenirDefi, retoursActifs, type Retour } from '../retours'
 
 const MEDAILLES = ['🥇', '🥈', '🥉']
 
 /** Bouton qui envoie un lien de défi (menu de partage du téléphone, ou copie). */
-export function BoutonPartageDefi({ defi, texte, children, variante = 'principal' }: {
+export function BoutonPartageDefi({ defi, moi, texte, children, variante = 'principal' }: {
   defi: Defi
+  /** Score de celui qui envoie : il recevra le résultat de ceux qui ouvrent son lien. */
+  moi: ScoreDefi
   texte: string
   children: React.ReactNode
   variante?: 'principal' | 'secondaire'
 }) {
   const [message, setMessage] = useState<string | null>(null)
+  const numero = useRef<string | undefined>(undefined)
   return (
     <div className="flex flex-col gap-2">
       <Bouton
         variante={variante}
         onClick={async () => {
-          const url = lienDefi(defi)
+          if (retoursActifs) numero.current ??= retenirDefi(moi)
+          const url = lienDefi({ ...defi, id: numero.current })
           const r = await partagerLien(url, texte)
           setMessage(r === 'copie' ? 'Lien copié ! Colle-le dans un message.' : r === 'echec' ? url : null)
         }}
@@ -46,6 +51,44 @@ function Classement({ scores, moi }: { scores: ScoreDefi[]; moi?: string }) {
         )
       })}
     </ul>
+  )
+}
+
+/** Sur l'accueil : les nouveaux résultats de ceux qui ont relevé mes défis. */
+export function RetoursDefi() {
+  const [retours, setRetours] = useState<Retour[]>([])
+  useEffect(() => {
+    let actif = true
+    const lire = () => {
+      if (document.visibilityState === 'visible') void lireRetours().then((r) => actif && r.length > 0 && setRetours(r))
+    }
+    lire()
+    document.addEventListener('visibilitychange', lire)
+    return () => {
+      actif = false
+      document.removeEventListener('visibilitychange', lire)
+    }
+  }, [])
+  if (!retours.length) return null
+  return (
+    <section role="status" className="w-full max-w-sm rounded-3xl bg-amber-100 p-4 text-left lg:max-w-none">
+      <h2 className="text-xl font-black">⚔️ {retours.length > 1 ? 'Tes défis ont été relevés !' : 'Ton défi a été relevé !'}</h2>
+      <ul className="mt-2 flex max-h-60 flex-col gap-2 overflow-y-auto">
+        {retours.map((r) => (
+          <li key={r.numero} className="flex items-center gap-3 rounded-2xl bg-white p-2 px-3">
+            <span className="text-3xl">{r.avatar}</span>
+            <span className="flex-1 text-xl font-black">{r.points}/{r.total}</span>
+            <span className="text-sm font-bold text-indigo-900/70">Toi {r.moi.avatar} {r.moi.points}/{r.moi.total}</span>
+          </li>
+        ))}
+      </ul>
+      <button
+        className="mt-3 min-h-11 w-full rounded-xl bg-indigo-700 px-3 font-bold text-white hover:bg-indigo-800"
+        onClick={() => { marquerVus(Math.max(...retours.map((r) => r.numero))); setRetours([]) }}
+      >
+        Vu !
+      </button>
+    </section>
   )
 }
 
@@ -81,7 +124,12 @@ export function DefiIntro({ defi, jouables, onRelever, onAccueil }: {
       )}
       <div className="mt-auto flex flex-col gap-3">
         {jouables > 0 ? (
-          <Bouton onClick={onRelever}>💪 Relever le défi</Bouton>
+          <>
+            {defi.id && retoursActifs && (
+              <p className="text-center text-sm text-indigo-900/70">À la fin, ton avatar et ton score, sans ton prénom, seront montrés à la personne qui te défie.</p>
+            )}
+            <Bouton onClick={onRelever}>💪 Relever le défi</Bouton>
+          </>
         ) : (
           <p className="rounded-2xl bg-red-100 p-4 font-bold">Les questions de ce défi ne sont pas disponibles sur cet appareil. Mets l'application à jour et réessaie.</p>
         )}
@@ -110,7 +158,7 @@ export function DefiResultat({ defi, moi, onAccueil }: {
       </div>
       <Classement scores={defi.scores} moi={moi.nom} />
       <div className="mt-auto flex flex-col gap-3">
-        <BoutonPartageDefi defi={defi} texte={texteDefi(moi, defi.niveau)}>📤 Envoyer mon score</BoutonPartageDefi>
+        <BoutonPartageDefi defi={defi} moi={moi} texte={texteDefi(moi, defi.niveau)}>📤 Envoyer mon score</BoutonPartageDefi>
         <Bouton variante="secondaire" onClick={onAccueil}>Accueil</Bouton>
       </div>
     </Ecran>
