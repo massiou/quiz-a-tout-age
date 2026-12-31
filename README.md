@@ -53,6 +53,14 @@ Mise en route (une fois) :
 - Chaque réponse est vérifiée dans l'article Wikipédia cité (`npm run verifier`), y compris les statistiques. Les questions n'ont pas encore été relues par un humain.
 - Les joueurs qui avaient coché tous les thèmes retrouvent NBA coché ; les autres gardent leur sélection.
 
+## Thème Cuisine (16 ans et plus)
+
+- Nouveau thème **🍳 Cuisine** : 230 questions, **toutes de niveau 5**, réservé au niveau 5 comme NBA et Musique classique (`niveauMin` dans `src/themes.ts`). Elles sont écrites pour des adultes, sans être toutes difficiles.
+- Sauces, techniques et ustensiles, plats des régions de France et du monde, pâtisserie, fromages, épices, boissons, grands chefs et histoire de la gastronomie.
+- 213 QCM, 8 vrai/faux, 9 réponses à taper.
+- La réponse, ou un mot clé du sujet, est retrouvée automatiquement dans l'article Wikipédia cité (`npm run verifier`). Les questions n'ont pas encore été relues par un humain.
+- Les joueurs qui avaient coché tous les thèmes retrouvent Cuisine coché ; les autres gardent leur sélection.
+
 ## Thème Musique classique (16 ans et plus)
 
 - Nouveau thème **🎻 Musique classique** : 100 questions, **toutes de niveau 5**, réservé au niveau 5 comme NBA (`niveauMin` dans `src/themes.ts`).

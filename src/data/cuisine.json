@@ -1,0 +1,4688 @@
+[
+  {
+    "id": "cui-5-0001",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se compose une sauce béchamel ?",
+    "choix": [
+      "De jaunes d'œufs et de beurre",
+      "D'un roux brun et de bouillon",
+      "De crème et de fromage râpé",
+      "D'un roux blanc et de lait"
+    ],
+    "reponse": 3,
+    "explication": "Avec du fromage et des jaunes d'œufs, la béchamel devient une sauce Mornay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_béchamel",
+    "verif": [
+      "roux",
+      "lait"
+    ]
+  },
+  {
+    "id": "cui-5-0002",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sauce obtient-on en ajoutant du fromage râpé à une béchamel ?",
+    "choix": [
+      "La sauce Soubise",
+      "La sauce suprême",
+      "La sauce Nantua",
+      "La sauce Mornay"
+    ],
+    "reponse": 3,
+    "explication": "Elle sert à gratiner les œufs, les légumes ou les croque-monsieur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_Mornay",
+    "verif": [
+      "béchamel",
+      "fromage"
+    ]
+  },
+  {
+    "id": "cui-5-0003",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle herbe aromatique donne son parfum à la sauce béarnaise ?",
+    "choix": [
+      "L'aneth",
+      "Le romarin",
+      "La sauge",
+      "L'estragon"
+    ],
+    "reponse": 3,
+    "explication": "Cette sauce chaude au beurre et aux jaunes d'œufs accompagne souvent la viande grillée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_béarnaise",
+    "verif": [
+      "estragon"
+    ]
+  },
+  {
+    "id": "cui-5-0004",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sauce nappe traditionnellement les œufs Bénédicte ?",
+    "choix": [
+      "La sauce hollandaise",
+      "La sauce ravigote",
+      "La sauce gribiche",
+      "La sauce béchamel"
+    ],
+    "reponse": 0,
+    "explication": "C'est une émulsion chaude de beurre et de jaunes d'œufs, relevée de citron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_hollandaise",
+    "verif": [
+      "Bénédicte"
+    ]
+  },
+  {
+    "id": "cui-5-0005",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient de la mayonnaise permet à l'huile et à l'eau de rester mélangées ?",
+    "choix": [
+      "Le jaune d'œuf",
+      "Le sel",
+      "Le vinaigre",
+      "Le poivre"
+    ],
+    "reponse": 0,
+    "explication": "La lécithine du jaune est un émulsifiant : elle enrobe les gouttelettes d'huile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Émulsion",
+    "verif": [
+      "lécithine du jaune"
+    ]
+  },
+  {
+    "id": "cui-5-0006",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient sert de base à la sauce gribiche, à la place du jaune d'œuf cru de la mayonnaise ?",
+    "choix": [
+      "La pomme de terre",
+      "La crème fraîche",
+      "Le jaune d'œuf dur",
+      "La mie de pain"
+    ],
+    "reponse": 2,
+    "explication": "On y ajoute câpres, cornichons et herbes. Elle accompagne bien la tête de veau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_gribiche",
+    "verif": [
+      "dur",
+      "câpres"
+    ]
+  },
+  {
+    "id": "cui-5-0007",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville le beurre blanc, servi avec le poisson, est-il une spécialité ?",
+    "choix": [
+      "Marseille",
+      "Nantes",
+      "Strasbourg",
+      "Lyon"
+    ],
+    "reponse": 1,
+    "explication": "La recette est attribuée à la cuisinière Clémence Lefeuvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beurre_blanc",
+    "verif": [
+      "nantais",
+      "Lefeuvre"
+    ]
+  },
+  {
+    "id": "cui-5-0008",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville italienne le pesto au basilic est-il originaire ?",
+    "choix": [
+      "Venise",
+      "Bologne",
+      "Gênes",
+      "Naples"
+    ],
+    "reponse": 2,
+    "explication": "Le nom vient d'un verbe qui veut dire « piler » : on l'écrase au mortier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pesto",
+    "verif": [
+      "Gênes",
+      "basilic"
+    ]
+  },
+  {
+    "id": "cui-5-0009",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit est l'ingrédient principal du guacamole ?",
+    "choix": [
+      "Le citron vert",
+      "La mangue",
+      "La papaye",
+      "L'avocat"
+    ],
+    "reponse": 3,
+    "explication": "Le mot vient du nahuatl, la langue des Aztèques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guacamole",
+    "verif": [
+      "avocat",
+      "nahuatl"
+    ]
+  },
+  {
+    "id": "cui-5-0010",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sont les deux ingrédients principaux du tzatziki grec ?",
+    "choix": [
+      "La feta et la tomate",
+      "Le pois chiche et le sésame",
+      "Le yaourt et le concombre",
+      "L'aubergine et le citron"
+    ],
+    "reponse": 2,
+    "explication": "On y ajoute de l'ail et de l'huile d'olive.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tzatzíki",
+    "verif": [
+      "yaourt",
+      "concombre"
+    ]
+  },
+  {
+    "id": "cui-5-0011",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle purée mélange-t-on les pois chiches pour préparer le houmous ?",
+    "choix": [
+      "Le tahini, une purée de sésame",
+      "Le miso, une pâte de soja",
+      "Le pesto, une purée de basilic",
+      "Le harissa, une purée de piment"
+    ],
+    "reponse": 0,
+    "explication": "En arabe, « houmous » signifie tout simplement « pois chiche ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Houmous",
+    "verif": [
+      "pois chiche",
+      "sésame"
+    ]
+  },
+  {
+    "id": "cui-5-0012",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel légume est la base du baba ganousch, ou caviar libanais ?",
+    "choix": [
+      "L'aubergine",
+      "La betterave",
+      "La courgette",
+      "Le poivron"
+    ],
+    "reponse": 0,
+    "explication": "On la fait griller avant de l'écraser, ce qui lui donne un goût fumé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baba_ganousch",
+    "verif": [
+      "aubergine"
+    ]
+  },
+  {
+    "id": "cui-5-0013",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel mot provençal la tapenade tire-t-elle son nom ?",
+    "choix": [
+      "Du mot qui désigne l'anchois",
+      "Du mot qui désigne la câpre",
+      "Du mot qui désigne l'olive",
+      "Du mot qui désigne l'ail"
+    ],
+    "reponse": 1,
+    "explication": "« Tapeno » veut dire câpre, même si l'olive domine dans la recette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tapenade",
+    "verif": [
+      "câpre",
+      "provençal"
+    ]
+  },
+  {
+    "id": "cui-5-0014",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Outre l'huile d'olive, quel ingrédient a donné son nom à l'aïoli ?",
+    "choix": [
+      "L'aneth",
+      "L'amande",
+      "L'anis",
+      "L'ail"
+    ],
+    "reponse": 3,
+    "explication": "« Aïoli » réunit les mots provençaux pour ail et huile. Le nom désigne aussi le plat de morue et de légumes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aïoli",
+    "verif": [
+      "ail",
+      "huile"
+    ]
+  },
+  {
+    "id": "cui-5-0015",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle céréale entre, avec le soja, dans la fabrication de nombreuses sauces soja japonaises ?",
+    "choix": [
+      "Le blé",
+      "L'avoine",
+      "Le seigle",
+      "Le maïs"
+    ],
+    "reponse": 0,
+    "explication": "C'est pourquoi une personne qui évite le gluten doit lire l'étiquette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_soja",
+    "verif": [
+      "blé",
+      "soja"
+    ]
+  },
+  {
+    "id": "cui-5-0016",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À partir de quoi fabrique-t-on le nuoc-mâm vietnamien ?",
+    "choix": [
+      "De soja fermenté dans le sel",
+      "De champignons séchés",
+      "De poisson fermenté dans le sel",
+      "De crevettes grillées"
+    ],
+    "reponse": 2,
+    "explication": "Les Romains utilisaient une sauce comparable, le garum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nuoc-mâm",
+    "verif": [
+      "poisson",
+      "sel"
+    ]
+  },
+  {
+    "id": "cui-5-0017",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sauce à base de poisson fermenté les Romains mettaient-ils dans presque tous leurs plats ?",
+    "choix": [
+      "Le garum",
+      "Le moretum",
+      "L'hypocras",
+      "Le verjus"
+    ],
+    "reponse": 0,
+    "explication": "On le produisait en grandes quantités dans des usines à salaison, notamment en Espagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garum",
+    "verif": [
+      "poisson"
+    ]
+  },
+  {
+    "id": "cui-5-0018",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit poisson entre dans la recette de la sauce Worcestershire ?",
+    "choix": [
+      "L'anchois",
+      "La sardine",
+      "Le hareng",
+      "Le maquereau"
+    ],
+    "reponse": 0,
+    "explication": "Cette sauce anglaise relève le tartare et le Bloody Mary.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_Worcestershire",
+    "verif": [
+      "anchois"
+    ]
+  },
+  {
+    "id": "cui-5-0019",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel État américain la sauce Tabasco est-elle fabriquée ?",
+    "choix": [
+      "Le Nouveau-Mexique",
+      "La Californie",
+      "La Louisiane",
+      "Le Texas"
+    ],
+    "reponse": 2,
+    "explication": "La famille McIlhenny la produit sur Avery Island depuis 1868.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tabasco_(sauce)",
+    "verif": [
+      "Louisiane",
+      "McIlhenny"
+    ]
+  },
+  {
+    "id": "cui-5-0020",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avant la tomate, avec quoi préparait-on le ketchup d'origine asiatique ?",
+    "choix": [
+      "De la betterave cuite",
+      "De la mangue verte",
+      "Du poisson fermenté en saumure",
+      "Du vin de riz et du miel"
+    ],
+    "reponse": 2,
+    "explication": "La version à la tomate ne s'est imposée qu'au XIXe siècle, aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ketchup",
+    "verif": [
+      "poisson",
+      "saumure"
+    ]
+  },
+  {
+    "id": "cui-5-0021",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille de plantes le wasabi appartient-il ?",
+    "choix": [
+      "Les Solanacées, comme le piment",
+      "Les Apiacées, comme la carotte",
+      "Les Brassicacées, comme la moutarde",
+      "Les Alliacées, comme l'ail"
+    ],
+    "reponse": 2,
+    "explication": "Hors du Japon, on sert souvent un mélange de raifort, de moutarde et de colorant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wasabi",
+    "verif": [
+      "Brassicaceae",
+      "raifort"
+    ]
+  },
+  {
+    "id": "cui-5-0022",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que mesure l'échelle de Scoville ?",
+    "choix": [
+      "L'âge des fromages",
+      "La force des piments",
+      "Le sucre des fruits",
+      "L'acidité des vins"
+    ],
+    "reponse": 1,
+    "explication": "Wilbur Scoville l'a mise au point en 1912. Un poivron est à zéro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Échelle_de_Scoville",
+    "verif": [
+      "piment",
+      "1912"
+    ]
+  },
+  {
+    "id": "cui-5-0023",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle molécule donne au piment sa sensation de brûlure ?",
+    "choix": [
+      "La curcumine",
+      "La théobromine",
+      "La vanilline",
+      "La capsaïcine"
+    ],
+    "reponse": 3,
+    "explication": "Peu soluble dans l'eau, elle part mieux avec du lait qu'avec un verre d'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capsaïcine",
+    "verif": [
+      "piment"
+    ]
+  },
+  {
+    "id": "cui-5-0024",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie à peu près le mot japonais « umami », nom de la cinquième saveur ?",
+    "choix": [
+      "Goût brûlant",
+      "Goût de la mer",
+      "Goût savoureux",
+      "Goût du feu"
+    ],
+    "reponse": 2,
+    "explication": "Le chimiste Kikunae Ikeda l'a identifiée en 1908 en étudiant un bouillon d'algue kombu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Umami",
+    "verif": [
+      "Ikeda",
+      "savoureux"
+    ]
+  },
+  {
+    "id": "cui-5-0025",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène donne sa croûte brune et son goût grillé à une viande saisie ?",
+    "choix": [
+      "L'effet Leidenfrost",
+      "La gélatinisation",
+      "La réaction de Maillard",
+      "La saponification"
+    ],
+    "reponse": 2,
+    "explication": "Elle fait réagir sucres et protéines sous l'effet de la chaleur. On la doit au chimiste français Louis Camille Maillard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Réaction_de_Maillard",
+    "verif": [
+      "viande",
+      "sucres"
+    ]
+  },
+  {
+    "id": "cui-5-0026",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef français a mis au point la cuisson sous vide en 1974 ?",
+    "choix": [
+      "Paul Bocuse",
+      "Joël Robuchon",
+      "Alain Senderens",
+      "Georges Pralus"
+    ],
+    "reponse": 3,
+    "explication": "Il cherchait à cuire le foie gras de la maison Troisgros sans lui faire perdre trop de poids.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cuisson_sous_vide",
+    "verif": [
+      "Pralus",
+      "1974"
+    ]
+  },
+  {
+    "id": "cui-5-0027",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec le physicien Nicholas Kurti, quel chimiste français a fondé la gastronomie moléculaire ?",
+    "choix": [
+      "Thierry Marx",
+      "Raymond Oliver",
+      "Hervé This",
+      "Pierre Gagnaire"
+    ],
+    "reponse": 2,
+    "explication": "Elle étudie les phénomènes physiques et chimiques qui se produisent en cuisine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gastronomie_moléculaire",
+    "verif": [
+      "This",
+      "Kurti"
+    ]
+  },
+  {
+    "id": "cui-5-0028",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel restaurant catalan Ferran Adrià a-t-il rendu célèbre dans le monde entier ?",
+    "choix": [
+      "El Celler de Can Roca",
+      "Arzak",
+      "Mugaritz",
+      "El Bulli"
+    ],
+    "reponse": 3,
+    "explication": "Connu pour ses écumes et ses sphérifications, il a fermé en 2011.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ferran_Adrià",
+    "verif": [
+      "Bulli"
+    ]
+  },
+  {
+    "id": "cui-5-0029",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef français a écrit « Le Guide culinaire » en 1903 et organisé la cuisine en brigade ?",
+    "choix": [
+      "Prosper Montagné",
+      "Auguste Escoffier",
+      "Urbain Dubois",
+      "Marie-Antoine Carême"
+    ],
+    "reponse": 1,
+    "explication": "Il a longtemps travaillé avec l'hôtelier César Ritz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Auguste_Escoffier",
+    "verif": [
+      "Guide culinaire",
+      "Ritz"
+    ]
+  },
+  {
+    "id": "cui-5-0030",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cuisinier, passé au service de Talleyrand, était surnommé « le roi des chefs et le chef des rois » ?",
+    "choix": [
+      "Marie-Antoine Carême",
+      "François Vatel",
+      "Antoine Beauvilliers",
+      "Auguste Escoffier"
+    ],
+    "reponse": 0,
+    "explication": "Il était aussi célèbre pour ses pièces montées inspirées de l'architecture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marie-Antoine_Carême",
+    "verif": [
+      "Talleyrand",
+      "roi des chefs"
+    ]
+  },
+  {
+    "id": "cui-5-0031",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel prince Vatel organisait-il la réception de Chantilly en 1671, où il se donna la mort ?",
+    "choix": [
+      "Le prince de Conti",
+      "Le prince de Condé",
+      "Le duc d'Orléans",
+      "Le duc de Guise"
+    ],
+    "reponse": 1,
+    "explication": "Madame de Sévigné a raconté l'histoire : le maître d'hôtel croyait que le poisson n'arriverait pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/François_Vatel",
+    "verif": [
+      "Condé",
+      "1671"
+    ]
+  },
+  {
+    "id": "cui-5-0032",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel surnom connaît-on Guillaume Tirel, cuisinier de Charles V à qui on attribue « Le Viandier » ?",
+    "choix": [
+      "Apicius",
+      "Taillevent",
+      "Vatel",
+      "Ragueneau"
+    ],
+    "reponse": 1,
+    "explication": "Un célèbre restaurant parisien porte aujourd'hui son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guillaume_Tirel",
+    "verif": [
+      "Taillevent",
+      "Viandier"
+    ]
+  },
+  {
+    "id": "cui-5-0033",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gastronome a écrit « Physiologie du goût », parue en 1825 ?",
+    "choix": [
+      "Curnonsky",
+      "Charles Monselet",
+      "Jean Anthelme Brillat-Savarin",
+      "Alexandre Grimod de La Reynière"
+    ],
+    "reponse": 2,
+    "explication": "On lui doit : « Dis-moi ce que tu manges, je te dirai ce que tu es. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Anthelme_Brillat-Savarin",
+    "verif": [
+      "Physiologie du goût",
+      "1825"
+    ]
+  },
+  {
+    "id": "cui-5-0034",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel titre fut décerné en 1927 au critique gastronomique Curnonsky ?",
+    "choix": [
+      "Prince des gastronomes",
+      "Empereur des vins",
+      "Pape de la cuisine",
+      "Roi des gourmets"
+    ],
+    "reponse": 0,
+    "explication": "De son vrai nom Maurice Edmond Sailland, il a fait connaître les cuisines régionales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curnonsky",
+    "verif": [
+      "1927",
+      "gastronomes"
+    ]
+  },
+  {
+    "id": "cui-5-0035",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle cuisinière lyonnaise a obtenu trois étoiles Michelin pour deux restaurants dès 1933 ?",
+    "choix": [
+      "Anne-Sophie Pic",
+      "Mère Poulard",
+      "Marguerite Bise",
+      "Eugénie Brazier"
+    ],
+    "reponse": 3,
+    "explication": "Paul Bocuse a fait une partie de son apprentissage chez « la mère Brazier ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Eugénie_Brazier",
+    "verif": [
+      "1933",
+      "Bocuse"
+    ]
+  },
+  {
+    "id": "cui-5-0036",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle commune, près de Lyon, se trouve le restaurant de Paul Bocuse ?",
+    "choix": [
+      "Collonges-au-Mont-d'Or",
+      "Saulieu",
+      "Roanne",
+      "Vonnas"
+    ],
+    "reponse": 0,
+    "explication": "Il y a gardé trois étoiles au guide Michelin de 1965 jusqu'à sa mort, en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paul_Bocuse",
+    "verif": [
+      "Collonges-au-Mont-d'Or"
+    ]
+  },
+  {
+    "id": "cui-5-0037",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se déroule la finale du Bocuse d'or, concours mondial de cuisine ?",
+    "choix": [
+      "Genève",
+      "Bruxelles",
+      "Lyon",
+      "Paris"
+    ],
+    "reponse": 2,
+    "explication": "Créé en 1987, il a lieu tous les deux ans pendant le salon Sirha.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bocuse_d'Or",
+    "verif": [
+      "Lyon",
+      "1987"
+    ]
+  },
+  {
+    "id": "cui-5-0038",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année le premier Guide Michelin, offert aux automobilistes, est-il paru ?",
+    "choix": [
+      "1945",
+      "1889",
+      "1926",
+      "1900"
+    ],
+    "reponse": 3,
+    "explication": "Les étoiles ne sont apparues que dans les années 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guide_Michelin",
+    "verif": [
+      "1900"
+    ]
+  },
+  {
+    "id": "cui-5-0039",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef était célèbre pour sa purée de pommes de terre et disait « Bon appétit, bien sûr » à la télévision ?",
+    "choix": [
+      "Guy Savoy",
+      "Joël Robuchon",
+      "Raymond Oliver",
+      "Alain Ducasse"
+    ],
+    "reponse": 1,
+    "explication": "Il a longtemps été le chef qui totalisait le plus d'étoiles Michelin au monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joël_Robuchon",
+    "verif": [
+      "purée",
+      "Bon appétit bien sûr"
+    ]
+  },
+  {
+    "id": "cui-5-0040",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville se trouve la maison trois étoiles de la cheffe Anne-Sophie Pic ?",
+    "choix": [
+      "Valence",
+      "Annecy",
+      "Avignon",
+      "Dijon"
+    ],
+    "reponse": 0,
+    "explication": "Son grand-père André et son père Jacques avaient eux aussi obtenu trois étoiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anne-Sophie_Pic",
+    "verif": [
+      "Valence",
+      "trois étoiles"
+    ]
+  },
+  {
+    "id": "cui-5-0041",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef a présenté à partir des années 1950 « Art et magie de la cuisine » avec Catherine Langeais ?",
+    "choix": [
+      "Raymond Oliver",
+      "Paul Bocuse",
+      "Jean-Pierre Coffe",
+      "Michel Oliver"
+    ],
+    "reponse": 0,
+    "explication": "Il tenait Le Grand Véfour, à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raymond_Oliver",
+    "verif": [
+      "Art et magie de la cuisine",
+      "Langeais"
+    ]
+  },
+  {
+    "id": "cui-5-0042",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle Américaine a fait découvrir la cuisine française aux États-Unis par ses livres et ses émissions ?",
+    "choix": [
+      "Betty Crocker",
+      "Martha Stewart",
+      "Julia Child",
+      "Alice Waters"
+    ],
+    "reponse": 2,
+    "explication": "Meryl Streep joue son rôle dans le film « Julie et Julia ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julia_Child",
+    "verif": [
+      "Streep",
+      "cuisine française"
+    ]
+  },
+  {
+    "id": "cui-5-0043",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année le repas gastronomique des Français a-t-il été inscrit au patrimoine immatériel de l'UNESCO ?",
+    "choix": [
+      "2010",
+      "2004",
+      "2018",
+      "1998"
+    ],
+    "reponse": 0,
+    "explication": "C'est tout le rituel qui est reconnu : l'apéritif, les plats, l'accord avec les vins, l'art de la table.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Repas_gastronomique_des_Français",
+    "verif": [
+      "2010",
+      "UNESCO"
+    ]
+  },
+  {
+    "id": "cui-5-0044",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quelle année les savoir-faire de la baguette de pain sont-ils entrés au patrimoine immatériel de l'UNESCO ?",
+    "choix": [
+      "2003",
+      "2015",
+      "2022",
+      "2010"
+    ],
+    "reponse": 2,
+    "explication": "La baguette pèse environ 250 grammes et se compose de farine, d'eau, de sel et de levure ou de levain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baguette_(pain)",
+    "verif": [
+      "2022",
+      "immatériel"
+    ]
+  },
+  {
+    "id": "cui-5-0045",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel plat de poissons et de rouille est la spécialité de Marseille ?",
+    "choix": [
+      "Le waterzooi",
+      "La cotriade",
+      "La bouillabaisse",
+      "La bourride"
+    ],
+    "reponse": 2,
+    "explication": "C'était à l'origine un plat de pêcheurs, fait avec les poissons invendus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouillabaisse",
+    "verif": [
+      "Marseille",
+      "rouille"
+    ]
+  },
+  {
+    "id": "cui-5-0046",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quoi lie-t-on le bouillon de la bourride, plat de poisson du Languedoc et de Provence ?",
+    "choix": [
+      "De la béchamel",
+      "De la moutarde",
+      "Du beurre manié",
+      "De l'aïoli"
+    ],
+    "reponse": 3,
+    "explication": "La bourride à la sétoise se prépare souvent avec de la lotte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bourride",
+    "verif": [
+      "aïoli"
+    ]
+  },
+  {
+    "id": "cui-5-0047",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle région la cotriade, un ragoût de poissons et de pommes de terre, est-elle originaire ?",
+    "choix": [
+      "La Provence",
+      "L'Alsace",
+      "La Bretagne",
+      "La Corse"
+    ],
+    "reponse": 2,
+    "explication": "Les pêcheurs la préparaient avec la part de poisson qui leur revenait.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cotriade",
+    "verif": [
+      "Bretagne"
+    ]
+  },
+  {
+    "id": "cui-5-0048",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles trois villes se disputent la paternité du cassoulet ?",
+    "choix": [
+      "Nîmes, Sète, Béziers",
+      "Albi, Cahors, Montauban",
+      "Castelnaudary, Carcassonne, Toulouse",
+      "Pau, Tarbes, Auch"
+    ],
+    "reponse": 2,
+    "explication": "Il tire son nom de la cassole, le plat en terre cuite où il mijote.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cassoulet",
+    "verif": [
+      "Castelnaudary",
+      "Carcassonne",
+      "Toulouse"
+    ]
+  },
+  {
+    "id": "cui-5-0049",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le récipient en terre cuite qui a donné son nom au cassoulet ?",
+    "choix": [
+      "Le tian",
+      "Le diable",
+      "La cassole",
+      "Le poêlon"
+    ],
+    "reponse": 2,
+    "explication": "Sa forme évasée permet de former une belle croûte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cassole",
+    "verif": [
+      "cassoulet"
+    ]
+  },
+  {
+    "id": "cui-5-0050",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "L'aligot de l'Aubrac mélange de la purée de pommes de terre et quel fromage ?",
+    "choix": [
+      "Du reblochon",
+      "Du saint-nectaire",
+      "De la tome fraîche",
+      "Du roquefort"
+    ],
+    "reponse": 2,
+    "explication": "On le travaille longuement jusqu'à ce qu'il file.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aligot",
+    "verif": [
+      "tome fraîche",
+      "Aubrac"
+    ]
+  },
+  {
+    "id": "cui-5-0051",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle région la truffade, à base de pommes de terre et de tome fraîche, est-elle originaire ?",
+    "choix": [
+      "Le Périgord",
+      "L'Auvergne",
+      "La Bourgogne",
+      "La Normandie"
+    ],
+    "reponse": 1,
+    "explication": "Malgré son nom, elle ne contient pas de truffe : « truffe » y désigne la pomme de terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Truffade",
+    "verif": [
+      "Auvergne",
+      "tome"
+    ]
+  },
+  {
+    "id": "cui-5-0052",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fromage fait-on fondre sur une tartiflette ?",
+    "choix": [
+      "Le reblochon",
+      "Le beaufort",
+      "Le comté",
+      "Le morbier"
+    ],
+    "reponse": 0,
+    "explication": "La recette n'est devenue populaire que dans les années 1980, avec l'aide des producteurs de reblochon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tartiflette",
+    "verif": [
+      "reblochon",
+      "1980"
+    ]
+  },
+  {
+    "id": "cui-5-0053",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Selon la tradition, un gratin dauphinois se prépare avec du fromage râpé.",
+    "reponse": false,
+    "explication": "Pommes de terre, lait ou crème, ail : le fromage distingue plutôt le gratin savoyard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gratin_dauphinois",
+    "verif": [
+      "fromage",
+      "savoyard"
+    ]
+  },
+  {
+    "id": "cui-5-0054",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quoi fait-on mijoter la viande du bœuf bourguignon ?",
+    "choix": [
+      "Du vin blanc doux",
+      "De la bière brune",
+      "Du vin rouge",
+      "Du cidre"
+    ],
+    "reponse": 2,
+    "explication": "Champignons, petits oignons et lardons complètent la garniture.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bœuf_bourguignon",
+    "verif": [
+      "vin rouge"
+    ]
+  },
+  {
+    "id": "cui-5-0055",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel liquide mijote la carbonade flamande ?",
+    "choix": [
+      "Le cidre",
+      "Le lait",
+      "Le vin rouge",
+      "La bière"
+    ],
+    "reponse": 3,
+    "explication": "On y ajoute souvent une tranche de pain d'épices tartinée de moutarde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carbonade_flamande",
+    "verif": [
+      "bière",
+      "pain d'épices"
+    ]
+  },
+  {
+    "id": "cui-5-0056",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Pour une blanquette de veau, on ne colore pas la viande avant de la cuire dans un bouillon.",
+    "reponse": true,
+    "explication": "C'est ce qui garde le plat blanc. La sauce est ensuite liée à la crème et souvent au jaune d'œuf.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blanquette_de_veau",
+    "verif": [
+      "blanc",
+      "crème"
+    ]
+  },
+  {
+    "id": "cui-5-0057",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le principe de cuisson du pot-au-feu ?",
+    "choix": [
+      "La viande frit dans l'huile",
+      "La viande rôtit à la broche",
+      "La viande cuit longuement dans l'eau",
+      "La viande cuit à la vapeur"
+    ],
+    "reponse": 2,
+    "explication": "On sert le bouillon à part, puis la viande et les légumes avec du gros sel ou de la moutarde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pot-au-feu",
+    "verif": [
+      "eau",
+      "bouillon"
+    ]
+  },
+  {
+    "id": "cui-5-0058",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le potjevleesch, une terrine de viandes en gelée, est une spécialité de quel territoire ?",
+    "choix": [
+      "La Flandre",
+      "La Lorraine",
+      "La Savoie",
+      "Le Béarn"
+    ],
+    "reponse": 0,
+    "explication": "Son nom veut dire « petit pot de viande » en flamand. On le mange froid, avec des frites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Potjevleesch",
+    "verif": [
+      "flamand"
+    ]
+  },
+  {
+    "id": "cui-5-0059",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « baeckeoffe », nom d'un plat alsacien de viandes et de pommes de terre ?",
+    "choix": [
+      "Four à pain",
+      "Pot de terre",
+      "Marmite de la grand-mère",
+      "Repas du dimanche"
+    ],
+    "reponse": 0,
+    "explication": "On portait la terrine au boulanger, qui la cuisait dans la chaleur de son four.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baeckeoffe",
+    "verif": [
+      "four à pain"
+    ]
+  },
+  {
+    "id": "cui-5-0060",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom alsacien connaît-on aussi la tarte flambée ?",
+    "choix": [
+      "Spätzle",
+      "Kougelhopf",
+      "Bretzel",
+      "Flammekueche"
+    ],
+    "reponse": 3,
+    "explication": "Sur une pâte à pain très fine : crème, oignons et lardons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tarte_flambée",
+    "verif": [
+      "Flammekueche"
+    ]
+  },
+  {
+    "id": "cui-5-0061",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient ne figure pas dans la recette classique de la quiche lorraine ?",
+    "choix": [
+      "Le fromage",
+      "Les lardons",
+      "Les œufs",
+      "La crème"
+    ],
+    "reponse": 0,
+    "explication": "La migaine, le mélange d'œufs et de crème, se suffit à elle-même. Dans les Vosges, certains ajoutent pourtant du fromage râpé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quiche_lorraine",
+    "verif": [
+      "fromage",
+      "migaine"
+    ]
+  },
+  {
+    "id": "cui-5-0062",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels légumes fondants recouvrent la pissaladière niçoise ?",
+    "choix": [
+      "Des courgettes",
+      "Des oignons",
+      "Des tomates",
+      "Des poireaux"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient du pissalat, une pâte d'anchois et de sardines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pissaladière",
+    "verif": [
+      "oignon",
+      "pissalat"
+    ]
+  },
+  {
+    "id": "cui-5-0063",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle farine prépare-t-on la socca niçoise ?",
+    "choix": [
+      "De la farine de sarrasin",
+      "De la farine de maïs",
+      "De la farine de châtaigne",
+      "De la farine de pois chiche"
+    ],
+    "reponse": 3,
+    "explication": "Cette grande galette se cuit au four à bois et se mange avec beaucoup de poivre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Socca",
+    "verif": [
+      "pois chiche"
+    ]
+  },
+  {
+    "id": "cui-5-0064",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « kouign-amann » en breton ?",
+    "choix": [
+      "Crêpe au sucre",
+      "Gâteau de la mer",
+      "Pain de fête",
+      "Gâteau au beurre"
+    ],
+    "reponse": 3,
+    "explication": "Il est né à Douarnenez au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kouign-amann",
+    "verif": [
+      "beurre",
+      "Douarnenez"
+    ]
+  },
+  {
+    "id": "cui-5-0065",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit sec trouve-t-on le plus souvent dans le far breton ?",
+    "choix": [
+      "La datte",
+      "La figue",
+      "Le pruneau",
+      "L'abricot"
+    ],
+    "reponse": 2,
+    "explication": "Le far existait d'abord en version salée, comme le kig ha farz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Far_breton",
+    "verif": [
+      "pruneau"
+    ]
+  },
+  {
+    "id": "cui-5-0066",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le sarrasin, qui sert à faire les galettes bretonnes, est une graminée comme le blé.",
+    "reponse": false,
+    "explication": "C'est une plante de la famille de l'oseille et de la rhubarbe, naturellement sans gluten.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sarrasin_(plante)",
+    "verif": [
+      "Polygonac"
+    ]
+  },
+  {
+    "id": "cui-5-0067",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville le canelé, parfumé au rhum et à la vanille, est-il la spécialité ?",
+    "choix": [
+      "Bordeaux",
+      "Nancy",
+      "Rouen",
+      "La Rochelle"
+    ],
+    "reponse": 0,
+    "explication": "Ses petits moules cannelés en cuivre lui donnent sa croûte caramélisée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canelé",
+    "verif": [
+      "Bordeaux",
+      "rhum"
+    ]
+  },
+  {
+    "id": "cui-5-0068",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle commune de Sologne les sœurs Tatin tenaient-elles leur hôtel ?",
+    "choix": [
+      "Romorantin",
+      "Chambord",
+      "Salbris",
+      "Lamotte-Beuvron"
+    ],
+    "reponse": 3,
+    "explication": "La tarte aux pommes caramélisées renversée doit sa célébrité à Stéphanie et Caroline Tatin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tarte_Tatin",
+    "verif": [
+      "Lamotte-Beuvron"
+    ]
+  },
+  {
+    "id": "cui-5-0069",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel événement a inspiré la forme du paris-brest ?",
+    "choix": [
+      "Une course cycliste",
+      "Une traversée en bateau",
+      "Une ligne de train",
+      "Une couronne royale"
+    ],
+    "reponse": 0,
+    "explication": "Ce gâteau en roue est garni de crème pralinée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paris-brest",
+    "verif": [
+      "course",
+      "pralin"
+    ]
+  },
+  {
+    "id": "cui-5-0070",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel métier Saint Honoré, qui a donné son nom à un gâteau, est-il le patron ?",
+    "choix": [
+      "Les fromagers",
+      "Les boulangers",
+      "Les vignerons",
+      "Les bouchers"
+    ],
+    "reponse": 1,
+    "explication": "Le gâteau réunit pâte feuilletée, petits choux caramélisés et crème.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saint-honoré_(pâtisserie)",
+    "verif": [
+      "boulangers",
+      "choux"
+    ]
+  },
+  {
+    "id": "cui-5-0071",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sont les deux parfums du gâteau opéra ?",
+    "choix": [
+      "La pistache et la cerise",
+      "Le citron et l'amande",
+      "La framboise et la vanille",
+      "Le café et le chocolat"
+    ],
+    "reponse": 3,
+    "explication": "Ses fines couches de biscuit sont imbibées de sirop de café.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Opéra_(pâtisserie)",
+    "verif": [
+      "café",
+      "ganache"
+    ]
+  },
+  {
+    "id": "cui-5-0072",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle pâte prépare-t-on un mille-feuille ?",
+    "choix": [
+      "La pâte feuilletée",
+      "La pâte sablée",
+      "La pâte à choux",
+      "La pâte brisée"
+    ],
+    "reponse": 0,
+    "explication": "Il se compose classiquement de trois couches de pâte et de deux de crème pâtissière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mille-feuille",
+    "verif": [
+      "pâte feuilletée"
+    ]
+  },
+  {
+    "id": "cui-5-0073",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel geste répète-t-on pour obtenir les couches d'une pâte feuilletée ?",
+    "choix": [
+      "Le blanchiment",
+      "Le fraisage",
+      "Le tourage",
+      "Le chemisage"
+    ],
+    "reponse": 2,
+    "explication": "On plie et on étale plusieurs fois la pâte autour du beurre. L'eau, en s'évaporant, fait gonfler les feuillets.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pâte_feuilletée",
+    "verif": [
+      "beurre",
+      "tour"
+    ]
+  },
+  {
+    "id": "cui-5-0074",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Laquelle de ces pâtisseries se fait avec de la pâte à choux ?",
+    "choix": [
+      "La madeleine",
+      "Le sablé",
+      "L'éclair",
+      "Le financier"
+    ],
+    "reponse": 2,
+    "explication": "La pâte est desséchée sur le feu avant d'ajouter les œufs : c'est la vapeur qui la fait gonfler.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pâte_à_choux",
+    "verif": [
+      "éclair",
+      "œufs"
+    ]
+  },
+  {
+    "id": "cui-5-0075",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi ne faut-il pas faire bouillir une crème anglaise ?",
+    "choix": [
+      "La vanille deviendrait toxique",
+      "Les jaunes d'œufs coaguleraient",
+      "Le lait perdrait sa couleur",
+      "Le sucre deviendrait amer"
+    ],
+    "reponse": 1,
+    "explication": "On la cuit « à la nappe », vers 83 °C, en remuant sans arrêt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crème_anglaise",
+    "verif": [
+      "jaunes",
+      "coagulent"
+    ]
+  },
+  {
+    "id": "cui-5-0076",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient épaissit la crème pâtissière et la distingue de la crème anglaise ?",
+    "choix": [
+      "La farine ou la fécule",
+      "La gélatine",
+      "Le fromage blanc",
+      "Le beurre"
+    ],
+    "reponse": 0,
+    "explication": "Grâce à cet amidon, on peut la porter à ébullition sans qu'elle tourne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crème_pâtissière",
+    "verif": [
+      "farine"
+    ]
+  },
+  {
+    "id": "cui-5-0077",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quoi prépare-t-on une crème chantilly ?",
+    "choix": [
+      "De la crème fouettée et du sucre",
+      "Des blancs d'œufs et du sucre",
+      "Du lait et de la gélatine",
+      "Du mascarpone et du café"
+    ],
+    "reponse": 0,
+    "explication": "Il faut une crème bien froide avec au moins 30 % de matière grasse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crème_chantilly",
+    "verif": [
+      "fouett",
+      "sucr"
+    ]
+  },
+  {
+    "id": "cui-5-0078",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se compose la frangipane d'une galette des rois ?",
+    "choix": [
+      "De pâte d'amandes et de confiture",
+      "De crème d'amandes et de crème pâtissière",
+      "De crème de marrons et de beurre",
+      "De praliné et de crème fouettée"
+    ],
+    "reponse": 1,
+    "explication": "Sans crème pâtissière, on parle simplement de crème d'amandes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frangipane",
+    "verif": [
+      "crème d'amande",
+      "crème pâtissière"
+    ]
+  },
+  {
+    "id": "cui-5-0079",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sont les deux ingrédients de base d'une meringue ?",
+    "choix": [
+      "La crème et le sucre",
+      "Le blanc d'œuf et le sucre",
+      "Le jaune d'œuf et la farine",
+      "Le lait et la fécule"
+    ],
+    "reponse": 1,
+    "explication": "Il existe trois méthodes : française, italienne (au sirop chaud) et suisse (au bain-marie).",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Meringue",
+    "verif": [
+      "italienne",
+      "suisse"
+    ]
+  },
+  {
+    "id": "cui-5-0080",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En l'honneur de qui le gâteau pavlova a-t-il été nommé ?",
+    "choix": [
+      "D'une cantatrice",
+      "D'une impératrice",
+      "D'une aviatrice",
+      "D'une danseuse"
+    ],
+    "reponse": 3,
+    "explication": "L'Australie et la Nouvelle-Zélande se disputent l'invention de cette meringue aux fruits, dédiée à Anna Pavlova.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pavlova_(dessert)",
+    "verif": [
+      "ballerine",
+      "Anna Pavlova"
+    ]
+  },
+  {
+    "id": "cui-5-0081",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quelle chanteuse d'opéra Escoffier a-t-il créé la pêche Melba ?",
+    "choix": [
+      "Sarah Bernhardt",
+      "Nellie Melba",
+      "Maria Callas",
+      "Adelina Patti"
+    ],
+    "reponse": 1,
+    "explication": "Pêches, glace à la vanille et purée de framboises : la cantatrice était australienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pêche_Melba",
+    "verif": [
+      "Nellie Melba",
+      "Escoffier"
+    ]
+  },
+  {
+    "id": "cui-5-0082",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que verse-t-on sur une poire Belle Hélène ?",
+    "choix": [
+      "Du caramel",
+      "Un coulis de framboise",
+      "Du chocolat chaud",
+      "De la crème anglaise"
+    ],
+    "reponse": 2,
+    "explication": "Son nom vient de « La Belle Hélène », l'opéra-bouffe d'Offenbach.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poire_Belle_Hélène",
+    "verif": [
+      "chocolat",
+      "Offenbach"
+    ]
+  },
+  {
+    "id": "cui-5-0083",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel agrume parfume le beurre des crêpes Suzette ?",
+    "choix": [
+      "Le kumquat",
+      "Le pamplemousse",
+      "L'orange ou la mandarine",
+      "Le citron vert"
+    ],
+    "reponse": 2,
+    "explication": "On les flambe souvent à la liqueur d'orange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crêpe_Suzette",
+    "verif": [
+      "orange",
+      "mandarine"
+    ]
+  },
+  {
+    "id": "cui-5-0084",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la cour de quel roi en exil, installé en Lorraine, fait-on remonter le baba ?",
+    "choix": [
+      "Jacques II d'Angleterre",
+      "Casimir III",
+      "Auguste II",
+      "Stanislas Leszczynski"
+    ],
+    "reponse": 3,
+    "explication": "Le roi trouvait le gâteau trop sec : on l'arrosa d'alcool. Son pâtissier Stohrer s'installa ensuite à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baba_au_rhum",
+    "verif": [
+      "Stanislas",
+      "Stohrer"
+    ]
+  },
+  {
+    "id": "cui-5-0085",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville de Lorraine la madeleine est-elle la spécialité ?",
+    "choix": [
+      "Nancy",
+      "Metz",
+      "Commercy",
+      "Verdun"
+    ],
+    "reponse": 2,
+    "explication": "Chez Proust, son goût trempé dans le thé réveille les souvenirs d'enfance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Madeleine_(cuisine)",
+    "verif": [
+      "Commercy"
+    ]
+  },
+  {
+    "id": "cui-5-0086",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit sec, réduit en poudre, est la base du macaron ?",
+    "choix": [
+      "La noix de cajou",
+      "L'amande",
+      "La pistache",
+      "La noisette"
+    ],
+    "reponse": 1,
+    "explication": "Le macaron parisien réunit deux coques autour d'une ganache.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Macaron",
+    "verif": [
+      "amande"
+    ]
+  },
+  {
+    "id": "cui-5-0087",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville de la Drôme est célèbre pour son nougat ?",
+    "choix": [
+      "Valence",
+      "Nyons",
+      "Montélimar",
+      "Crest"
+    ],
+    "reponse": 2,
+    "explication": "Miel, blancs d'œufs, amandes : Olivier de Serres aurait contribué à implanter l'amandier dans la région.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nougat",
+    "verif": [
+      "Montélimar",
+      "miel"
+    ]
+  },
+  {
+    "id": "cui-5-0088",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville le calisson est-il la spécialité ?",
+    "choix": [
+      "Aix-en-Provence",
+      "Arles",
+      "Avignon",
+      "Toulon"
+    ],
+    "reponse": 0,
+    "explication": "C'est une pâte de melon confit et d'amandes, recouverte de glace royale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calisson",
+    "verif": [
+      "Aix-en-Provence",
+      "melon"
+    ]
+  },
+  {
+    "id": "cui-5-0089",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel parfum domine dans la bêtise de Cambrai ?",
+    "choix": [
+      "La réglisse",
+      "La menthe",
+      "La violette",
+      "L'anis"
+    ],
+    "reponse": 1,
+    "explication": "La légende y voit l'erreur d'un apprenti confiseur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bêtise_de_Cambrai",
+    "verif": [
+      "menthe"
+    ]
+  },
+  {
+    "id": "cui-5-0090",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fromage entre dans la recette du tiramisu ?",
+    "choix": [
+      "La mozzarella",
+      "Le gorgonzola",
+      "Le mascarpone",
+      "La ricotta"
+    ],
+    "reponse": 2,
+    "explication": "« Tiramisù » veut dire « remonte-moi » ou « tire-moi vers le haut ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tiramisu",
+    "verif": [
+      "mascarpone"
+    ]
+  },
+  {
+    "id": "cui-5-0091",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « panna cotta » en italien ?",
+    "choix": [
+      "Crème cuite",
+      "Lait froid",
+      "Crème fouettée",
+      "Pain doré"
+    ],
+    "reponse": 0,
+    "explication": "Ce dessert du Piémont tient grâce à la gélatine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panna_cotta",
+    "verif": [
+      "crème cuite"
+    ]
+  },
+  {
+    "id": "cui-5-0092",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels fruits trouve-t-on dans une forêt-noire ?",
+    "choix": [
+      "Des myrtilles",
+      "Des mûres",
+      "Des cerises",
+      "Des groseilles"
+    ],
+    "reponse": 2,
+    "explication": "Elle est parfumée au kirsch, une eau-de-vie tirée du même fruit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Forêt-noire_(gâteau)",
+    "verif": [
+      "cerise",
+      "kirsch"
+    ]
+  },
+  {
+    "id": "cui-5-0093",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville la Sachertorte, un gâteau au chocolat, est-elle née ?",
+    "choix": [
+      "Vienne",
+      "Zurich",
+      "Prague",
+      "Berlin"
+    ],
+    "reponse": 0,
+    "explication": "Franz Sacher l'aurait créée en 1832 pour Metternich. Elle cache une couche de confiture d'abricot.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sachertorte",
+    "verif": [
+      "Vienne",
+      "abricot"
+    ]
+  },
+  {
+    "id": "cui-5-0094",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays viennent les pastéis de nata, petits flans en pâte feuilletée ?",
+    "choix": [
+      "Le Portugal",
+      "L'Espagne",
+      "L'Italie",
+      "Le Brésil"
+    ],
+    "reponse": 0,
+    "explication": "Les plus célèbres sont ceux de Belém, à Lisbonne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pastel_de_nata",
+    "verif": [
+      "Portugal",
+      "Belém"
+    ]
+  },
+  {
+    "id": "cui-5-0095",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels fruits secs trouve-t-on dans un baklava turc traditionnel ?",
+    "choix": [
+      "Des dattes ou des figues",
+      "Des raisins ou des prunes",
+      "Des pistaches ou des noix",
+      "Des marrons ou des noix de coco"
+    ],
+    "reponse": 2,
+    "explication": "La pâte filo très fine est arrosée de sirop de sucre ou de miel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baklava",
+    "verif": [
+      "pistache",
+      "noix"
+    ]
+  },
+  {
+    "id": "cui-5-0096",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au Proche-Orient, avec quelle graine moulue fait-on le halva le plus répandu ?",
+    "choix": [
+      "Le pavot",
+      "Le sésame",
+      "Le lin",
+      "Le tournesol"
+    ],
+    "reponse": 1,
+    "explication": "Le mot arabe veut simplement dire « douceur ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Halva",
+    "verif": [
+      "sésame"
+    ]
+  },
+  {
+    "id": "cui-5-0097",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel riz convient le mieux à un risotto ?",
+    "choix": [
+      "Le riz basmati",
+      "Le riz thaï",
+      "Le riz complet long",
+      "Le riz arborio"
+    ],
+    "reponse": 3,
+    "explication": "Riche en amidon, il rend le plat crémeux quand on ajoute le bouillon petit à petit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Risotto",
+    "verif": [
+      "arborio"
+    ]
+  },
+  {
+    "id": "cui-5-0098",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « osso buco » en italien ?",
+    "choix": [
+      "Os troué",
+      "Viande tendre",
+      "Veau doré",
+      "Sauce blanche"
+    ],
+    "reponse": 0,
+    "explication": "Ce plat de Milan utilise le jarret de veau coupé en tranches, avec son os à moelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Osso_buco",
+    "verif": [
+      "troué",
+      "jarret"
+    ]
+  },
+  {
+    "id": "cui-5-0099",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Selon la recette romaine, on met de la crème dans les pâtes à la carbonara.",
+    "reponse": false,
+    "explication": "Œufs, fromage pecorino, joue de porc séchée et poivre suffisent : c'est l'œuf qui donne le crémeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pâtes_à_la_carbonara",
+    "verif": [
+      "guanciale",
+      "pecorino"
+    ]
+  },
+  {
+    "id": "cui-5-0100",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel morceau du porc utilise-t-on pour faire le guanciale italien ?",
+    "choix": [
+      "L'épaule",
+      "Le filet",
+      "Le jambon",
+      "La joue"
+    ],
+    "reponse": 3,
+    "explication": "Son nom vient de « guancia ». Il entre dans la carbonara et l'amatriciana.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guanciale",
+    "verif": [
+      "joue"
+    ]
+  },
+  {
+    "id": "cui-5-0101",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que rappellent les couleurs de la pizza Margherita ?",
+    "choix": [
+      "Les couleurs du Vésuve",
+      "La robe de la reine",
+      "Le blason de Naples",
+      "Le drapeau italien"
+    ],
+    "reponse": 3,
+    "explication": "Tomate, mozzarella et basilic : elle aurait été dédiée en 1889 à la reine Marguerite de Savoie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pizza_Margherita",
+    "verif": [
+      "drapeau",
+      "1889"
+    ]
+  },
+  {
+    "id": "cui-5-0102",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel lait fabrique-t-on la « mozzarella di bufala » de Campanie ?",
+    "choix": [
+      "Du lait de bufflonne",
+      "Du lait de chèvre",
+      "Du lait d'ânesse",
+      "Du lait de brebis"
+    ],
+    "reponse": 0,
+    "explication": "La pâte est « filée » : on l'étire dans l'eau très chaude.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mozzarella",
+    "verif": [
+      "bufflonne",
+      "Campanie"
+    ]
+  },
+  {
+    "id": "cui-5-0103",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de temps au minimum affine-t-on un parmigiano reggiano ?",
+    "choix": [
+      "6 mois",
+      "3 mois",
+      "36 mois",
+      "12 mois"
+    ],
+    "reponse": 3,
+    "explication": "Il faut environ 500 litres de lait pour une seule meule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parmigiano_Reggiano",
+    "verif": [
+      "12 mois"
+    ]
+  },
+  {
+    "id": "cui-5-0104",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle ville italienne vient le vinaigre balsamique traditionnel, avec Reggio d'Émilie ?",
+    "choix": [
+      "Vérone",
+      "Sienne",
+      "Modène",
+      "Parme"
+    ],
+    "reponse": 2,
+    "explication": "Le véritable « tradizionale » vieillit au moins douze ans en fûts de bois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vinaigre_balsamique",
+    "verif": [
+      "Modène"
+    ]
+  },
+  {
+    "id": "cui-5-0105",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'ingrédient principal des gnocchis les plus courants ?",
+    "choix": [
+      "La châtaigne",
+      "La lentille",
+      "La pomme de terre",
+      "Le riz"
+    ],
+    "reponse": 2,
+    "explication": "À la romaine, on les prépare plutôt avec de la semoule de blé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gnocchi",
+    "verif": [
+      "pomme de terre",
+      "semoule"
+    ]
+  },
+  {
+    "id": "cui-5-0106",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle céréale prépare-t-on la polenta ?",
+    "choix": [
+      "Le riz",
+      "L'orge",
+      "Le millet",
+      "Le maïs"
+    ],
+    "reponse": 3,
+    "explication": "Avant l'arrivée de cette plante d'Amérique, on la faisait avec du millet, de l'épeautre ou d'autres céréales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polenta",
+    "verif": [
+      "maïs"
+    ]
+  },
+  {
+    "id": "cui-5-0107",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie littéralement « al dente » en italien ?",
+    "choix": [
+      "À la dent",
+      "Au moment",
+      "À point",
+      "À l'eau"
+    ],
+    "reponse": 0,
+    "explication": "La pâte reste ferme au cœur. Elle est aussi digérée plus lentement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Al_dente",
+    "verif": [
+      "à la dent"
+    ]
+  },
+  {
+    "id": "cui-5-0108",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle région d'Espagne la paella est-elle originaire ?",
+    "choix": [
+      "Le Pays basque",
+      "La Communauté valencienne",
+      "L'Andalousie",
+      "La Galice"
+    ],
+    "reponse": 1,
+    "explication": "« Paella » désigne d'abord la poêle. La version d'origine contient du poulet et du lapin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paella",
+    "verif": [
+      "valencien",
+      "lapin"
+    ]
+  },
+  {
+    "id": "cui-5-0109",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment sert-on le gaspacho andalou ?",
+    "choix": [
+      "Bouillant",
+      "Froid",
+      "Gratiné",
+      "Flambé"
+    ],
+    "reponse": 1,
+    "explication": "Tomate, concombre, poivron, ail et pain sont mixés crus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaspacho",
+    "verif": [
+      "froid",
+      "Andalou"
+    ]
+  },
+  {
+    "id": "cui-5-0110",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épice donne au chorizo espagnol sa couleur rouge ?",
+    "choix": [
+      "Le sumac",
+      "Le curcuma",
+      "Le safran",
+      "Le paprika"
+    ],
+    "reponse": 3,
+    "explication": "En Espagne on l'appelle « pimentón », souvent fumé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chorizo",
+    "verif": [
+      "paprika"
+    ]
+  },
+  {
+    "id": "cui-5-0111",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrissent les porcs du meilleur jambon ibérique, le « bellota » ?",
+    "choix": [
+      "De glands",
+      "De maïs",
+      "De châtaignes",
+      "De truffes"
+    ],
+    "reponse": 0,
+    "explication": "Ils se promènent dans la dehesa, une prairie plantée de chênes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jambon_ibérique",
+    "verif": [
+      "gland",
+      "bellota"
+    ]
+  },
+  {
+    "id": "cui-5-0112",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel légume alterne avec la viande hachée dans la moussaka grecque ?",
+    "choix": [
+      "L'artichaut",
+      "Le fenouil",
+      "L'aubergine",
+      "Le chou"
+    ],
+    "reponse": 2,
+    "explication": "La couche de béchamel gratinée a été popularisée au XXe siècle par le chef Tselementes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moussaka",
+    "verif": [
+      "aubergine",
+      "béchamel"
+    ]
+  },
+  {
+    "id": "cui-5-0113",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays la feta est-elle une appellation d'origine protégée ?",
+    "choix": [
+      "La Bulgarie",
+      "La Grèce",
+      "La Turquie",
+      "Chypre"
+    ],
+    "reponse": 1,
+    "explication": "Elle est faite avec du lait de brebis, éventuellement mélangé à du lait de chèvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Feta",
+    "verif": [
+      "Grèce",
+      "brebis"
+    ]
+  },
+  {
+    "id": "cui-5-0114",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays le goulash est-il un plat emblématique ?",
+    "choix": [
+      "La Pologne",
+      "La Hongrie",
+      "La Roumanie",
+      "L'Autriche"
+    ],
+    "reponse": 1,
+    "explication": "Son nom vient de « gulyás », le gardien de troupeau. Le paprika lui donne sa couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goulash",
+    "verif": [
+      "hongrois",
+      "paprika"
+    ]
+  },
+  {
+    "id": "cui-5-0115",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel légume donne au bortsch sa couleur rouge ?",
+    "choix": [
+      "La betterave",
+      "Le radis",
+      "Le poivron",
+      "La tomate"
+    ],
+    "reponse": 0,
+    "explication": "La culture du bortsch ukrainien est inscrite par l'UNESCO sur la liste du patrimoine à sauvegarder depuis 2022.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bortsch",
+    "verif": [
+      "betterave",
+      "2022"
+    ]
+  },
+  {
+    "id": "cui-5-0116",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal fournit les abats du haggis écossais ?",
+    "choix": [
+      "Le mouton",
+      "Le bœuf",
+      "Le porc",
+      "Le cerf"
+    ],
+    "reponse": 0,
+    "explication": "On le mange chaque 25 janvier, jour du poète Robert Burns.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Haggis",
+    "verif": [
+      "mouton",
+      "Burns"
+    ]
+  },
+  {
+    "id": "cui-5-0117",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au Royaume-Uni, où « chips » veut dire « frites », comment appelle-t-on nos chips ?",
+    "choix": [
+      "Crisps",
+      "Wedges",
+      "Crackers",
+      "Scones"
+    ],
+    "reponse": 0,
+    "explication": "Aux États-Unis, en revanche, on dit bien « chips », ou « potato chips ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chips",
+    "verif": [
+      "crisps"
+    ]
+  },
+  {
+    "id": "cui-5-0118",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays le smørrebrød, une tartine de pain de seigle garnie, est-il une spécialité ?",
+    "choix": [
+      "Le Danemark",
+      "La Finlande",
+      "Les Pays-Bas",
+      "L'Islande"
+    ],
+    "reponse": 0,
+    "explication": "Son nom veut dire à peu près « pain beurré ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Smørrebrød",
+    "verif": [
+      "danois",
+      "seigle"
+    ]
+  },
+  {
+    "id": "cui-5-0119",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment prépare-t-on le saumon gravlax ?",
+    "choix": [
+      "Il est fumé au bois de hêtre",
+      "Il est séché au vent",
+      "Il est mariné au sel, au sucre et à l'aneth",
+      "Il est poché dans du lait"
+    ],
+    "reponse": 2,
+    "explication": "Le nom scandinave signifie à peu près « saumon enterré ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gravlax",
+    "verif": [
+      "aneth",
+      "sucre"
+    ]
+  },
+  {
+    "id": "cui-5-0120",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson fermenté, réputé pour son odeur très forte, les Suédois mangent-ils sous le nom de surströmming ?",
+    "choix": [
+      "La morue",
+      "Le hareng",
+      "Le saumon",
+      "L'anguille"
+    ],
+    "reponse": 1,
+    "explication": "La boîte gonfle sous la pression des gaz : on l'ouvre de préférence dehors.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Surströmming",
+    "verif": [
+      "hareng",
+      "boîte"
+    ]
+  },
+  {
+    "id": "cui-5-0121",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui « cuit » le poisson cru dans un ceviche péruvien ?",
+    "choix": [
+      "L'eau bouillante",
+      "L'huile chaude",
+      "Le jus de citron vert",
+      "La vapeur"
+    ],
+    "reponse": 2,
+    "explication": "L'acidité transforme les protéines, comme la chaleur. Mais elle ne tue pas tous les microbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ceviche",
+    "verif": [
+      "citron vert",
+      "Pérou"
+    ]
+  },
+  {
+    "id": "cui-5-0122",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient surprenant trouve-t-on dans le mole poblano, une sauce mexicaine ?",
+    "choix": [
+      "De la vanille",
+      "Du miel de cactus",
+      "Du café",
+      "Du cacao"
+    ],
+    "reponse": 3,
+    "explication": "Avec des piments, des épices et des graines, elle nappe souvent la dinde ou le poulet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mole_poblano",
+    "verif": [
+      "cacao"
+    ]
+  },
+  {
+    "id": "cui-5-0123",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel légume sec est la base de la feijoada brésilienne ?",
+    "choix": [
+      "La lentille corail",
+      "Le pois cassé",
+      "Le pois chiche",
+      "Le haricot noir"
+    ],
+    "reponse": 3,
+    "explication": "On la sert avec du riz, du chou, des tranches d'orange et de la farine de manioc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Feijoada",
+    "verif": [
+      "haricots noirs",
+      "Brésil"
+    ]
+  },
+  {
+    "id": "cui-5-0124",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se compose la poutine québécoise ?",
+    "choix": [
+      "De crêpes, de bacon et de sirop d'érable",
+      "De pain, de viande fumée et de moutarde",
+      "De riz, de haricots et de lard",
+      "De frites, de fromage en grains et de sauce brune"
+    ],
+    "reponse": 3,
+    "explication": "Elle est apparue dans les années 1950 dans la région du Centre-du-Québec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poutine_(plat)",
+    "verif": [
+      "fromage en grains",
+      "frites"
+    ]
+  },
+  {
+    "id": "cui-5-0125",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait-on à un bagel avant de le passer au four ?",
+    "choix": [
+      "On le trempe dans le lait",
+      "On le fait frire",
+      "On le poche dans l'eau bouillante",
+      "On le congèle"
+    ],
+    "reponse": 2,
+    "explication": "C'est ce qui lui donne sa croûte brillante et sa mie dense.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bagel",
+    "verif": [
+      "eau"
+    ]
+  },
+  {
+    "id": "cui-5-0126",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle île le rougail saucisse est-il un plat typique ?",
+    "choix": [
+      "La Réunion",
+      "La Martinique",
+      "La Corse",
+      "Tahiti"
+    ],
+    "reponse": 0,
+    "explication": "On le sert avec du riz et des « grains », c'est-à-dire des légumes secs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rougail_saucisse",
+    "verif": [
+      "Réunion"
+    ]
+  },
+  {
+    "id": "cui-5-0127",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mot « tajine » désigne un plat mijoté, mais aussi quoi ?",
+    "choix": [
+      "Le récipient en terre où il cuit",
+      "Le pain qui l'accompagne",
+      "L'épice qui le parfume",
+      "Le four où il cuit"
+    ],
+    "reponse": 0,
+    "explication": "Son couvercle conique fait retomber la vapeur sur les aliments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tajine",
+    "verif": [
+      "terre",
+      "couvercle"
+    ]
+  },
+  {
+    "id": "cui-5-0128",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle volaille garnit traditionnellement la pastilla marocaine ?",
+    "choix": [
+      "Le canard",
+      "La pintade",
+      "L'oie",
+      "Le pigeon"
+    ],
+    "reponse": 3,
+    "explication": "Ce feuilleté sucré-salé est saupoudré de cannelle et de sucre glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pastilla",
+    "verif": [
+      "pigeon",
+      "cannelle"
+    ]
+  },
+  {
+    "id": "cui-5-0129",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays la harissa, inscrite au patrimoine de l'UNESCO en 2022, est-elle un condiment emblématique ?",
+    "choix": [
+      "Le Liban",
+      "La Tunisie",
+      "L'Égypte",
+      "La Turquie"
+    ],
+    "reponse": 1,
+    "explication": "C'est une purée de piments rouges séchés, d'ail, de coriandre et de carvi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harissa",
+    "verif": [
+      "Tunisie",
+      "2022"
+    ]
+  },
+  {
+    "id": "cui-5-0130",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie « ras el-hanout », nom d'un mélange d'épices du Maghreb ?",
+    "choix": [
+      "Le feu du désert",
+      "La main du cuisinier",
+      "La tête de l'épicerie",
+      "Le parfum du marché"
+    ],
+    "reponse": 2,
+    "explication": "C'est le meilleur mélange du marchand. Il peut contenir plus de vingt épices.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ras_el-hanout",
+    "verif": [
+      "tête"
+    ]
+  },
+  {
+    "id": "cui-5-0131",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que casse-t-on dans la sauce tomate au poivron pour terminer une chakchouka ?",
+    "choix": [
+      "Des œufs",
+      "Des crabes",
+      "Des noix",
+      "Des biscuits"
+    ],
+    "reponse": 0,
+    "explication": "Le plat est populaire du Maghreb au Proche-Orient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chakchouka",
+    "verif": [
+      "œufs",
+      "tomate"
+    ]
+  },
+  {
+    "id": "cui-5-0132",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert l'injera, grande galette éthiopienne, en plus d'être mangée ?",
+    "choix": [
+      "De couvercle de marmite",
+      "D'assiette et de couvert",
+      "De levain pour la bière",
+      "D'offrande aux ancêtres"
+    ],
+    "reponse": 1,
+    "explication": "Elle est faite de teff, une céréale locale. On pose les plats dessus et on en déchire des morceaux pour les saisir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Injera",
+    "verif": [
+      "teff",
+      "Éthiopie"
+    ]
+  },
+  {
+    "id": "cui-5-0133",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient épaissit la sauce du mafé, un plat d'Afrique de l'Ouest ?",
+    "choix": [
+      "La purée de mangue",
+      "Le lait de coco",
+      "La farine de maïs",
+      "La pâte d'arachide"
+    ],
+    "reponse": 3,
+    "explication": "Il se prépare avec du bœuf, de l'agneau ou du poulet, et du riz.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mafé",
+    "verif": [
+      "arachide"
+    ]
+  },
+  {
+    "id": "cui-5-0134",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays le thiéboudiène, à base de riz et de poisson, est-il le plat national ?",
+    "choix": [
+      "Le Kenya",
+      "Le Cameroun",
+      "Le Gabon",
+      "Le Sénégal"
+    ],
+    "reponse": 3,
+    "explication": "L'art de le préparer est inscrit au patrimoine immatériel de l'UNESCO depuis 2021.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tiep_bou_dien",
+    "verif": [
+      "Sénégal",
+      "poisson"
+    ]
+  },
+  {
+    "id": "cui-5-0135",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays le biltong, une viande séchée et épicée, est-il une spécialité ?",
+    "choix": [
+      "L'Australie",
+      "L'Afrique du Sud",
+      "La Mongolie",
+      "L'Argentine"
+    ],
+    "reponse": 1,
+    "explication": "Bœuf ou gibier, il est mariné au vinaigre puis séché à l'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Biltong",
+    "verif": [
+      "Afrique du Sud",
+      "vinaigre"
+    ]
+  },
+  {
+    "id": "cui-5-0136",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne le mot « sushi » au sens propre ?",
+    "choix": [
+      "Le riz vinaigré",
+      "L'algue séchée",
+      "La sauce soja",
+      "Le poisson cru"
+    ],
+    "reponse": 0,
+    "explication": "Du poisson cru servi seul, sans riz, s'appelle du sashimi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sushi",
+    "verif": [
+      "riz vinaigré",
+      "sashimi"
+    ]
+  },
+  {
+    "id": "cui-5-0137",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi un cuisinier japonais doit-il avoir une licence pour préparer le fugu ?",
+    "choix": [
+      "Ce poisson explose à la cuisson",
+      "Ce poisson se mange vivant",
+      "Ce poisson est une espèce sacrée",
+      "Ce poisson contient un poison mortel"
+    ],
+    "reponse": 3,
+    "explication": "Le foie et les ovaires contiennent de la tétrodotoxine, un poison sans antidote.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fugu",
+    "verif": [
+      "tétrodotoxine",
+      "licence"
+    ]
+  },
+  {
+    "id": "cui-5-0138",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels ingrédients donnent son goût au dashi, le bouillon japonais de base ?",
+    "choix": [
+      "Le poulet et l'oignon",
+      "Le gingembre et le citron",
+      "Le porc et le chou",
+      "L'algue kombu et la bonite séchée"
+    ],
+    "reponse": 3,
+    "explication": "Il sert de base à la soupe miso et à beaucoup de sauces.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dashi",
+    "verif": [
+      "kombu",
+      "bonite"
+    ]
+  },
+  {
+    "id": "cui-5-0139",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À partir de quoi fabrique-t-on le tofu ?",
+    "choix": [
+      "Du blanc d'œuf battu",
+      "De la farine de blé cuite",
+      "Du lait de soja caillé",
+      "Du lait de riz séché"
+    ],
+    "reponse": 2,
+    "explication": "On presse le caillé comme pour un fromage. Il a été inventé en Chine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tofu",
+    "verif": [
+      "soja",
+      "caill"
+    ]
+  },
+  {
+    "id": "cui-5-0140",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel légume fermenté est la base du kimchi coréen le plus courant ?",
+    "choix": [
+      "L'épinard",
+      "Le céleri",
+      "Le chou chinois",
+      "La carotte"
+    ],
+    "reponse": 2,
+    "explication": "Le kimjang, sa préparation en famille à l'automne, est inscrit au patrimoine de l'UNESCO.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kimchi",
+    "verif": [
+      "chou",
+      "piment"
+    ]
+  },
+  {
+    "id": "cui-5-0141",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que veut dire à peu près « bibimbap », nom d'un plat coréen ?",
+    "choix": [
+      "Viande grillée",
+      "Riz mélangé",
+      "Nouilles froides",
+      "Soupe piquante"
+    ],
+    "reponse": 1,
+    "explication": "On mélange au dernier moment riz, légumes, viande, œuf et pâte de piment.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bibimbap",
+    "verif": [
+      "mélangé",
+      "riz"
+    ]
+  },
+  {
+    "id": "cui-5-0142",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le canard laqué à la pékinoise, quelle partie est la plus recherchée ?",
+    "choix": [
+      "Le foie",
+      "Le cou",
+      "La peau croustillante",
+      "Les pattes"
+    ],
+    "reponse": 2,
+    "explication": "On la mange dans une fine crêpe, avec de la ciboule et une sauce sucrée-salée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canard_laqué_de_Pékin",
+    "verif": [
+      "croustillante"
+    ]
+  },
+  {
+    "id": "cui-5-0143",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le plat national du Viêt Nam, une soupe de nouilles de riz au bœuf ?",
+    "choix": [
+      "Le nem",
+      "Le bò bún",
+      "Le phở",
+      "Le bánh mì"
+    ],
+    "reponse": 2,
+    "explication": "Son bouillon parfumé à l'anis étoilé et à la cannelle mijote des heures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phở",
+    "verif": [
+      "nouilles",
+      "bouillon"
+    ]
+  },
+  {
+    "id": "cui-5-0144",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héritage de la colonisation française trouve-t-on dans le bánh mì vietnamien ?",
+    "choix": [
+      "La baguette",
+      "La moutarde",
+      "Le croissant",
+      "Le camembert"
+    ],
+    "reponse": 0,
+    "explication": "Ce sandwich ajoute coriandre, légumes marinés et viande.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bánh_mì",
+    "verif": [
+      "baguette",
+      "coriandre"
+    ]
+  },
+  {
+    "id": "cui-5-0145",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se compose surtout un pad thaï ?",
+    "choix": [
+      "De riz gluant sucré",
+      "De porc au caramel",
+      "De soupe au lait de coco",
+      "De nouilles de riz sautées"
+    ],
+    "reponse": 3,
+    "explication": "Tamarin, sauce de poisson et cacahuètes l'assaisonnent. Le plat a été encouragé par l'État thaïlandais vers 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pad_thaï",
+    "verif": [
+      "nouilles de riz",
+      "tamarin"
+    ]
+  },
+  {
+    "id": "cui-5-0146",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays le rendang, un bœuf longuement mijoté au lait de coco, est-il originaire ?",
+    "choix": [
+      "L'Indonésie",
+      "Le Sri Lanka",
+      "Le Japon",
+      "Le Népal"
+    ],
+    "reponse": 0,
+    "explication": "Il vient du peuple minangkabau, dans l'ouest de Sumatra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rendang",
+    "verif": [
+      "Minangkabau",
+      "coco"
+    ]
+  },
+  {
+    "id": "cui-5-0147",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que le tandoor, qui donne son nom au poulet tandoori ?",
+    "choix": [
+      "Une ville du Pendjab",
+      "Une grande poêle",
+      "Un four en argile",
+      "Une pâte d'épices"
+    ],
+    "reponse": 2,
+    "explication": "Il peut dépasser 400 °C. On y colle aussi les naans contre la paroi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tandoor",
+    "verif": [
+      "four",
+      "argile"
+    ]
+  },
+  {
+    "id": "cui-5-0148",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En Inde, que signifie « garam masala » ?",
+    "choix": [
+      "Épices chaudes",
+      "Sauce rouge",
+      "Plat du soir",
+      "Poudre d'or"
+    ],
+    "reponse": 0,
+    "explication": "Il s'agit d'épices qui réchauffent, pas forcément qui piquent. On l'ajoute souvent en fin de cuisson.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garam_masala",
+    "verif": [
+      "chaud",
+      "épices"
+    ]
+  },
+  {
+    "id": "cui-5-0149",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que le ghee, ou ghi, de la cuisine indienne ?",
+    "choix": [
+      "De la crème de coco",
+      "De l'huile de sésame",
+      "Du beurre clarifié",
+      "Du lait caillé"
+    ],
+    "reponse": 2,
+    "explication": "Débarrassé de son eau et de ses protéines, il se conserve longtemps et supporte mieux la chaleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ghi",
+    "verif": [
+      "beurre clarifié"
+    ]
+  },
+  {
+    "id": "cui-5-0150",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que ne contient pas le paneer indien, contrairement à la plupart des fromages ?",
+    "choix": [
+      "De la présure",
+      "De la matière grasse",
+      "Du lait",
+      "Des protéines"
+    ],
+    "reponse": 0,
+    "explication": "On fait cailler le lait chaud avec un acide, comme du jus de citron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paneer",
+    "verif": [
+      "citron"
+    ]
+  },
+  {
+    "id": "cui-5-0151",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle partie de la fleur le safran provient-il ?",
+    "choix": [
+      "Des pétales",
+      "Des graines",
+      "Des stigmates",
+      "Des racines"
+    ],
+    "reponse": 2,
+    "explication": "Il faut environ 150 000 fleurs pour un kilo d'épice séchée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Safran_(épice)",
+    "verif": [
+      "stigmates"
+    ]
+  },
+  {
+    "id": "cui-5-0152",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel type de plante la vanille est-elle le fruit ?",
+    "choix": [
+      "Un cactus",
+      "Une fougère",
+      "Une orchidée",
+      "Un palmier"
+    ],
+    "reponse": 2,
+    "explication": "Edmond Albius, un jeune esclave de La Réunion, a trouvé en 1841 comment la polliniser à la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vanille",
+    "verif": [
+      "orchidée",
+      "Albius"
+    ]
+  },
+  {
+    "id": "cui-5-0153",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle partie de l'arbre consomme-t-on quand on mange de la cannelle ?",
+    "choix": [
+      "Le fruit",
+      "La racine",
+      "La feuille",
+      "L'écorce"
+    ],
+    "reponse": 3,
+    "explication": "La cannelle de Ceylan est plus fine et plus douce que la casse, venue de Chine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cannelle",
+    "verif": [
+      "écorce",
+      "Ceylan"
+    ]
+  },
+  {
+    "id": "cui-5-0154",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle autre épice vient du même fruit que la noix de muscade ?",
+    "choix": [
+      "Le macis",
+      "La cardamome",
+      "La badiane",
+      "Le cumin"
+    ],
+    "reponse": 0,
+    "explication": "C'est l'enveloppe rouge en dentelle qui entoure la graine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Noix_de_muscade",
+    "verif": [
+      "macis"
+    ]
+  },
+  {
+    "id": "cui-5-0155",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épice donne sa couleur jaune à la plupart des currys en poudre ?",
+    "choix": [
+      "Le cumin",
+      "Le curcuma",
+      "Le paprika",
+      "La cannelle"
+    ],
+    "reponse": 1,
+    "explication": "C'est un rhizome, cousin du gingembre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curcuma",
+    "verif": [
+      "curry",
+      "rhizome"
+    ]
+  },
+  {
+    "id": "cui-5-0156",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le poivre noir, le poivre vert et le poivre blanc proviennent de la même plante.",
+    "reponse": true,
+    "explication": "Tout dépend du moment de la récolte et du traitement des baies de Piper nigrum.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poivre",
+    "verif": [
+      "Piper nigrum",
+      "blanc"
+    ]
+  },
+  {
+    "id": "cui-5-0157",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel territoire français cultive-t-on le piment d'Espelette ?",
+    "choix": [
+      "La Corse",
+      "La Provence",
+      "Le Roussillon",
+      "Le Pays basque"
+    ],
+    "reponse": 3,
+    "explication": "En automne, on le fait sécher en guirlandes sur les façades. Il a une AOP.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piment_d'Espelette",
+    "verif": [
+      "basque"
+    ]
+  },
+  {
+    "id": "cui-5-0158",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "L'appellation « moutarde de Dijon » oblige à fabriquer la moutarde à Dijon.",
+    "reponse": false,
+    "explication": "Elle désigne une recette, pas un lieu : on peut en fabriquer n'importe où.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moutarde_de_Dijon",
+    "verif": [
+      "juridiquement protégé"
+    ]
+  },
+  {
+    "id": "cui-5-0159",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quel nom de région connaît-on aussi la truffe noire, Tuber melanosporum ?",
+    "choix": [
+      "Truffe d'Alsace",
+      "Truffe de Bretagne",
+      "Truffe du Périgord",
+      "Truffe de Picardie"
+    ],
+    "reponse": 2,
+    "explication": "Une grande partie de la production française vient pourtant du Sud-Est.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Truffe_noire",
+    "verif": [
+      "Périgord",
+      "melanosporum"
+    ]
+  },
+  {
+    "id": "cui-5-0160",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles herbes trouve-t-on toujours, ou presque, dans un bouquet garni ?",
+    "choix": [
+      "La menthe et le basilic",
+      "Le thym et le laurier",
+      "L'aneth et la coriandre",
+      "L'estragon et la sauge"
+    ],
+    "reponse": 1,
+    "explication": "On les ficelle, souvent avec du persil, pour les retirer facilement avant de servir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bouquet_garni",
+    "verif": [
+      "thym",
+      "laurier"
+    ]
+  },
+  {
+    "id": "cui-5-0161",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Laquelle de ces plantes fait partie des fines herbes classiques, avec le persil, la ciboulette et l'estragon ?",
+    "choix": [
+      "Le cerfeuil",
+      "Le romarin",
+      "La sarriette",
+      "Le laurier"
+    ],
+    "reponse": 0,
+    "explication": "On les ajoute au dernier moment, comme dans l'omelette aux fines herbes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fines_herbes",
+    "verif": [
+      "cerfeuil"
+    ]
+  },
+  {
+    "id": "cui-5-0162",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se forme la fleur de sel ?",
+    "choix": [
+      "Au fond des mines de sel",
+      "À la surface des marais salants",
+      "Sur les algues séchées",
+      "Dans les grottes calcaires"
+    ],
+    "reponse": 1,
+    "explication": "Les paludiers cueillent cette fine croûte à la main, par temps chaud et sec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fleur_de_sel",
+    "verif": [
+      "surface",
+      "marais salants"
+    ]
+  },
+  {
+    "id": "cui-5-0163",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel lait fabrique-t-on le roquefort ?",
+    "choix": [
+      "Du lait de bufflonne",
+      "Du lait de chèvre",
+      "Du lait de vache",
+      "Du lait de brebis"
+    ],
+    "reponse": 3,
+    "explication": "Il s'affine dans les caves naturelles du Combalou, dans l'Aveyron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)",
+    "verif": [
+      "brebis",
+      "Combalou"
+    ]
+  },
+  {
+    "id": "cui-5-0164",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'atelier où l'on transforme le lait en comté ?",
+    "choix": [
+      "La laiterie royale",
+      "Le buron",
+      "La bergerie",
+      "La fruitière"
+    ],
+    "reponse": 3,
+    "explication": "Les éleveurs y mettent leur lait en commun, car il en faut près de 400 litres par meule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Comté_(fromage)",
+    "verif": [
+      "fruitière"
+    ]
+  },
+  {
+    "id": "cui-5-0165",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle Normande la légende attribue-t-elle l'invention du camembert, en 1791 ?",
+    "choix": [
+      "Catherine Fontaine",
+      "Marie Harel",
+      "Charlotte Corday",
+      "Annette Poulard"
+    ],
+    "reponse": 1,
+    "explication": "Un prêtre réfractaire venu de Brie lui aurait donné des conseils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camembert_de_Normandie",
+    "verif": [
+      "Marie Harel"
+    ]
+  },
+  {
+    "id": "cui-5-0166",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fromage fut proclamé « roi des fromages » lors du congrès de Vienne ?",
+    "choix": [
+      "Le munster",
+      "Le gruyère",
+      "Le camembert",
+      "Le brie"
+    ],
+    "reponse": 3,
+    "explication": "Talleyrand l'aurait présenté au concours gourmand entre diplomates.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brie_de_Meaux",
+    "verif": [
+      "Vienne"
+    ]
+  },
+  {
+    "id": "cui-5-0167",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi reconnaît-on le morbier ?",
+    "choix": [
+      "À sa raie noire au milieu",
+      "À sa forme de pyramide",
+      "À ses grands trous",
+      "À sa croûte bleue"
+    ],
+    "reponse": 0,
+    "explication": "La raie était faite de suie ou de cendre pour protéger le caillé du matin. C'est aujourd'hui du charbon végétal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Morbier_(fromage)",
+    "verif": [
+      "raie"
+    ]
+  },
+  {
+    "id": "cui-5-0168",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal minuscule creuse la croûte de la mimolette pendant l'affinage ?",
+    "choix": [
+      "Un acarien",
+      "Une fourmi",
+      "Une mouche",
+      "Un ver de terre"
+    ],
+    "reponse": 0,
+    "explication": "Sa couleur orange vient du rocou, un colorant naturel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mimolette",
+    "verif": [
+      "acarien"
+    ]
+  },
+  {
+    "id": "cui-5-0169",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quoi lave-t-on la croûte de l'époisses pendant l'affinage ?",
+    "choix": [
+      "Du cidre",
+      "Du lait salé",
+      "Du marc de Bourgogne",
+      "De la bière"
+    ],
+    "reponse": 2,
+    "explication": "Brillat-Savarin en aurait fait un roi des fromages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Époisses_(fromage)",
+    "verif": [
+      "marc de Bourgogne"
+    ]
+  },
+  {
+    "id": "cui-5-0170",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "En Suisse, le gruyère AOP a de grands trous.",
+    "reponse": false,
+    "explication": "Il n'en a presque pas. Les gros trous sont ceux de l'emmental.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gruyère",
+    "verif": [
+      "sans trous"
+    ]
+  },
+  {
+    "id": "cui-5-0171",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient la présure animale qui fait cailler le lait ?",
+    "choix": [
+      "Du sang de bœuf",
+      "Du foie de porc",
+      "Des coquilles d'œuf",
+      "De l'estomac de jeunes ruminants"
+    ],
+    "reponse": 3,
+    "explication": "On l'extrait de la caillette. Il existe aussi des coagulants d'origine végétale ou microbienne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Présure",
+    "verif": [
+      "caillette"
+    ]
+  },
+  {
+    "id": "cui-5-0172",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région produit-on le vin jaune ?",
+    "choix": [
+      "La Champagne",
+      "L'Alsace",
+      "Le Jura",
+      "Le Beaujolais"
+    ],
+    "reponse": 2,
+    "explication": "Il vieillit au moins six ans sous un voile de levures, puis se vend en clavelin de 62 cl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vin_jaune",
+    "verif": [
+      "Jura",
+      "clavelin"
+    ]
+  },
+  {
+    "id": "cui-5-0173",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cépage blanc entre, avec le pinot noir et le meunier, dans la plupart des champagnes ?",
+    "choix": [
+      "Le riesling",
+      "Le chardonnay",
+      "Le viognier",
+      "Le sauvignon"
+    ],
+    "reponse": 1,
+    "explication": "Un champagne tiré uniquement de ce raisin blanc est un « blanc de blancs ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vin_de_Champagne",
+    "verif": [
+      "chardonnay",
+      "meunier"
+    ]
+  },
+  {
+    "id": "cui-5-0174",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel champignon concentre le sucre des raisins de Sauternes ?",
+    "choix": [
+      "Le Botrytis cinerea",
+      "La truffe blanche",
+      "Le Penicillium roqueforti",
+      "L'amanite des Césars"
+    ],
+    "reponse": 0,
+    "explication": "On parle de « pourriture noble ». Les grains sont cueillis en plusieurs passages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauternes_(AOC)",
+    "verif": [
+      "Botrytis"
+    ]
+  },
+  {
+    "id": "cui-5-0175",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À partir de quoi distille-t-on le cognac ?",
+    "choix": [
+      "De canne à sucre",
+      "De vin blanc",
+      "De pommes",
+      "De grains d'orge"
+    ],
+    "reponse": 1,
+    "explication": "On utilise surtout le cépage ugni blanc. L'alcool qui s'évapore des fûts s'appelle poétiquement « la part des anges ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cognac_(eau-de-vie)",
+    "verif": [
+      "ugni blanc",
+      "distillation"
+    ]
+  },
+  {
+    "id": "cui-5-0176",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle boisson, une fois distillée, fait-on le calvados ?",
+    "choix": [
+      "La bière",
+      "L'hydromel",
+      "Le cidre",
+      "Le vin rouge"
+    ],
+    "reponse": 2,
+    "explication": "Le « trou normand » consiste à en boire un petit verre entre deux plats.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Calvados_(eau-de-vie)",
+    "verif": [
+      "cidre"
+    ]
+  },
+  {
+    "id": "cui-5-0177",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle liqueur ajoute-t-on au vin blanc pour faire un kir ?",
+    "choix": [
+      "La crème de cassis",
+      "L'amaretto",
+      "Le curaçao",
+      "La crème de menthe"
+    ],
+    "reponse": 0,
+    "explication": "Le chanoine Félix Kir, maire de Dijon, le servait à ses invités.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kir",
+    "verif": [
+      "crème de cassis",
+      "Dijon"
+    ]
+  },
+  {
+    "id": "cui-5-0178",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel alcool contient le mojito cubain ?",
+    "choix": [
+      "La tequila",
+      "Le gin",
+      "La vodka",
+      "Le rhum"
+    ],
+    "reponse": 3,
+    "explication": "On y ajoute menthe, citron vert, sucre et eau gazeuse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mojito",
+    "verif": [
+      "rhum",
+      "menthe"
+    ]
+  },
+  {
+    "id": "cui-5-0179",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle espèce de caféier fournit la majorité du café mondial ?",
+    "choix": [
+      "L'excelsa",
+      "L'arabica",
+      "Le liberica",
+      "Le robusta"
+    ],
+    "reponse": 1,
+    "explication": "Il pousse en altitude et contient environ deux fois moins de caféine que le robusta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Café",
+    "verif": [
+      "arabica",
+      "robusta"
+    ]
+  },
+  {
+    "id": "cui-5-0180",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le thé vert et le thé noir proviennent de deux plantes différentes.",
+    "reponse": false,
+    "explication": "Les deux viennent de Camellia sinensis : c'est l'oxydation des feuilles qui change.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thé",
+    "verif": [
+      "Camellia sinensis",
+      "oxyd"
+    ]
+  },
+  {
+    "id": "cui-5-0181",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel composant du cacao trouve-t-on dans le chocolat blanc ?",
+    "choix": [
+      "Seulement la fève torréfiée",
+      "Aucun",
+      "Seulement le beurre de cacao",
+      "Seulement la poudre de cacao"
+    ],
+    "reponse": 2,
+    "explication": "Sans pâte de cacao, il n'a ni la couleur ni l'amertume du chocolat noir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chocolat_blanc",
+    "verif": [
+      "beurre de cacao"
+    ]
+  },
+  {
+    "id": "cui-5-0182",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit sec broyé mélange-t-on au chocolat pour faire du gianduja ?",
+    "choix": [
+      "La noix",
+      "L'amande",
+      "La noisette",
+      "La pistache"
+    ],
+    "reponse": 2,
+    "explication": "Cette recette de Turin s'est développée quand le cacao était rare et cher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gianduja",
+    "verif": [
+      "noisette",
+      "Turin"
+    ]
+  },
+  {
+    "id": "cui-5-0183",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert surtout le sucre inverti en pâtisserie ?",
+    "choix": [
+      "À garder le moelleux",
+      "À colorer en bleu",
+      "À faire lever la pâte",
+      "À saler les crèmes"
+    ],
+    "reponse": 0,
+    "explication": "C'est un mélange de glucose et de fructose, plus sucrant que le sucre ordinaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sucre_inverti",
+    "verif": [
+      "glucose",
+      "fructose"
+    ]
+  },
+  {
+    "id": "cui-5-0184",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels micro-organismes vivent dans un levain de boulanger ?",
+    "choix": [
+      "Des algues et des virus",
+      "Des moisissures bleues",
+      "Des amibes",
+      "Des levures et des bactéries lactiques"
+    ],
+    "reponse": 3,
+    "explication": "Les bactéries donnent au pain son goût légèrement acide et l'aident à se conserver.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Levain_panaire",
+    "verif": [
+      "levures",
+      "lactique"
+    ]
+  },
+  {
+    "id": "cui-5-0185",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces aliments est naturellement sans gluten ?",
+    "choix": [
+      "Le riz",
+      "L'orge",
+      "Le seigle",
+      "L'épeautre"
+    ],
+    "reponse": 0,
+    "explication": "Le gluten se forme à partir de protéines du blé et de céréales proches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gluten",
+    "verif": [
+      "riz",
+      "seigle"
+    ]
+  },
+  {
+    "id": "cui-5-0186",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel légume le quinoa est-il un proche parent ?",
+    "choix": [
+      "La courge",
+      "Le poireau",
+      "Le petit pois",
+      "L'épinard"
+    ],
+    "reponse": 3,
+    "explication": "Ce n'est donc pas une graminée comme le blé : on parle de pseudo-céréale. Il vient des Andes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quinoa",
+    "verif": [
+      "épinard",
+      "Andes"
+    ]
+  },
+  {
+    "id": "cui-5-0187",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle céréale le boulgour est-il fait ?",
+    "choix": [
+      "Le blé dur",
+      "Le maïs",
+      "Le riz",
+      "Le sarrasin"
+    ],
+    "reponse": 0,
+    "explication": "Les grains sont précuits, séchés puis concassés. On en met dans le taboulé libanais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boulgour",
+    "verif": [
+      "blé"
+    ]
+  },
+  {
+    "id": "cui-5-0188",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingrédient domine dans le taboulé libanais ?",
+    "choix": [
+      "La semoule",
+      "La menthe",
+      "Le concombre",
+      "Le persil"
+    ],
+    "reponse": 3,
+    "explication": "Le boulgour n'y est présent qu'en petite quantité, à l'inverse des versions vendues en France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Taboulé",
+    "verif": [
+      "persil",
+      "boulgour"
+    ]
+  },
+  {
+    "id": "cui-5-0189",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quoi fait-on traditionnellement la graine de couscous ?",
+    "choix": [
+      "Du riz concassé",
+      "De la semoule de blé dur",
+      "De la fécule de pomme de terre",
+      "Du quinoa"
+    ],
+    "reponse": 1,
+    "explication": "Les savoirs liés au couscous de quatre pays du Maghreb sont inscrits à l'UNESCO depuis 2020.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Couscous",
+    "verif": [
+      "semoule",
+      "2020"
+    ]
+  },
+  {
+    "id": "cui-5-0190",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pharmacien a popularisé la pomme de terre en France au XVIIIe siècle ?",
+    "choix": [
+      "Olivier de Serres",
+      "Antoine Parmentier",
+      "Antoine Lavoisier",
+      "Nicolas Appert"
+    ],
+    "reponse": 1,
+    "explication": "Il l'avait mangée comme prisonnier en Prusse. Le hachis porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antoine_Parmentier",
+    "verif": [
+      "pomme de terre",
+      "pharmacien"
+    ]
+  },
+  {
+    "id": "cui-5-0191",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi plonge-t-on souvent les frites deux fois dans l'huile ?",
+    "choix": [
+      "Pour les gonfler, puis les vider",
+      "Pour les laver, puis les sécher",
+      "Pour les saler, puis les sucrer",
+      "Pour les cuire, puis les dorer"
+    ],
+    "reponse": 3,
+    "explication": "Le premier bain, moins chaud, cuit l'intérieur. Le second rend l'extérieur croustillant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frite",
+    "verif": [
+      "bain d'huile",
+      "roussir"
+    ]
+  },
+  {
+    "id": "cui-5-0192",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait la tranche de pomme de terre lors du second bain d'huile des pommes soufflées ?",
+    "choix": [
+      "Elle se roule en tube",
+      "Elle se brise en miettes",
+      "Elle gonfle comme un ballon",
+      "Elle devient transparente"
+    ],
+    "reponse": 2,
+    "explication": "On raconte qu'elles sont nées en 1837 d'un train en retard, à Saint-Germain-en-Laye.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pommes_soufflées",
+    "verif": [
+      "gonfler",
+      "1837"
+    ]
+  },
+  {
+    "id": "cui-5-0193",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'ajoute-t-on sur un croque-monsieur pour en faire un croque-madame ?",
+    "choix": [
+      "Une tranche de tomate",
+      "Un cornichon",
+      "Un œuf au plat",
+      "Un anchois"
+    ],
+    "reponse": 2,
+    "explication": "Le croque-monsieur est apparu dans un café parisien vers 1910.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Croque-monsieur",
+    "verif": [
+      "croque-madame",
+      "œuf"
+    ]
+  },
+  {
+    "id": "cui-5-0194",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces ingrédients les puristes refusent-ils dans la salade niçoise ?",
+    "choix": [
+      "La pomme de terre",
+      "L'œuf dur",
+      "La tomate",
+      "L'anchois"
+    ],
+    "reponse": 0,
+    "explication": "Jacques Médecin, ancien maire de Nice, demandait de ne jamais y mettre de légumes cuits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salade_niçoise",
+    "verif": [
+      "pommes de terre",
+      "Médecin"
+    ]
+  },
+  {
+    "id": "cui-5-0195",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays la salade César a-t-elle été créée, dans les années 1920 ?",
+    "choix": [
+      "L'Italie",
+      "La France",
+      "L'Espagne",
+      "Le Mexique"
+    ],
+    "reponse": 3,
+    "explication": "Son créateur, Caesar Cardini, tenait un restaurant à Tijuana.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salade_César",
+    "verif": [
+      "Tijuana",
+      "Cardini"
+    ]
+  },
+  {
+    "id": "cui-5-0196",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels légumes composent la ratatouille, avec la tomate, l'oignon et le poivron ?",
+    "choix": [
+      "Le fenouil et le céleri",
+      "Le chou et le poireau",
+      "L'aubergine et la courgette",
+      "La carotte et le navet"
+    ],
+    "reponse": 2,
+    "explication": "Le nom viendrait de « touiller ». C'est un plat de la région de Nice.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ratatouille",
+    "verif": [
+      "aubergine",
+      "courgette"
+    ]
+  },
+  {
+    "id": "cui-5-0197",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que pose-t-on sur un tournedos Rossini ?",
+    "choix": [
+      "Des huîtres et du persil",
+      "Des câpres et des anchois",
+      "Du bacon et du cheddar",
+      "Du foie gras et de la truffe"
+    ],
+    "reponse": 3,
+    "explication": "Le compositeur du « Barbier de Séville » était un grand gourmand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tournedos_Rossini",
+    "verif": [
+      "foie gras",
+      "truffe"
+    ]
+  },
+  {
+    "id": "cui-5-0198",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la particularité du steak tartare ?",
+    "choix": [
+      "La viande est servie crue",
+      "La viande est bouillie",
+      "La viande est panée",
+      "La viande est fumée"
+    ],
+    "reponse": 0,
+    "explication": "On l'assaisonne d'oignon, de câpres, de moutarde et souvent d'un jaune d'œuf.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steak_tartare",
+    "verif": [
+      "cru",
+      "câpres"
+    ]
+  },
+  {
+    "id": "cui-5-0199",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel type d'artiste le carpaccio doit-il son nom ?",
+    "choix": [
+      "Un peintre",
+      "Un poète",
+      "Un compositeur",
+      "Un sculpteur"
+    ],
+    "reponse": 0,
+    "explication": "Giuseppe Cipriani, du Harry's Bar de Venise, pensait aux rouges des tableaux de Vittore Carpaccio.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carpaccio",
+    "verif": [
+      "peintre",
+      "Cipriani"
+    ]
+  },
+  {
+    "id": "cui-5-0200",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel morceau de bœuf taille-t-on un chateaubriand ?",
+    "choix": [
+      "Le filet",
+      "La bavette",
+      "Le paleron",
+      "Le jarret"
+    ],
+    "reponse": 0,
+    "explication": "Cette tranche épaisse se partage souvent à deux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chateaubriand_(viande)",
+    "verif": [
+      "filet"
+    ]
+  },
+  {
+    "id": "cui-5-0201",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que sont les ris de veau ?",
+    "choix": [
+      "Les rognons du veau",
+      "La cervelle du veau",
+      "La langue du veau",
+      "Le thymus du veau"
+    ],
+    "reponse": 3,
+    "explication": "Cette glande disparaît à l'âge adulte : on ne la trouve que chez les jeunes animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ris_de_veau",
+    "verif": [
+      "thymus"
+    ]
+  },
+  {
+    "id": "cui-5-0202",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ancienne civilisation gavait déjà des oies, comme le montrent les peintures de ses tombes ?",
+    "choix": [
+      "Les Celtes",
+      "Les Vikings",
+      "Les Égyptiens",
+      "Les Aztèques"
+    ],
+    "reponse": 2,
+    "explication": "Une fresque du mastaba de Ti, à Saqqarah, montre la scène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Foie_gras",
+    "verif": [
+      "Saqqarah"
+    ]
+  },
+  {
+    "id": "cui-5-0203",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel poisson viennent les œufs du véritable caviar ?",
+    "choix": [
+      "Le saumon",
+      "L'esturgeon",
+      "Le cabillaud",
+      "La truite"
+    ],
+    "reponse": 1,
+    "explication": "Les plus célèbres sont le béluga, l'osciètre et le sévruga. L'Aquitaine en produit aussi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caviar",
+    "verif": [
+      "esturgeon",
+      "béluga"
+    ]
+  },
+  {
+    "id": "cui-5-0204",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que la poutargue de Martigues ?",
+    "choix": [
+      "Une soupe de moules",
+      "Un fromage de chèvre",
+      "Un pain aux olives",
+      "Des œufs de mulet salés et séchés"
+    ],
+    "reponse": 3,
+    "explication": "On la râpe sur des pâtes ou on la coupe en fines tranches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poutargue",
+    "verif": [
+      "mulet",
+      "Martigues"
+    ]
+  },
+  {
+    "id": "cui-5-0205",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que garantit le sigle « AAAAA » sur une andouillette ?",
+    "choix": [
+      "Une cuisson de cinq heures",
+      "L'avis favorable d'un jury d'amateurs",
+      "Cinq types de viande",
+      "Une origine bretonne"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'Association amicale des amateurs d'andouillette authentique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andouillette",
+    "verif": [
+      "amicale",
+      "amateurs"
+    ]
+  },
+  {
+    "id": "cui-5-0206",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans une quenelle lyonnaise classique, quel poisson d'eau douce trouve-t-on ?",
+    "choix": [
+      "Le brochet",
+      "Le silure",
+      "La perche",
+      "La truite"
+    ],
+    "reponse": 0,
+    "explication": "On la sert souvent avec une sauce Nantua, aux écrevisses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quenelle",
+    "verif": [
+      "brochet",
+      "Nantua"
+    ]
+  },
+  {
+    "id": "cui-5-0207",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel crustacé parfume la sauce Nantua ?",
+    "choix": [
+      "Le crabe",
+      "La crevette grise",
+      "Le homard",
+      "L'écrevisse"
+    ],
+    "reponse": 3,
+    "explication": "Nantua est une ville de l'Ain au bord d'un lac.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sauce_Nantua",
+    "verif": [
+      "écrevisse"
+    ]
+  },
+  {
+    "id": "cui-5-0208",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi fait référence le nom du homard Thermidor ?",
+    "choix": [
+      "Une bataille navale",
+      "Un phare breton",
+      "Une pièce de théâtre",
+      "Un général autrichien"
+    ],
+    "reponse": 2,
+    "explication": "« Thermidor » de Victorien Sardou fut jouée en 1891, puis vite interdite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Homard_Thermidor",
+    "verif": [
+      "Sardou"
+    ]
+  },
+  {
+    "id": "cui-5-0209",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel vin utilise-t-on pour préparer des moules marinières ?",
+    "choix": [
+      "Du vin rouge corsé",
+      "Du vin blanc sec",
+      "Du vin jaune",
+      "Du porto"
+    ],
+    "reponse": 1,
+    "explication": "Échalote ou oignon, persil et beurre complètent la recette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marinière",
+    "verif": [
+      "vin blanc"
+    ]
+  },
+  {
+    "id": "cui-5-0210",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays a donné au croissant son ancêtre, le kipferl ?",
+    "choix": [
+      "L'Italie",
+      "La Belgique",
+      "L'Autriche",
+      "Le Portugal"
+    ],
+    "reponse": 2,
+    "explication": "August Zang ouvrit une boulangerie viennoise à Paris vers 1838. La version feuilletée au beurre est venue plus tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Croissant_(viennoiserie)",
+    "verif": [
+      "Zang",
+      "kipferl"
+    ]
+  },
+  {
+    "id": "cui-5-0211",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel jeu occupait, selon la légende, le comte de Sandwich quand il demanda de la viande entre deux pains ?",
+    "choix": [
+      "Le croquet",
+      "Le billard",
+      "Les cartes",
+      "Les échecs"
+    ],
+    "reponse": 2,
+    "explication": "John Montagu, 4e comte de Sandwich, ne voulait pas quitter la table de jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sandwich",
+    "verif": [
+      "cartes",
+      "Montagu"
+    ]
+  },
+  {
+    "id": "cui-5-0212",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert une mandoline en cuisine ?",
+    "choix": [
+      "À couper en tranches fines",
+      "À battre les œufs",
+      "À presser les agrumes",
+      "À peser la farine"
+    ],
+    "reponse": 0,
+    "explication": "Très tranchante, elle s'utilise avec un poussoir pour protéger les doigts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mandoline_(ustensile)",
+    "verif": [
+      "tranches"
+    ]
+  },
+  {
+    "id": "cui-5-0213",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En cuisine, qu'est-ce qu'un chinois ?",
+    "choix": [
+      "Un couteau large",
+      "Un panier vapeur",
+      "Un fouet en bambou",
+      "Une passoire conique"
+    ],
+    "reponse": 3,
+    "explication": "Son nom vient de sa forme, qui rappelle un chapeau pointu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chinois_(ustensile)",
+    "verif": [
+      "passoire",
+      "conique"
+    ]
+  },
+  {
+    "id": "cui-5-0214",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle femme alchimiste de l'Antiquité a sans doute donné son nom au bain-marie ?",
+    "choix": [
+      "Marie la Juive",
+      "Marie Stuart",
+      "Marie Curie",
+      "Marie de Médicis"
+    ],
+    "reponse": 0,
+    "explication": "Elle vivait sans doute à Alexandrie. Ce chauffage doux évite de dépasser 100 °C.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bain-marie",
+    "verif": [
+      "Marie la Juive"
+    ]
+  },
+  {
+    "id": "cui-5-0215",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant français du XVIIe siècle a inventé le « digesteur », ancêtre de la cocotte-minute ?",
+    "choix": [
+      "Denis Papin",
+      "Pierre de Fermat",
+      "Edme Mariotte",
+      "Blaise Pascal"
+    ],
+    "reponse": 0,
+    "explication": "Sous pression, l'eau bout vers 120 °C : les aliments cuisent plus vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Autocuiseur",
+    "verif": [
+      "Papin"
+    ]
+  },
+  {
+    "id": "cui-5-0216",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle grande tradition culinaire le wok est-il l'ustensile de base ?",
+    "choix": [
+      "La cuisine chinoise",
+      "La cuisine coréenne",
+      "La cuisine turque",
+      "La cuisine indienne"
+    ],
+    "reponse": 0,
+    "explication": "Son fond bombé concentre la chaleur, ce qui permet de saisir vite les aliments.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wok",
+    "verif": [
+      "chinois"
+    ]
+  },
+  {
+    "id": "cui-5-0217",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment coupe-t-on des légumes « en julienne » ?",
+    "choix": [
+      "En grosses rondelles",
+      "En purée",
+      "En petits cubes",
+      "En fines lanières"
+    ],
+    "reponse": 3,
+    "explication": "En tout petits cubes, on parle de brunoise.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Julienne_(cuisine)",
+    "verif": [
+      "minces lanières"
+    ]
+  },
+  {
+    "id": "cui-5-0218",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nom porte la découpe de légumes en tout petits dés ?",
+    "choix": [
+      "La brunoise",
+      "La julienne",
+      "La chiffonnade",
+      "La paysanne"
+    ],
+    "reponse": 0,
+    "explication": "Les dés font environ 2 mm de côté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brunoise",
+    "verif": [
+      "dés"
+    ]
+  },
+  {
+    "id": "cui-5-0219",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type d'aliment découpe-t-on en chiffonnade, en fines lanières ?",
+    "choix": [
+      "Des poissons, comme le thon",
+      "Des racines, comme la carotte",
+      "Des feuilles, comme le basilic",
+      "Des fruits, comme la pomme"
+    ],
+    "reponse": 2,
+    "explication": "On empile les feuilles, on les roule, puis on les émince. Le mot sert aussi pour le jambon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chiffonnade",
+    "verif": [
+      "feuilles"
+    ]
+  },
+  {
+    "id": "cui-5-0220",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait-on quand on blanchit des légumes ?",
+    "choix": [
+      "On les pèle à vif",
+      "On les trempe dans le vinaigre",
+      "On les couvre de farine",
+      "On les plonge brièvement dans l'eau bouillante"
+    ],
+    "reponse": 3,
+    "explication": "Cela attendrit les légumes, fixe leur couleur ou retire leur âcreté avant la congélation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blanchiment_d'aliments",
+    "verif": [
+      "eau bouillante"
+    ]
+  },
+  {
+    "id": "cui-5-0221",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait-on quand on déglace une poêle ?",
+    "choix": [
+      "On la gratte à sec",
+      "On la graisse au beurre",
+      "On dissout les sucs avec un liquide",
+      "On la refroidit sous l'eau"
+    ],
+    "reponse": 2,
+    "explication": "Vin, bouillon ou vinaigre : c'est la base rapide d'une bonne sauce.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Déglaçage",
+    "verif": [
+      "sucs",
+      "liquide"
+    ]
+  },
+  {
+    "id": "cui-5-0222",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on le mélange de farine et de beurre cuits qui sert à épaissir une sauce ?",
+    "reponse": "roux",
+    "variantes": [
+      "un roux",
+      "le roux"
+    ],
+    "explication": "Selon le temps de cuisson, il est blanc, blond ou brun.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roux_(cuisine)",
+    "verif": [
+      "farine",
+      "beurre"
+    ]
+  },
+  {
+    "id": "cui-5-0223",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel est le nom du mélange de chocolat et de crème qui garnit les truffes et les macarons ?",
+    "reponse": "ganache",
+    "variantes": [
+      "la ganache",
+      "une ganache"
+    ],
+    "explication": "Elle serait née de la maladresse d'un apprenti, traité de « ganache » par son patron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ganache",
+    "verif": [
+      "chocolat",
+      "crème"
+    ]
+  },
+  {
+    "id": "cui-5-0224",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète le nom de cette recette de poisson fariné et cuit au beurre : « sole… »",
+    "reponse": "meunière",
+    "variantes": [
+      "meuniere",
+      "à la meunière",
+      "la meunière"
+    ],
+    "explication": "Le nom vient de la farine, comme celle du moulin. On ajoute un filet de citron.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sole_meunière",
+    "verif": [
+      "farine",
+      "beurre"
+    ]
+  },
+  {
+    "id": "cui-5-0225",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Comment appelle-t-on la croûte de fromage grillé qui reste au fond du caquelon à fondue ?",
+    "reponse": "religieuse",
+    "variantes": [
+      "la religieuse"
+    ],
+    "explication": "C'est aussi le nom d'un gâteau fait de deux choux superposés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fondue_au_fromage",
+    "verif": [
+      "religieuse"
+    ]
+  },
+  {
+    "id": "cui-5-0226",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle racine blanche au goût très piquant accompagne souvent le bœuf bouilli et le poisson fumé en Alsace ?",
+    "reponse": "raifort",
+    "variantes": [
+      "le raifort"
+    ],
+    "explication": "Elle libère son piquant quand on la râpe, comme la moutarde quand on la broie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raifort",
+    "verif": [
+      "racine",
+      "Alsace"
+    ]
+  },
+  {
+    "id": "cui-5-0227",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle confiserie molle doit son nom à une plante dont on utilisait la racine ?",
+    "reponse": "guimauve",
+    "variantes": [
+      "la guimauve",
+      "une guimauve"
+    ],
+    "explication": "Les marshmallows en sont la version anglo-saxonne. La plante n'entre plus dans la plupart des recettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guimauve_(confiserie)",
+    "verif": [
+      "racine",
+      "guimauve officinale"
+    ]
+  },
+  {
+    "id": "cui-5-0228",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Avec quelle plante grasse fabrique-t-on la tequila ?",
+    "reponse": "agave",
+    "variantes": [
+      "l'agave",
+      "agave bleu",
+      "l'agave bleu"
+    ],
+    "explication": "On utilise une variété bleue, cultivée autour de la ville de Tequila, au Mexique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tequila",
+    "verif": [
+      "agave"
+    ]
+  },
+  {
+    "id": "cui-5-0229",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "À partir de quelle céréale fabrique-t-on le saké ?",
+    "reponse": "riz",
+    "variantes": [
+      "le riz",
+      "du riz"
+    ],
+    "explication": "On le brasse comme une bière, mais il titre plutôt autour de 15 degrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saké",
+    "verif": [
+      "riz"
+    ]
+  },
+  {
+    "id": "cui-5-0230",
+    "theme": "cuisine",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle racine torréfiée remplace le café ou s'y ajoute, surtout dans le nord de la France ?",
+    "reponse": "chicorée",
+    "variantes": [
+      "chicoree",
+      "la chicorée"
+    ],
+    "explication": "Elle ne contient pas de caféine. Elle s'est répandue lors du blocus continental de Napoléon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chicorée_(boisson)",
+    "verif": [
+      "racine",
+      "café"
+    ]
+  }
+]

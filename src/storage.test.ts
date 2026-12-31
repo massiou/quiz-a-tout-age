@@ -43,7 +43,7 @@ describe('réglages gardés', () => {
   it("coche le nouveau thème Actualité pour qui jouait avec tous les thèmes, pas pour les autres", () => {
     const anciens = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement']
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: anciens }))
-    expect(chargerReglages().themes).toEqual([...anciens, 'sport', 'jeux-video', 'mythologie', 'nba', 'musique-classique', 'actualite'])
+    expect(chargerReglages().themes).toEqual([...anciens, 'sport', 'jeux-video', 'mythologie', 'nba', 'musique-classique', 'cuisine', 'actualite'])
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['maths', 'nature'] }))
     expect(chargerReglages().themes).toEqual(['maths', 'nature'])
     // Une fois le thème connu, le décocher est respecté.
@@ -54,7 +54,7 @@ describe('réglages gardés', () => {
   it('coche Sport, Jeux vidéo et Mythologie pour qui jouait avec tous les thèmes d’avant', () => {
     const avant = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement', 'actualite']
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: avant, themesConnus: avant }))
-    expect(chargerReglages().themes).toEqual([...avant, 'sport', 'jeux-video', 'mythologie', 'nba', 'musique-classique'])
+    expect(chargerReglages().themes).toEqual([...avant, 'sport', 'jeux-video', 'mythologie', 'nba', 'musique-classique', 'cuisine'])
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['maths'], themesConnus: avant }))
     expect(chargerReglages().themes).toEqual(['maths'])
   })
@@ -62,7 +62,7 @@ describe('réglages gardés', () => {
   it('coche NBA pour qui jouait avec tous les thèmes d’avant, pas pour les autres', () => {
     const avant = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement', 'sport', 'jeux-video', 'mythologie', 'actualite']
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: avant, themesConnus: avant }))
-    expect(chargerReglages().themes).toEqual([...avant, 'nba', 'musique-classique'])
+    expect(chargerReglages().themes).toEqual([...avant, 'nba', 'musique-classique', 'cuisine'])
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['sport'], themesConnus: avant }))
     expect(chargerReglages().themes).toEqual(['sport'])
   })
@@ -70,9 +70,17 @@ describe('réglages gardés', () => {
   it('coche Musique classique pour qui jouait avec tous les thèmes d’avant, pas pour les autres', () => {
     const avant = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement', 'sport', 'jeux-video', 'mythologie', 'nba', 'actualite']
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: avant, themesConnus: avant }))
-    expect(chargerReglages().themes).toEqual([...avant, 'musique-classique'])
+    expect(chargerReglages().themes).toEqual([...avant, 'musique-classique', 'cuisine'])
     localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['nba'], themesConnus: avant }))
     expect(chargerReglages().themes).toEqual(['nba'])
+  })
+
+  it('coche Cuisine pour qui jouait avec tous les thèmes d’avant, pas pour les autres', () => {
+    const avant = ['maths', 'francais', 'histoire-geo', 'sciences', 'nature', 'divertissement', 'sport', 'jeux-video', 'mythologie', 'nba', 'musique-classique', 'actualite']
+    localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: avant, themesConnus: avant }))
+    expect(chargerReglages().themes).toEqual([...avant, 'cuisine'])
+    localStorage.setItem('quiz.reglages', JSON.stringify({ manches: 10, themes: ['maths'], themesConnus: avant }))
+    expect(chargerReglages().themes).toEqual(['maths'])
   })
 })
 
