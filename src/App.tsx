@@ -290,7 +290,7 @@ export default function App() {
       const moi = { nom: j.nom, avatar: j.avatar, points: s.points, total: s.total }
       setDefi(ajouterScore(defi, moi))
       setMonScoreDefi(moi)
-      void envoyerRetour(defi.id, moi)
+      void envoyerRetour(defi.id, j, moi)
       setEcran('defi-resultat')
       return
     }
