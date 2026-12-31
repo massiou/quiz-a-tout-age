@@ -42,6 +42,11 @@ describe('banque de questions', () => {
     expect(mus.length).toBeGreaterThanOrEqual(100)
     expect(mus.every((q) => q.niveau === 5)).toBe(true)
   })
+  it('a au moins 150 questions de cuisine, toutes de niveau 5', () => {
+    const cuisine = QUESTIONS.filter((q) => q.theme === 'cuisine')
+    expect(cuisine.length).toBeGreaterThanOrEqual(150)
+    expect(cuisine.every((q) => q.niveau === 5)).toBe(true)
+  })
 })
 
 describe('partie en famille', () => {
