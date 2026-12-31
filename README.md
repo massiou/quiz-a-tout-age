@@ -144,7 +144,7 @@ Sans la variable, rien n'est envoyé et la page Confidentialité dit toujours qu
 
 Le défi tient entièrement dans le lien : aucun serveur. Le lien est court (`#d=…`, une centaine de caractères) car chaque question y est réduite à une empreinte de 3 octets ; les anciens liens (`#defi=…`) marchent toujours.
 
-**Résultat du défi** : si Supabase est configuré, celui qui a envoyé le lien voit sur l'accueil, à l'ouverture du jeu, l'avatar et le score de ceux qui l'ont terminé (`src/retours.ts`). Mise en route : *SQL Editor › New query*, coller `supabase/defis.sql`, puis *Run*. Le service garde ces résultats 7 jours, sans prénom ; seul l'appareil qui a envoyé le lien a le jeton pour les lire (`quiz.defis`). Un tricheur peut envoyer un faux score. Sans ce script, le défi marche, mais sans retour.
+**Résultat du défi** : si Supabase est configuré, celui qui a envoyé le lien voit sur l'accueil, à l'ouverture du jeu, l'avatar, le score et, s'il est envoyé, le prénom de ceux qui l'ont terminé (`src/retours.ts`). Mise en route : *SQL Editor › New query*, coller `supabase/defis.sql`, puis *Run*. À relancer après chaque modification de ce fichier. Le prénom est envoyé à partir de 16 ans (ou au niveau 5 sans âge indiqué) ; avant 16 ans, seulement si un parent l'accepte dans *🔒 Parents › Prénom dans les défis*, ce qui demande un code parental. Le service garde ces résultats 7 jours ; seul l'appareil qui a envoyé le lien a le jeton pour les lire (`quiz.defis`). Un tricheur peut envoyer un faux score. Sans ce script, le défi marche, mais sans retour.
  La partie à distance relie les téléphones directement (WebRTC, bibliothèque [PeerJS](https://peerjs.com/)) ; le serveur public et gratuit de PeerJS sert seulement à se trouver grâce au code, sans compte ni réglage. Pour utiliser un autre serveur PeerJS, définir `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` et `VITE_PEER_SECURE` au moment du build.
 
 ### Relais TURN (indispensable entre deux réseaux différents)
@@ -221,6 +221,6 @@ npm run build    # version de production dans dist/ (PWA installable, hors ligne
 ## Choix par défaut pris pour le MVP
 
 - Nom provisoire « Quiz à tout âge » (« Incollables » est une marque déposée).
-- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores), pour le résultat d'un défi (avatar et score) et pour le classement (nom ou pseudo, avatar, niveau et bonnes réponses).
+- Usage privé, sans compte ni serveur : rien ne quitte l'appareil, sauf en partie à distance (prénom, avatar, niveau et réponses envoyés aux autres joueurs de la partie), dans un lien de défi (prénoms et scores), pour le résultat d'un défi (avatar, score, et prénom dès 16 ans ou avec l'accord d'un parent) et pour le classement (nom ou pseudo, avatar, niveau et bonnes réponses).
 - Questions rédigées par Claude et vérifiées dans Wikipédia ; une relecture humaine reste conseillée rédigées par Claude, à relire ; objectif 1 500.
 - Pas de dépôt GitHub créé : le code est livré dans ce dossier.

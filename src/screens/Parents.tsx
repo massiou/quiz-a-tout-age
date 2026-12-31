@@ -2,9 +2,10 @@ import { useState } from 'react'
 import { Bouton, Ecran } from '../ui/Bouton'
 import { ClavierPin } from '../ui/Pin'
 import { definirPin, pinActif, pinValide, retirerPin } from '../securite/parental'
-import { classementActif, oublierProfils } from '../classement'
+import { AGE_MIN, ageAutorise, classementActif, oublierProfils } from '../classement'
 import type { Joueur } from '../types'
 import { ParentsClassement } from './Classement'
+import { chargerAccords, donnerAccord } from '../retours'
 import { effacerTout, exporter, nomFichier, restaurer, verifierSauvegarde } from '../securite/sauvegarde'
 
 type Etape = { kind: 'menu' } | { kind: 'pin'; premier?: string } | { kind: 'restaurer'; donnees: Parameters<typeof restaurer>[0]; resume: string } | { kind: 'effacer' }
@@ -24,6 +25,8 @@ export function Parents({ joueurs, onDonneesChangees, onConfidentialite, onRetou
   const [etape, setEtape] = useState<Etape>({ kind: 'menu' })
   const [pin, setPin] = useState('')
   const [message, setMessage] = useState<string | null>(null)
+  const [accords, setAccords] = useState(chargerAccords)
+  const jeunes = joueurs.filter((j) => !ageAutorise(j))
 
   if (etape.kind === 'pin') {
     const confirmer = etape.premier !== undefined
@@ -75,6 +78,7 @@ export function Parents({ joueurs, onDonneesChangees, onConfidentialite, onRetou
                 oublierProfils() // profils des statistiques de jeu, effacés chez le service
                 effacerTout()
               }
+              setAccords(chargerAccords())
               onDonneesChangees()
               setMessage(restauration ? '✓ Sauvegarde restaurée.' : '✓ Toutes les données du jeu ont été effacées.')
               setEtape({ kind: 'menu' })
@@ -121,6 +125,29 @@ export function Parents({ joueurs, onDonneesChangees, onConfidentialite, onRetou
       </section>
 
       {classementActif && <ParentsClassement joueurs={joueurs} />}
+
+      {classementActif && jeunes.length > 0 && (
+        <section className="flex flex-col gap-3 rounded-2xl bg-white p-4 shadow">
+          <h2 className="text-lg font-bold">⚔️ Prénom dans les défis</h2>
+          <p className="text-sm text-indigo-900/70">
+            Quand un joueur termine un défi reçu par lien, la personne qui l'a envoyé voit son avatar et son score. Avant {AGE_MIN} ans, son
+            prénom n'est envoyé que si un parent l'accepte ici. Il est gardé 7 jours chez Supabase.
+          </p>
+          {!actif && <p className="rounded-xl bg-orange-100 p-3 text-sm font-bold">Choisis d'abord un code parental, pour qu'un enfant ne puisse pas donner cet accord lui-même.</p>}
+          {jeunes.map((j) => (
+            <label key={j.id} className="flex min-h-11 items-center gap-3 font-bold">
+              <input
+                type="checkbox"
+                className="h-6 w-6"
+                disabled={!actif}
+                checked={actif && accords.includes(j.id)}
+                onChange={(e) => setAccords(donnerAccord(j.id, e.target.checked))}
+              />
+              <span>{j.avatar} J'accepte que le prénom de {j.nom} soit envoyé</span>
+            </label>
+          ))}
+        </section>
+      )}
 
       <section className="flex flex-col gap-3 rounded-2xl bg-white p-4 shadow">
         <h2 className="text-lg font-bold">💾 Sauvegarde</h2>

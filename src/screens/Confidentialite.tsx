@@ -1,6 +1,6 @@
 import { Ecran } from '../ui/Bouton'
 import { statistiquesActives } from '../stats'
-import { classementActif } from '../classement'
+import { AGE_MIN, classementActif } from '../classement'
 
 function Bloc({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -54,7 +54,9 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
         {classementActif && (
           <p>
             Quand quelqu'un termine le défi, quel que soit son âge, son avatar et son score sont envoyés à Supabase, pour que la personne qui a
-            envoyé le lien les voie en ouvrant le jeu. Jamais le prénom, l'âge ni les questions. Seul l'appareil qui a envoyé le lien peut
+            envoyé le lien les voie en ouvrant le jeu. Son prénom (ou surnom) est envoyé aussi à partir de {AGE_MIN} ans (ou au niveau 5 si l'âge n'est
+            pas indiqué). Avant {AGE_MIN} ans, il ne l'est que si un parent l'accepte dans Espace parents › Prénom dans les défis, accord
+            qu'il peut retirer au même endroit. Jamais l'âge ni les questions. Seul l'appareil qui a envoyé le lien peut
             les lire, et ils sont effacés après 7 jours. Comme pour tout service en ligne, l'hébergeur voit l'adresse IP de l'appareil.
           </p>
         )}

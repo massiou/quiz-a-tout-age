@@ -77,7 +77,10 @@ export function RetoursDefi() {
         {retours.map((r) => (
           <li key={r.numero} className="flex items-center gap-3 rounded-2xl bg-white p-2 px-3">
             <span className="text-3xl">{r.avatar}</span>
-            <span className="flex-1 text-xl font-black">{r.points}/{r.total}</span>
+            <span className="min-w-0 flex-1 text-xl font-black">
+              {r.nom && <span className="block truncate text-base font-bold">{r.nom}</span>}
+              {r.points}/{r.total}
+            </span>
             <span className="text-sm font-bold text-indigo-900/70">Toi {r.moi.avatar} {r.moi.points}/{r.moi.total}</span>
           </li>
         ))}
@@ -126,7 +129,7 @@ export function DefiIntro({ defi, jouables, onRelever, onAccueil }: {
         {jouables > 0 ? (
           <>
             {defi.id && retoursActifs && (
-              <p className="text-center text-sm text-indigo-900/70">À la fin, ton avatar et ton score, sans ton prénom, seront montrés à la personne qui te défie.</p>
+              <p className="text-center text-sm text-indigo-900/70">À la fin, ton avatar et ton score seront montrés à la personne qui te défie. Ton prénom aussi, à partir de 16 ans ou si un parent l'accepte.</p>
             )}
             <Bouton onClick={onRelever}>💪 Relever le défi</Bouton>
           </>
