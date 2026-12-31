@@ -29,12 +29,14 @@ export function plusDifficiles(lignes: Reussite[], min = 20): Difficulte[] {
 }
 
 /** Réussite par niveau, tous thèmes confondus. */
-export function parNiveau(lignes: Reussite[]): { niveau: number; questions: number; bonnes: number }[] {
-  const m = new Map<number, { niveau: number; questions: number; bonnes: number }>()
+export function parNiveau(lignes: Reussite[]): { niveau: number; questions: number; bonnes: number; duree: number; minutees: number }[] {
+  const m = new Map<number, { niveau: number; questions: number; bonnes: number; duree: number; minutees: number }>()
   for (const l of lignes) {
-    const n = m.get(l.niveau) ?? { niveau: l.niveau, questions: 0, bonnes: 0 }
+    const n = m.get(l.niveau) ?? { niveau: l.niveau, questions: 0, bonnes: 0, duree: 0, minutees: 0 }
     n.questions += l.questions
     n.bonnes += l.bonnes
+    n.duree += l.duree ?? 0
+    n.minutees += l.questions_minutees ?? 0
     m.set(l.niveau, n)
   }
   return [...m.values()].sort((a, b) => a.niveau - b.niveau)
@@ -105,3 +107,17 @@ export function classementQuestions<T extends Parameters<typeof surPeriode>[0]>(
     return { ...l, rang }
   })
 }
+
+/** Durée lisible : « 45 s », « 12 min », « 1 h 05 ». « – » si rien n'est connu. */
+export function duree(secondes: number | undefined | null): string {
+  if (!secondes || secondes < 1) return '–'
+  const s = Math.round(secondes)
+  if (s < 60) return `${s} s`
+  const min = Math.round(s / 60)
+  if (min < 60) return `${min} min`
+  return `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}`
+}
+
+/** Secondes moyennes par question, sur les seules questions dont la durée est connue. */
+export const parQuestion = (secondes: number | undefined, questions: number | undefined) =>
+  secondes && questions ? `${Math.round(secondes / questions)} s/question` : '–'

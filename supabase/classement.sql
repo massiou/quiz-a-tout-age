@@ -186,6 +186,8 @@ create table if not exists public.stats_profils (
   cree_le timestamptz not null default now(),
   vu_le timestamptz not null default now()
 );
+-- Temps passé (secondes) : la durée de la partie, partagée entre les joueurs et entre les thèmes au prorata des questions.
+alter table public.stats_parties add column if not exists duree smallint check (duree between 0 and 7200);
 alter table public.stats_parties add column if not exists profil uuid references public.stats_profils (id) on delete set null;
 create index if not exists stats_parties_profil on public.stats_parties (profil, jouee_le);
 alter table public.stats_profils enable row level security;
@@ -194,13 +196,17 @@ revoke all on public.stats_profils from anon, authenticated;
 -- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout),
 -- avec son profil s'il est donné (p_profil, p_avatar, p_couleur). Au plus 600 résultats par minute pour tout le site,
 -- et 20 parties par heure pour un même profil.
+-- p_duree : secondes passées par ce joueur sur la partie (1 à 7200), facultatif.
 drop function if exists public.stats_envoyer(int, text, jsonb);
+drop function if exists public.stats_envoyer(int, text, jsonb, uuid, text, text);
 create or replace function public.stats_envoyer(p_niveau int, p_sorte text, p_themes jsonb,
-  p_profil uuid default null, p_avatar text default null, p_couleur text default null)
+  p_profil uuid default null, p_avatar text default null, p_couleur text default null, p_duree int default null)
 returns boolean language plpgsql security definer set search_path = '' as $$
 declare
   v_valide boolean;
   v_profil uuid := null;
+  v_total int;
+  v_duree int := case when p_duree between 1 and 7200 then p_duree end;
 begin
   if p_niveau not between 1 and 5 or p_sorte not in ('famille', 'solo', 'defi', 'distance') then return false; end if;
   if jsonb_typeof(p_themes) <> 'array' or jsonb_array_length(p_themes) not between 1 and 15 then return false; end if;
@@ -214,7 +220,8 @@ begin
     into v_valide
     from jsonb_array_elements(p_themes) t;
   if not coalesce(v_valide, false) then return false; end if;
-  if (select sum((t->>'total')::int) from jsonb_array_elements(p_themes) t) > 15 then return false; end if;
+  select sum((t->>'total')::int) into v_total from jsonb_array_elements(p_themes) t;
+  if v_total > 15 then return false; end if;
   if (select count(distinct partie) from public.stats_parties where jouee_le > now() - interval '1 minute') >= 600 then return false; end if;
   -- Profil : gardé seulement si l'avatar et la couleur sont valables ; sinon la partie reste anonyme.
   if p_profil is not null and char_length(coalesce(p_avatar, '')) between 1 and 8
@@ -226,8 +233,9 @@ begin
     on conflict (id) do update set avatar = excluded.avatar, couleur = excluded.couleur, niveau = excluded.niveau, vu_le = now();
     v_profil := p_profil;
   end if;
-  insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total, profil)
-  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int, v_profil
+  insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total, profil, duree)
+  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int, v_profil,
+         round(v_duree::numeric * (t->>'total')::int / v_total)::int
   from jsonb_array_elements(p_themes) t, (select gen_random_uuid() as id) v;
   if random() < 0.01 then
     delete from public.stats_parties where jouee_le < now() - interval '1 year';
@@ -247,7 +255,7 @@ end $$;
 
 revoke all on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text), public.stats_oublier(uuid) from public;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text, int), public.stats_oublier(uuid) from public;
 grant execute on function public.classement_inscrire(uuid, text, text, text, text), public.classement_envoyer(uuid, text, int, int, int),
   public.classement_envoyer(uuid, text, int, int, int, jsonb), public.classement_retirer(uuid, text),
-  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text), public.stats_oublier(uuid) to anon;
+  public.classement_semaine(int, uuid[], text), public.stats_envoyer(int, text, jsonb, uuid, text, text, int), public.stats_oublier(uuid) to anon;

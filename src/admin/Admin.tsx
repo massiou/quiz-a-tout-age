@@ -11,7 +11,7 @@ import {
   accepterLien, admin, chargerSession, deconnecter, demanderCode, ErreurService, serviceActif, verifierCode,
   type Banni, type Jour, type JoueurAdmin, type Profil, type Resume, type Reussite,
 } from './service'
-import { actualiteParJour, banque, classementQuestions, decaler, jourParis, parNiveau, parTheme, plusDifficiles, pourcent, type Periode } from './calculs'
+import { actualiteParJour, banque, classementQuestions, decaler, duree, parQuestion, jourParis, parNiveau, parTheme, plusDifficiles, pourcent, type Periode } from './calculs'
 
 const nomTheme = (id: string | null) => {
   const t = THEMES.find((x) => x.id === id)
@@ -171,6 +171,10 @@ function TableauDeBord() {
           <Chiffre valeur={resume.tous_questions_semaine ?? '–'} legende="questions" />
           <Chiffre valeur={resume.tous_questions_semaine ? pourcent(resume.tous_bonnes_semaine ?? 0, resume.tous_questions_semaine) : '–'} legende="de bonnes réponses" />
         </div>
+        <div className="mt-3 grid grid-cols-2 gap-3">
+          <Chiffre valeur={duree(resume.tous_duree_semaine)} legende="de jeu cette semaine" />
+          <Chiffre valeur={parQuestion(resume.tous_duree_semaine, resume.tous_questions_minutees_semaine)} legende="en moyenne par question" />
+        </div>
         <p className="mt-3 text-sm text-indigo-900/60">
           Statistiques anonymes de tous les âges{resume.tous_depuis ? `, comptées depuis le ${dateCourte(resume.tous_depuis)}` : ' : rien de reçu pour l’instant'}.
           Une partie en famille à trois compte pour trois.
@@ -193,7 +197,7 @@ function TableauDeBord() {
               <div
                 className={`rounded-t ${j.jour === aujourdhui ? 'bg-indigo-700' : 'bg-indigo-400'}`}
                 style={{ height: `${(j.parties / max) * 100}%`, minHeight: j.parties ? 2 : 0 }}
-                title={`${jourCourt(j.jour)} : ${j.parties} parties (tous âges), ${pourcent(j.bonnes, j.questions)}, ${j.joueurs} joueurs du classement`}
+                title={`${jourCourt(j.jour)} : ${j.parties} parties (tous âges), ${pourcent(j.bonnes, j.questions)}, ${duree(j.duree)} de jeu, ${j.joueurs} joueurs du classement`}
               />
             </div>
           ))}
@@ -211,7 +215,7 @@ function TableauDeBord() {
           <ul className="flex flex-col gap-2">
             {niveaux.map((n) => (
               <li key={n.niveau}>
-                <div className="flex justify-between text-sm"><b>Niveau {n.niveau}</b><span>{n.questions} questions · {pourcent(n.bonnes, n.questions)}</span></div>
+                <div className="flex justify-between text-sm"><b>Niveau {n.niveau}</b><span>{n.questions} questions · {pourcent(n.bonnes, n.questions)} · {parQuestion(n.duree, n.minutees)}</span></div>
                 <Barre part={n.questions / maxNiveau} />
               </li>
             ))}
@@ -492,8 +496,8 @@ function Profils() {
             <div className="min-w-0 flex-1">
               <div className="font-bold">{nomProfil(p.id)} <span className="rounded bg-indigo-100 px-1.5 text-xs">Niv. {p.niveau}</span></div>
               <div className="text-xs text-indigo-900/60">
-                Semaine : {p.parties_semaine} parties, {pourcent(p.bonnes_semaine, p.questions_semaine)} · Total : {p.parties} parties,{' '}
-                {pourcent(p.bonnes, p.questions)} de {p.questions} questions · vu le {dateCourte(p.vu_le)}
+                Semaine : {p.parties_semaine} parties, {pourcent(p.bonnes_semaine, p.questions_semaine)}, {duree(p.duree_semaine)} · Total : {p.parties} parties,{' '}
+                {pourcent(p.bonnes, p.questions)} de {p.questions} questions, {duree(p.duree)} de jeu · vu le {dateCourte(p.vu_le)}
               </div>
             </div>
             <button
@@ -567,7 +571,9 @@ function TopQuestions() {
             <Avatar joueur={{ avatar: l.profil.avatar, couleur: l.profil.couleur ?? undefined }} taille="sm" />
             <div className="min-w-0 flex-1">
               <div className="font-bold">{nomProfil(l.profil.id)} <span className="rounded bg-indigo-100 px-1.5 text-xs">Niv. {l.profil.niveau}</span></div>
-              <div className="text-xs text-indigo-900/60">{l.parties} parties · {pourcent(l.bonnes, l.questions)} de bonnes réponses</div>
+              <div className="text-xs text-indigo-900/60">
+                {l.parties} parties · {pourcent(l.bonnes, l.questions)} de bonnes réponses · {duree(periode === 'semaine' ? l.profil.duree_semaine : periode === 'mois' ? l.profil.duree_mois : l.profil.duree)} de jeu
+              </div>
             </div>
             <div className="text-right"><div className="text-xl font-extrabold text-indigo-700">{l.questions}</div><div className="text-xs">questions</div></div>
           </li>
