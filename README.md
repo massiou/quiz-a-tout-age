@@ -105,7 +105,8 @@ Mise en route (une fois) :
 - **Chrono et avancement en barres** : la barre du chrono se vide (lisible sans savoir lire les nombres), une barre montre l'avancement de la partie.
 - **Revoir ses erreurs** en fin de partie : chaque question ratée avec la bonne réponse, l'explication et la source.
 - **Rejouer en un geste** : l'accueil propose « Rejouer avec… », avec les mêmes joueurs et réglages (`quiz.groupes`, effacé par « Tout effacer »).
-- **Démarrage court** : un prénom et un âge suffisent pour jouer. Les réglages sont facultatifs, par un lien sous « C'est parti ! ».
+- **Démarrage court** : un prénom et un âge suffisent pour jouer. Les réglages sont facultatifs.
+- **Thèmes visibles** : l'écran des joueurs affiche les thèmes choisis juste au-dessus de « C'est parti ! », avant même d'écrire un prénom ; les toucher ouvre « Thèmes et réglages ».
 - **Réglages gardés** : thèmes, nombre de manches et options sont repris à la partie suivante (`quiz.reglages`, effacé par « Tout effacer »).
 
 ## Sécurité et vie privée

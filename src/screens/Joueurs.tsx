@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { BarreAction, Bouton, Ecran } from '../ui/Bouton'
-import { AVATARS, NIVEAUX } from '../themes'
+import { AVATARS, NIVEAUX, THEMES, resumeThemes } from '../themes'
 import { niveauPourAge } from '../banque'
-import type { Joueur, Niveau } from '../types'
+import type { Joueur, Niveau, ThemeId } from '../types'
 import { Avatar } from '../ui/Avatar'
 import { nettoyerPseudo, pseudoGrossier } from '../securite/pseudo'
 import { oublierProfils, retirer } from '../classement'
@@ -23,8 +23,8 @@ export function Joueurs(props: {
   /** Reçoit les joueurs de la partie, y compris celui qu'on vient d'écrire. */
   onSuite: (groupe: Joueur[]) => void
   libelleSuite?: string
-  /** Partie sur cet appareil : ouvre les réglages, facultatifs. */
-  onReglages?: (groupe: Joueur[]) => void
+  /** Partie sur cet appareil : thèmes choisis, et ouverture des réglages (facultatifs), même si les joueurs ne sont pas encore prêts. */
+  themes?: { choisis: ThemeId[]; onChoisir: () => void }
   onRetour: () => void
 }) {
   const { mode, joueurs, selection, onChange } = props
@@ -210,13 +210,26 @@ export function Joueurs(props: {
       </div>
 
       <BarreAction>
+        {props.themes && <CarteThemes choisis={props.themes.choisis} onClick={() => continuer(props.themes!.onChoisir)} />}
         <Bouton onClick={() => continuer(props.onSuite)} disabled={!pret}>{pret ? props.libelleSuite ?? 'Continuer' : manque}</Bouton>
-        {props.onReglages && pret && (
-          <button className="min-h-11 px-3 font-bold text-indigo-700 underline underline-offset-4" onClick={() => continuer(props.onReglages!)}>
-            ⚙️ Choisir les thèmes et les réglages
-          </button>
-        )}
       </BarreAction>
     </Ecran>
+  )
+}
+
+/** Toujours visible au-dessus de « C'est parti ! » : un nouveau joueur voit les thèmes et sait qu'il peut les choisir. */
+function CarteThemes({ choisis, onClick }: { choisis: ThemeId[]; onClick: () => void }) {
+  const resume = resumeThemes(choisis)
+  return (
+    <button onClick={onClick} aria-label={`Thèmes : ${resume}. Choisir les thèmes et les réglages`}
+      className="rounded-2xl border-2 border-indigo-200 bg-white px-3 py-2 text-left transition hover:border-indigo-400">
+      <span className="flex items-center justify-between gap-2">
+        <span className="min-w-0 truncate font-bold">Thèmes : {resume}</span>
+        <span className="shrink-0 rounded-full bg-indigo-100 px-3 py-1 text-sm font-bold text-indigo-700">Choisir ›</span>
+      </span>
+      <span className="mt-1 flex justify-between" aria-hidden="true">
+        {THEMES.map((t) => <span key={t.id} className={choisis.includes(t.id) ? '' : 'opacity-25 grayscale'}>{t.emoji}</span>)}
+      </span>
+    </button>
   )
 }

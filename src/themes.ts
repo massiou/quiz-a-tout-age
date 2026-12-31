@@ -19,6 +19,14 @@ export const THEMES: { id: ThemeId; nom: string; emoji: string; bg: string; text
 export const theme = (id: ThemeId) => THEMES.find((t) => t.id === id)!
 export const THEME_IDS: ThemeId[] = THEMES.map((t) => t.id)
 
+/** Thèmes choisis en quelques mots : « tous (13) », « Maths et Nature », « 5 sur 13 ». */
+export function resumeThemes(ids: readonly ThemeId[]): string {
+  const choisis = THEMES.filter((t) => ids.includes(t.id))
+  if (choisis.length === 0) return 'aucun'
+  if (choisis.length === THEMES.length) return `tous (${THEMES.length})`
+  return choisis.length <= 2 ? choisis.map((t) => t.nom).join(' et ') : `${choisis.length} sur ${THEMES.length}`
+}
+
 export const NIVEAUX: { niveau: Niveau; nom: string; ages: string; classe: string }[] = [
   { niveau: 1, nom: 'Pousse', ages: '4–6 ans', classe: 'Maternelle, CP' },
   { niveau: 2, nom: 'Explorateur', ages: '7–8 ans', classe: 'CE1, CE2' },
