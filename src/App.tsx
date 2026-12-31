@@ -20,7 +20,7 @@ import { DemandePin } from './ui/Pin'
 import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
 import { DefiIntro, DefiResultat } from './screens/Defi'
-import { ajouterScore, decoderDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
+import { ajouterScore, lireDefi, toursDuDefi, type Defi, type ScoreDefi } from './defi'
 import { codeValide } from './enligne/salon'
 import { banqueDeBase, fusionner } from './banque'
 import { construirePartie, preparerTour, scores } from './game'
@@ -37,13 +37,13 @@ type Parcours = 'survie' | 'revision' | 'local' | 'enligne' | 'defi'
 type EnLigne = { role: 'hote' } | { role: 'invite'; code: string }
 
 /**
- * Lit un lien de défi (#defi=…) ou de partie à distance (#salon=CODE).
+ * Lit un lien de défi (#d=…, ou #defi=… pour les anciens) ou de partie à distance (#salon=CODE).
  * Le lien de défi est retiré de l'adresse tout de suite ; celui de la partie reste jusqu'à ce qu'on la quitte,
  * pour pouvoir revenir dans la partie si la page se recharge.
  */
 function lireLien(): { defi: Defi | null; salon: string | null } {
   const hash = location.hash
-  const defi = hash.startsWith('#defi=') ? decoderDefi(hash.slice(6)) : null
+  const defi = lireDefi(hash)
   const code = hash.startsWith('#salon=') ? hash.slice(7).toUpperCase() : null
   const salon = code && codeValide(code) ? code : null
   if (hash && !salon) effacerLien()

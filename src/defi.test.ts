@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { ajouterScore, classementDefi, decoderDefi, encoderDefi, lienDefi, toursDuDefi, type Defi } from './defi'
+import { ajouterScore, classementDefi, decoderDefi, decoderDefiCourt, empreinte, encoderDefi, encoderDefiCourt, lienDefi, lireDefi, toursDuDefi, type Defi } from './defi'
 import { QUESTIONS } from './data'
 
 const ids = QUESTIONS.filter((q) => q.niveau === 3).slice(0, 10).map((q) => q.id)
@@ -10,9 +10,6 @@ describe('défi par lien', () => {
     const code = encoderDefi(defi)
     expect(code).toMatch(/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]{22}$/)
     expect(decoderDefi(code)).toEqual(defi)
-    const lien = lienDefi(defi, 'https://exemple.fr/quiz/')
-    expect(lien.startsWith('https://exemple.fr/quiz/#defi=')).toBe(true)
-    expect(lien.length).toBeLessThan(600)
   })
 
   it('retire les scores d’un lien modifié à la main, mais garde les questions', () => {
@@ -57,5 +54,60 @@ describe('défi par lien', () => {
     d = ajouterScore(d, { nom: 'léa ', avatar: '🦊', points: 9, total: 10 })
     expect(d.scores.map((s) => s.nom)).toEqual(['Tom', 'léa '])
     expect(classementDefi(d.scores).map((s) => s.points)).toEqual([9, 8])
+  })
+
+  describe('lien court', () => {
+    const base = 'https://exemple.fr/quiz/'
+    const tom = { id: 'x', nom: 'Tom', avatar: '🐸', niveau: 1 as const }
+    const questions = (d: Defi) => toursDuDefi(d, QUESTIONS, tom).map((m) => m.tours[0].question.id)
+    const recu = (lien: string) => lireDefi(new URL(lien).hash)!
+
+    it('est court et redonne les mêmes questions, réglages et scores', () => {
+      const lien = lienDefi(defi, base)
+      expect(lien.startsWith(`${base}#d=`)).toBe(true)
+      expect(lien.length).toBeLessThan(base.length + 75)
+      const d = recu(lien)
+      expect({ ...d, ids }).toEqual(defi)
+      expect(questions(d)).toEqual(ids)
+    })
+
+    it('peut être renvoyé avec un score de plus', () => {
+      const d = recu(lienDefi(ajouterScore(recu(lienDefi(defi, base)), { nom: 'Tom', avatar: '🐸', points: 8, total: 10 }), base))
+      expect(questions(d)).toEqual(ids)
+      expect(d.scores.map((s) => [s.nom, s.points])).toEqual([['Léa', 7], ['Tom', 8]])
+    })
+
+    it('garde les anciens liens valides', () => {
+      expect(lireDefi(`#defi=${encoderDefi(defi)}`)).toEqual(defi)
+      expect(lireDefi('#salon=ABCDEF')).toBeNull()
+    })
+
+    it('ne change pas de format : un lien déjà envoyé reste lisible', () => {
+      expect(empreinte('act-20261217-1')).toBe('~bc2948')
+      expect(decoderDefiCourt('CwpIXpNIWmdIW_tIY99IZWtIYCdIYbNIaY9IayNKpQAE8J-migRMw6lhBwoUA0Kz4cQ')).toMatchObject({ niveau: 3, chrono: true, bonus: false, scores: defi.scores })
+    })
+
+    it('perd ses scores s’il est modifié, et est refusé s’il est abîmé', () => {
+      const octets = Uint8Array.from(atob(encoderDefiCourt(defi)!.replace(/-/g, '+').replace(/_/g, '/').padEnd(68, '=')), (c) => c.charCodeAt(0))
+      octets[octets.length - 8] = 10 // points de Léa
+      const d = decoderDefiCourt(btoa(String.fromCharCode(...octets)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''))!
+      expect(questions(d)).toEqual(ids)
+      expect(d.scores).toEqual([])
+      expect(d.scoresRetires).toBe(true)
+      for (const code of ['', 'abc', 'nimporte quoi', 'A'.repeat(5000), encoderDefiCourt(defi)!.slice(0, 30)]) expect(decoderDefiCourt(code)).toBeNull()
+      expect(decoderDefiCourt(encoderDefiCourt({ ...defi, ids: [] })!)).toBeNull()
+    })
+
+    it('repasse au lien long si deux questions ont la même empreinte', () => {
+      const vues = new Map<string, string>()
+      let paire: string[] = []
+      for (let i = 0; paire.length === 0; i++) {
+        const e = empreinte(`q-${i}`)
+        if (vues.has(e)) paire = [vues.get(e)!, `q-${i}`]
+        vues.set(e, `q-${i}`)
+      }
+      expect(encoderDefiCourt({ ...defi, ids: [paire[0]] }, [{ ...QUESTIONS[0], id: paire[1] }])).toBeNull()
+      expect(lienDefi({ ...defi, ids: paire }, base)).toContain('#defi=')
+    })
   })
 })
