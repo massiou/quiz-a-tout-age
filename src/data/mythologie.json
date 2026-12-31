@@ -12217,5 +12217,465 @@
       "triade précapitoline",
       "Romulus"
     ]
+  },
+  {
+    "id": "myt-5-0381",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quoi la nymphe Syrinx fut-elle changée pour échapper au dieu Pan ?",
+    "choix": [
+      "En étoile",
+      "En laurier",
+      "En roseaux",
+      "En source"
+    ],
+    "reponse": 2,
+    "explication": "Pan coupa les roseaux et en fit la flûte qui porte son nom, aussi appelée syrinx.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Syrinx_(mythologie)",
+    "verif": [
+      "roseau",
+      "flûte"
+    ]
+  },
+  {
+    "id": "myt-5-0382",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que devint Hylas, jeune compagnon d'Héraclès pendant le voyage des Argonautes ?",
+    "choix": [
+      "Des nymphes l'attirèrent dans une source",
+      "Il fut changé en pierre",
+      "Il devint roi de Colchide",
+      "Un aigle l'enleva"
+    ],
+    "reponse": 0,
+    "explication": "Héraclès le chercha si longtemps que le navire Argo repartit sans lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hylas",
+    "verif": [
+      "nymphes",
+      "source",
+      "Argo"
+    ]
+  },
+  {
+    "id": "myt-5-0383",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu est, selon la légende, le père de Romulus et Rémus, fils de Rhéa Silvia ?",
+    "choix": [
+      "Mars",
+      "Apollon",
+      "Jupiter",
+      "Neptune"
+    ],
+    "reponse": 0,
+    "explication": "Leur mère avait été forcée de devenir vestale par son oncle Amulius, qui voulait l'empêcher d'avoir des enfants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rh%C3%A9a_Silvia",
+    "verif": [
+      "Mars",
+      "Amulius",
+      "vestale"
+    ]
+  },
+  {
+    "id": "myt-5-0384",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce que le Fimbulvetr de la mythologie nordique ?",
+    "choix": [
+      "Un marteau volé",
+      "Un banquet des dieux",
+      "Un hiver terrible qui annonce le Ragnarök",
+      "Un navire fait d'ongles"
+    ],
+    "reponse": 2,
+    "explication": "Trois hivers s'y suivraient sans aucun été entre eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fimbulvetr",
+    "verif": [
+      "hiver",
+      "Ragnarök"
+    ]
+  },
+  {
+    "id": "myt-5-0385",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau sacré d'Héliopolis, en Égypte, est souvent rapproché du phénix des Grecs ?",
+    "choix": [
+      "Le faucon d'Horus",
+      "L'ibis de Thot",
+      "Le Bénou",
+      "Le vautour de Nekhbet"
+    ],
+    "reponse": 2,
+    "explication": "On le représentait souvent comme un héron. Il était lié au Soleil et à la création du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9nou",
+    "verif": [
+      "Héliopolis",
+      "phénix",
+      "héron"
+    ]
+  },
+  {
+    "id": "myt-5-0386",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lieu la déesse-serpent Mertseger protégeait-elle en Égypte ?",
+    "choix": [
+      "Le phare d'Alexandrie",
+      "La nécropole de Thèbes",
+      "Le port de Memphis",
+      "Les sources du Nil"
+    ],
+    "reponse": 1,
+    "explication": "Son nom signifie « celle qui aime le silence ». Les artisans de Deir el-Médineh la vénéraient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mertseger",
+    "verif": [
+      "silence",
+      "nécropole"
+    ]
+  },
+  {
+    "id": "myt-5-0387",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sous quelle forme Vishnou mesura-t-il l'univers en trois pas ?",
+    "choix": [
+      "Un homme-lion nommé Narasimha",
+      "Un nain nommé Vamana",
+      "Un sanglier nommé Varaha",
+      "Un poisson nommé Matsya"
+    ],
+    "reponse": 1,
+    "explication": "Il avait demandé au roi Bali autant de terre que ses trois pas pourraient couvrir, puis il devint géant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vamana",
+    "verif": [
+      "nain",
+      "trois pas",
+      "Bali"
+    ]
+  },
+  {
+    "id": "myt-5-0388",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité a Yatagarasu, le corbeau divin de la mythologie japonaise ?",
+    "choix": [
+      "Il est aveugle",
+      "Il a trois pattes",
+      "Il a deux têtes",
+      "Il est en or massif"
+    ],
+    "reponse": 1,
+    "explication": "Il guida l'empereur légendaire Jinmu. Il figure sur l'emblème de l'équipe du Japon de football.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yatagarasu",
+    "verif": [
+      "trois pattes",
+      "Jinmu"
+    ]
+  },
+  {
+    "id": "myt-5-0389",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie chinoise, que fait sans fin Jingwei, une jeune fille changée en oiseau ?",
+    "choix": [
+      "Elle jette des cailloux et des branches dans la mer pour la combler",
+      "Elle chante pour réveiller le Soleil",
+      "Elle garde les pêches d'immortalité",
+      "Elle tisse les nuages du matin"
+    ],
+    "reponse": 0,
+    "explication": "Fille de l'empereur Yan, elle s'était noyée dans la mer de l'Est.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jingwei",
+    "verif": [
+      "mer",
+      "cailloux",
+      "combler"
+    ]
+  },
+  {
+    "id": "myt-5-0390",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle catastrophe le dieu chinois Gonggong provoqua-t-il en heurtant le mont Buzhou ?",
+    "choix": [
+      "La mer se changea en glace",
+      "Le ciel bascula et la terre fut inondée",
+      "Le Soleil s'éteignit pour toujours",
+      "La Lune se coupa en deux"
+    ],
+    "reponse": 1,
+    "explication": "La déesse Nüwa dut réparer le ciel avec des pierres de cinq couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gonggong",
+    "verif": [
+      "Buzhou",
+      "Nüwa"
+    ]
+  },
+  {
+    "id": "myt-5-0391",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans les légendes galloises, avec qui Pwyll, prince de Dyfed, échange-t-il sa place pendant un an ?",
+    "choix": [
+      "Merlin l'enchanteur",
+      "Le roi Arthur",
+      "Math, roi de Gwynedd",
+      "Arawn, roi de l'Autre Monde"
+    ],
+    "reponse": 3,
+    "explication": "Le récit ouvre les « Quatre branches du Mabinogi ». Pwyll épouse ensuite Rhiannon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pwyll",
+    "verif": [
+      "Arawn",
+      "Rhiannon"
+    ]
+  },
+  {
+    "id": "myt-5-0392",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le rôle des lamassu, taureaux ailés à tête humaine de Mésopotamie ?",
+    "choix": [
+      "Porter la pluie",
+      "Tirer le char du Soleil",
+      "Juger les morts",
+      "Garder les portes des palais"
+    ],
+    "reponse": 3,
+    "explication": "De nombreux exemplaires assyriens ont cinq pattes : ils semblent immobiles de face et en marche de côté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lamassu",
+    "verif": [
+      "taureau",
+      "porte",
+      "palais"
+    ]
+  },
+  {
+    "id": "myt-5-0393",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie maya, que désigne Xibalba ?",
+    "choix": [
+      "La planète Vénus",
+      "Le dieu du maïs",
+      "Une danse de la pluie",
+      "Le monde souterrain"
+    ],
+    "reponse": 3,
+    "explication": "Les jumeaux héroïques du « Popol Vuh » y affrontent ses seigneurs au jeu de balle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xibalba",
+    "verif": [
+      "souterrain",
+      "Popol Vuh"
+    ]
+  },
+  {
+    "id": "myt-5-0394",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité physique a le Curupira, protecteur des forêts dans le folklore brésilien ?",
+    "choix": [
+      "Il est invisible la nuit",
+      "Il a une queue de poisson",
+      "Il n'a qu'un seul bras",
+      "Ses pieds sont tournés vers l'arrière"
+    ],
+    "reponse": 3,
+    "explication": "Ses traces trompent les chasseurs. On le décrit souvent avec des cheveux rouges comme le feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curupira",
+    "verif": [
+      "pieds",
+      "arrière"
+    ]
+  },
+  {
+    "id": "myt-5-0395",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel élément le dieu slave Svarog est-il associé ?",
+    "choix": [
+      "La neige",
+      "Le sommeil",
+      "La mer et les tempêtes",
+      "Le feu et la forge"
+    ],
+    "reponse": 3,
+    "explication": "On le rapproche d'Héphaïstos. Le dieu solaire Dajbog passe pour son fils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Svarog",
+    "verif": [
+      "feu",
+      "Héphaïstos",
+      "Dajbog"
+    ]
+  },
+  {
+    "id": "myt-5-0396",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la religion des Yoruba, de quel domaine Olokun est-il la divinité ?",
+    "choix": [
+      "Les profondeurs de l'océan",
+      "La chasse",
+      "Le tonnerre",
+      "Les carrefours"
+    ],
+    "reponse": 0,
+    "explication": "Selon les régions, Olokun est un dieu ou une déesse. Son culte est ancien au Nigeria et au Bénin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olokun",
+    "verif": [
+      "dieu de la mer",
+      "Yoruba"
+    ]
+  },
+  {
+    "id": "myt-5-0397",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal tient le rôle du farceur rusé dans de nombreux récits amérindiens de l'ouest de l'Amérique du Nord ?",
+    "choix": [
+      "Le castor",
+      "Le bison",
+      "L'aigle",
+      "Le coyote"
+    ],
+    "reponse": 3,
+    "explication": "Selon les peuples, il crée le monde, vole le feu pour les humains ou se prend à ses propres pièges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coyote_(mythologie)",
+    "verif": [
+      "feu",
+      "trickster"
+    ]
+  },
+  {
+    "id": "myt-5-0398",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De quel pays viennent les légendes aborigènes qui font de Baiame le créateur du monde ?",
+    "reponse": "Australie",
+    "variantes": [
+      "l'Australie",
+      "Australia"
+    ],
+    "explication": "Ce « père du ciel » est honoré notamment par les Kamilaroi, dans le sud-est du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baiame",
+    "verif": [
+      "Australie",
+      "Kamilaroi"
+    ]
+  },
+  {
+    "id": "myt-5-0399",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la mythologie des Zoulous, Unkulunkulu, le premier être, serait sorti d'un roseau.",
+    "reponse": true,
+    "explication": "Il aurait ensuite tiré des roseaux les humains et le bétail. Son nom évoque « le très grand ancien ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Unkulunkulu",
+    "verif": [
+      "roseau"
+    ]
+  },
+  {
+    "id": "myt-5-0400",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité a Orthos, frère de Cerbère et gardien du troupeau de Géryon ?",
+    "choix": [
+      "C'est un chien à deux têtes",
+      "C'est un lion ailé",
+      "C'est un serpent à cent yeux",
+      "C'est un taureau de bronze"
+    ],
+    "reponse": 0,
+    "explication": "Héraclès l'abat lors de son dixième travail. Orthos est l'enfant de Typhon et d'Échidna.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orthos",
+    "verif": [
+      "deux têtes",
+      "Géryon"
+    ]
+  },
+  {
+    "id": "myt-5-0401",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que tient en main Daikokuten, l'une des sept divinités japonaises du bonheur ?",
+    "choix": [
+      "Un trident",
+      "Un miroir",
+      "Un éventail de plumes",
+      "Un maillet qui apporte la fortune"
+    ],
+    "reponse": 3,
+    "explication": "Il est souvent debout sur des sacs de riz. Il est associé à la richesse et aux récoltes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daikokuten",
+    "verif": [
+      "maillet",
+      "riz"
+    ]
+  },
+  {
+    "id": "myt-5-0402",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel signe distingue Erlang Shen, dieu guerrier chinois ?",
+    "choix": [
+      "Des ailes de phénix",
+      "Une barbe de feu",
+      "Une queue de dragon",
+      "Un troisième œil au milieu du front"
+    ],
+    "reponse": 3,
+    "explication": "Dans « La Pérégrination vers l'Ouest », il affronte Sun Wukong, le Roi des singes, avec l'aide de son chien céleste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Erlang_Shen",
+    "verif": [
+      "œil",
+      "front"
+    ]
   }
 ]

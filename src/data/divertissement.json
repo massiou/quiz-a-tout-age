@@ -11233,5 +11233,470 @@
       "Nakazawa",
       "survivant"
     ]
+  },
+  {
+    "id": "div-5-0369",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre a réalisé « La Leçon d'anatomie du docteur Tulp » en 1632 ?",
+    "choix": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Pierre Paul Rubens",
+      "Frans Hals"
+    ],
+    "reponse": 0,
+    "explication": "Il avait 25 ou 26 ans. Le tableau est conservé au Mauritshuis, à La Haye.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Le%C3%A7on_d'anatomie_du_docteur_Tulp",
+    "verif": [
+      "Rembrandt",
+      "Mauritshuis"
+    ]
+  },
+  {
+    "id": "div-5-0370",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre, ami du révolutionnaire, a réalisé « La Mort de Marat » en 1793 ?",
+    "choix": [
+      "Jacques-Louis David",
+      "Jean-Baptiste Greuze",
+      "Théodore Géricault",
+      "Antoine-Jean Gros"
+    ],
+    "reponse": 0,
+    "explication": "On y lit la dédicace « À Marat ». La toile est conservée à Bruxelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Mort_de_Marat",
+    "verif": [
+      "David",
+      "Bruxelles"
+    ]
+  },
+  {
+    "id": "div-5-0371",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle artiste suédoise a peint des toiles abstraites dès 1906, avant Kandinsky ?",
+    "choix": [
+      "Hilma af Klint",
+      "Sonia Delaunay",
+      "Tove Jansson",
+      "Paula Modersohn-Becker"
+    ],
+    "reponse": 0,
+    "explication": "Elle demanda que ses œuvres ne soient pas montrées avant vingt ans après sa mort, survenue en 1944.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hilma_af_Klint",
+    "verif": [
+      "abstrait",
+      "vingt ans",
+      "1906"
+    ]
+  },
+  {
+    "id": "div-5-0372",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel motif revient sans cesse dans l'œuvre de la Japonaise Yayoi Kusama ?",
+    "choix": [
+      "Les pois",
+      "Les vagues",
+      "Les rayures",
+      "Les étoiles"
+    ],
+    "reponse": 0,
+    "explication": "Ses citrouilles à pois et ses pièces couvertes de miroirs sont exposées dans le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yayoi_Kusama",
+    "verif": [
+      "pois"
+    ]
+  },
+  {
+    "id": "div-5-0373",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur grec du Ve siècle av. J.-C. est l'auteur du « Discobole » ?",
+    "choix": [
+      "Myron",
+      "Lysippe",
+      "Praxitèle",
+      "Phidias"
+    ],
+    "reponse": 0,
+    "explication": "L'original en bronze est perdu : on le connaît par des copies romaines en marbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Discobole",
+    "verif": [
+      "Myron",
+      "bronze"
+    ]
+  },
+  {
+    "id": "div-5-0374",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte japonais autodidacte, ancien boxeur, est l'auteur de l'église de la Lumière, près d'Osaka ?",
+    "choix": [
+      "Toyō Itō",
+      "Tadao Andō",
+      "Shigeru Ban",
+      "Kenzō Tange"
+    ],
+    "reponse": 1,
+    "explication": "Connu pour ses murs de béton brut, il reçut le prix Pritzker en 1995.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tadao_And%C5%8D",
+    "verif": [
+      "boxeur",
+      "béton",
+      "1995"
+    ]
+  },
+  {
+    "id": "div-5-0375",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel architecte britannique a dessiné le viaduc de Millau, ouvert en 2004 ?",
+    "choix": [
+      "Norman Foster",
+      "David Chipperfield",
+      "Richard Rogers",
+      "James Stirling"
+    ],
+    "reponse": 0,
+    "explication": "L'ingénieur Michel Virlogeux en a conçu la structure. Son plus haut pylône culmine à 343 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Viaduc_de_Millau",
+    "verif": [
+      "Norman Foster",
+      "Virlogeux"
+    ]
+  },
+  {
+    "id": "div-5-0376",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de Bavière fit construire le château de Neuschwanstein, en hommage aux opéras de Wagner ?",
+    "choix": [
+      "Maximilien Ier",
+      "Othon Ier",
+      "Louis II",
+      "Louis Ier"
+    ],
+    "reponse": 2,
+    "explication": "Il aurait inspiré le château de la Belle au bois dormant de Disneyland.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Neuschwanstein",
+    "verif": [
+      "Louis II",
+      "Wagner"
+    ]
+  },
+  {
+    "id": "div-5-0377",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel événement fut construit à Londres le Crystal Palace, immense bâtiment de fer et de verre ?",
+    "choix": [
+      "Les Jeux olympiques de 1908",
+      "L'Exposition universelle de 1851",
+      "Le couronnement de Victoria",
+      "L'ouverture du premier métro"
+    ],
+    "reponse": 1,
+    "explication": "Joseph Paxton, spécialiste des serres, en fit les plans. Il fut détruit par un incendie en 1936.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crystal_Palace_(palais_d'exposition)",
+    "verif": [
+      "1851",
+      "Paxton",
+      "1936"
+    ]
+  },
+  {
+    "id": "div-5-0378",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète latin inspira à Berlioz son grand opéra « Les Troyens » ?",
+    "choix": [
+      "Virgile",
+      "Lucrèce",
+      "Horace",
+      "Ovide"
+    ],
+    "reponse": 0,
+    "explication": "Berlioz écrivit aussi le livret, d'après l'« Énéide ». Il ne vit jamais l'œuvre jouée en entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Troyens",
+    "verif": [
+      "Virgile",
+      "Énéide"
+    ]
+  },
+  {
+    "id": "div-5-0379",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel groupe a sorti en 1966 l'album « Pet Sounds » ?",
+    "choix": [
+      "The Byrds",
+      "The Who",
+      "The Kinks",
+      "The Beach Boys"
+    ],
+    "reponse": 3,
+    "explication": "Brian Wilson en composa et en produisit l'essentiel. On y trouve « God Only Knows ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pet_Sounds",
+    "verif": [
+      "Beach Boys",
+      "God Only Knows"
+    ]
+  },
+  {
+    "id": "div-5-0380",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste danois a tourné « La Passion de Jeanne d'Arc » (1928), célèbre pour ses gros plans ?",
+    "choix": [
+      "Carl Theodor Dreyer",
+      "Bille August",
+      "Victor Sjöström",
+      "Benjamin Christensen"
+    ],
+    "reponse": 0,
+    "explication": "Renée Falconetti joue Jeanne. Une copie de la version d'origine fut retrouvée en 1981 en Norvège.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Passion_de_Jeanne_d'Arc",
+    "verif": [
+      "Dreyer",
+      "Falconetti"
+    ]
+  },
+  {
+    "id": "div-5-0381",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où Marcel Camus transpose-t-il le mythe d'Orphée dans « Orfeu Negro », Palme d'or en 1959 ?",
+    "choix": [
+      "À La Havane, pendant une fête de rue",
+      "À Dakar, sur le port",
+      "À Rio de Janeiro, pendant le carnaval",
+      "À La Nouvelle-Orléans, pendant Mardi gras"
+    ],
+    "reponse": 2,
+    "explication": "Le film a aussi reçu l'Oscar du meilleur film étranger et a fait connaître la bossa nova.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orfeu_Negro",
+    "verif": [
+      "Rio",
+      "carnaval",
+      "1959"
+    ]
+  },
+  {
+    "id": "div-5-0382",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste italien a réalisé « Cinema Paradiso » (1988), l'amitié d'un enfant et d'un projectionniste ?",
+    "choix": [
+      "Roberto Benigni",
+      "Giuseppe Tornatore",
+      "Ettore Scola",
+      "Nanni Moretti"
+    ],
+    "reponse": 1,
+    "explication": "Philippe Noiret joue Alfredo le projectionniste, sur une musique d'Ennio Morricone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cinema_Paradiso",
+    "verif": [
+      "Tornatore",
+      "Noiret",
+      "Morricone"
+    ]
+  },
+  {
+    "id": "div-5-0383",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel acteur incarne Jef Costello, tueur solitaire en imperméable, dans « Le Samouraï » (1967) de Jean-Pierre Melville ?",
+    "choix": [
+      "Yves Montand",
+      "Jean-Paul Belmondo",
+      "Alain Delon",
+      "Lino Ventura"
+    ],
+    "reponse": 2,
+    "explication": "Presque muet, le film a influencé des cinéastes comme John Woo et Jim Jarmusch.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Samoura%C3%AF",
+    "verif": [
+      "Delon",
+      "Costello"
+    ]
+  },
+  {
+    "id": "div-5-0384",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel duo a créé la bande dessinée de science-fiction « L'Incal », parue à partir de 1980 ?",
+    "choix": [
+      "Jodorowsky et Mœbius",
+      "Christin et Mézières",
+      "Goscinny et Uderzo",
+      "Charlier et Giraud"
+    ],
+    "reponse": 0,
+    "explication": "Son héros, John Difool, est un détective minable à qui l'on confie un objet très convoité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Incal",
+    "verif": [
+      "Jodorowsky",
+      "Difool"
+    ]
+  },
+  {
+    "id": "div-5-0385",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pendant quelle guerre se déroule la série de bande dessinée « Les Tuniques bleues » ?",
+    "choix": [
+      "La guerre des Boers",
+      "La guerre de 1870",
+      "La guerre de Crimée",
+      "La guerre de Sécession"
+    ],
+    "reponse": 3,
+    "explication": "Le sergent Chesterfield et le caporal Blutch servent dans la cavalerie de l'Union.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Tuniques_bleues",
+    "verif": [
+      "Sécession",
+      "Blutch"
+    ]
+  },
+  {
+    "id": "div-5-0386",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle époque vit Alix, héros de bande dessinée créé par Jacques Martin en 1948 ?",
+    "choix": [
+      "Celle de Charlemagne",
+      "Celle des pharaons bâtisseurs de pyramides",
+      "Celle de Jules César",
+      "Celle de Louis XIV"
+    ],
+    "reponse": 2,
+    "explication": "Ce jeune Gaulois adopté par un Romain est apparu dans « Le Journal de Tintin ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alix_(bande_dessin%C3%A9e)",
+    "verif": [
+      "César",
+      "Gaulois",
+      "1948"
+    ]
+  },
+  {
+    "id": "div-5-0387",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chorégraphe américain a créé « Revelations » (1960), sur des gospels et des blues ?",
+    "choix": [
+      "Paul Taylor",
+      "Jerome Robbins",
+      "Bob Fosse",
+      "Alvin Ailey"
+    ],
+    "reponse": 3,
+    "explication": "Il avait fondé sa compagnie à New York en 1958.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alvin_Ailey",
+    "verif": [
+      "Revelations",
+      "1958"
+    ]
+  },
+  {
+    "id": "div-5-0388",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste du studio Ghibli a réalisé « Le Tombeau des lucioles » (1988) ?",
+    "choix": [
+      "Satoshi Kon",
+      "Isao Takahata",
+      "Mamoru Hosoda",
+      "Hayao Miyazaki"
+    ],
+    "reponse": 1,
+    "explication": "Le film suit un frère et une sœur au Japon en 1945. Il sortit en même temps que « Mon voisin Totoro ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Tombeau_des_lucioles",
+    "verif": [
+      "Takahata",
+      "Totoro"
+    ]
+  },
+  {
+    "id": "div-5-0389",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel dessinateur belge a créé « Boule et Bill » en 1959 ?",
+    "reponse": "Jean Roba",
+    "variantes": [
+      "Roba"
+    ],
+    "explication": "Le chien Bill, un cocker, est apparu avec Boule dans le journal « Spirou ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boule_et_Bill",
+    "verif": [
+      "Roba",
+      "1959"
+    ]
+  },
+  {
+    "id": "div-5-0390",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur tchèque a écrit l'opéra « Jenůfa », créé à Brno en 1904 ?",
+    "choix": [
+      "Bedřich Smetana",
+      "Antonín Dvořák",
+      "Bohuslav Martinů",
+      "Leoš Janáček"
+    ],
+    "reponse": 3,
+    "explication": "Il calquait ses mélodies sur le rythme de la langue parlée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jen%C5%AFfa",
+    "verif": [
+      "Janáček",
+      "Brno",
+      "1904"
+    ]
   }
 ]

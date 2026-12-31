@@ -11197,5 +11197,467 @@
       "noire",
       "sept"
     ]
+  },
+  {
+    "id": "spo-5-0352",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel âge l'ailier anglais Stanley Matthews a-t-il joué son dernier match de première division, en 1965 ?",
+    "choix": [
+      "50 ans",
+      "42 ans",
+      "38 ans",
+      "45 ans"
+    ],
+    "reponse": 0,
+    "explication": "Surnommé « le sorcier du dribble », il fut anobli alors qu'il jouait encore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stanley_Matthews",
+    "verif": [
+      "50 ans",
+      "1965"
+    ]
+  },
+  {
+    "id": "spo-5-0353",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel club, premier vainqueur britannique de la Coupe des clubs champions en 1967, est surnommé les « Lions de Lisbonne » ?",
+    "choix": [
+      "Le Celtic de Glasgow",
+      "Manchester United",
+      "Les Rangers de Glasgow",
+      "Liverpool"
+    ],
+    "reponse": 0,
+    "explication": "Il battit l'Inter Milan en finale à Lisbonne, avec onze joueurs tous nés près de Glasgow.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Celtic_Football_Club",
+    "verif": [
+      "1967",
+      "Lisbonne",
+      "Inter"
+    ]
+  },
+  {
+    "id": "spo-5-0354",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel surnom valut au Luxembourgeois Charly Gaul, vainqueur du Tour de France 1958, son talent de grimpeur ?",
+    "choix": [
+      "L'Ange de la montagne",
+      "Le Cannibale",
+      "Le Blaireau",
+      "L'Aigle de Tolède"
+    ],
+    "reponse": 0,
+    "explication": "Il excellait dans le froid et sous la pluie. Il gagna aussi le Giro en 1956 et en 1959.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charly_Gaul",
+    "verif": [
+      "ange de la montagne",
+      "1958"
+    ]
+  },
+  {
+    "id": "spo-5-0355",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois le Belge Roger De Vlaeminck a-t-il gagné Paris-Roubaix, dans les années 1970 ?",
+    "choix": [
+      "6 fois",
+      "3 fois",
+      "2 fois",
+      "4 fois"
+    ],
+    "reponse": 3,
+    "explication": "Il gagna en 1972, 1974, 1975 et 1977, d'où son surnom de « Monsieur Paris-Roubaix ». Tom Boonen l'a égalé en 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roger_De_Vlaeminck",
+    "verif": [
+      "Monsieur Paris-Roubaix",
+      "1977"
+    ]
+  },
+  {
+    "id": "spo-5-0356",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste fut, en 1924, le premier Italien à gagner le Tour de France ?",
+    "choix": [
+      "Costante Girardengo",
+      "Learco Guerra",
+      "Alfredo Binda",
+      "Ottavio Bottecchia"
+    ],
+    "reponse": 3,
+    "explication": "Il porta le maillot jaune du premier au dernier jour, puis gagna encore en 1925.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ottavio_Bottecchia",
+    "verif": [
+      "1924",
+      "premier Italien"
+    ]
+  },
+  {
+    "id": "spo-5-0357",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quelle écurie Alberto Ascari fut-il champion du monde de Formule 1 en 1952 et 1953 ?",
+    "choix": [
+      "Maserati",
+      "Lancia",
+      "Ferrari",
+      "Alfa Romeo"
+    ],
+    "reponse": 2,
+    "explication": "Il gagna neuf Grands Prix comptant pour le championnat à la suite, hors Indianapolis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alberto_Ascari",
+    "verif": [
+      "Ferrari",
+      "1952",
+      "1953"
+    ]
+  },
+  {
+    "id": "spo-5-0358",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de Grands Prix Keke Rosberg gagna-t-il en 1982, l'année de son titre de champion du monde de Formule 1 ?",
+    "choix": [
+      "7",
+      "5",
+      "1",
+      "3"
+    ],
+    "reponse": 2,
+    "explication": "Il gagna à Dijon, lors du Grand Prix de Suisse. Son fils Nico fut champion à son tour en 2016.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Keke_Rosberg",
+    "verif": [
+      "1982",
+      "Suisse",
+      "Dijon"
+    ]
+  },
+  {
+    "id": "spo-5-0359",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel autre sport Fred Perry, triple vainqueur de Wimbledon, fut-il aussi champion du monde ?",
+    "choix": [
+      "Le squash",
+      "Le tennis de table",
+      "Le badminton",
+      "Le cricket"
+    ],
+    "reponse": 1,
+    "explication": "Il gagna ce titre à Budapest en 1929, avant de se consacrer au tennis. Il créa plus tard une marque de vêtements.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fred_Perry",
+    "verif": [
+      "tennis de table",
+      "1929"
+    ]
+  },
+  {
+    "id": "spo-5-0360",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En l'honneur de quelle championne Martina Hingis, numéro un mondiale à 16 ans, reçut-elle son prénom ?",
+    "choix": [
+      "Chris Evert",
+      "Steffi Graf",
+      "Martina Navrátilová",
+      "Billie Jean King"
+    ],
+    "reponse": 2,
+    "explication": "Née en Tchécoslovaquie, elle joua pour la Suisse et gagna trois tournois du Grand Chelem en simple en 1997.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Martina_Hingis",
+    "verif": [
+      "Navrátilová",
+      "Suisse",
+      "1997"
+    ]
+  },
+  {
+    "id": "spo-5-0361",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de médailles la skieuse croate Janica Kostelić gagna-t-elle aux Jeux de Salt Lake City en 2002 ?",
+    "choix": [
+      "2",
+      "6",
+      "4",
+      "1"
+    ],
+    "reponse": 2,
+    "explication": "Trois en or et une en argent. Son frère Ivica fut aussi un grand champion de ski.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Janica_Kosteli%C4%87",
+    "verif": [
+      "Salt Lake City",
+      "Ivica"
+    ]
+  },
+  {
+    "id": "spo-5-0362",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve l'Autrichien Franz Klammer fut-il champion olympique à Innsbruck en 1976 ?",
+    "choix": [
+      "La descente",
+      "Le combiné nordique",
+      "Le slalom",
+      "Le saut à ski"
+    ],
+    "reponse": 0,
+    "explication": "Il partit après le favori suisse Bernhard Russi et le battit de 33 centièmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Franz_Klammer",
+    "verif": [
+      "descente",
+      "Russi",
+      "1976"
+    ]
+  },
+  {
+    "id": "spo-5-0363",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle distance courait l'Algérienne Hassiba Boulmerka, championne olympique à Barcelone en 1992 ?",
+    "choix": [
+      "Le 400 mètres haies",
+      "Le 5 000 mètres",
+      "Le 1 500 mètres",
+      "Le marathon"
+    ],
+    "reponse": 2,
+    "explication": "Elle offrit à l'Algérie sa première médaille d'or olympique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hassiba_Boulmerka",
+    "verif": [
+      "1500",
+      "Barcelone"
+    ]
+  },
+  {
+    "id": "spo-5-0364",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle discipline l'Allemande Ulrike Meyfarth fut-elle championne olympique en 1972, puis en 1984 ?",
+    "choix": [
+      "L'heptathlon",
+      "Le javelot",
+      "Le saut en hauteur",
+      "Le saut en longueur"
+    ],
+    "reponse": 2,
+    "explication": "Elle n'avait que 16 ans lors de sa première victoire, à Munich.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ulrike_Meyfarth",
+    "verif": [
+      "hauteur",
+      "1972",
+      "1984"
+    ]
+  },
+  {
+    "id": "spo-5-0365",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel pays représentait Maria Mutola, championne olympique du 800 mètres à Sydney en 2000 ?",
+    "choix": [
+      "L'Afrique du Sud",
+      "Le Kenya",
+      "Le Mozambique",
+      "L'Angola"
+    ],
+    "reponse": 2,
+    "explication": "C'est la première médaille d'or olympique de son pays. Elle avait commencé par le football.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maria_Mutola",
+    "verif": [
+      "Mozambique",
+      "2000"
+    ]
+  },
+  {
+    "id": "spo-5-0366",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de tournois majeurs de sumo Hakuhō, retiré en 2021, a-t-il remportés ?",
+    "choix": [
+      "22",
+      "60",
+      "32",
+      "45"
+    ],
+    "reponse": 3,
+    "explication": "C'est un record. Comme plusieurs grands champions récents, il est né en Mongolie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hakuh%C5%8D_Sh%C5%8D",
+    "verif": [
+      "45",
+      "Mongolie"
+    ]
+  },
+  {
+    "id": "spo-5-0367",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport l'Italien Edoardo Mangiarotti gagna-t-il treize médailles olympiques entre 1936 et 1960 ?",
+    "choix": [
+      "La gymnastique",
+      "L'escrime",
+      "L'aviron",
+      "Le cyclisme"
+    ],
+    "reponse": 1,
+    "explication": "Son père, maître d'armes, en fit un gaucher pour gêner ses adversaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Edoardo_Mangiarotti",
+    "verif": [
+      "escrime",
+      "gaucher"
+    ]
+  },
+  {
+    "id": "spo-5-0368",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur américain, né Walker Smith, est souvent cité comme le meilleur de tous les temps « toutes catégories confondues » ?",
+    "choix": [
+      "Joe Frazier",
+      "Archie Moore",
+      "Jake LaMotta",
+      "Sugar Ray Robinson"
+    ],
+    "reponse": 3,
+    "explication": "Il fut champion du monde des poids welters, puis cinq fois des poids moyens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sugar_Ray_Robinson",
+    "verif": [
+      "Walker Smith",
+      "moyens"
+    ]
+  },
+  {
+    "id": "spo-5-0369",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Chinois Lin Dan a-t-il été double champion olympique, en 2008 et 2012 ?",
+    "choix": [
+      "Le plongeon",
+      "Le badminton",
+      "Le tennis de table",
+      "L'haltérophilie"
+    ],
+    "reponse": 1,
+    "explication": "Surnommé « Super Dan », il eut pour grand rival le Malaisien Lee Chong Wei.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lin_Dan",
+    "verif": [
+      "badminton",
+      "Super Dan"
+    ]
+  },
+  {
+    "id": "spo-5-0370",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épreuve de natation la Hongroise Krisztina Egerszegi gagna-t-elle à trois Jeux de suite, en 1988, 1992 et 1996 ?",
+    "choix": [
+      "Le 200 mètres papillon",
+      "Le 200 mètres dos",
+      "Le 100 mètres brasse",
+      "Le 100 mètres nage libre"
+    ],
+    "reponse": 1,
+    "explication": "Elle n'avait que 14 ans lors de son premier titre, à Séoul.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krisztina_Egerszegi",
+    "verif": [
+      "200 m dos",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0371",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle marque Annika Sörenstam fut-elle, en 2001, la première golfeuse à atteindre dans un tournoi du circuit féminin américain ?",
+    "choix": [
+      "Un parcours en 59 coups",
+      "Un tournoi sans aucun birdie",
+      "Trois trous en un le même jour",
+      "Un coup de 400 mètres"
+    ],
+    "reponse": 0,
+    "explication": "La Suédoise joua aussi contre les hommes au Colonial, en 2003.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Annika_S%C3%B6renstam",
+    "verif": [
+      "59",
+      "2003"
+    ]
+  },
+  {
+    "id": "spo-5-0372",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel pays du Royaume-Uni se pratique surtout le shinty, un jeu de crosse proche du hurling irlandais ?",
+    "reponse": "Écosse",
+    "variantes": [
+      "l'Écosse",
+      "Ecosse",
+      "en Écosse"
+    ],
+    "explication": "Il se joue à douze contre douze, surtout dans les Highlands.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shinty",
+    "verif": [
+      "Écosse",
+      "Highlands"
+    ]
+  },
+  {
+    "id": "spo-5-0373",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le joueur de baseball Babe Ruth a joué pour les Red Sox de Boston avant de rejoindre les Yankees de New York.",
+    "reponse": true,
+    "explication": "Son transfert, fin 1919, serait à l'origine de la « malédiction du Bambino » : Boston ne gagna plus la Série mondiale avant 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Babe_Ruth",
+    "verif": [
+      "Red Sox",
+      "Yankees",
+      "malédiction"
+    ]
   }
 ]

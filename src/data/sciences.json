@@ -14499,5 +14499,490 @@
       "Pergame",
       "Galien"
     ]
+  },
+  {
+    "id": "sci-5-0421",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'après quel fleuve le rhénium, élément chimique découvert en 1925, a-t-il été nommé ?",
+    "choix": [
+      "Le Danube",
+      "La Ruhr",
+      "Le Rhin",
+      "Le Rhône"
+    ],
+    "reponse": 2,
+    "explication": "Ce métal rare et très résistant à la chaleur entre dans les alliages des moteurs d'avion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rh%C3%A9nium",
+    "verif": [
+      "Rhin",
+      "1925"
+    ]
+  },
+  {
+    "id": "sci-5-0422",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité partagent le prométhium et le technétium ?",
+    "choix": [
+      "Aucun de leurs isotopes n'est stable",
+      "Ils sont liquides à température ambiante",
+      "Ce sont des gaz nobles",
+      "Ils ne conduisent pas la chaleur"
+    ],
+    "reponse": 0,
+    "explication": "Ce sont les deux seuls éléments plus légers que le bismuth dans ce cas. Le prométhium doit son nom au titan Prométhée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prom%C3%A9thium",
+    "verif": [
+      "stable",
+      "technétium",
+      "Prométhée"
+    ]
+  },
+  {
+    "id": "sci-5-0423",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ingénieur allemand reçut le prix Nobel de physique 1986 pour avoir inventé le microscope électronique dans les années 1930 ?",
+    "choix": [
+      "Max Knoll",
+      "Gerd Binnig",
+      "Carl Zeiss",
+      "Ernst Ruska"
+    ],
+    "reponse": 3,
+    "explication": "Ses électrons, focalisés par des lentilles magnétiques, permettent de voir bien plus petit que la lumière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ernst_Ruska",
+    "verif": [
+      "microscope électronique",
+      "1986"
+    ]
+  },
+  {
+    "id": "sci-5-0424",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que faisait apparaître Ernst Chladni en frottant avec un archet une plaque couverte de sable ?",
+    "choix": [
+      "Des étincelles",
+      "Des figures géométriques liées aux vibrations",
+      "Des cristaux de sel",
+      "Des images de rayons X"
+    ],
+    "reponse": 1,
+    "explication": "Le sable se rassemble là où la plaque ne vibre pas. Chladni comprit aussi que les météorites viennent de l'espace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ernst_Chladni",
+    "verif": [
+      "sable",
+      "météorites"
+    ]
+  },
+  {
+    "id": "sci-5-0425",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant écossais du XVIIIe siècle est souvent considéré comme le père de la géologie moderne ?",
+    "choix": [
+      "James Hutton",
+      "Joseph Black",
+      "James Watt",
+      "David Hume"
+    ],
+    "reponse": 0,
+    "explication": "Il comprit que les paysages se forment lentement, sur des durées immenses : c'est l'idée de « temps profond ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Hutton",
+    "verif": [
+      "géologie moderne",
+      "écossais"
+    ]
+  },
+  {
+    "id": "sci-5-0426",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle science Karl Jansky fonda-t-il sans le vouloir, en cherchant au début des années 1930 l'origine de parasites radio ?",
+    "choix": [
+      "La météorologie",
+      "La radioastronomie",
+      "L'acoustique",
+      "La sismologie"
+    ],
+    "reponse": 1,
+    "explication": "Le signal venait du centre de la Voie lactée. Une unité porte son nom, le jansky.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karl_Jansky",
+    "verif": [
+      "radioastronomie",
+      "Voie lactée"
+    ]
+  },
+  {
+    "id": "sci-5-0427",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astronome suisse déduisit en 1933 l'existence d'une matière invisible en observant l'amas de galaxies de la Chevelure de Bérénice ?",
+    "choix": [
+      "Jan Oort",
+      "Fritz Zwicky",
+      "Edwin Hubble",
+      "Walter Baade"
+    ],
+    "reponse": 1,
+    "explication": "Il parla en allemand de « dunkle Materie », la matière noire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fritz_Zwicky",
+    "verif": [
+      "matière noire",
+      "1933"
+    ]
+  },
+  {
+    "id": "sci-5-0428",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert l'effet Peltier dans certains petits appareils, comme des glacières électriques ?",
+    "choix": [
+      "À stocker de l'énergie magnétique",
+      "À amplifier le son",
+      "À refroidir grâce à un courant électrique",
+      "À produire de la lumière"
+    ],
+    "reponse": 2,
+    "explication": "Il fut découvert en 1834 : un courant qui traverse la jonction de deux conducteurs y absorbe ou y dégage de la chaleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Peltier",
+    "verif": [
+      "courant",
+      "refroidissement"
+    ]
+  },
+  {
+    "id": "sci-5-0429",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que devient la longueur d'onde d'un photon X qui rebondit sur un électron, d'après l'effet Compton ?",
+    "choix": [
+      "Elle diminue",
+      "Elle s'annule",
+      "Elle reste identique",
+      "Elle augmente"
+    ],
+    "reponse": 3,
+    "explication": "Le photon cède une partie de son énergie à l'électron. L'effet confirma que la lumière se comporte aussi comme des particules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Compton",
+    "verif": [
+      "longueur d'onde",
+      "électron"
+    ]
+  },
+  {
+    "id": "sci-5-0430",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle propriété étonnante apparaît dans l'hélium 4 liquide sous environ 2,17 kelvins ?",
+    "choix": [
+      "Il s'écoule sans aucune viscosité",
+      "Il devient magnétique",
+      "Il explose au contact de l'air",
+      "Il devient opaque et noir"
+    ],
+    "reponse": 0,
+    "explication": "Ce phénomène, la superfluidité, fut découvert en 1937. Le liquide peut même grimper le long des parois de son récipient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Superfluidit%C3%A9",
+    "verif": [
+      "viscosité",
+      "hélium",
+      "1937"
+    ]
+  },
+  {
+    "id": "sci-5-0431",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel animal l'acide formique tire-t-il son nom ?",
+    "choix": [
+      "Le termite",
+      "La fourmi",
+      "Le homard",
+      "L'abeille"
+    ],
+    "reponse": 1,
+    "explication": "Il fut isolé en 1671 par John Ray, qui avait distillé un grand nombre de fourmis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Acide_formique",
+    "verif": [
+      "fourmi",
+      "1671"
+    ]
+  },
+  {
+    "id": "sci-5-0432",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Sous quel nom de marque connaît-on le polytétrafluoroéthylène, découvert par hasard en 1938 et utilisé dans les poêles antiadhésives ?",
+    "reponse": "Teflon",
+    "variantes": [
+      "Téflon"
+    ],
+    "explication": "Le chimiste Roy Plunkett travaillait alors sur des gaz réfrigérants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polyt%C3%A9trafluoro%C3%A9thyl%C3%A8ne",
+    "verif": [
+      "Teflon",
+      "1938"
+    ]
+  },
+  {
+    "id": "sci-5-0433",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se trouve le muscle stapédien, l'un des plus petits muscles du corps humain ?",
+    "choix": [
+      "Dans l'oreille moyenne",
+      "Au bout des doigts",
+      "Dans le larynx",
+      "Dans la paupière"
+    ],
+    "reponse": 0,
+    "explication": "Il agit sur l'étrier et atténue la transmission des sons trop forts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muscle_stap%C3%A9dien",
+    "verif": [
+      "oreille",
+      "étrier"
+    ]
+  },
+  {
+    "id": "sci-5-0434",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se situe le vomer, un os impair du corps humain ?",
+    "choix": [
+      "Dans le genou",
+      "À la base de la colonne vertébrale",
+      "Dans le poignet",
+      "Dans la cloison du nez"
+    ],
+    "reponse": 3,
+    "explication": "Son nom latin signifie « soc de charrue », à cause de sa forme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vomer",
+    "verif": [
+      "nez",
+      "soc"
+    ]
+  },
+  {
+    "id": "sci-5-0435",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi sert surtout la fovéa, petite zone au centre de la rétine ?",
+    "choix": [
+      "À produire les larmes",
+      "À voir dans l'obscurité",
+      "À voir les détails avec précision",
+      "À régler l'ouverture de la pupille"
+    ],
+    "reponse": 2,
+    "explication": "Elle ne contient presque que des cônes. C'est elle que l'on dirige vers les mots que l'on lit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fov%C3%A9a",
+    "verif": [
+      "cônes",
+      "acuité"
+    ]
+  },
+  {
+    "id": "sci-5-0436",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi manque l'alimentation d'un enfant atteint de kwashiorkor ?",
+    "choix": [
+      "De sel",
+      "D'iode",
+      "De protéines",
+      "De vitamine C"
+    ],
+    "reponse": 2,
+    "explication": "Le mot vient du Ghana. La pédiatre Cicely Williams décrivit cette malnutrition dans les années 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kwashiorkor",
+    "verif": [
+      "protéines",
+      "Ghana"
+    ]
+  },
+  {
+    "id": "sci-5-0437",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi ressemble la surface d'Hypérion, une lune de Saturne ?",
+    "choix": [
+      "À un désert de dunes",
+      "À un océan de lave",
+      "À une éponge",
+      "À une boule de billard"
+    ],
+    "reponse": 2,
+    "explication": "Elle est très poreuse. Son mouvement de rotation est chaotique, donc difficile à prévoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hyp%C3%A9rion_(lune)",
+    "verif": [
+      "éponge",
+      "chaotique"
+    ]
+  },
+  {
+    "id": "sci-5-0438",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle sonde transmit en juillet 1965 les premières images rapprochées de Mars ?",
+    "choix": [
+      "Mars 3",
+      "Mariner 4",
+      "Pioneer 10",
+      "Viking 1"
+    ],
+    "reponse": 1,
+    "explication": "Ses 21 photos montraient un sol couvert de cratères, bien loin des « canaux » imaginés auparavant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mariner_4",
+    "verif": [
+      "1965",
+      "Mars",
+      "cratères"
+    ]
+  },
+  {
+    "id": "sci-5-0439",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel informaticien créa le langage Lisp en 1958 ?",
+    "choix": [
+      "John McCarthy",
+      "Niklaus Wirth",
+      "Alan Kay",
+      "Dennis Ritchie"
+    ],
+    "reponse": 0,
+    "explication": "C'est aussi lui qui proposa l'expression « intelligence artificielle ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_McCarthy",
+    "verif": [
+      "Lisp",
+      "intelligence artificielle"
+    ]
+  },
+  {
+    "id": "sci-5-0440",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que choisit Ray Tomlinson en 1971 pour séparer le nom de l'utilisateur de celui de sa machine ?",
+    "choix": [
+      "Le double point",
+      "Le signe @",
+      "La barre oblique",
+      "Le dièse"
+    ],
+    "reponse": 1,
+    "explication": "Il venait de programmer l'envoi de courriers électroniques entre ordinateurs du réseau ARPANET.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ray_Tomlinson",
+    "verif": [
+      "1971",
+      "ARPANET"
+    ]
+  },
+  {
+    "id": "sci-5-0441",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle « première » représente l'Intel 4004, lancé en 1971 ?",
+    "choix": [
+      "Le premier microprocesseur commercialisé",
+      "Le premier écran couleur",
+      "Le premier disque dur",
+      "Le premier ordinateur portable"
+    ],
+    "reponse": 0,
+    "explication": "Il fut conçu à l'origine pour des calculatrices de la société japonaise Busicom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Intel_4004",
+    "verif": [
+      "microprocesseur",
+      "Busicom",
+      "1971"
+    ]
+  },
+  {
+    "id": "sci-5-0442",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que représente une ophiolite, comme celle que l'on peut observer à Oman ?",
+    "choix": [
+      "Un cratère de météorite",
+      "Une coulée de glace fossile",
+      "Une ancienne barrière de corail",
+      "Un morceau de plancher océanique porté sur un continent"
+    ],
+    "reponse": 3,
+    "explication": "Le mot vient du grec « ophis », serpent, car certaines de ces roches rappellent la peau d'un serpent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ophiolite",
+    "verif": [
+      "océanique",
+      "serpent",
+      "Oman"
+    ]
+  },
+  {
+    "id": "sci-5-0443",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel nom de lieu le Cambrien, première période du Paléozoïque, tire-t-il son nom ?",
+    "choix": [
+      "La ville de Cambridge",
+      "Le Cambodge",
+      "La ville de Cambrai",
+      "Le pays de Galles"
+    ],
+    "reponse": 3,
+    "explication": "« Cambria » en est le nom latin. Le nom fut proposé par Adam Sedgwick au XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cambrien",
+    "verif": [
+      "pays de Galles",
+      "Sedgwick"
+    ]
   }
 ]

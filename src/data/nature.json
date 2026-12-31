@@ -12407,5 +12407,466 @@
     "verif": [
       "Zingibéracées"
     ]
+  },
+  {
+    "id": "nat-5-0385",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mammifère détient le record de plongée, avec une descente mesurée à près de 3 000 mètres ?",
+    "choix": [
+      "Le phoque de Weddell",
+      "Le grand dauphin",
+      "La baleine à bec de Cuvier",
+      "Le rorqual commun"
+    ],
+    "reponse": 2,
+    "explication": "Ce cétacé discret, aussi appelé ziphius, chasse surtout des calmars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bec_de_Cuvier",
+    "verif": [
+      "2992"
+    ]
+  },
+  {
+    "id": "nat-5-0386",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région du monde vit le ouistiti pygmée, l'un des plus petits singes de la planète ?",
+    "choix": [
+      "Madagascar",
+      "Le bassin du Congo",
+      "Le bassin de l'Amazone",
+      "L'île de Sumatra"
+    ],
+    "reponse": 2,
+    "explication": "Il pèse un peu plus de 100 grammes et se nourrit surtout de la gomme des arbres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouistiti_pygm%C3%A9e",
+    "verif": [
+      "Amazon",
+      "gomme"
+    ]
+  },
+  {
+    "id": "nat-5-0387",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité possède le loris paresseux, petit primate d'Asie ?",
+    "choix": [
+      "Il n'a pas d'yeux",
+      "Il pond des œufs",
+      "Il hiberne sous l'eau",
+      "Sa morsure est venimeuse"
+    ],
+    "reponse": 3,
+    "explication": "Il mélange à sa salive la sécrétion d'une glande de son bras. C'est un cas unique chez les primates.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nycticebus",
+    "verif": [
+      "venimeux",
+      "glande"
+    ]
+  },
+  {
+    "id": "nat-5-0388",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel milieu vit l'outarde barbue, l'un des plus lourds oiseaux capables de voler ?",
+    "choix": [
+      "Les steppes et les prairies",
+      "Les falaises marines",
+      "Les mangroves",
+      "Les forêts de haute montagne"
+    ],
+    "reponse": 0,
+    "explication": "Un mâle peut dépasser 15 kilos. Lors de la parade, il retourne ses plumes et semble devenir tout blanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Outarde_barbue",
+    "verif": [
+      "steppes",
+      "prairies",
+      "lourds"
+    ]
+  },
+  {
+    "id": "nat-5-0389",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit presque uniquement le balbuzard pêcheur ?",
+    "choix": [
+      "De poissons",
+      "De grenouilles",
+      "De crustacés",
+      "De serpents"
+    ],
+    "reponse": 0,
+    "explication": "Il plonge serres en avant. Un de ses doigts peut se retourner vers l'arrière pour mieux tenir sa proie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balbuzard_p%C3%AAcheur",
+    "verif": [
+      "poissons",
+      "doigt"
+    ]
+  },
+  {
+    "id": "nat-5-0390",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle proie domine le régime du harfang des neiges et influence le nombre de ses petits ?",
+    "choix": [
+      "Le saumon",
+      "Le lemming",
+      "Le renne",
+      "Le renard polaire"
+    ],
+    "reponse": 1,
+    "explication": "Quand les lemmings manquent, il peut renoncer à nicher ou partir très loin vers le sud.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
+    "verif": [
+      "lemmings"
+    ]
+  },
+  {
+    "id": "nat-5-0391",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où niche le guêpier d'Europe, oiseau très coloré ?",
+    "choix": [
+      "Au sommet des sapins",
+      "Dans un nid flottant",
+      "Sur les toits des maisons",
+      "Dans un terrier creusé dans une berge"
+    ],
+    "reponse": 3,
+    "explication": "Avant de manger une abeille, il la frappe et la frotte contre une branche pour la débarrasser de son venin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gu%C3%AApier_d'Europe",
+    "verif": [
+      "terrier",
+      "berges",
+      "abeilles"
+    ]
+  },
+  {
+    "id": "nat-5-0392",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui permet aux jacanas de marcher sur les feuilles de nénuphar ?",
+    "choix": [
+      "Leur salive collante",
+      "Leurs doigts très longs",
+      "Leurs pattes palmées",
+      "Leurs plumes gonflées d'air"
+    ],
+    "reponse": 1,
+    "explication": "Leur poids se répartit sur une grande surface. Chez la plupart des espèces, c'est le mâle qui couve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacanidae",
+    "verif": [
+      "doigts",
+      "allongés"
+    ]
+  },
+  {
+    "id": "nat-5-0393",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poisson, le plus grand à fréquenter les fleuves d'Europe, est appelé « béluga » ?",
+    "choix": [
+      "Un saumon",
+      "Un silure",
+      "Un brochet",
+      "Un esturgeon"
+    ],
+    "reponse": 3,
+    "explication": "Il vit surtout en mer Caspienne et en mer Noire. Il fournit le caviar le plus cher et il est en danger critique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huso_huso",
+    "verif": [
+      "esturgeon",
+      "caviar"
+    ]
+  },
+  {
+    "id": "nat-5-0394",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi est-il dangereux de marcher sur un poisson-pierre ?",
+    "choix": [
+      "Il mord et ne lâche plus",
+      "Il envoie une décharge électrique",
+      "Ses épines dorsales injectent un venin",
+      "Sa peau est brûlante"
+    ],
+    "reponse": 2,
+    "explication": "Parfaitement camouflé en rocher, il vit dans les eaux chaudes de l'Indo-Pacifique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Synanceia_verrucosa",
+    "verif": [
+      "venin",
+      "épines"
+    ]
+  },
+  {
+    "id": "nat-5-0395",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle forêt vit le titan (Titanus giganteus), l'un des plus longs coléoptères du monde ?",
+    "choix": [
+      "La taïga sibérienne",
+      "La forêt du Congo",
+      "La forêt amazonienne",
+      "La forêt de Bornéo"
+    ],
+    "reponse": 2,
+    "explication": "Il peut dépasser 16 centimètres. L'adulte ne se nourrit pas et vit sur ses réserves.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Titanus_giganteus",
+    "verif": [
+      "Guyane",
+      "cm"
+    ]
+  },
+  {
+    "id": "nat-5-0396",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel exploit accomplit Pantala flavescens, une libellule de quelques centimètres ?",
+    "choix": [
+      "Elle plonge à cent mètres",
+      "Elle traverse l'océan Indien en migrant",
+      "Elle supporte le vide de l'espace",
+      "Elle vit plus de vingt ans"
+    ],
+    "reponse": 1,
+    "explication": "Elle suit les pluies de la mousson entre l'Inde et l'Afrique, en plusieurs générations.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pantala_flavescens",
+    "verif": [
+      "océan Indien",
+      "migration"
+    ]
+  },
+  {
+    "id": "nat-5-0397",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel record végétal détient un palmier raphia, Raphia regalis ?",
+    "choix": [
+      "Le tronc le plus large",
+      "Les plus longues feuilles",
+      "La plus grande fleur",
+      "La racine la plus profonde"
+    ],
+    "reponse": 1,
+    "explication": "Elles peuvent atteindre 25 mètres. Les fibres de raphia servent à tresser des paniers et des chapeaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raphia",
+    "verif": [
+      "feuilles",
+      "25"
+    ]
+  },
+  {
+    "id": "nat-5-0398",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel record détient la plante aquatique Wolffia, une lentille d'eau ?",
+    "choix": [
+      "La plante la plus vieille",
+      "La plante à la plus grosse graine",
+      "La plante la plus venimeuse",
+      "La plus petite plante à fleurs"
+    ],
+    "reponse": 3,
+    "explication": "Elle n'a ni racine ni vraie feuille et mesure environ un millimètre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wolffia",
+    "verif": [
+      "plus petite",
+      "racine"
+    ]
+  },
+  {
+    "id": "nat-5-0399",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante de montagne à fleurs bleues en forme de casque est l'une des plus toxiques d'Europe ?",
+    "choix": [
+      "Le bleuet",
+      "L'aconit napel",
+      "La gentiane jaune",
+      "L'ancolie des Alpes"
+    ],
+    "reponse": 1,
+    "explication": "On l'appelle aussi « casque de Jupiter ». Son poison, l'aconitine, agit sur le cœur et les nerfs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aconit_napel",
+    "verif": [
+      "casque",
+      "aconitine"
+    ]
+  },
+  {
+    "id": "nat-5-0400",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle petite fleur nordique rose porte le nom du naturaliste Linné, qui en faisait décorer sa vaisselle ?",
+    "choix": [
+      "La pyrole à feuilles rondes",
+      "La dryade à huit pétales",
+      "La saxifrage étoilée",
+      "La linnée boréale"
+    ],
+    "reponse": 3,
+    "explication": "Ses deux clochettes se balancent sur une même tige, dans les forêts froides de l'hémisphère Nord.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Linnaea_borealis",
+    "verif": [
+      "Linnée boréale",
+      "service de table"
+    ]
+  },
+  {
+    "id": "nat-5-0401",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel type de milieu les sphaignes, des mousses gorgées d'eau, construisent-elles en s'accumulant ?",
+    "choix": [
+      "Des tourbières",
+      "Des dunes",
+      "Des éboulis",
+      "Des récifs"
+    ],
+    "reponse": 0,
+    "explication": "Elles absorbent bien plus que leur poids d'eau. Leur tourbe stocke d'énormes quantités de carbone.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sphagnum",
+    "verif": [
+      "tourbière",
+      "eau"
+    ]
+  },
+  {
+    "id": "nat-5-0402",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écologue britannique a proposé en 1988 la notion de « point chaud de biodiversité » ?",
+    "choix": [
+      "Peter Scott",
+      "Charles Elton",
+      "Norman Myers",
+      "James Lovelock"
+    ],
+    "reponse": 2,
+    "explication": "Un point chaud est une région très riche en espèces uniques, mais très menacée. Le bassin méditerranéen en fait partie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Point_chaud_de_biodiversit%C3%A9",
+    "verif": [
+      "Norman Myers",
+      "1988"
+    ]
+  },
+  {
+    "id": "nat-5-0403",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays s'étend principalement le cerrado, une vaste savane riche en espèces ?",
+    "choix": [
+      "Le Brésil",
+      "L'Angola",
+      "Le Mexique",
+      "L'Argentine"
+    ],
+    "reponse": 0,
+    "explication": "Ses arbres tordus ont souvent des racines très profondes. La culture du soja en a fait reculer la surface.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerrado",
+    "verif": [
+      "Brésil",
+      "savane"
+    ]
+  },
+  {
+    "id": "nat-5-0404",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel continent est la région d'origine de la jacinthe d'eau, devenue envahissante dans de nombreux lacs du monde ?",
+    "choix": [
+      "L'Amérique du Sud",
+      "L'Europe",
+      "L'Afrique",
+      "L'Océanie"
+    ],
+    "reponse": 0,
+    "explication": "Importée pour ses fleurs mauves, elle forme des tapis flottants qui étouffent des lacs entiers, comme une partie du lac Victoria.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacinthe_d'eau",
+    "verif": [
+      "Amérique du Sud",
+      "envahissante"
+    ]
+  },
+  {
+    "id": "nat-5-0405",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi cultive-t-on la petite fougère flottante Azolla dans des rizières d'Asie ?",
+    "choix": [
+      "Elle empêche l'eau de geler",
+      "Elle fait fuir les oiseaux",
+      "Elle colore le riz",
+      "Elle enrichit l'eau en azote"
+    ],
+    "reponse": 3,
+    "explication": "Elle abrite une cyanobactérie qui capte l'azote de l'air. C'est donc un engrais naturel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Azolla",
+    "verif": [
+      "azote",
+      "riz"
+    ]
+  },
+  {
+    "id": "nat-5-0406",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel archipel norvégien de l'Arctique se trouve la Réserve mondiale de semences, creusée dans une montagne ?",
+    "reponse": "Svalbard",
+    "variantes": [
+      "Le Svalbard",
+      "Spitzberg",
+      "Les Svalbard"
+    ],
+    "explication": "Ouverte en 2008, elle garde au froid des doubles de graines venues du monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9serve_mondiale_de_semences_du_Svalbard",
+    "verif": [
+      "2008",
+      "Spitzberg"
+    ]
   }
 ]

@@ -12796,5 +12796,489 @@
       "Tudor",
       "Lancastre"
     ]
+  },
+  {
+    "id": "geo-5-0395",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi du XIe siècle régna à la fois sur l'Angleterre, le Danemark et la Norvège ?",
+    "choix": [
+      "Guillaume le Conquérant",
+      "Knut le Grand",
+      "Harald Hardrada",
+      "Olaf Tryggvason"
+    ],
+    "reponse": 1,
+    "explication": "Son « empire de la mer du Nord » ne survécut pas longtemps à sa mort, en 1035.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Knut_le_Grand",
+    "verif": [
+      "Danemark",
+      "Norvège",
+      "1035"
+    ]
+  },
+  {
+    "id": "geo-5-0396",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle reine de Suède abdiqua en 1654, puis se convertit au catholicisme et s'installa à Rome ?",
+    "choix": [
+      "Ulrique-Éléonore",
+      "Christine",
+      "Sophie-Madeleine",
+      "Marguerite Ire"
+    ],
+    "reponse": 1,
+    "explication": "Elle avait fait venir Descartes à Stockholm, où il mourut en 1650.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christine_(reine_de_Su%C3%A8de)",
+    "verif": [
+      "1654",
+      "Descartes",
+      "Rome"
+    ]
+  },
+  {
+    "id": "geo-5-0397",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel empereur germanique, parti pour la troisième croisade, se noya dans une rivière d'Anatolie en 1190 ?",
+    "choix": [
+      "Charles IV",
+      "Henri IV",
+      "Frédéric Barberousse",
+      "Otton Ier le Grand"
+    ],
+    "reponse": 2,
+    "explication": "Une légende le dit endormi sous le mont Kyffhäuser, en Allemagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Barberousse",
+    "verif": [
+      "1190",
+      "croisade",
+      "Kyffhäuser"
+    ]
+  },
+  {
+    "id": "geo-5-0398",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1876, quel officier américain fut vaincu par les Sioux et les Cheyennes à Little Bighorn ?",
+    "choix": [
+      "Ulysses Grant",
+      "Robert Lee",
+      "George Armstrong Custer",
+      "William Sherman"
+    ],
+    "reponse": 2,
+    "explication": "Les Amérindiens étaient menés notamment par Sitting Bull et Crazy Horse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Little_Bighorn",
+    "verif": [
+      "Custer",
+      "Sitting Bull"
+    ]
+  },
+  {
+    "id": "geo-5-0399",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel État millénaire disparut avec le traité de Campo-Formio, conclu en 1797 entre la France et l'Autriche ?",
+    "choix": [
+      "La république de Raguse",
+      "Le duché de Savoie",
+      "La république de Venise",
+      "Le royaume de Naples"
+    ],
+    "reponse": 2,
+    "explication": "Bonaparte signa le traité pour la France. L'Autriche reçut la ville de Venise et une grande partie de son territoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Campo-Formio",
+    "verif": [
+      "Venise",
+      "1797",
+      "Bonaparte"
+    ]
+  },
+  {
+    "id": "geo-5-0400",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se trouvait le centre du Sriwijaya, puissance maritime d'Asie du Sud-Est entre le VIIe et le XIIIe siècle ?",
+    "choix": [
+      "Luçon",
+      "Bornéo",
+      "Ceylan",
+      "Sumatra"
+    ],
+    "reponse": 3,
+    "explication": "Sa capitale se situait dans la région de l'actuelle Palembang. Il contrôlait le commerce du détroit de Malacca.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sriwijaya",
+    "verif": [
+      "Sumatra",
+      "Palembang"
+    ]
+  },
+  {
+    "id": "geo-5-0401",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle dynastie berbère fonda Marrakech au XIe siècle ?",
+    "choix": [
+      "Les Almoravides",
+      "Les Mérinides",
+      "Les Almohades",
+      "Les Saadiens"
+    ],
+    "reponse": 0,
+    "explication": "Partie du Sahara, elle domina le Maghreb occidental et une grande partie de l'Espagne musulmane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Almoravides",
+    "verif": [
+      "Marrakech",
+      "berbère"
+    ]
+  },
+  {
+    "id": "geo-5-0402",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de la « journée des Dupes », en novembre 1630, qui Louis XIII choisit-il de soutenir contre sa propre mère ?",
+    "choix": [
+      "Mazarin",
+      "Richelieu",
+      "Concini",
+      "Colbert"
+    ],
+    "reponse": 1,
+    "explication": "Marie de Médicis crut avoir obtenu le renvoi du cardinal. Elle dut partir en exil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_des_Dupes",
+    "verif": [
+      "Richelieu",
+      "Marie de Médicis",
+      "1630"
+    ]
+  },
+  {
+    "id": "geo-5-0403",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale des États fédérés de Micronésie ?",
+    "choix": [
+      "Palikir",
+      "Yaren",
+      "Tarawa",
+      "Majuro"
+    ],
+    "reponse": 0,
+    "explication": "Elle se trouve sur l'île de Pohnpei, non loin des ruines de Nan Madol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palikir",
+    "verif": [
+      "Micronésie",
+      "Pohnpei"
+    ]
+  },
+  {
+    "id": "geo-5-0404",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la capitale du Vanuatu ?",
+    "choix": [
+      "Port-Vila",
+      "Nadi",
+      "Nouméa",
+      "Luganville"
+    ],
+    "reponse": 0,
+    "explication": "Elle se situe sur l'île d'Éfaté. L'archipel, alors appelé Nouvelles-Hébrides, était administré par la France et le Royaume-Uni jusqu'en 1980.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Port-Vila",
+    "verif": [
+      "Vanuatu",
+      "Éfaté"
+    ]
+  },
+  {
+    "id": "geo-5-0405",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle mer se jette l'Ienisseï, l'un des grands fleuves de Sibérie ?",
+    "choix": [
+      "La mer d'Okhotsk",
+      "La mer Caspienne",
+      "La mer de Béring",
+      "La mer de Kara"
+    ],
+    "reponse": 3,
+    "explication": "Il traverse la Russie du sud au nord et reçoit l'Angara, seule rivière à sortir du lac Baïkal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ienisse%C3%AF",
+    "verif": [
+      "mer de Kara",
+      "Angara"
+    ]
+  },
+  {
+    "id": "geo-5-0406",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité géographique distingue le lac Eyre en Australie ?",
+    "choix": [
+      "C'est le lac le plus profond du pays",
+      "Il est gelé toute l'année",
+      "C'est le point le plus bas du pays",
+      "Il est situé sur une île"
+    ],
+    "reponse": 2,
+    "explication": "Il se trouve à plus de 10 mètres sous le niveau de la mer et n'est rempli que de temps en temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Eyre",
+    "verif": [
+      "plus bas",
+      "mer"
+    ]
+  },
+  {
+    "id": "geo-5-0407",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelles terres le détroit du Danemark sépare-t-il ?",
+    "choix": [
+      "Le Groenland et l'Islande",
+      "L'Islande et les îles Féroé",
+      "Le Danemark et la Norvège",
+      "Le Danemark et la Suède"
+    ],
+    "reponse": 0,
+    "explication": "Le cuirassé allemand Bismarck y coula le Hood, navire britannique, en mai 1941.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_du_Danemark",
+    "verif": [
+      "Groenland",
+      "Islande",
+      "Hood"
+    ]
+  },
+  {
+    "id": "geo-5-0408",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel continent se dresse le massif Vinson, qui culmine à près de 4 900 mètres ?",
+    "choix": [
+      "L'Antarctique",
+      "L'Océanie",
+      "L'Asie",
+      "L'Amérique du Nord"
+    ],
+    "reponse": 0,
+    "explication": "Point culminant du continent, il fait partie des « sept sommets ». Il fut gravi pour la première fois en 1966.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Massif_Vinson",
+    "verif": [
+      "Antarctique",
+      "1966"
+    ]
+  },
+  {
+    "id": "geo-5-0409",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel pays appartient la bande de Caprivi, étroit couloir de terre qui s'avance vers le Zambèze ?",
+    "choix": [
+      "Le Botswana",
+      "La Namibie",
+      "L'Angola",
+      "La Zambie"
+    ],
+    "reponse": 1,
+    "explication": "L'Allemagne l'obtint en 1890 pour donner à sa colonie un accès au Zambèze. Elle porte le nom du chancelier Leo von Caprivi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bande_de_Caprivi",
+    "verif": [
+      "Namibie",
+      "Zambèze",
+      "chancelier"
+    ]
+  },
+  {
+    "id": "geo-5-0410",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le parlement de l'île de Man, souvent cité parmi les plus anciens du monde ?",
+    "choix": [
+      "Le Folketing",
+      "Le Storting",
+      "Le Tynwald",
+      "L'Althing"
+    ],
+    "reponse": 2,
+    "explication": "D'origine viking, il aurait plus de mille ans. L'île dépend de la Couronne britannique sans faire partie du Royaume-Uni.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_Man",
+    "verif": [
+      "Tynwald",
+      "Couronne"
+    ]
+  },
+  {
+    "id": "geo-5-0411",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel conflit l'accord du Vendredi saint, signé en 1998, visait-il à mettre fin ?",
+    "choix": [
+      "Le conflit nord-irlandais",
+      "La division de Chypre",
+      "La guerre de Bosnie",
+      "Le conflit basque"
+    ],
+    "reponse": 0,
+    "explication": "Il fut signé à Belfast et approuvé par référendum au nord et au sud de l'île.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Accord_du_Vendredi_saint",
+    "verif": [
+      "1998",
+      "Belfast",
+      "Irlande du Nord"
+    ]
+  },
+  {
+    "id": "geo-5-0412",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle armée subit une lourde défaite à Caporetto, à l'automne 1917 ?",
+    "choix": [
+      "L'armée roumaine",
+      "L'armée serbe",
+      "L'armée italienne",
+      "L'armée bulgare"
+    ],
+    "reponse": 2,
+    "explication": "Le lieu, aujourd'hui Kobarid, se trouve en Slovénie. Hemingway évoque la retraite dans « L'Adieu aux armes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Caporetto",
+    "verif": [
+      "italienne",
+      "Slovénie",
+      "1917"
+    ]
+  },
+  {
+    "id": "geo-5-0413",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel prince serbe fut tué à la bataille de Kosovo Polje, en 1389, face aux Ottomans ?",
+    "choix": [
+      "Karageorges",
+      "Étienne Dušan",
+      "Miloš Obrenović",
+      "Lazar"
+    ],
+    "reponse": 3,
+    "explication": "Le sultan Mourad Ier y perdit aussi la vie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Kosovo_Polje",
+    "verif": [
+      "Lazar",
+      "1389",
+      "Mourad"
+    ]
+  },
+  {
+    "id": "geo-5-0414",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel archipel de l'Atlantique Nord Tórshavn est-elle la capitale ?",
+    "choix": [
+      "Les Shetland",
+      "Les Orcades",
+      "Les îles Féroé",
+      "Les Lofoten"
+    ],
+    "reponse": 2,
+    "explication": "Son nom signifie « le port de Thor ». L'archipel est un territoire autonome du royaume du Danemark.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/T%C3%B3rshavn",
+    "verif": [
+      "Féroé",
+      "Thor"
+    ]
+  },
+  {
+    "id": "geo-5-0415",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel titre Abd al-Rahman III prit-il en 929 à Cordoue ?",
+    "choix": [
+      "Chah",
+      "Vizir",
+      "Calife",
+      "Sultan"
+    ],
+    "reponse": 2,
+    "explication": "Il s'affirmait ainsi l'égal des califes de Bagdad. Il fit bâtir près de la ville le palais de Madinat al-Zahra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abd_al-Rahman_III",
+    "verif": [
+      "calife",
+      "929"
+    ]
+  },
+  {
+    "id": "geo-5-0416",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De quel pays d'Afrique l'enclave de Cabinda, riche en pétrole, fait-elle partie ?",
+    "reponse": "Angola",
+    "variantes": [
+      "l'Angola"
+    ],
+    "explication": "Une étroite bande de la République démocratique du Congo la sépare du reste du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cabinda_(province)",
+    "verif": [
+      "Angola",
+      "pétrole"
+    ]
+  },
+  {
+    "id": "geo-5-0417",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le royaume de Bahreïn est un archipel, dont la capitale est Manama.",
+    "reponse": true,
+    "explication": "Il est relié à l'Arabie saoudite depuis 1986 par la chaussée du roi Fahd, un ensemble de ponts et de digues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bahre%C3%AFn",
+    "verif": [
+      "Manama",
+      "archipel"
+    ]
   }
 ]

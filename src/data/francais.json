@@ -11648,5 +11648,412 @@
     "explication": "L'accent circonflexe n'apparaît qu'au masculin singulier : « mû », mais « mue ». L'orthographe de 1990 accepte « mu ».",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-5-0374",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète avec le verbe « venir » au subjonctif imparfait : « Il aurait fallu qu'il … plus tôt. »",
+    "choix": [
+      "vînsse",
+      "vint",
+      "vienne",
+      "vînt"
+    ],
+    "reponse": 3,
+    "explication": "L'accent circonflexe distingue le subjonctif imparfait « qu'il vînt » du passé simple « il vint ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0375",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un laissez-passer » ?",
+    "choix": [
+      "Des laissez-passers",
+      "Des laisser-passer",
+      "Des laissers-passer",
+      "Des laissez-passer"
+    ],
+    "reponse": 3,
+    "explication": "Le nom est formé de deux verbes : il est invariable.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0376",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie le verbe « ratiociner » ?",
+    "choix": [
+      "Ronger peu à peu",
+      "Raisonner de façon trop subtile et interminable",
+      "Distribuer des rations",
+      "Rationaliser une dépense"
+    ],
+    "reponse": 1,
+    "explication": "Il vient du latin « ratiocinari », calculer, raisonner. Il a pris un sens péjoratif.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0377",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « controuvé » ?",
+    "choix": [
+      "Retrouvé après une longue recherche",
+      "Contesté par la justice",
+      "Percé de part en part",
+      "Inventé de toutes pièces, mensonger"
+    ],
+    "reponse": 3,
+    "explication": "On parle d'un « fait controuvé ». Le mot vient du verbe ancien « controuver », inventer pour tromper.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0378",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Complète avec le verbe « sourdre » au présent de l'indicatif : « L'eau … du rocher. »",
+    "choix": [
+      "sourde",
+      "sourd",
+      "source",
+      "sourdit"
+    ],
+    "reponse": 1,
+    "explication": "« Sourdre » veut dire jaillir, sortir de terre. Il ne s'emploie guère qu'à l'infinitif et à la troisième personne.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0379",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Ils se sont nui », le participe passé « nui » reste invariable.",
+    "reponse": true,
+    "explication": "On nuit « à » quelqu'un : « se » est complément d'objet indirect, donc le participe ne s'accorde pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0380",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En droit, que veut dire l'adjectif « dirimant », comme dans « un empêchement dirimant » ?",
+    "choix": [
+      "Qui annule ou rend impossible",
+      "Qui retarde un peu",
+      "Qui dirige les débats",
+      "Qui se discute à l'amiable"
+    ],
+    "reponse": 0,
+    "explication": "Il vient du latin « dirimere », séparer, faire cesser. Un argument dirimant met fin à la discussion.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0381",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « absoudre » au présent de l'indicatif : « Le juge … l'accusé. »",
+    "reponse": "absout",
+    "explication": "Les verbes en « -soudre » perdent leur « d » au singulier du présent : j'absous, tu absous, il absout.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0382",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un seul de ces noms est du masculin. Lequel ?",
+    "choix": [
+      "Orbite",
+      "Épitaphe",
+      "Tubercule",
+      "Anagramme"
+    ],
+    "reponse": 2,
+    "explication": "On dit « un tubercule », mais « une épitaphe », « une orbite » et « une anagramme ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0383",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où se déroule « Un barrage contre le Pacifique » (1950), roman de Marguerite Duras ?",
+    "choix": [
+      "En Nouvelle-Calédonie",
+      "En Californie",
+      "À Tahiti",
+      "En Indochine française"
+    ],
+    "reponse": 3,
+    "explication": "Une mère y lutte contre la mer qui inonde ses terres. Duras s'inspire de sa propre jeunesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un_barrage_contre_le_Pacifique",
+    "verif": [
+      "Indochine",
+      "1950"
+    ]
+  },
+  {
+    "id": "fr-5-0384",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel philosophe des Lumières a écrit « Le Neveu de Rameau », dialogue entre « Moi » et « Lui » ?",
+    "choix": [
+      "Jean-Jacques Rousseau",
+      "Denis Diderot",
+      "Montesquieu",
+      "Voltaire"
+    ],
+    "reponse": 1,
+    "explication": "Le texte, resté inédit de son vivant, fut d'abord connu par une traduction allemande de Goethe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Neveu_de_Rameau",
+    "verif": [
+      "Diderot",
+      "Goethe"
+    ]
+  },
+  {
+    "id": "fr-5-0385",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région Balzac situe-t-il « Le Lys dans la vallée » (1836) ?",
+    "choix": [
+      "L'Auvergne",
+      "La Normandie",
+      "La Provence",
+      "La Touraine"
+    ],
+    "reponse": 3,
+    "explication": "Félix de Vandenesse y aime Henriette de Mortsauf. La vallée est celle de l'Indre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Lys_dans_la_vall%C3%A9e",
+    "verif": [
+      "Indre-et-Loire",
+      "Mortsauf"
+    ]
+  },
+  {
+    "id": "fr-5-0386",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage des « Caves du Vatican » (1914), d'André Gide, commet un « acte gratuit » ?",
+    "choix": [
+      "Meursault",
+      "Bernard Profitendieu",
+      "Swann",
+      "Lafcadio"
+    ],
+    "reponse": 3,
+    "explication": "Gide qualifia ce livre de « sotie », du nom d'un genre comique du Moyen Âge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Caves_du_Vatican",
+    "verif": [
+      "Lafcadio",
+      "sotie"
+    ]
+  },
+  {
+    "id": "fr-5-0387",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi Jean Giraudoux a-t-il appelé sa pièce de 1929 « Amphitryon 38 » ?",
+    "choix": [
+      "Il avait 38 ans",
+      "L'action se passe en 1938",
+      "Il estimait que le sujet avait déjà été traité 37 fois",
+      "La pièce compte 38 personnages"
+    ],
+    "reponse": 2,
+    "explication": "Avant lui, Plaute et Molière, entre autres, avaient mis en scène Jupiter prenant l'apparence d'Amphitryon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amphitryon_38",
+    "verif": [
+      "Giraudoux",
+      "38"
+    ]
+  },
+  {
+    "id": "fr-5-0388",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel recueil posthume d'Alfred de Vigny trouve-t-on « La Mort du loup » et « La Maison du berger » ?",
+    "choix": [
+      "Les Nuits",
+      "Les Contemplations",
+      "Harmonies poétiques et religieuses",
+      "Les Destinées"
+    ],
+    "reponse": 3,
+    "explication": "Le recueil parut en 1864, un an après la mort du poète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Destin%C3%A9es",
+    "verif": [
+      "1864",
+      "La Mort du loup"
+    ]
+  },
+  {
+    "id": "fr-5-0389",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le premier recueil de Paul Verlaine, publié en 1866, où figure « Chanson d'automne » ?",
+    "choix": [
+      "Poèmes saturniens",
+      "Fêtes galantes",
+      "Romances sans paroles",
+      "Sagesse"
+    ],
+    "reponse": 0,
+    "explication": "« Les sanglots longs des violons de l'automne » : ses vers furent diffusés à la radio de Londres avant le Débarquement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Po%C3%A8mes_saturniens",
+    "verif": [
+      "1866",
+      "Chanson d'automne"
+    ]
+  },
+  {
+    "id": "fr-5-0390",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain né en Belgique a créé Plume, personnage effacé à qui arrivent des mésaventures absurdes ?",
+    "choix": [
+      "Émile Verhaeren",
+      "Georges Simenon",
+      "Paul Nougé",
+      "Henri Michaux"
+    ],
+    "reponse": 3,
+    "explication": "« Un certain Plume » parut en 1930. Michaux était aussi peintre et dessinateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Henri_Michaux",
+    "verif": [
+      "Plume",
+      "Namur"
+    ]
+  },
+  {
+    "id": "fr-5-0391",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit « L'Art poétique » (1674), où l'on lit : « Ce que l'on conçoit bien s'énonce clairement » ?",
+    "choix": [
+      "Jean de La Fontaine",
+      "François de Malherbe",
+      "Jean Racine",
+      "Nicolas Boileau"
+    ],
+    "reponse": 3,
+    "explication": "Boileau s'inspira du poète latin Horace pour fixer les règles du goût classique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicolas_Boileau",
+    "verif": [
+      "Art poétique",
+      "1674"
+    ]
+  },
+  {
+    "id": "fr-5-0392",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville est né François de Malherbe, poète célébré par Boileau dans « Enfin Malherbe vint » ?",
+    "choix": [
+      "Rouen",
+      "Dijon",
+      "Tours",
+      "Caen"
+    ],
+    "reponse": 3,
+    "explication": "Il devint poète de cour sous Henri IV et voulut épurer la langue française.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_Malherbe",
+    "verif": [
+      "Caen",
+      "Boileau"
+    ]
+  },
+  {
+    "id": "fr-5-0393",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel peuple le mot « cravate » tire-t-il son nom ?",
+    "choix": [
+      "Les Catalans",
+      "Les Crétois",
+      "Les Grecs",
+      "Les Croates"
+    ],
+    "reponse": 3,
+    "explication": "Au XVIIe siècle, des cavaliers croates au service du roi de France portaient un foulard noué autour du cou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cravate",
+    "verif": [
+      "croate"
+    ]
+  },
+  {
+    "id": "fr-5-0394",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style Pascal emploie-t-il dans « Le cœur a ses raisons que la raison ne connaît point » ?",
+    "choix": [
+      "L'hypallage",
+      "L'antanaclase",
+      "La litote",
+      "L'anacoluthe"
+    ],
+    "reponse": 1,
+    "explication": "Elle répète un même mot en changeant son sens : « raisons » et « raison » n'ont pas la même signification.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antanaclase",
+    "verif": [
+      "raison",
+      "Pascal"
+    ]
+  },
+  {
+    "id": "fr-5-0395",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Selon Albert Camus, quel héros grec, condamné à pousser sans fin un rocher, « il faut imaginer heureux » ?",
+    "reponse": "Sisyphe",
+    "explication": "C'est la dernière phrase de l'essai « Le Mythe de Sisyphe », paru en 1942, où Camus expose sa philosophie de l'absurde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe",
+    "verif": [
+      "heureux",
+      "1942"
+    ]
   }
 ]

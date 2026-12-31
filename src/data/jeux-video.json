@@ -10293,5 +10293,465 @@
     "verif": [
       "Commodore"
     ]
+  },
+  {
+    "id": "jv-5-0354",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a créé « Golden Axe » (1989), jeu d'action dans un monde médiéval-fantastique ?",
+    "choix": [
+      "Technōs",
+      "Capcom",
+      "Sega",
+      "Konami"
+    ],
+    "reponse": 2,
+    "explication": "Makoto Uchida, son créateur, s'inspira notamment des films « Conan ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Golden_Axe_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Sega",
+      "Uchida"
+    ]
+  },
+  {
+    "id": "jv-5-0355",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur japonais a signé la musique électronique de « Streets of Rage » ?",
+    "choix": [
+      "Akira Yamaoka",
+      "Yūzō Koshiro",
+      "Masato Nakamura",
+      "Kōji Kondō"
+    ],
+    "reponse": 1,
+    "explication": "Il s'inspira de la house et de la techno des clubs de l'époque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Streets_of_Rage_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Koshiro"
+    ]
+  },
+  {
+    "id": "jv-5-0356",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est l'héroïne du tout premier « Phantasy Star », jeu de rôle de Sega sorti en 1987 ?",
+    "choix": [
+      "Samus",
+      "Celes",
+      "Terra",
+      "Alis"
+    ],
+    "reponse": 3,
+    "explication": "Une héroïne était rare à l'époque. Le jeu mêle science-fiction et magie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phantasy_Star_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Alis",
+      "1987"
+    ]
+  },
+  {
+    "id": "jv-5-0357",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature chevauche-t-on dans « Panzer Dragoon », sorti sur Saturn en 1995 ?",
+    "choix": [
+      "Un dragon",
+      "Une baleine volante",
+      "Un griffon",
+      "Un cheval ailé"
+    ],
+    "reponse": 0,
+    "explication": "On peut tourner la vue sur 360 degrés pour viser les ennemis. Le studio s'appelait Team Andromeda.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panzer_Dragoon_(jeu_vid%C3%A9o)",
+    "verif": [
+      "dragon",
+      "Team Andromeda"
+    ]
+  },
+  {
+    "id": "jv-5-0358",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appellent les deux frères héros de « Double Dragon » (1987) ?",
+    "choix": [
+      "Ryu et Ken",
+      "Axel et Adam",
+      "Billy et Jimmy Lee",
+      "Cody et Guy"
+    ],
+    "reponse": 2,
+    "explication": "Le jeu de Technōs Japan popularisa le « beat them up » jouable à deux en coopération.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Double_Dragon_(jeu_vid%C3%A9o%2C_1987)",
+    "verif": [
+      "Billy",
+      "Jimmy",
+      "Technōs"
+    ]
+  },
+  {
+    "id": "jv-5-0359",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que se passe-t-il quand le chevalier Arthur est touché une première fois dans « Ghosts'n Goblins » (1985) ?",
+    "choix": [
+      "Il perd son armure et finit en caleçon",
+      "Il rapetisse",
+      "Il se change en fantôme",
+      "Il perd son cheval"
+    ],
+    "reponse": 0,
+    "explication": "Le jeu de Capcom est réputé pour sa difficulté : il faut le finir deux fois pour voir la vraie fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ghosts_'n_Goblins_(jeu_vid%C3%A9o)",
+    "verif": [
+      "armure",
+      "Capcom"
+    ]
+  },
+  {
+    "id": "jv-5-0360",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio américain a sorti en 1994 « Warcraft: Orcs & Humans » ?",
+    "choix": [
+      "Westwood Studios",
+      "Blizzard Entertainment",
+      "Ensemble Studios",
+      "id Software"
+    ],
+    "reponse": 1,
+    "explication": "Ce jeu de stratégie en temps réel lança l'univers d'Azeroth.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Warcraft%3A_Orcs_and_Humans",
+    "verif": [
+      "Blizzard",
+      "1994"
+    ]
+  },
+  {
+    "id": "jv-5-0361",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Blue Byte, le studio de « The Settlers » (1993) ?",
+    "choix": [
+      "Du Danemark",
+      "De Pologne",
+      "De Suède",
+      "D'Allemagne"
+    ],
+    "reponse": 3,
+    "explication": "Volker Wertich y simula toute une chaîne de production, du blé jusqu'au pain. Le jeu s'appelle « Die Siedler » en version originale.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Settlers_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Blue Byte",
+      "Wertich"
+    ]
+  },
+  {
+    "id": "jv-5-0362",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rôle joue-t-on dans « Dungeon Keeper » (1997), de Bullfrog ?",
+    "choix": [
+      "Le maître maléfique d'un donjon",
+      "Un marchand d'armes",
+      "Un chevalier qui sauve une princesse",
+      "Un dragon endormi"
+    ],
+    "reponse": 0,
+    "explication": "On creuse des salles et on attire des monstres pour repousser les héros venus piller le trésor.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dungeon_Keeper",
+    "verif": [
+      "donjon",
+      "héros"
+    ]
+  },
+  {
+    "id": "jv-5-0363",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Black & White » (2001), de Lionhead Studios, quel est le rôle du joueur ?",
+    "choix": [
+      "Un roi d'échecs",
+      "Une divinité",
+      "Un juge",
+      "Un photographe"
+    ],
+    "reponse": 1,
+    "explication": "Il élève aussi une créature géante qui apprend de lui, en bien ou en mal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Black_and_White_(jeu_vid%C3%A9o)",
+    "verif": [
+      "dieu",
+      "créature"
+    ]
+  },
+  {
+    "id": "jv-5-0364",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport « Sensible Soccer » (1992) simule-t-il, vu du dessus avec de tout petits joueurs ?",
+    "choix": [
+      "Le football",
+      "Le hockey sur glace",
+      "Le rugby",
+      "Le basket-ball"
+    ],
+    "reponse": 0,
+    "explication": "Créé par le studio britannique Sensible Software, il fut un grand succès sur Amiga.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sensible_Soccer",
+    "verif": [
+      "football",
+      "Amiga"
+    ]
+  },
+  {
+    "id": "jv-5-0365",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel véhicule pilote-t-on dans « Wave Race 64 » (1996), de Nintendo ?",
+    "choix": [
+      "Un sous-marin",
+      "Un scooter des mers",
+      "Un voilier",
+      "Une planche à voile"
+    ],
+    "reponse": 1,
+    "explication": "La simulation des vagues, qui changent d'un tour à l'autre, impressionna à la sortie du jeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wave_Race_64",
+    "verif": [
+      "motomarine",
+      "vagues"
+    ]
+  },
+  {
+    "id": "jv-5-0366",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « L'Odyssée d'Abe » (1997), où travaille Abe, le héros, avant de s'enfuir ?",
+    "choix": [
+      "Dans une base spatiale",
+      "Dans un cirque",
+      "Dans une mine de diamants",
+      "Dans un abattoir industriel"
+    ],
+    "reponse": 3,
+    "explication": "Il découvre que son peuple, les Mudokons, est au menu. Il fallait sauver ses 99 compagnons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oddworld_%3A_L'Odyss%C3%A9e_d'Abe",
+    "verif": [
+      "abattoir",
+      "Mudokons"
+    ]
+  },
+  {
+    "id": "jv-5-0367",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle agente secrète est l'héroïne de « Perfect Dark », jeu de Rare sorti en 2000 ?",
+    "choix": [
+      "Cate Archer",
+      "Regina",
+      "Joanna Dark",
+      "Jill Valentine"
+    ],
+    "reponse": 2,
+    "explication": "Son nom fait penser à Jeanne d'Arc, dont le nom anglais est « Joan of Arc ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Perfect_Dark",
+    "verif": [
+      "Joanna Dark",
+      "Rare"
+    ]
+  },
+  {
+    "id": "jv-5-0368",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau dirige-t-on dans « A Short Hike » (2019), petit jeu d'exploration sur une montagne ?",
+    "choix": [
+      "Falco",
+      "Kazooie",
+      "Hawlucha",
+      "Claire"
+    ],
+    "reponse": 3,
+    "explication": "Cette jeune oiselle grimpe vers le sommet pour capter du réseau téléphonique. L'auteur du jeu est Adam Robinson-Yu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/A_Short_Hike",
+    "verif": [
+      "Claire",
+      "sommet"
+    ]
+  },
+  {
+    "id": "jv-5-0369",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a de remarquable la création de « Cave Story » (2004) ?",
+    "choix": [
+      "Il a été créé par des élèves en un week-end",
+      "Il est sorti d'abord en salle d'arcade",
+      "Il a été dessiné entièrement à l'aquarelle",
+      "Un seul homme y a travaillé pendant cinq ans"
+    ],
+    "reponse": 3,
+    "explication": "Daisuke Amaya, dit « Pixel », l'a offert gratuitement sur PC. Il a inspiré beaucoup de jeux indépendants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cave_Story",
+    "verif": [
+      "Pixel",
+      "cinq ans"
+    ]
+  },
+  {
+    "id": "jv-5-0370",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que commande-t-on dans « FTL: Faster Than Light » (2012) ?",
+    "choix": [
+      "Une écurie de Formule 1",
+      "Un train à vapeur",
+      "Une expédition au pôle Sud",
+      "Un vaisseau spatial et son équipage"
+    ],
+    "reponse": 3,
+    "explication": "Chaque partie est différente, et la défaite est définitive. Le jeu fut financé sur Kickstarter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/FTL%3A_Faster_Than_Light",
+    "verif": [
+      "vaisseau",
+      "équipage",
+      "Kickstarter"
+    ]
+  },
+  {
+    "id": "jv-5-0371",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'est-ce qui réagit sans cesse aux choix du joueur dans « The Stanley Parable » ?",
+    "choix": [
+      "La voix d'un narrateur",
+      "La météo",
+      "Un robot assistant",
+      "Un chœur d'enfants"
+    ],
+    "reponse": 0,
+    "explication": "Quand Stanley désobéit au récit, le narrateur se vexe, s'adapte ou recommence l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Stanley_Parable",
+    "verif": [
+      "narrateur"
+    ]
+  },
+  {
+    "id": "jv-5-0372",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio a débuté en 2011 avec « Bastion », avant de créer « Transistor » et « Hades » ?",
+    "choix": [
+      "Playdead",
+      "Devolver Digital",
+      "Thatgamecompany",
+      "Supergiant Games"
+    ],
+    "reponse": 3,
+    "explication": "Une voix grave commente en direct ce que fait le joueur, et le sol se forme sous ses pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bastion_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Supergiant",
+      "2011"
+    ]
+  },
+  {
+    "id": "jv-5-0373",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi ressemblent les personnages de « Thomas Was Alone » (2012), de Mike Bithell ?",
+    "choix": [
+      "À de simples rectangles colorés",
+      "À des squelettes",
+      "À des jouets en bois",
+      "À des origamis"
+    ],
+    "reponse": 0,
+    "explication": "Le narrateur leur donne pourtant un vrai caractère. Danny Wallace reçut un BAFTA pour cette voix.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Was_Alone",
+    "verif": [
+      "rectangles",
+      "Wallace"
+    ]
+  },
+  {
+    "id": "jv-5-0374",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Nintendogs », sorti sur Nintendo DS en 2005, on peut appeler son chiot par la voix.",
+    "reponse": true,
+    "explication": "Le microphone de la console lui apprend son nom et des tours. Shigeru Miyamoto eut l'idée du jeu en ayant lui-même un chien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendogs",
+    "verif": [
+      "microphone",
+      "Miyamoto"
+    ]
+  },
+  {
+    "id": "jv-5-0375",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel genre d'environnement évolue la plongeuse d'« Abzû » (2016), jeu du studio Giant Squid ?",
+    "reponse": "L'océan",
+    "variantes": [
+      "océan",
+      "la mer",
+      "mer",
+      "sous l'eau",
+      "sous-marin",
+      "un océan",
+      "l'eau",
+      "les océans"
+    ],
+    "explication": "Matt Nava, son directeur, avait été directeur artistique de « Journey ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abz%C3%BB_(jeu_vid%C3%A9o)",
+    "verif": [
+      "océan",
+      "Matt Nava"
+    ]
   }
 ]
