@@ -15,7 +15,7 @@ export function Reglages({ reglages, onChange, onLancer, onRetour, libelleLancer
   }
   const tous = reglages.themes.length === THEMES.length
   return (
-    <Ecran large titre="Réglages" retour={onRetour}>
+    <Ecran large titre="Thèmes et réglages" retour={onRetour}>
       {reglages.mode === 'famille' ? (
         <section className="flex flex-col gap-2">
           <h2 className="text-lg font-bold">Nombre de manches</h2>

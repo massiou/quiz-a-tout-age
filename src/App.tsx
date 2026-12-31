@@ -370,7 +370,7 @@ export default function App() {
           onChange={(j, s) => { setJoueurs(j); setSelection(s) }}
           onSuite={apresJoueurs}
           libelleSuite={parcours === 'survie' ? 'Commencer la survie' : parcours === 'local' ? 'C’est parti !' : parcours === 'defi' ? 'Relever le défi' : undefined}
-          onReglages={parcours === 'local' ? () => setEcran('reglages') : undefined}
+          themes={parcours === 'local' ? { choisis: reglages.themes, onChoisir: () => setEcran('reglages') } : undefined}
           onRetour={() => (parcours === 'defi' ? setEcran('defi') : retourAccueil())}
         />
       )
@@ -384,7 +384,11 @@ export default function App() {
           libelleLancer="Créer la partie"
         />
       ) : (
-        <Reglages reglages={reglages} onChange={changerReglages} onLancer={() => lancer()} onRetour={() => setEcran('joueurs')} />
+        // Ouverts avant d'avoir assez de joueurs, les réglages ramènent au choix des joueurs.
+        <Reglages reglages={reglages} onChange={changerReglages} onRetour={() => setEcran('joueurs')}
+          {...(participants.length >= (reglages.mode === 'solo' ? 1 : 2)
+            ? { onLancer: () => lancer() }
+            : { onLancer: () => setEcran('joueurs'), libelleLancer: 'Valider' })} />
       )
     case 'jeu':
       if (parcours === 'survie') return (
