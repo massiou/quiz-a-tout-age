@@ -21,7 +21,14 @@ export function libelleSource(source?: string): { texte: string; url?: string } 
   if (source === 'evident') return { texte: 'Observation courante' }
   const prefixe = 'https://fr.wikipedia.org/wiki/'
   if (source.startsWith(prefixe)) {
-    const titre = decodeURIComponent(source.slice(prefixe.length)).replace(/_/g, ' ')
+    const page = source.slice(prefixe.length)
+    let titre = page
+    try {
+      titre = decodeURIComponent(page)
+    } catch {
+      // Adresse tapée à la main dans l'éditeur avec un « % » isolé : on l'affiche telle quelle.
+    }
+    titre = titre.replace(/_/g, ' ')
     return { texte: `Wikipédia : ${titre}`, url: source }
   }
   // Seuls les liens https sont cliquables (jamais javascript:, data:…).

@@ -96,6 +96,12 @@ Mise en route (une fois) :
 - Chaque question est datée, sourcée dans Wikipédia et vérifiée automatiquement avant publication. Les questions des 30 derniers jours sortent en priorité.
 - Règles suivies par la tâche quotidienne : [docs/questions-du-jour.md](docs/questions-du-jour.md).
 
+## Améliorations du jour
+
+- Chaque jour, une tâche programmée relit le code, corrige un défaut ou allège l'appli, met les tests à jour et ouvre une pull request à relire. Elle ne publie rien elle-même. Consigne suivie : [docs/amelioration-du-jour.md](docs/amelioration-du-jour.md).
+- Chaque pull request est vérifiée automatiquement (lint, tests, build, sécurité du site) par `.github/workflows/verification.yml`.
+- **Un fichier de questions par thème** dans la version publiée (`codeSplitting` dans `vite.config.ts`) : après une publication, un joueur ne retélécharge que les thèmes modifiés.
+
 ## Confort de jeu
 
 - **Passer l'appareil** : à plusieurs sur un même téléphone, un écran « C'est au tour de Léa ! » s'affiche avant chaque question. La question et le chrono ne démarrent qu'au « Je suis prêt », et le joueur suivant ne voit pas la correction du précédent.

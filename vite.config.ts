@@ -57,6 +57,11 @@ export function numeroVersion(): string {
   }
 }
 
+/** Nom du fichier publié pour les questions d'un thème : src/data/maths.json → questions-maths. */
+export function nomFichierQuestions(module: string): string {
+  return `questions-${module.split(/[\\/]/).pop()!.replace('.json', '')}`
+}
+
 function securite(env: Record<string, string>): Plugin {
   return {
     name: 'quiz-securite',
@@ -79,7 +84,16 @@ export default defineConfig(({ mode }) => ({
   base: './',
   define: { __VERSION__: JSON.stringify(numeroVersion()) },
   // Deux pages : le jeu, et la page admin (admin.html, réservée à l'admin par la base, voir supabase/admin.sql).
-  build: { rollupOptions: { input: { main: 'index.html', admin: 'admin.html' } } },
+  build: {
+    rolldownOptions: {
+      input: { main: 'index.html', admin: 'admin.html' },
+      output: {
+        // Un fichier par thème : une publication ne fait retélécharger que les thèmes modifiés, et aucun fichier
+        // n'approche la limite de taille du cache hors ligne (voir maximumFileSizeToCacheInBytes).
+        codeSplitting: { groups: [{ test: /src[\\/]data[\\/][\w-]+\.json$/, name: nomFichierQuestions, debugName: 'questions' }] },
+      },
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -89,8 +103,8 @@ export default defineConfig(({ mode }) => ({
       // La page admin n'est jamais remplacée par le jeu hors ligne.
       workbox: {
         navigateFallbackDenylist: [/admin\.html$/],
-        // Le fichier des questions grossit d'environ 120 ko par jour. Au-delà de cette taille (2 Mio par défaut),
-        // le build échoue et le site n'est plus publié.
+        // Au-delà de cette taille pour un seul fichier (2 Mio par défaut), le build échoue et le site n'est plus publié.
+        // Chaque thème a son fichier, qui grossit d'environ 10 ko par jour.
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
       },
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
