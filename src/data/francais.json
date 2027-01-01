@@ -12474,5 +12474,873 @@
     "explication": "On parle « à » quelqu'un : « se » est un complément d'objet indirect, donc le participe passé reste invariable.",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-1-0057",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle est la première lettre du nom de cet animal ?",
+    "image": "🐟",
+    "choix": [
+      "T",
+      "M",
+      "P"
+    ],
+    "reponse": 2,
+    "explication": "C'est un poisson : P comme Poisson.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0058",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel son entends-tu au début du nom de cet animal ?",
+    "image": "🐭",
+    "choix": [
+      "sss",
+      "mmm",
+      "fff"
+    ],
+    "reponse": 0,
+    "explication": "C'est une souris : S comme Souris.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0059",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel petit mot met-on devant le nom de ce fruit ?",
+    "image": "🍎",
+    "choix": [
+      "un",
+      "une",
+      "des"
+    ],
+    "reponse": 1,
+    "explication": "On dit « une pomme ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0060",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre T ?",
+    "choix": [
+      "Lapin",
+      "Maison",
+      "Tortue"
+    ],
+    "reponse": 2,
+    "explication": "T comme Tortue, Tomate et Train.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0061",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre R ?",
+    "choix": [
+      "Robot",
+      "Bateau",
+      "Salade"
+    ],
+    "reponse": 0,
+    "explication": "R comme Robot, Renard et Roue.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0062",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence comme « fourmi » ?",
+    "choix": [
+      "Vélo",
+      "Fusée",
+      "Sapin"
+    ],
+    "reponse": 1,
+    "explication": "Fourmi et fusée commencent par le son « fff ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0063",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « mouton » ?",
+    "choix": [
+      "Chèvre",
+      "Table",
+      "Bouton"
+    ],
+    "reponse": 2,
+    "explication": "Mouton et bouton finissent tous les deux par « on ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0064",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « poule » ?",
+    "choix": [
+      "Boule",
+      "Canard",
+      "Main"
+    ],
+    "reponse": 0,
+    "explication": "Poule et boule finissent par « oule ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0065",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « pirate » ?",
+    "choix": [
+      "Bateau",
+      "Tomate",
+      "Trésor"
+    ],
+    "reponse": 1,
+    "explication": "Pirate et tomate finissent par « ate ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0066",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « dragon » ?",
+    "choix": [
+      "Princesse",
+      "Feu",
+      "Wagon"
+    ],
+    "reponse": 2,
+    "explication": "Dragon et wagon finissent par « gon ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0067",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « rapide » ?",
+    "choix": [
+      "Lent",
+      "Joli",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "La tortue est lente et le guépard est rapide.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0068",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « propre » ?",
+    "choix": [
+      "Neuf",
+      "Sale",
+      "Doux"
+    ],
+    "reponse": 1,
+    "explication": "Après avoir joué dans la boue, on est sale !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0069",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « content » ?",
+    "choix": [
+      "Drôle",
+      "Gentil",
+      "Triste"
+    ],
+    "reponse": 2,
+    "explication": "Quand on est triste, un câlin fait du bien.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0070",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « dedans » ?",
+    "choix": [
+      "Dehors",
+      "Dessus",
+      "Devant"
+    ],
+    "reponse": 0,
+    "explication": "Quand il fait beau, on joue dehors.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0071",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de syllabes entends-tu dans « moto » ?",
+    "choix": [
+      "1",
+      "2",
+      "4"
+    ],
+    "reponse": 1,
+    "explication": "On tape dans ses mains : mo - to.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0072",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de syllabes entends-tu dans « chocolat » ?",
+    "choix": [
+      "1",
+      "5",
+      "3"
+    ],
+    "reponse": 2,
+    "explication": "On tape dans ses mains : cho - co - lat.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0073",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit mot doux qu'on dit le soir avant de dormir ?",
+    "choix": [
+      "Bonne nuit",
+      "Bon appétit",
+      "Joyeux anniversaire"
+    ],
+    "reponse": 0,
+    "explication": "On peut aussi dire « fais de beaux rêves ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0074",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on avant de commencer à manger ?",
+    "choix": [
+      "Bonne nuit",
+      "Bon appétit",
+      "À demain"
+    ],
+    "reponse": 1,
+    "explication": "C'est une façon gentille de commencer le repas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0075",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on quand on a fait mal à quelqu'un sans le vouloir ?",
+    "choix": [
+      "Bravo",
+      "Coucou",
+      "Pardon"
+    ],
+    "reponse": 2,
+    "explication": "On peut aussi dire « excuse-moi ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0076",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un moyen de transport ?",
+    "choix": [
+      "Avion",
+      "Banane",
+      "Chaise"
+    ],
+    "reponse": 0,
+    "explication": "L'avion, le train et le vélo nous transportent.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0077",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un meuble ?",
+    "choix": [
+      "Nuage",
+      "Table",
+      "Tigre"
+    ],
+    "reponse": 1,
+    "explication": "La table, la chaise et le lit sont des meubles.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0078",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans la fable, que tient le corbeau dans son bec ?",
+    "choix": [
+      "Une pomme",
+      "Une fleur",
+      "Un fromage"
+    ],
+    "reponse": 2,
+    "explication": "Le renard le flatte pour le lui faire lâcher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Corbeau_et_le_Renard",
+    "verif": [
+      "fromage"
+    ]
+  },
+  {
+    "id": "fr-1-0079",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les mots « lapin » et « lune » commencent par la même lettre.",
+    "reponse": true,
+    "explication": "Ils commencent tous les deux par L.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0080",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Dans l'alphabet, la lettre B vient avant la lettre A.",
+    "reponse": false,
+    "explication": "L'alphabet commence par A, B, C, D…",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0063",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un jeu » ?",
+    "choix": [
+      "Des jeus",
+      "Des jeu",
+      "Des jeux"
+    ],
+    "reponse": 2,
+    "explication": "Les mots en « eu » prennent souvent un X au pluriel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0064",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « une souris » ?",
+    "choix": [
+      "Des souris",
+      "Des sourises",
+      "Des sourix"
+    ],
+    "reponse": 0,
+    "explication": "Les mots qui finissent déjà par S ne changent pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0065",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « danseur » ?",
+    "choix": [
+      "Danseure",
+      "Danseuse",
+      "Dansetrice"
+    ],
+    "reponse": 1,
+    "explication": "Comme chanteur et chanteuse.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0066",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « prince » ?",
+    "choix": [
+      "Princette",
+      "Princeuse",
+      "Princesse"
+    ],
+    "reponse": 2,
+    "explication": "Comme tigre et tigresse.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0067",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le contraire de « jeune » ?",
+    "choix": [
+      "Vieux",
+      "Petit",
+      "Nouveau"
+    ],
+    "reponse": 0,
+    "explication": "Pour un objet, on dit plutôt neuf et vieux.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0068",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le contraire de « gagner » ?",
+    "choix": [
+      "Jouer",
+      "Perdre",
+      "Courir"
+    ],
+    "reponse": 1,
+    "explication": "Gagner ou perdre, l'important est de s'amuser !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0069",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot a le même sens que « bateau » ?",
+    "choix": [
+      "Voiture",
+      "Rivière",
+      "Navire"
+    ],
+    "reponse": 2,
+    "explication": "Un navire est un grand bateau.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0070",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Nous … un gâteau. » (manger)",
+    "choix": [
+      "mangeons",
+      "mangons",
+      "mangez"
+    ],
+    "reponse": 0,
+    "explication": "On garde le E pour que le G se prononce « j ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0071",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Ils … au ballon. » (jouer)",
+    "choix": [
+      "joue",
+      "jouent",
+      "jouons"
+    ],
+    "reponse": 1,
+    "explication": "Avec « ils », le verbe finit par « ent », qu'on n'entend pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0072",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Tu … sept ans. » (avoir)",
+    "choix": [
+      "a",
+      "ai",
+      "as"
+    ],
+    "reponse": 2,
+    "explication": "J'ai, tu as, il a.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0073",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Le chat est … la table. »",
+    "choix": [
+      "sur",
+      "sûr",
+      "sœur"
+    ],
+    "reponse": 0,
+    "explication": "« Sûr » avec un accent veut dire certain.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0074",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Devant quelles lettres écrit-on « m » au lieu de « n », comme dans « jambe » ?",
+    "choix": [
+      "A, E et I",
+      "M, B et P",
+      "S, T et R"
+    ],
+    "reponse": 1,
+    "explication": "On écrit ainsi lampe, chambre et emmener.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0075",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel accent y a-t-il sur le E de « fenêtre » ?",
+    "choix": [
+      "Un accent aigu",
+      "Un accent grave",
+      "Un accent circonflexe"
+    ],
+    "reponse": 2,
+    "explication": "Il ressemble à un petit chapeau.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0076",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit signe sous le C de « garçon » ?",
+    "choix": [
+      "La cédille",
+      "La virgule",
+      "L'apostrophe"
+    ],
+    "reponse": 0,
+    "explication": "Elle fait prononcer le C comme un S.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0077",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans la fable, qui gagne la course : le lièvre ou la tortue ?",
+    "choix": [
+      "Le lièvre",
+      "La tortue",
+      "Aucun des deux"
+    ],
+    "reponse": 1,
+    "explication": "« Rien ne sert de courir ; il faut partir à point. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Li%C3%A8vre_et_la_Tortue_(La_Fontaine)",
+    "verif": [
+      "Tortue"
+    ]
+  },
+  {
+    "id": "fr-2-0078",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est bien rangé dans la famille du mot « dent » ?",
+    "choix": [
+      "Danse",
+      "Lent",
+      "Dentiste"
+    ],
+    "reponse": 2,
+    "explication": "Dentiste, dentifrice et édenté sont de la même famille.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0079",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "« Trottinette » est un nom féminin.",
+    "reponse": true,
+    "explication": "On dit « une trottinette ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0080",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le verbe de la phrase « Léa dessine un soleil » est « soleil ».",
+    "reponse": false,
+    "explication": "Le verbe est « dessine » : c'est l'action que fait Léa.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0069",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire l'expression « donner sa langue au chat » ?",
+    "choix": [
+      "Ne pas trouver la réponse et abandonner",
+      "Nourrir son chat",
+      "Parler très vite",
+      "Se taire pour toujours"
+    ],
+    "reponse": 0,
+    "explication": "On le dit quand on demande la solution d'une devinette.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0070",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire l'expression « poser un lapin » ?",
+    "choix": [
+      "Offrir un animal",
+      "Ne pas venir à un rendez-vous",
+      "Gagner une course",
+      "Cuisiner un repas"
+    ],
+    "reponse": 1,
+    "explication": "La personne qui attend n'est pas contente !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0071",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire « avoir un chat dans la gorge » ?",
+    "choix": [
+      "Avoir faim",
+      "Avoir peur des chats",
+      "Être enroué",
+      "Chanter très bien"
+    ],
+    "reponse": 2,
+    "explication": "Notre voix est alors rauque et difficile à sortir.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0072",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire « il pleut des cordes » ?",
+    "choix": [
+      "Il y a du vent",
+      "Il neige",
+      "Il va faire beau",
+      "Il pleut très fort"
+    ],
+    "reponse": 3,
+    "explication": "Les gouttes sont si serrées qu'on croit voir des cordes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0073",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un homonyme de « mer » ?",
+    "choix": [
+      "Mère",
+      "Lac",
+      "Vague",
+      "Plage"
+    ],
+    "reponse": 0,
+    "explication": "Mer, mère et maire se prononcent pareil.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0074",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Mes amis … arrivés hier. »",
+    "choix": [
+      "son",
+      "sont",
+      "s'ont",
+      "sons"
+    ],
+    "reponse": 1,
+    "explication": "« Son » indique ce qui lui appartient, comme dans « son vélo ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0075",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Léo … Lina jouent ensemble. »",
+    "choix": [
+      "est",
+      "ai",
+      "et",
+      "es"
+    ],
+    "reponse": 2,
+    "explication": "On peut remplacer « et » par « et puis ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0076",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Il va … l'école. »",
+    "choix": [
+      "a",
+      "as",
+      "ah",
+      "à"
+    ],
+    "reponse": 3,
+    "explication": "On écrit « a » quand on peut dire « avait ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0077",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « il chante » ?",
+    "choix": [
+      "Il chanta",
+      "Il chantait",
+      "Il chantera",
+      "Il a chanté"
+    ],
+    "reponse": 0,
+    "explication": "On l'utilise surtout dans les récits et les contes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0078",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un cheval blanc » ?",
+    "choix": [
+      "Des chevals blancs",
+      "Des chevaux blancs",
+      "Des chevaux blanc",
+      "Des cheval blancs"
+    ],
+    "reponse": 1,
+    "explication": "Le nom et l'adjectif prennent tous les deux la marque du pluriel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0079",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la personne qui écrit des poèmes ?",
+    "choix": [
+      "Un éditeur ou une éditrice",
+      "Un imprimeur ou une imprimeuse",
+      "Un poète ou une poétesse",
+      "Un libraire ou une libraire"
+    ],
+    "reponse": 2,
+    "explication": "Les lignes d'un poème s'appellent des vers.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0080",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle chaque ligne d'un poème ?",
+    "choix": [
+      "Une strophe",
+      "Un chapitre",
+      "Un paragraphe",
+      "Un vers"
+    ],
+    "reponse": 3,
+    "explication": "Un groupe de vers s'appelle une strophe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vers",
+    "verif": [
+      "poésie"
+    ]
   }
 ]

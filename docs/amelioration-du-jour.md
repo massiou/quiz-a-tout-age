@@ -32,4 +32,3 @@ Essayer aussi dans un navigateur, en taille téléphone, ce qui a changé à l'�
 ## Propositions en attente
 
 - **Compter les parties de Survie et les révisions** dans les statistiques : elles n'y apparaissent pas aujourd'hui.
-- **Plus de questions pour les enfants** : les ajouts quotidiens vont surtout au niveau 5, qui en compte environ dix fois plus que le niveau 1 dans certains thèmes.

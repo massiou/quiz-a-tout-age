@@ -15458,5 +15458,103 @@
       "Jura",
       "Brongniart"
     ]
+  },
+  {
+    "id": "sci-1-0078",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce que cet objet peut attirer ?",
+    "image": "🧲",
+    "choix": [
+      "Une feuille de papier",
+      "Une pomme",
+      "Un clou en fer"
+    ],
+    "reponse": 2,
+    "explication": "L'aimant attire le fer, mais pas le bois ni le papier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aimant",
+    "verif": [
+      "fer"
+    ]
+  },
+  {
+    "id": "sci-1-0079",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appellent ces très grands animaux disparus ?",
+    "image": "🦕",
+    "choix": [
+      "Les dinosaures",
+      "Les éléphants",
+      "Les baleines"
+    ],
+    "reponse": 0,
+    "explication": "Les oiseaux sont leurs descendants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dinosaure",
+    "verif": [
+      "oiseaux"
+    ]
+  },
+  {
+    "id": "sci-1-0080",
+    "theme": "sciences",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où va cet engin ?",
+    "image": "🚀",
+    "choix": [
+      "Sous la mer",
+      "Dans l'espace",
+      "Sous la terre"
+    ],
+    "reponse": 1,
+    "explication": "La fusée pousse très fort vers le bas pour monter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fus%C3%A9e_spatiale",
+    "verif": [
+      "espace"
+    ]
+  },
+  {
+    "id": "sci-2-0079",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le célèbre dinosaure carnivore aux tout petits bras ?",
+    "choix": [
+      "Le tyrannosaure",
+      "Le diplodocus",
+      "Le tricératops"
+    ],
+    "reponse": 0,
+    "explication": "On l'appelle souvent T. rex. Il avait d'énormes mâchoires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tyrannosaurus",
+    "verif": [
+      "mâchoire"
+    ]
+  },
+  {
+    "id": "sci-2-0080",
+    "theme": "sciences",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de cornes avait le tricératops ?",
+    "choix": [
+      "1",
+      "3",
+      "5"
+    ],
+    "reponse": 1,
+    "explication": "Son nom veut dire « tête à trois cornes ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triceratops",
+    "verif": [
+      "trois cornes"
+    ]
   }
 ]
