@@ -72,7 +72,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
       {statistiquesActives && (
         <Bloc titre="Statistiques de fréquentation">
           <p>
-            Pour savoir combien de personnes jouent, le jeu compte les visites et les parties lancées (en famille, seul, défi ou à distance)
+            Pour savoir combien de personnes jouent, le jeu compte les visites et les parties lancées (en famille, seul, survie, révision, défi ou à distance)
             avec GoatCounter (goatcounter.com), un service de mesure d'audience sans publicité, conçu pour respecter la vie privée.
           </p>
           <ul className="list-disc pl-5">
@@ -95,7 +95,7 @@ export function Confidentialite({ onRetour }: { onRetour: () => void }) {
         <Bloc titre="Statistiques de jeu">
           <p>
             À la fin de chaque partie, pour chaque joueur quel que soit son âge, le jeu envoie le niveau, la sorte de partie (en famille,
-            solo, défi, à distance) et, pour chaque thème, le nombre de questions et de bonnes réponses, le temps passé sur la partie, avec un numéro de profil tiré au
+            solo, survie, révision, défi, à distance) et, pour chaque thème, le nombre de questions et de bonnes réponses, le temps passé sur la partie, avec un numéro de profil tiré au
             hasard sur cet appareil, l'avatar et sa couleur. Jamais le prénom, l'âge, ni les questions elles-mêmes, et ce numéro n'a aucun
             lien avec le classement. Elles servent au créateur du jeu à voir quels niveaux et thèmes sont joués, lesquels sont trop durs,
             et combien de questions chaque profil a répondu. Gardées un an chez Supabase. Supprimer un joueur, ou Tout effacer dans

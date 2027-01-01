@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest'
 import { progressionVide, type Progression } from './recompenses'
-import { bilanSurvie, enregistrerSurvie, resultatSurvie, tourSurvie } from './survie'
+import { bilanSurvie, detailSurvie, enregistrerSurvie, resultatSurvie, tourSurvie } from './survie'
 import type { Joueur, Question, Reponse } from './types'
 
 const joueur: Joueur = { id: 'alice', nom: 'Alice', avatar: '🐯', niveau: 2 }
@@ -65,4 +65,13 @@ it('garde le record, ses badges et les révisions d’une partie quittée, sans 
   expect(Object.keys(progression.badges)).toEqual(['survie-dix'])
   expect(progression.revisions).toHaveLength(1)
   expect(jouer(progression, bonnes(3)).progression.survie).toEqual({ parties: 0, record: 12 })
+})
+
+it('détaille les résultats par thème et par niveau réel des questions', () => {
+  const banque: Question[] = [q, { ...q, id: 'q3', niveau: 3 }]
+  expect(detailSurvie([juste, erreur, { ...juste, questionId: 'q3' }, { ...juste, questionId: 'disparue', theme: 'nature' }], banque, 2)).toEqual([
+    { theme: 'maths', niveau: 2, bonnes: 1, total: 2 },
+    { theme: 'maths', niveau: 3, bonnes: 1, total: 1 },
+    { theme: 'nature', niveau: 2, bonnes: 1, total: 1 },
+  ])
 })

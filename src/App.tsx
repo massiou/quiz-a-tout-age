@@ -3,6 +3,7 @@ import { aRevoir, planifier, TAILLE_SEANCE } from './revisions'
 import { miseAJour } from './miseAJour'
 import { avancerDefi, jourLocal, objectifDuJour } from './quotidien'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { detailSurvie } from './survie'
 import { Survie } from './screens/Survie'
 import { Accueil } from './screens/Accueil'
 import { Joueurs } from './screens/Joueurs'
@@ -15,7 +16,7 @@ import { APropos } from './screens/APropos'
 import { Parents } from './screens/Parents'
 import { Confidentialite } from './screens/Confidentialite'
 import { Classement } from './screens/Classement'
-import { envoyerPartie, envoyerStats } from './classement'
+import { detailThemes, envoyerPartie, envoyerStats } from './classement'
 import { DemandePin } from './ui/Pin'
 import { DUREE_DEVERROUILLAGE_MS, pinActif } from './securite/parental'
 import { ChoixEnLigne, SalonHote, SalonInvite } from './screens/JeuEnLigne'
@@ -122,7 +123,7 @@ export default function App() {
     setEcran('joueurs')
   }
   function apresJoueurs(groupe: Joueur[]) {
-    if (parcours === 'survie') setEcran('jeu')
+    if (parcours === 'survie') lancerSurvie()
     else if (parcours === 'local') {
       // Les réglages sont facultatifs, sauf s'il ne reste aucun thème.
       if (reglages.themes.length) lancer(groupe)
@@ -155,6 +156,18 @@ export default function App() {
     setReglages(r)
     sauverReglages(r)
   }
+  function lancerSurvie() {
+    setPartieId(n => n + 1)
+    debutPartie.current = Date.now()
+    setEcran('jeu')
+    compterPartie('partie/survie')
+  }
+  /** Secondes écoulées depuis le début de la partie sur cet appareil (null : inconnues). Une partie ne se compte qu'une fois. */
+  function arreterChrono() {
+    const debut = debutPartie.current
+    debutPartie.current = null
+    return debut ? (Date.now() - debut) / 1000 : null
+  }
   function lancerRevision(j: Joueur) {
     const questions = aRevoir(chargerProgression(j.id).revisions, banque, j.niveau, jourLocal(new Date())).slice(0, TAILLE_SEANCE)
     if (!questions.length) return
@@ -164,6 +177,7 @@ export default function App() {
     setPartieId(n => n + 1)
     debutPartie.current = Date.now()
     setEcran('jeu')
+    compterPartie('partie/revision')
   }
   function lancerQuotidien(joueur: Joueur) {
     // La date ou le niveau peuvent avoir changé depuis l’écran des résultats.
@@ -265,19 +279,22 @@ export default function App() {
     // Statistiques de jeu : chaque joueur, tous âges, sous un numéro de profil (jamais le prénom).
     const sorte = parcours === 'defi' ? 'defi' : parcours === 'enligne' ? 'distance' : mode
     // Temps passé : la durée de la partie, partagée entre les joueurs selon leur nombre de questions (on se passe l'appareil).
-    const duree = parcours !== 'enligne' && debutPartie.current ? (Date.now() - debutPartie.current) / 1000 : null
-    debutPartie.current = null
+    const ecoule = arreterChrono()
+    const duree = parcours !== 'enligne' ? ecoule : null
     const questions = parties.reduce((n, p) => n + p.total, 0)
     for (const p of parties) {
       const j = js.find((x) => x.id === p.joueurId)
       if (j) void envoyerPartie(j, p.niveau, p.bonnes, p.total, p.parTheme)
       const part = duree && questions ? Math.round((duree * p.total) / questions) : null
-      void envoyerStats(j ?? { id: p.joueurId, avatar: '❓' }, p.niveau, sorte, p.parTheme, part)
+      void envoyerStats(j ?? { id: p.joueurId, avatar: '❓' }, p.niveau, sorte, detailThemes(p.parTheme), part)
     }
   }
   function terminer(rs: Reponse[]) {
     setReponses(rs)
     if (parcours === 'revision') {
+      // Comptée dans les statistiques de jeu, mais ni au classement ni dans l'historique du joueur.
+      const [s] = scores(participants, rs)
+      if (s) void envoyerStats(s.joueur, s.joueur.niveau, 'revision', detailThemes(s.parTheme), arreterChrono())
       setRecord(null)
       setGains({})
       setEcran('fin')
@@ -393,7 +410,8 @@ export default function App() {
     case 'jeu':
       if (parcours === 'survie') return (
         <Survie key={partieId} joueur={participants[0]} banque={banque} lectureAuto={reglages.lectureAuto}
-          onAccueil={retourAccueil} onRejouer={() => setPartieId(n => n + 1)} />
+          onFin={(rs) => void envoyerStats(participants[0], participants[0].niveau, 'survie', detailSurvie(rs, banque, participants[0].niveau), arreterChrono())}
+          onAccueil={retourAccueil} onRejouer={lancerSurvie} />
       )
       return <Jeu key={partieId} manches={manches} joueurs={participants} reglages={parcours === 'revision' ? { ...reglages, mode: 'solo', chrono: false, bonusRapidite: false } : reglages}
         messageQuitter={parcours === 'revision' ? 'Tes réponses sont déjà enregistrées.' : 'Les points de cette partie seront perdus. Les erreurs à revoir et le défi du jour sont gardés.'}
