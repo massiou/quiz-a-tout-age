@@ -12119,5 +12119,1757 @@
       "sécurité",
       "1966"
     ]
+  },
+  {
+    "id": "spo-1-0036",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec ce ballon, à quel sport joue-t-on ?",
+    "image": "⚽",
+    "choix": [
+      "Au rugby",
+      "Au tennis",
+      "Au football"
+    ],
+    "reponse": 2,
+    "explication": "Les deux équipes essaient de mettre le ballon dans le but.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ballon_de_football",
+    "verif": [
+      "football"
+    ]
+  },
+  {
+    "id": "spo-1-0037",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où faut-il mettre ce ballon pour marquer ?",
+    "image": "🏀",
+    "choix": [
+      "Dans un panier",
+      "Dans un trou",
+      "Dans un sac"
+    ],
+    "reponse": 0,
+    "explication": "Au basket, le panier est accroché très haut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "panier"
+    ]
+  },
+  {
+    "id": "spo-1-0038",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle est la couleur d'une balle de tennis ?",
+    "image": "🎾",
+    "choix": [
+      "Noire",
+      "Jaune",
+      "Violette"
+    ],
+    "reponse": 1,
+    "explication": "Le jaune se voit très bien, même à la télévision.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balle_de_tennis",
+    "verif": [
+      "jaune"
+    ]
+  },
+  {
+    "id": "spo-1-0039",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte-t-on pour protéger ses yeux sous l'eau ?",
+    "image": "🏊",
+    "choix": [
+      "Un bonnet de laine",
+      "Une écharpe",
+      "Des lunettes de natation"
+    ],
+    "reponse": 2,
+    "explication": "Elles empêchent l'eau de piquer les yeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lunettes_de_natation",
+    "verif": [
+      "Des lunettes de natation"
+    ]
+  },
+  {
+    "id": "spo-1-0040",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle ce sport ?",
+    "image": "🚴",
+    "choix": [
+      "Le cyclisme",
+      "La natation",
+      "Le judo"
+    ],
+    "reponse": 0,
+    "explication": "Les cyclistes font des courses sur la route ou sur une piste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cyclisme",
+    "verif": [
+      "Le cyclisme"
+    ]
+  },
+  {
+    "id": "spo-1-0041",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "En quelle saison fait-on surtout du ski ?",
+    "image": "⛷️",
+    "choix": [
+      "En été",
+      "En hiver",
+      "En automne"
+    ],
+    "reponse": 1,
+    "explication": "Il faut de la neige pour glisser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ski",
+    "verif": [
+      "neige"
+    ]
+  },
+  {
+    "id": "spo-1-0042",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment appelle-t-on la personne qui monte un cheval de course ?",
+    "image": "🏇",
+    "choix": [
+      "Un gardien",
+      "Un plongeur",
+      "Un jockey"
+    ],
+    "reponse": 2,
+    "explication": "Le jockey porte un casque et des couleurs vives.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jockey",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "spo-1-0043",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la tenue blanche du judo ?",
+    "image": "🥋",
+    "choix": [
+      "Le kimono ou judogi",
+      "Le pyjama",
+      "Le tutu"
+    ],
+    "reponse": 0,
+    "explication": "On la ferme avec une ceinture de couleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judogi",
+    "verif": [
+      "judo"
+    ]
+  },
+  {
+    "id": "spo-1-0044",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle cette figure où l'on tourne sur les mains ?",
+    "image": "🤸",
+    "choix": [
+      "La sieste",
+      "La roue",
+      "La brasse"
+    ],
+    "reponse": 1,
+    "explication": "On pose les mains l'une après l'autre, jambes en l'air.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roue_(gymnastique)",
+    "verif": [
+      "mains"
+    ]
+  },
+  {
+    "id": "spo-1-0045",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel sport fait-on dans une piscine en faisant la brasse ?",
+    "choix": [
+      "Le cyclisme",
+      "L'escalade",
+      "La natation"
+    ],
+    "reponse": 2,
+    "explication": "En brasse, on nage un peu comme une grenouille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brasse_(natation)",
+    "verif": [
+      "nage"
+    ]
+  },
+  {
+    "id": "spo-1-0046",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal nage un peu comme un nageur de brasse ?",
+    "choix": [
+      "La grenouille",
+      "Le chat",
+      "La poule"
+    ],
+    "reponse": 0,
+    "explication": "Les jambes se plient puis poussent l'eau, comme chez la grenouille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Brasse_(natation)",
+    "verif": [
+      "grenouille"
+    ]
+  },
+  {
+    "id": "spo-1-0047",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quand on court avec ses copains et que l'un doit toucher les autres, à quoi joue-t-on ?",
+    "choix": [
+      "Aux dominos",
+      "Au loup",
+      "Aux échecs"
+    ],
+    "reponse": 1,
+    "explication": "On dit aussi jouer à chat. Celui qui est touché devient le loup.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chat_(jeu)",
+    "verif": [
+      "loup"
+    ]
+  },
+  {
+    "id": "spo-1-0048",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte un footballeur sur ses tibias pour se protéger ?",
+    "choix": [
+      "Des moufles",
+      "Des bottes de pluie",
+      "Des protège-tibias"
+    ],
+    "reponse": 2,
+    "explication": "On les glisse sous les chaussettes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prot%C3%A8ge-tibia",
+    "verif": [
+      "protège-tibia"
+    ]
+  },
+  {
+    "id": "spo-1-0049",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte un gardien de but de football aux mains ?",
+    "choix": [
+      "Des gants",
+      "Des bagues",
+      "Des moufles de ski"
+    ],
+    "reponse": 0,
+    "explication": "Ils l'aident à bien attraper le ballon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gardien_de_but_(football)",
+    "verif": [
+      "gants"
+    ]
+  },
+  {
+    "id": "spo-1-0050",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait l'arbitre pour arrêter le jeu ?",
+    "choix": [
+      "Il chante",
+      "Il siffle",
+      "Il dort"
+    ],
+    "reponse": 1,
+    "explication": "Quand on entend le sifflet, on s'arrête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arbitre_(football)",
+    "verif": [
+      "sifflet"
+    ]
+  },
+  {
+    "id": "spo-1-0051",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il faire avant une grande course ?",
+    "choix": [
+      "Faire la sieste",
+      "Mettre un manteau",
+      "S'échauffer"
+    ],
+    "reponse": 2,
+    "explication": "Petits sauts et petites foulées préparent les muscles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89chauffement_(sport)",
+    "verif": [
+      "muscles"
+    ]
+  },
+  {
+    "id": "spo-1-0052",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que doit-on boire quand on fait du sport ?",
+    "choix": [
+      "De l'eau",
+      "De la peinture",
+      "De l'eau de mer"
+    ],
+    "reponse": 0,
+    "explication": "Quand on transpire, le corps perd de l'eau.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "spo-1-0053",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de sportifs montent sur les marches du podium, en général ?",
+    "choix": [
+      "1",
+      "3",
+      "10"
+    ],
+    "reponse": 1,
+    "explication": "Le premier, le deuxième et le troisième.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Podium_(sport)",
+    "verif": [
+      "trois"
+    ]
+  },
+  {
+    "id": "spo-1-0054",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quelle marche du podium monte le gagnant ?",
+    "choix": [
+      "La plus basse",
+      "Il reste par terre",
+      "La plus haute"
+    ],
+    "reponse": 2,
+    "explication": "La marche du milieu est la plus haute.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Podium_(sport)",
+    "verif": [
+      "haut"
+    ]
+  },
+  {
+    "id": "spo-1-0055",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi s'accroche-t-on pour monter sur un mur d'escalade ?",
+    "choix": [
+      "À des prises",
+      "À des ballons",
+      "À des rideaux"
+    ],
+    "reponse": 0,
+    "explication": "On est souvent attaché par une corde pour ne pas tomber.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Escalade",
+    "verif": [
+      "prises"
+    ]
+  },
+  {
+    "id": "spo-1-0056",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que tient-on dans ses mains pour skier ?",
+    "choix": [
+      "Des raquettes",
+      "Des bâtons",
+      "Des ballons"
+    ],
+    "reponse": 1,
+    "explication": "Ils aident à garder l'équilibre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A2ton_de_ski",
+    "verif": [
+      "ski"
+    ]
+  },
+  {
+    "id": "spo-1-0057",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de planches faut-il pour faire du snowboard ?",
+    "choix": [
+      "2",
+      "4",
+      "1"
+    ],
+    "reponse": 2,
+    "explication": "Les deux pieds sont attachés à la même planche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snowboard",
+    "verif": [
+      "planche"
+    ]
+  },
+  {
+    "id": "spo-1-0058",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où fait-on du skateboard ?",
+    "image": "🛹",
+    "choix": [
+      "Sur une piste dure",
+      "Dans l'eau",
+      "Dans le sable"
+    ],
+    "reponse": 0,
+    "explication": "Les petites roues ont besoin d'un sol bien lisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Skateboard",
+    "verif": [
+      "roues"
+    ]
+  },
+  {
+    "id": "spo-1-0059",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que lance-t-on avec cet objet ?",
+    "image": "🏹",
+    "choix": [
+      "Une boule",
+      "Une flèche",
+      "Un ballon"
+    ],
+    "reponse": 1,
+    "explication": "Au tir à l'arc, il faut viser le centre de la cible.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tir_%C3%A0_l'arc",
+    "verif": [
+      "flèche"
+    ]
+  },
+  {
+    "id": "spo-1-0060",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Au tir à l'arc, que faut-il viser ?",
+    "choix": [
+      "Un panier",
+      "Une quille",
+      "Une cible"
+    ],
+    "reponse": 2,
+    "explication": "Plus on est près du centre, plus on gagne de points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tir_%C3%A0_l'arc",
+    "verif": [
+      "cible"
+    ]
+  },
+  {
+    "id": "spo-1-0061",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans une course en sac, où met-on ses jambes ?",
+    "choix": [
+      "Dans un sac",
+      "Dans un ballon",
+      "Dans un tiroir"
+    ],
+    "reponse": 0,
+    "explication": "On avance en faisant de petits bonds.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Course_en_sac",
+    "verif": [
+      "sac"
+    ]
+  },
+  {
+    "id": "spo-1-0062",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi peut-on sauter en comptant « un, deux, trois » ?",
+    "choix": [
+      "Une raquette",
+      "Une corde à sauter",
+      "Un casque"
+    ],
+    "reponse": 1,
+    "explication": "Une ou deux personnes peuvent faire tourner la corde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corde_%C3%A0_sauter",
+    "verif": [
+      "corde"
+    ]
+  },
+  {
+    "id": "spo-1-0063",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de roues y a-t-il sous ce patin ?",
+    "image": "🛼",
+    "choix": [
+      "1",
+      "12",
+      "4"
+    ],
+    "reponse": 2,
+    "explication": "Deux devant, deux derrière.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patin_%C3%A0_roulettes",
+    "verif": [
+      "quatre roues"
+    ]
+  },
+  {
+    "id": "spo-1-0064",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que met-on aux genoux pour faire du roller sans se faire mal ?",
+    "choix": [
+      "Des genouillères",
+      "Des chaussettes",
+      "Des lunettes"
+    ],
+    "reponse": 0,
+    "explication": "On protège aussi les coudes, les poignets et la tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Genouill%C3%A8re",
+    "verif": [
+      "genou"
+    ]
+  },
+  {
+    "id": "spo-1-0065",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel sport pousse-t-on l'eau avec des rames ?",
+    "choix": [
+      "Le judo",
+      "L'aviron",
+      "Le basket"
+    ],
+    "reponse": 1,
+    "explication": "Les rameurs avancent le dos tourné à l'arrivée !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aviron_(sport)",
+    "verif": [
+      "rame"
+    ]
+  },
+  {
+    "id": "spo-1-0066",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel vêtement porte-t-on pour nager ?",
+    "choix": [
+      "Un manteau",
+      "Une robe de chambre",
+      "Un maillot de bain"
+    ],
+    "reponse": 2,
+    "explication": "Il sèche vite et ne gêne pas pour nager.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maillot_de_bain",
+    "verif": [
+      "Un maillot de bain"
+    ]
+  },
+  {
+    "id": "spo-1-0067",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "En quoi sont faites les boules de pétanque ?",
+    "choix": [
+      "En métal",
+      "En coton",
+      "En chocolat"
+    ],
+    "reponse": 0,
+    "explication": "Elles sont lourdes et brillantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9tanque",
+    "verif": [
+      "métal"
+    ]
+  },
+  {
+    "id": "spo-1-0068",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au football, il y a un but de chaque côté du terrain.",
+    "reponse": true,
+    "explication": "Chaque équipe défend son but et attaque l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terrain_de_football",
+    "verif": [
+      "but"
+    ]
+  },
+  {
+    "id": "spo-1-0069",
+    "theme": "sport",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au basket, on tape dans le ballon avec les pieds.",
+    "reponse": false,
+    "explication": "Au basket, on joue avec les mains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "mains"
+    ]
+  },
+  {
+    "id": "spo-2-0031",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de points vaut un panier ordinaire (ni de loin, ni un lancer franc) au basket ?",
+    "choix": [
+      "2",
+      "1",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Un panier de loin vaut 3 points et un lancer franc 1 point.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "verif": [
+      "deux points"
+    ]
+  },
+  {
+    "id": "spo-2-0032",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle couleur de ceinture porte un débutant au judo ?",
+    "choix": [
+      "Noire",
+      "Blanche",
+      "Marron"
+    ],
+    "reponse": 1,
+    "explication": "On change de couleur en progressant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "ceinture blanche"
+    ]
+  },
+  {
+    "id": "spo-2-0033",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Après la ceinture marron, quelle ceinture obtient-on au judo ?",
+    "choix": [
+      "La jaune",
+      "La verte",
+      "La noire"
+    ],
+    "reponse": 2,
+    "explication": "Il faut plusieurs années d'entraînement pour l'obtenir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Judo",
+    "verif": [
+      "ceinture noire"
+    ]
+  },
+  {
+    "id": "spo-2-0034",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle carte un arbitre de football montre-t-il pour avertir un joueur ?",
+    "choix": [
+      "La carte jaune",
+      "La carte verte",
+      "La carte bleue"
+    ],
+    "reponse": 0,
+    "explication": "Deux cartes jaunes dans le même match, et c'est la carte rouge !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carton_jaune",
+    "verif": [
+      "avertissement"
+    ]
+  },
+  {
+    "id": "spo-2-0035",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au football, d'où tire-t-on un penalty ?",
+    "choix": [
+      "Du milieu du terrain",
+      "D'un point devant le but",
+      "Du poteau de corner"
+    ],
+    "reponse": 1,
+    "explication": "Le tireur est seul face au gardien, à 11 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Penalty_(football)",
+    "verif": [
+      "point de"
+    ]
+  },
+  {
+    "id": "spo-2-0036",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le tir depuis le coin du terrain au football ?",
+    "choix": [
+      "Un penalty",
+      "Une touche",
+      "Un corner"
+    ],
+    "reponse": 2,
+    "explication": "« Corner » veut dire coin en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Corner_(football)",
+    "verif": [
+      "coin"
+    ]
+  },
+  {
+    "id": "spo-2-0037",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au football, avec quoi remet-on le ballon en jeu quand il est sorti sur le côté ?",
+    "choix": [
+      "Avec les mains",
+      "Avec la tête",
+      "Avec le genou"
+    ],
+    "reponse": 0,
+    "explication": "C'est une touche : on lance le ballon à deux mains au-dessus de la tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Touche_(football)",
+    "verif": [
+      "mains"
+    ]
+  },
+  {
+    "id": "spo-2-0038",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on trois buts marqués par le même joueur dans un match ?",
+    "choix": [
+      "Un doublé",
+      "Un triplé",
+      "Un match nul"
+    ],
+    "reponse": 1,
+    "explication": "Les Anglais disent « hat-trick », le coup du chapeau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coup_du_chapeau",
+    "verif": [
+      "trois"
+    ]
+  },
+  {
+    "id": "spo-2-0039",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle nage imite le mouvement des ailes d'un insecte ?",
+    "choix": [
+      "La brasse",
+      "Le crawl",
+      "Le papillon"
+    ],
+    "reponse": 2,
+    "explication": "Les deux bras sortent de l'eau en même temps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papillon_(natation)",
+    "verif": [
+      "bras"
+    ]
+  },
+  {
+    "id": "spo-2-0040",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la nage la plus rapide ?",
+    "choix": [
+      "Le crawl",
+      "La brasse",
+      "Le dos"
+    ],
+    "reponse": 0,
+    "explication": "Les bras tournent l'un après l'autre et les pieds battent l'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crawl",
+    "verif": [
+      "rapide"
+    ]
+  },
+  {
+    "id": "spo-2-0041",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que porte le meilleur grimpeur du Tour de France ?",
+    "choix": [
+      "Un maillot vert",
+      "Un maillot à pois",
+      "Un maillot bleu"
+    ],
+    "reponse": 1,
+    "explication": "Blanc à pois rouges, il récompense les coureurs rapides en montagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Classement_de_la_montagne_du_Tour_de_France",
+    "verif": [
+      "pois"
+    ]
+  },
+  {
+    "id": "spo-2-0042",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle ville se termine presque toujours le Tour de France ?",
+    "choix": [
+      "Marseille",
+      "Lille",
+      "Paris"
+    ],
+    "reponse": 2,
+    "explication": "L'arrivée se fait très souvent sur les Champs-Élysées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France_(cyclisme)",
+    "verif": [
+      "Champs-Élysées"
+    ]
+  },
+  {
+    "id": "spo-2-0043",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le groupe formé par la plupart des coureurs cyclistes ?",
+    "choix": [
+      "Le peloton",
+      "Le troupeau",
+      "La meute"
+    ],
+    "reponse": 0,
+    "explication": "En roulant groupés, les coureurs se protègent du vent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peloton_(cyclisme)",
+    "verif": [
+      "coureurs"
+    ]
+  },
+  {
+    "id": "spo-2-0044",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de trous a une boule de bowling pour les doigts, en général ?",
+    "choix": [
+      "1",
+      "3",
+      "8"
+    ],
+    "reponse": 1,
+    "explication": "On y glisse le pouce, le majeur et l'annulaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boule_de_bowling",
+    "verif": [
+      "trois trous"
+    ]
+  },
+  {
+    "id": "spo-2-0045",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au tennis, comment appelle-t-on l'espace où l'on joue ?",
+    "choix": [
+      "Le ring",
+      "La piste",
+      "Le court"
+    ],
+    "reponse": 2,
+    "explication": "On dit un « court » de tennis, sans S à la fin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Court_de_tennis",
+    "verif": [
+      "Le court"
+    ]
+  },
+  {
+    "id": "spo-2-0046",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où se déroule un combat de boxe ?",
+    "choix": [
+      "Sur un ring",
+      "Sur un court",
+      "Sur un tatami"
+    ],
+    "reponse": 0,
+    "explication": "Ring veut dire anneau, mais le ring est carré !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boxe_anglaise",
+    "verif": [
+      "ring"
+    ]
+  },
+  {
+    "id": "spo-2-0047",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un arçon, des anneaux et une barre fixe ?",
+    "choix": [
+      "L'escrime",
+      "La gymnastique",
+      "Le golf"
+    ],
+    "reponse": 1,
+    "explication": "Ce sont des appareils de la gymnastique artistique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gymnastique_artistique",
+    "verif": [
+      "anneaux",
+      "barre fixe"
+    ]
+  },
+  {
+    "id": "spo-2-0048",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la grande toile élastique sur laquelle on rebondit ?",
+    "choix": [
+      "Le tremplin",
+      "Le tapis roulant",
+      "Le trampoline"
+    ],
+    "reponse": 2,
+    "explication": "Le trampoline est un sport olympique depuis l'an 2000.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trampoline_(sport)",
+    "verif": [
+      "olympique"
+    ]
+  },
+  {
+    "id": "spo-2-0049",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport saute-t-on d'un tremplin dans une piscine ?",
+    "choix": [
+      "Le plongeon",
+      "Le water-polo",
+      "L'aviron"
+    ],
+    "reponse": 0,
+    "explication": "Les plongeurs font des vrilles et des saltos avant d'entrer dans l'eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plongeon",
+    "verif": [
+      "tremplin"
+    ]
+  },
+  {
+    "id": "spo-2-0050",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport consiste à lancer des fléchettes ?",
+    "choix": [
+      "Le javelot",
+      "Le jeu de fléchettes",
+      "Le tir à l'arc"
+    ],
+    "reponse": 1,
+    "explication": "On vise une cible ronde divisée en 20 parts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fl%C3%A9chettes",
+    "verif": [
+      "cible"
+    ]
+  },
+  {
+    "id": "spo-2-0051",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que tient un coureur de relais dans la main ?",
+    "choix": [
+      "Une balle",
+      "Un drapeau",
+      "Un témoin"
+    ],
+    "reponse": 2,
+    "explication": "Il faut le donner au coéquipier suivant sans le faire tomber.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Course_de_relais",
+    "verif": [
+      "témoin"
+    ]
+  },
+  {
+    "id": "spo-2-0052",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les petites barrières que l'on saute en course à pied ?",
+    "choix": [
+      "Les haies",
+      "Les poutres",
+      "Les filets"
+    ],
+    "reponse": 0,
+    "explication": "Il faut garder le rythme entre deux haies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Course_de_haies",
+    "verif": [
+      "haies"
+    ]
+  },
+  {
+    "id": "spo-2-0053",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quels animaux tirent un traîneau dans une course sur la neige ?",
+    "choix": [
+      "Des vaches",
+      "Des chiens",
+      "Des lapins"
+    ],
+    "reponse": 1,
+    "explication": "Le conducteur s'appelle un musher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Course_de_chiens_de_tra%C3%AEneau",
+    "verif": [
+      "chiens"
+    ]
+  },
+  {
+    "id": "spo-2-0054",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport pratique-t-on avec une planche et une voile sur l'eau ?",
+    "choix": [
+      "Le ski nautique",
+      "Le plongeon",
+      "La planche à voile"
+    ],
+    "reponse": 2,
+    "explication": "C'est le vent qui fait avancer la planche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Planche_%C3%A0_voile",
+    "verif": [
+      "vent"
+    ]
+  },
+  {
+    "id": "spo-2-0055",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel sport glisse-t-on sur l'eau tiré par un bateau ?",
+    "choix": [
+      "Le ski nautique",
+      "Le surf",
+      "L'aviron"
+    ],
+    "reponse": 0,
+    "explication": "On tient une corde attachée au bateau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ski_nautique",
+    "verif": [
+      "bateau"
+    ]
+  },
+  {
+    "id": "spo-2-0056",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel sport se pratique sur la glace avec des sauts et des pirouettes ?",
+    "choix": [
+      "Le hockey",
+      "Le patinage artistique",
+      "Le curling"
+    ],
+    "reponse": 1,
+    "explication": "On peut patiner seul ou en couple, souvent en musique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Patinage_artistique",
+    "verif": [
+      "pirouettes"
+    ]
+  },
+  {
+    "id": "spo-2-0057",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Avec quoi frotte-t-on la glace devant la pierre, au curling ?",
+    "choix": [
+      "Une éponge",
+      "Un râteau",
+      "Un balai"
+    ],
+    "reponse": 2,
+    "explication": "Balayer la glace aide la pierre à aller plus loin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Curling",
+    "verif": [
+      "balai"
+    ]
+  },
+  {
+    "id": "spo-2-0058",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelles sont les couleurs des anneaux olympiques ?",
+    "choix": [
+      "Bleu, jaune, noir, vert et rouge",
+      "Rose, gris, blanc, marron et orange",
+      "Bleu, blanc et rouge"
+    ],
+    "reponse": 0,
+    "explication": "Les cinq anneaux entrelacés représentent les continents réunis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anneaux_olympiques",
+    "verif": [
+      "bleu",
+      "jaune",
+      "noir",
+      "vert",
+      "rouge"
+    ]
+  },
+  {
+    "id": "spo-2-0059",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qu'allume-t-on pour ouvrir les Jeux olympiques ?",
+    "choix": [
+      "Un feu rouge",
+      "Une flamme",
+      "Une lampe de poche"
+    ],
+    "reponse": 1,
+    "explication": "La flamme vient de Grèce, portée de main en main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flamme_olympique",
+    "verif": [
+      "Grèce"
+    ]
+  },
+  {
+    "id": "spo-2-0060",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel fruit mange-t-on souvent pendant une partie de tennis pour reprendre des forces ?",
+    "choix": [
+      "Une noix de coco",
+      "Un citron",
+      "Une banane"
+    ],
+    "reponse": 2,
+    "explication": "La banane apporte vite de l'énergie et se digère bien.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "spo-2-0061",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Au volley-ball, le ballon ne doit pas toucher le sol de son côté.",
+    "reponse": true,
+    "explication": "L'équipe a trois touches pour le renvoyer par-dessus le filet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "verif": [
+      "sol"
+    ]
+  },
+  {
+    "id": "spo-2-0062",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Au football, les joueurs de champ peuvent prendre le ballon à la main quand ils veulent.",
+    "reponse": false,
+    "explication": "Seul le gardien peut le prendre à la main, dans sa surface.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Loi_12_du_football",
+    "verif": [
+      "gardien"
+    ]
+  },
+  {
+    "id": "spo-2-0063",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le ping-pong s'appelle aussi le tennis de table.",
+    "reponse": true,
+    "explication": "C'est un sport olympique depuis 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tennis_de_table",
+    "verif": [
+      "ping-pong"
+    ]
+  },
+  {
+    "id": "spo-2-0064",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le Tour de France dure environ trois semaines.",
+    "reponse": true,
+    "explication": "Il compte en général 21 étapes et deux jours de repos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_France_(cyclisme)",
+    "verif": [
+      "deux jours de repos"
+    ]
+  },
+  {
+    "id": "spo-2-0065",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Une course de 100 mètres dure une heure.",
+    "reponse": false,
+    "explication": "Les meilleurs la courent en moins de 10 secondes !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/100_m%C3%A8tres_(athl%C3%A9tisme)",
+    "verif": [
+      "secondes"
+    ]
+  },
+  {
+    "id": "spo-2-0066",
+    "theme": "sport",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le cheval saute des obstacles dans certaines épreuves d'équitation.",
+    "reponse": true,
+    "explication": "Faire tomber une barre donne des points de pénalité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saut_d'obstacles",
+    "verif": [
+      "barre"
+    ]
+  },
+  {
+    "id": "spo-3-0041",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels sont les trois sports du triathlon ?",
+    "choix": [
+      "Natation, cyclisme, course à pied",
+      "Ski, tir, patinage",
+      "Judo, boxe, escrime",
+      "Aviron, voile, surf"
+    ],
+    "reponse": 0,
+    "explication": "On les enchaîne sans s'arrêter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triathlon",
+    "verif": [
+      "natation",
+      "cyclisme",
+      "course à pied"
+    ]
+  },
+  {
+    "id": "spo-3-0042",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel pays a gagné le plus de Coupes du monde de football masculines (en 2026) ?",
+    "choix": [
+      "La France",
+      "Le Brésil",
+      "L'Angleterre",
+      "L'Espagne"
+    ],
+    "reponse": 1,
+    "explication": "Le Brésil en a gagné cinq.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football",
+    "verif": [
+      "Brésil"
+    ]
+  },
+  {
+    "id": "spo-3-0043",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle équipe la France a-t-elle battue en finale de la Coupe du monde de football 1998 ?",
+    "choix": [
+      "L'Italie",
+      "L'Allemagne",
+      "Le Brésil",
+      "La Croatie"
+    ],
+    "reponse": 2,
+    "explication": "La France a gagné 3 à 0, avec deux buts de Zinédine Zidane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_1998",
+    "verif": [
+      "Brésil"
+    ]
+  },
+  {
+    "id": "spo-3-0044",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la récompense donnée chaque année au meilleur footballeur ?",
+    "choix": [
+      "Le Maillot d'or",
+      "La Coupe Davis",
+      "Le Gant de bronze",
+      "Le Ballon d'or"
+    ],
+    "reponse": 3,
+    "explication": "Il est remis par le magazine « France Football ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ballon_d'or",
+    "verif": [
+      "France Football"
+    ]
+  },
+  {
+    "id": "spo-3-0045",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quelle ville joue le club de football surnommé « les Verts » ?",
+    "choix": [
+      "Saint-Étienne",
+      "Marseille",
+      "Lille",
+      "Nice"
+    ],
+    "reponse": 0,
+    "explication": "Son stade est surnommé « le Chaudron ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne",
+    "verif": [
+      "Verts"
+    ]
+  },
+  {
+    "id": "spo-3-0046",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Au rugby, dans quel sens est-il interdit de faire une passe à la main ?",
+    "choix": [
+      "Vers l'arrière",
+      "Vers l'avant",
+      "Vers la gauche",
+      "Vers la droite"
+    ],
+    "reponse": 1,
+    "explication": "Une passe vers l'avant s'appelle un en-avant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV",
+    "verif": [
+      "en-avant"
+    ]
+  },
+  {
+    "id": "spo-3-0047",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le moment où les avants des deux équipes de rugby se poussent, tête contre épaule ?",
+    "choix": [
+      "Le peloton",
+      "La touche",
+      "La mêlée",
+      "Le tie-break"
+    ],
+    "reponse": 2,
+    "explication": "Huit joueurs de chaque équipe y participent au rugby à XV.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%AAl%C3%A9e_(rugby_%C3%A0_XV)",
+    "verif": [
+      "huit"
+    ]
+  },
+  {
+    "id": "spo-3-0048",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel Français a gagné le tournoi de Roland-Garros en 1983 ?",
+    "choix": [
+      "Jo-Wilfried Tsonga",
+      "Gaël Monfils",
+      "Richard Gasquet",
+      "Yannick Noah"
+    ],
+    "reponse": 3,
+    "explication": "Il est aussi devenu chanteur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yannick_Noah",
+    "verif": [
+      "1983"
+    ]
+  },
+  {
+    "id": "spo-3-0049",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Au tennis, comment s'appelle le jeu spécial joué à 6 jeux partout ?",
+    "choix": [
+      "Le tie-break",
+      "Le service",
+      "Le volley",
+      "Le smash"
+    ],
+    "reponse": 0,
+    "explication": "En français, on dit aussi « jeu décisif ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_d%C3%A9cisif",
+    "verif": [
+      "tie-break"
+    ]
+  },
+  {
+    "id": "spo-3-0050",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel terme désigne une victoire immédiate au judo ?",
+    "choix": [
+      "Kimono",
+      "Ippon",
+      "Dojo",
+      "Haka"
+    ],
+    "reponse": 1,
+    "explication": "Il suffit de bien projeter l'adversaire sur le dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ippon",
+    "verif": [
+      "judo"
+    ]
+  },
+  {
+    "id": "spo-3-0051",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la salle où l'on pratique le judo ou le karaté ?",
+    "choix": [
+      "Le ring",
+      "Le vélodrome",
+      "Le dojo",
+      "Le court"
+    ],
+    "reponse": 2,
+    "explication": "En japonais, ce mot veut dire « le lieu où l'on étudie la voie ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dojo",
+    "verif": [
+      "voie"
+    ]
+  },
+  {
+    "id": "spo-3-0052",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la piste ovale et inclinée des courses de vélo ?",
+    "choix": [
+      "L'hippodrome",
+      "L'aérodrome",
+      "Le boulodrome",
+      "Le vélodrome"
+    ],
+    "reponse": 3,
+    "explication": "Les virages relevés évitent de glisser à grande vitesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9lodrome",
+    "verif": [
+      "piste"
+    ]
+  },
+  {
+    "id": "spo-3-0053",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Où se déroulent les courses de chevaux ?",
+    "choix": [
+      "Sur un hippodrome",
+      "Dans un vélodrome",
+      "Sur un ring",
+      "Dans un dojo"
+    ],
+    "reponse": 0,
+    "explication": "« Hippos » veut dire cheval en grec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippodrome",
+    "verif": [
+      "courses"
+    ]
+  },
+  {
+    "id": "spo-3-0054",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de joueurs compte une équipe de beach-volley sur le terrain ?",
+    "choix": [
+      "4",
+      "2",
+      "6",
+      "11"
+    ],
+    "reponse": 1,
+    "explication": "On joue sur le sable, et souvent pieds nus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Beach-volley",
+    "verif": [
+      "deux joueurs"
+    ]
+  },
+  {
+    "id": "spo-3-0055",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que signifie le drapeau à damier noir et blanc en course automobile ?",
+    "choix": [
+      "Il y a un danger",
+      "La course est annulée",
+      "La course est finie",
+      "Il faut ralentir"
+    ],
+    "reponse": 2,
+    "explication": "Le premier à le voir en passant la ligne a gagné.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Drapeau_%C3%A0_damier",
+    "verif": [
+      "arrivée"
+    ]
+  },
+  {
+    "id": "spo-3-0056",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "De quelle ville part le Vendée Globe, la course autour du monde en solitaire ?",
+    "choix": [
+      "Brest",
+      "Nice",
+      "Calais",
+      "Les Sables-d'Olonne"
+    ],
+    "reponse": 3,
+    "explication": "Les marins naviguent seuls pendant plus de deux mois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+    "verif": [
+      "Sables-d'Olonne"
+    ]
+  },
+  {
+    "id": "spo-3-0057",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport utilise-t-on un ruban, un cerceau et des massues, en musique ?",
+    "choix": [
+      "La gymnastique rythmique",
+      "L'haltérophilie",
+      "Le handball",
+      "Le curling"
+    ],
+    "reponse": 0,
+    "explication": "On y utilise aussi le ballon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gymnastique_rythmique",
+    "verif": [
+      "ruban",
+      "cerceau"
+    ]
+  },
+  {
+    "id": "spo-3-0058",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel sport soulève-t-on une barre chargée de poids ?",
+    "choix": [
+      "La lutte",
+      "L'haltérophilie",
+      "L'aviron",
+      "L'athlétisme"
+    ],
+    "reponse": 1,
+    "explication": "Il existe deux mouvements : l'arraché et l'épaulé-jeté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Halt%C3%A9rophilie",
+    "verif": [
+      "arraché"
+    ]
+  },
+  {
+    "id": "spo-3-0059",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle l'épreuve où l'on prend son élan pour faire trois bonds à la suite ?",
+    "choix": [
+      "Le saut en hauteur",
+      "Le saut à la perche",
+      "Le triple saut",
+      "Le 110 m haies"
+    ],
+    "reponse": 2,
+    "explication": "On enchaîne un cloche-pied, une foulée et un saut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Triple_saut",
+    "verif": [
+      "foulée"
+    ]
+  },
+  {
+    "id": "spo-3-0060",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays est né le karaté ?",
+    "choix": [
+      "En Chine",
+      "En Corée du Sud",
+      "En Thaïlande",
+      "Au Japon"
+    ],
+    "reponse": 3,
+    "explication": "Il vient des îles d'Okinawa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Karat%C3%A9",
+    "verif": [
+      "Okinawa"
+    ]
+  },
+  {
+    "id": "spo-3-0061",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quoi lançait-on le ballon lors du tout premier match de basket ?",
+    "choix": [
+      "Des paniers de pêches",
+      "Des seaux d'eau",
+      "Des filets de pêche",
+      "Des chapeaux"
+    ],
+    "reponse": 0,
+    "explication": "James Naismith a inventé ce sport en 1891, aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Naismith",
+    "verif": [
+      "pêches"
+    ]
+  },
+  {
+    "id": "spo-3-0062",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Aux Jeux olympiques de l'Antiquité, en Grèce, les femmes concouraient avec les hommes.",
+    "reponse": false,
+    "explication": "Elles n'avaient pas le droit d'y participer ; elles avaient leurs propres jeux, en l'honneur d'Héra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
+    "verif": [
+      "femmes"
+    ]
+  },
+  {
+    "id": "spo-3-0063",
+    "theme": "sport",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Un terrain de handball est plus petit qu'un terrain de football.",
+    "reponse": true,
+    "explication": "Il mesure 40 mètres sur 20.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Handball",
+    "verif": [
+      "40"
+    ]
   }
 ]

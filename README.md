@@ -74,6 +74,12 @@ Mise en route (une fois) :
 - Chaque jour, une tâche programmée ajoute 200 nouvelles questions de niveau 5, réparties dans les 9 thèmes (22 ou 23 par thème), et les publie sur `main`. Consigne suivie : [docs/niveau5-du-jour.md](docs/niveau5-du-jour.md).
 - Chaque réponse est vérifiée dans Wikipédia (`npm run verifier`), et `npm run doublons` refuse une question qui reprend une question existante (même texte, ou même source et même réponse).
 
+## 579 questions de plus pour les enfants
+
+- **Au moins 80 questions par thème aux niveaux 1, 2 et 3** (4 à 11 ans), dans les 9 thèmes ouverts à tous, hors Actualité : il y en avait parfois deux fois moins (35 en Jeux vidéo au niveau 1). Un test vérifie ce minimum.
+- Ajouts par thème : Jeux vidéo 123, Divertissement 95, Sport 93, Mythologie 77, Nature 65, Histoire-géo 61, Français 54, Maths 6, Sciences 5.
+- 515 questions ont leurs mots clés retrouvés dans l'article Wikipédia cité (`npm run verifier`) ; les 64 autres sont des calculs, des règles de langue ou des évidences. Elles n'ont pas encore été relues par un humain.
+
 ## 937 questions de plus, surtout pour les grands
 
 - **Plus de 100 nouvelles questions dans chacun des 9 thèmes** (hors Actualité) : Maths 105, Français 105, Histoire-géo 105, Sciences 103, Nature 104, Divertissement 103, Sport 103, Jeux vidéo 103, Mythologie 106.

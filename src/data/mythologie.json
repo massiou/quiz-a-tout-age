@@ -13138,5 +13138,1455 @@
       "Cúchulainn",
       "Gae Bolga"
     ]
+  },
+  {
+    "id": "myt-1-0054",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi vole ce monstre des légendes ?",
+    "image": "🐉",
+    "choix": [
+      "Des ballons",
+      "Un parapluie",
+      "Des ailes"
+    ],
+    "reponse": 2,
+    "explication": "Dans les contes, le dragon vole au-dessus des châteaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon_occidental",
+    "verif": [
+      "ailes"
+    ]
+  },
+  {
+    "id": "myt-1-0055",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est souvent la licorne dans les légendes ?",
+    "image": "🦄",
+    "choix": [
+      "Blanche",
+      "Verte",
+      "Marron"
+    ],
+    "reponse": 0,
+    "explication": "On disait que sa corne avait des pouvoirs magiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Licorne",
+    "verif": [
+      "blanc"
+    ]
+  },
+  {
+    "id": "myt-1-0056",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'a la sirène à la place des jambes ?",
+    "image": "🧜‍♀️",
+    "choix": [
+      "Des roues",
+      "Une queue de poisson",
+      "Des pattes de chat"
+    ],
+    "reponse": 1,
+    "explication": "Elle peut ainsi nager très vite dans la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sir%C3%A8ne",
+    "verif": [
+      "poisson"
+    ]
+  },
+  {
+    "id": "myt-1-0057",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi la fée fait-elle de la magie ?",
+    "image": "🧚",
+    "choix": [
+      "Une cuillère à soupe",
+      "Un balai-brosse",
+      "Une baguette magique"
+    ],
+    "reponse": 2,
+    "explication": "Dans les contes, les fées aident souvent les héros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e",
+    "verif": [
+      "baguette"
+    ]
+  },
+  {
+    "id": "myt-1-0058",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte la déesse Athéna sur la tête ?",
+    "choix": [
+      "Un casque",
+      "Un chapeau de paille",
+      "Un bonnet de bain"
+    ],
+    "reponse": 0,
+    "explication": "Elle a aussi une lance et un bouclier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "casque"
+    ]
+  },
+  {
+    "id": "myt-1-0059",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quels animaux tirent le char de Poséidon, le dieu de la mer ?",
+    "choix": [
+      "Des vaches",
+      "Des chevaux",
+      "Des souris"
+    ],
+    "reponse": 1,
+    "explication": "On disait qu'ils galopaient sur les vagues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pos%C3%A9idon",
+    "verif": [
+      "chevaux"
+    ]
+  },
+  {
+    "id": "myt-1-0060",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le lutin qui, dans les légendes bretonnes, aime danser et faire des farces ?",
+    "choix": [
+      "Le cyclope",
+      "Le centaure",
+      "Le korrigan"
+    ],
+    "reponse": 2,
+    "explication": "Les korrigans vivraient près des menhirs et des dolmens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Korrigan",
+    "verif": [
+      "breton"
+    ]
+  },
+  {
+    "id": "myt-1-0061",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que trouverait-on au pied de l'arc-en-ciel, selon la légende irlandaise ?",
+    "choix": [
+      "Un chaudron plein d'or",
+      "Un vélo",
+      "Un gâteau"
+    ],
+    "reponse": 0,
+    "explication": "C'est un petit lutin, le leprechaun, qui l'a caché.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leprechaun",
+    "verif": [
+      "arc-en-ciel"
+    ]
+  },
+  {
+    "id": "myt-1-0062",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le grand monstre qui vivrait dans un lac d'Écosse ?",
+    "choix": [
+      "Cerbère",
+      "Nessie",
+      "Pégase"
+    ],
+    "reponse": 1,
+    "explication": "Personne n'a jamais prouvé qu'il existe !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monstre_du_loch_Ness",
+    "verif": [
+      "Nessie"
+    ]
+  },
+  {
+    "id": "myt-1-0063",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel géant poilu vivrait dans les montagnes de neige de l'Himalaya ?",
+    "choix": [
+      "Le Minotaure",
+      "Le korrigan",
+      "Le yéti"
+    ],
+    "reponse": 2,
+    "explication": "On l'appelle aussi l'abominable homme des neiges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Y%C3%A9ti",
+    "verif": [
+      "Himalaya"
+    ]
+  },
+  {
+    "id": "myt-1-0064",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que sait faire Merlin dans les légendes ?",
+    "choix": [
+      "De la magie",
+      "De la moto",
+      "Des pizzas"
+    ],
+    "reponse": 0,
+    "explication": "Merlin l'enchanteur aide le roi Arthur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Merlin",
+    "verif": [
+      "enchanteur"
+    ]
+  },
+  {
+    "id": "myt-1-0065",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "D'où le jeune Arthur retire-t-il une épée, dans la légende ?",
+    "choix": [
+      "D'un arbre à bonbons",
+      "D'un rocher",
+      "D'un nuage"
+    ],
+    "reponse": 1,
+    "explication": "Personne d'autre n'y arrivait : c'est ainsi qu'il devient roi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roi_Arthur",
+    "verif": [
+      "épée"
+    ]
+  },
+  {
+    "id": "myt-1-0066",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Autour de quoi s'assoient les chevaliers du roi Arthur ?",
+    "choix": [
+      "D'un feu rouge",
+      "D'une piscine",
+      "D'une table ronde"
+    ],
+    "reponse": 2,
+    "explication": "Comme elle est ronde, personne n'a la meilleure place.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Table_ronde",
+    "verif": [
+      "chevaliers"
+    ]
+  },
+  {
+    "id": "myt-1-0067",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi Icare vole-t-il dans le ciel ?",
+    "choix": [
+      "Des ailes en plumes et en cire",
+      "Un avion",
+      "Un tapis"
+    ],
+    "reponse": 0,
+    "explication": "Son père Dédale les a fabriquées pour s'échapper.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icare",
+    "verif": [
+      "cire",
+      "plumes"
+    ]
+  },
+  {
+    "id": "myt-1-0068",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce qui a fait fondre les ailes d'Icare ?",
+    "choix": [
+      "La pluie",
+      "La chaleur du soleil",
+      "Un dragon"
+    ],
+    "reponse": 1,
+    "explication": "Il est monté trop haut, et la cire a fondu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icare",
+    "verif": [
+      "soleil"
+    ]
+  },
+  {
+    "id": "myt-1-0069",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment sont les géants des légendes ?",
+    "choix": [
+      "Tout petits",
+      "Invisibles",
+      "Très très grands"
+    ],
+    "reponse": 2,
+    "explication": "Ils sont si forts qu'ils peuvent lancer des rochers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/G%C3%A9ant_(mythologie)",
+    "verif": [
+      "taille"
+    ]
+  },
+  {
+    "id": "myt-1-0070",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte le dieu Hermès à ses pieds ?",
+    "choix": [
+      "Des sandales avec des ailes",
+      "Des bottes de pluie",
+      "Des patins"
+    ],
+    "reponse": 0,
+    "explication": "Grâce à elles, il porte les messages très vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s",
+    "verif": [
+      "sandales"
+    ]
+  },
+  {
+    "id": "myt-1-0071",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi Hercule s'habille-t-il après avoir battu un lion terrible ?",
+    "choix": [
+      "Avec un pyjama",
+      "Avec la peau du lion",
+      "Avec une robe à fleurs"
+    ],
+    "reponse": 1,
+    "explication": "Cette peau était si dure qu'elle le protégeait.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lion_de_N%C3%A9m%C3%A9e",
+    "verif": [
+      "peau"
+    ]
+  },
+  {
+    "id": "myt-1-0072",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quels animaux le bébé Hercule a-t-il attrapés dans son berceau ?",
+    "choix": [
+      "Deux lapins",
+      "Deux canards",
+      "Deux serpents"
+    ],
+    "reponse": 2,
+    "explication": "Il était déjà très fort !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9racl%C3%A8s",
+    "verif": [
+      "serpents"
+    ]
+  },
+  {
+    "id": "myt-1-0073",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel grand animal marin tire souvent le char des dieux de la mer, mi-cheval mi-poisson ?",
+    "choix": [
+      "L'hippocampe",
+      "La baleine",
+      "Le requin"
+    ],
+    "reponse": 0,
+    "explication": "Le petit poisson qu'on appelle hippocampe porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippocampe_(mythologie)",
+    "verif": [
+      "cheval",
+      "poisson"
+    ]
+  },
+  {
+    "id": "myt-1-0074",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que cachait le dragon dans beaucoup de légendes ?",
+    "choix": [
+      "Des devoirs",
+      "Un trésor",
+      "Des légumes"
+    ],
+    "reponse": 1,
+    "explication": "Le héros doit être courageux pour s'en approcher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon_occidental",
+    "verif": [
+      "trésor"
+    ]
+  },
+  {
+    "id": "myt-1-0075",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit être à barbe et bonnet qui garde les jardins dans les contes ?",
+    "choix": [
+      "Le Sphinx",
+      "Le griffon",
+      "Le nain de jardin"
+    ],
+    "reponse": 2,
+    "explication": "Les nains des légendes sont aussi d'excellents forgerons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nain_de_jardin",
+    "verif": [
+      "bonnet"
+    ]
+  },
+  {
+    "id": "myt-1-0076",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Contre qui Thor se bat-il avec son marteau ?",
+    "choix": [
+      "Contre des géants",
+      "Contre des poussins",
+      "Contre des bonshommes de neige"
+    ],
+    "reponse": 0,
+    "explication": "Son marteau revient toujours dans sa main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+    "verif": [
+      "géants"
+    ]
+  },
+  {
+    "id": "myt-1-0077",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le dragon chinois porte chance.",
+    "reponse": true,
+    "explication": "En Chine, il est gentil et fait tomber la pluie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragon_chinois",
+    "verif": [
+      "pluie"
+    ]
+  },
+  {
+    "id": "myt-1-0078",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les dieux grecs habitaient au fond d'un volcan de glace.",
+    "reponse": false,
+    "explication": "On racontait qu'ils vivaient tout en haut du mont Olympe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mont_Olympe",
+    "verif": [
+      "dieux"
+    ]
+  },
+  {
+    "id": "myt-1-0079",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les fées existent dans les contes, pas dans la vraie vie.",
+    "reponse": true,
+    "explication": "Ce sont des personnages imaginés il y a très longtemps.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e",
+    "verif": [
+      "imaginaire"
+    ]
+  },
+  {
+    "id": "myt-1-0080",
+    "theme": "mythologie",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Le cheval Pégase a des roues.",
+    "reponse": false,
+    "explication": "Pégase a de grandes ailes blanches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase",
+    "verif": [
+      "ailé"
+    ]
+  },
+  {
+    "id": "myt-2-0054",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de serpents sont enroulés autour du bâton du dieu Hermès ?",
+    "choix": [
+      "7",
+      "12",
+      "2"
+    ],
+    "reponse": 2,
+    "explication": "Ce bâton ailé s'appelle le caducée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Caduc%C3%A9e",
+    "verif": [
+      "deux serpents",
+      "Hermès"
+    ]
+  },
+  {
+    "id": "myt-2-0055",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle l'épée du chevalier Roland ?",
+    "choix": [
+      "Durandal",
+      "Excalibur",
+      "Trident"
+    ],
+    "reponse": 0,
+    "explication": "On raconte qu'elle a fendu un rocher des Pyrénées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Durandal",
+    "verif": [
+      "Roland"
+    ]
+  },
+  {
+    "id": "myt-2-0056",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le château du roi Arthur ?",
+    "choix": [
+      "Versailles",
+      "Camelot",
+      "Chambord"
+    ],
+    "reponse": 1,
+    "explication": "C'est là que se trouve la Table ronde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camelot",
+    "verif": [
+      "Arthur"
+    ]
+  },
+  {
+    "id": "myt-2-0057",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quel instrument joue Orphée pour charmer les animaux ?",
+    "choix": [
+      "Du tambour",
+      "De la trompette",
+      "De la lyre"
+    ],
+    "reponse": 2,
+    "explication": "Même les bêtes sauvages s'arrêtaient pour l'écouter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Orph%C3%A9e",
+    "verif": [
+      "lyre"
+    ]
+  },
+  {
+    "id": "myt-2-0058",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle coupe magique cherchent les chevaliers de la Table ronde ?",
+    "choix": [
+      "Le Graal",
+      "La Toison d'or",
+      "La boîte de Pandore"
+    ],
+    "reponse": 0,
+    "explication": "Perceval et Galaad font partie de ceux qui la cherchent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Graal",
+    "verif": [
+      "coupe"
+    ]
+  },
+  {
+    "id": "myt-2-0059",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle est la femme du roi Arthur ?",
+    "choix": [
+      "Pénélope",
+      "Guenièvre",
+      "Mélusine"
+    ],
+    "reponse": 1,
+    "explication": "Dans la légende, le chevalier Lancelot est amoureux d'elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gueni%C3%A8vre",
+    "verif": [
+      "Arthur"
+    ]
+  },
+  {
+    "id": "myt-2-0060",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel enchanteur a appris la magie à la fée Morgane ?",
+    "choix": [
+      "Dédale",
+      "Loki",
+      "Merlin"
+    ],
+    "reponse": 2,
+    "explication": "Dans la légende, Morgane est la sœur du roi Arthur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9e_Morgane",
+    "verif": [
+      "Merlin"
+    ]
+  },
+  {
+    "id": "myt-2-0061",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle fée française se change en serpent le samedi ?",
+    "choix": [
+      "Mélusine",
+      "Morgane",
+      "Méduse"
+    ],
+    "reponse": 0,
+    "explication": "Son mari avait promis de ne jamais la regarder ce jour-là.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)",
+    "verif": [
+      "samedi"
+    ]
+  },
+  {
+    "id": "myt-2-0062",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle forêt de Bretagne vivrait Merlin ?",
+    "choix": [
+      "Sherwood",
+      "Brocéliande",
+      "La forêt-Noire"
+    ],
+    "reponse": 1,
+    "explication": "On la situe souvent à Paimpont.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Broc%C3%A9liande",
+    "verif": [
+      "Merlin"
+    ]
+  },
+  {
+    "id": "myt-2-0063",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel fruit d'or la déesse de la discorde a-t-elle jeté au milieu d'une fête grecque ?",
+    "choix": [
+      "Une banane",
+      "Une cerise",
+      "Une pomme"
+    ],
+    "reponse": 2,
+    "explication": "« Pour la plus belle » : trois déesses se sont disputées !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pomme_de_discorde",
+    "verif": [
+      "pomme"
+    ]
+  },
+  {
+    "id": "myt-2-0064",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel serpent géant gardait Delphes avant d'être tué par Apollon ?",
+    "choix": [
+      "Python",
+      "Nessie",
+      "Cerbère"
+    ],
+    "reponse": 0,
+    "explication": "Il a donné son nom à un grand serpent sans venin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Python_(mythologie)",
+    "verif": [
+      "Apollon"
+    ]
+  },
+  {
+    "id": "myt-2-0065",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où les Grecs allaient-ils pour entendre les réponses du dieu Apollon ?",
+    "choix": [
+      "À Troie",
+      "À Delphes",
+      "À Rome"
+    ],
+    "reponse": 1,
+    "explication": "Une prêtresse, la Pythie, parlait au nom du dieu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oracle_de_Delphes",
+    "verif": [
+      "Pythie"
+    ]
+  },
+  {
+    "id": "myt-2-0066",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment les Amazones, guerrières des légendes grecques, allaient-elles au combat ?",
+    "choix": [
+      "En montgolfière",
+      "À dos de lion",
+      "À cheval"
+    ],
+    "reponse": 2,
+    "explication": "Elles étaient aussi très fortes au tir à l'arc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amazones",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "myt-2-0067",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel oiseau est le symbole de Zeus ?",
+    "choix": [
+      "L'aigle",
+      "Le moineau",
+      "La poule"
+    ],
+    "reponse": 0,
+    "explication": "Zeus a aussi la foudre comme arme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "aigle"
+    ]
+  },
+  {
+    "id": "myt-2-0068",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel oiseau est l'animal de la déesse Héra ?",
+    "choix": [
+      "Le canard",
+      "Le paon",
+      "Le perroquet"
+    ],
+    "reponse": 1,
+    "explication": "On racontait que les dessins de ses plumes étaient les yeux du géant Argos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9ra",
+    "verif": [
+      "paon"
+    ]
+  },
+  {
+    "id": "myt-2-0069",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quel animal vient la Toison d'or que cherche Jason ?",
+    "choix": [
+      "D'un lion",
+      "D'un cheval",
+      "D'un bélier"
+    ],
+    "reponse": 2,
+    "explication": "Ce bélier magique pouvait voler.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toison_d'or",
+    "verif": [
+      "bélier"
+    ]
+  },
+  {
+    "id": "myt-2-0070",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que doit porter Atlas sur ses épaules ?",
+    "choix": [
+      "Le ciel",
+      "Un cheval",
+      "Un bateau"
+    ],
+    "reponse": 0,
+    "explication": "C'est sa punition pour avoir combattu Zeus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atlas_(mythologie)",
+    "verif": [
+      "voûte céleste"
+    ]
+  },
+  {
+    "id": "myt-2-0071",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "D'où est sortie la déesse Aphrodite à sa naissance ?",
+    "choix": [
+      "D'un volcan",
+      "De la mer",
+      "D'un arbre"
+    ],
+    "reponse": 1,
+    "explication": "Elle est née de l'écume des vagues.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aphrodite",
+    "verif": [
+      "écume"
+    ]
+  },
+  {
+    "id": "myt-2-0072",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "D'où est sortie la déesse Athéna à sa naissance ?",
+    "choix": [
+      "D'un œuf",
+      "D'une fleur",
+      "De la tête de Zeus"
+    ],
+    "reponse": 2,
+    "explication": "Elle est née déjà grande, avec son casque et sa lance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "tête de Zeus"
+    ]
+  },
+  {
+    "id": "myt-2-0073",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel cadeau Athéna a-t-elle offert à la ville d'Athènes ?",
+    "choix": [
+      "Un olivier",
+      "Un cheval en or",
+      "Un navire"
+    ],
+    "reponse": 0,
+    "explication": "Les habitants l'ont préféré à la source d'eau salée de Poséidon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+    "verif": [
+      "olivier"
+    ]
+  },
+  {
+    "id": "myt-2-0074",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel dieu romain du feu a donné son nom aux volcans ?",
+    "choix": [
+      "Mercure",
+      "Vulcain",
+      "Neptune"
+    ],
+    "reponse": 1,
+    "explication": "C'est le dieu forgeron ; les Grecs l'appelaient Héphaïstos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vulcain_(mythologie)",
+    "verif": [
+      "volcan"
+    ]
+  },
+  {
+    "id": "myt-2-0075",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment les Grecs appelaient-ils le dieu de l'amour, que les Romains nommaient Cupidon ?",
+    "choix": [
+      "Arès",
+      "Hadès",
+      "Éros"
+    ],
+    "reponse": 2,
+    "explication": "Il lance des flèches qui rendent amoureux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89ros",
+    "verif": [
+      "Cupidon"
+    ]
+  },
+  {
+    "id": "myt-2-0076",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Chez les Égyptiens, le chat était un animal sacré.",
+    "reponse": true,
+    "explication": "Il était lié à la déesse Bastet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bastet",
+    "verif": [
+      "chat"
+    ]
+  },
+  {
+    "id": "myt-2-0077",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le dieu viking Thor se déplace sur un char tiré par des lions.",
+    "reponse": false,
+    "explication": "Son char est tiré par deux boucs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thor",
+    "verif": [
+      "boucs"
+    ]
+  },
+  {
+    "id": "myt-2-0078",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Cerbère empêche les morts de sortir des Enfers.",
+    "reponse": true,
+    "explication": "Ce chien à trois têtes garde la porte du royaume d'Hadès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re",
+    "verif": [
+      "Enfers"
+    ]
+  },
+  {
+    "id": "myt-2-0079",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le roi Midas transformait tout en chocolat.",
+    "reponse": false,
+    "explication": "Tout ce qu'il touchait devenait de l'or, même sa nourriture !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Midas",
+    "verif": [
+      "or"
+    ]
+  },
+  {
+    "id": "myt-2-0080",
+    "theme": "mythologie",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Chez les Vikings, un arbre géant reliait les neuf mondes.",
+    "reponse": true,
+    "explication": "Cet arbre, un frêne, s'appelle Yggdrasil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yggdrasil",
+    "verif": [
+      "neuf royaumes"
+    ]
+  },
+  {
+    "id": "myt-3-0059",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le recueil de formules magiques placé près des momies égyptiennes ?",
+    "choix": [
+      "L'Odyssée",
+      "L'Edda",
+      "Le Livre des morts",
+      "Le Livre de la jungle"
+    ],
+    "reponse": 2,
+    "explication": "Ces formules devaient aider le mort dans l'au-delà.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Livre_des_morts_des_Anciens_%C3%89gyptiens",
+    "verif": [
+      "formules"
+    ]
+  },
+  {
+    "id": "myt-3-0060",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal représentait la déesse égyptienne Hathor ?",
+    "choix": [
+      "La chatte",
+      "Le faucon",
+      "Le crocodile",
+      "La vache"
+    ],
+    "reponse": 3,
+    "explication": "Elle était la déesse de la joie, de la musique et de l'amour.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hathor",
+    "verif": [
+      "vache"
+    ]
+  },
+  {
+    "id": "myt-3-0061",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel insecte était un porte-bonheur sacré chez les Égyptiens ?",
+    "choix": [
+      "Le scarabée",
+      "La mouche",
+      "La fourmi",
+      "La libellule"
+    ],
+    "reponse": 0,
+    "explication": "Il était lié au dieu du soleil levant, Khépri.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scarab%C3%A9e_(%C3%89gypte_antique)",
+    "verif": [
+      "Khépri"
+    ]
+  },
+  {
+    "id": "myt-3-0062",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "De quel dieu égyptien l'œil dessiné sur des porte-bonheur est-il celui ?",
+    "choix": [
+      "Anubis",
+      "Horus",
+      "Seth",
+      "Thot"
+    ],
+    "reponse": 1,
+    "explication": "On l'appelle l'œil oudjat ; il protégeait du mal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%92il_oudjat",
+    "verif": [
+      "Horus"
+    ]
+  },
+  {
+    "id": "myt-3-0063",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que symbolise l'ânkh, la croix égyptienne surmontée d'une boucle ?",
+    "choix": [
+      "La guerre",
+      "La pluie",
+      "La vie",
+      "Le sommeil"
+    ],
+    "reponse": 2,
+    "explication": "Les dieux égyptiens la tiennent souvent à la main.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%82nkh",
+    "verif": [
+      "vie"
+    ]
+  },
+  {
+    "id": "myt-3-0064",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de bras a le plus souvent le dieu hindou Vishnou ?",
+    "choix": [
+      "2",
+      "6",
+      "10",
+      "4"
+    ],
+    "reponse": 3,
+    "explication": "Il y tient notamment une conque, un disque et une massue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vishnou",
+    "verif": [
+      "quatre bras"
+    ]
+  },
+  {
+    "id": "myt-3-0065",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal est Hanuman, héros de la mythologie hindoue ?",
+    "choix": [
+      "Un singe",
+      "Un tigre",
+      "Un serpent",
+      "Un éléphant"
+    ],
+    "reponse": 0,
+    "explication": "Il aide le prince Rama à retrouver son épouse Sita.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hanoum%C3%A2n",
+    "verif": [
+      "singe"
+    ]
+  },
+  {
+    "id": "myt-3-0066",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays actuel vivaient les Aztèques, avec leurs dieux et leurs pyramides ?",
+    "choix": [
+      "Le Pérou",
+      "Le Mexique",
+      "Le Brésil",
+      "L'Inde"
+    ],
+    "reponse": 1,
+    "explication": "Leur capitale se trouvait à l'endroit de la ville de Mexico.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Azt%C3%A8ques",
+    "verif": [
+      "Mexique"
+    ]
+  },
+  {
+    "id": "myt-3-0067",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans des légendes amérindiennes, quelle créature fait gronder l'orage en battant des ailes ?",
+    "choix": [
+      "Le phénix",
+      "Le griffon",
+      "L'oiseau-tonnerre",
+      "Pégase"
+    ],
+    "reponse": 2,
+    "explication": "On le voit souvent en haut des grands totems.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oiseau-tonnerre",
+    "verif": [
+      "tonnerre"
+    ]
+  },
+  {
+    "id": "myt-3-0068",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peuple des Andes adorait Inti, le dieu Soleil ?",
+    "choix": [
+      "Les Aztèques",
+      "Les Vikings",
+      "Les Égyptiens",
+      "Les Incas"
+    ],
+    "reponse": 3,
+    "explication": "L'empereur inca se disait fils du Soleil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Incas",
+    "verif": [
+      "Inti"
+    ]
+  },
+  {
+    "id": "myt-3-0069",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Au Japon, comment appelle-t-on les divinités et les esprits de la nature ?",
+    "choix": [
+      "Les kami",
+      "Les ninjas",
+      "Les samouraïs",
+      "Les mangas"
+    ],
+    "reponse": 0,
+    "explication": "On les honore dans des sanctuaires dont l'entrée est un grand portique, le torii.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kami_(divinit%C3%A9)",
+    "verif": [
+      "shinto"
+    ]
+  },
+  {
+    "id": "myt-3-0070",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel légume adorent les kappas, génies des rivières dans les légendes japonaises ?",
+    "choix": [
+      "La carotte",
+      "Le concombre",
+      "Le poireau",
+      "Le chou-fleur"
+    ],
+    "reponse": 1,
+    "explication": "Des petits sushis au concombre portent même leur nom : les kappa maki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kappa_(mythologie)",
+    "verif": [
+      "concombre"
+    ]
+  },
+  {
+    "id": "myt-3-0071",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui est le grand ami du roi Gilgamesh, héros de Mésopotamie ?",
+    "choix": [
+      "Hector",
+      "Lancelot",
+      "Enkidu",
+      "Loki"
+    ],
+    "reponse": 2,
+    "explication": "Leur histoire a été écrite sur des tablettes d'argile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gilgamesh",
+    "verif": [
+      "Enkidu"
+    ]
+  },
+  {
+    "id": "myt-3-0072",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle plante est la seule à pouvoir blesser le dieu nordique Baldr ?",
+    "choix": [
+      "Le houx",
+      "La rose",
+      "L'ortie",
+      "Le gui"
+    ],
+    "reponse": 3,
+    "explication": "Tous les autres êtres avaient juré de ne pas lui faire de mal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baldr",
+    "verif": [
+      "gui"
+    ]
+  },
+  {
+    "id": "myt-3-0073",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qu'a donné Odin pour boire à la source de la sagesse ?",
+    "choix": [
+      "Un œil",
+      "Un doigt",
+      "Son cheval",
+      "Son marteau"
+    ],
+    "reponse": 0,
+    "explication": "Depuis, il est borgne mais très savant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Odin",
+    "verif": [
+      "oeil"
+    ]
+  },
+  {
+    "id": "myt-3-0074",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quels artisans ont fabriqué le marteau de Thor ?",
+    "choix": [
+      "Les fées",
+      "Les nains",
+      "Les sirènes",
+      "Les cyclopes"
+    ],
+    "reponse": 1,
+    "explication": "Son manche est un peu court, car Loki a gêné leur travail.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+    "verif": [
+      "nains"
+    ]
+  },
+  {
+    "id": "myt-3-0075",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui sont les parents de Zeus ?",
+    "choix": [
+      "Héra et Poséidon",
+      "Ulysse et Pénélope",
+      "Cronos et Rhéa",
+      "Mars et Vénus"
+    ],
+    "reponse": 2,
+    "explication": "Ce sont deux Titans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zeus",
+    "verif": [
+      "Cronos",
+      "Rhéa"
+    ]
+  },
+  {
+    "id": "myt-3-0076",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal était Amalthée, qui a nourri Zeus bébé ?",
+    "choix": [
+      "Une louve",
+      "Une jument",
+      "Une lionne",
+      "Une chèvre"
+    ],
+    "reponse": 3,
+    "explication": "Sa corne cassée serait devenue la corne d'abondance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amalth%C3%A9e_(mythologie)",
+    "verif": [
+      "chèvre"
+    ]
+  },
+  {
+    "id": "myt-3-0077",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "De quel beau jeune homme la nymphe Écho est-elle tombée amoureuse ?",
+    "choix": [
+      "Narcisse",
+      "Ulysse",
+      "Icare",
+      "Hector"
+    ],
+    "reponse": 0,
+    "explication": "Mais lui n'aimait que son propre reflet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89cho_(mythologie)",
+    "verif": [
+      "Narcisse"
+    ]
+  },
+  {
+    "id": "myt-3-0078",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quel arbre la nymphe Daphné se transforme-t-elle pour échapper à Apollon ?",
+    "choix": [
+      "Un chêne",
+      "Un laurier",
+      "Un olivier",
+      "Un sapin"
+    ],
+    "reponse": 1,
+    "explication": "Depuis, Apollon porte une couronne de laurier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Daphn%C3%A9_(nymphe)",
+    "verif": [
+      "laurier"
+    ]
+  },
+  {
+    "id": "myt-3-0079",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel supplicié des Enfers voit les fruits et l'eau s'éloigner dès qu'il veut manger ou boire ?",
+    "choix": [
+      "Orphée",
+      "Persée",
+      "Tantale",
+      "Atlas"
+    ],
+    "reponse": 2,
+    "explication": "On parle encore d'un « supplice de Tantale ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tantale_fils_de_Zeus",
+    "verif": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "myt-3-0080",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel concours oppose la jeune Arachné à la déesse Athéna ?",
+    "choix": [
+      "Une course",
+      "Un concours de chant",
+      "Une partie d'échecs",
+      "Un concours de tissage"
+    ],
+    "reponse": 3,
+    "explication": "Athéna, en colère, la transforme en araignée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arachn%C3%A9",
+    "verif": [
+      "tisse"
+    ]
+  },
+  {
+    "id": "myt-3-0081",
+    "theme": "mythologie",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Pourquoi l'hiver revient-il chaque année, selon les Grecs ?",
+    "choix": [
+      "Déméter est triste sans sa fille Perséphone",
+      "Zeus dort",
+      "Poséidon gèle la mer",
+      "Apollon perd son char"
+    ],
+    "reponse": 0,
+    "explication": "Perséphone passe une partie de l'année aux Enfers, auprès d'Hadès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9phone",
+    "verif": [
+      "Déméter",
+      "Enfers"
+    ]
   }
 ]

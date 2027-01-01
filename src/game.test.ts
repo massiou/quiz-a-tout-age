@@ -32,6 +32,11 @@ describe('banque de questions', () => {
       expect(QUESTIONS.some((q) => q.theme === t.id && q.niveau === n), `${t.id} niveau ${n}`).toBe(n >= (t.niveauMin ?? 1))
     }
   })
+  it('a au moins 80 questions par thème pour chaque niveau d’enfants (1 à 3), hors Actualité', () => {
+    for (const t of THEMES.filter((t) => t.id !== 'actualite' && !t.niveauMin)) for (const n of [1, 2, 3]) {
+      expect(QUESTIONS.filter((q) => q.theme === t.id && q.niveau === n).length, `${t.id} niveau ${n}`).toBeGreaterThanOrEqual(80)
+    }
+  })
   it('a au moins 200 questions NBA, toutes de niveau 5', () => {
     const nba = QUESTIONS.filter((q) => q.theme === 'nba')
     expect(nba.length).toBeGreaterThanOrEqual(200)

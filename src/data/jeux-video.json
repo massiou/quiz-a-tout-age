@@ -11210,5 +11210,2326 @@
       "1996",
       "char"
     ]
+  },
+  {
+    "id": "jv-1-0036",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait-on avec cet objet ?",
+    "image": "🎮",
+    "choix": [
+      "On lave la vaisselle",
+      "On plante des fleurs",
+      "On joue à un jeu vidéo"
+    ],
+    "reponse": 2,
+    "explication": "C'est une manette : ses boutons commandent le personnage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manette_de_jeu",
+    "verif": [
+      "bouton"
+    ]
+  },
+  {
+    "id": "jv-1-0037",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans les jeux de Mario, que lance-t-on souvent sur ses adversaires ?",
+    "image": "🐢",
+    "choix": [
+      "Une carapace de tortue",
+      "Une chaussette",
+      "Un parapluie"
+    ],
+    "reponse": 0,
+    "explication": "Les Koopas sont des tortues, et leurs carapaces glissent très loin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Koopa_Troopa",
+    "verif": [
+      "carapace"
+    ]
+  },
+  {
+    "id": "jv-1-0038",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Yoshi ?",
+    "choix": [
+      "Un lapin",
+      "Un dinosaure",
+      "Un poisson"
+    ],
+    "reponse": 1,
+    "explication": "Yoshi est un gentil dinosaure qui transporte Mario sur son dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "Un dinosaure"
+    ]
+  },
+  {
+    "id": "jv-1-0039",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quoi Yoshi attrape-t-il ses ennemis ?",
+    "choix": [
+      "Son chapeau",
+      "Une canne à pêche",
+      "Sa langue"
+    ],
+    "reponse": 2,
+    "explication": "Il tire sa longue langue, avale ses ennemis et en fait des œufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "langue"
+    ]
+  },
+  {
+    "id": "jv-1-0040",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que pond Yoshi ?",
+    "choix": [
+      "Des œufs",
+      "Des ballons",
+      "Des bonbons"
+    ],
+    "reponse": 0,
+    "explication": "Yoshi peut lancer ses œufs sur ses ennemis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "oeuf"
+    ]
+  },
+  {
+    "id": "jv-1-0041",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est la casquette de Luigi ?",
+    "choix": [
+      "Rouge",
+      "Verte",
+      "Jaune"
+    ],
+    "reponse": 1,
+    "explication": "Mario est en rouge et son frère Luigi est en vert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi",
+    "verif": [
+      "vert"
+    ]
+  },
+  {
+    "id": "jv-1-0042",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi ressemble la tête de Toad, l'ami de Mario ?",
+    "choix": [
+      "À une voiture",
+      "À un poisson",
+      "À un champignon à pois"
+    ],
+    "reponse": 2,
+    "explication": "Les Toads vivent dans le royaume Champignon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Personnages_de_Mario",
+    "verif": [
+      "Toad",
+      "champignon"
+    ]
+  },
+  {
+    "id": "jv-1-0043",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Luigi's Mansion », que chasse Luigi ?",
+    "choix": [
+      "Des fantômes",
+      "Des papillons",
+      "Des voitures"
+    ],
+    "reponse": 0,
+    "explication": "Luigi visite un manoir hanté, même s'il a un peu peur !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi's_Mansion_(jeu_vid%C3%A9o)",
+    "verif": [
+      "fantôme"
+    ]
+  },
+  {
+    "id": "jv-1-0044",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Avec quel appareil Luigi attrape-t-il les fantômes ?",
+    "choix": [
+      "Un grille-pain",
+      "Un aspirateur",
+      "Un téléphone"
+    ],
+    "reponse": 1,
+    "explication": "Son aspirateur avale les fantômes du manoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi's_Mansion_(jeu_vid%C3%A9o)",
+    "verif": [
+      "aspirateur"
+    ]
+  },
+  {
+    "id": "jv-1-0045",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte la princesse Peach sur la tête ?",
+    "choix": [
+      "Un casque de moto",
+      "Un bonnet de bain",
+      "Une couronne"
+    ],
+    "reponse": 2,
+    "explication": "Peach est la princesse du royaume Champignon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Peach",
+    "verif": [
+      "couronne"
+    ]
+  },
+  {
+    "id": "jv-1-0046",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est la robe de la princesse Peach ?",
+    "choix": [
+      "Rose",
+      "Noire",
+      "Marron"
+    ],
+    "reponse": 0,
+    "explication": "Sa grande robe rose la rend facile à reconnaître.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Peach",
+    "verif": [
+      "rose"
+    ]
+  },
+  {
+    "id": "jv-1-0047",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il faire pour gagner une course de Mario Kart ?",
+    "image": "🏁",
+    "choix": [
+      "S'arrêter pour dormir",
+      "Arriver le premier",
+      "Rouler à l'envers"
+    ],
+    "reponse": 1,
+    "explication": "Pour gagner, on peut aussi utiliser des objets rigolos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "course"
+    ]
+  },
+  {
+    "id": "jv-1-0048",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la princesse en robe jaune, amie de Peach ?",
+    "choix": [
+      "Cendrillon",
+      "Elsa",
+      "Daisy"
+    ],
+    "reponse": 2,
+    "explication": "Daisy est souvent là dans les courses et les jeux de sport avec Mario.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Princesse_Daisy",
+    "verif": [
+      "Daisy"
+    ]
+  },
+  {
+    "id": "jv-1-0049",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que ramasse Mario pour devenir invincible pendant quelques secondes ?",
+    "choix": [
+      "Une étoile",
+      "Une chaussette",
+      "Un caillou"
+    ],
+    "reponse": 0,
+    "explication": "Il se met à briller, et plus rien ne peut le toucher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "étoile"
+    ]
+  },
+  {
+    "id": "jv-1-0050",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait Kirby quand il avale un ennemi ?",
+    "choix": [
+      "Il s'endort pour toujours",
+      "Il copie son pouvoir",
+      "Il devient une voiture"
+    ],
+    "reponse": 1,
+    "explication": "S'il avale un ennemi qui crache du feu, Kirby peut cracher du feu lui aussi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kirby_(s%C3%A9rie)",
+    "verif": [
+      "copi"
+    ]
+  },
+  {
+    "id": "jv-1-0051",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que lance Pikachu quand il se bat ?",
+    "image": "⚡",
+    "choix": [
+      "Des bulles",
+      "Des feuilles",
+      "Des éclairs"
+    ],
+    "reponse": 2,
+    "explication": "Pikachu est un Pokémon de type Électrik.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "Électrik"
+    ]
+  },
+  {
+    "id": "jv-1-0052",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle forme est la queue de Pikachu ?",
+    "choix": [
+      "Un éclair",
+      "Un rond",
+      "Un cœur"
+    ],
+    "reponse": 0,
+    "explication": "Sa queue en zigzag ressemble à un éclair.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "éclair"
+    ]
+  },
+  {
+    "id": "jv-1-0053",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que porte le Pokémon Bulbizarre sur son dos ?",
+    "choix": [
+      "Un sac d'école",
+      "Un bulbe de plante",
+      "Une paire d'ailes"
+    ],
+    "reponse": 1,
+    "explication": "Quand il grandit, le bulbe s'ouvre et devient une fleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bulbizarre",
+    "verif": [
+      "bulbe"
+    ]
+  },
+  {
+    "id": "jv-1-0054",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle une personne qui attrape et entraîne des Pokémon ?",
+    "choix": [
+      "Un boulanger",
+      "Un pompier",
+      "Un dresseur"
+    ],
+    "reponse": 2,
+    "explication": "Le dresseur prend soin de ses Pokémon et voyage avec eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "dresseur"
+    ]
+  },
+  {
+    "id": "jv-1-0055",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quoi le dresseur range-t-il ses Pokémon ?",
+    "choix": [
+      "Dans une Poké Ball",
+      "Dans une boîte à chaussures",
+      "Dans un frigo"
+    ],
+    "reponse": 0,
+    "explication": "La Poké Ball est une boule qui tient dans la poche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9_Ball",
+    "verif": [
+      "Dans une Poké Ball"
+    ]
+  },
+  {
+    "id": "jv-1-0056",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quel animal ressemble le Pokémon Miaouss ?",
+    "choix": [
+      "À un poisson",
+      "À un chat",
+      "À un oiseau"
+    ],
+    "reponse": 1,
+    "explication": "Miaouss a une pièce d'or sur le front.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miaouss",
+    "verif": [
+      "chat"
+    ]
+  },
+  {
+    "id": "jv-1-0057",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que crache le Pokémon Carapuce ?",
+    "choix": [
+      "Du feu",
+      "Du sable",
+      "De l'eau"
+    ],
+    "reponse": 2,
+    "explication": "Carapuce est une petite tortue de type Eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carapuce",
+    "verif": [
+      "eau"
+    ]
+  },
+  {
+    "id": "jv-1-0058",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Minecraft, que se passe-t-il quand la nuit tombe ?",
+    "choix": [
+      "Des monstres apparaissent",
+      "Tout devient rose",
+      "Il pleut des bonbons"
+    ],
+    "reponse": 0,
+    "explication": "Il vaut mieux construire une maison avant la nuit pour être à l'abri.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "nuit"
+    ]
+  },
+  {
+    "id": "jv-1-0059",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Minecraft, que faut-il couper pour avoir du bois ?",
+    "choix": [
+      "Une pierre",
+      "Un arbre",
+      "Un nuage"
+    ],
+    "reponse": 1,
+    "explication": "Avec le bois, on fabrique des planches et ses premiers outils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "bois"
+    ]
+  },
+  {
+    "id": "jv-1-0060",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Minecraft, quelle forme ont les blocs ?",
+    "choix": [
+      "Des boules",
+      "Des étoiles",
+      "Des cubes"
+    ],
+    "reponse": 2,
+    "explication": "La terre, la pierre et même les arbres sont faits de cubes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "cube"
+    ]
+  },
+  {
+    "id": "jv-1-0061",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, qui sont tes voisins ?",
+    "choix": [
+      "Des animaux qui parlent",
+      "Des robots",
+      "Des dinosaures"
+    ],
+    "reponse": 0,
+    "explication": "Chats, ours ou canards : ils habitent à côté de chez toi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "jv-1-0062",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, que peut-on attraper avec une canne à pêche ?",
+    "choix": [
+      "Des avions",
+      "Des poissons",
+      "Des étoiles"
+    ],
+    "reponse": 1,
+    "explication": "On peut garder les poissons, les vendre ou les donner au musée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "poisson"
+    ]
+  },
+  {
+    "id": "jv-1-0063",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Angry Birds », quels animaux lance-t-on avec un lance-pierre ?",
+    "image": "🐦",
+    "choix": [
+      "Des éléphants",
+      "Des chats",
+      "Des oiseaux"
+    ],
+    "reponse": 2,
+    "explication": "Les oiseaux sont en colère car on leur a volé leurs œufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Angry_Birds",
+    "verif": [
+      "oiseau"
+    ]
+  },
+  {
+    "id": "jv-1-0064",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Angry Birds », qui a volé les œufs des oiseaux ?",
+    "image": "🐷",
+    "choix": [
+      "Des cochons verts",
+      "Des loups gris",
+      "Des souris bleues"
+    ],
+    "reponse": 0,
+    "explication": "Les oiseaux démolissent leurs cabanes pour reprendre les œufs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Angry_Birds",
+    "verif": [
+      "cochon"
+    ]
+  },
+  {
+    "id": "jv-1-0065",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Fruit Ninja », que faut-il couper ?",
+    "choix": [
+      "Des cheveux",
+      "Des fruits",
+      "Du papier"
+    ],
+    "reponse": 1,
+    "explication": "On passe le doigt sur l'écran pour trancher les fruits qui volent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fruit_Ninja",
+    "verif": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "jv-1-0066",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans le jeu « Snake », quel animal dirige-t-on ?",
+    "image": "🐍",
+    "choix": [
+      "Un cheval",
+      "Un oiseau",
+      "Un serpent"
+    ],
+    "reponse": 2,
+    "explication": "Snake veut dire serpent en anglais. Il grandit quand il mange.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snake_(genre_de_jeu_vid%C3%A9o)",
+    "verif": [
+      "serpent"
+    ]
+  },
+  {
+    "id": "jv-1-0067",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans le jeu Snake, que fait le serpent quand il mange ?",
+    "choix": [
+      "Il devient plus long",
+      "Il devient invisible",
+      "Il s'envole"
+    ],
+    "reponse": 0,
+    "explication": "Plus il est long, plus il est difficile de ne pas se cogner.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snake_(genre_de_jeu_vid%C3%A9o)",
+    "verif": [
+      "long"
+    ]
+  },
+  {
+    "id": "jv-1-0068",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mange Pac-Man dans son labyrinthe ?",
+    "choix": [
+      "Des sandwichs",
+      "Des petites boules",
+      "Des livres"
+    ],
+    "reponse": 1,
+    "explication": "Quand il a tout mangé, il passe au labyrinthe suivant.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "labyrinthe"
+    ]
+  },
+  {
+    "id": "jv-1-0069",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur est Pac-Man ?",
+    "choix": [
+      "Bleu",
+      "Vert",
+      "Jaune"
+    ],
+    "reponse": 2,
+    "explication": "Pac-Man est tout jaune, avec une très grande bouche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "jaune"
+    ]
+  },
+  {
+    "id": "jv-1-0070",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que ramasse Sonic en courant ?",
+    "choix": [
+      "Des anneaux d'or",
+      "Des fleurs",
+      "Des cailloux"
+    ],
+    "reponse": 0,
+    "explication": "Tant qu'il a des anneaux, Sonic est protégé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic_the_Hedgehog",
+    "verif": [
+      "anneaux"
+    ]
+  },
+  {
+    "id": "jv-1-0071",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment se déplace Sonic ?",
+    "choix": [
+      "Très lentement",
+      "Très vite",
+      "En dormant"
+    ],
+    "reponse": 1,
+    "explication": "Sonic court si vite qu'on a du mal à le suivre des yeux !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic",
+    "verif": [
+      "vitesse"
+    ]
+  },
+  {
+    "id": "jv-1-0072",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelle couleur sont les chaussures de Sonic ?",
+    "choix": [
+      "Vertes",
+      "Jaunes",
+      "Rouges"
+    ],
+    "reponse": 2,
+    "explication": "Ses baskets rouges l'aident à courir à toute allure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sonic",
+    "verif": [
+      "rouge"
+    ]
+  },
+  {
+    "id": "jv-1-0073",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Nintendogs », de quel animal s'occupe-t-on ?",
+    "choix": [
+      "D'un chien",
+      "D'un crocodile",
+      "D'une vache"
+    ],
+    "reponse": 0,
+    "explication": "On caresse son chiot, on le promène et on le lave.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendogs",
+    "verif": [
+      "chien"
+    ]
+  },
+  {
+    "id": "jv-1-0074",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Farming Simulator », quel métier fait-on ?",
+    "choix": [
+      "Pilote de fusée",
+      "Agriculteur",
+      "Dentiste"
+    ],
+    "reponse": 1,
+    "explication": "On conduit des tracteurs et on récolte les champs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Farming_Simulator",
+    "verif": [
+      "agricult"
+    ]
+  },
+  {
+    "id": "jv-1-0075",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait-on quand on joue à deux et que chacun a sa manette ?",
+    "choix": [
+      "On dort",
+      "On éteint la télé",
+      "On joue ensemble"
+    ],
+    "reponse": 2,
+    "explication": "Certains jeux se jouent en équipe, d'autres l'un contre l'autre.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "jv-1-0076",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Pourquoi faut-il faire une pause quand on joue aux jeux vidéo ?",
+    "choix": [
+      "Pour reposer ses yeux",
+      "Pour changer de couleur",
+      "Pour devenir plus grand"
+    ],
+    "reponse": 0,
+    "explication": "On peut en profiter pour bouger, boire un peu et regarder au loin.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "jv-1-0077",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Luigi est le frère de Mario.",
+    "reponse": true,
+    "explication": "Les deux frères partent ensemble à l'aventure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luigi",
+    "verif": [
+      "frère"
+    ]
+  },
+  {
+    "id": "jv-1-0078",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Kirby est tout vert.",
+    "reponse": false,
+    "explication": "Kirby est une petite boule rose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kirby_(personnage)",
+    "verif": [
+      "rose"
+    ]
+  },
+  {
+    "id": "jv-1-0079",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Dans Tetris, on fait tomber des animaux.",
+    "reponse": false,
+    "explication": "On fait tomber des pièces faites de petits carrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "pièces"
+    ]
+  },
+  {
+    "id": "jv-1-0080",
+    "theme": "jeux-video",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Donkey Kong est un gorille très fort.",
+    "reponse": true,
+    "explication": "Il vit dans la jungle et adore les bananes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donkey_Kong_(personnage)",
+    "verif": [
+      "gorille"
+    ]
+  },
+  {
+    "id": "jv-2-0039",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Super Mario Bros. », que trouve-t-on en tapant dans les blocs marqués d'un « ? » ?",
+    "choix": [
+      "Des livres",
+      "Des poissons",
+      "Des pièces ou des objets"
+    ],
+    "reponse": 2,
+    "explication": "Certains cachent un champignon ou une fleur de feu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "blocs"
+    ]
+  },
+  {
+    "id": "jv-2-0040",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel grand personnage maigre en violet est l'adversaire de Luigi ?",
+    "choix": [
+      "Waluigi",
+      "Bowser",
+      "Yoshi"
+    ],
+    "reponse": 0,
+    "explication": "Il est apparu dans le jeu « Mario Tennis ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Waluigi",
+    "verif": [
+      "Waluigi"
+    ]
+  },
+  {
+    "id": "jv-2-0041",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Mario Kart, que fait une peau de banane posée sur la route ?",
+    "choix": [
+      "Elle répare les karts",
+      "Elle fait déraper les karts",
+      "Elle fait voler les karts"
+    ],
+    "reponse": 1,
+    "explication": "On la laisse derrière soi pour piéger ceux qui suivent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "banane"
+    ]
+  },
+  {
+    "id": "jv-2-0042",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel objet de Mario Kart donne un coup d'accélération ?",
+    "choix": [
+      "La peau de banane",
+      "L'encre",
+      "Le champignon"
+    ],
+    "reponse": 2,
+    "explication": "Il peut aussi servir à prendre un raccourci dans l'herbe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart",
+    "verif": [
+      "champignon"
+    ]
+  },
+  {
+    "id": "jv-2-0043",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appellent les petits ennemis marron en forme de champignon dans les jeux Mario ?",
+    "choix": [
+      "Les Goombas",
+      "Les Koopas",
+      "Les Boos"
+    ],
+    "reponse": 0,
+    "explication": "Mario s'en débarrasse en leur sautant dessus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goomba",
+    "verif": [
+      "Les Goombas"
+    ]
+  },
+  {
+    "id": "jv-2-0044",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appellent les fantômes ronds et timides des jeux Mario ?",
+    "choix": [
+      "Les Goombas",
+      "Les Boos",
+      "Les Toads"
+    ],
+    "reponse": 1,
+    "explication": "Ils se cachent les yeux quand on les regarde en face.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boo_(Nintendo)",
+    "verif": [
+      "fantôme"
+    ]
+  },
+  {
+    "id": "jv-2-0045",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel pouvoir la fleur de feu donne-t-elle à Mario ?",
+    "choix": [
+      "Devenir invisible",
+      "Respirer sous l'eau",
+      "Lancer des boules de feu"
+    ],
+    "reponse": 2,
+    "explication": "Mario change aussi de couleur de vêtements.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "boules de feu"
+    ]
+  },
+  {
+    "id": "jv-2-0046",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Super Mario Bros. », qu'attrape Mario à la fin de la plupart des niveaux ?",
+    "choix": [
+      "Le mât d'un drapeau",
+      "La queue d'un dragon",
+      "Un ballon"
+    ],
+    "reponse": 0,
+    "explication": "Plus il l'attrape haut, plus il gagne de points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Bros.",
+    "verif": [
+      "drapeau"
+    ]
+  },
+  {
+    "id": "jv-2-0047",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Pikmin », à quoi ressemblent les Pikmin ?",
+    "choix": [
+      "À des robots géants",
+      "À de petites créatures-plantes",
+      "À des dragons"
+    ],
+    "reponse": 1,
+    "explication": "Ils ont une feuille, un bourgeon ou une fleur sur la tête.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikmin",
+    "verif": [
+      "plante"
+    ]
+  },
+  {
+    "id": "jv-2-0048",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Pikmin », quels Pikmin ne craignent pas l'eau ?",
+    "choix": [
+      "Les rouges",
+      "Les jaunes",
+      "Les bleus"
+    ],
+    "reponse": 2,
+    "explication": "Les rouges résistent au feu et les jaunes à l'électricité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikmin",
+    "verif": [
+      "bleu",
+      "eau"
+    ]
+  },
+  {
+    "id": "jv-2-0049",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quel type est le Pokémon Carapuce ?",
+    "choix": [
+      "Eau",
+      "Feu",
+      "Plante"
+    ],
+    "reponse": 0,
+    "explication": "Il évolue en Carabaffe puis en Tortank.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carapuce",
+    "verif": [
+      "type Eau"
+    ]
+  },
+  {
+    "id": "jv-2-0050",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quel type est le Pokémon Bulbizarre ?",
+    "choix": [
+      "Eau et Vol",
+      "Plante et Poison",
+      "Feu et Roche"
+    ],
+    "reponse": 1,
+    "explication": "C'est l'un des trois premiers Pokémon qu'on pouvait choisir en 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bulbizarre",
+    "verif": [
+      "plante",
+      "poison"
+    ]
+  },
+  {
+    "id": "jv-2-0051",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En quoi évolue Salamèche ?",
+    "choix": [
+      "Raichu",
+      "Tortank",
+      "Reptincel"
+    ],
+    "reponse": 2,
+    "explication": "Reptincel évolue ensuite en Dracaufeu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salam%C3%A8che",
+    "verif": [
+      "Reptincel"
+    ]
+  },
+  {
+    "id": "jv-2-0052",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En quoi évolue Carapuce ?",
+    "choix": [
+      "Carabaffe",
+      "Herbizarre",
+      "Reptincel"
+    ],
+    "reponse": 0,
+    "explication": "Puis Carabaffe devient Tortank, avec deux canons à eau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carapuce",
+    "verif": [
+      "Carabaffe"
+    ]
+  },
+  {
+    "id": "jv-2-0053",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "En quoi évolue Bulbizarre ?",
+    "choix": [
+      "Carabaffe",
+      "Herbizarre",
+      "Raichu"
+    ],
+    "reponse": 1,
+    "explication": "Herbizarre devient ensuite Florizarre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bulbizarre",
+    "verif": [
+      "Herbizarre"
+    ]
+  },
+  {
+    "id": "jv-2-0054",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel petit Pokémon évolue en Pikachu ?",
+    "choix": [
+      "Raichu",
+      "Mew",
+      "Pichu"
+    ],
+    "reponse": 2,
+    "explication": "Pichu est le bébé de la famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "Pichu"
+    ]
+  },
+  {
+    "id": "jv-2-0055",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le héros du dessin animé Pokémon, ami de Pikachu ?",
+    "choix": [
+      "Sacha",
+      "Link",
+      "Luigi"
+    ],
+    "reponse": 0,
+    "explication": "Il vient du village de Bourg Palette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pikachu",
+    "verif": [
+      "Sacha"
+    ]
+  },
+  {
+    "id": "jv-2-0056",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans les jeux Pokémon, que gagne-t-on quand on bat un champion d'arène ?",
+    "choix": [
+      "Une voiture",
+      "Un badge",
+      "Une couronne"
+    ],
+    "reponse": 1,
+    "explication": "Il faut en général huit badges pour aller défier la Ligue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "badge"
+    ]
+  },
+  {
+    "id": "jv-2-0057",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, que fabrique-t-on avec du charbon et un bâton pour éclairer ?",
+    "choix": [
+      "Une éponge",
+      "Un tapis",
+      "Une torche"
+    ],
+    "reponse": 2,
+    "explication": "La lumière empêche aussi les monstres d'apparaître.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "torches",
+      "charbon"
+    ]
+  },
+  {
+    "id": "jv-2-0058",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le personnage masculin de départ dans Minecraft ?",
+    "choix": [
+      "Steve",
+      "Mario",
+      "Sacha"
+    ],
+    "reponse": 0,
+    "explication": "Son équivalent féminin s'appelle Alex.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Steve"
+    ]
+  },
+  {
+    "id": "jv-2-0059",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, dans quel mode peut-on construire sans limite de blocs ?",
+    "choix": [
+      "Le mode Survie",
+      "Le mode Créatif",
+      "Le mode Course"
+    ],
+    "reponse": 1,
+    "explication": "On peut même y voler pour bâtir plus haut.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Créatif"
+    ]
+  },
+  {
+    "id": "jv-2-0060",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Minecraft, quel grand monstre noir se téléporte et n'aime pas qu'on le regarde ?",
+    "choix": [
+      "Le creeper",
+      "Le mouton",
+      "L'Enderman"
+    ],
+    "reponse": 2,
+    "explication": "Il peut aussi déplacer certains blocs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Enderman"
+    ]
+  },
+  {
+    "id": "jv-2-0061",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, quelle est la monnaie du jeu ?",
+    "choix": [
+      "Les clochettes",
+      "Les diamants",
+      "Les anneaux"
+    ],
+    "reponse": 0,
+    "explication": "On en gagne en vendant des fruits, des poissons ou des coquillages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "clochettes"
+    ]
+  },
+  {
+    "id": "jv-2-0062",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, quel animal est Kéké, le musicien ?",
+    "choix": [
+      "Un chat",
+      "Un chien",
+      "Un canard"
+    ],
+    "reponse": 1,
+    "explication": "Il joue de la guitare et donne des concerts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "Kéké",
+      "chien"
+    ]
+  },
+  {
+    "id": "jv-2-0063",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans Animal Crossing, à quel animal ressemble Thibou, qui s'occupe du musée ?",
+    "choix": [
+      "Un tigre",
+      "Une grenouille",
+      "Un hibou"
+    ],
+    "reponse": 2,
+    "explication": "Il adore les fossiles, mais il a peur des insectes !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_Crossing",
+    "verif": [
+      "Thibou",
+      "hibou"
+    ]
+  },
+  {
+    "id": "jv-2-0064",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Wii Fit », sur quoi monte-t-on pour jouer ?",
+    "choix": [
+      "Sur une planche posée au sol",
+      "Sur un cheval",
+      "Sur un vrai vélo"
+    ],
+    "reponse": 0,
+    "explication": "Cette planche sent si on penche à gauche ou à droite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii_Fit",
+    "verif": [
+      "Balance Board"
+    ]
+  },
+  {
+    "id": "jv-2-0065",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appellent les petits personnages qu'on crée à son image sur la Wii ?",
+    "choix": [
+      "Les Toads",
+      "Les Mii",
+      "Les Sims"
+    ],
+    "reponse": 1,
+    "explication": "On choisit leurs yeux, leurs cheveux et même leur taille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mii",
+    "verif": [
+      "Les Mii"
+    ]
+  },
+  {
+    "id": "jv-2-0066",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la petite bête orange qui casse des caisses en tournant comme une toupie ?",
+    "choix": [
+      "Sonic",
+      "Pikachu",
+      "Crash Bandicoot"
+    ],
+    "reponse": 2,
+    "explication": "Le bandicoot est un vrai petit animal d'Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crash_Bandicoot",
+    "verif": [
+      "Crash"
+    ]
+  },
+  {
+    "id": "jv-2-0067",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "De quelle couleur est Spyro, le petit dragon des jeux vidéo ?",
+    "choix": [
+      "Violet",
+      "Rouge",
+      "Noir"
+    ],
+    "reponse": 0,
+    "explication": "Il crache du feu et collectionne des pierres précieuses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spyro_the_Dragon",
+    "verif": [
+      "violet"
+    ]
+  },
+  {
+    "id": "jv-2-0068",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la libellule qui accompagne le dragon Spyro ?",
+    "choix": [
+      "Navi",
+      "Sparx",
+      "Tails"
+    ],
+    "reponse": 1,
+    "explication": "Elle protège Spyro quand il est touché.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spyro_the_Dragon",
+    "verif": [
+      "Sparx"
+    ]
+  },
+  {
+    "id": "jv-2-0069",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Plantes contre Zombies », que doivent défendre les plantes ?",
+    "choix": [
+      "Un château",
+      "Un bateau",
+      "La maison du joueur"
+    ],
+    "reponse": 2,
+    "explication": "On plante des tournesols pour récolter de l'énergie solaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plantes_contre_Zombies",
+    "verif": [
+      "maison"
+    ]
+  },
+  {
+    "id": "jv-2-0070",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Candy Crush Saga », que faut-il aligner par trois ?",
+    "choix": [
+      "Des bonbons",
+      "Des voitures",
+      "Des chaussettes"
+    ],
+    "reponse": 0,
+    "explication": "« Candy » veut dire bonbon en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Candy_Crush_Saga",
+    "verif": [
+      "bonbons"
+    ]
+  },
+  {
+    "id": "jv-2-0071",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Flappy Bird », que doit éviter le petit oiseau ?",
+    "choix": [
+      "Des nuages",
+      "Des tuyaux",
+      "Des arbres"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu est tout simple, mais très difficile !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flappy_Bird",
+    "verif": [
+      "tuyaux"
+    ]
+  },
+  {
+    "id": "jv-2-0072",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans le jeu « Frogger », que doit traverser la grenouille ?",
+    "choix": [
+      "Un désert",
+      "Une patinoire",
+      "Une route et une rivière"
+    ],
+    "reponse": 2,
+    "explication": "Il faut éviter les voitures, puis sauter sur les rondins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frogger",
+    "verif": [
+      "route",
+      "rivière"
+    ]
+  },
+  {
+    "id": "jv-2-0073",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Bomberman », que pose le héros pour se frayer un chemin ?",
+    "choix": [
+      "Des bombes",
+      "Des échelles",
+      "Des ponts"
+    ],
+    "reponse": 0,
+    "explication": "Il faut ensuite vite se mettre à l'abri dans le labyrinthe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bomberman",
+    "verif": [
+      "bombes"
+    ]
+  },
+  {
+    "id": "jv-2-0074",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Goat Simulator », quel animal farceur joue-t-on ?",
+    "choix": [
+      "Un chien",
+      "Une chèvre",
+      "Une souris"
+    ],
+    "reponse": 1,
+    "explication": "« Goat » veut dire chèvre en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goat_Simulator",
+    "verif": [
+      "chèvre"
+    ]
+  },
+  {
+    "id": "jv-2-0075",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans le jeu « Worms », quels animaux s'affrontent ?",
+    "choix": [
+      "Des lions",
+      "Des abeilles",
+      "Des vers de terre"
+    ],
+    "reponse": 2,
+    "explication": "« Worms » veut dire vers en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Worms_(s%C3%A9rie)",
+    "verif": [
+      "vers"
+    ]
+  },
+  {
+    "id": "jv-2-0076",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal virtuel japonais, dans un petit œuf électronique, faut-il nourrir ?",
+    "choix": [
+      "Le Tamagotchi",
+      "Le Furby",
+      "Le Pokédex"
+    ],
+    "reponse": 0,
+    "explication": "Son nom vient du mot japonais « tamago », qui veut dire œuf.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tamagotchi",
+    "verif": [
+      "oeuf"
+    ]
+  },
+  {
+    "id": "jv-2-0077",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Yoshi est un ami de Mario.",
+    "reponse": true,
+    "explication": "Yoshi aide Mario depuis le jeu « Super Mario World », en 1990.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi",
+    "verif": [
+      "Super Mario World"
+    ]
+  },
+  {
+    "id": "jv-2-0078",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Zelda est le nom du garçon habillé en vert dans « The Legend of Zelda ».",
+    "reponse": false,
+    "explication": "Le garçon s'appelle Link, et Zelda est la princesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda",
+    "verif": [
+      "Link",
+      "princesse"
+    ]
+  },
+  {
+    "id": "jv-2-0079",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Dans Mario Kart, on peut aussi conduire des motos.",
+    "reponse": true,
+    "explication": "Les motos sont arrivées dans « Mario Kart Wii », en 2008.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mario_Kart_Wii",
+    "verif": [
+      "motos"
+    ]
+  },
+  {
+    "id": "jv-2-0080",
+    "theme": "jeux-video",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La Game Boy est une console fabriquée par Sony.",
+    "reponse": false,
+    "explication": "C'est une console de Nintendo, qui tient dans les mains.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Game_Boy",
+    "verif": [
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "jv-3-0044",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les grosses machines de jeu vidéo à pièces des salles de jeux ?",
+    "choix": [
+      "Des consoles portables",
+      "Des robots",
+      "Des tablettes",
+      "Des bornes d'arcade"
+    ],
+    "reponse": 3,
+    "explication": "Dans les années 1980, on y jouait à Pac-Man ou à Donkey Kong.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Borne_d'arcade",
+    "verif": [
+      "pièce"
+    ]
+  },
+  {
+    "id": "jv-3-0045",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Space Invaders », que dirige le joueur pour repousser les extraterrestres ?",
+    "choix": [
+      "Un canon",
+      "Une grenouille",
+      "Un kart",
+      "Un dragon"
+    ],
+    "reponse": 0,
+    "explication": "Les envahisseurs descendent de plus en plus vite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Space_Invaders",
+    "verif": [
+      "canon"
+    ]
+  },
+  {
+    "id": "jv-3-0046",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a inventé Tetris, en 1984 ?",
+    "choix": [
+      "Shigeru Miyamoto",
+      "Alekseï Pajitnov",
+      "Bill Gates",
+      "Satoshi Tajiri"
+    ],
+    "reponse": 1,
+    "explication": "Cet informaticien travaillait à Moscou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetris",
+    "verif": [
+      "Pajitnov"
+    ]
+  },
+  {
+    "id": "jv-3-0047",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a créé Pokémon ?",
+    "choix": [
+      "Shigeru Miyamoto",
+      "Markus Persson",
+      "Satoshi Tajiri",
+      "Michel Ancel"
+    ],
+    "reponse": 2,
+    "explication": "Enfant, il adorait attraper des insectes : c'est ce qui lui a donné l'idée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satoshi_Tajiri",
+    "verif": [
+      "Pokémon"
+    ]
+  },
+  {
+    "id": "jv-3-0048",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la grosse créature bleue, meilleure amie de Rayman ?",
+    "choix": [
+      "Tails",
+      "Toad",
+      "Navi",
+      "Globox"
+    ],
+    "reponse": 3,
+    "explication": "Globox est gentil, mais un peu peureux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rayman_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "Globox"
+    ]
+  },
+  {
+    "id": "jv-3-0049",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle entreprise japonaise a créé Sonic ?",
+    "choix": [
+      "Sega",
+      "Sony",
+      "Nintendo",
+      "Microsoft"
+    ],
+    "reponse": 0,
+    "explication": "Sonic devait concurrencer Mario.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sega",
+    "verif": [
+      "Sonic"
+    ]
+  },
+  {
+    "id": "jv-3-0050",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que fabriquait Nintendo à ses débuts, en 1889 ?",
+    "choix": [
+      "Des vélos",
+      "Des cartes à jouer",
+      "Des téléviseurs",
+      "Des montres"
+    ],
+    "reponse": 1,
+    "explication": "Ces cartes japonaises s'appellent des « hanafuda ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo",
+    "verif": [
+      "cartes à jouer"
+    ]
+  },
+  {
+    "id": "jv-3-0051",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on une surprise cachée par les créateurs d'un jeu ?",
+    "choix": [
+      "Un game over",
+      "Un joystick",
+      "Un easter egg",
+      "Un pixel"
+    ],
+    "reponse": 2,
+    "explication": "En anglais, « easter egg » veut dire œuf de Pâques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Easter_egg",
+    "verif": [
+      "Pâques"
+    ]
+  },
+  {
+    "id": "jv-3-0052",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quoi étaient vendus les jeux de la toute première PlayStation ?",
+    "choix": [
+      "Des cartouches",
+      "Des clés USB",
+      "Des cassettes vidéo",
+      "Des CD"
+    ],
+    "reponse": 3,
+    "explication": "À l'époque, beaucoup de consoles utilisaient encore des cartouches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation",
+    "verif": [
+      "CD-ROM"
+    ]
+  },
+  {
+    "id": "jv-3-0053",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les petits points colorés qui forment une image sur un écran ?",
+    "choix": [
+      "Les pixels",
+      "Les bulles",
+      "Les atomes",
+      "Les pions"
+    ],
+    "reponse": 0,
+    "explication": "Dans les vieux jeux, ils étaient si gros qu'on voyait des carrés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pixel",
+    "verif": [
+      "image"
+    ]
+  },
+  {
+    "id": "jv-3-0054",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quelle année est sortie la Nintendo Switch ?",
+    "choix": [
+      "2001",
+      "2017",
+      "2010",
+      "1995"
+    ],
+    "reponse": 1,
+    "explication": "On peut l'emporter partout ou la brancher à la télé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nintendo_Switch",
+    "verif": [
+      "2017"
+    ]
+  },
+  {
+    "id": "jv-3-0055",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peuple du jeu Zelda vit sous l'eau et nage comme des poissons ?",
+    "choix": [
+      "Les Gorons",
+      "Les Koopas",
+      "Les Zoras",
+      "Les Toads"
+    ],
+    "reponse": 2,
+    "explication": "Les Gorons, eux, vivent dans la montagne et mangent des cailloux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda",
+    "verif": [
+      "Zora"
+    ]
+  },
+  {
+    "id": "jv-3-0056",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Zelda: Ocarina of Time », qu'est-ce qu'un ocarina ?",
+    "choix": [
+      "Une épée",
+      "Un bateau",
+      "Un cheval",
+      "Un instrument de musique"
+    ],
+    "reponse": 3,
+    "explication": "On souffle dans ce petit instrument à trous, souvent en terre cuite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ocarina",
+    "verif": [
+      "instrument"
+    ]
+  },
+  {
+    "id": "jv-3-0057",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la jument de Link dans la série Zelda ?",
+    "choix": [
+      "Epona",
+      "Pégase",
+      "Jolly Jumper",
+      "Navi"
+    ],
+    "reponse": 0,
+    "explication": "Epona est aussi une déesse gauloise des chevaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Epona",
+    "verif": [
+      "Zelda"
+    ]
+  },
+  {
+    "id": "jv-3-0058",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quelle année est sorti « Zelda: Breath of the Wild » ?",
+    "choix": [
+      "1998",
+      "2017",
+      "2006",
+      "2023"
+    ],
+    "reponse": 1,
+    "explication": "Link y explore librement un immense royaume d'Hyrule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+    "verif": [
+      "2017"
+    ]
+  },
+  {
+    "id": "jv-3-0059",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Yoshi's Woolly World », en quoi sont faits Yoshi et le décor ?",
+    "choix": [
+      "En glace",
+      "En verre",
+      "En laine",
+      "En métal"
+    ],
+    "reponse": 2,
+    "explication": "« Wool » veut dire laine en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoshi's_Woolly_World",
+    "verif": [
+      "laine"
+    ]
+  },
+  {
+    "id": "jv-3-0060",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quoi consiste un « speedrun » ?",
+    "choix": [
+      "Jouer les yeux fermés",
+      "Créer un jeu",
+      "Collectionner des consoles",
+      "Finir un jeu le plus vite possible"
+    ],
+    "reponse": 3,
+    "explication": "Les meilleurs s'entraînent des mois pour gagner quelques secondes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Speedrun",
+    "verif": [
+      "rapidement"
+    ]
+  },
+  {
+    "id": "jv-3-0061",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal est Sly, le voleur du jeu « Sly Raccoon » ?",
+    "choix": [
+      "Un raton laveur",
+      "Un renard",
+      "Un loup",
+      "Un chat"
+    ],
+    "reponse": 0,
+    "explication": "« Raccoon » veut dire raton laveur en anglais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sly_Raccoon",
+    "verif": [
+      "raton laveur"
+    ]
+  },
+  {
+    "id": "jv-3-0062",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans le jeu « Portal », que crée-t-on pour passer d'un endroit à l'autre ?",
+    "choix": [
+      "Des ponts de bois",
+      "Des portails",
+      "Des échelles",
+      "Des tunnels de neige"
+    ],
+    "reponse": 1,
+    "explication": "On entre par un portail et on ressort par l'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Portal_(jeu_vid%C3%A9o)",
+    "verif": [
+      "portails"
+    ]
+  },
+  {
+    "id": "jv-3-0063",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « LittleBigPlanet », en quoi est fait le héros Sackboy ?",
+    "choix": [
+      "En métal",
+      "En verre",
+      "En tissu",
+      "En pierre"
+    ],
+    "reponse": 2,
+    "explication": "Dans ce jeu, on peut aussi construire ses propres niveaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Little_Big_Planet_(jeu_vid%C3%A9o,_2008)",
+    "verif": [
+      "Sackboy"
+    ]
+  },
+  {
+    "id": "jv-3-0064",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Lemmings », que faut-il faire ?",
+    "choix": [
+      "Gagner une course de voitures",
+      "Élever des chevaux",
+      "Construire une fusée",
+      "Guider de petites créatures vers la sortie"
+    ],
+    "reponse": 3,
+    "explication": "Sans aide, elles avancent tout droit, même vers le danger !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lemmings_(jeu_vid%C3%A9o)",
+    "verif": [
+      "guider"
+    ]
+  },
+  {
+    "id": "jv-3-0065",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un jeu où l'on saute de plateforme en plateforme, comme Super Mario ?",
+    "choix": [
+      "Un jeu de plates-formes",
+      "Un jeu de gestion",
+      "Un jeu de rythme",
+      "Un jeu de cartes"
+    ],
+    "reponse": 0,
+    "explication": "Il faut bien viser ses sauts pour ne pas tomber.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_plates-formes",
+    "verif": [
+      "Mario"
+    ]
+  },
+  {
+    "id": "jv-3-0066",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans un jeu de rôle, que signifient les lettres « XP » ?",
+    "choix": [
+      "Des extra-planètes",
+      "Des points d'expérience",
+      "Des pièces d'or",
+      "Des vies en plus"
+    ],
+    "reponse": 1,
+    "explication": "Avec assez d'expérience, le personnage monte de niveau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Point_d'exp%C3%A9rience",
+    "verif": [
+      "XP"
+    ]
+  },
+  {
+    "id": "jv-3-0067",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un jeu où il faut suivre la musique, comme « Just Dance » ?",
+    "choix": [
+      "Un jeu de gestion",
+      "Un jeu de tir",
+      "Un jeu de rythme",
+      "Un jeu d'échecs"
+    ],
+    "reponse": 2,
+    "explication": "Il faut appuyer, taper ou danser au bon moment.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_rythme",
+    "verif": [
+      "rythme"
+    ]
+  },
+  {
+    "id": "jv-3-0068",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que signifie l'indication « PEGI 7 » sur la boîte d'un jeu ?",
+    "choix": [
+      "Le jeu a 7 niveaux",
+      "Le jeu se joue à 7",
+      "Le jeu coûte 7 euros",
+      "Le jeu convient à partir de 7 ans"
+    ],
+    "reponse": 3,
+    "explication": "Ces âges aident les familles à choisir un jeu adapté.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pan_European_Game_Information",
+    "verif": [
+      "7",
+      "ans"
+    ]
+  },
+  {
+    "id": "jv-3-0069",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le fait de se déguiser en personnage de jeu ou de manga ?",
+    "choix": [
+      "Le cosplay",
+      "Le karaoké",
+      "L'origami",
+      "Le gameplay"
+    ],
+    "reponse": 0,
+    "explication": "Le mot vient de l'anglais « costume » et « play ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cosplay",
+    "verif": [
+      "costume"
+    ]
+  },
+  {
+    "id": "jv-3-0070",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que porte-t-on sur les yeux pour jouer en réalité virtuelle ?",
+    "choix": [
+      "Des lunettes de soleil",
+      "Un casque avec des écrans",
+      "Un masque de plongée",
+      "Un bandeau noir"
+    ],
+    "reponse": 1,
+    "explication": "Quand on tourne la tête, l'image tourne aussi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casque_de_r%C3%A9alit%C3%A9_virtuelle",
+    "verif": [
+      "écran"
+    ]
+  },
+  {
+    "id": "jv-3-0071",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle entreprise a créé les consoles PlayStation ?",
+    "choix": [
+      "Sega",
+      "Nintendo",
+      "Sony",
+      "Microsoft"
+    ],
+    "reponse": 2,
+    "explication": "Sony fabriquait déjà des téléviseurs et des baladeurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PlayStation",
+    "verif": [
+      "Sony"
+    ]
+  },
+  {
+    "id": "jv-3-0072",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de boutons à symboles (croix, rond, carré, triangle) a une manette de PlayStation ?",
+    "choix": [
+      "2",
+      "6",
+      "10",
+      "4"
+    ],
+    "reponse": 3,
+    "explication": "Ces quatre symboles existent depuis la première PlayStation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/DualShock",
+    "verif": [
+      "triangle",
+      "carré"
+    ]
+  },
+  {
+    "id": "jv-3-0073",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quoi évolue le Pokémon Magicarpe, connu pour être très faible ?",
+    "choix": [
+      "Léviator",
+      "Dracaufeu",
+      "Ronflex",
+      "Mewtwo"
+    ],
+    "reponse": 0,
+    "explication": "Le poisson inutile devient un redoutable serpent de mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Magicarpe",
+    "verif": [
+      "Léviator"
+    ]
+  },
+  {
+    "id": "jv-3-0074",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel Pokémon légendaire de type Électrik forme un trio avec Artikodin et Sulfura ?",
+    "choix": [
+      "Pikachu",
+      "Électhor",
+      "Mew",
+      "Raichu"
+    ],
+    "reponse": 1,
+    "explication": "Ces trois oiseaux légendaires représentent la glace, le feu et la foudre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Artikodin,_%C3%89lecthor_et_Sulfura",
+    "verif": [
+      "Électhor"
+    ]
+  },
+  {
+    "id": "jv-3-0075",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de Pokémon peut-on avoir dans son équipe au maximum ?",
+    "choix": [
+      "3",
+      "10",
+      "6",
+      "12"
+    ],
+    "reponse": 2,
+    "explication": "Les autres attendent dans une boîte de l'ordinateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon",
+    "verif": [
+      "six"
+    ]
+  },
+  {
+    "id": "jv-3-0076",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le créateur de Mario et de Zelda explorait des grottes quand il était enfant.",
+    "reponse": true,
+    "explication": "Ces promenades l'ont aidé à imaginer le monde de Zelda.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "verif": [
+      "cavernes"
+    ]
+  },
+  {
+    "id": "jv-3-0077",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "La Wii est une console fabriquée par Microsoft.",
+    "reponse": false,
+    "explication": "La Wii est une console de Nintendo ; Microsoft fabrique la Xbox.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Wii",
+    "verif": [
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "jv-3-0078",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans Minecraft, il existe un mode où le joueur n'a qu'une seule vie.",
+    "reponse": true,
+    "explication": "C'est le mode Hardcore (Extrême) : si on meurt, on ne peut plus revenir jouer normalement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minecraft",
+    "verif": [
+      "Hardcore"
+    ]
+  },
+  {
+    "id": "jv-3-0079",
+    "theme": "jeux-video",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Dans le jeu Pac-Man, le fantôme rouge s'appelle Pinky.",
+    "reponse": false,
+    "explication": "Le rouge s'appelle Blinky ; Pinky est le fantôme rose.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "verif": [
+      "Blinky",
+      "Pinky"
+    ]
   }
 ]

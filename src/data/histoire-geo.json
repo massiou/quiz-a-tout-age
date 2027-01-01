@@ -13758,5 +13758,1150 @@
       "PAIGC",
       "1973"
     ]
+  },
+  {
+    "id": "geo-1-0061",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans ce pays en forme de botte, quel plat rond est né ?",
+    "image": "🇮🇹",
+    "choix": [
+      "La pizza",
+      "La crêpe",
+      "Le couscous"
+    ],
+    "reponse": 0,
+    "explication": "La pizza moderne vient de la ville de Naples.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pizza",
+    "verif": [
+      "Naples"
+    ]
+  },
+  {
+    "id": "geo-1-0062",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "En quoi est faite la tour Eiffel, à Paris ?",
+    "image": "🗼",
+    "choix": [
+      "En bois",
+      "En fer",
+      "En verre"
+    ],
+    "reponse": 1,
+    "explication": "Elle est faite de milliers de pièces de fer assemblées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+    "verif": [
+      "fer"
+    ]
+  },
+  {
+    "id": "geo-1-0063",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait-on pour arriver en haut de cette montagne ?",
+    "image": "🏔️",
+    "choix": [
+      "On nage",
+      "On creuse",
+      "On grimpe"
+    ],
+    "reponse": 2,
+    "explication": "En haut, il fait plus froid et il y a souvent de la neige.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "geo-1-0064",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle ce lieu où il ne pleut presque jamais ?",
+    "image": "🏜️",
+    "choix": [
+      "Un désert",
+      "Une forêt",
+      "Un lac"
+    ],
+    "reponse": 0,
+    "explication": "Il peut y faire très chaud le jour et froid la nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert",
+    "verif": [
+      "précipitations"
+    ]
+  },
+  {
+    "id": "geo-1-0065",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Par où sort la lave d'un volcan ?",
+    "choix": [
+      "Par une porte",
+      "Par le cratère",
+      "Par une cheminée de maison"
+    ],
+    "reponse": 1,
+    "explication": "Le cratère est le grand trou en haut du volcan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Volcan",
+    "verif": [
+      "cratère"
+    ]
+  },
+  {
+    "id": "geo-1-0066",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi sert cet objet ?",
+    "image": "🧭",
+    "choix": [
+      "À compter",
+      "À manger la soupe",
+      "À trouver son chemin"
+    ],
+    "reponse": 2,
+    "explication": "L'aiguille de la boussole montre le nord.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boussole",
+    "verif": [
+      "nord"
+    ]
+  },
+  {
+    "id": "geo-1-0067",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle cette boule qui représente la Terre ?",
+    "image": "🌍",
+    "choix": [
+      "Un globe",
+      "Un ballon",
+      "Une orange"
+    ],
+    "reponse": 0,
+    "explication": "On y voit les mers en bleu et les pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Globe_terrestre",
+    "verif": [
+      "Terre"
+    ]
+  },
+  {
+    "id": "geo-1-0068",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui vivait dans un château et portait une belle robe et une couronne ?",
+    "choix": [
+      "La maîtresse",
+      "La reine",
+      "La factrice"
+    ],
+    "reponse": 1,
+    "explication": "La femme du roi est la reine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Reine",
+    "verif": [
+      "roi"
+    ]
+  },
+  {
+    "id": "geo-1-0069",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel grand animal poilu les hommes préhistoriques chassaient-ils ?",
+    "choix": [
+      "Le chat",
+      "La girafe",
+      "Le mammouth"
+    ],
+    "reponse": 2,
+    "explication": "Il ressemblait à un éléphant couvert de longs poils.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mammouth",
+    "verif": [
+      "éléphant"
+    ]
+  },
+  {
+    "id": "geo-1-0070",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où dormaient parfois les hommes préhistoriques ?",
+    "choix": [
+      "À l'entrée des grottes",
+      "Dans des hôtels",
+      "Dans des avions"
+    ],
+    "reponse": 0,
+    "explication": "Ils fabriquaient aussi des tentes avec des peaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pr%C3%A9histoire",
+    "verif": [
+      "grotte"
+    ]
+  },
+  {
+    "id": "geo-1-0071",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le pont qui se lève à l'entrée du château fort ?",
+    "choix": [
+      "Le pont suspendu",
+      "Le pont-levis",
+      "Le tunnel"
+    ],
+    "reponse": 1,
+    "explication": "On le relevait pour empêcher les ennemis d'entrer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pont-levis",
+    "verif": [
+      "château"
+    ]
+  },
+  {
+    "id": "geo-1-0072",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que cherchaient les pirates ?",
+    "choix": [
+      "Des champignons",
+      "Des papillons",
+      "Des trésors"
+    ],
+    "reponse": 2,
+    "explication": "Ils attaquaient les bateaux pour voler leur cargaison.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piraterie",
+    "verif": [
+      "navires"
+    ]
+  },
+  {
+    "id": "geo-1-0073",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel pays porte-t-on traditionnellement un kimono et mange-t-on des sushis ?",
+    "choix": [
+      "Au Japon",
+      "En Espagne",
+      "Au Canada"
+    ],
+    "reponse": 0,
+    "explication": "Le Japon est fait de milliers d'îles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kimono",
+    "verif": [
+      "Japon"
+    ]
+  },
+  {
+    "id": "geo-1-0074",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel pays d'Asie a construit une très longue muraille ?",
+    "choix": [
+      "La France",
+      "La Chine",
+      "Le Mexique"
+    ],
+    "reponse": 1,
+    "explication": "Elle mesure des milliers de kilomètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+    "verif": [
+      "Chine"
+    ]
+  },
+  {
+    "id": "geo-1-0075",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mettait un cavalier sur le dos du cheval pour s'asseoir ?",
+    "choix": [
+      "Un coussin gonflable",
+      "Une chaise de bureau",
+      "Une selle"
+    ],
+    "reponse": 2,
+    "explication": "La selle évite de glisser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Selle_(%C3%A9quitation)",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "geo-1-0076",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'endroit où les avions décollent ?",
+    "choix": [
+      "L'aéroport",
+      "La gare",
+      "Le port"
+    ],
+    "reponse": 0,
+    "explication": "Les trains partent de la gare et les bateaux du port.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/A%C3%A9roport",
+    "verif": [
+      "avions"
+    ]
+  },
+  {
+    "id": "geo-1-0077",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où s'arrêtent les bateaux pour débarquer ?",
+    "choix": [
+      "Dans une gare",
+      "Dans un port",
+      "Dans un garage"
+    ],
+    "reponse": 1,
+    "explication": "Le phare aide les bateaux à trouver leur chemin la nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Port",
+    "verif": [
+      "bateaux"
+    ]
+  },
+  {
+    "id": "geo-1-0078",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi sert un phare au bord de la mer ?",
+    "choix": [
+      "À chauffer l'eau",
+      "À attraper des poissons",
+      "À guider les bateaux"
+    ],
+    "reponse": 2,
+    "explication": "Sa lumière se voit de très loin dans la nuit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phare",
+    "verif": [
+      "navires"
+    ]
+  },
+  {
+    "id": "geo-1-0079",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Un fleuve va jusqu'à la mer.",
+    "reponse": true,
+    "explication": "Une rivière, elle, rejoint souvent un fleuve.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fleuve",
+    "verif": [
+      "mer"
+    ]
+  },
+  {
+    "id": "geo-1-0080",
+    "theme": "histoire-geo",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au Moyen Âge, on se déplaçait en voiture.",
+    "reponse": false,
+    "explication": "Il n'y avait pas de moteur : on allait à pied, à cheval ou en charrette.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "geo-2-0057",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Sur quel continent se trouve le Kenya, connu pour ses lions et ses éléphants ?",
+    "choix": [
+      "L'Asie",
+      "L'Europe",
+      "L'Afrique"
+    ],
+    "reponse": 2,
+    "explication": "Sa capitale s'appelle Nairobi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kenya",
+    "verif": [
+      "Afrique"
+    ]
+  },
+  {
+    "id": "geo-2-0058",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel pays est née la paella, un plat de riz ?",
+    "choix": [
+      "En Espagne",
+      "En Allemagne",
+      "Au Japon"
+    ],
+    "reponse": 0,
+    "explication": "Elle vient de la région de Valence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paella",
+    "verif": [
+      "Valence"
+    ]
+  },
+  {
+    "id": "geo-2-0059",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle feuille d'arbre voit-on sur le drapeau du Canada ?",
+    "choix": [
+      "Une feuille de chêne",
+      "Une feuille d'érable",
+      "Une feuille de palmier"
+    ],
+    "reponse": 1,
+    "explication": "Elle est rouge, comme les érables en automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Canada",
+    "verif": [
+      "érable"
+    ]
+  },
+  {
+    "id": "geo-2-0060",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal porte les voyageurs et leurs bagages dans le Sahara ?",
+    "choix": [
+      "Le lion",
+      "Le mouton",
+      "Le dromadaire"
+    ],
+    "reponse": 2,
+    "explication": "Il peut marcher plusieurs jours sans boire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dromadaire",
+    "verif": [
+      "Sahara"
+    ]
+  },
+  {
+    "id": "geo-2-0061",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le plus petit continent ?",
+    "choix": [
+      "L'Océanie",
+      "L'Asie",
+      "L'Afrique"
+    ],
+    "reponse": 0,
+    "explication": "L'Australie en est le plus grand pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oc%C3%A9anie",
+    "verif": [
+      "petit"
+    ]
+  },
+  {
+    "id": "geo-2-0062",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel océan se trouve l'île de Tahiti ?",
+    "choix": [
+      "L'océan Atlantique",
+      "L'océan Pacifique",
+      "L'océan Indien"
+    ],
+    "reponse": 1,
+    "explication": "Tahiti fait partie de la Polynésie française.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tahiti",
+    "verif": [
+      "Pacifique"
+    ]
+  },
+  {
+    "id": "geo-2-0063",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve la place Rouge, avec sa basilique aux bulbes colorés ?",
+    "choix": [
+      "En Italie",
+      "En Égypte",
+      "En Russie"
+    ],
+    "reponse": 2,
+    "explication": "Elle se trouve à Moscou, près du Kremlin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Place_Rouge",
+    "verif": [
+      "Moscou"
+    ]
+  },
+  {
+    "id": "geo-2-0064",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui vit au Vatican, à Rome ?",
+    "choix": [
+      "Le pape",
+      "Le roi d'Italie",
+      "Le président français"
+    ],
+    "reponse": 0,
+    "explication": "Le Vatican est un tout petit pays entouré par la ville de Rome.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vatican",
+    "verif": [
+      "pape"
+    ]
+  },
+  {
+    "id": "geo-2-0065",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel navigateur est arrivé en Amérique en 1492 ?",
+    "choix": [
+      "Jacques Cartier",
+      "Christophe Colomb",
+      "Marco Polo"
+    ],
+    "reponse": 1,
+    "explication": "Il avait trois bateaux, dont la Santa María.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+    "verif": [
+      "1492"
+    ]
+  },
+  {
+    "id": "geo-2-0066",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "À quoi servait le donjon d'un château fort ?",
+    "choix": [
+      "À garder les vaches",
+      "À faire du pain",
+      "À se défendre et à loger le seigneur"
+    ],
+    "reponse": 2,
+    "explication": "C'était la tour la plus haute et la plus solide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Donjon",
+    "verif": [
+      "seigneur"
+    ]
+  },
+  {
+    "id": "geo-2-0067",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelait le jeune homme qui aidait un chevalier avant de le devenir à son tour ?",
+    "choix": [
+      "L'écuyer",
+      "Le mousse",
+      "Le meunier"
+    ],
+    "reponse": 0,
+    "explication": "Il s'occupait des armes et des chevaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chevalerie",
+    "verif": [
+      "écuyer"
+    ]
+  },
+  {
+    "id": "geo-2-0068",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on le combat amical à cheval, avec une lance, entre deux chevaliers ?",
+    "choix": [
+      "La course",
+      "La joute",
+      "La chasse"
+    ],
+    "reponse": 1,
+    "explication": "Le but était de faire tomber l'autre de son cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Joute_%C3%A9questre",
+    "verif": [
+      "lance"
+    ]
+  },
+  {
+    "id": "geo-2-0069",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Sur quoi les Égyptiens de l'Antiquité écrivaient-ils leurs textes ?",
+    "choix": [
+      "Sur du plastique",
+      "Sur un écran",
+      "Sur du papyrus"
+    ],
+    "reponse": 2,
+    "explication": "Le papyrus est une plante qui pousse au bord du Nil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Papyrus_(papier)",
+    "verif": [
+      "Nil"
+    ]
+  },
+  {
+    "id": "geo-2-0070",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal dangereux vivait dans le Nil au temps des pharaons ?",
+    "choix": [
+      "Le crocodile",
+      "Le requin",
+      "L'ours"
+    ],
+    "reponse": 0,
+    "explication": "Les Égyptiens avaient même un dieu à tête de crocodile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crocodile_du_Nil",
+    "verif": [
+      "Égypt"
+    ]
+  },
+  {
+    "id": "geo-2-0071",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle viande les Gaulois mangeaient-ils souvent, bien plus que du sanglier ?",
+    "choix": [
+      "Du mammouth",
+      "Du porc",
+      "Du kangourou"
+    ],
+    "reponse": 1,
+    "explication": "Les sangliers d'Obélix sont surtout une invention de la bande dessinée !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaulois_(peuples)",
+    "verif": [
+      "porc"
+    ]
+  },
+  {
+    "id": "geo-2-0072",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle ville d'Alsace est célèbre pour son grand marché de Noël ?",
+    "choix": [
+      "Nice",
+      "Bordeaux",
+      "Strasbourg"
+    ],
+    "reponse": 2,
+    "explication": "On y installe un immense sapin sur la place Kléber.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/March%C3%A9_de_No%C3%ABl",
+    "verif": [
+      "Strasbourg"
+    ]
+  },
+  {
+    "id": "geo-2-0073",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel monument de Paris Napoléon a-t-il fait construire en haut des Champs-Élysées ?",
+    "choix": [
+      "L'Arc de triomphe",
+      "La tour Eiffel",
+      "Le Sacré-Cœur"
+    ],
+    "reponse": 0,
+    "explication": "Sous l'arche brûle la flamme du Soldat inconnu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l'%C3%89toile",
+    "verif": [
+      "Napoléon"
+    ]
+  },
+  {
+    "id": "geo-2-0074",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la célèbre cathédrale de Paris, rouverte en 2024 ?",
+    "choix": [
+      "Le Panthéon",
+      "Notre-Dame",
+      "Le Louvre"
+    ],
+    "reponse": 1,
+    "explication": "Elle avait été abîmée par un incendie en 2019.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+    "verif": [
+      "2019"
+    ]
+  },
+  {
+    "id": "geo-2-0075",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle ville italienne se trouve une tour penchée ?",
+    "choix": [
+      "Rome",
+      "Venise",
+      "Pise"
+    ],
+    "reponse": 2,
+    "explication": "Elle penche parce que le sol est trop mou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_de_Pise",
+    "verif": [
+      "Pise"
+    ]
+  },
+  {
+    "id": "geo-2-0076",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quelle ville d'Italie circule-t-on en gondole ?",
+    "choix": [
+      "Venise",
+      "Milan",
+      "Naples"
+    ],
+    "reponse": 0,
+    "explication": "Elle est construite sur plus de cent petites îles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Venise",
+    "verif": [
+      "gondole"
+    ]
+  },
+  {
+    "id": "geo-2-0077",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre, à égale distance des deux pôles ?",
+    "choix": [
+      "Le méridien",
+      "L'équateur",
+      "L'horizon"
+    ],
+    "reponse": 1,
+    "explication": "Il y fait chaud toute l'année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89quateur_terrestre",
+    "verif": [
+      "hémisphère"
+    ]
+  },
+  {
+    "id": "geo-2-0078",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel peuple du Mexique mangeait déjà du chocolat, sous forme de boisson ?",
+    "choix": [
+      "Les Vikings",
+      "Les Romains",
+      "Les Aztèques"
+    ],
+    "reponse": 2,
+    "explication": "Ils utilisaient même les fèves de cacao comme monnaie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Azt%C3%A8ques",
+    "verif": [
+      "cacao"
+    ]
+  },
+  {
+    "id": "geo-2-0079",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les Vikings venaient de Scandinavie.",
+    "reponse": true,
+    "explication": "Ce sont aujourd'hui la Norvège, la Suède et le Danemark.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vikings",
+    "verif": [
+      "Scandinavie"
+    ]
+  },
+  {
+    "id": "geo-2-0080",
+    "theme": "histoire-geo",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La tour Eiffel a été construite au Moyen Âge.",
+    "reponse": false,
+    "explication": "Elle date de 1889, pour l'Exposition universelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+    "verif": [
+      "1889"
+    ]
+  },
+  {
+    "id": "geo-3-0064",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Pologne ?",
+    "choix": [
+      "Prague",
+      "Budapest",
+      "Cracovie",
+      "Varsovie"
+    ],
+    "reponse": 3,
+    "explication": "Cracovie a été la capitale avant elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Varsovie",
+    "verif": [
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-3-0065",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle est la capitale de la Suède ?",
+    "choix": [
+      "Stockholm",
+      "Oslo",
+      "Copenhague",
+      "Helsinki"
+    ],
+    "reponse": 0,
+    "explication": "C'est là que sont remis la plupart des prix Nobel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stockholm",
+    "verif": [
+      "capitale"
+    ]
+  },
+  {
+    "id": "geo-3-0066",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle langue parle-t-on au Brésil ?",
+    "choix": [
+      "L'espagnol",
+      "Le portugais",
+      "L'anglais",
+      "Le français"
+    ],
+    "reponse": 1,
+    "explication": "Le Brésil a longtemps été une colonie du Portugal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Br%C3%A9sil",
+    "verif": [
+      "portugais"
+    ]
+  },
+  {
+    "id": "geo-3-0067",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les premiers habitants de l'Australie ?",
+    "choix": [
+      "Les Maoris",
+      "Les Incas",
+      "Les Aborigènes",
+      "Les Inuits"
+    ],
+    "reponse": 2,
+    "explication": "Ils y vivent depuis plus de 40 000 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aborig%C3%A8nes_d'Australie",
+    "verif": [
+      "Aborigènes"
+    ]
+  },
+  {
+    "id": "geo-3-0068",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel fleuve d'Amérique du Sud transporte le plus d'eau au monde ?",
+    "choix": [
+      "Le Nil",
+      "Le Mississippi",
+      "Le Danube",
+      "L'Amazone"
+    ],
+    "reponse": 3,
+    "explication": "Il traverse la plus grande forêt tropicale de la planète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)",
+    "verif": [
+      "débit"
+    ]
+  },
+  {
+    "id": "geo-3-0069",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la période où l'on a inventé l'agriculture et le polissage de la pierre ?",
+    "choix": [
+      "Le Néolithique",
+      "Le Paléolithique",
+      "L'Antiquité",
+      "La Renaissance"
+    ],
+    "reponse": 0,
+    "explication": "Les humains se sont alors installés dans des villages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9olithique",
+    "verif": [
+      "agriculture"
+    ]
+  },
+  {
+    "id": "geo-3-0070",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel général romain a conquis la Gaule ?",
+    "choix": [
+      "Auguste",
+      "Jules César",
+      "Néron",
+      "Hannibal"
+    ],
+    "reponse": 1,
+    "explication": "Il a raconté la guerre dans un livre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar",
+    "verif": [
+      "Gaule"
+    ]
+  },
+  {
+    "id": "geo-3-0071",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel prince normand est devenu roi d'Angleterre en 1066 ?",
+    "choix": [
+      "Richard Cœur de Lion",
+      "Hugues Capet",
+      "Guillaume le Conquérant",
+      "Charles Martel"
+    ],
+    "reponse": 2,
+    "explication": "La tapisserie de Bayeux raconte sa victoire à Hastings.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guillaume_le_Conqu%C3%A9rant",
+    "verif": [
+      "Hastings"
+    ]
+  },
+  {
+    "id": "geo-3-0072",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel événement du 14 juillet 1789 marque la Révolution française ?",
+    "choix": [
+      "Le sacre de Napoléon",
+      "La bataille de Waterloo",
+      "L'exécution de Louis XVI",
+      "La prise de la Bastille"
+    ],
+    "reponse": 3,
+    "explication": "La Bastille était une prison royale à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille",
+    "verif": [
+      "14 juillet 1789"
+    ]
+  },
+  {
+    "id": "geo-3-0073",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "En quelle année les femmes ont-elles obtenu le droit de vote en France ?",
+    "choix": [
+      "1944",
+      "1789",
+      "1900",
+      "1981"
+    ],
+    "reponse": 0,
+    "explication": "Elles ont voté pour la première fois en avril 1945.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes",
+    "verif": [
+      "1944"
+    ]
+  },
+  {
+    "id": "geo-3-0074",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel général a lancé un appel à la radio de Londres le 18 juin 1940 ?",
+    "choix": [
+      "Philippe Pétain",
+      "Charles de Gaulle",
+      "Napoléon",
+      "Ferdinand Foch"
+    ],
+    "reponse": 1,
+    "explication": "Il est plus tard devenu président de la République.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin",
+    "verif": [
+      "Gaulle"
+    ]
+  },
+  {
+    "id": "geo-3-0075",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quelle forêt l'armistice de la Première Guerre mondiale a-t-il été signé, dans un wagon ?",
+    "choix": [
+      "La forêt de Brocéliande",
+      "La forêt des Landes",
+      "La forêt de Compiègne",
+      "La forêt de Fontainebleau"
+    ],
+    "reponse": 2,
+    "explication": "C'était le 11 novembre 1918, un jour encore célébré chaque année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Armistice_de_1918",
+    "verif": [
+      "Compiègne",
+      "wagon"
+    ]
+  },
+  {
+    "id": "geo-3-0076",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment surnommait-on les soldats français de la Première Guerre mondiale ?",
+    "choix": [
+      "Les grognards",
+      "Les mousquetaires",
+      "Les légionnaires",
+      "Les poilus"
+    ],
+    "reponse": 3,
+    "explication": "Dans les tranchées, ils ne pouvaient pas toujours se raser.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poilu",
+    "verif": [
+      "soldats"
+    ]
+  },
+  {
+    "id": "geo-3-0077",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelle ligne imaginaire passe par Greenwich, près de Londres ?",
+    "choix": [
+      "Le méridien d'origine",
+      "L'équateur",
+      "Le tropique du Cancer",
+      "Le cercle polaire"
+    ],
+    "reponse": 0,
+    "explication": "À partir d'elle, on compte la longitude.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9ridien_de_Greenwich",
+    "verif": [
+      "longitude"
+    ]
+  },
+  {
+    "id": "geo-3-0078",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle l'endroit où un fleuve commence ?",
+    "choix": [
+      "L'embouchure",
+      "La source",
+      "L'affluent",
+      "Le delta"
+    ],
+    "reponse": 1,
+    "explication": "L'embouchure est l'endroit où il se jette dans la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Source_(hydrologie)",
+    "verif": [
+      "eau"
+    ]
+  },
+  {
+    "id": "geo-3-0079",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "vf",
+    "question": "L'Alaska fait partie des États-Unis.",
+    "reponse": true,
+    "explication": "Les États-Unis l'ont acheté à la Russie en 1867.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alaska",
+    "verif": [
+      "1867"
+    ]
+  },
+  {
+    "id": "geo-3-0080",
+    "theme": "histoire-geo",
+    "niveau": 3,
+    "type": "vf",
+    "question": "La Grande Muraille de Chine a été construite en une seule année.",
+    "reponse": false,
+    "explication": "Elle a été bâtie et rebâtie pendant plus de mille ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+    "verif": [
+      "siècle"
+    ]
   }
 ]

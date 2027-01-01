@@ -13847,5 +13847,102 @@
     "explication": "On place deux séparations parmi 12 positions : 12 × 11 / 2 = 66.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-1-0079",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que manque-t-il à la suite : 5, 4, 3, 2, … ?",
+    "choix": [
+      "1",
+      "6",
+      "9"
+    ],
+    "reponse": 0,
+    "explication": "C'est le compte à rebours d'une fusée !",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0080",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de coccinelles ?",
+    "image": "🐞🐞🐞🐞🐞🐞",
+    "choix": [
+      "5",
+      "6",
+      "7"
+    ],
+    "reponse": 1,
+    "explication": "On compte : 1, 2, 3, 4, 5, 6.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0077",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 30 + 40 ?",
+    "choix": [
+      "60",
+      "70",
+      "80"
+    ],
+    "reponse": 1,
+    "explication": "3 dizaines et 4 dizaines font 7 dizaines.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0078",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 5 × 7 ?",
+    "choix": [
+      "30",
+      "40",
+      "35"
+    ],
+    "reponse": 2,
+    "explication": "Dans la table de 5, les résultats finissent par 0 ou 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0079",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Lou a 24 images. Elle en donne la moitié à son frère. Combien en donne-t-elle ?",
+    "choix": [
+      "12",
+      "10",
+      "20"
+    ],
+    "reponse": 0,
+    "explication": "12 + 12 = 24.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0080",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Un film commence à 14 h et dure 2 heures. À quelle heure finit-il ?",
+    "choix": [
+      "À 12 h",
+      "À 16 h",
+      "À 18 h"
+    ],
+    "reponse": 1,
+    "explication": "14 + 2 = 16.",
+    "valide": true,
+    "source": "calcul"
   }
 ]
