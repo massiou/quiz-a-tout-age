@@ -13280,5 +13280,483 @@
       "Manama",
       "archipel"
     ]
+  },
+  {
+    "id": "geo-5-0418",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 371 av. J.-C., quelle cité grecque bat Sparte à la bataille de Leuctres, grâce à la tactique d'Épaminondas ?",
+    "choix": [
+      "Thèbes",
+      "Athènes",
+      "Corinthe",
+      "Argos"
+    ],
+    "reponse": 0,
+    "explication": "Épaminondas renforça son aile gauche sur cinquante rangs de profondeur, ce qui mit fin à la domination spartiate.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Leuctres",
+    "verif": [
+      "Épaminondas",
+      "thébain"
+    ]
+  },
+  {
+    "id": "geo-5-0419",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roi de France, prisonnier des Anglais, vit sa libération réglée par le traité de Brétigny en 1360 ?",
+    "choix": [
+      "Charles V",
+      "Philippe VI",
+      "Charles VI",
+      "Jean II le Bon"
+    ],
+    "reponse": 3,
+    "explication": "La rançon fut fixée à trois millions d'écus. C'est à cette occasion que l'on frappa le premier franc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Br%C3%A9tigny",
+    "verif": [
+      "Jean le Bon",
+      "rançon"
+    ]
+  },
+  {
+    "id": "geo-5-0420",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Par le traité de Paris de 1898, quel archipel d'Asie l'Espagne céda-t-elle aux États-Unis ?",
+    "choix": [
+      "Les îles Ryūkyū",
+      "Les Philippines",
+      "Les Moluques",
+      "Les Maldives"
+    ],
+    "reponse": 1,
+    "explication": "L'Espagne perdit aussi Cuba, Porto Rico et Guam après sa défaite de la même année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Paris_(1898)",
+    "verif": [
+      "Philippines",
+      "Guam"
+    ]
+  },
+  {
+    "id": "geo-5-0421",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef de guerre, d'origine modeste, acheva l'unification du Japon après Oda Nobunaga, en 1590 ?",
+    "choix": [
+      "Date Masamune",
+      "Toyotomi Hideyoshi",
+      "Minamoto no Yoritomo",
+      "Takeda Shingen"
+    ],
+    "reponse": 1,
+    "explication": "Fils d'un simple soldat paysan, il fit bâtir le château d'Osaka. Tokugawa Ieyasu prit le pouvoir après lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+    "verif": [
+      "Osaka",
+      "1590"
+    ]
+  },
+  {
+    "id": "geo-5-0422",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle dynastie chinoise Kubilaï Khan, petit-fils de Gengis Khan, fonda-t-il en 1271 ?",
+    "choix": [
+      "Les Ming",
+      "Les Yuan",
+      "Les Tang",
+      "Les Song"
+    ],
+    "reponse": 1,
+    "explication": "Il installa sa capitale à Khanbalik, l'actuelle Pékin, où Marco Polo dit l'avoir rencontré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kubilai_Khan",
+    "verif": [
+      "Yuan",
+      "1271"
+    ]
+  },
+  {
+    "id": "geo-5-0423",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Autour de quel lac de l'actuelle Turquie se développa le royaume d'Urartu, rival de l'Assyrie ?",
+    "choix": [
+      "Le lac d'Ourmia",
+      "Le lac de Van",
+      "Le lac Sevan",
+      "Le lac Tuz"
+    ],
+    "reponse": 1,
+    "explication": "Sa capitale, Tushpa, se trouvait sur la rive est du lac. Le nom « Ararat » vient d'Urartu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Urartu",
+    "verif": [
+      "lac de Van",
+      "Tushpa"
+    ]
+  },
+  {
+    "id": "geo-5-0424",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef de la première croisade gouverna Jérusalem en 1099, mais refusa le titre de roi ?",
+    "choix": [
+      "Bohémond de Tarente",
+      "Godefroy de Bouillon",
+      "Hugues de Vermandois",
+      "Raymond de Saint-Gilles"
+    ],
+    "reponse": 1,
+    "explication": "Il prit le titre d'avoué du Saint-Sépulcre. Son frère Baudouin fut, lui, couronné roi en 1100.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Godefroy_de_Bouillon",
+    "verif": [
+      "avoué",
+      "Saint-Sépulcre"
+    ]
+  },
+  {
+    "id": "geo-5-0425",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle fonction occupait Étienne Marcel, chef de la révolte parisienne de 1358 ?",
+    "choix": [
+      "Prévôt des marchands",
+      "Archevêque de Paris",
+      "Connétable de France",
+      "Capitaine de la Bastille"
+    ],
+    "reponse": 0,
+    "explication": "Ce riche drapier tenta d'imposer une monarchie contrôlée par les états généraux au futur Charles V.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tienne_Marcel",
+    "verif": [
+      "prévôt des marchands",
+      "1358"
+    ]
+  },
+  {
+    "id": "geo-5-0426",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dirigeant proclama l'indépendance de l'Indonésie le 17 août 1945 et en fut le premier président ?",
+    "choix": [
+      "Norodom Sihanouk",
+      "Soekarno",
+      "Hô Chi Minh",
+      "Soeharto"
+    ],
+    "reponse": 1,
+    "explication": "Mohammad Hatta, qui proclama l'indépendance avec lui, devint vice-président. Les Pays-Bas ne reconnurent le nouvel État qu'à la fin de 1949.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Soekarno",
+    "verif": [
+      "1945",
+      "premier président",
+      "Hatta"
+    ]
+  },
+  {
+    "id": "geo-5-0427",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel ministre allemand signa à Moscou le pacte germano-soviétique du 23 août 1939 ?",
+    "choix": [
+      "Hermann Göring",
+      "Joachim von Ribbentrop",
+      "Franz von Papen",
+      "Konstantin von Neurath"
+    ],
+    "reponse": 1,
+    "explication": "Viatcheslav Molotov signa pour l'URSS. Un protocole secret partageait l'Europe de l'Est en zones d'influence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pacte_germano-sovi%C3%A9tique",
+    "verif": [
+      "Ribbentrop",
+      "Molotov"
+    ]
+  },
+  {
+    "id": "geo-5-0428",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain possédait à titre personnel l'État indépendant du Congo, de 1885 à 1908 ?",
+    "choix": [
+      "Guillaume II d'Allemagne",
+      "Léopold II de Belgique",
+      "Victoria du Royaume-Uni",
+      "Charles Ier de Portugal"
+    ],
+    "reponse": 1,
+    "explication": "Après un scandale international sur les conditions du travail forcé, il dut céder ce territoire à la Belgique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tat_ind%C3%A9pendant_du_Congo",
+    "verif": [
+      "Léopold II",
+      "1908"
+    ]
+  },
+  {
+    "id": "geo-5-0429",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays des Petites Antilles Castries est-elle la capitale ?",
+    "choix": [
+      "La Grenade",
+      "La Dominique",
+      "Sainte-Lucie",
+      "La Barbade"
+    ],
+    "reponse": 2,
+    "explication": "La ville porte le nom d'un ministre de la Marine de Louis XVI, le marquis de Castries.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Castries_(Sainte-Lucie)",
+    "verif": [
+      "Sainte-Lucie",
+      "marquis de Castries"
+    ]
+  },
+  {
+    "id": "geo-5-0430",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Mbabane est la capitale administrative d'un petit royaume d'Afrique australe. Lequel ?",
+    "choix": [
+      "L'Eswatini",
+      "Le Lesotho",
+      "Le Malawi",
+      "Le Botswana"
+    ],
+    "reponse": 0,
+    "explication": "Le pays s'appelait Swaziland jusqu'en 2018. Le parlement se trouve à Lobamba.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mbabane",
+    "verif": [
+      "Eswatini"
+    ]
+  },
+  {
+    "id": "geo-5-0431",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Entre quelles terres se trouve le détroit de Davis ?",
+    "choix": [
+      "Terre-Neuve et le Labrador",
+      "L'Alaska et la Sibérie",
+      "Le Groenland et l'île de Baffin",
+      "L'Islande et l'Écosse"
+    ],
+    "reponse": 2,
+    "explication": "Il porte le nom du navigateur anglais John Davis, qui cherchait le passage du Nord-Ouest à la fin du XVIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Davis",
+    "verif": [
+      "Groenland",
+      "Baffin",
+      "John Davis"
+    ]
+  },
+  {
+    "id": "geo-5-0432",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel océan se trouve Clipperton, un atoll français inhabité ?",
+    "choix": [
+      "L'océan Austral",
+      "L'océan Atlantique",
+      "L'océan Pacifique",
+      "L'océan Indien"
+    ],
+    "reponse": 2,
+    "explication": "Il se trouve à plus de 1 000 km des côtes du Mexique, qui en a longtemps disputé la possession à la France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_Clipperton",
+    "verif": [
+      "Pacifique",
+      "Mexique"
+    ]
+  },
+  {
+    "id": "geo-5-0433",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île russe de l'Arctique ont vécu les derniers mammouths laineux, il y a environ 4 000 ans ?",
+    "choix": [
+      "L'île d'Olkhon",
+      "L'île Wrangel",
+      "L'île de Sakhaline",
+      "L'île de Kotelny"
+    ],
+    "reponse": 1,
+    "explication": "Les pyramides de Gizeh étaient déjà construites quand ces mammouths ont disparu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_Wrangel",
+    "verif": [
+      "mammouths"
+    ]
+  },
+  {
+    "id": "geo-5-0434",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel sommet de la sierra Nevada espagnole, à 3 479 m environ, est le point culminant de la péninsule Ibérique ?",
+    "reponse": "Mulhacén",
+    "variantes": [
+      "Le Mulhacén",
+      "Mulhacen",
+      "Le Mulhacen"
+    ],
+    "explication": "Il porte le nom d'un émir de Grenade du XVe siècle, Moulay Hassan. Le Teide, aux Canaries, est plus haut, mais hors de la péninsule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "verif": [
+      "sierra Nevada",
+      "péninsule"
+    ]
+  },
+  {
+    "id": "geo-5-0435",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité présente le lac Balkhach, au Kazakhstan ?",
+    "choix": [
+      "Il est entièrement couvert de glace toute l'année",
+      "Il change de sens d'écoulement chaque mois",
+      "Une moitié est d'eau douce, l'autre est salée",
+      "Il se trouve sous le niveau de la mer Morte"
+    ],
+    "reponse": 2,
+    "explication": "Un détroit sépare l'ouest, alimenté par la rivière Ili, de l'est, plus salé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lac_Balkhach",
+    "verif": [
+      "douce",
+      "salée",
+      "Ili"
+    ]
+  },
+  {
+    "id": "geo-5-0436",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Tage est le plus long fleuve de la péninsule Ibérique.",
+    "reponse": true,
+    "explication": "Il parcourt environ 1 000 km, arrose Tolède et se jette dans l'Atlantique à Lisbonne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tage",
+    "verif": [
+      "plus long fleuve",
+      "Tolède"
+    ]
+  },
+  {
+    "id": "geo-5-0437",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région de Chine s'étend le désert du Taklamakan ?",
+    "choix": [
+      "Le Heilongjiang",
+      "Le Yunnan",
+      "Le Xinjiang",
+      "Le Guangdong"
+    ],
+    "reponse": 2,
+    "explication": "La route de la soie contournait ce désert par le nord et par le sud, d'oasis en oasis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_du_Taklamakan",
+    "verif": [
+      "Xinjiang",
+      "soie"
+    ]
+  },
+  {
+    "id": "geo-5-0438",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À la frontière de quels pays se trouve Baarle, localité dont le territoire est découpé en une trentaine d'enclaves ?",
+    "choix": [
+      "La France et le Luxembourg",
+      "La Suisse et l'Autriche",
+      "La Belgique et les Pays-Bas",
+      "L'Allemagne et le Danemark"
+    ],
+    "reponse": 2,
+    "explication": "Certaines maisons sont coupées en deux par la frontière : la porte d'entrée détermine le pays où l'on paie ses impôts.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baerle-Duc",
+    "verif": [
+      "Pays-Bas",
+      "enclaves"
+    ]
+  },
+  {
+    "id": "geo-5-0439",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dirigeant égyptien nationalisa le canal de Suez en juillet 1956 ?",
+    "choix": [
+      "Farouk Ier",
+      "Mohammed Naguib",
+      "Gamal Abdel Nasser",
+      "Anouar el-Sadate"
+    ],
+    "reponse": 2,
+    "explication": "L'intervention de la France, du Royaume-Uni et d'Israël s'arrêta sous la pression des États-Unis et de l'URSS.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez",
+    "verif": [
+      "Nasser",
+      "1956"
+    ]
+  },
+  {
+    "id": "geo-5-0440",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chef indépendantiste, assassiné en 1973, mena la lutte de la Guinée-Bissau et du Cap-Vert contre le Portugal ?",
+    "choix": [
+      "Agostinho Neto",
+      "Samora Machel",
+      "Patrice Lumumba",
+      "Amílcar Cabral"
+    ],
+    "reponse": 3,
+    "explication": "Ingénieur agronome, il avait fondé le PAIGC en 1956. L'aéroport de l'île de Sal porte son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Am%C3%ADlcar_Cabral",
+    "verif": [
+      "agronome",
+      "PAIGC",
+      "1973"
+    ]
   }
 ]

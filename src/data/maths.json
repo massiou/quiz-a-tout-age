@@ -13431,5 +13431,421 @@
       "1873",
       "transcendance"
     ]
+  },
+  {
+    "id": "math-5-0423",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que dit, en trois dimensions, le « théorème du sandwich au jambon » ?",
+    "choix": [
+      "Deux solides de même surface ont toujours le même volume",
+      "Un seul plan peut couper trois solides quelconques en deux parts de même volume",
+      "Trois sphères de même rayon peuvent toujours être empilées sans vide",
+      "Tout solide peut être découpé en cubes identiques"
+    ],
+    "reponse": 1,
+    "explication": "Les deux tranches de pain et le jambon peuvent donc être partagés équitablement d'un seul coup de couteau, où qu'ils soient posés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_du_sandwich_au_jambon",
+    "verif": [
+      "plan",
+      "volume"
+    ]
+  },
+  {
+    "id": "math-5-0424",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le jeu de Nim, où l'on retire des objets dans plusieurs tas, sur quelle écriture des nombres repose la stratégie gagnante ?",
+    "choix": [
+      "L'écriture en chiffres romains",
+      "L'écriture en base 12",
+      "La décomposition en nombres premiers",
+      "L'écriture binaire"
+    ],
+    "reponse": 3,
+    "explication": "On compare les tas écrits en base 2. Le jeu a inspiré l'une des premières machines de jeu électroniques, le Nimatron, en 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_de_Nim",
+    "verif": [
+      "binaire"
+    ]
+  },
+  {
+    "id": "math-5-0425",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle le cahier dans lequel Stefan Banach et ses collègues de Lwów notaient leurs problèmes mathématiques au café ?",
+    "choix": [
+      "Le Carnet viennois",
+      "Le Cahier de Bourbaki",
+      "Le Registre de Varsovie",
+      "Le Livre écossais"
+    ],
+    "reponse": 3,
+    "explication": "Le nom vient du café Écossais où ils se retrouvaient. Une oie vivante fut offerte en récompense pour l'un des problèmes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Livre_%C3%A9cossais",
+    "verif": [
+      "Banach",
+      "oie"
+    ]
+  },
+  {
+    "id": "math-5-0426",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans la classification des groupes finis simples, combien compte-t-on de groupes sporadiques, dont le plus gros est surnommé « le Monstre » ?",
+    "reponse": "26",
+    "variantes": [
+      "vingt-six"
+    ],
+    "explication": "Le Monstre possède environ 8 × 10⁵³ éléments. Cinq de ces groupes avaient été découverts par Émile Mathieu dès le XIXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Groupe_sporadique",
+    "verif": [
+      "26",
+      "Monstre"
+    ]
+  },
+  {
+    "id": "math-5-0427",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien posa en 1782 le problème des 36 officiers, de six grades et de six régiments, à ranger en carré ?",
+    "choix": [
+      "Blaise Pascal",
+      "Leonhard Euler",
+      "Joseph Fourier",
+      "Carl Friedrich Gauss"
+    ],
+    "reponse": 1,
+    "explication": "Il pensait le problème impossible. Gaston Tarry le démontra en 1901 en examinant tous les cas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_36_officiers",
+    "verif": [
+      "Euler",
+      "Tarry"
+    ]
+  },
+  {
+    "id": "math-5-0428",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de pièces compte un tangram, le casse-tête géométrique venu de Chine ?",
+    "choix": [
+      "9",
+      "5",
+      "7",
+      "12"
+    ],
+    "reponse": 2,
+    "explication": "Cinq triangles, un carré et un parallélogramme forment ensemble un grand carré.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tangram",
+    "verif": [
+      "sept",
+      "parallélogramme"
+    ]
+  },
+  {
+    "id": "math-5-0429",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien allemand a fait graver sur sa tombe « Nous devons savoir, nous saurons » ?",
+    "choix": [
+      "Felix Klein",
+      "Richard Dedekind",
+      "David Hilbert",
+      "Bernhard Riemann"
+    ],
+    "reponse": 2,
+    "explication": "La phrase vient d'un discours prononcé à Königsberg, sa ville natale, en 1930.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/David_Hilbert",
+    "verif": [
+      "Königsberg",
+      "Wir müssen wissen"
+    ]
+  },
+  {
+    "id": "math-5-0430",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a reçu le prix Abel en 2017 pour son rôle dans la théorie des ondelettes ?",
+    "choix": [
+      "Pierre-Louis Lions",
+      "Alain Connes",
+      "Jean-Christophe Yoccoz",
+      "Yves Meyer"
+    ],
+    "reponse": 3,
+    "explication": "Les ondelettes servent à comprimer des images et à analyser des signaux, par exemple les ondes gravitationnelles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yves_Meyer",
+    "verif": [
+      "prix Abel",
+      "ondelettes"
+    ]
+  },
+  {
+    "id": "math-5-0431",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Artur Avila est devenu en 2014 le premier mathématicien né en Amérique latine à recevoir la médaille Fields. Dans quel pays est-il né ?",
+    "choix": [
+      "L'Argentine",
+      "Le Brésil",
+      "Le Chili",
+      "Le Mexique"
+    ],
+    "reponse": 1,
+    "explication": "Né à Rio de Janeiro, il a aussi la nationalité française et étudie les systèmes dynamiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Artur_Avila",
+    "verif": [
+      "Rio de Janeiro",
+      "Fields"
+    ]
+  },
+  {
+    "id": "math-5-0432",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien indien du XIIe siècle a écrit la « Lilavati », un traité d'arithmétique rédigé en vers ?",
+    "choix": [
+      "Bhāskara II",
+      "Brahmagupta",
+      "Âryabhata",
+      "Madhava de Sangamagrama"
+    ],
+    "reponse": 0,
+    "explication": "Selon la légende, Lilavati était le prénom de sa fille, à qui il aurait dédié l'ouvrage.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bh%C4%81skara_II",
+    "verif": [
+      "Lilavati"
+    ]
+  },
+  {
+    "id": "math-5-0433",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant démontra vers l'âge de 16 ans un célèbre théorème sur l'hexagone inscrit dans une conique ?",
+    "choix": [
+      "Évariste Galois",
+      "Isaac Newton",
+      "Pierre de Fermat",
+      "Blaise Pascal"
+    ],
+    "reponse": 3,
+    "explication": "Les trois points où se coupent les côtés opposés sont alignés. La figure est surnommée « hexagramme mystique ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pascal",
+    "verif": [
+      "hexagone",
+      "conique",
+      "Blaise Pascal"
+    ]
+  },
+  {
+    "id": "math-5-0434",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle propriété surprenante possède la courbe de Peano, décrite en 1890 ?",
+    "choix": [
+      "Elle a une longueur nulle",
+      "Elle est toujours parallèle à elle-même",
+      "Elle se referme après avoir coupé trois fois son axe",
+      "Elle passe par tous les points d'un carré"
+    ],
+    "reponse": 3,
+    "explication": "C'est le premier exemple de courbe remplissante. Hilbert en proposa une autre l'année suivante.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Courbe_de_Peano",
+    "verif": [
+      "carré",
+      "1890"
+    ]
+  },
+  {
+    "id": "math-5-0435",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien existe-t-il de polyèdres réguliers étoilés, appelés solides de Kepler-Poinsot ?",
+    "choix": [
+      "4",
+      "5",
+      "9",
+      "13"
+    ],
+    "reponse": 0,
+    "explication": "Kepler en décrivit deux en 1619, Louis Poinsot trouva les deux autres en 1809 et Cauchy prouva qu'il n'y en a pas d'autre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Solide_de_Kepler-Poinsot",
+    "verif": [
+      "quatre",
+      "Cauchy"
+    ]
+  },
+  {
+    "id": "math-5-0436",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le mathématicien japonais Kiyoshi Itō est connu pour le calcul stochastique, utilisé aussi en finance.",
+    "reponse": true,
+    "explication": "Le lemme d'Itō permet de calculer avec des phénomènes aléatoires, comme le mouvement brownien ou le cours d'une action.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kiyoshi_It%C5%8D",
+    "verif": [
+      "stochastique"
+    ]
+  },
+  {
+    "id": "math-5-0437",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on asseoir six personnes autour d'une table ronde, si deux dispositions obtenues par rotation comptent pour une seule ?",
+    "choix": [
+      "720",
+      "360",
+      "120",
+      "60"
+    ],
+    "reponse": 2,
+    "explication": "On fixe une personne, puis on range les cinq autres : 5! = 120.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0438",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'aire du plus grand carré que l'on peut tracer dans un cercle de rayon 5 cm ?",
+    "choix": [
+      "50 cm²",
+      "100 cm²",
+      "75 cm²",
+      "25 cm²"
+    ],
+    "reponse": 0,
+    "explication": "La diagonale du carré est le diamètre, 10 cm. L'aire vaut donc 10² / 2 = 50 cm².",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0439",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la dérivée de la fonction xˣ, pour x > 0 ?",
+    "choix": [
+      "(x + 1) xˣ",
+      "xˣ (ln x + 1)",
+      "x · xˣ⁻¹",
+      "xˣ ln x"
+    ],
+    "reponse": 1,
+    "explication": "On écrit xˣ = e^(x ln x), puis on dérive l'exposant : ln x + 1.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0440",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sont les deux derniers chiffres de 7 puissance 2027 ?",
+    "choix": [
+      "07",
+      "49",
+      "43",
+      "01"
+    ],
+    "reponse": 2,
+    "explication": "7⁴ = 2 401 se termine par 01. Comme 2027 = 4 × 506 + 3, le résultat se termine comme 7³ = 343.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0441",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On casse un bâton en deux points choisis au hasard. Quelle est la probabilité que les trois morceaux puissent former un triangle ?",
+    "choix": [
+      "1/4",
+      "1/8",
+      "1/2",
+      "1/3"
+    ],
+    "reponse": 0,
+    "explication": "Il faut qu'aucun morceau ne dépasse la moitié de la longueur, ce qui arrive une fois sur quatre.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0442",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Par combien de zéros se termine l'écriture du nombre 1000! (factorielle 1 000) ?",
+    "reponse": "249",
+    "variantes": [
+      "deux cent quarante-neuf"
+    ],
+    "explication": "On compte les facteurs 5 : 200 + 40 + 8 + 1 = 249.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0443",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 24 heures, combien de fois la grande et la petite aiguille d'une horloge se superposent-elles ?",
+    "choix": [
+      "12",
+      "23",
+      "22",
+      "24"
+    ],
+    "reponse": 2,
+    "explication": "Elles se rejoignent toutes les 12/11 d'heure, soit 11 fois en 12 heures et 22 fois en 24 heures.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0444",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De combien de façons peut-on répartir 10 bonbons identiques entre trois enfants, si certains peuvent ne rien recevoir ?",
+    "choix": [
+      "30",
+      "66",
+      "120",
+      "1 000"
+    ],
+    "reponse": 1,
+    "explication": "On place deux séparations parmi 12 positions : 12 × 11 / 2 = 66.",
+    "valide": true,
+    "source": "calcul"
   }
 ]

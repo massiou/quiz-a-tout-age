@@ -12868,5 +12868,461 @@
       "2008",
       "Spitzberg"
     ]
+  },
+  {
+    "id": "nat-5-0407",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel État américain pousse Hyperion, séquoia à feuilles d'if d'environ 115 m, considéré comme le plus haut arbre vivant ?",
+    "choix": [
+      "La Floride",
+      "Le Colorado",
+      "L'Alaska",
+      "La Californie"
+    ],
+    "reponse": 3,
+    "explication": "Découvert en 2006, il a un emplacement tenu secret par les gardes du parc national de Redwood pour le protéger des visiteurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hyperion_(arbre)",
+    "verif": [
+      "Californie",
+      "2006"
+    ]
+  },
+  {
+    "id": "nat-5-0408",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays pousse « Old Tjikko », un épicéa dont les racines ont plus de 9 500 ans ?",
+    "choix": [
+      "La Suède",
+      "Le Canada",
+      "Le Japon",
+      "La Russie"
+    ],
+    "reponse": 0,
+    "explication": "Le tronc visible est bien plus jeune : l'arbre repousse de la même souche quand un tronc meurt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Old_Tjikko",
+    "verif": [
+      "Suède",
+      "épicéa"
+    ]
+  },
+  {
+    "id": "nat-5-0409",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle plante aux fruits crochus inspira à George de Mestral l'invention du Velcro ?",
+    "choix": [
+      "L'ortie",
+      "La bardane",
+      "Le chardon",
+      "Le lierre"
+    ],
+    "reponse": 1,
+    "explication": "L'ingénieur suisse observa au microscope les fruits accrochés aux poils de son chien. Le nom mélange « velours » et « crochet ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Velcro",
+    "verif": [
+      "bardane",
+      "Mestral"
+    ]
+  },
+  {
+    "id": "nat-5-0410",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau a envahi l'Amérique du Nord après le lâcher d'une centaine d'individus à Central Park en 1890 et 1891 ?",
+    "choix": [
+      "La tourterelle turque",
+      "Le rossignol",
+      "L'étourneau sansonnet",
+      "Le merle noir"
+    ],
+    "reponse": 2,
+    "explication": "Selon le récit habituel, Eugene Schieffelin voulait introduire tous les oiseaux cités par Shakespeare.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tourneau_sansonnet",
+    "verif": [
+      "Central Park",
+      "Shakespeare"
+    ]
+  },
+  {
+    "id": "nat-5-0411",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel perroquet bleu du Brésil, long d'environ un mètre, est le plus grand des aras ?",
+    "choix": [
+      "L'ara militaire",
+      "L'ara de Macao",
+      "L'ara chloroptère",
+      "L'ara hyacinthe"
+    ],
+    "reponse": 3,
+    "explication": "Il vit notamment dans le Pantanal et casse des noix de palme très dures avec son bec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ara_hyacinthe",
+    "verif": [
+      "Pantanal",
+      "Grand ara bleu"
+    ]
+  },
+  {
+    "id": "nat-5-0412",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel petit oiseau à la calotte jaune bordée de noir, pesant moins de 8 g, est l'un des plus petits d'Europe ?",
+    "reponse": "Roitelet huppé",
+    "variantes": [
+      "Roitelet",
+      "Le roitelet huppé",
+      "Le roitelet"
+    ],
+    "explication": "Il vit surtout dans les conifères. Son cousin, le roitelet à triple bandeau, est à peine plus lourd.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roitelet_hupp%C3%A9",
+    "verif": [
+      "Europe",
+      "conifères"
+    ]
+  },
+  {
+    "id": "nat-5-0413",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le geai des chênes aide-t-il la forêt à se régénérer ?",
+    "choix": [
+      "Il creuse des trous qui aèrent le sol",
+      "Il pollinise les fleurs des chênes",
+      "Il chasse les chenilles des jeunes arbres",
+      "Il enterre des glands et en oublie une partie"
+    ],
+    "reponse": 3,
+    "explication": "Un seul oiseau peut cacher plusieurs milliers de glands en un automne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Geai_des_ch%C3%AAnes",
+    "verif": [
+      "glands",
+      "cache"
+    ]
+  },
+  {
+    "id": "nat-5-0414",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capacité, rare chez les animaux, a été montrée en 2008 chez la pie bavarde ?",
+    "choix": [
+      "Voir dans le noir complet",
+      "Dormir en volant",
+      "Compter jusqu'à cent",
+      "Se reconnaître dans un miroir"
+    ],
+    "reponse": 3,
+    "explication": "On avait collé une tache de couleur sous son bec : face au miroir, elle essayait de l'enlever.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pie_bavarde",
+    "verif": [
+      "miroir"
+    ]
+  },
+  {
+    "id": "nat-5-0415",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit surtout le circaète Jean-le-Blanc ?",
+    "choix": [
+      "De baies",
+      "D'escargots",
+      "De poissons",
+      "De serpents"
+    ],
+    "reponse": 3,
+    "explication": "Ce rapace migrateur avale souvent sa proie entière. Il passe l'hiver en Afrique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Circa%C3%A8te_Jean-le-Blanc",
+    "verif": [
+      "serpents",
+      "Afrique"
+    ]
+  },
+  {
+    "id": "nat-5-0416",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau marin plonge en flèche à près de 100 km/h et niche en grande colonie sur l'île Rouzic, en Bretagne ?",
+    "choix": [
+      "Le pétrel tempête",
+      "La mouette tridactyle",
+      "Le cormoran huppé",
+      "Le fou de Bassan"
+    ],
+    "reponse": 3,
+    "explication": "Son nom vient de Bass Rock, un îlot écossais où il niche aussi en grand nombre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fou_de_Bassan",
+    "verif": [
+      "Rouzic",
+      "Bass Rock"
+    ]
+  },
+  {
+    "id": "nat-5-0417",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays vit la dernière grande population vraiment sauvage d'ibis chauves ?",
+    "choix": [
+      "Le Maroc",
+      "Le Chili",
+      "L'Espagne",
+      "L'Inde"
+    ],
+    "reponse": 0,
+    "explication": "Elle niche surtout dans les falaises du parc national de Souss-Massa, près d'Agadir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ibis_chauve",
+    "verif": [
+      "Maroc",
+      "Souss-Massa"
+    ]
+  },
+  {
+    "id": "nat-5-0418",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit animal marin d'Australie et du Pacifique, dont des cercles colorés s'allument en cas de danger, porte un venin mortel pour l'homme ?",
+    "choix": [
+      "La seiche flamboyante",
+      "Le crabe violoniste",
+      "La pieuvre à anneaux bleus",
+      "L'étoile de mer bleue"
+    ],
+    "reponse": 2,
+    "explication": "Elle ne mesure qu'une dizaine de centimètres. Son venin contient de la tétrodotoxine, comme le fugu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hapalochlaena",
+    "verif": [
+      "anneaux bleus",
+      "dizaine de centimètres"
+    ]
+  },
+  {
+    "id": "nat-5-0419",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit la raie manta géante, qui peut atteindre près de 7 m d'envergure ?",
+    "choix": [
+      "De tortues",
+      "De phoques",
+      "De coraux",
+      "De plancton"
+    ],
+    "reponse": 3,
+    "explication": "Elle filtre l'eau grâce à ses branchies. Deux lobes sur la tête guident la nourriture vers sa bouche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Raie_manta",
+    "verif": [
+      "plancton",
+      "envergure"
+    ]
+  },
+  {
+    "id": "nat-5-0420",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Il existe des chauves-souris qui se nourrissent presque exclusivement de sang.",
+    "reponse": true,
+    "explication": "Les trois espèces de vampires vivent en Amérique latine. Elles partagent parfois leur repas avec une congénère affamée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vampire_(chauve-souris)",
+    "verif": [
+      "sang",
+      "trois espèces"
+    ]
+  },
+  {
+    "id": "nat-5-0421",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez quel lémurien de Madagascar les mâles se livrent-ils à des « combats de puanteur » en agitant leur queue annelée ?",
+    "choix": [
+      "Le propithèque de Verreaux",
+      "Le maki catta",
+      "L'indri",
+      "L'aye-aye"
+    ],
+    "reponse": 1,
+    "explication": "Ils imprègnent leur queue de l'odeur de leurs glandes, puis l'agitent vers leur rival. Les femelles dominent le groupe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maki_catta",
+    "verif": [
+      "queue",
+      "femelle",
+      "glandes"
+    ]
+  },
+  {
+    "id": "nat-5-0422",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Des forêts d'altitude de quel pays l'arabica, l'espèce de café la plus cultivée, est-il originaire ?",
+    "choix": [
+      "L'Indonésie",
+      "La Colombie",
+      "L'Éthiopie",
+      "Le Brésil"
+    ],
+    "reponse": 2,
+    "explication": "Il pousse encore à l'état sauvage dans les forêts d'altitude du sud-ouest du pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coffea_arabica",
+    "verif": [
+      "Éthiopie"
+    ]
+  },
+  {
+    "id": "nat-5-0423",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le sarrasin, surnommé « blé noir », n'est pas une céréale. À quelle famille appartient-il ?",
+    "choix": [
+      "Celle du haricot et du pois",
+      "Celle de la carotte et du persil",
+      "Celle du blé et du riz",
+      "Celle de l'oseille et de la rhubarbe"
+    ],
+    "reponse": 3,
+    "explication": "C'est une Polygonacée. Ses graines ne contiennent pas de gluten et servent à faire les galettes bretonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sarrasin_(plante)",
+    "verif": [
+      "Polygonacées",
+      "gluten"
+    ]
+  },
+  {
+    "id": "nat-5-0424",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En écologie, comment appelle-t-on la zone de transition entre deux milieux, comme la lisière entre une forêt et une prairie ?",
+    "choix": [
+      "Un écotone",
+      "Une canopée",
+      "Un biome",
+      "Un biotope"
+    ],
+    "reponse": 0,
+    "explication": "On y trouve souvent plus d'espèces que dans chacun des deux milieux voisins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89cotone",
+    "verif": [
+      "transition",
+      "lisière"
+    ]
+  },
+  {
+    "id": "nat-5-0425",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que réglemente la CITES, appelée aussi convention de Washington, signée en 1973 ?",
+    "choix": [
+      "Le commerce international des espèces menacées",
+      "La pêche à la baleine",
+      "Les émissions de gaz à effet de serre",
+      "La création des parcs nationaux"
+    ],
+    "reponse": 0,
+    "explication": "Elle classe les espèces en trois annexes, selon le niveau de protection nécessaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d'extinction",
+    "verif": [
+      "1973",
+      "Washington",
+      "annexes"
+    ]
+  },
+  {
+    "id": "nat-5-0426",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel parc, créé en 1872, est considéré comme le plus ancien parc national du monde ?",
+    "choix": [
+      "Yosemite",
+      "Serengeti",
+      "Kruger",
+      "Yellowstone"
+    ],
+    "reponse": 3,
+    "explication": "Le retour du loup, en 1995, y est devenu un exemple célèbre de réintroduction. Le parc compte la majorité des geysers de la planète.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parc_national_de_Yellowstone",
+    "verif": [
+      "1872",
+      "geysers"
+    ]
+  },
+  {
+    "id": "nat-5-0427",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbre la bactérie Xylella fastidiosa a-t-elle décimé dans les Pouilles, en Italie, depuis 2013 ?",
+    "choix": [
+      "Le châtaignier",
+      "Le pin parasol",
+      "L'olivier",
+      "Le citronnier"
+    ],
+    "reponse": 2,
+    "explication": "De petits insectes suceurs de sève la transportent. Elle bouche les vaisseaux et dessèche l'arbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xylella_fastidiosa",
+    "verif": [
+      "oliviers",
+      "Pouilles",
+      "2013"
+    ]
+  },
+  {
+    "id": "nat-5-0428",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal est le nilgaut, dont le nom signifie « bœuf bleu » en hindi ?",
+    "choix": [
+      "Un oiseau de montagne",
+      "Un dauphin de rivière",
+      "Un buffle d'Afrique",
+      "La plus grande antilope d'Asie"
+    ],
+    "reponse": 3,
+    "explication": "Seuls les mâles ont un pelage gris-bleu et de petites cornes. Il vit surtout en Inde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nilgaut",
+    "verif": [
+      "antilope",
+      "Inde"
+    ]
   }
 ]

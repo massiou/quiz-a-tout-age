@@ -11659,5 +11659,465 @@
       "Yankees",
       "malédiction"
     ]
+  },
+  {
+    "id": "spo-5-0374",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cycliste belge fut le premier à gagner les cinq « monuments » du cyclisme au cours de sa carrière ?",
+    "choix": [
+      "Rik Van Steenbergen",
+      "Rik Van Looy",
+      "Johan Museeuw",
+      "Eddy Merckx"
+    ],
+    "reponse": 1,
+    "explication": "Seuls deux autres Belges, Eddy Merckx et Roger De Vlaeminck, ont ensuite réussi cet exploit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rik_Van_Looy",
+    "verif": [
+      "premier",
+      "cinq"
+    ]
+  },
+  {
+    "id": "spo-5-0375",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île se court depuis 1907 le Tourist Trophy, l'une des plus célèbres courses de motos ?",
+    "choix": [
+      "Jersey",
+      "La Sicile",
+      "La Corse",
+      "L'île de Man"
+    ],
+    "reponse": 3,
+    "explication": "Le circuit routier, le Snaefell Mountain Course, mesure plus de 60 km.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tourist_Trophy_de_l'%C3%AEle_de_Man",
+    "verif": [
+      "île de Man",
+      "1907"
+    ]
+  },
+  {
+    "id": "spo-5-0376",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui fut en 1953 la première joueuse de tennis à réussir le Grand Chelem sur une année ?",
+    "choix": [
+      "Margaret Court",
+      "Maureen Connolly",
+      "Helen Wills",
+      "Suzanne Lenglen"
+    ],
+    "reponse": 1,
+    "explication": "Surnommée « Little Mo », elle dut arrêter sa carrière à 19 ans après un accident de cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Maureen_Connolly",
+    "verif": [
+      "1953",
+      "Little Mo"
+    ]
+  },
+  {
+    "id": "spo-5-0377",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pour quel pays européen la sprinteuse Merlene Ottey, née en Jamaïque, courut-elle à la fin de sa longue carrière ?",
+    "choix": [
+      "Le Portugal",
+      "Le Canada",
+      "La France",
+      "La Slovénie"
+    ],
+    "reponse": 3,
+    "explication": "Elle a remporté neuf médailles olympiques et participé à sept Jeux, de 1980 à 2004.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Merlene_Ottey",
+    "verif": [
+      "Slovénie",
+      "neuf"
+    ]
+  },
+  {
+    "id": "spo-5-0378",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle épreuve l'Américain Bob Mathias gagna-t-il aux Jeux olympiques de 1948, à seulement 17 ans ?",
+    "choix": [
+      "Le marathon",
+      "Le lancer du marteau",
+      "Le décathlon",
+      "Le saut à la perche"
+    ],
+    "reponse": 2,
+    "explication": "Il conserva son titre en 1952, puis fut élu au Congrès des États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bob_Mathias",
+    "verif": [
+      "décathlon",
+      "1948",
+      "1952"
+    ]
+  },
+  {
+    "id": "spo-5-0379",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle gymnaste soviétique séduisit le public des Jeux de Munich, en 1972, avec un salto arrière inédit aux barres asymétriques ?",
+    "choix": [
+      "Svetlana Boginskaïa",
+      "Nellie Kim",
+      "Olga Korbut",
+      "Lioudmila Tourichtcheva"
+    ],
+    "reponse": 2,
+    "explication": "Née à Grodno, en Biélorussie, elle avait 17 ans et gagna trois médailles d'or.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olga_Korbut",
+    "verif": [
+      "Grodno",
+      "1972"
+    ]
+  },
+  {
+    "id": "spo-5-0380",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel skieur autrichien, victime d'une chute spectaculaire à Nagano en 1998, gagna deux médailles d'or quelques jours plus tard ?",
+    "choix": [
+      "Stephan Eberharter",
+      "Thomas Sykora",
+      "Hermann Maier",
+      "Benjamin Raich"
+    ],
+    "reponse": 2,
+    "explication": "Ancien maçon, il fut surnommé « Herminator ». Il revint aussi au plus haut niveau après un grave accident de moto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hermann_Maier",
+    "verif": [
+      "Nagano",
+      "Herminator"
+    ]
+  },
+  {
+    "id": "spo-5-0381",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport le Norvégien Bjørn Dæhlie remporta-t-il huit titres olympiques dans les années 1990 ?",
+    "choix": [
+      "Le ski alpin",
+      "Le ski de fond",
+      "Le saut à ski",
+      "Le patinage de vitesse"
+    ],
+    "reponse": 1,
+    "explication": "Il totalisa douze médailles aux Jeux d'Albertville, de Lillehammer et de Nagano.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie",
+    "verif": [
+      "ski de fond",
+      "douze"
+    ]
+  },
+  {
+    "id": "spo-5-0382",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle équipe remporta l'Euro de football 2004 à la surprise générale ?",
+    "choix": [
+      "La République tchèque",
+      "La Grèce",
+      "Les Pays-Bas",
+      "Le Portugal"
+    ],
+    "reponse": 1,
+    "explication": "Entraînés par l'Allemand Otto Rehhagel, les Grecs battirent deux fois le Portugal, pays organisateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Championnat_d'Europe_de_football_2004",
+    "verif": [
+      "Grèce",
+      "Rehhagel"
+    ]
+  },
+  {
+    "id": "spo-5-0383",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel âge George Foreman redevint-il champion du monde des lourds en 1994, vingt ans après avoir perdu son titre contre Mohamed Ali ?",
+    "choix": [
+      "52 ans",
+      "39 ans",
+      "35 ans",
+      "45 ans"
+    ],
+    "reponse": 3,
+    "explication": "Il battit Michael Moorer par K.-O. Il prêta aussi son nom à un gril électrique vendu à des millions d'exemplaires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/George_Foreman",
+    "verif": [
+      "45 ans",
+      "Moorer"
+    ]
+  },
+  {
+    "id": "spo-5-0384",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays est Manny Pacquiao, boxeur champion du monde dans plusieurs catégories de poids, des mouches aux super-welters ?",
+    "choix": [
+      "La Thaïlande",
+      "Le Mexique",
+      "Les Philippines",
+      "L'Indonésie"
+    ],
+    "reponse": 2,
+    "explication": "Surnommé « Pac-Man », il est aussi devenu sénateur dans son pays.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Manny_Pacquiao",
+    "verif": [
+      "Sénateur",
+      "Philippines"
+    ]
+  },
+  {
+    "id": "spo-5-0385",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel trophée reçoit le vainqueur de l'Open britannique de golf ?",
+    "choix": [
+      "Une veste verte",
+      "Une aiguière en argent, la Claret Jug",
+      "Une assiette en porcelaine",
+      "Un cardigan rouge"
+    ],
+    "reponse": 1,
+    "explication": "« Claret » désigne en anglais le vin rouge de Bordeaux. La compétition, née en 1860, est le plus ancien tournoi majeur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Open_britannique_hommes",
+    "verif": [
+      "Claret Jug",
+      "1860"
+    ]
+  },
+  {
+    "id": "spo-5-0386",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le tchoukball a-t-il été inventé, vers 1970, par le médecin Hermann Brandt ?",
+    "choix": [
+      "La Suisse",
+      "La Belgique",
+      "Le Canada",
+      "Le Danemark"
+    ],
+    "reponse": 0,
+    "explication": "On fait rebondir le ballon sur un cadre tendu d'un filet, et il est interdit de gêner l'adversaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tchoukball",
+    "verif": [
+      "Brandt",
+      "suisse"
+    ]
+  },
+  {
+    "id": "spo-5-0387",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que portent les adversaires de la lutte suisse par-dessus leur pantalon pour permettre les prises ?",
+    "choix": [
+      "Une culotte en toile de jute",
+      "Un tablier de boucher",
+      "Un kimono de laine",
+      "Une ceinture de cuir clouté"
+    ],
+    "reponse": 0,
+    "explication": "Ils s'affrontent sur un rond de sciure. Le champion fédéral, sacré roi, reçoit un taureau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lutte_suisse",
+    "verif": [
+      "jute",
+      "sciure",
+      "taureau"
+    ]
+  },
+  {
+    "id": "spo-5-0388",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel îlot écossais vient le granite des pierres de curling utilisées aux Jeux olympiques ?",
+    "choix": [
+      "Skye",
+      "Bass Rock",
+      "Iona",
+      "Ailsa Craig"
+    ],
+    "reponse": 3,
+    "explication": "Cet îlot volcanique inhabité se trouve au large de l'Ayrshire. C'est aussi une réserve d'oiseaux de mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ailsa_Craig",
+    "verif": [
+      "curling",
+      "granite"
+    ]
+  },
+  {
+    "id": "spo-5-0389",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle expédition nationale atteignit la première le sommet du K2, le 31 juillet 1954 ?",
+    "choix": [
+      "Une expédition britannique",
+      "Une expédition italienne",
+      "Une expédition française",
+      "Une expédition polonaise"
+    ],
+    "reponse": 1,
+    "explication": "Achille Compagnoni et Lino Lacedelli arrivèrent au sommet du deuxième plus haut sommet du monde, à 8 611 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/K2",
+    "verif": [
+      "Compagnoni",
+      "Lacedelli",
+      "1954"
+    ]
+  },
+  {
+    "id": "spo-5-0390",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel maître japonais a fondé l'aïkido, au XXe siècle ?",
+    "choix": [
+      "Jigorō Kanō",
+      "Masutatsu Ōyama",
+      "Morihei Ueshiba",
+      "Gichin Funakoshi"
+    ],
+    "reponse": 2,
+    "explication": "Cet art martial utilise la force de l'attaquant et ne comporte en principe pas de compétition.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/A%C3%AFkido",
+    "verif": [
+      "Ueshiba",
+      "compétition"
+    ]
+  },
+  {
+    "id": "spo-5-0391",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de joueuses compte une équipe de netball sur le terrain ?",
+    "choix": [
+      "7",
+      "11",
+      "9",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Dérivé du basket, ce sport interdit de dribbler et d'avancer avec le ballon. Il est très populaire en Australie et en Jamaïque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Netball",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "spo-5-0392",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En roller derby, comment appelle-t-on la joueuse qui marque des points en dépassant les adversaires ?",
+    "choix": [
+      "La libéro",
+      "La sprinteuse",
+      "La pivoteuse",
+      "La jammeuse"
+    ],
+    "reponse": 3,
+    "explication": "Elle porte une étoile sur son casque. Les quatre autres joueuses de son équipe sont les bloqueuses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roller_derby",
+    "verif": [
+      "jammeuse",
+      "étoile",
+      "bloqueuses"
+    ]
+  },
+  {
+    "id": "spo-5-0393",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel poste jouait le Gallois Gareth Edwards, auteur d'un essai légendaire avec les Barbarians contre les All Blacks en 1973 ?",
+    "choix": [
+      "Demi de mêlée",
+      "Arrière",
+      "Talonneur",
+      "Pilier"
+    ],
+    "reponse": 0,
+    "explication": "Il formait une charnière célèbre avec Barry John, puis avec Phil Bennett.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gareth_Edwards",
+    "verif": [
+      "demi de mêlée",
+      "Barbarians",
+      "1973"
+    ]
+  },
+  {
+    "id": "spo-5-0394",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nageur russe, surnommé « le Tsar », remporta le 50 m et le 100 m nage libre aux Jeux de 1992 et de 1996 ?",
+    "reponse": "Alexander Popov",
+    "variantes": [
+      "Popov",
+      "Alexandre Popov",
+      "Aleksandr Popov"
+    ],
+    "explication": "Il était entraîné par Gennadi Touretski, qu'il suivit en Australie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aleksandr_Popov",
+    "verif": [
+      "1992",
+      "1996",
+      "100 m"
+    ]
+  },
+  {
+    "id": "spo-5-0395",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Jackie Stewart, triple champion du monde de Formule 1, a milité pour la sécurité des circuits.",
+    "reponse": true,
+    "explication": "Après un grave accident à Spa en 1966, l'Écossais réclama des barrières, des ceintures et de vrais secours médicaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jackie_Stewart",
+    "verif": [
+      "sécurité",
+      "1966"
+    ]
   }
 ]

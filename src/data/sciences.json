@@ -14984,5 +14984,479 @@
       "pays de Galles",
       "Sedgwick"
     ]
+  },
+  {
+    "id": "sci-5-0444",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément chimique donne la fluorescence rouge des billets en euros sous une lampe ultraviolette ?",
+    "choix": [
+      "Le samarium",
+      "L'europium",
+      "Le cérium",
+      "Le titane"
+    ],
+    "reponse": 1,
+    "explication": "Cette terre rare, découverte par Eugène Demarçay, servait déjà au rouge des écrans cathodiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Europium",
+    "verif": [
+      "euro",
+      "Demarçay"
+    ]
+  },
+  {
+    "id": "sci-5-0445",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal doit son nom à une fille de Tantale, parce qu'on le trouve avec le tantale dans les mêmes minerais ?",
+    "choix": [
+      "Le rhodium",
+      "Le palladium",
+      "Le niobium",
+      "Le vanadium"
+    ],
+    "reponse": 2,
+    "explication": "On l'appela aussi « columbium » jusqu'en 1949. Il sert dans les aimants supraconducteurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niobium",
+    "verif": [
+      "Tantale",
+      "columbium"
+    ]
+  },
+  {
+    "id": "sci-5-0446",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi le chrome, découvert par Vauquelin en 1797, porte-t-il un nom qui veut dire « couleur » en grec ?",
+    "choix": [
+      "On l'extrait de fleurs",
+      "Ses composés sont très colorés",
+      "Il change de couleur à la lumière",
+      "Il rougit quand on le chauffe"
+    ],
+    "reponse": 1,
+    "explication": "Il donne leur couleur au rubis et à l'émeraude, ainsi qu'au pigment « jaune de chrome ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chrome",
+    "verif": [
+      "Vauquelin",
+      "couleur"
+    ]
+  },
+  {
+    "id": "sci-5-0447",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel instrument valut le prix Nobel de physique 1986 à Gerd Binnig et Heinrich Rohrer, chercheurs d'IBM à Zurich ?",
+    "choix": [
+      "Le spectromètre de masse",
+      "L'accéléromètre",
+      "Le cyclotron",
+      "Le microscope à effet tunnel"
+    ],
+    "reponse": 3,
+    "explication": "Il permet de « voir » les atomes d'une surface. En 1989, IBM écrivit son nom avec 35 atomes de xénon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Microscope_%C3%A0_effet_tunnel",
+    "verif": [
+      "Binnig",
+      "Rohrer",
+      "1986"
+    ]
+  },
+  {
+    "id": "sci-5-0448",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel physicien américain mesura la charge de l'électron en observant de petites gouttes d'huile ?",
+    "choix": [
+      "Albert Michelson",
+      "Robert Millikan",
+      "Ernest Lawrence",
+      "Arthur Compton"
+    ],
+    "reponse": 1,
+    "explication": "Il équilibrait le poids des gouttes par une force électrique. L'expérience lui valut le prix Nobel en 1923.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Robert_Andrews_Millikan",
+    "verif": [
+      "huile",
+      "1923"
+    ]
+  },
+  {
+    "id": "sci-5-0449",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez quel écrivain le physicien Murray Gell-Mann a-t-il trouvé le mot « quark » ?",
+    "choix": [
+      "Edgar Allan Poe",
+      "William Shakespeare",
+      "Lewis Carroll",
+      "James Joyce"
+    ],
+    "reponse": 3,
+    "explication": "Le mot vient de « Finnegans Wake ». George Zweig, qui eut la même idée en 1964, appelait ces particules des « as ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quark",
+    "verif": [
+      "James Joyce",
+      "Finnegans Wake"
+    ]
+  },
+  {
+    "id": "sci-5-0450",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel était le métier familial de James Prescott Joule, qui mena ses expériences sur la chaleur en amateur ?",
+    "choix": [
+      "Horloger",
+      "Brasseur",
+      "Banquier",
+      "Forgeron"
+    ],
+    "reponse": 1,
+    "explication": "La précision des thermomètres de la brasserie lui servit à mesurer l'équivalence entre travail et chaleur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/James_Prescott_Joule",
+    "verif": [
+      "brasseur"
+    ]
+  },
+  {
+    "id": "sci-5-0451",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que prévoit l'effet Casimir, décrit en 1948 ?",
+    "choix": [
+      "Un métal chauffé devient transparent",
+      "Un aimant perd sa force en tournant",
+      "Deux plaques métalliques très proches s'attirent dans le vide",
+      "La lumière ralentit près d'un aimant"
+    ],
+    "reponse": 2,
+    "explication": "La force vient des fluctuations du vide quantique. Elle ne se remarque qu'à des distances minuscules.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Effet_Casimir",
+    "verif": [
+      "plaques",
+      "vide",
+      "1948"
+    ]
+  },
+  {
+    "id": "sci-5-0452",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a démontré Thomas Young vers 1801 en faisant passer la lumière par deux fentes ?",
+    "choix": [
+      "Que la lumière a une vitesse finie",
+      "Que la lumière est composée de sept couleurs",
+      "Que la lumière tombe comme une pierre",
+      "Que la lumière se comporte comme une onde"
+    ],
+    "reponse": 3,
+    "explication": "La lumière dessine des franges d'interférence. Young contribua aussi au déchiffrement des hiéroglyphes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Thomas_Young",
+    "verif": [
+      "interférences",
+      "hiéroglyphes"
+    ]
+  },
+  {
+    "id": "sci-5-0453",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Arcturus est l'étoile la plus brillante de l'hémisphère nord céleste. À quelle constellation appartient-elle ?",
+    "choix": [
+      "Persée",
+      "Le Cygne",
+      "Le Lion",
+      "Le Bouvier"
+    ],
+    "reponse": 3,
+    "explication": "Pour la repérer, on prolonge l'arc formé par la queue de la Grande Ourse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arcturus",
+    "verif": [
+      "Bouvier",
+      "Grande Ourse"
+    ]
+  },
+  {
+    "id": "sci-5-0454",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle est la deuxième étoile la plus brillante du ciel nocturne, après Sirius ?",
+    "reponse": "Canopus",
+    "explication": "Elle appartient à la constellation australe de la Carène et n'est pas visible depuis le nord de la France.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canopus_(%C3%A9toile)",
+    "verif": [
+      "Carène",
+      "Sirius"
+    ]
+  },
+  {
+    "id": "sci-5-0455",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle lune de Jupiter, à la surface la plus cratérisée du Système solaire, possède le grand bassin d'impact Valhalla ?",
+    "choix": [
+      "Amalthée",
+      "Europe",
+      "Io",
+      "Callisto"
+    ],
+    "reponse": 3,
+    "explication": "C'est la deuxième plus grosse lune de Jupiter. Sa surface très ancienne montre une activité géologique presque nulle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Callisto_(lune)",
+    "verif": [
+      "Valhalla",
+      "cratérisé"
+    ]
+  },
+  {
+    "id": "sci-5-0456",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle mythologie vient le nom de la planète naine Hauméa, dont la forme est très allongée ?",
+    "choix": [
+      "La mythologie aztèque",
+      "La mythologie hawaïenne",
+      "La mythologie nordique",
+      "La mythologie inuite"
+    ],
+    "reponse": 1,
+    "explication": "Elle tourne sur elle-même en moins de quatre heures et possède deux lunes, Hiʻiaka et Namaka, ainsi qu'un anneau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/(136108)_Haum%C3%A9a",
+    "verif": [
+      "hawaïenne",
+      "Namaka"
+    ]
+  },
+  {
+    "id": "sci-5-0457",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que découvrit Félix d'Hérelle en 1917 à l'Institut Pasteur ?",
+    "choix": [
+      "Le bacille de la tuberculose",
+      "Le groupe sanguin AB",
+      "Des virus qui détruisent les bactéries",
+      "La première vitamine"
+    ],
+    "reponse": 2,
+    "explication": "Il nomma « bactériophages » ces virus mangeurs de bactéries, que l'on étudie de nouveau face à la résistance aux antibiotiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/F%C3%A9lix_d'H%C3%A9relle",
+    "verif": [
+      "bactériophage",
+      "1917"
+    ]
+  },
+  {
+    "id": "sci-5-0458",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel geste audacieux Werner Forssmann fit-il sur lui-même en 1929 ?",
+    "choix": [
+      "Il se vaccina contre la rage",
+      "Il s'endormit avec de l'éther",
+      "Il se priva de sommeil pendant onze jours",
+      "Il fit glisser une sonde jusqu'à son cœur"
+    ],
+    "reponse": 3,
+    "explication": "Il marcha ensuite jusqu'à la salle de radiographie pour le prouver. Il reçut le prix Nobel en 1956.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Werner_Forssmann",
+    "verif": [
+      "1929",
+      "1956",
+      "cathétérisme"
+    ]
+  },
+  {
+    "id": "sci-5-0459",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin néerlandais reçut le prix Nobel en 1924 pour la mise au point de l'électrocardiogramme ?",
+    "choix": [
+      "Pieter Zeeman",
+      "Christiaan Eijkman",
+      "Willem Einthoven",
+      "Frits Zernike"
+    ],
+    "reponse": 2,
+    "explication": "Son premier appareil pesait près de 300 kg. Les lettres P, Q, R, S et T qu'il choisit servent toujours à nommer les ondes du tracé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Willem_Einthoven",
+    "verif": [
+      "1924",
+      "galvanomètre"
+    ]
+  },
+  {
+    "id": "sci-5-0460",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle substance en excès dans le sang provoque les crises de goutte ?",
+    "choix": [
+      "L'acide lactique",
+      "Le cholestérol",
+      "L'acide urique",
+      "Le glucose"
+    ],
+    "reponse": 2,
+    "explication": "Ses cristaux se déposent dans les articulations, souvent celle du gros orteil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goutte_(maladie)",
+    "verif": [
+      "acide urique",
+      "orteil"
+    ]
+  },
+  {
+    "id": "sci-5-0461",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle supergéante rouge, dont le nom évoque le dieu Arès, est l'étoile la plus brillante du Scorpion ?",
+    "choix": [
+      "Antarès",
+      "Bételgeuse",
+      "Aldébaran",
+      "Spica"
+    ],
+    "reponse": 0,
+    "explication": "Sa couleur rougeâtre rappelle celle de la planète Mars. À la place du Soleil, elle engloberait l'orbite de Mars.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antar%C3%A8s",
+    "verif": [
+      "Scorpion",
+      "supergéante rouge"
+    ]
+  },
+  {
+    "id": "sci-5-0462",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays est né le langage de programmation Ruby, conçu par Yukihiro Matsumoto ?",
+    "choix": [
+      "La Finlande",
+      "Les États-Unis",
+      "Le Japon",
+      "La Corée du Sud"
+    ],
+    "reponse": 2,
+    "explication": "Son créateur, surnommé « Matz », l'a publié en 1995. Le nom est un clin d'œil à la « perle » du langage Perl.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ruby_(informatique)",
+    "verif": [
+      "Matsumoto",
+      "1995",
+      "Japon"
+    ]
+  },
+  {
+    "id": "sci-5-0463",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a cartographié la géologue américaine Marie Tharp avec Bruce Heezen ?",
+    "choix": [
+      "La face cachée de la Lune",
+      "Les grottes d'Europe",
+      "Les volcans d'Hawaï",
+      "Le fond des océans"
+    ],
+    "reponse": 3,
+    "explication": "Elle repéra une vallée au milieu de la dorsale atlantique, un indice majeur en faveur de la dérive des continents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marie_Tharp",
+    "verif": [
+      "Heezen",
+      "océan"
+    ]
+  },
+  {
+    "id": "sci-5-0464",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La dolomite et les Dolomites doivent leur nom à un géologue français du XVIIIe siècle. Lequel ?",
+    "choix": [
+      "Horace-Bénédict de Saussure",
+      "Georges Cuvier",
+      "Élie de Beaumont",
+      "Déodat de Dolomieu"
+    ],
+    "reponse": 3,
+    "explication": "Il remarqua que cette roche, contrairement au calcaire, réagissait peu à l'acide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/D%C3%A9odat_Gratet_de_Dolomieu",
+    "verif": [
+      "dolomite",
+      "Dolomites"
+    ]
+  },
+  {
+    "id": "sci-5-0465",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle roche, riche en olivine, compose l'essentiel du manteau supérieur de la Terre ?",
+    "choix": [
+      "Le grès",
+      "La péridotite",
+      "Le granite",
+      "L'ardoise"
+    ],
+    "reponse": 1,
+    "explication": "Sa fusion partielle sous les dorsales donne le basalte des fonds océaniques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/P%C3%A9ridotite",
+    "verif": [
+      "olivine",
+      "manteau supérieur"
+    ]
+  },
+  {
+    "id": "sci-5-0466",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La période du Jurassique doit son nom au massif du Jura.",
+    "reponse": true,
+    "explication": "Alexandre Brongniart reprit ce nom en pensant aux calcaires de ces montagnes, situées entre la France et la Suisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jurassique",
+    "verif": [
+      "Jura",
+      "Brongniart"
+    ]
   }
 ]

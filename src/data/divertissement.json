@@ -11698,5 +11698,467 @@
       "Brno",
       "1904"
     ]
+  },
+  {
+    "id": "div-5-0391",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel musée parisien présente les huit grands panneaux des « Nymphéas » de Monet dans deux salles ovales ?",
+    "choix": [
+      "Le musée Picasso",
+      "Le musée d'Orsay",
+      "Le musée de l'Orangerie",
+      "Le musée du Louvre"
+    ],
+    "reponse": 2,
+    "explication": "Monet offrit ces toiles à l'État au lendemain de l'armistice de 1918. Le musée ouvrit en 1927, après sa mort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l'Orangerie",
+    "verif": [
+      "Nymphéas",
+      "1927"
+    ]
+  },
+  {
+    "id": "div-5-0392",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel détail étonnant a-t-on reproché à « La Grande Odalisque » d'Ingres, peinte en 1814 ?",
+    "choix": [
+      "Elle a des vertèbres en trop",
+      "Elle a six doigts à la main gauche",
+      "Son visage est celui d'un homme",
+      "Son ombre est du mauvais côté"
+    ],
+    "reponse": 0,
+    "explication": "Ingres étira volontairement le dos pour obtenir une ligne plus gracieuse. Le tableau est au Louvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Grande_Odalisque",
+    "verif": [
+      "vertèbres",
+      "Ingres"
+    ]
+  },
+  {
+    "id": "div-5-0393",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur italien est l'auteur de « Psyché ranimée par le baiser de l'Amour », conservée au Louvre ?",
+    "choix": [
+      "Le Bernin",
+      "Benvenuto Cellini",
+      "Donatello",
+      "Antonio Canova"
+    ],
+    "reponse": 3,
+    "explication": "Ce maître du néoclassicisme travailla aussi pour Napoléon et sa famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l'Amour",
+    "verif": [
+      "Canova",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0394",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la cour de quel monument parisien se trouvent les colonnes rayées de Daniel Buren, « Les Deux Plateaux » ?",
+    "choix": [
+      "L'hôtel des Invalides",
+      "Le palais du Luxembourg",
+      "Le Palais-Royal",
+      "L'hôtel de Soubise"
+    ],
+    "reponse": 2,
+    "explication": "L'œuvre compte 260 colonnes de marbre noir et blanc. Elle souleva une vive polémique en 1986.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Deux_Plateaux",
+    "verif": [
+      "Palais-Royal",
+      "260"
+    ]
+  },
+  {
+    "id": "div-5-0395",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels matériaux inhabituels Degas ajouta-t-il à la cire de sa « Petite Danseuse de quatorze ans » ?",
+    "choix": [
+      "Du verre et du papier journal",
+      "Des pièces d'or et de la soie",
+      "Un vrai tutu et de vrais cheveux",
+      "Des plumes et de la nacre"
+    ],
+    "reponse": 2,
+    "explication": "L'œuvre choqua le public en 1881. Les bronzes que l'on voit dans les musées ont été fondus après la mort de Degas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Petite_Danseuse_de_quatorze_ans",
+    "verif": [
+      "cire",
+      "1881",
+      "cheveux"
+    ]
+  },
+  {
+    "id": "div-5-0396",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays était le peintre expressionniste Egon Schiele, mort de la grippe espagnole en 1918 ?",
+    "choix": [
+      "Les Pays-Bas",
+      "La Belgique",
+      "L'Autriche",
+      "La Norvège"
+    ],
+    "reponse": 2,
+    "explication": "Il n'avait que 28 ans. Gustav Klimt, qui l'avait encouragé, était mort la même année.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Egon_Schiele",
+    "verif": [
+      "grippe espagnole",
+      "Klimt",
+      "autrichien"
+    ]
+  },
+  {
+    "id": "div-5-0397",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre mexicain, mari de Frida Kahlo, est célèbre pour ses grandes fresques murales ?",
+    "choix": [
+      "David Alfaro Siqueiros",
+      "Rufino Tamayo",
+      "Diego Rivera",
+      "José Clemente Orozco"
+    ],
+    "reponse": 2,
+    "explication": "Sa fresque du Rockefeller Center, à New York, fut détruite en 1934 parce qu'on y voyait Lénine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Diego_Rivera",
+    "verif": [
+      "Rockefeller",
+      "Kahlo"
+    ]
+  },
+  {
+    "id": "div-5-0398",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que poursuit le bébé qui nage sur la pochette de « Nevermind », l'album de Nirvana sorti en 1991 ?",
+    "choix": [
+      "Une guitare",
+      "Un ballon",
+      "Un billet d'un dollar",
+      "Un poisson rouge"
+    ],
+    "reponse": 2,
+    "explication": "La photo fut prise dans une piscine de Californie ; le billet et l'hameçon furent ajoutés ensuite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nevermind",
+    "verif": [
+      "billet",
+      "hameçon",
+      "piscine"
+    ]
+  },
+  {
+    "id": "div-5-0399",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel compositeur français a créé en 1957 l'opéra « Dialogues des carmélites », d'après un texte de Bernanos ?",
+    "choix": [
+      "Francis Poulenc",
+      "Olivier Messiaen",
+      "Darius Milhaud",
+      "Maurice Ravel"
+    ],
+    "reponse": 0,
+    "explication": "L'histoire s'inspire des carmélites de Compiègne, pendant la Révolution. La création eut lieu à la Scala de Milan.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dialogues_des_carm%C3%A9lites_(op%C3%A9ra)",
+    "verif": [
+      "Poulenc",
+      "Scala"
+    ]
+  },
+  {
+    "id": "div-5-0400",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que peut faire le public pendant « Einstein on the Beach », l'opéra de Philip Glass et Robert Wilson créé à Avignon en 1976 ?",
+    "choix": [
+      "Chanter avec le chœur",
+      "Entrer et sortir librement",
+      "Voter pour choisir la fin",
+      "Changer les décors"
+    ],
+    "reponse": 1,
+    "explication": "L'œuvre dure environ cinq heures, sans entracte ni véritable histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Einstein_on_the_Beach",
+    "verif": [
+      "sortie des spectateurs",
+      "libres"
+    ]
+  },
+  {
+    "id": "div-5-0401",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel artiste suisse est célèbre pour ses machines animées, dont l'une s'autodétruisit à New York en 1960 ?",
+    "choix": [
+      "Max Bill",
+      "Jean Tinguely",
+      "Le Corbusier",
+      "Ferdinand Hodler"
+    ],
+    "reponse": 1,
+    "explication": "Avec Niki de Saint Phalle, il créa la fontaine Stravinsky, près du Centre Pompidou, à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Tinguely",
+    "verif": [
+      "New York",
+      "Saint Phalle",
+      "Stravinsky"
+    ]
+  },
+  {
+    "id": "div-5-0402",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays est Arvo Pärt, compositeur de « Für Alina » et de « Spiegel im Spiegel » ?",
+    "choix": [
+      "L'Estonie",
+      "L'Islande",
+      "La Hongrie",
+      "La Roumanie"
+    ],
+    "reponse": 0,
+    "explication": "Il a inventé un style très dépouillé, le « tintinnabuli », qui évoque le son des cloches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Arvo_P%C3%A4rt",
+    "verif": [
+      "estonien",
+      "tintinnabul"
+    ]
+  },
+  {
+    "id": "div-5-0403",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville de Suède se dresse le Turning Torso, le gratte-ciel vrillé de l'architecte Santiago Calatrava ?",
+    "choix": [
+      "Malmö",
+      "Uppsala",
+      "Göteborg",
+      "Stockholm"
+    ],
+    "reponse": 0,
+    "explication": "Inauguré en 2005 face à Copenhague, il pivote de 90° entre sa base et son sommet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Turning_Torso",
+    "verif": [
+      "Calatrava",
+      "Malmö",
+      "2005"
+    ]
+  },
+  {
+    "id": "div-5-0404",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait le bassiste Paul Simonon sur la pochette de l'album « London Calling » des Clash ?",
+    "choix": [
+      "Il traverse un passage piéton",
+      "Il saute dans la Tamise",
+      "Il fracasse sa basse sur la scène",
+      "Il joue assis sur un trône"
+    ],
+    "reponse": 2,
+    "explication": "La photo est de Pennie Smith. Le lettrage rose et vert rend hommage au premier album d'Elvis Presley.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/London_Calling",
+    "verif": [
+      "Simonon",
+      "Pennie Smith",
+      "Presley"
+    ]
+  },
+  {
+    "id": "div-5-0405",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel cinéaste iranien a reçu la Palme d'or en 1997 pour « Le Goût de la cerise » ?",
+    "choix": [
+      "Abbas Kiarostami",
+      "Asghar Farhadi",
+      "Mohsen Makhmalbaf",
+      "Jafar Panahi"
+    ],
+    "reponse": 0,
+    "explication": "Il partagea la récompense avec le Japonais Shōhei Imamura, auteur de « L'Anguille ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Go%C3%BBt_de_la_cerise",
+    "verif": [
+      "Kiarostami",
+      "1997",
+      "L'Anguille"
+    ]
+  },
+  {
+    "id": "div-5-0406",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle actrice reçut l'Oscar en 1954 pour son rôle de princesse en fugue dans « Vacances romaines » ?",
+    "choix": [
+      "Grace Kelly",
+      "Audrey Hepburn",
+      "Gina Lollobrigida",
+      "Ingrid Bergman"
+    ],
+    "reponse": 1,
+    "explication": "Gregory Peck y joue un journaliste. Le scénariste Dalton Trumbo, mis sur liste noire, n'avait pas pu signer le film.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vacances_romaines",
+    "verif": [
+      "Audrey Hepburn",
+      "Trumbo"
+    ]
+  },
+  {
+    "id": "div-5-0407",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle île italienne se trouve la villa Malaparte, décor du film « Le Mépris » de Jean-Luc Godard ?",
+    "choix": [
+      "Capri",
+      "Stromboli",
+      "Elbe",
+      "Ischia"
+    ],
+    "reponse": 0,
+    "explication": "Brigitte Bardot et Michel Piccoli y jouent un couple qui se défait. Fritz Lang y joue son propre rôle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_M%C3%A9pris_(film)",
+    "verif": [
+      "Capri",
+      "Malaparte"
+    ]
+  },
+  {
+    "id": "div-5-0408",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le film « Good Bye, Lenin! », que cache Alex à sa mère sortie du coma ?",
+    "choix": [
+      "La vente de leur maison",
+      "La chute du mur de Berlin",
+      "Son départ pour l'armée",
+      "La mort de son mari"
+    ],
+    "reponse": 1,
+    "explication": "Il recrée l'Allemagne de l'Est dans leur appartement, jusqu'à fabriquer de faux journaux télévisés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Good_Bye,_Lenin!",
+    "verif": [
+      "coma",
+      "mur"
+    ]
+  },
+  {
+    "id": "div-5-0409",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quel pays imaginaire d'Amérique du Sud vit le Marsupilami, l'animal créé par Franquin ?",
+    "reponse": "La Palombie",
+    "variantes": [
+      "Palombie"
+    ],
+    "explication": "Il apparut en 1952 dans une aventure de Spirou et Fantasio, « Spirou et les Héritiers ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marsupilami",
+    "verif": [
+      "Palombie",
+      "1952"
+    ]
+  },
+  {
+    "id": "div-5-0410",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel magazine pour petites filles est née Bécassine, en 1905 ?",
+    "choix": [
+      "Fillette",
+      "Lisette",
+      "La Semaine de Suzette",
+      "Le Journal de Mickey"
+    ],
+    "reponse": 2,
+    "explication": "Sa première histoire aurait servi à remplir une page restée vide. Le dessinateur Émile Pinchon lui donna sa robe verte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/B%C3%A9cassine_(bande_dessin%C3%A9e)",
+    "verif": [
+      "La Semaine de Suzette",
+      "1905",
+      "Pinchon"
+    ]
+  },
+  {
+    "id": "div-5-0411",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mangaka est l'auteur de « Ghost in the Shell », dont l'héroïne est le major Motoko Kusanagi ?",
+    "choix": [
+      "Yukito Kishiro",
+      "Leiji Matsumoto",
+      "Katsuhiro Ōtomo",
+      "Masamune Shirow"
+    ],
+    "reponse": 3,
+    "explication": "Le manga parut à partir de 1989. Mamoru Oshii en tira en 1995 un film d'animation qui inspira « Matrix ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ghost_in_the_Shell",
+    "verif": [
+      "Shirow",
+      "Oshii"
+    ]
+  },
+  {
+    "id": "div-5-0412",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la série animée japonaise « Cowboy Bebop », le « Bebop » est le nom du vaisseau spatial des héros.",
+    "reponse": true,
+    "explication": "La série de Shin'ichirō Watanabe suit des chasseurs de primes en 2071, sur une musique jazz de Yōko Kanno.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cowboy_Bebop",
+    "verif": [
+      "vaisseau",
+      "Watanabe",
+      "Kanno"
+    ]
   }
 ]

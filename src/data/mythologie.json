@@ -12677,5 +12677,466 @@
       "œil",
       "front"
     ]
+  },
+  {
+    "id": "myt-5-0403",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de mères le dieu nordique Heimdall a-t-il, selon les textes ?",
+    "choix": [
+      "Trois",
+      "Douze",
+      "Deux",
+      "Neuf"
+    ],
+    "reponse": 3,
+    "explication": "Ces neuf sœurs sont peut-être des vagues, filles d'Ægir. Heimdall garde le pont des dieux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heimdall",
+    "verif": [
+      "neuf mères"
+    ]
+  },
+  {
+    "id": "myt-5-0404",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel chevalier de la Table ronde, sénéchal du royaume, a été élevé avec le jeune Arthur comme un frère ?",
+    "reponse": "Keu",
+    "variantes": [
+      "Kay",
+      "Kai",
+      "Kaï",
+      "Ké",
+      "Messire Keu",
+      "Sire Keu"
+    ],
+    "explication": "Fils d'Antor (Hector), il est souvent décrit comme moqueur et vantard. Les Anglais l'appellent Sir Kay.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Keu",
+    "verif": [
+      "sénéchal",
+      "frère"
+    ]
+  },
+  {
+    "id": "myt-5-0405",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le folklore scandinave, quel détail trahit la huldra, belle créature de la forêt ?",
+    "choix": [
+      "Des ailes de corbeau",
+      "Des cheveux de glace",
+      "Un troisième œil",
+      "Une queue de vache"
+    ],
+    "reponse": 3,
+    "explication": "Dans certaines régions, son dos est creux comme un vieil arbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Huldra",
+    "verif": [
+      "queue de vache"
+    ]
+  },
+  {
+    "id": "myt-5-0406",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel monstre marin géant des légendes scandinaves est décrit par l'évêque Erik Pontoppidan comme pareil à une île flottante ?",
+    "choix": [
+      "Le léviathan",
+      "Le jörmungand",
+      "Charybde",
+      "Le kraken"
+    ],
+    "reponse": 3,
+    "explication": "Les récits de marins ont sans doute été inspirés par de vrais calmars géants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kraken",
+    "verif": [
+      "Pontoppidan",
+      "île",
+      "calmar"
+    ]
+  },
+  {
+    "id": "myt-5-0407",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet précieux Freyr confie-t-il à son serviteur Skírnir pour conquérir la géante Gerd ?",
+    "choix": [
+      "Son épée qui combat toute seule",
+      "Son anneau qui se multiplie",
+      "Son marteau",
+      "Son sanglier aux soies d'or"
+    ],
+    "reponse": 0,
+    "explication": "Cette arme lui manquera lors du Ragnarök, où il affrontera le géant de feu Surt.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Freyr",
+    "verif": [
+      "Gerd",
+      "épée",
+      "Skírnir"
+    ]
+  },
+  {
+    "id": "myt-5-0408",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la cosmogonie d'Héliopolis, quel dieu solaire se crée lui-même à partir des eaux primordiales du Noun ?",
+    "choix": [
+      "Osiris",
+      "Atoum",
+      "Horus",
+      "Ptah"
+    ],
+    "reponse": 1,
+    "explication": "Il donne ensuite naissance à Chou et Tefnout, l'air et l'humidité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Atoum",
+    "verif": [
+      "Héliopolis",
+      "Noun",
+      "Tefnout"
+    ]
+  },
+  {
+    "id": "myt-5-0409",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment Amphion éleva-t-il les remparts de Thèbes, selon la légende ?",
+    "choix": [
+      "En semant des cailloux sacrés",
+      "En changeant des géants en rochers",
+      "En commandant à une armée de fourmis",
+      "En jouant de la lyre, ce qui fit bouger les pierres"
+    ],
+    "reponse": 3,
+    "explication": "Son frère jumeau Zéthos portait, lui, les pierres sur son dos.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amphion",
+    "verif": [
+      "lyre",
+      "pierres",
+      "Zéthos"
+    ]
+  },
+  {
+    "id": "myt-5-0410",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pourquoi Zeus foudroya-t-il Capanée, l'un des sept chefs qui attaquaient Thèbes ?",
+    "choix": [
+      "Il avait volé l'égide d'Athéna",
+      "Il se vanta que même Zeus ne l'arrêterait pas",
+      "Il avait refusé de combattre",
+      "Il avait brûlé l'oracle de Delphes"
+    ],
+    "reponse": 1,
+    "explication": "Il fut frappé alors qu'il grimpait à l'échelle dressée contre la muraille. Dante le place parmi les blasphémateurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Capan%C3%A9e",
+    "verif": [
+      "foudroyé",
+      "mépris"
+    ]
+  },
+  {
+    "id": "myt-5-0411",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la légende irlandaise, de quel héros le poète Oisín est-il le fils ?",
+    "choix": [
+      "Fionn mac Cumhaill",
+      "Conchobar",
+      "Cúchulainn",
+      "Lug"
+    ],
+    "reponse": 0,
+    "explication": "Selon un récit célèbre, il passa 300 ans au pays de la jeunesse en croyant n'y être resté que trois ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ois%C3%ADn",
+    "verif": [
+      "Fionn",
+      "Niamh"
+    ]
+  },
+  {
+    "id": "myt-5-0412",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dieu marin, père de cinquante nymphes, est surnommé « le Vieillard de la mer » dans l'« Iliade » ?",
+    "choix": [
+      "Océan",
+      "Nérée",
+      "Poséidon",
+      "Triton"
+    ],
+    "reponse": 1,
+    "explication": "Il est le père de Thétis, la mère d'Achille. Le même surnom désigne Protée dans l'« Odyssée ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vieillard_de_la_mer",
+    "verif": [
+      "Nérée",
+      "Thétis"
+    ]
+  },
+  {
+    "id": "myt-5-0413",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal accompagne Hygie, fille d'Asclépios et déesse de la santé ?",
+    "choix": [
+      "Un serpent",
+      "Une chouette",
+      "Un paon",
+      "Une biche"
+    ],
+    "reponse": 0,
+    "explication": "Il boit dans sa coupe : cette image est devenue l'emblème des pharmaciens. Le mot « hygiène » vient de son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hygie",
+    "verif": [
+      "serpent",
+      "coupe",
+      "hygiène"
+    ]
+  },
+  {
+    "id": "myt-5-0414",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel brigand obligeait les voyageurs à lui laver les pieds avant de les pousser dans la mer, jusqu'à sa rencontre avec Thésée ?",
+    "choix": [
+      "Cacus",
+      "Sciron",
+      "Cercyon",
+      "Sinis"
+    ],
+    "reponse": 1,
+    "explication": "Il opérait sur des falaises près de Mégare. Une tortue géante attendait les victimes en bas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sciron",
+    "verif": [
+      "tortue",
+      "Mégare",
+      "Thésée"
+    ]
+  },
+  {
+    "id": "myt-5-0415",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que protégeait le dieu romain Terminus ?",
+    "choix": [
+      "Les portes des maisons",
+      "Les bornes et les limites des champs",
+      "Les voyageurs en fin de route",
+      "Les morts avant leur départ"
+    ],
+    "reponse": 1,
+    "explication": "Il refusa de céder sa place à Jupiter sur le Capitole. Sa fête, les Terminalia, avait lieu le 23 février.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Terminus_(mythologie)",
+    "verif": [
+      "bornes",
+      "Terminalia"
+    ]
+  },
+  {
+    "id": "myt-5-0416",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans l'« Énéide », quelle guerrière des Volsques, rapide à la course, combat aux côtés de Turnus ?",
+    "choix": [
+      "Lavinia",
+      "Hippolyte",
+      "Camille",
+      "Atalante"
+    ],
+    "reponse": 2,
+    "explication": "Son père l'avait attachée à un javelot pour lui faire traverser un fleuve, en la vouant à Diane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camille_(femme_guerri%C3%A8re)",
+    "verif": [
+      "Volsques",
+      "Diane"
+    ]
+  },
+  {
+    "id": "myt-5-0417",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quel animal doit arriver Kalki, le dernier avatar de Vishnou attendu à la fin de notre ère ?",
+    "choix": [
+      "Un tigre",
+      "Un éléphant noir",
+      "Un aigle d'or",
+      "Un cheval blanc"
+    ],
+    "reponse": 3,
+    "explication": "Une épée étincelante à la main, il mettra fin au Kali Yuga, l'âge sombre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kalki",
+    "verif": [
+      "cheval blanc",
+      "Kali Yuga"
+    ]
+  },
+  {
+    "id": "myt-5-0418",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle créature aquatique sert de monture à Varuna, dieu hindou des eaux ?",
+    "choix": [
+      "L'apsara",
+      "Le makara",
+      "Le naga",
+      "Le garuda"
+    ],
+    "reponse": 1,
+    "explication": "Cet animal fabuleux mêle souvent crocodile, poisson et éléphant. Il correspond au signe du Capricorne en Inde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Varuna",
+    "verif": [
+      "makara"
+    ]
+  },
+  {
+    "id": "myt-5-0419",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Avec quel animal le petit héros japonais Kintarō, doté d'une force prodigieuse, s'entraîne-t-il à la lutte ?",
+    "choix": [
+      "Un cerf",
+      "Un ours",
+      "Un dragon",
+      "Un singe géant"
+    ],
+    "reponse": 1,
+    "explication": "Élevé sur le mont Ashigara, il porte une hache et un tablier rouge. Il devint plus tard le guerrier Sakata no Kintoki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kintar%C5%8D",
+    "verif": [
+      "ours",
+      "Sakata"
+    ]
+  },
+  {
+    "id": "myt-5-0420",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment le fenghuang chinois, oiseau fabuleux associé à l'impératrice, est-il souvent appelé en Occident ?",
+    "choix": [
+      "Le griffon de jade",
+      "Le phénix chinois",
+      "Le cygne impérial",
+      "Le paon céleste"
+    ],
+    "reponse": 1,
+    "explication": "Contrairement au phénix grec, il ne renaît pas de ses cendres. Il forme un couple avec le dragon, symbole de l'empereur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fenghuang",
+    "verif": [
+      "phénix",
+      "impératrice",
+      "dragon"
+    ]
+  },
+  {
+    "id": "myt-5-0421",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel jeu les jumeaux mayas Hunahpu et Ixbalanque affrontent-ils les seigneurs du monde souterrain ?",
+    "choix": [
+      "Les échecs",
+      "Le jeu de dés",
+      "Le tir à l'arc",
+      "Le jeu de balle"
+    ],
+    "reponse": 3,
+    "explication": "Leur histoire est racontée dans le « Popol Vuh ». À la fin, ils deviennent le Soleil et la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hunahpu_et_Ixbalanque",
+    "verif": [
+      "jeu de balle",
+      "Popol Vuh"
+    ]
+  },
+  {
+    "id": "myt-5-0422",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où vit le vodianoï, esprit des contes slaves à l'allure de vieillard barbu couvert d'algues ?",
+    "choix": [
+      "Dans les champs de blé",
+      "Au sommet des montagnes",
+      "Dans le poêle de la maison",
+      "Au fond des rivières et des étangs"
+    ],
+    "reponse": 3,
+    "explication": "Les meuniers et les pêcheurs lui faisaient des offrandes pour éviter sa colère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vodiano%C3%AF",
+    "verif": [
+      "meuniers"
+    ]
+  },
+  {
+    "id": "myt-5-0423",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel objet tient le dieu gaulois Sucellos ?",
+    "choix": [
+      "Un trident",
+      "Une lyre",
+      "Une roue",
+      "Un maillet à long manche"
+    ],
+    "reponse": 3,
+    "explication": "Son nom signifie « celui qui frappe bien ». On le montre souvent avec la déesse Nantosuelta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sucellos",
+    "verif": [
+      "maillet",
+      "Nantosuelta"
+    ]
+  },
+  {
+    "id": "myt-5-0424",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans la légende irlandaise, le héros Cúchulainn apprend l'art du combat auprès d'une guerrière, Scáthach.",
+    "reponse": true,
+    "explication": "Elle vivait dans la forteresse d'une île qui serait Skye, en Écosse, et lui remit la lance Gae Bolga.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sc%C3%A1thach",
+    "verif": [
+      "Cúchulainn",
+      "Gae Bolga"
+    ]
   }
 ]

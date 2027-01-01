@@ -12055,5 +12055,424 @@
       "heureux",
       "1942"
     ]
+  },
+  {
+    "id": "fr-5-0396",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Le Rivage des Syrtes » de Julien Gracq, quel pays est l'ennemi endormi de la seigneurie d'Orsenna ?",
+    "choix": [
+      "La Syldavie",
+      "Le Gondor",
+      "Le Farghestan",
+      "La Ruritanie"
+    ],
+    "reponse": 2,
+    "explication": "Les deux États sont en guerre depuis trois siècles sans plus se battre. Gracq refusa le prix Goncourt pour ce roman en 1951.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Rivage_des_Syrtes",
+    "verif": [
+      "Farghestan",
+      "Orsenna"
+    ]
+  },
+  {
+    "id": "fr-5-0397",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel récit de 1960 Romain Gary raconte-t-il son enfance et l'amour immense que lui portait sa mère ?",
+    "choix": [
+      "Les Cerfs-volants",
+      "La Vie devant soi",
+      "La Promesse de l'aube",
+      "Les Racines du ciel"
+    ],
+    "reponse": 2,
+    "explication": "De Wilno à Nice, sa mère lui prédit qu'il sera ambassadeur de France et grand écrivain.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Promesse_de_l'aube",
+    "verif": [
+      "1960",
+      "mère"
+    ]
+  },
+  {
+    "id": "fr-5-0398",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain est l'auteur du « Journal d'un curé de campagne », paru en 1936 ?",
+    "choix": [
+      "François Mauriac",
+      "Georges Bernanos",
+      "Charles Péguy",
+      "Paul Claudel"
+    ],
+    "reponse": 1,
+    "explication": "Le jeune prêtre du roman est curé d'Ambricourt, dans le nord de la France. Robert Bresson en tira un film en 1951.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Journal_d'un_cur%C3%A9_de_campagne",
+    "verif": [
+      "Bernanos",
+      "Ambricourt"
+    ]
+  },
+  {
+    "id": "fr-5-0399",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman d'Irène Némirovsky, resté dans une valise pendant des décennies, a reçu le prix Renaudot en 2004, longtemps après sa mort ?",
+    "choix": [
+      "Les Chiens et les Loups",
+      "Le Bal",
+      "Suite française",
+      "David Golder"
+    ],
+    "reponse": 2,
+    "explication": "Le manuscrit, écrit en 1942 sur l'exode et l'Occupation, fut conservé puis recopié par sa fille Denise Epstein.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Suite_fran%C3%A7aise_(roman)",
+    "verif": [
+      "2004",
+      "Renaudot"
+    ]
+  },
+  {
+    "id": "fr-5-0400",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Le Diable boiteux » de Lesage, quel démon soulève les toits de Madrid pour montrer ce qui se passe dans les maisons ?",
+    "choix": [
+      "Asmodée",
+      "Méphistophélès",
+      "Astaroth",
+      "Belzébuth"
+    ],
+    "reponse": 0,
+    "explication": "Délivré d'une fiole par un étudiant, il le remercie en lui dévoilant la vie secrète des habitants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Diable_boiteux_(roman)",
+    "verif": [
+      "Asmodée",
+      "Madrid"
+    ]
+  },
+  {
+    "id": "fr-5-0401",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "De quelle ville Bossuet fut-il l'évêque, ce qui lui valut un surnom avec le mot « Aigle » ?",
+    "reponse": "Meaux",
+    "explication": "« L'Aigle de Meaux » est célèbre pour ses oraisons funèbres, dont celle d'Henriette d'Angleterre en 1670.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jacques-B%C3%A9nigne_Bossuet",
+    "verif": [
+      "Meaux",
+      "Aigle"
+    ]
+  },
+  {
+    "id": "fr-5-0402",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel quartier de la capitale se déroule « Le Ventre de Paris » d'Émile Zola ?",
+    "choix": [
+      "Le Marais",
+      "La Goutte d'Or",
+      "Les Halles",
+      "Montmartre"
+    ],
+    "reponse": 2,
+    "explication": "Florent, évadé du bagne, y devient inspecteur à la marée. Le roman est célèbre pour sa « symphonie des fromages ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Ventre_de_Paris",
+    "verif": [
+      "Halles",
+      "Florent"
+    ]
+  },
+  {
+    "id": "fr-5-0403",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Les Précieuses ridicules » de Molière, quel valet se fait passer pour un marquis auprès de Magdelon et Cathos ?",
+    "choix": [
+      "Covielle",
+      "Mascarille",
+      "Scapin",
+      "Sganarelle"
+    ],
+    "reponse": 1,
+    "explication": "Molière jouait lui-même ce rôle. La pièce, créée en 1659, fut son premier grand succès à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Pr%C3%A9cieuses_ridicules",
+    "verif": [
+      "Mascarille",
+      "Cathos"
+    ]
+  },
+  {
+    "id": "fr-5-0404",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel lac a inspiré à Lamartine son poème « Le Lac » ?",
+    "choix": [
+      "Le lac de Gérardmer",
+      "Le lac d'Annecy",
+      "Le lac du Bourget",
+      "Le lac Léman"
+    ],
+    "reponse": 2,
+    "explication": "Le poète y attendait Julie Charles, rencontrée à Aix-les-Bains et trop malade pour le rejoindre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Lac_(po%C3%A8me)",
+    "verif": [
+      "Bourget",
+      "Julie Charles"
+    ]
+  },
+  {
+    "id": "fr-5-0405",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel poète québécois est l'auteur de « L'Homme rapaillé », paru en 1970 ?",
+    "choix": [
+      "Gaston Miron",
+      "Émile Nelligan",
+      "Gilles Vigneault",
+      "Hector de Saint-Denys Garneau"
+    ],
+    "reponse": 0,
+    "explication": "« Rapaillé » est un québécisme qui veut dire « rassemblé, ramassé ici et là ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gaston_Miron",
+    "verif": [
+      "L'Homme rapaillé"
+    ]
+  },
+  {
+    "id": "fr-5-0406",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain congolais a publié en 1979 « La Vie et demie », fable satirique sur un dictateur imaginaire ?",
+    "choix": [
+      "Sony Labou Tansi",
+      "Tchicaya U Tam'si",
+      "Henri Lopes",
+      "Alain Mabanckou"
+    ],
+    "reponse": 0,
+    "explication": "L'histoire se passe en Katamalanasie. L'auteur dirigea aussi une troupe, le Rocado Zulu Théâtre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sony_Labou_Tansi",
+    "verif": [
+      "La Vie et demie",
+      "Rocado"
+    ]
+  },
+  {
+    "id": "fr-5-0407",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se passe « Notre-Dame du Nil », le roman de Scholastique Mukasonga, prix Renaudot 2012 ?",
+    "choix": [
+      "Le Soudan",
+      "Le Rwanda",
+      "L'Éthiopie",
+      "L'Égypte"
+    ],
+    "reponse": 1,
+    "explication": "Le lycée de jeunes filles du roman est perché près d'une source du Nil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Notre-Dame_du_Nil",
+    "verif": [
+      "Rwanda",
+      "Renaudot"
+    ]
+  },
+  {
+    "id": "fr-5-0408",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui a écrit le poème « Les Roses de Saadi », publié après sa mort en 1860 ?",
+    "choix": [
+      "Delphine de Girardin",
+      "Marceline Desbordes-Valmore",
+      "Anna de Noailles",
+      "Louise Colet"
+    ],
+    "reponse": 1,
+    "explication": "Née à Douai, elle est la seule femme que Verlaine ait placée parmi ses « Poètes maudits ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marceline_Desbordes-Valmore",
+    "verif": [
+      "Les Roses de Saadi",
+      "Douai"
+    ]
+  },
+  {
+    "id": "fr-5-0409",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel personnage de théâtre vient le mot « pantalon » ?",
+    "choix": [
+      "Un valet du théâtre espagnol",
+      "Un clown anglais",
+      "Un vieillard de la comédie italienne",
+      "Un soldat de Molière"
+    ],
+    "reponse": 2,
+    "explication": "Pantalone, marchand vénitien de la commedia dell'arte, portait des chausses longues et étroites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pantalon_(commedia_dell'arte)",
+    "verif": [
+      "Venise",
+      "vieillard"
+    ]
+  },
+  {
+    "id": "fr-5-0410",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "D'où vient le mot « macadam » ?",
+    "choix": [
+      "D'un mot néerlandais signifiant « pavé »",
+      "D'une ville du Canada",
+      "D'un mot arabe désignant le goudron",
+      "Du nom d'un ingénieur écossais"
+    ],
+    "reponse": 3,
+    "explication": "John Loudon McAdam mit au point ce revêtement de pierres concassées et tassées vers 1820.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Macadam_(route)",
+    "verif": [
+      "McAdam",
+      "écossais"
+    ]
+  },
+  {
+    "id": "fr-5-0411",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle figure de style répète un même mot sous plusieurs formes grammaticales, comme dans « Rome, à qui vient ton bras […] vaincre et vaincu » ?",
+    "choix": [
+      "L'oxymore",
+      "La prosopopée",
+      "La litote",
+      "Le polyptote"
+    ],
+    "reponse": 3,
+    "explication": "On joue sur les conjugaisons, les genres ou les nombres d'un même mot : « tel est pris qui croyait prendre ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Polyptote",
+    "verif": [
+      "formes",
+      "prendre"
+    ]
+  },
+  {
+    "id": "fr-5-0412",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'expression « peu me chaut » ?",
+    "choix": [
+      "J'ai froid",
+      "Je n'ai pas compris",
+      "Peu m'importe",
+      "Je suis pressé"
+    ],
+    "reponse": 2,
+    "explication": "« Chaut » vient de l'ancien verbe « chaloir », qui signifiait « importer ». « Nonchalant » a la même origine.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0413",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'expression « sans coup férir » ?",
+    "choix": [
+      "Sans faire de bruit",
+      "Sans avoir prévenu",
+      "Sans réussir à conclure",
+      "Sans rencontrer de résistance"
+    ],
+    "reponse": 3,
+    "explication": "« Férir » est un vieux verbe qui voulait dire « frapper ». À l'origine, on prenait une ville sans se battre.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0414",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lequel de ces quatre noms s'emploie au masculin ?",
+    "choix": [
+      "Épitaphe",
+      "Effluve",
+      "Ébène",
+      "Échappatoire"
+    ],
+    "reponse": 1,
+    "explication": "On dit « un effluve », mais « une épitaphe », « une ébène » et « une échappatoire ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0415",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « conclure » au futur simple : « Demain, le directeur … la réunion. »",
+    "reponse": "conclura",
+    "explication": "Il n'y a pas de « e » avant la terminaison, car l'infinitif est « conclure » et non « concluer ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0416",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe « haïr » au passé simple, à la 1re personne du pluriel ?",
+    "choix": [
+      "Nous haîmes",
+      "Nous haïrâmes",
+      "Nous haissâmes",
+      "Nous haïmes"
+    ],
+    "reponse": 3,
+    "explication": "Le tréma prend la place de l'accent circonflexe habituel (« nous finîmes »).",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0417",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "On écrit correctement « Elles se sont parlé pendant des heures », sans accorder « parlé ».",
+    "reponse": true,
+    "explication": "On parle « à » quelqu'un : « se » est un complément d'objet indirect, donc le participe passé reste invariable.",
+    "valide": true,
+    "source": "langue"
   }
 ]

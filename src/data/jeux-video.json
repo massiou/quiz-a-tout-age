@@ -10753,5 +10753,462 @@
       "océan",
       "Matt Nava"
     ]
+  },
+  {
+    "id": "jv-5-0376",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « The Legend of Zelda: Majora's Mask », combien de jours reste-t-il avant que la Lune s'écrase sur Termina ?",
+    "choix": [
+      "Un",
+      "Sept",
+      "Trente",
+      "Trois"
+    ],
+    "reponse": 3,
+    "explication": "Link peut remonter le temps avec son ocarina et revivre sans fin ces trois jours.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora's_Mask",
+    "verif": [
+      "trois jours",
+      "Termina"
+    ]
+  },
+  {
+    "id": "jv-5-0377",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelle l'île tropicale que Mario doit nettoyer dans « Super Mario Sunshine » ?",
+    "choix": [
+      "L'île Delfino",
+      "L'île Koholint",
+      "L'île Yoshi",
+      "L'île Dinosaure"
+    ],
+    "reponse": 0,
+    "explication": "Il utilise un appareil à jet d'eau, J.E.T. Le nom de l'île évoque le dauphin en italien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Sunshine",
+    "verif": [
+      "Delfino",
+      "GameCube"
+    ]
+  },
+  {
+    "id": "jv-5-0378",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle princesse Mario sauve-t-il au royaume de Sarasaland dans « Super Mario Land » (1989) ?",
+    "choix": [
+      "Harmonie",
+      "Peach",
+      "Pauline",
+      "Daisy"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu fut produit par Gunpei Yokoi pour la sortie de la Game Boy, sans la participation de Shigeru Miyamoto.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_Land",
+    "verif": [
+      "Daisy",
+      "Sarasaland",
+      "Yokoi"
+    ]
+  },
+  {
+    "id": "jv-5-0379",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio, célèbre pour « Final Fantasy », a développé « Super Mario RPG » avec Nintendo en 1996 ?",
+    "choix": [
+      "Konami",
+      "Enix",
+      "Atlus",
+      "Square"
+    ],
+    "reponse": 3,
+    "explication": "Ce fut le dernier jeu de Square sur Super Nintendo. Un remake est sorti sur Switch en 2023.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Super_Mario_RPG",
+    "verif": [
+      "Square",
+      "1996"
+    ]
+  },
+  {
+    "id": "jv-5-0380",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Silent Hill », le jeu de Konami sorti en 1999, qu'est-ce qui enveloppe en permanence la ville ?",
+    "choix": [
+      "Une tempête de sable",
+      "Une aurore boréale",
+      "Une forêt de ronces",
+      "Un épais brouillard"
+    ],
+    "reponse": 3,
+    "explication": "Ce décor servait aussi à masquer les limites d'affichage de la PlayStation. La musique est d'Akira Yamaoka.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Silent_Hill_(jeu_vid%C3%A9o)",
+    "verif": [
+      "brouillard",
+      "Yamaoka"
+    ]
+  },
+  {
+    "id": "jv-5-0381",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait-on pour progresser dans « Pokémon Snap », sorti en 1999 sur Nintendo 64 ?",
+    "choix": [
+      "On peint des Pokémon",
+      "On dresse des Pokémon pour des courses",
+      "On construit un zoo",
+      "On photographie des Pokémon sauvages"
+    ],
+    "reponse": 3,
+    "explication": "Le joueur avance sur des rails à bord d'un petit véhicule, et le professeur Chen note ses clichés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Snap",
+    "verif": [
+      "photo",
+      "professeur Chen"
+    ]
+  },
+  {
+    "id": "jv-5-0382",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle région se déroulent les jeux « Pokémon Rubis » et « Saphir » ?",
+    "choix": [
+      "Sinnoh",
+      "Johto",
+      "Unys",
+      "Hoenn"
+    ],
+    "reponse": 3,
+    "explication": "La région s'inspire de l'île japonaise de Kyūshū. Ces jeux introduisirent les combats deux contre deux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Rubis_et_Saphir",
+    "verif": [
+      "Hoenn"
+    ]
+  },
+  {
+    "id": "jv-5-0383",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays réel s'inspire Paldea, la région de « Pokémon Écarlate » et « Violet » ?",
+    "choix": [
+      "L'Espagne",
+      "Le Mexique",
+      "La Grèce",
+      "L'Italie"
+    ],
+    "reponse": 0,
+    "explication": "Son grand lézard, Koraidon ou Miraidon, sert de monture au joueur dans un monde entièrement ouvert.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_%C3%89carlate_et_Violet",
+    "verif": [
+      "Paldea",
+      "Espagne"
+    ]
+  },
+  {
+    "id": "jv-5-0384",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve CCP Games, le studio créateur d'« EVE Online » ?",
+    "choix": [
+      "L'Estonie",
+      "La Nouvelle-Zélande",
+      "L'Islande",
+      "L'Irlande"
+    ],
+    "reponse": 2,
+    "explication": "Dans ce jeu spatial lancé en 2003, des milliers de joueurs gèrent une économie et des batailles dans le même univers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/EVE_Online",
+    "verif": [
+      "CCP",
+      "islandais",
+      "2003"
+    ]
+  },
+  {
+    "id": "jv-5-0385",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel point commun ont les dates des titres de la série « Anno », comme 1602, 1404 ou 1800 ?",
+    "choix": [
+      "Elles marquent toutes un traité de paix",
+      "Ce sont toutes des années bissextiles",
+      "La somme de leurs chiffres est égale à 9",
+      "Ce sont toutes des multiples de 7"
+    ],
+    "reponse": 2,
+    "explication": "La série, née en Allemagne et en Autriche, fait bâtir des colonies et des villes commerçantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anno_(s%C3%A9rie_de_jeux_vid%C3%A9o)",
+    "verif": [
+      "somme des chiffres",
+      "1602"
+    ]
+  },
+  {
+    "id": "jv-5-0386",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve Paradox, l'éditeur de la série de stratégie « Europa Universalis » ?",
+    "choix": [
+      "La Suède",
+      "La Pologne",
+      "La Hongrie",
+      "Les Pays-Bas"
+    ],
+    "reponse": 0,
+    "explication": "Le premier épisode, en 2000, était inspiré d'un jeu de plateau du même nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Paradox_Interactive",
+    "verif": [
+      "suédois",
+      "Stockholm",
+      "Europa Universalis"
+    ]
+  },
+  {
+    "id": "jv-5-0387",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que pilote-t-on notamment dans « Pilotwings », sorti en 1990 sur Super Nintendo ?",
+    "choix": [
+      "Un sous-marin",
+      "Un vaisseau spatial",
+      "Un deltaplane",
+      "Une montgolfière"
+    ],
+    "reponse": 2,
+    "explication": "On y utilise aussi un réacteur dorsal. Cette série de Nintendo se poursuivit sur Nintendo 64, puis sur 3DS.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pilotwings",
+    "verif": [
+      "deltaplane",
+      "1990"
+    ]
+  },
+  {
+    "id": "jv-5-0388",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Cut the Rope », que mange la petite créature verte Om Nom ?",
+    "choix": [
+      "Des bonbons",
+      "Des pièces d'or",
+      "Des pommes",
+      "Des mouches"
+    ],
+    "reponse": 0,
+    "explication": "Il faut couper les cordes au bon moment pour que le bonbon tombe dans sa bouche. Le jeu vient du studio ZeptoLab.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cut_the_Rope",
+    "verif": [
+      "Om Nom",
+      "bonbon",
+      "ZeptoLab"
+    ]
+  },
+  {
+    "id": "jv-5-0389",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient Halfbrick, le studio de « Fruit Ninja » ?",
+    "choix": [
+      "Le Japon",
+      "L'Australie",
+      "L'Afrique du Sud",
+      "Le Canada"
+    ],
+    "reponse": 1,
+    "explication": "Dans ce succès de 2010 sur écran tactile, on tranche les fruits du doigt en évitant les bombes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Halfbrick",
+    "verif": [
+      "australien",
+      "Fruit Ninja"
+    ]
+  },
+  {
+    "id": "jv-5-0390",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le vrai nom de Tails, le renard à deux queues ami de Sonic ?",
+    "choix": [
+      "Miles Prower",
+      "Tim Turner",
+      "Max Speeder",
+      "Foxy Green"
+    ],
+    "reponse": 0,
+    "explication": "C'est un jeu de mots avec « miles per hour » (miles à l'heure). Il apparut dans « Sonic the Hedgehog 2 », en 1992.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miles_%C2%AB_Tails_%C2%BB_Prower",
+    "verif": [
+      "Miles Prower",
+      "renard"
+    ]
+  },
+  {
+    "id": "jv-5-0391",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel accessoire original trouve-t-on sur le côté de la Playdate, petite console jaune de l'éditeur Panic ?",
+    "choix": [
+      "Un micro",
+      "Un stylet aimanté",
+      "Une manivelle",
+      "Une lampe"
+    ],
+    "reponse": 2,
+    "explication": "L'écran est en noir et blanc et non rétroéclairé. La console est livrée avec une « saison » de 24 jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Playdate",
+    "verif": [
+      "manivelle",
+      "Panic"
+    ]
+  },
+  {
+    "id": "jv-5-0392",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que désigne le « MSX », lancé au Japon en 1983 ?",
+    "choix": [
+      "Un réseau de jeu par téléphone",
+      "Une manette à retour de force",
+      "Un salon du jeu vidéo",
+      "Un standard commun à plusieurs marques d'ordinateurs"
+    ],
+    "reponse": 3,
+    "explication": "Sony, Philips ou Yamaha en fabriquèrent. La série « Metal Gear » naquit sur cette famille de machines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/MSX",
+    "verif": [
+      "1983",
+      "standard",
+      "Metal Gear"
+    ]
+  },
+  {
+    "id": "jv-5-0393",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage incarne-t-on dans « Tropico », le jeu de gestion sorti en 2001 ?",
+    "choix": [
+      "Le patron d'un parc aquatique",
+      "Le dirigeant d'une île des Caraïbes",
+      "Le gardien d'un zoo",
+      "Le capitaine d'un cargo"
+    ],
+    "reponse": 1,
+    "explication": "« El Presidente » doit satisfaire son peuple, ménager Américains et Soviétiques et, s'il le veut, remplir son compte en Suisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tropico_(jeu_vid%C3%A9o)",
+    "verif": [
+      "guerre froide",
+      "île",
+      "pouvoir"
+    ]
+  },
+  {
+    "id": "jv-5-0394",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio canadien a créé le premier « Baldur's Gate », sorti en 1998 ?",
+    "choix": [
+      "Ubisoft Montréal",
+      "Relic Entertainment",
+      "Behaviour Interactive",
+      "BioWare"
+    ],
+    "reponse": 3,
+    "explication": "Fondé par des médecins à Edmonton, il créa ensuite « Mass Effect » et « Dragon Age ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Baldur's_Gate",
+    "verif": [
+      "BioWare",
+      "1998"
+    ]
+  },
+  {
+    "id": "jv-5-0395",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle console est sorti en 2001 « Advance Wars », jeu de stratégie au tour par tour développé par Intelligent Systems ?",
+    "choix": [
+      "La Nintendo DS",
+      "La GameCube",
+      "La Game Boy Advance",
+      "La Nintendo 64"
+    ],
+    "reponse": 2,
+    "explication": "La série « Nintendo Wars », dont il fait partie, existait au Japon depuis la Famicom, en 1988.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Advance_Wars",
+    "verif": [
+      "Game Boy Advance",
+      "Intelligent Systems"
+    ]
+  },
+  {
+    "id": "jv-5-0396",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle série de jeux de combat de Namco, née en 1994, oppose notamment les membres de la famille Mishima ?",
+    "reponse": "Tekken",
+    "explication": "Le nom signifie « poing de fer » en japonais. « Tekken 3 » compte parmi les plus grands succès de la PlayStation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tekken",
+    "verif": [
+      "Mishima",
+      "1994",
+      "Namco"
+    ]
+  },
+  {
+    "id": "jv-5-0397",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "« Metal Slug », jeu de tir célèbre pour ses dessins animés image par image, a d'abord été créé pour les machines Neo-Geo.",
+    "reponse": true,
+    "explication": "Le titre est le nom d'un petit char d'assaut que le joueur peut conduire. Le premier épisode date de 1996.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Metal_Slug",
+    "verif": [
+      "Neo-Geo",
+      "1996",
+      "char"
+    ]
   }
 ]
