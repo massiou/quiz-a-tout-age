@@ -1,6 +1,6 @@
 // Vérifie la version publiée (dist/) avant le déploiement :
 // politique de sécurité présente, aucun script ou style venu d'un autre site, aucun pisteur connu.
-import { readFileSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 
 const dossier = process.argv[2] ?? 'dist'
@@ -21,6 +21,13 @@ for (const page of readdirSync(dossier).filter((f) => f.endsWith('.html'))) {
   if (/<script(?![^>]*\ssrc=)[^>]*>\s*\S/.test(html)) erreurs.push(`${page} : script en ligne interdit par la CSP.`)
 }
 if (!readdirSync(dossier).includes('index.html')) erreurs.push('index.html manquant.')
+else {
+  // Aperçu des liens partagés : adresse complète, image publiée, et assez légère (WhatsApp en accepte 600 ko, on garde de la marge).
+  const image = readFileSync(join(dossier, 'index.html'), 'utf8').match(/<meta property="og:image" content="https:\/\/[^/"]+\/([^"]+)"/)?.[1]
+  if (!image) erreurs.push('index.html : image d\'aperçu (og:image) absente ou sans adresse complète.')
+  else if (!existsSync(join(dossier, image))) erreurs.push(`${image} : image d'aperçu des liens manquante.`)
+  else if (statSync(join(dossier, image)).size > 300_000) erreurs.push(`${image} : image d'aperçu trop lourde (300 ko au plus).`)
+}
 
 const PISTEURS = [
   'google-analytics.com', 'googletagmanager.com', 'doubleclick.net', 'facebook.net', 'connect.facebook', 'hotjar', 'segment.io', 'mixpanel',

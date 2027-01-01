@@ -113,6 +113,7 @@ Mise en route (une fois) :
 - **Rejouer en un geste** : l'accueil propose « Rejouer avec… », avec les mêmes joueurs et réglages (`quiz.groupes`, effacé par « Tout effacer »).
 - **Démarrage court** : un prénom et un âge suffisent pour jouer. Les réglages sont facultatifs.
 - **Thèmes visibles** : l'écran des joueurs affiche les thèmes choisis juste au-dessus de « C'est parti ! », avant même d'écrire un prénom ; les toucher ouvre « Thèmes et réglages ».
+- **Aperçu des liens** : un lien du jeu, d'un défi ou d'une partie envoyé sur WhatsApp s'affiche avec une image (`public/apercu-lien.png`), un titre et une description (balises `og:` de `index.html`). L'aperçu est le même pour tous les liens : ce qui suit le `#` n'est jamais transmis au site.
 - **Réglages gardés** : thèmes, nombre de manches et options sont repris à la partie suivante (`quiz.reglages`, effacé par « Tout effacer »).
 
 ## Sécurité et vie privée
