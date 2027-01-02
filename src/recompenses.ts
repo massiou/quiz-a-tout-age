@@ -1,5 +1,5 @@
 import type { Revision } from './revisions'
-import type { BilanQuotidien } from './quotidien'
+import { jourLocal, type BilanQuotidien } from './quotidien'
 import { NIVEAUX, THEMES } from './themes'
 import type { Niveau, PartieJouee, ThemeId } from './types'
 
@@ -47,7 +47,8 @@ export const cleCase = (t: ThemeId, n: Niveau) => `${t}|${n}`
 
 /** Ajoute une partie terminée à la progression (sans toucher aux badges). */
 export function ajouterPartie(p: Progression, partie: PartieJouee): Progression {
-  const jour = partie.date.slice(0, 10)
+  // Jour du joueur, pas celui de Greenwich : une partie jouée à 0 h 30 compte pour la journée qui commence.
+  const jour = jourLocal(new Date(partie.date))
   const parTheme = { ...p.parTheme }
   const carte = { ...p.carte }
   for (const [t, v] of Object.entries(partie.parTheme) as [ThemeId, { bonnes: number }][]) {

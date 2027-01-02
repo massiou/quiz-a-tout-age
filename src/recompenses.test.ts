@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import {
   AVATARS_A_GAGNER, BADGES, COULEURS, ETOILES_MAX, ajouterPartie, attribuerBadges, conditionRemplie, deblocages, depuisHistorique,
   etoilesCase, progressionVide, totalEtoiles,
@@ -28,6 +28,14 @@ describe('progression', () => {
     expect(p.carte['maths|3']).toBe(8)
     expect(p.carte['maths|4']).toBe(4)
     expect(p.jours).toBe(2)
+  })
+  it('compte les jours à l’heure du joueur, pas à celle de Greenwich', () => {
+    vi.stubEnv('TZ', 'Europe/Paris')
+    // 0 h 30 puis 10 h à Paris, le même 2 janvier.
+    const p = depuisHistorique([partie({ date: '2027-01-01T23:30:00.000Z' }), partie({ date: '2027-01-02T09:00:00.000Z' })])
+    vi.unstubAllEnvs()
+    expect(p.jours).toBe(1)
+    expect(p.dernierJour).toBe('2027-01-02')
   })
   it('compte sans-fautes, victoires et diplômes de niveau', () => {
     let p = ajouterPartie(progressionVide(), partie({ bonnes: 10, total: 10, gagne: true }))
