@@ -61,8 +61,11 @@ export interface Ligne {
 /** Même calcul que le service : taux de réussite corrigé pour ceux qui ont peu joué. */
 export const scoreLisse = (bonnes: number, total: number) => (bonnes + 5) / (total + 10)
 
+/** Résultat d'une partie dans un thème. En survie, le niveau change en cours de partie : il est donné pour chaque ligne. */
+export interface DetailTheme { theme: ThemeId; bonnes: number; total: number; niveau?: Niveau }
+
 /** Détail par thème d'une partie, au format attendu par le service (thèmes sans question retirés). */
-export function detailThemes(parTheme: PartieJouee['parTheme']): { theme: ThemeId; bonnes: number; total: number }[] {
+export function detailThemes(parTheme: PartieJouee['parTheme']): DetailTheme[] {
   return (Object.entries(parTheme) as [ThemeId, { bonnes: number; total: number }][])
     .filter(([, t]) => t && t.total > 0)
     .map(([theme, t]) => ({ theme, bonnes: t.bonnes, total: t.total }))
@@ -270,7 +273,10 @@ export function joursRestants(maintenant = new Date()): number {
 }
 
 /** Sorte de partie pour les statistiques anonymes. */
-export type Sorte = 'famille' | 'solo' | 'defi' | 'distance'
+export type Sorte = 'famille' | 'solo' | 'defi' | 'distance' | 'survie' | 'revision'
+
+/** Questions au plus dans une partie, comme dans stats_envoyer : une survie n'a pas de longueur fixée. */
+const maxQuestions = (sorte: Sorte) => (sorte === 'survie' ? 500 : 15)
 
 const CLE_PROFILS = 'quiz.profils'
 
@@ -321,13 +327,12 @@ export async function envoyerStats(
   joueur: Pick<Joueur, 'id' | 'avatar' | 'couleur'>,
   niveau: Niveau,
   sorte: Sorte,
-  parTheme: PartieJouee['parTheme'],
+  themes: DetailTheme[],
   /** Secondes passées par ce joueur sur la partie (null : inconnu, par exemple à distance). */
   duree: number | null = null,
 ): Promise<void> {
-  const themes = detailThemes(parTheme)
   const total = themes.reduce((s, t) => s + t.total, 0)
-  if (!classementActif || themes.length === 0 || total > 15) return
+  if (!classementActif || themes.length === 0 || total > maxQuestions(sorte)) return
   const secondes = duree !== null && Number.isFinite(duree) && duree >= 1 && duree <= 7200 ? Math.round(duree) : null
   const base = { p_niveau: niveau, p_sorte: sorte, p_themes: themes, ...(secondes ? { p_duree: secondes } : {}) }
   const profil = profilDe(joueur.id)

@@ -31,4 +31,4 @@ Essayer aussi dans un navigateur, en taille téléphone, ce qui a changé à l'�
 
 ## Propositions en attente
 
-- **Compter les parties de Survie et les révisions** dans les statistiques : elles n'y apparaissent pas aujourd'hui.
+Aucune pour le moment.

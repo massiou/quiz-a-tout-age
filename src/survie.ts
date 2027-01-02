@@ -3,6 +3,7 @@ import { THEMES } from './themes'
 import { attribuerBadges, badge, deblocages, type Badge, type Progression } from './recompenses'
 import { planifier } from './revisions'
 import { jourLocal } from './quotidien'
+import type { DetailTheme } from './classement'
 import type { Joueur, Niveau, Question, Reponse } from './types'
 
 export const VIES = 3
@@ -44,6 +45,21 @@ export function enregistrerSurvie(avant: Progression, joueur: Joueur, reponses: 
     survie: { parties: (avant.survie?.parties ?? 0) + Number(vies === 0), record: Math.max(avant.survie?.record ?? 0, score) },
     revisions: planifier(avant.revisions, reponses.slice(-1), joueur.id, jourLocal(date)),
   }, date.toISOString()).progression
+}
+
+/** Résultats par thème et par niveau réel des questions (il monte pendant la partie), pour les statistiques de jeu. */
+export function detailSurvie(reponses: readonly Reponse[], banque: readonly Question[], depart: Niveau): DetailTheme[] {
+  const niveaux = new Map(banque.map(q => [q.id, q.niveau]))
+  const lignes = new Map<string, DetailTheme>()
+  for (const r of reponses) {
+    const niveau = niveaux.get(r.questionId) ?? depart
+    const cle = `${r.theme}|${niveau}`
+    const ligne = lignes.get(cle) ?? { theme: r.theme, niveau, bonnes: 0, total: 0 }
+    ligne.total++
+    if (r.correcte) ligne.bonnes++
+    lignes.set(cle, ligne)
+  }
+  return [...lignes.values()]
 }
 
 /** Ce que la partie a apporté, entre la progression de départ et celle de la dernière réponse. */

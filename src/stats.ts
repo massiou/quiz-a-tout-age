@@ -24,11 +24,13 @@ export const statistiquesActives = COMPTEUR !== null
 export const tableauStatistiques = COMPTEUR
 
 /** Ce que l'appli compte : l'ouverture du jeu, et chaque partie lancée selon sa sorte. */
-export type Evenement = 'partie/famille' | 'partie/solo' | 'partie/defi' | 'partie/distance-hote' | 'partie/distance-invite'
+export type Evenement = 'partie/famille' | 'partie/solo' | 'partie/survie' | 'partie/revision' | 'partie/defi' | 'partie/distance-hote' | 'partie/distance-invite'
 
 const TITRES: Record<Evenement, string> = {
   'partie/famille': 'Partie en famille',
   'partie/solo': 'Partie solo',
+  'partie/survie': 'Partie de survie',
+  'partie/revision': 'Séance de révision',
   'partie/defi': 'Défi par lien',
   'partie/distance-hote': 'Partie à distance (hôte)',
   'partie/distance-invite': 'Partie à distance (invité)',

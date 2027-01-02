@@ -167,11 +167,19 @@ create table if not exists public.stats_parties (
   partie uuid not null,
   jouee_le timestamptz not null default now(),
   niveau smallint not null check (niveau between 1 and 5),
-  sorte text not null check (sorte in ('famille', 'solo', 'defi', 'distance')),
+  sorte text not null,
   theme text not null check (theme ~ '^[a-z-]{1,20}$'),
   bonnes smallint not null check (bonnes >= 0),
-  total smallint not null check (total between 1 and 15 and bonnes <= total)
+  total smallint not null
 );
+-- Sortes de parties et nombre de questions par ligne (posés à part pour mettre à jour une base déjà créée).
+-- Une partie de survie n'a pas de longueur fixée : 500 questions au plus, avec une ligne par thème et par niveau atteint.
+alter table public.stats_parties drop constraint if exists stats_parties_sorte_check;
+alter table public.stats_parties add constraint stats_parties_sorte_check
+  check (sorte in ('famille', 'solo', 'defi', 'distance', 'survie', 'revision'));
+alter table public.stats_parties drop constraint if exists stats_parties_check;
+alter table public.stats_parties add constraint stats_parties_check
+  check (total between 1 and case when sorte = 'survie' then 500 else 15 end and bonnes <= total);
 create index if not exists stats_parties_jouee on public.stats_parties (jouee_le);
 alter table public.stats_parties enable row level security;
 revoke all on public.stats_parties from anon, authenticated;
@@ -193,9 +201,10 @@ create index if not exists stats_parties_profil on public.stats_parties (profil,
 alter table public.stats_profils enable row level security;
 revoke all on public.stats_profils from anon, authenticated;
 
--- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout),
+-- Ajoute le résultat d'un joueur (p_themes : [{"theme", "bonnes", "total"}, …], 15 questions au plus en tout, 500 en survie),
 -- avec son profil s'il est donné (p_profil, p_avatar, p_couleur). Au plus 600 résultats par minute pour tout le site,
 -- et 20 parties par heure pour un même profil.
+-- En survie, chaque élément de p_themes peut porter son "niveau" (il monte pendant la partie) ; sinon c'est p_niveau, celui du joueur.
 -- p_duree : secondes passées par ce joueur sur la partie (1 à 7200), facultatif.
 drop function if exists public.stats_envoyer(int, text, jsonb);
 drop function if exists public.stats_envoyer(int, text, jsonb, uuid, text, text);
@@ -206,22 +215,25 @@ declare
   v_valide boolean;
   v_profil uuid := null;
   v_total int;
+  v_max int := case when p_sorte = 'survie' then 500 else 15 end;
+  v_lignes int := case when p_sorte = 'survie' then 100 else 15 end;
   v_duree int := case when p_duree between 1 and 7200 then p_duree end;
 begin
-  if p_niveau not between 1 and 5 or p_sorte not in ('famille', 'solo', 'defi', 'distance') then return false; end if;
-  if jsonb_typeof(p_themes) <> 'array' or jsonb_array_length(p_themes) not between 1 and 15 then return false; end if;
+  if p_niveau not between 1 and 5 or p_sorte not in ('famille', 'solo', 'defi', 'distance', 'survie', 'revision') then return false; end if;
+  if jsonb_typeof(p_themes) <> 'array' or jsonb_array_length(p_themes) not between 1 and v_lignes then return false; end if;
   select bool_and(case when jsonb_typeof(t) = 'object'
                         and coalesce(t->>'theme', '') ~ '^[a-z-]{1,20}$'
-                        and coalesce(t->>'bonnes', '') ~ '^[0-9]{1,2}$'
-                        and coalesce(t->>'total', '') ~ '^[0-9]{1,2}$'
-                   then (t->>'total')::int between 1 and 15 and (t->>'bonnes')::int <= (t->>'total')::int
+                        and coalesce(t->>'bonnes', '') ~ '^[0-9]{1,3}$'
+                        and coalesce(t->>'total', '') ~ '^[0-9]{1,3}$'
+                        and (t->>'niveau' is null or (p_sorte = 'survie' and t->>'niveau' ~ '^[1-5]$'))
+                   then (t->>'total')::int between 1 and v_max and (t->>'bonnes')::int <= (t->>'total')::int
                    else false end)
-         and count(distinct t->>'theme') = count(*)
+         and count(distinct (t->>'theme', coalesce(t->>'niveau', p_niveau::text))) = count(*)
     into v_valide
     from jsonb_array_elements(p_themes) t;
   if not coalesce(v_valide, false) then return false; end if;
   select sum((t->>'total')::int) into v_total from jsonb_array_elements(p_themes) t;
-  if v_total > 15 then return false; end if;
+  if v_total > v_max then return false; end if;
   if (select count(distinct partie) from public.stats_parties where jouee_le > now() - interval '1 minute') >= 600 then return false; end if;
   -- Profil : gardé seulement si l'avatar et la couleur sont valables ; sinon la partie reste anonyme.
   if p_profil is not null and char_length(coalesce(p_avatar, '')) between 1 and 8
@@ -234,7 +246,7 @@ begin
     v_profil := p_profil;
   end if;
   insert into public.stats_parties (partie, niveau, sorte, theme, bonnes, total, profil, duree)
-  select v.id, p_niveau, p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int, v_profil,
+  select v.id, coalesce((t->>'niveau')::int, p_niveau), p_sorte, t->>'theme', (t->>'bonnes')::int, (t->>'total')::int, v_profil,
          round(v_duree::numeric * (t->>'total')::int / v_total)::int
   from jsonb_array_elements(p_themes) t, (select gen_random_uuid() as id) v;
   if random() < 0.01 then

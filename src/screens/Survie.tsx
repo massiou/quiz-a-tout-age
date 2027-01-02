@@ -10,10 +10,12 @@ import { QuestionCarte } from '../ui/QuestionCarte'
 import { useToucheSuivant } from '../ui/clavier'
 import { GainsJoueur } from './Collection'
 
-export function Survie({ joueur, banque, lectureAuto, onAccueil, onRejouer }: {
+export function Survie({ joueur, banque, lectureAuto, onFin, onAccueil, onRejouer }: {
   joueur: Joueur
   banque: Question[]
   lectureAuto: boolean
+  /** Dernière vie perdue : toutes les réponses de la partie. */
+  onFin: (reponses: Reponse[]) => void
   onAccueil: () => void
   onRejouer: () => void
 }) {
@@ -33,7 +35,10 @@ export function Survie({ joueur, banque, lectureAuto, onAccueil, onRejouer }: {
     const progression = enregistrerSurvie(chargerProgression(joueur.id), joueur, suite, new Date())
     sauverProgression(joueur.id, progression)
     retenirQuestions({ [joueur.id]: [r.questionId] })
-    if (!bilanSurvie(joueur.niveau, suite).vies) setFin(resultatSurvie(debut, progression))
+    if (!bilanSurvie(joueur.niveau, suite).vies) {
+      setFin(resultatSurvie(debut, progression))
+      onFin(suite)
+    }
   }
 
   function suivant() {
