@@ -12160,5 +12160,2276 @@
       "Watanabe",
       "Kanno"
     ]
+  },
+  {
+    "id": "div-1-0062",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quoi appuie-t-on pour jouer de cet instrument ?",
+    "image": "🎹",
+    "choix": [
+      "Des feuilles",
+      "Des touches",
+      "Des pédales de vélo"
+    ],
+    "reponse": 1,
+    "explication": "Le piano a des touches blanches et des touches noires.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piano",
+    "verif": [
+      "touches"
+    ]
+  },
+  {
+    "id": "div-1-0063",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la personne qui joue de cet instrument dans un groupe ?",
+    "image": "🥁",
+    "choix": [
+      "Le chanteur",
+      "Le peintre",
+      "Le batteur"
+    ],
+    "reponse": 2,
+    "explication": "Il tape sur des tambours et des cymbales pour donner le rythme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Batterie_(musique)",
+    "verif": [
+      "batteur"
+    ]
+  },
+  {
+    "id": "div-1-0064",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mélange un peintre sur sa palette ?",
+    "image": "🎨",
+    "choix": [
+      "Des couleurs",
+      "Des légumes",
+      "Des lettres"
+    ],
+    "reponse": 0,
+    "explication": "Avec seulement quelques couleurs, on peut en créer beaucoup d'autres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palette_(peinture)",
+    "verif": [
+      "couleurs"
+    ]
+  },
+  {
+    "id": "div-1-0065",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où va-t-on voir des acteurs jouer une pièce ?",
+    "image": "🎭",
+    "choix": [
+      "À la piscine",
+      "Au théâtre",
+      "À la boulangerie"
+    ],
+    "reponse": 1,
+    "explication": "Les acteurs jouent en vrai, devant le public.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre",
+    "verif": [
+      "acteur"
+    ]
+  },
+  {
+    "id": "div-1-0066",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où regarde-t-on un film sur un écran géant ?",
+    "image": "🎬",
+    "choix": [
+      "À la ferme",
+      "Au marché",
+      "Au cinéma"
+    ],
+    "reponse": 2,
+    "explication": "On s'assoit dans le noir, et le film commence !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Salle_de_cin%C3%A9ma",
+    "verif": [
+      "écran"
+    ]
+  },
+  {
+    "id": "div-1-0067",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que faut-il pour faire voler cet objet ?",
+    "image": "🪁",
+    "choix": [
+      "Du vent",
+      "De la neige",
+      "Du sable"
+    ],
+    "reponse": 0,
+    "explication": "On le tient par une longue ficelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerf-volant",
+    "verif": [
+      "vent"
+    ]
+  },
+  {
+    "id": "div-1-0068",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que fait-on avec ce jeu ?",
+    "image": "🧩",
+    "choix": [
+      "On tape dans un ballon",
+      "On assemble des pièces",
+      "On souffle dedans"
+    ],
+    "reponse": 1,
+    "explication": "Quand toutes les pièces sont en place, on voit une image.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Puzzle",
+    "verif": [
+      "pièces"
+    ]
+  },
+  {
+    "id": "div-1-0069",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la princesse qui croque une pomme empoisonnée ?",
+    "choix": [
+      "Cendrillon",
+      "Raiponce",
+      "Blanche-Neige"
+    ],
+    "reponse": 2,
+    "explication": "La pomme lui est donnée par la méchante reine déguisée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Blanche-Neige",
+    "verif": [
+      "pomme"
+    ]
+  },
+  {
+    "id": "div-1-0070",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qui transforme la citrouille en carrosse pour Cendrillon ?",
+    "choix": [
+      "Sa marraine la fée",
+      "Le prince",
+      "Le loup"
+    ],
+    "reponse": 0,
+    "explication": "Mais à minuit, la magie s'arrête !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cendrillon",
+    "verif": [
+      "marraine"
+    ]
+  },
+  {
+    "id": "div-1-0071",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quelle heure Cendrillon doit-elle quitter le bal ?",
+    "choix": [
+      "À midi",
+      "À minuit",
+      "À l'heure du goûter"
+    ],
+    "reponse": 1,
+    "explication": "Après minuit, son carrosse redevient une citrouille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cendrillon",
+    "verif": [
+      "minuit"
+    ]
+  },
+  {
+    "id": "div-1-0072",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Le Vilain Petit Canard », en quoi se transforme le petit canard ?",
+    "choix": [
+      "En poule",
+      "En lapin",
+      "En cygne"
+    ],
+    "reponse": 2,
+    "explication": "Ce conte a été écrit par Hans Christian Andersen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Vilain_Petit_Canard",
+    "verif": [
+      "cygne"
+    ]
+  },
+  {
+    "id": "div-1-0073",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quoi est faite la maison la plus solide des trois petits cochons ?",
+    "choix": [
+      "De briques",
+      "De paille",
+      "De bois"
+    ],
+    "reponse": 0,
+    "explication": "Le loup a beau souffler, elle ne s'envole pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+    "verif": [
+      "briques"
+    ]
+  },
+  {
+    "id": "div-1-0074",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Peppa dans le dessin animé ?",
+    "choix": [
+      "Un chat",
+      "Un cochon",
+      "Un ours"
+    ],
+    "reponse": 1,
+    "explication": "Peppa adore sauter dans les flaques de boue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peppa_Pig",
+    "verif": [
+      "cochon"
+    ]
+  },
+  {
+    "id": "div-1-0075",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit frère de Peppa Pig ?",
+    "choix": [
+      "Simba",
+      "Nemo",
+      "George"
+    ],
+    "reponse": 2,
+    "explication": "Son jouet préféré est un dinosaure.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peppa_Pig",
+    "verif": [
+      "George"
+    ]
+  },
+  {
+    "id": "div-1-0076",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « La Pat' Patrouille », quels animaux sauvent les habitants ?",
+    "choix": [
+      "Des chiots",
+      "Des poissons",
+      "Des tortues"
+    ],
+    "reponse": 0,
+    "explication": "Chaque chiot a son métier : pompier, policier, pilote…",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PAW_Patrol_:_La_Pat'_Patrouille",
+    "verif": [
+      "chiots"
+    ]
+  },
+  {
+    "id": "div-1-0077",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le garçon qui dirige la Pat' Patrouille ?",
+    "choix": [
+      "Mowgli",
+      "Ryder",
+      "Sacha"
+    ],
+    "reponse": 1,
+    "explication": "Il appelle les chiots avec son appareil spécial.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/PAW_Patrol_:_La_Pat'_Patrouille",
+    "verif": [
+      "Ryder"
+    ]
+  },
+  {
+    "id": "div-1-0078",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Le Roi lion », quel animal est Simba ?",
+    "choix": [
+      "Un tigre",
+      "Un singe",
+      "Un lion"
+    ],
+    "reponse": 2,
+    "explication": "Il devient roi à la fin de l'histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+    "verif": [
+      "Simba"
+    ]
+  },
+  {
+    "id": "div-1-0079",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Le Roi lion », quel animal est Pumbaa ?",
+    "choix": [
+      "Un phacochère",
+      "Une girafe",
+      "Un oiseau"
+    ],
+    "reponse": 0,
+    "explication": "Il est toujours avec son ami Timon, le suricate.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+    "verif": [
+      "phacochère"
+    ]
+  },
+  {
+    "id": "div-1-0080",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « La Reine des neiges », quel pouvoir a Elsa ?",
+    "choix": [
+      "Voler comme un oiseau",
+      "Faire de la neige et de la glace",
+      "Parler aux poissons"
+    ],
+    "reponse": 1,
+    "explication": "Elle construit même un palais de glace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges_(film,_2013)",
+    "verif": [
+      "glace"
+    ]
+  },
+  {
+    "id": "div-1-0081",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle la sœur d'Elsa dans « La Reine des neiges » ?",
+    "choix": [
+      "Ariel",
+      "Belle",
+      "Anna"
+    ],
+    "reponse": 2,
+    "explication": "Anna part dans la montagne pour retrouver sa sœur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges_(film,_2013)",
+    "verif": [
+      "Anna"
+    ]
+  },
+  {
+    "id": "div-1-0082",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Toy Story », que sont Woody et Buzz ?",
+    "choix": [
+      "Des jouets",
+      "Des animaux",
+      "Des légumes"
+    ],
+    "reponse": 0,
+    "explication": "Ils bougent et parlent quand les humains ne regardent pas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Toy_Story",
+    "verif": [
+      "jouets"
+    ]
+  },
+  {
+    "id": "div-1-0083",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Dumbo, qui vole avec ses grandes oreilles ?",
+    "choix": [
+      "Un lapin",
+      "Un éléphant",
+      "Une souris"
+    ],
+    "reponse": 1,
+    "explication": "Il travaille dans un cirque avec sa maman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dumbo",
+    "verif": [
+      "éléphant"
+    ]
+  },
+  {
+    "id": "div-1-0084",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal est Bambi ?",
+    "choix": [
+      "Un ours",
+      "Un renard",
+      "Un faon"
+    ],
+    "reponse": 2,
+    "explication": "Le faon est le petit du cerf ou du chevreuil.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bambi,_l'histoire_d'une_vie_dans_les_bois",
+    "verif": [
+      "faon"
+    ]
+  },
+  {
+    "id": "div-1-0085",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans « Monstres et Cie », qui est Bob ?",
+    "choix": [
+      "Un petit monstre vert avec un seul œil",
+      "Un chat orange",
+      "Un robot"
+    ],
+    "reponse": 0,
+    "explication": "Son grand ami à fourrure s'appelle Sulli.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Monstres_et_Cie",
+    "verif": [
+      "vert",
+      "cyclope"
+    ]
+  },
+  {
+    "id": "div-1-0086",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans la comptine, où danse-t-on tous en rond ?",
+    "choix": [
+      "Sur la Lune",
+      "Sur le pont d'Avignon",
+      "Dans un bateau"
+    ],
+    "reponse": 1,
+    "explication": "Ce pont existe vraiment : il s'arrête au milieu du Rhône.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sur_le_pont_d'Avignon",
+    "verif": [
+      "Avignon"
+    ]
+  },
+  {
+    "id": "div-1-0087",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans la chanson, que fait Frère Jacques ?",
+    "choix": [
+      "Il nage",
+      "Il cuisine",
+      "Il dort"
+    ],
+    "reponse": 2,
+    "explication": "« Dormez-vous ? Sonnez les matines ! »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8re_Jacques_(chanson)",
+    "verif": [
+      "dormez"
+    ]
+  },
+  {
+    "id": "div-1-0088",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans la comptine, où grimpe l'araignée Gypsie ?",
+    "choix": [
+      "À la gouttière",
+      "À l'école",
+      "Dans un train"
+    ],
+    "reponse": 0,
+    "explication": "La pluie la fait tomber, puis le soleil revient.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Araign%C3%A9e_Gypsie",
+    "verif": [
+      "gouttière"
+    ]
+  },
+  {
+    "id": "div-1-0089",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que plume-t-on dans une célèbre chanson ?",
+    "choix": [
+      "Le lion",
+      "L'alouette",
+      "La tortue"
+    ],
+    "reponse": 1,
+    "explication": "« Alouette, gentille alouette » est une chanson du Québec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alouette_(chanson)",
+    "verif": [
+      "alouette"
+    ]
+  },
+  {
+    "id": "div-1-0090",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "vf",
+    "question": "La marionnette Guignol est née à Lyon.",
+    "reponse": true,
+    "explication": "Guignol fait rire les enfants depuis plus de 200 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guignol",
+    "verif": [
+      "Lyon"
+    ]
+  },
+  {
+    "id": "div-1-0091",
+    "theme": "divertissement",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Au jeu « Un, deux, trois, soleil », on gagne en restant toujours au fond.",
+    "reponse": false,
+    "explication": "Il faut avancer jusqu'au mur sans être vu en train de bouger.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Un,_deux,_trois,_soleil",
+    "verif": [
+      "mur"
+    ]
+  },
+  {
+    "id": "div-2-0063",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel film d'animation un rat rêve-t-il de devenir cuisinier à Paris ?",
+    "choix": [
+      "Madagascar",
+      "Bambi",
+      "Ratatouille"
+    ],
+    "reponse": 2,
+    "explication": "Le rat s'appelle Rémy.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ratatouille_(film)",
+    "verif": [
+      "rat"
+    ]
+  },
+  {
+    "id": "div-2-0064",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la petite fille de « Mon voisin Totoro » qui part à la recherche de sa mère ?",
+    "choix": [
+      "Mei",
+      "Chihiro",
+      "Kiki"
+    ],
+    "reponse": 0,
+    "explication": "Sa grande sœur s'appelle Satsuki.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mon_voisin_Totoro",
+    "verif": [
+      "Mei"
+    ]
+  },
+  {
+    "id": "div-2-0065",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel Japonais a réalisé « Mon voisin Totoro » ?",
+    "choix": [
+      "Walt Disney",
+      "Hayao Miyazaki",
+      "Hergé"
+    ],
+    "reponse": 1,
+    "explication": "Il a aussi réalisé « Kiki la petite sorcière ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki",
+    "verif": [
+      "Totoro"
+    ]
+  },
+  {
+    "id": "div-2-0066",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Là-haut », qu'attache le vieux monsieur à sa maison pour la faire voler ?",
+    "choix": [
+      "Des ailes",
+      "Des fusées",
+      "Des ballons"
+    ],
+    "reponse": 2,
+    "explication": "Il part pour l'Amérique du Sud avec un jeune garçon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A0-haut_(film,_2009)",
+    "verif": [
+      "ballons"
+    ]
+  },
+  {
+    "id": "div-2-0067",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Le Monde de Nemo », comment s'appelle le poisson bleu qui oublie tout ?",
+    "choix": [
+      "Dory",
+      "Marin",
+      "Ariel"
+    ],
+    "reponse": 0,
+    "explication": "Son espèce s'appelle le chirurgien bleu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Monde_de_Nemo",
+    "verif": [
+      "Dory"
+    ]
+  },
+  {
+    "id": "div-2-0068",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la petite sirène dans le film de Disney ?",
+    "choix": [
+      "Belle",
+      "Ariel",
+      "Jasmine"
+    ],
+    "reponse": 1,
+    "explication": "Elle a les cheveux rouges et rêve de vivre sur la terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_(film,_1989)",
+    "verif": [
+      "Ariel"
+    ]
+  },
+  {
+    "id": "div-2-0069",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « La Belle et la Bête », quel objet perd ses pétales ?",
+    "choix": [
+      "Un tournesol",
+      "Un cactus",
+      "Une rose magique"
+    ],
+    "reponse": 2,
+    "explication": "Quand le dernier pétale tombe, il est trop tard pour lever le sort.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte_(film,_1991)",
+    "verif": [
+      "rose"
+    ]
+  },
+  {
+    "id": "div-2-0070",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Vaiana », quel animal est Hei Hei, qui voyage sur le bateau ?",
+    "choix": [
+      "Un coq",
+      "Un cochon",
+      "Un chien"
+    ],
+    "reponse": 0,
+    "explication": "Il n'est pas très malin, mais très courageux sans le savoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vaiana_:_La_L%C3%A9gende_du_bout_du_monde",
+    "verif": [
+      "coq"
+    ]
+  },
+  {
+    "id": "div-2-0071",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Cars », qu'est-ce que Flash McQueen ?",
+    "choix": [
+      "Un avion",
+      "Une voiture de course",
+      "Un train"
+    ],
+    "reponse": 1,
+    "explication": "Il est rouge et porte le numéro 95.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cars_(film)",
+    "verif": [
+      "voiture"
+    ]
+  },
+  {
+    "id": "div-2-0072",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Moi, moche et méchant », de quelle couleur sont les Minions ?",
+    "choix": [
+      "Bleus",
+      "Verts",
+      "Jaunes"
+    ],
+    "reponse": 2,
+    "explication": "Ils adorent les bananes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Moi,_moche_et_m%C3%A9chant",
+    "verif": [
+      "Minions",
+      "jaunes"
+    ]
+  },
+  {
+    "id": "div-2-0073",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Madagascar », quel animal est Marty ?",
+    "choix": [
+      "Un zèbre",
+      "Un lion",
+      "Un hippopotame"
+    ],
+    "reponse": 0,
+    "explication": "Il rêve de quitter le zoo de New York.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Madagascar_(film)",
+    "verif": [
+      "zèbre"
+    ]
+  },
+  {
+    "id": "div-2-0074",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « L'Âge de glace », quel animal court toujours après son gland ?",
+    "choix": [
+      "Manny",
+      "Scrat",
+      "Sid"
+    ],
+    "reponse": 1,
+    "explication": "C'est une sorte d'écureuil préhistorique imaginaire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scrat",
+    "verif": [
+      "gland"
+    ]
+  },
+  {
+    "id": "div-2-0075",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans « Dragons », quel Viking devient l'ami d'un dragon noir ?",
+    "choix": [
+      "Astérix",
+      "Tintin",
+      "Harold"
+    ],
+    "reponse": 2,
+    "explication": "Son dragon s'appelle Krokmou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dragons_(film)",
+    "verif": [
+      "Harold"
+    ]
+  },
+  {
+    "id": "div-2-0076",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle héroïne porte un costume rouge à pois noirs et protège Paris avec Chat Noir ?",
+    "choix": [
+      "Ladybug",
+      "Wonder Woman",
+      "Fifi Brindacier"
+    ],
+    "reponse": 0,
+    "explication": "Son vrai nom est Marinette.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Miraculous_:_Les_Aventures_de_Ladybug_et_Chat_Noir",
+    "verif": [
+      "Ladybug"
+    ]
+  },
+  {
+    "id": "div-2-0077",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel chat orange adore les lasagnes et déteste les lundis ?",
+    "choix": [
+      "Félix",
+      "Garfield",
+      "Tom"
+    ],
+    "reponse": 1,
+    "explication": "Son maître s'appelle Jon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Garfield_(bande_dessin%C3%A9e)",
+    "verif": [
+      "lasagnes"
+    ]
+  },
+  {
+    "id": "div-2-0078",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans le dessin animé, quelle souris échappe toujours au chat Tom ?",
+    "choix": [
+      "Mickey",
+      "Stuart",
+      "Jerry"
+    ],
+    "reponse": 2,
+    "explication": "Tom et Jerry se poursuivent depuis 1940.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tom_et_Jerry",
+    "verif": [
+      "Jerry"
+    ]
+  },
+  {
+    "id": "div-2-0079",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel oiseau très rapide le coyote n'arrive-t-il jamais à attraper ?",
+    "choix": [
+      "Bip Bip",
+      "Titi",
+      "Donald"
+    ],
+    "reponse": 0,
+    "explication": "Les machines du coyote finissent toujours par se retourner contre lui.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bip_Bip_et_Coyote",
+    "verif": [
+      "coyote"
+    ]
+  },
+  {
+    "id": "div-2-0080",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la fiancée de Mickey ?",
+    "choix": [
+      "Daisy",
+      "Minnie",
+      "Clarabelle"
+    ],
+    "reponse": 1,
+    "explication": "Elle porte souvent un nœud et une robe à pois.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Minnie_Mouse",
+    "verif": [
+      "Mickey"
+    ]
+  },
+  {
+    "id": "div-2-0081",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Qui a créé Mickey avec son ami Ub Iwerks ?",
+    "choix": [
+      "Hergé",
+      "Peyo",
+      "Walt Disney"
+    ],
+    "reponse": 2,
+    "explication": "C'était en 1928.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mickey_Mouse",
+    "verif": [
+      "Walt Disney"
+    ]
+  },
+  {
+    "id": "div-2-0082",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appellent les trois neveux de Donald ?",
+    "choix": [
+      "Riri, Fifi et Loulou",
+      "Tic, Tac et Toc",
+      "Plic, Ploc et Plouf"
+    ],
+    "reponse": 0,
+    "explication": "Leur grand-oncle est le très riche Picsou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Riri,_Fifi_et_Loulou",
+    "verif": [
+      "Donald"
+    ]
+  },
+  {
+    "id": "div-2-0083",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel oncle de Donald nage dans ses pièces d'or ?",
+    "choix": [
+      "Dingo",
+      "Picsou",
+      "Pluto"
+    ],
+    "reponse": 1,
+    "explication": "C'est le canard le plus riche du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balthazar_Picsou",
+    "verif": [
+      "Donald"
+    ]
+  },
+  {
+    "id": "div-2-0084",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel peuple de petits bonshommes jaunes à deux pieds emboîte-t-on avec des briques de couleur ?",
+    "choix": [
+      "Les Playmobil",
+      "Les Barbapapa",
+      "Les Lego"
+    ],
+    "reponse": 2,
+    "explication": "Lego vient du danois « leg godt », qui veut dire « joue bien ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lego",
+    "verif": [
+      "leg godt"
+    ]
+  },
+  {
+    "id": "div-2-0085",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que peut faire Barbapapa avec son corps ?",
+    "choix": [
+      "Changer de forme",
+      "Devenir minuscule pour toujours",
+      "Cracher du feu"
+    ],
+    "reponse": 0,
+    "explication": "Il est rose et sa femme Barbamama est noire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Barbapapa",
+    "verif": [
+      "forme"
+    ]
+  },
+  {
+    "id": "div-2-0086",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Au jeu de l'oie, que se passe-t-il quand on tombe sur une oie ?",
+    "choix": [
+      "On a perdu",
+      "On avance encore",
+      "On rend son pion"
+    ],
+    "reponse": 1,
+    "explication": "On rejoue le même nombre de cases.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_l'oie_(jeu_de_soci%C3%A9t%C3%A9)",
+    "verif": [
+      "oie"
+    ]
+  },
+  {
+    "id": "div-2-0087",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Aux échecs, quelle pièce est la plus forte ?",
+    "choix": [
+      "Le pion",
+      "Le roi",
+      "La dame"
+    ],
+    "reponse": 2,
+    "explication": "Elle avance aussi loin qu'elle veut, dans toutes les directions.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dame_(%C3%A9checs)",
+    "verif": [
+      "puissante"
+    ]
+  },
+  {
+    "id": "div-2-0088",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de musiciens y a-t-il dans un duo ?",
+    "choix": [
+      "2",
+      "3",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "Un trio en compte trois et un quatuor quatre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Duo_(musique)",
+    "verif": [
+      "deux"
+    ]
+  },
+  {
+    "id": "div-2-0089",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la personne qui dirige l'orchestre avec une baguette ?",
+    "choix": [
+      "Le soliste",
+      "Le chef d'orchestre",
+      "Le directeur d'école"
+    ],
+    "reponse": 1,
+    "explication": "Elle aide tous les musiciens à jouer ensemble.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chef_d'orchestre",
+    "verif": [
+      "baguette"
+    ]
+  },
+  {
+    "id": "div-2-0090",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien y a-t-il de notes dans la gamme do, ré, mi, fa, sol, la, si ?",
+    "choix": [
+      "5",
+      "10",
+      "7"
+    ],
+    "reponse": 2,
+    "explication": "Après le si, on recommence avec un do plus aigu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Note_de_musique",
+    "verif": [
+      "sept"
+    ]
+  },
+  {
+    "id": "div-2-0091",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle note vient juste après « do » ?",
+    "choix": [
+      "Ré",
+      "Fa",
+      "Si"
+    ],
+    "reponse": 0,
+    "explication": "Do, ré, mi, fa, sol, la, si, do !",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Note_de_musique",
+    "verif": [
+      "ré"
+    ]
+  },
+  {
+    "id": "div-2-0092",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'art japonais de plier le papier ?",
+    "choix": [
+      "Le manga",
+      "L'origami",
+      "Le judo"
+    ],
+    "reponse": 1,
+    "explication": "Le pliage le plus connu est la grue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Origami",
+    "verif": [
+      "papier"
+    ]
+  },
+  {
+    "id": "div-2-0093",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Les Aristochats sont une famille de chats qui vit à Paris.",
+    "reponse": true,
+    "explication": "La maman s'appelle Duchesse, et elle a trois chatons.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Aristochats",
+    "verif": [
+      "Paris"
+    ]
+  },
+  {
+    "id": "div-2-0094",
+    "theme": "divertissement",
+    "niveau": 2,
+    "type": "vf",
+    "question": "En danse classique, les danseuses montent sur les pointes avec des bottes.",
+    "reponse": false,
+    "explication": "Elles portent des chaussons spéciaux, renforcés au bout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Danse_classique",
+    "verif": [
+      "pointes",
+      "chaussons"
+    ]
+  },
+  {
+    "id": "div-3-0066",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Harry Potter », dans quelle maison de Poudlard est Harry ?",
+    "choix": [
+      "Serpentard",
+      "Gryffondor",
+      "Serdaigle",
+      "Poufsouffle"
+    ],
+    "reponse": 1,
+    "explication": "C'est le Choixpeau magique qui décide.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harry_Potter_(personnage)",
+    "verif": [
+      "Gryffondor"
+    ]
+  },
+  {
+    "id": "div-3-0067",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la chouette de Harry Potter ?",
+    "choix": [
+      "Croûtard",
+      "Pattenrond",
+      "Hedwige",
+      "Buck"
+    ],
+    "reponse": 2,
+    "explication": "Elle est toute blanche : c'est un harfang des neiges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
+    "verif": [
+      "Hedwige"
+    ]
+  },
+  {
+    "id": "div-3-0068",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quel sport joue-t-on sur des balais dans « Harry Potter » ?",
+    "choix": [
+      "Le polo",
+      "Le cricket",
+      "Le croquet",
+      "Le Quidditch"
+    ],
+    "reponse": 3,
+    "explication": "Attraper le Vif d'or rapporte 150 points.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quidditch",
+    "verif": [
+      "balais"
+    ]
+  },
+  {
+    "id": "div-3-0069",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a écrit « Matilda » et « Le Bon Gros Géant » ?",
+    "choix": [
+      "Roald Dahl",
+      "J. K. Rowling",
+      "Jules Verne",
+      "Lewis Carroll"
+    ],
+    "reponse": 0,
+    "explication": "Cet auteur britannique a aussi été pilote d'avion.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Matilda_(roman)",
+    "verif": [
+      "Roald Dahl"
+    ]
+  },
+  {
+    "id": "div-3-0070",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé les Schtroumpfs ?",
+    "choix": [
+      "Hergé",
+      "Peyo",
+      "Uderzo",
+      "Franquin"
+    ],
+    "reponse": 1,
+    "explication": "Ils sont apparus en 1958 dans une aventure de Johan et Pirlouit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Peyo",
+    "verif": [
+      "Schtroumpfs"
+    ]
+  },
+  {
+    "id": "div-3-0071",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé Lucky Luke ?",
+    "choix": [
+      "Peyo",
+      "Zep",
+      "Morris",
+      "Hergé"
+    ],
+    "reponse": 2,
+    "explication": "De nombreux albums ont été écrits avec René Goscinny.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Morris_(auteur)",
+    "verif": [
+      "Lucky Luke"
+    ]
+  },
+  {
+    "id": "div-3-0072",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel dessinateur a créé Titeuf ?",
+    "choix": [
+      "Uderzo",
+      "Morris",
+      "Roba",
+      "Zep"
+    ],
+    "reponse": 3,
+    "explication": "Titeuf a une grande mèche blonde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Zep",
+    "verif": [
+      "Titeuf"
+    ]
+  },
+  {
+    "id": "div-3-0073",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le chien du jeune Boule ?",
+    "choix": [
+      "Bill",
+      "Milou",
+      "Idéfix",
+      "Rantanplan"
+    ],
+    "reponse": 0,
+    "explication": "C'est un cocker roux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boule_et_Bill",
+    "verif": [
+      "cocker"
+    ]
+  },
+  {
+    "id": "div-3-0074",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Astérix », pourquoi Obélix est-il toujours très fort ?",
+    "choix": [
+      "Il mange des épinards",
+      "Il est tombé dans la potion magique quand il était petit",
+      "Il porte une armure",
+      "Il est le fils d'un dieu"
+    ],
+    "reponse": 1,
+    "explication": "Le druide Panoramix refuse donc de lui en donner encore.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ob%C3%A9lix",
+    "verif": [
+      "potion magique"
+    ]
+  },
+  {
+    "id": "div-3-0075",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le barde du village d'Astérix, qui chante faux ?",
+    "choix": [
+      "Abraracourcix",
+      "Agecanonix",
+      "Assurancetourix",
+      "Ordralfabétix"
+    ],
+    "reponse": 2,
+    "explication": "À la fin des albums, il est souvent attaché à un arbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Assurancetourix",
+    "verif": [
+      "barde"
+    ]
+  },
+  {
+    "id": "div-3-0076",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le savant distrait et un peu sourd, ami de Tintin ?",
+    "choix": [
+      "Le capitaine Haddock",
+      "Rastapopoulos",
+      "Le docteur Müller",
+      "Le professeur Tournesol"
+    ],
+    "reponse": 3,
+    "explication": "Il a construit la fusée qui emmène Tintin sur la Lune.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Professeur_Tournesol",
+    "verif": [
+      "Tintin"
+    ]
+  },
+  {
+    "id": "div-3-0077",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appellent les deux policiers moustachus de Tintin ?",
+    "choix": [
+      "Dupond et Dupont",
+      "Tic et Tac",
+      "Laurel et Hardy",
+      "Astérix et Obélix"
+    ],
+    "reponse": 0,
+    "explication": "On les distingue par la forme de leur moustache.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dupond_et_Dupont",
+    "verif": [
+      "moustache"
+    ]
+  },
+  {
+    "id": "div-3-0078",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans le manga « One Piece », que veut devenir Luffy ?",
+    "choix": [
+      "Un ninja",
+      "Le roi des pirates",
+      "Un footballeur",
+      "Un pilote"
+    ],
+    "reponse": 1,
+    "explication": "Son corps est élastique comme du caoutchouc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/One_Piece",
+    "verif": [
+      "pirates"
+    ]
+  },
+  {
+    "id": "div-3-0079",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Naruto », qu'apprend à devenir le héros ?",
+    "choix": [
+      "Cuisinier",
+      "Pirate",
+      "Ninja",
+      "Médecin"
+    ],
+    "reponse": 2,
+    "explication": "Son rêve est de devenir le chef de son village.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Naruto",
+    "verif": [
+      "ninja"
+    ]
+  },
+  {
+    "id": "div-3-0080",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel film de Miyazaki raconte l'histoire d'une fille dont les parents sont changés en cochons ?",
+    "choix": [
+      "Ponyo sur la falaise",
+      "Mon voisin Totoro",
+      "Le Château ambulant",
+      "Le Voyage de Chihiro"
+    ],
+    "reponse": 3,
+    "explication": "Elle travaille dans un établissement de bains pour les esprits.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Voyage_de_Chihiro",
+    "verif": [
+      "cochons"
+    ]
+  },
+  {
+    "id": "div-3-0081",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel acteur muet au chapeau melon jouait le personnage de Charlot ?",
+    "choix": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Louis de Funès",
+      "Jim Carrey"
+    ],
+    "reponse": 0,
+    "explication": "Avec sa canne et sa petite moustache, il a fait rire le monde entier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Charlie_Chaplin",
+    "verif": [
+      "Charlot"
+    ]
+  },
+  {
+    "id": "div-3-0082",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Star Wars », quelle est l'arme des Jedi ?",
+    "choix": [
+      "L'arc",
+      "Le sabre laser",
+      "Le trident",
+      "Le fouet"
+    ],
+    "reponse": 1,
+    "explication": "En version originale, on dit « lightsaber ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sabre_laser",
+    "verif": [
+      "Jedi"
+    ]
+  },
+  {
+    "id": "div-3-0083",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Star Wars », qui est le petit maître Jedi vert aux grandes oreilles ?",
+    "choix": [
+      "Chewbacca",
+      "R2-D2",
+      "Yoda",
+      "Jabba"
+    ],
+    "reponse": 2,
+    "explication": "Il parle en mettant les mots dans un drôle d'ordre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Yoda",
+    "verif": [
+      "Jedi"
+    ]
+  },
+  {
+    "id": "div-3-0084",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans « Star Wars », quel est le nom du grand méchant au casque noir ?",
+    "choix": [
+      "Yoda",
+      "Han Solo",
+      "Chewbacca",
+      "Dark Vador"
+    ],
+    "reponse": 3,
+    "explication": "Il était autrefois un Jedi appelé Anakin Skywalker.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dark_Vador",
+    "verif": [
+      "Anakin Skywalker"
+    ]
+  },
+  {
+    "id": "div-3-0085",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel réalisateur a tourné « E.T., l'extra-terrestre » et « Jurassic Park » ?",
+    "choix": [
+      "Steven Spielberg",
+      "George Lucas",
+      "Hayao Miyazaki",
+      "Luc Besson"
+    ],
+    "reponse": 0,
+    "explication": "E.T. veut surtout « téléphoner maison ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Steven_Spielberg",
+    "verif": [
+      "Jurassic Park"
+    ]
+  },
+  {
+    "id": "div-3-0086",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peintre espagnol a peint des visages vus de face et de profil à la fois ?",
+    "choix": [
+      "Claude Monet",
+      "Pablo Picasso",
+      "Léonard de Vinci",
+      "Vincent van Gogh"
+    ],
+    "reponse": 1,
+    "explication": "Il a inventé le cubisme avec Georges Braque.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+    "verif": [
+      "cubisme"
+    ]
+  },
+  {
+    "id": "div-3-0087",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans quel pays est née la peintre Frida Kahlo ?",
+    "choix": [
+      "L'Espagne",
+      "L'Italie",
+      "Le Mexique",
+      "Le Brésil"
+    ],
+    "reponse": 2,
+    "explication": "Elle a fait beaucoup d'autoportraits, souvent avec des fleurs dans les cheveux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
+    "verif": [
+      "mexic"
+    ]
+  },
+  {
+    "id": "div-3-0088",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel peintre néerlandais est célèbre pour ses lignes noires et ses carrés rouges, jaunes et bleus ?",
+    "choix": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Salvador Dalí",
+      "Piet Mondrian"
+    ],
+    "reponse": 3,
+    "explication": "Ses tableaux ont même inspiré des robes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Piet_Mondrian",
+    "verif": [
+      "rouge",
+      "jaune",
+      "bleu"
+    ]
+  },
+  {
+    "id": "div-3-0089",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle un tableau qui représente des fruits, des fleurs ou des objets ?",
+    "choix": [
+      "Une nature morte",
+      "Un portrait",
+      "Un paysage",
+      "Une fresque"
+    ],
+    "reponse": 0,
+    "explication": "Paul Cézanne peignait souvent des pommes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nature_morte",
+    "verif": [
+      "objets"
+    ]
+  },
+  {
+    "id": "div-3-0090",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un portrait qu'un artiste fait de lui-même ?",
+    "choix": [
+      "Une caricature",
+      "Un autoportrait",
+      "Une sculpture",
+      "Un paysage"
+    ],
+    "reponse": 1,
+    "explication": "Van Gogh en a peint plus de trente.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Autoportrait",
+    "verif": [
+      "artiste"
+    ]
+  },
+  {
+    "id": "div-3-0091",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quelles sont les trois couleurs primaires en peinture ?",
+    "choix": [
+      "Vert, orange, violet",
+      "Noir, blanc, gris",
+      "Bleu (cyan), rouge (magenta), jaune",
+      "Rose, marron, beige"
+    ],
+    "reponse": 2,
+    "explication": "En les mélangeant, on obtient beaucoup d'autres couleurs.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Couleur_primaire",
+    "verif": [
+      "cyan",
+      "magenta",
+      "jaune"
+    ]
+  },
+  {
+    "id": "div-3-0092",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de cordes a une guitare classique ?",
+    "choix": [
+      "4",
+      "8",
+      "12",
+      "6"
+    ],
+    "reponse": 3,
+    "explication": "La guitare basse, elle, en a souvent quatre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guitare_classique",
+    "verif": [
+      "six cordes"
+    ]
+  },
+  {
+    "id": "div-3-0093",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quelle famille d'instruments appartient le saxophone ?",
+    "choix": [
+      "Les bois",
+      "Les cuivres",
+      "Les percussions",
+      "Les cordes"
+    ],
+    "reponse": 0,
+    "explication": "Il est en métal, mais il a une anche en roseau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saxophone",
+    "verif": [
+      "bois"
+    ]
+  },
+  {
+    "id": "div-3-0094",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qui a inventé le saxophone ?",
+    "choix": [
+      "Louis Armstrong",
+      "Adolphe Sax",
+      "Antonio Stradivari",
+      "Ludwig van Beethoven"
+    ],
+    "reponse": 1,
+    "explication": "Cet inventeur belge lui a donné son nom vers 1840.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saxophone",
+    "verif": [
+      "Adolphe Sax"
+    ]
+  },
+  {
+    "id": "div-3-0095",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Combien de musiciens jouent dans un quatuor ?",
+    "choix": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "reponse": 2,
+    "explication": "Le quatuor à cordes réunit deux violons, un alto et un violoncelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quatuor_%C3%A0_cordes",
+    "verif": [
+      "quatre"
+    ]
+  },
+  {
+    "id": "div-3-0096",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Dans certains jeux de rôle, on lance un dé en forme d'icosaèdre. Combien de faces a-t-il ?",
+    "choix": [
+      "6",
+      "8",
+      "12",
+      "20"
+    ],
+    "reponse": 3,
+    "explication": "Chacune de ses faces est un triangle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Icosa%C3%A8dre",
+    "verif": [
+      "vingt"
+    ]
+  },
+  {
+    "id": "div-3-0097",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le Rubik's Cube a été inventé par un architecte hongrois.",
+    "reponse": true,
+    "explication": "Ernő Rubik l'a imaginé en 1974.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rubik's_Cube",
+    "verif": [
+      "hongrois"
+    ]
+  },
+  {
+    "id": "div-3-0098",
+    "theme": "divertissement",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Au cinéma muet, on entendait les voix des acteurs.",
+    "reponse": false,
+    "explication": "Il n'y avait pas de son enregistré : un pianiste jouait souvent dans la salle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_muet",
+    "verif": [
+      "pianiste"
+    ]
+  },
+  {
+    "id": "div-5-0413",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville peut-on voir « Cloud Gate », immense sculpture d'Anish Kapoor surnommée « le haricot » ?",
+    "choix": [
+      "New York",
+      "Londres",
+      "Sydney",
+      "Chicago"
+    ],
+    "reponse": 3,
+    "explication": "Installée dans le Millennium Park, elle est couverte de plaques d'acier poli qui reflètent les gratte-ciel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cloud_Gate",
+    "verif": [
+      "Chicago",
+      "haricot"
+    ]
+  },
+  {
+    "id": "div-5-0414",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur français est l'auteur du Christ rédempteur qui domine Rio de Janeiro ?",
+    "choix": [
+      "Auguste Bartholdi",
+      "Aristide Maillol",
+      "Paul Landowski",
+      "Antoine Bourdelle"
+    ],
+    "reponse": 2,
+    "explication": "La statue, inaugurée en 1931 au sommet du Corcovado, mesure 30 mètres sans son socle. L'ingénieur était Heitor da Silva Costa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Statue_du_Christ_R%C3%A9dempteur",
+    "verif": [
+      "Landowski",
+      "1931"
+    ]
+  },
+  {
+    "id": "div-5-0415",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui Johnny Clegg rend-il hommage dans sa chanson « Asimbonanga », sortie en 1987 ?",
+    "choix": [
+      "Le roi Shaka",
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Miriam Makeba"
+    ],
+    "reponse": 1,
+    "explication": "Le titre signifie « nous ne l'avons pas vu » en zoulou : Mandela était alors en prison. Il rejoignit un jour le chanteur sur scène, en 1999.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asimbonanga",
+    "verif": [
+      "Mandela",
+      "Clegg"
+    ]
+  },
+  {
+    "id": "div-5-0416",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels commerçants occupent traditionnellement les boutiques du Ponte Vecchio, à Florence ?",
+    "choix": [
+      "Des verriers",
+      "Des bijoutiers et des orfèvres",
+      "Des libraires",
+      "Des marchands de tissus"
+    ],
+    "reponse": 1,
+    "explication": "À la fin du XVIe siècle, le grand-duc chassa du pont les bouchers, dont l'odeur le gênait. Le corridor de Vasari passe au-dessus des boutiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ponte_Vecchio",
+    "verif": [
+      "bouchers",
+      "Vasari"
+    ]
+  },
+  {
+    "id": "div-5-0417",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel style musical le pianiste américain Scott Joplin, auteur de « Maple Leaf Rag », est-il le maître ?",
+    "choix": [
+      "Le boogie-woogie",
+      "Le gospel",
+      "Le swing",
+      "Le ragtime"
+    ],
+    "reponse": 3,
+    "explication": "Le film « L'Arnaque » a remis sa musique à la mode en 1973, avec « The Entertainer ». Il a aussi composé l'opéra « Treemonisha ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scott_Joplin",
+    "verif": [
+      "ragtime",
+      "Treemonisha"
+    ]
+  },
+  {
+    "id": "div-5-0418",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel maître de la peinture vénitienne a peint la « Vénus d'Urbin », qui inspira l'« Olympia » de Manet ?",
+    "choix": [
+      "Giovanni Bellini",
+      "Tintoret",
+      "Véronèse",
+      "Titien"
+    ],
+    "reponse": 3,
+    "explication": "Le tableau, achevé en 1538 pour le duc d'Urbin, est conservé au musée des Offices de Florence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_d'Urbin",
+    "verif": [
+      "Titien",
+      "Offices"
+    ]
+  },
+  {
+    "id": "div-5-0419",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre du XVIIIe siècle fut admis à l'Académie royale grâce à une nature morte montrant une raie ouverte ?",
+    "choix": [
+      "Jean Siméon Chardin",
+      "Jean-Baptiste Greuze",
+      "Nicolas de Largillierre",
+      "François Boucher"
+    ],
+    "reponse": 0,
+    "explication": "Diderot admirait ce tableau, aujourd'hui au Louvre. Matisse l'a copié dans sa jeunesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Raie",
+    "verif": [
+      "Chardin",
+      "Académie",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0420",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel tableau de Watteau, montrant un personnage de théâtre en habit blanc, fut longtemps appelé « Gilles » ?",
+    "choix": [
+      "Arlequin",
+      "Scaramouche",
+      "Pierrot",
+      "Mezzetin"
+    ],
+    "reponse": 2,
+    "explication": "Conservé au Louvre, il a appartenu à Dominique Vivant Denon, premier directeur du musée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierrot_(Watteau)",
+    "verif": [
+      "Gilles",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0421",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre américain né en Lettonie est célèbre pour ses grands rectangles de couleur aux bords flous ?",
+    "choix": [
+      "Jasper Johns",
+      "Willem de Kooning",
+      "Mark Rothko",
+      "Barnett Newman"
+    ],
+    "reponse": 2,
+    "explication": "Une chapelle de Houston, au Texas, abrite quatorze de ses toiles sombres. On parle à son sujet de « colorfield painting ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mark_Rothko",
+    "verif": [
+      "Houston",
+      "Lettonie"
+    ]
+  },
+  {
+    "id": "div-5-0422",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où l'artiste américain Keith Haring se fit-il connaître au début des années 1980 avec ses dessins à la craie blanche ?",
+    "choix": [
+      "Sur les trottoirs de Paris",
+      "Dans le métro de New York",
+      "Sur les plages de Californie",
+      "Dans les écoles de Chicago"
+    ],
+    "reponse": 1,
+    "explication": "Il dessinait sur les panneaux publicitaires vides, recouverts de papier noir. Son bébé à quatre pattes entouré de rayons est devenu son emblème.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Keith_Haring",
+    "verif": [
+      "métro",
+      "craie"
+    ]
+  },
+  {
+    "id": "div-5-0423",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au sommet de quel gratte-ciel se termine le film « King Kong » de 1933 ?",
+    "choix": [
+      "Le Chrysler Building",
+      "L'Empire State Building",
+      "Le Rockefeller Center",
+      "Le Woolworth Building"
+    ],
+    "reponse": 1,
+    "explication": "L'immeuble n'avait que deux ans. Le gorille était animé image par image par Willis O'Brien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/King_Kong_(film,_1933)",
+    "verif": [
+      "Empire State Building",
+      "O'Brien"
+    ]
+  },
+  {
+    "id": "div-5-0424",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Les Temps modernes » de Chaplin, quel travail Charlot répète-t-il à la chaîne jusqu'à en perdre la raison ?",
+    "choix": [
+      "Serrer des boulons",
+      "Plier des chemises",
+      "Coller des étiquettes",
+      "Peindre des roues"
+    ],
+    "reponse": 0,
+    "explication": "Sorti en 1936, c'est le dernier film où apparaît le personnage de Charlot. On y entend sa voix, dans une chanson au charabia inventé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film)",
+    "verif": [
+      "1936",
+      "boulons"
+    ]
+  },
+  {
+    "id": "div-5-0425",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage aide George Bailey, joué par James Stewart, dans « La vie est belle » de Frank Capra ?",
+    "choix": [
+      "Un fantôme nommé Marley",
+      "Un lutin nommé Elliott",
+      "Un ange nommé Clarence",
+      "Un génie nommé Oscar"
+    ],
+    "reponse": 2,
+    "explication": "Clarence lui montre ce que serait devenue sa ville sans lui. Peu rentable à sa sortie, le film est devenu un classique de Noël aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_vie_est_belle_(film,_1946)",
+    "verif": [
+      "Clarence",
+      "Capra"
+    ]
+  },
+  {
+    "id": "div-5-0426",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur d'origine tchécoslovaque a signé « Amadeus », Oscar du meilleur film en 1985 ?",
+    "choix": [
+      "Andrzej Wajda",
+      "Miloš Forman",
+      "Jiří Menzel",
+      "Roman Polanski"
+    ],
+    "reponse": 1,
+    "explication": "Une grande partie du film a été tournée à Prague. Le scénario imagine la jalousie de Salieri envers Mozart.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amadeus_(film)",
+    "verif": [
+      "Forman",
+      "Prague",
+      "Salieri"
+    ]
+  },
+  {
+    "id": "div-5-0427",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur raconte en bande dessinée son enfance entre la Libye, la Syrie et la Bretagne dans « L'Arabe du futur » ?",
+    "choix": [
+      "Lewis Trondheim",
+      "Riad Sattouf",
+      "Zeina Abirached",
+      "Joann Sfar"
+    ],
+    "reponse": 1,
+    "explication": "La série compte six tomes, parus de 2014 à 2022. L'auteur a aussi créé « Les Cahiers d'Esther ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Arabe_du_futur",
+    "verif": [
+      "Sattouf",
+      "Libye",
+      "Syrie"
+    ]
+  },
+  {
+    "id": "div-5-0428",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroule la bande dessinée « Aya de Yopougon », de Marguerite Abouet et Clément Oubrerie ?",
+    "choix": [
+      "Le Cameroun",
+      "Le Togo",
+      "La Côte d'Ivoire",
+      "Le Sénégal"
+    ],
+    "reponse": 2,
+    "explication": "Yopougon est un quartier populaire d'Abidjan. L'histoire se passe à la fin des années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aya_de_Yopougon",
+    "verif": [
+      "Côte d'Ivoire",
+      "Abidjan"
+    ]
+  },
+  {
+    "id": "div-5-0429",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros de bande dessinée, « fils des âges farouches », porte un collier de griffes léguées par son père adoptif ?",
+    "choix": [
+      "Tounga",
+      "Akim",
+      "Rahan",
+      "Tarzan"
+    ],
+    "reponse": 2,
+    "explication": "Chaque griffe symbolise une qualité, comme le courage ou la générosité. Il est né en 1969 dans Pif Gadget.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rahan",
+    "verif": [
+      "griffes",
+      "Pif"
+    ]
+  },
+  {
+    "id": "div-5-0430",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de 1984 de Hayao Miyazaki met en scène une princesse amie des insectes géants, les Ômus ?",
+    "choix": [
+      "Le Château ambulant",
+      "Le Château dans le ciel",
+      "Kiki la petite sorcière",
+      "Nausicaä de la vallée du vent"
+    ],
+    "reponse": 3,
+    "explication": "Son succès a permis la création du studio Ghibli l'année suivante. Miyazaki l'a tiré de son propre manga.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nausica%C3%A4_de_la_Vall%C3%A9e_du_Vent_(film_d'animation)",
+    "verif": [
+      "1984",
+      "Ghibli"
+    ]
+  },
+  {
+    "id": "div-5-0431",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle capitale européenne peut-on voir la statue de la Petite Sirène, inspirée du conte d'Andersen ?",
+    "reponse": "Copenhague",
+    "variantes": [
+      "København"
+    ],
+    "explication": "Œuvre d'Edvard Eriksen, elle fut offerte à la ville en 1913 par le brasseur Carl Jacobsen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_(Copenhague)",
+    "verif": [
+      "Copenhague",
+      "Eriksen",
+      "1913"
+    ]
+  },
+  {
+    "id": "div-5-0432",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Casa Batlló, à la façade ondulée couverte de mosaïques, est une œuvre d'Antoni Gaudí à Barcelone.",
+    "reponse": true,
+    "explication": "Gaudí transforma entre 1904 et 1906 un immeuble existant. Son toit évoque l'échine d'un dragon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "verif": [
+      "Gaudí",
+      "dragon"
+    ]
+  },
+  {
+    "id": "div-5-0433",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La tour londonienne The Shard, inaugurée en 2012, a été dessinée par l'architecte italien Renzo Piano.",
+    "reponse": true,
+    "explication": "Sa silhouette évoque un éclat de verre. Renzo Piano est aussi l'un des architectes du Centre Pompidou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Shard",
+    "verif": [
+      "Renzo Piano",
+      "2012"
+    ]
+  },
+  {
+    "id": "div-5-0434",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel orfèvre et sculpteur de la Renaissance a réalisé le bronze « Persée tenant la tête de Méduse », à Florence ?",
+    "choix": [
+      "Benvenuto Cellini",
+      "Donatello",
+      "Andrea del Verrocchio",
+      "Lorenzo Ghiberti"
+    ],
+    "reponse": 0,
+    "explication": "L'œuvre se dresse sous la Loggia dei Lanzi. Cellini raconte sa fonte mouvementée dans son autobiographie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e_tenant_la_t%C3%AAte_de_M%C3%A9duse_(Cellini)",
+    "verif": [
+      "Cellini",
+      "Loggia"
+    ]
   }
 ]

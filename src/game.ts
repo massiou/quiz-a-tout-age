@@ -192,7 +192,10 @@ export function scores(joueurs: readonly Joueur[], reponses: readonly Reponse[])
 
 const ARTICLES = /^(le|la|les|l|un|une|des|du|de|d)\s+/
 
-/** Met une réponse tapée sous une forme comparable : minuscules, sans accents, ponctuation ni article au début. */
+/**
+ * Met une réponse tapée sous une forme comparable : minuscules, sans accents, ponctuation ni article au début.
+ * Un nombre garde son signe (« -5 » n'est pas « 5 ») et perd ses espaces de milliers (« 6 174 » = « 6174 »).
+ */
 export function normaliser(texte: string): string {
   let t = texte
     .toLowerCase()
@@ -205,7 +208,8 @@ export function normaliser(texte: string): string {
     .replace(/[^a-z0-9.]+/g, ' ')
     .trim()
   while (ARTICLES.test(t)) t = t.replace(ARTICLES, '')
-  return t.replace(/\.$/, '')
+  t = t.replace(/\.$/, '').replace(/\b\d{1,3}(?: \d{3})+\b/g, (n) => n.replaceAll(' ', ''))
+  return /^\s*[-−–]\s*\d/.test(texte) ? `-${t}` : t
 }
 
 export function verifierSaisie(question: Extract<Question, { type: 'saisie' }>, texte: string): boolean {

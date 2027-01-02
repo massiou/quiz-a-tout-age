@@ -31,5 +31,4 @@ Essayer aussi dans un navigateur, en taille téléphone, ce qui a changé à l'�
 
 ## Propositions en attente
 
-- **Aperçu des liens partagés** : image, titre et description quand on envoie le lien du jeu sur WhatsApp ou un réseau social.
-- **Plus de questions pour les enfants** : les ajouts quotidiens vont surtout au niveau 5, qui en compte environ dix fois plus que le niveau 1 dans certains thèmes.
+Aucune pour le moment.

@@ -13847,5 +13847,511 @@
     "explication": "On place deux séparations parmi 12 positions : 12 × 11 / 2 = 66.",
     "valide": true,
     "source": "calcul"
+  },
+  {
+    "id": "math-1-0079",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que manque-t-il à la suite : 5, 4, 3, 2, … ?",
+    "choix": [
+      "1",
+      "6",
+      "9"
+    ],
+    "reponse": 0,
+    "explication": "C'est le compte à rebours d'une fusée !",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-1-0080",
+    "theme": "maths",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien y a-t-il de coccinelles ?",
+    "image": "🐞🐞🐞🐞🐞🐞",
+    "choix": [
+      "5",
+      "6",
+      "7"
+    ],
+    "reponse": 1,
+    "explication": "On compte : 1, 2, 3, 4, 5, 6.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0077",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 30 + 40 ?",
+    "choix": [
+      "60",
+      "70",
+      "80"
+    ],
+    "reponse": 1,
+    "explication": "3 dizaines et 4 dizaines font 7 dizaines.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0078",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien font 5 × 7 ?",
+    "choix": [
+      "30",
+      "40",
+      "35"
+    ],
+    "reponse": 2,
+    "explication": "Dans la table de 5, les résultats finissent par 0 ou 5.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0079",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Lou a 24 images. Elle en donne la moitié à son frère. Combien en donne-t-elle ?",
+    "choix": [
+      "12",
+      "10",
+      "20"
+    ],
+    "reponse": 0,
+    "explication": "12 + 12 = 24.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-2-0080",
+    "theme": "maths",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Un film commence à 14 h et dure 2 heures. À quelle heure finit-il ?",
+    "choix": [
+      "À 12 h",
+      "À 16 h",
+      "À 18 h"
+    ],
+    "reponse": 1,
+    "explication": "14 + 2 = 16.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0445",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le « limaçon de Pascal », une courbe plane en forme de boucle, doit son nom à un membre de la famille Pascal. Lequel ?",
+    "choix": [
+      "Blaise, l'auteur des Pensées",
+      "Étienne, le père de Blaise",
+      "Gilberte, l'autre sœur de Blaise",
+      "Jacqueline, la sœur de Blaise"
+    ],
+    "reponse": 1,
+    "explication": "Étienne Pascal, magistrat et amateur de mathématiques, étudia cette courbe. Il fréquentait le cercle savant de Marin Mersenne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tienne_Pascal",
+    "verif": [
+      "limaçon"
+    ]
+  },
+  {
+    "id": "math-5-0446",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle courbe, dont la courbure varie régulièrement avec la distance parcourue, sert à raccorder les lignes droites et les virages des voies ferrées ?",
+    "choix": [
+      "La strophoïde",
+      "La conchoïde",
+      "La cissoïde",
+      "La clothoïde"
+    ],
+    "reponse": 3,
+    "explication": "Elle évite au voyageur une force latérale brutale à l'entrée du virage. On l'appelle aussi spirale de Cornu ou spirale d'Euler.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Clotho%C3%AFde",
+    "verif": [
+      "spirale de Cornu",
+      "courbure"
+    ]
+  },
+  {
+    "id": "math-5-0447",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel mathématicien allemand attribue-t-on la première formulation du « principe des tiroirs », vers 1834 ?",
+    "choix": [
+      "Dedekind",
+      "Kronecker",
+      "Riemann",
+      "Dirichlet"
+    ],
+    "reponse": 3,
+    "explication": "Si l'on range cinq paires de chaussettes dans quatre tiroirs, un tiroir en contient au moins deux paires. Cette évidence permet de démontrer des résultats difficiles.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Principe_des_tiroirs",
+    "verif": [
+      "Dirichlet",
+      "1834"
+    ]
+  },
+  {
+    "id": "math-5-0448",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle œuvre littéraire Andreï Markov étudia-t-il, en 1913, la succession des voyelles et des consonnes pour illustrer ses « chaînes » ?",
+    "choix": [
+      "Eugène Onéguine, de Pouchkine",
+      "Crime et Châtiment, de Dostoïevski",
+      "Les Âmes mortes, de Gogol",
+      "Guerre et Paix, de Tolstoï"
+    ],
+    "reponse": 0,
+    "explication": "Les chaînes de Markov décrivent des systèmes dont l'avenir ne dépend que de l'état présent. Elles servent aujourd'hui partout, de la météo à la linguistique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Markov_(math%C3%A9maticien)",
+    "verif": [
+      "Onéguine"
+    ]
+  },
+  {
+    "id": "math-5-0449",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant du XIVe siècle, évêque de Lisieux et conseiller de Charles V, démontra que la série harmonique dépasse toute limite ?",
+    "choix": [
+      "Gerbert d'Aurillac",
+      "Jean Buridan",
+      "Pierre d'Ailly",
+      "Nicole Oresme"
+    ],
+    "reponse": 3,
+    "explication": "Il traduisit aussi Aristote en français et représenta des grandeurs par des graphiques bien avant Descartes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicole_Oresme",
+    "verif": [
+      "Lisieux",
+      "Charles V"
+    ]
+  },
+  {
+    "id": "math-5-0450",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel échange de lettres de 1654, à propos d'un jeu interrompu dont il faut partager les mises, passe pour la naissance du calcul des probabilités ?",
+    "choix": [
+      "Entre Euler et Goldbach",
+      "Entre Descartes et Mersenne",
+      "Entre Pascal et Fermat",
+      "Entre Newton et Leibniz"
+    ],
+    "reponse": 2,
+    "explication": "Ce « problème des partis » avait été soumis à Pascal par le chevalier de Méré, grand amateur de jeux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_partis",
+    "verif": [
+      "Pascal",
+      "Fermat",
+      "1654"
+    ]
+  },
+  {
+    "id": "math-5-0451",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien et astronome indien, né en 476, expliquait la rotation apparente du ciel par celle de la Terre sur elle-même ?",
+    "choix": [
+      "Aryabhata",
+      "Pingala",
+      "Varahamihira",
+      "Madhava"
+    ],
+    "reponse": 0,
+    "explication": "Le premier satellite indien, lancé en 1975, porte son nom. Son traité donne aussi une valeur approchée de π : 3,1416.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aryabhata",
+    "verif": [
+      "476",
+      "rotation"
+    ]
+  },
+  {
+    "id": "math-5-0452",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien polonais fut découvert par Hugo Steinhaus, qui l'entendit parler de l'intégrale de Lebesgue dans un parc de Cracovie en 1916 ?",
+    "choix": [
+      "Alfred Tarski",
+      "Stanisław Ulam",
+      "Wacław Sierpiński",
+      "Stefan Banach"
+    ],
+    "reponse": 3,
+    "explication": "Largement autodidacte, il devint l'un des fondateurs de l'analyse fonctionnelle, où les « espaces de Banach » sont omniprésents.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stefan_Banach",
+    "verif": [
+      "Steinhaus",
+      "1916"
+    ]
+  },
+  {
+    "id": "math-5-0453",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle boisson est au centre d'une célèbre expérience statistique de Ronald Fisher, où une dame affirme savoir dans quel ordre on l'a préparée ?",
+    "choix": [
+      "Le café au rhum",
+      "Le gin tonic",
+      "Le chocolat chaud",
+      "Le thé au lait"
+    ],
+    "reponse": 3,
+    "explication": "La dame disait reconnaître si le lait avait été versé avant ou après le thé. Fisher en tira une méthode pour tester une hypothèse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Test_exact_de_Fisher",
+    "verif": [
+      "thé"
+    ]
+  },
+  {
+    "id": "math-5-0454",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que mesure le coefficient de Gini, mis au point par un statisticien italien et compris entre 0 et 1 ?",
+    "choix": [
+      "La vitesse de propagation d'une épidémie",
+      "La qualité d'un échantillon de sondage",
+      "L'inégalité d'une répartition, par exemple des revenus",
+      "La difficulté d'un problème de calcul"
+    ],
+    "reponse": 2,
+    "explication": "0 correspond à l'égalité parfaite, 1 à l'inégalité extrême. Corrado Gini l'a présenté au début du XXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coefficient_de_Gini",
+    "verif": [
+      "revenus",
+      "Corrado Gini"
+    ]
+  },
+  {
+    "id": "math-5-0455",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Le mathématicien Felix Hausdorff, fondateur de la topologie moderne, menait une seconde activité sous le nom de Paul Mongré. Laquelle ?",
+    "choix": [
+      "Peintre de paysages",
+      "Écrivain et philosophe",
+      "Chanteur d'opéra",
+      "Joueur d'échecs professionnel"
+    ],
+    "reponse": 1,
+    "explication": "Il publia sous ce pseudonyme des essais, des poèmes et une pièce de théâtre à succès. Une « dimension » utilisée pour les fractales porte aussi son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Felix_Hausdorff",
+    "verif": [
+      "Paul Mongré"
+    ]
+  },
+  {
+    "id": "math-5-0456",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mathématicien français a reçu la médaille Fields en 2022 pour ses travaux sur les transitions de phase en physique statistique ?",
+    "choix": [
+      "Hugo Duminil-Copin",
+      "Artur Avila",
+      "Ngô Bảo Châu",
+      "Wendelin Werner"
+    ],
+    "reponse": 0,
+    "explication": "Né en 1985, il est spécialiste des probabilités et du modèle d'Ising, qui décrit l'aimantation des matériaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hugo_Duminil-Copin",
+    "verif": [
+      "2022",
+      "Fields"
+    ]
+  },
+  {
+    "id": "math-5-0457",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que dit le théorème de Feit et Thompson, démontré en 1963 dans un article de plus de 250 pages ?",
+    "choix": [
+      "Tout groupe fini d'ordre impair est résoluble",
+      "Tout nombre impair est la somme de trois carrés",
+      "Tout nœud peut être défait en dimension 3",
+      "Toute carte se colorie avec trois couleurs"
+    ],
+    "reponse": 0,
+    "explication": "Cette preuve est une étape majeure vers la classification des groupes finis simples. Elle a été vérifiée par ordinateur en 2012.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Feit-Thompson",
+    "verif": [
+      "impair",
+      "résoluble"
+    ]
+  },
+  {
+    "id": "math-5-0458",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Étienne Bézout, connu pour l'identité ax + by = pgcd(a, b), rédigea des cours de mathématiques destinés aux futurs officiers de marine et d'artillerie.",
+    "reponse": true,
+    "explication": "Il était examinateur des gardes de la marine puis des élèves de l'artillerie. Ses manuels furent utilisés longtemps, jusqu'aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89tienne_B%C3%A9zout",
+    "verif": [
+      "marine",
+      "artillerie"
+    ]
+  },
+  {
+    "id": "math-5-0459",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est l'aire de la région comprise entre la droite y = x et la parabole y = x², pour x entre 0 et 1 ?",
+    "choix": [
+      "1/3",
+      "1/2",
+      "1/6",
+      "1/4"
+    ],
+    "reponse": 2,
+    "explication": "On calcule l'intégrale de x − x² : 1/2 − 1/3 = 1/6.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0460",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Une urne contient 5 boules rouges et 3 boules bleues. On en tire deux sans remise. Quelle est la probabilité qu'elles soient de la même couleur ?",
+    "choix": [
+      "15/28",
+      "1/2",
+      "17/32",
+      "13/28"
+    ],
+    "reponse": 3,
+    "explication": "Il y a 28 paires possibles, dont 10 rouges et 3 bleues. Une paire de couleurs différentes est donc un peu plus probable (15/28).",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0461",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien d'entiers de 1 à 100 ne sont divisibles ni par 2, ni par 3, ni par 5 ?",
+    "choix": [
+      "30",
+      "26",
+      "25",
+      "32"
+    ],
+    "reponse": 1,
+    "explication": "100 − (50 + 33 + 20) + (16 + 10 + 6) − 3 = 26. C'est le principe d'inclusion-exclusion.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0462",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de chiffres comporte l'écriture décimale du nombre 2 puissance 100 ?",
+    "choix": [
+      "51",
+      "31",
+      "30",
+      "32"
+    ],
+    "reponse": 1,
+    "explication": "100 × log₁₀(2) ≈ 30,1 : le nombre dépasse donc 10³⁰ et possède 31 chiffres.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0463",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Si x + 1/x = 3, combien vaut x² + 1/x² ?",
+    "reponse": "7",
+    "explication": "En élevant au carré : x² + 2 + 1/x² = 9, d'où le résultat 7, sans avoir à calculer x.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0464",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "On fait tourner la courbe y = √x, pour x entre 0 et 4, autour de l'axe des abscisses. Quel est le volume du solide obtenu ?",
+    "choix": [
+      "8π",
+      "16π/3",
+      "16π",
+      "4π"
+    ],
+    "reponse": 0,
+    "explication": "On intègre π × (√x)² = πx entre 0 et 4, ce qui donne π × 16/2 = 8π.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0465",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est l'argument du nombre complexe −1 + i√3, dans l'intervalle ]−π, π] ?",
+    "choix": [
+      "−π/3",
+      "π/3",
+      "2π/3",
+      "5π/6"
+    ],
+    "reponse": 2,
+    "explication": "Son module est 2, son cosinus −1/2 et son sinus √3/2 : l'angle est de 120°, soit 2π/3.",
+    "valide": true,
+    "source": "calcul"
+  },
+  {
+    "id": "math-5-0466",
+    "theme": "maths",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Pour tout entier naturel n, le nombre n² + n + 41 est premier.",
+    "reponse": false,
+    "explication": "Cette formule d'Euler donne bien des nombres premiers de n = 0 à 39, mais pour n = 40 on obtient 1 681 = 41 × 41.",
+    "valide": true,
+    "source": "calcul"
   }
 ]

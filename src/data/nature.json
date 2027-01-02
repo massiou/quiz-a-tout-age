@@ -13324,5 +13324,1678 @@
       "antilope",
       "Inde"
     ]
+  },
+  {
+    "id": "nat-1-0059",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "À quoi sert la trompe de cet animal ?",
+    "image": "🐘",
+    "choix": [
+      "À voler",
+      "À boire et à attraper",
+      "À courir plus vite"
+    ],
+    "reponse": 1,
+    "explication": "L'éléphant s'en sert comme d'une main et aussi pour se doucher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+    "verif": [
+      "trompe"
+    ]
+  },
+  {
+    "id": "nat-1-0060",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelles couleurs est cet animal ?",
+    "image": "🦓",
+    "choix": [
+      "Rouge et vert",
+      "Bleu et jaune",
+      "Noir et blanc"
+    ],
+    "reponse": 2,
+    "explication": "Chaque zèbre a des rayures différentes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Z%C3%A8bre",
+    "verif": [
+      "rayures"
+    ]
+  },
+  {
+    "id": "nat-1-0061",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de bras a cet animal ?",
+    "image": "🐙",
+    "choix": [
+      "8",
+      "2",
+      "4"
+    ],
+    "reponse": 0,
+    "explication": "La pieuvre a des ventouses tout le long de ses bras.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pieuvre",
+    "verif": [
+      "huit bras"
+    ]
+  },
+  {
+    "id": "nat-1-0062",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel cri fait cet animal ?",
+    "image": "🦁",
+    "choix": [
+      "Il miaule doucement",
+      "Il rugit",
+      "Il fait cocorico"
+    ],
+    "reponse": 1,
+    "explication": "On peut entendre son rugissement à plusieurs kilomètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lion",
+    "verif": [
+      "rugissement"
+    ]
+  },
+  {
+    "id": "nat-1-0063",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "De quelles couleurs est cet insecte ?",
+    "image": "🐝",
+    "choix": [
+      "Bleu et rose",
+      "Vert et rouge",
+      "Jaune et noir"
+    ],
+    "reponse": 2,
+    "explication": "L'abeille va de fleur en fleur pour récolter le nectar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Abeille",
+    "verif": [
+      "nectar"
+    ]
+  },
+  {
+    "id": "nat-1-0064",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans quel pays vit cet animal en liberté ?",
+    "image": "🐼",
+    "choix": [
+      "En Chine",
+      "En France",
+      "En Australie"
+    ],
+    "reponse": 0,
+    "explication": "Le panda vit dans les forêts de bambous des montagnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant",
+    "verif": [
+      "Chine"
+    ]
+  },
+  {
+    "id": "nat-1-0065",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'a cet animal sur le dos ?",
+    "image": "🐫",
+    "choix": [
+      "Des ailes",
+      "Des bosses",
+      "Des piquants"
+    ],
+    "reponse": 1,
+    "explication": "Ses deux bosses sont des réserves de graisse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chameau",
+    "verif": [
+      "bosses"
+    ]
+  },
+  {
+    "id": "nat-1-0066",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que trouve-t-on au milieu de cette grande fleur ?",
+    "image": "🌻",
+    "choix": [
+      "Des bonbons",
+      "Des coquillages",
+      "Des graines"
+    ],
+    "reponse": 2,
+    "explication": "Les oiseaux adorent les graines de tournesol.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tournesol",
+    "verif": [
+      "graines"
+    ]
+  },
+  {
+    "id": "nat-1-0067",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'a cette plante sur tout le corps ?",
+    "image": "🌵",
+    "choix": [
+      "Des épines",
+      "Des plumes",
+      "Des poils doux"
+    ],
+    "reponse": 0,
+    "explication": "Les épines protègent le cactus des animaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cactaceae",
+    "verif": [
+      "épines"
+    ]
+  },
+  {
+    "id": "nat-1-0068",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que donne la brebis pour faire du fromage ?",
+    "image": "🐑",
+    "choix": [
+      "Du miel",
+      "Du lait",
+      "De la farine"
+    ],
+    "reponse": 1,
+    "explication": "Le roquefort est fait avec du lait de brebis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)",
+    "verif": [
+      "brebis"
+    ]
+  },
+  {
+    "id": "nat-1-0069",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel petit animal la chatte met-elle au monde ?",
+    "choix": [
+      "Un chiot",
+      "Un poulain",
+      "Un chaton"
+    ],
+    "reponse": 2,
+    "explication": "Le chaton naît les yeux fermés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chat",
+    "verif": [
+      "chaton"
+    ]
+  },
+  {
+    "id": "nat-1-0070",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mange une vache dans le pré ?",
+    "choix": [
+      "De l'herbe",
+      "Des gâteaux",
+      "Du poisson"
+    ],
+    "reponse": 0,
+    "explication": "Elle la mâche plusieurs fois : on dit qu'elle rumine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vache",
+    "verif": [
+      "herbe"
+    ]
+  },
+  {
+    "id": "nat-1-0071",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal adore le fromage dans les dessins animés ?",
+    "choix": [
+      "Le cheval",
+      "La souris",
+      "Le hibou"
+    ],
+    "reponse": 1,
+    "explication": "En vrai, elle préfère les graines et les céréales.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Souris",
+    "verif": [
+      "graines"
+    ]
+  },
+  {
+    "id": "nat-1-0072",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal a de très longues oreilles et fait des bonds ?",
+    "choix": [
+      "La vache",
+      "Le poisson",
+      "Le lapin"
+    ],
+    "reponse": 2,
+    "explication": "Ses grandes oreilles lui servent à bien entendre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lapin",
+    "verif": [
+      "oreilles"
+    ]
+  },
+  {
+    "id": "nat-1-0073",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Qu'est-ce que l'âne a de plus long que le cheval ?",
+    "choix": [
+      "Les oreilles",
+      "Les ailes",
+      "La trompe"
+    ],
+    "reponse": 0,
+    "explication": "Avec ses grandes oreilles, il entend de très loin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%82ne",
+    "verif": [
+      "oreilles"
+    ]
+  },
+  {
+    "id": "nat-1-0074",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où le ouistiti, un petit singe, passe-t-il sa vie ?",
+    "choix": [
+      "Sous la mer",
+      "Dans les arbres",
+      "Dans la neige"
+    ],
+    "reponse": 1,
+    "explication": "Il saute de branche en branche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ouistiti",
+    "verif": [
+      "arbres"
+    ]
+  },
+  {
+    "id": "nat-1-0075",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel animal a des piquants et se roule en boule ?",
+    "choix": [
+      "Le lapin",
+      "Le canard",
+      "Le hérisson"
+    ],
+    "reponse": 2,
+    "explication": "Ses ennemis ne peuvent plus le croquer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/H%C3%A9risson",
+    "verif": [
+      "boule"
+    ]
+  },
+  {
+    "id": "nat-1-0076",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de pattes a une coccinelle ?",
+    "image": "🐞",
+    "choix": [
+      "6",
+      "2",
+      "10"
+    ],
+    "reponse": 0,
+    "explication": "La coccinelle est un insecte, et tous les insectes ont six pattes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coccinellidae",
+    "verif": [
+      "insecte",
+      "pattes"
+    ]
+  },
+  {
+    "id": "nat-1-0077",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que mange la coccinelle au jardin ?",
+    "choix": [
+      "Des carottes",
+      "Des pucerons",
+      "Des cailloux"
+    ],
+    "reponse": 1,
+    "explication": "C'est une amie des jardiniers.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coccinellidae",
+    "verif": [
+      "pucerons"
+    ]
+  },
+  {
+    "id": "nat-1-0078",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Sur quoi poussent les pommes ?",
+    "choix": [
+      "Sous la terre",
+      "Dans l'eau",
+      "Sur un arbre"
+    ],
+    "reponse": 2,
+    "explication": "L'arbre qui donne des pommes s'appelle le pommier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pommier",
+    "verif": [
+      "arbre"
+    ]
+  },
+  {
+    "id": "nat-1-0079",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Où poussent les carottes ?",
+    "choix": [
+      "Dans la terre",
+      "Sur un arbre",
+      "Dans la mer"
+    ],
+    "reponse": 0,
+    "explication": "La partie orange que l'on mange est une racine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carotte",
+    "verif": [
+      "racine"
+    ]
+  },
+  {
+    "id": "nat-1-0080",
+    "theme": "nature",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les oiseaux ont des plumes.",
+    "reponse": true,
+    "explication": "Ce sont les seuls animaux vivants à en avoir.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Plume",
+    "verif": [
+      "oiseaux"
+    ]
+  },
+  {
+    "id": "nat-2-0058",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit de l'oie ?",
+    "choix": [
+      "L'oison",
+      "Le poussin",
+      "Le caneton"
+    ],
+    "reponse": 0,
+    "explication": "Il suit sa mère dès qu'il sort de l'œuf.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oie",
+    "verif": [
+      "oison"
+    ]
+  },
+  {
+    "id": "nat-2-0059",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit du canard ?",
+    "choix": [
+      "Le poussin",
+      "Le caneton",
+      "Le lapereau"
+    ],
+    "reponse": 1,
+    "explication": "Il sait nager presque dès la naissance.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Canard",
+    "verif": [
+      "caneton"
+    ]
+  },
+  {
+    "id": "nat-2-0060",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit du lapin ?",
+    "choix": [
+      "Le levraut",
+      "Le louveteau",
+      "Le lapereau"
+    ],
+    "reponse": 2,
+    "explication": "Le levraut est le petit du lièvre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lapin",
+    "verif": [
+      "lapereau"
+    ]
+  },
+  {
+    "id": "nat-2-0061",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle la femelle du mouton ?",
+    "choix": [
+      "La brebis",
+      "La chèvre",
+      "La biche"
+    ],
+    "reponse": 0,
+    "explication": "Le mâle s'appelle le bélier.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mouton",
+    "verif": [
+      "brebis"
+    ]
+  },
+  {
+    "id": "nat-2-0062",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le mâle de la brebis ?",
+    "choix": [
+      "Le bouc",
+      "Le bélier",
+      "Le taureau"
+    ],
+    "reponse": 1,
+    "explication": "Il a souvent des cornes enroulées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mouton",
+    "verif": [
+      "bélier"
+    ]
+  },
+  {
+    "id": "nat-2-0063",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le mâle de la chèvre ?",
+    "choix": [
+      "Le bélier",
+      "Le cerf",
+      "Le bouc"
+    ],
+    "reponse": 2,
+    "explication": "Il porte une petite barbe sous le menton.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre",
+    "verif": [
+      "bouc"
+    ]
+  },
+  {
+    "id": "nat-2-0064",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le cri de la grenouille ?",
+    "choix": [
+      "Le coassement",
+      "Le croassement",
+      "L'aboiement"
+    ],
+    "reponse": 0,
+    "explication": "Ne pas confondre : le corbeau croasse, la grenouille coasse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grenouille",
+    "verif": [
+      "coasse"
+    ]
+  },
+  {
+    "id": "nat-2-0065",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Que boit le colibri dans les fleurs, avec son long bec ?",
+    "choix": [
+      "De la rosée salée",
+      "Du nectar",
+      "Du lait"
+    ],
+    "reponse": 1,
+    "explication": "Il reste sur place en battant des ailes à toute vitesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Colibri",
+    "verif": [
+      "nectar"
+    ]
+  },
+  {
+    "id": "nat-2-0066",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Où la maman koala porte-t-elle son tout petit bébé ?",
+    "choix": [
+      "Dans un nid",
+      "Dans sa bouche",
+      "Dans sa poche"
+    ],
+    "reponse": 2,
+    "explication": "Plus tard, le petit grimpe sur le dos de sa mère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Koala",
+    "verif": [
+      "poche"
+    ]
+  },
+  {
+    "id": "nat-2-0067",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel poisson se gonfle comme un ballon quand il a peur ?",
+    "choix": [
+      "Le poisson-globe",
+      "Le requin",
+      "La sardine"
+    ],
+    "reponse": 0,
+    "explication": "Il avale de l'eau pour paraître plus gros.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tetraodontidae",
+    "verif": [
+      "gonfl"
+    ]
+  },
+  {
+    "id": "nat-2-0068",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal marin est le père qui porte les bébés dans sa poche ?",
+    "choix": [
+      "Le dauphin",
+      "L'hippocampe",
+      "Le requin"
+    ],
+    "reponse": 1,
+    "explication": "C'est un poisson, même s'il ressemble à un petit cheval.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippocampe_(poisson)",
+    "verif": [
+      "poche"
+    ]
+  },
+  {
+    "id": "nat-2-0069",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Avec quoi respirent les dauphins ?",
+    "choix": [
+      "Avec des branchies",
+      "Avec leur peau",
+      "Avec des poumons"
+    ],
+    "reponse": 2,
+    "explication": "Ils remontent à la surface pour respirer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Delphinidae",
+    "verif": [
+      "poumons"
+    ]
+  },
+  {
+    "id": "nat-2-0070",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans quel milieu vit le ver de terre ?",
+    "choix": [
+      "Dans le sol",
+      "Dans les arbres",
+      "Dans la mer"
+    ],
+    "reponse": 0,
+    "explication": "En creusant, il aère la terre et aide les plantes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ver_de_terre",
+    "verif": [
+      "sol"
+    ]
+  },
+  {
+    "id": "nat-2-0071",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel arbre donne des noix ?",
+    "choix": [
+      "Le chêne",
+      "Le noyer",
+      "Le pommier"
+    ],
+    "reponse": 1,
+    "explication": "Son nom scientifique est Juglans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Noyer",
+    "verif": [
+      "noix"
+    ]
+  },
+  {
+    "id": "nat-2-0072",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel arbre donne des olives ?",
+    "choix": [
+      "Le sapin",
+      "Le bouleau",
+      "L'olivier"
+    ],
+    "reponse": 2,
+    "explication": "Il peut vivre plus de mille ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Olivier",
+    "verif": [
+      "olive"
+    ]
+  },
+  {
+    "id": "nat-2-0073",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle un terrain planté d'arbres fruitiers ?",
+    "choix": [
+      "Un verger",
+      "Un potager",
+      "Un vignoble"
+    ],
+    "reponse": 0,
+    "explication": "Dans le potager, on fait pousser des légumes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Verger",
+    "verif": [
+      "fruitiers"
+    ]
+  },
+  {
+    "id": "nat-2-0074",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quelle fleur offre-t-on le 1er mai en France ?",
+    "choix": [
+      "Le tournesol",
+      "Le muguet",
+      "La rose"
+    ],
+    "reponse": 1,
+    "explication": "Ses clochettes blanches sentent bon, mais la plante est toxique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Muguet_de_mai",
+    "verif": [
+      "1er mai"
+    ]
+  },
+  {
+    "id": "nat-2-0075",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel animal est le plus proche cousin du crapaud ?",
+    "choix": [
+      "Le lézard",
+      "La tortue",
+      "La grenouille"
+    ],
+    "reponse": 2,
+    "explication": "Ce sont tous les deux des amphibiens sans queue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Crapaud",
+    "verif": [
+      "grenouille"
+    ]
+  },
+  {
+    "id": "nat-2-0076",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Combien de cornes a la girafe qui vient de naître ?",
+    "choix": [
+      "2 petites",
+      "Aucune",
+      "5"
+    ],
+    "reponse": 0,
+    "explication": "Ces petites bosses couvertes de peau s'appellent des ossicônes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ossic%C3%B4ne",
+    "verif": [
+      "girafe"
+    ]
+  },
+  {
+    "id": "nat-2-0077",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel grand animal gris passe ses journées dans l'eau et ouvre une énorme gueule ?",
+    "choix": [
+      "Le rhinocéros",
+      "L'hippopotame",
+      "L'éléphant"
+    ],
+    "reponse": 1,
+    "explication": "Son nom veut dire « cheval du fleuve » en grec.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hippopotame_amphibie",
+    "verif": [
+      "cheval"
+    ]
+  },
+  {
+    "id": "nat-2-0078",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Une coccinelle est un insecte.",
+    "reponse": true,
+    "explication": "Elle a six pattes et des ailes cachées sous sa carapace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Coccinellidae",
+    "verif": [
+      "insecte"
+    ]
+  },
+  {
+    "id": "nat-2-0079",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Tous les champignons de la forêt se mangent.",
+    "reponse": false,
+    "explication": "Certains sont très dangereux, comme l'amanite phalloïde. Il faut demander à un adulte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde",
+    "verif": [
+      "mortel"
+    ]
+  },
+  {
+    "id": "nat-2-0080",
+    "theme": "nature",
+    "niveau": 2,
+    "type": "vf",
+    "question": "La tortue de mer pond ses œufs sur la plage.",
+    "reponse": true,
+    "explication": "Elle creuse un trou dans le sable puis retourne à la mer.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tortue_marine",
+    "verif": [
+      "plage"
+    ]
+  },
+  {
+    "id": "nat-3-0061",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on un animal actif surtout la nuit ?",
+    "choix": [
+      "Nocturne",
+      "Diurne",
+      "Herbivore",
+      "Aquatique"
+    ],
+    "reponse": 0,
+    "explication": "C'est le cas du hibou et de la chauve-souris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Animal_nocturne",
+    "verif": [
+      "nuit"
+    ]
+  },
+  {
+    "id": "nat-3-0062",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la femelle du sanglier ?",
+    "choix": [
+      "La truie",
+      "La laie",
+      "La hase",
+      "La biche"
+    ],
+    "reponse": 1,
+    "explication": "Ses petits rayés sont les marcassins.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sanglier",
+    "verif": [
+      "laie"
+    ]
+  },
+  {
+    "id": "nat-3-0063",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit du cygne ?",
+    "choix": [
+      "Le caneton",
+      "L'oison",
+      "Le cygneau",
+      "L'aiglon"
+    ],
+    "reponse": 2,
+    "explication": "Il est souvent gris avant de devenir blanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cygne",
+    "verif": [
+      "cygneau"
+    ]
+  },
+  {
+    "id": "nat-3-0064",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le nid de l'aigle ?",
+    "choix": [
+      "Le terrier",
+      "La tanière",
+      "La ruche",
+      "L'aire"
+    ],
+    "reponse": 3,
+    "explication": "Il est fait de branches et peut devenir énorme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nid",
+    "verif": [
+      "aire",
+      "aigles"
+    ]
+  },
+  {
+    "id": "nat-3-0065",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment fait la girafe pour boire au bord de l'eau ?",
+    "choix": [
+      "Elle écarte les pattes avant",
+      "Elle aspire avec une trompe",
+      "Elle se couche sur le dos",
+      "Elle saute dans l'eau"
+    ],
+    "reponse": 0,
+    "explication": "Son cou est trop court pour toucher le sol quand elle est debout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Girafe",
+    "verif": [
+      "pattes"
+    ]
+  },
+  {
+    "id": "nat-3-0066",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que pêche le balbuzard, un grand oiseau rapace ?",
+    "choix": [
+      "Des algues",
+      "Des poissons",
+      "Des crabes",
+      "Des coquillages"
+    ],
+    "reponse": 1,
+    "explication": "Il plonge les serres en avant pour les attraper.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Balbuzard_p%C3%AAcheur",
+    "verif": [
+      "poissons"
+    ]
+  },
+  {
+    "id": "nat-3-0067",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle le stade entre la chenille et le papillon ?",
+    "choix": [
+      "La larve",
+      "L'œuf",
+      "La chrysalide",
+      "Le têtard"
+    ],
+    "reponse": 2,
+    "explication": "À l'intérieur, le corps se transforme complètement.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chrysalide",
+    "verif": [
+      "papillon"
+    ]
+  },
+  {
+    "id": "nat-3-0068",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Sur quel continent la plupart des hirondelles de France passent-elles l'hiver ?",
+    "choix": [
+      "L'Antarctique",
+      "L'Australie",
+      "L'Amérique",
+      "L'Afrique"
+    ],
+    "reponse": 3,
+    "explication": "Elles reviennent au printemps, parfois dans le même nid.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hirondelle_rustique",
+    "verif": [
+      "Afrique"
+    ]
+  },
+  {
+    "id": "nat-3-0069",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "À quoi servent les moustaches du chat ?",
+    "choix": [
+      "À sentir ce qui l'entoure",
+      "À respirer",
+      "À nager",
+      "À digérer"
+    ],
+    "reponse": 0,
+    "explication": "On les appelle des vibrisses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vibrisse",
+    "verif": [
+      "chat"
+    ]
+  },
+  {
+    "id": "nat-3-0070",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Qu'est-ce qu'une panthère noire ?",
+    "choix": [
+      "Un gros chat domestique",
+      "Un léopard ou un jaguar au pelage noir",
+      "Un petit ours",
+      "Une lionne qui a bronzé"
+    ],
+    "reponse": 1,
+    "explication": "En regardant bien, on voit encore ses taches.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/M%C3%A9lanisme",
+    "verif": [
+      "jaguar",
+      "léopard"
+    ]
+  },
+  {
+    "id": "nat-3-0071",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "L'immense requin-baleine se nourrit de baleines.",
+    "reponse": false,
+    "explication": "Il mange surtout du plancton, qu'il filtre dans sa grande gueule.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Requin-baleine",
+    "verif": [
+      "plancton"
+    ]
+  },
+  {
+    "id": "nat-3-0072",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "De quel arbre viennent les fèves avec lesquelles on fait le chocolat ?",
+    "choix": [
+      "Le caféier",
+      "Le châtaignier",
+      "Le noisetier",
+      "Le cacaoyer"
+    ],
+    "reponse": 3,
+    "explication": "Ses gros fruits s'appellent des cabosses.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cacaoyer",
+    "verif": [
+      "cabosse"
+    ]
+  },
+  {
+    "id": "nat-3-0073",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on les arbres à aiguilles et à cônes ?",
+    "choix": [
+      "Les conifères",
+      "Les feuillus",
+      "Les fougères",
+      "Les cactus"
+    ],
+    "reponse": 0,
+    "explication": "Le pin, le sapin et le mélèze en font partie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pinophyta",
+    "verif": [
+      "conifères"
+    ]
+  },
+  {
+    "id": "nat-3-0074",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment compte-t-on l'âge d'un arbre coupé ?",
+    "choix": [
+      "En comptant ses branches",
+      "En comptant ses cernes",
+      "En mesurant ses racines",
+      "En pesant son tronc"
+    ],
+    "reponse": 1,
+    "explication": "Chaque année, le tronc ajoute un nouvel anneau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cerne_(botanique)",
+    "verif": [
+      "âge"
+    ]
+  },
+  {
+    "id": "nat-3-0075",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle une plante qui piège des insectes en refermant ses feuilles ?",
+    "choix": [
+      "L'ortie",
+      "La fougère",
+      "La dionée",
+      "Le trèfle"
+    ],
+    "reponse": 2,
+    "explication": "On la surnomme l'attrape-mouche.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dion%C3%A9e_attrape-mouche",
+    "verif": [
+      "insectes"
+    ]
+  },
+  {
+    "id": "nat-3-0076",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel animal disparu était le cousin poilu des éléphants ?",
+    "choix": [
+      "Le dodo",
+      "Le bison",
+      "Le tigre à dents de sabre",
+      "Le mammouth laineux"
+    ],
+    "reponse": 3,
+    "explication": "On en retrouve parfois, gelés dans le sol de Sibérie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mammouth_laineux",
+    "verif": [
+      "Sibérie"
+    ]
+  },
+  {
+    "id": "nat-3-0077",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment appelle-t-on l'ensemble : herbe, puis lapin, puis renard ?",
+    "choix": [
+      "Une chaîne alimentaire",
+      "Une colonie",
+      "Un squelette",
+      "Un arbre généalogique"
+    ],
+    "reponse": 0,
+    "explication": "Chaque être vivant est mangé par le suivant.",
+    "valide": true,
+    "source": "evident"
+  },
+  {
+    "id": "nat-3-0078",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que fabrique le corail avec d'autres coraux ?",
+    "choix": [
+      "Une toile",
+      "Un récif",
+      "Un terrier",
+      "Un cocon"
+    ],
+    "reponse": 1,
+    "explication": "La Grande Barrière de corail, en Australie, se voit depuis l'espace.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien",
+    "verif": [
+      "coraux"
+    ]
+  },
+  {
+    "id": "nat-3-0079",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Le panda roux et le panda géant mangent tous les deux du bambou.",
+    "reponse": true,
+    "explication": "Pourtant, ils ne sont pas de la même famille.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Panda_roux",
+    "verif": [
+      "bambou"
+    ]
+  },
+  {
+    "id": "nat-3-0080",
+    "theme": "nature",
+    "niveau": 3,
+    "type": "vf",
+    "question": "Les escargots ont six pattes.",
+    "reponse": false,
+    "explication": "L'escargot avance sur un seul pied, large et musclé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Escargot",
+    "verif": [
+      "pied"
+    ]
+  },
+  {
+    "id": "nat-5-0429",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel singe d'Afrique centrale, au museau rouge et bleu, est le plus gros des cercopithèques ?",
+    "choix": [
+      "Le babouin hamadryas",
+      "Le mandrill",
+      "Le cercocèbe agile",
+      "Le colobe guéréza"
+    ],
+    "reponse": 1,
+    "explication": "Les couleurs du mâle dominant sont les plus vives. Il vit en grands groupes dans les forêts du Gabon et du Cameroun.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mandrillus_sphinx",
+    "verif": [
+      "Gabon",
+      "Cameroun"
+    ]
+  },
+  {
+    "id": "nat-5-0430",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays vit à l'état sauvage le tamarin-lion doré, petit singe à crinière orange sauvé par des programmes de réintroduction ?",
+    "choix": [
+      "Madagascar",
+      "Le Brésil",
+      "Le Pérou",
+      "La Colombie"
+    ],
+    "reponse": 1,
+    "explication": "Il ne subsiste que dans des fragments de la forêt atlantique, près de Rio de Janeiro.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tamarin-lion_dor%C3%A9",
+    "verif": [
+      "Brésil",
+      "Rio de Janeiro"
+    ]
+  },
+  {
+    "id": "nat-5-0431",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel royaume himalayen le takin, un bovidé trapu au museau bombé, est-il l'animal national ?",
+    "choix": [
+      "Le Ladakh",
+      "Le Bhoutan",
+      "Le Sikkim",
+      "Le Népal"
+    ],
+    "reponse": 1,
+    "explication": "La légende veut qu'il ait été créé par un saint à partir des os d'une chèvre et d'une vache.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Takin",
+    "verif": [
+      "Bhoutan"
+    ]
+  },
+  {
+    "id": "nat-5-0432",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit félin, aux pattes couvertes de poils épais, vit dans les déserts du Sahara et d'Arabie ?",
+    "choix": [
+      "Le chat de Pallas",
+      "L'ocelot",
+      "Le serval",
+      "Le chat des sables"
+    ],
+    "reponse": 3,
+    "explication": "Ces poils le protègent du sable brûlant. Il se passe presque d'eau, grâce à celle que contiennent ses proies.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Chat_des_sables",
+    "verif": [
+      "Sahara",
+      "poils"
+    ]
+  },
+  {
+    "id": "nat-5-0433",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel oiseau gris aux ailes rouge carmin grimpe le long des parois rocheuses des montagnes d'Europe ?",
+    "choix": [
+      "Le tichodrome échelette",
+      "Le merle de roche",
+      "Le rougequeue noir",
+      "L'accenteur alpin"
+    ],
+    "reponse": 0,
+    "explication": "On le surnomme « l'oiseau papillon » à cause de son vol voletant. Il fouille les fissures à la recherche d'insectes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tichodrome_%C3%A9chelette",
+    "verif": [
+      "papillon",
+      "rocheuses"
+    ]
+  },
+  {
+    "id": "nat-5-0434",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Chez quel limicole les mâles, parés au printemps d'une collerette de plumes spectaculaire, s'affrontent-ils sur une arène ?",
+    "choix": [
+      "Le courlis cendré",
+      "Le combattant varié",
+      "L'huîtrier pie",
+      "Le bécasseau sanderling"
+    ],
+    "reponse": 1,
+    "explication": "D'un mâle à l'autre, la collerette peut être blanche, rousse ou noire. Les femelles sont nettement plus petites.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Combattant_vari%C3%A9",
+    "verif": [
+      "collerette",
+      "arène"
+    ]
+  },
+  {
+    "id": "nat-5-0435",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle famille d'oiseaux appartient le marabout d'Afrique, un grand charognard au cou nu ?",
+    "choix": [
+      "Celle des grues",
+      "Celle des vautours",
+      "Celle des cigognes",
+      "Celle des hérons"
+    ],
+    "reponse": 2,
+    "explication": "Il mange des carcasses aux côtés des vautours, mais aussi des poissons et des déchets près des villes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Marabout_d'Afrique",
+    "verif": [
+      "Ciconiidae",
+      "charogn"
+    ]
+  },
+  {
+    "id": "nat-5-0436",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle particularité présente le mérou brun de Méditerranée au cours de sa vie ?",
+    "choix": [
+      "Il perd ses yeux en vieillissant",
+      "Il est d'abord femelle, puis devient mâle",
+      "Il quitte la mer pour les rivières",
+      "Il change de couleur une seule fois"
+    ],
+    "reponse": 1,
+    "explication": "On parle d'hermaphrodisme protogyne. Longtemps surpêché, il est revenu autour de l'île de Port-Cros grâce aux protections.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Epinephelus_marginatus",
+    "verif": [
+      "hermaphrodite",
+      "femelle"
+    ]
+  },
+  {
+    "id": "nat-5-0437",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel très grand poisson d'eau douce, reconnaissable à ses six barbillons, peut dépasser 2,50 mètres dans les fleuves d'Europe ?",
+    "choix": [
+      "Le silure glane",
+      "La carpe commune",
+      "Le brochet",
+      "Le sandre"
+    ],
+    "reponse": 0,
+    "explication": "Il chasse surtout la nuit, grâce à ses barbillons très sensibles. Dans le Tarn, à Albi, on l'a filmé en train de capturer des pigeons sur la berge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Silure_glane",
+    "verif": [
+      "barbillons",
+      "pigeons"
+    ]
+  },
+  {
+    "id": "nat-5-0438",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel rongeur sait ouvrir la coque très dure du fruit du noyer d'Amazonie et aide ainsi l'arbre à se disperser ?",
+    "choix": [
+      "Le tamia",
+      "Le ragondin",
+      "L'agouti",
+      "Le capybara"
+    ],
+    "reponse": 2,
+    "explication": "Il enterre des graines qu'il oublie parfois. Les fruits, qui pèsent jusqu'à deux kilos, tombent d'une hauteur de plusieurs dizaines de mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Noyer_du_Br%C3%A9sil",
+    "verif": [
+      "agouti"
+    ]
+  },
+  {
+    "id": "nat-5-0439",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel fruit épineux d'Asie du Sud-Est est souvent interdit dans les hôtels et les transports à cause de son odeur ?",
+    "choix": [
+      "Le litchi",
+      "Le mangoustan",
+      "Le ramboutan",
+      "Le durian"
+    ],
+    "reponse": 3,
+    "explication": "Surnommé « roi des fruits », il peut peser plusieurs kilos. Son nom vient du malais « duri », épine.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Durian",
+    "verif": [
+      "odeur",
+      "épine"
+    ]
+  },
+  {
+    "id": "nat-5-0440",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le nom courant du grand cactus en forme de candélabre, emblème de l'Arizona ?",
+    "choix": [
+      "Le cierge du Pérou",
+      "Le figuier de Barbarie",
+      "Le saguaro",
+      "Le peyotl"
+    ],
+    "reponse": 2,
+    "explication": "Il pousse dans le désert de Sonora, peut dépasser 12 mètres et vivre plus de 150 ans. Ses premiers bras sortent très tard.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Saguaro",
+    "verif": [
+      "saguaro",
+      "Sonora"
+    ]
+  },
+  {
+    "id": "nat-5-0441",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En l'honneur de quel médecin et botaniste allemand du XVIe siècle le fuchsia a-t-il été nommé ?",
+    "choix": [
+      "Leonhart Fuchs",
+      "Hieronymus Bock",
+      "Otto Brunfels",
+      "Conrad Gessner"
+    ],
+    "reponse": 0,
+    "explication": "C'est Charles Plumier qui baptisa ainsi ces plantes, découvertes en Amérique à la fin du XVIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fuchsia",
+    "verif": [
+      "Fuchs",
+      "Plumier"
+    ]
+  },
+  {
+    "id": "nat-5-0442",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel arbuste venu de Chine, devenu envahissant le long des voies ferrées, est surnommé « arbre aux papillons » ?",
+    "choix": [
+      "Le buddleia de David",
+      "L'ailante glanduleux",
+      "Le lilas des Indes",
+      "Le paulownia"
+    ],
+    "reponse": 0,
+    "explication": "Son nom rend hommage au pasteur Adam Buddle et au père Armand David. Son nectar attire beaucoup d'insectes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Buddleia_de_David",
+    "verif": [
+      "papillons",
+      "Chine"
+    ]
+  },
+  {
+    "id": "nat-5-0443",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le premier parc national créé en France, en 1963 ?",
+    "choix": [
+      "La Vanoise",
+      "Les Cévennes",
+      "Port-Cros",
+      "Les Écrins"
+    ],
+    "reponse": 0,
+    "explication": "Situé en Savoie, il a été créé notamment pour protéger les bouquetins. Il touche le parc italien du Grand Paradis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Vanoise",
+    "verif": [
+      "1963",
+      "bouquetins"
+    ]
+  },
+  {
+    "id": "nat-5-0444",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quoi se nourrit surtout le phoque crabier de l'Antarctique, malgré son nom ?",
+    "choix": [
+      "De manchots",
+      "De crabes",
+      "De krill",
+      "De calmars"
+    ],
+    "reponse": 2,
+    "explication": "Ses dents à plusieurs lobes se referment comme une passoire pour filtrer les petits crustacés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phoque_crabier",
+    "verif": [
+      "krill",
+      "dents"
+    ]
+  },
+  {
+    "id": "nat-5-0445",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quels oiseaux la spatule blanche, grand échassier au bec aplati, est-elle la plus proche parente ?",
+    "choix": [
+      "Les canards",
+      "Les cormorans",
+      "Les goélands",
+      "Les ibis"
+    ],
+    "reponse": 3,
+    "explication": "Elle appartient comme eux à la famille des threskiornithidés. Elle pêche en balayant l'eau de son bec, qui se termine en forme de cuillère.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Spatule_blanche",
+    "verif": [
+      "Threskiornithidae"
+    ]
+  },
+  {
+    "id": "nat-5-0446",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel petit carnivore semi-aquatique, présent surtout dans le sud-ouest de la France, est l'un des mammifères les plus menacés d'Europe ?",
+    "choix": [
+      "La genette commune",
+      "Le putois d'Europe",
+      "Le vison d'Europe",
+      "La loutre d'Europe"
+    ],
+    "reponse": 2,
+    "explication": "Il souffre de la disparition des zones humides et de la concurrence du vison d'Amérique, échappé d'élevages.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vison_d'Europe",
+    "verif": [
+      "vison d'Amérique",
+      "menacé"
+    ]
+  },
+  {
+    "id": "nat-5-0447",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nom d'origine norvégienne donne-t-on aux petits crustacés qui nourrissent les baleines de l'océan Austral ?",
+    "reponse": "krill",
+    "variantes": [
+      "le krill",
+      "du krill"
+    ],
+    "explication": "L'espèce antarctique, longue d'environ 6 cm, forme des essaims immenses. Sa masse totale se compte en centaines de millions de tonnes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krill_antarctique",
+    "verif": [
+      "krill",
+      "baleines"
+    ]
+  },
+  {
+    "id": "nat-5-0448",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La « mousse espagnole », qui pend des arbres en Louisiane, n'est pas une mousse mais une cousine de l'ananas.",
+    "reponse": true,
+    "explication": "C'est une broméliacée sans racines qui capte l'eau de l'air par ses feuilles. Elle ne parasite pas l'arbre qui la porte.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tillandsia_usneoides",
+    "verif": [
+      "Bromeliaceae",
+      "espagnole"
+    ]
+  },
+  {
+    "id": "nat-5-0449",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La genette commune est un félin.",
+    "reponse": false,
+    "explication": "Malgré ses taches et sa longue queue annelée, elle appartient à la famille des viverridés, comme les civettes. Elle est discrète et nocturne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Genette_commune",
+    "verif": [
+      "Viverridae",
+      "nocturne"
+    ]
+  },
+  {
+    "id": "nat-5-0450",
+    "theme": "nature",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal coloré des forêts de l'Inde, long d'environ un mètre queue comprise, est le Ratufa indica ?",
+    "choix": [
+      "Un loris",
+      "Une mangouste",
+      "Un écureuil géant",
+      "Un perroquet"
+    ],
+    "reponse": 2,
+    "explication": "Son pelage mêle le roux, le crème et le violacé. Il vit dans la canopée et peut faire des bonds de plusieurs mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89cureuil_g%C3%A9ant_de_l'Inde",
+    "verif": [
+      "écureuil",
+      "Inde"
+    ]
   }
 ]

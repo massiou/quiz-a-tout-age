@@ -12474,5 +12474,1282 @@
     "explication": "On parle « à » quelqu'un : « se » est un complément d'objet indirect, donc le participe passé reste invariable.",
     "valide": true,
     "source": "langue"
+  },
+  {
+    "id": "fr-1-0057",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quelle est la première lettre du nom de cet animal ?",
+    "image": "🐟",
+    "choix": [
+      "T",
+      "M",
+      "P"
+    ],
+    "reponse": 2,
+    "explication": "C'est un poisson : P comme Poisson.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0058",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel son entends-tu au début du nom de cet animal ?",
+    "image": "🐭",
+    "choix": [
+      "sss",
+      "mmm",
+      "fff"
+    ],
+    "reponse": 0,
+    "explication": "C'est une souris : S comme Souris.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0059",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel petit mot met-on devant le nom de ce fruit ?",
+    "image": "🍎",
+    "choix": [
+      "un",
+      "une",
+      "des"
+    ],
+    "reponse": 1,
+    "explication": "On dit « une pomme ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0060",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre T ?",
+    "choix": [
+      "Lapin",
+      "Maison",
+      "Tortue"
+    ],
+    "reponse": 2,
+    "explication": "T comme Tortue, Tomate et Train.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0061",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence par la lettre R ?",
+    "choix": [
+      "Robot",
+      "Bateau",
+      "Salade"
+    ],
+    "reponse": 0,
+    "explication": "R comme Robot, Renard et Roue.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0062",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot commence comme « fourmi » ?",
+    "choix": [
+      "Vélo",
+      "Fusée",
+      "Sapin"
+    ],
+    "reponse": 1,
+    "explication": "Fourmi et fusée commencent par le son « fff ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0063",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « mouton » ?",
+    "choix": [
+      "Chèvre",
+      "Table",
+      "Bouton"
+    ],
+    "reponse": 2,
+    "explication": "Mouton et bouton finissent tous les deux par « on ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0064",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « poule » ?",
+    "choix": [
+      "Boule",
+      "Canard",
+      "Main"
+    ],
+    "reponse": 0,
+    "explication": "Poule et boule finissent par « oule ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0065",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « pirate » ?",
+    "choix": [
+      "Bateau",
+      "Tomate",
+      "Trésor"
+    ],
+    "reponse": 1,
+    "explication": "Pirate et tomate finissent par « ate ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0066",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot rime avec « dragon » ?",
+    "choix": [
+      "Princesse",
+      "Feu",
+      "Wagon"
+    ],
+    "reponse": 2,
+    "explication": "Dragon et wagon finissent par « gon ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0067",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « rapide » ?",
+    "choix": [
+      "Lent",
+      "Joli",
+      "Rouge"
+    ],
+    "reponse": 0,
+    "explication": "La tortue est lente et le guépard est rapide.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0068",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « propre » ?",
+    "choix": [
+      "Neuf",
+      "Sale",
+      "Doux"
+    ],
+    "reponse": 1,
+    "explication": "Après avoir joué dans la boue, on est sale !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0069",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « content » ?",
+    "choix": [
+      "Drôle",
+      "Gentil",
+      "Triste"
+    ],
+    "reponse": 2,
+    "explication": "Quand on est triste, un câlin fait du bien.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0070",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel est le contraire de « dedans » ?",
+    "choix": [
+      "Dehors",
+      "Dessus",
+      "Devant"
+    ],
+    "reponse": 0,
+    "explication": "Quand il fait beau, on joue dehors.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0071",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de syllabes entends-tu dans « moto » ?",
+    "choix": [
+      "1",
+      "2",
+      "4"
+    ],
+    "reponse": 1,
+    "explication": "On tape dans ses mains : mo - to.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0072",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Combien de syllabes entends-tu dans « chocolat » ?",
+    "choix": [
+      "1",
+      "5",
+      "3"
+    ],
+    "reponse": 2,
+    "explication": "On tape dans ses mains : cho - co - lat.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0073",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit mot doux qu'on dit le soir avant de dormir ?",
+    "choix": [
+      "Bonne nuit",
+      "Bon appétit",
+      "Joyeux anniversaire"
+    ],
+    "reponse": 0,
+    "explication": "On peut aussi dire « fais de beaux rêves ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0074",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on avant de commencer à manger ?",
+    "choix": [
+      "Bonne nuit",
+      "Bon appétit",
+      "À demain"
+    ],
+    "reponse": 1,
+    "explication": "C'est une façon gentille de commencer le repas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0075",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Que dit-on quand on a fait mal à quelqu'un sans le vouloir ?",
+    "choix": [
+      "Bravo",
+      "Coucou",
+      "Pardon"
+    ],
+    "reponse": 2,
+    "explication": "On peut aussi dire « excuse-moi ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0076",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un moyen de transport ?",
+    "choix": [
+      "Avion",
+      "Banane",
+      "Chaise"
+    ],
+    "reponse": 0,
+    "explication": "L'avion, le train et le vélo nous transportent.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0077",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Quel mot désigne un meuble ?",
+    "choix": [
+      "Nuage",
+      "Table",
+      "Tigre"
+    ],
+    "reponse": 1,
+    "explication": "La table, la chaise et le lit sont des meubles.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0078",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "qcm",
+    "question": "Dans la fable, que tient le corbeau dans son bec ?",
+    "choix": [
+      "Une pomme",
+      "Une fleur",
+      "Un fromage"
+    ],
+    "reponse": 2,
+    "explication": "Le renard le flatte pour le lui faire lâcher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Corbeau_et_le_Renard",
+    "verif": [
+      "fromage"
+    ]
+  },
+  {
+    "id": "fr-1-0079",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Les mots « lapin » et « lune » commencent par la même lettre.",
+    "reponse": true,
+    "explication": "Ils commencent tous les deux par L.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-1-0080",
+    "theme": "francais",
+    "niveau": 1,
+    "type": "vf",
+    "question": "Dans l'alphabet, la lettre B vient avant la lettre A.",
+    "reponse": false,
+    "explication": "L'alphabet commence par A, B, C, D…",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0063",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un jeu » ?",
+    "choix": [
+      "Des jeus",
+      "Des jeu",
+      "Des jeux"
+    ],
+    "reponse": 2,
+    "explication": "Les mots en « eu » prennent souvent un X au pluriel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0064",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « une souris » ?",
+    "choix": [
+      "Des souris",
+      "Des sourises",
+      "Des sourix"
+    ],
+    "reponse": 0,
+    "explication": "Les mots qui finissent déjà par S ne changent pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0065",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « danseur » ?",
+    "choix": [
+      "Danseure",
+      "Danseuse",
+      "Dansetrice"
+    ],
+    "reponse": 1,
+    "explication": "Comme chanteur et chanteuse.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0066",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le féminin de « prince » ?",
+    "choix": [
+      "Princette",
+      "Princeuse",
+      "Princesse"
+    ],
+    "reponse": 2,
+    "explication": "Comme tigre et tigresse.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0067",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le contraire de « jeune » ?",
+    "choix": [
+      "Vieux",
+      "Petit",
+      "Nouveau"
+    ],
+    "reponse": 0,
+    "explication": "Pour un objet, on dit plutôt neuf et vieux.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0068",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel est le contraire de « gagner » ?",
+    "choix": [
+      "Jouer",
+      "Perdre",
+      "Courir"
+    ],
+    "reponse": 1,
+    "explication": "Gagner ou perdre, l'important est de s'amuser !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0069",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot a le même sens que « bateau » ?",
+    "choix": [
+      "Voiture",
+      "Rivière",
+      "Navire"
+    ],
+    "reponse": 2,
+    "explication": "Un navire est un grand bateau.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0070",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Nous … un gâteau. » (manger)",
+    "choix": [
+      "mangeons",
+      "mangons",
+      "mangez"
+    ],
+    "reponse": 0,
+    "explication": "On garde le E pour que le G se prononce « j ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0071",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Ils … au ballon. » (jouer)",
+    "choix": [
+      "joue",
+      "jouent",
+      "jouons"
+    ],
+    "reponse": 1,
+    "explication": "Avec « ils », le verbe finit par « ent », qu'on n'entend pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0072",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Tu … sept ans. » (avoir)",
+    "choix": [
+      "a",
+      "ai",
+      "as"
+    ],
+    "reponse": 2,
+    "explication": "J'ai, tu as, il a.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0073",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Complète : « Le chat est … la table. »",
+    "choix": [
+      "sur",
+      "sûr",
+      "sœur"
+    ],
+    "reponse": 0,
+    "explication": "« Sûr » avec un accent veut dire certain.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0074",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Devant quelles lettres écrit-on « m » au lieu de « n », comme dans « jambe » ?",
+    "choix": [
+      "A, E et I",
+      "M, B et P",
+      "S, T et R"
+    ],
+    "reponse": 1,
+    "explication": "On écrit ainsi lampe, chambre et emmener.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0075",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel accent y a-t-il sur le E de « fenêtre » ?",
+    "choix": [
+      "Un accent aigu",
+      "Un accent grave",
+      "Un accent circonflexe"
+    ],
+    "reponse": 2,
+    "explication": "Il ressemble à un petit chapeau.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0076",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Comment s'appelle le petit signe sous le C de « garçon » ?",
+    "choix": [
+      "La cédille",
+      "La virgule",
+      "L'apostrophe"
+    ],
+    "reponse": 0,
+    "explication": "Elle fait prononcer le C comme un S.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0077",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Dans la fable, qui gagne la course : le lièvre ou la tortue ?",
+    "choix": [
+      "Le lièvre",
+      "La tortue",
+      "Aucun des deux"
+    ],
+    "reponse": 1,
+    "explication": "« Rien ne sert de courir ; il faut partir à point. »",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Li%C3%A8vre_et_la_Tortue_(La_Fontaine)",
+    "verif": [
+      "Tortue"
+    ]
+  },
+  {
+    "id": "fr-2-0078",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "qcm",
+    "question": "Quel mot est bien rangé dans la famille du mot « dent » ?",
+    "choix": [
+      "Danse",
+      "Lent",
+      "Dentiste"
+    ],
+    "reponse": 2,
+    "explication": "Dentiste, dentifrice et édenté sont de la même famille.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0079",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "« Trottinette » est un nom féminin.",
+    "reponse": true,
+    "explication": "On dit « une trottinette ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-2-0080",
+    "theme": "francais",
+    "niveau": 2,
+    "type": "vf",
+    "question": "Le verbe de la phrase « Léa dessine un soleil » est « soleil ».",
+    "reponse": false,
+    "explication": "Le verbe est « dessine » : c'est l'action que fait Léa.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0069",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire l'expression « donner sa langue au chat » ?",
+    "choix": [
+      "Ne pas trouver la réponse et abandonner",
+      "Nourrir son chat",
+      "Parler très vite",
+      "Se taire pour toujours"
+    ],
+    "reponse": 0,
+    "explication": "On le dit quand on demande la solution d'une devinette.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0070",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire l'expression « poser un lapin » ?",
+    "choix": [
+      "Offrir un animal",
+      "Ne pas venir à un rendez-vous",
+      "Gagner une course",
+      "Cuisiner un repas"
+    ],
+    "reponse": 1,
+    "explication": "La personne qui attend n'est pas contente !",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0071",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire « avoir un chat dans la gorge » ?",
+    "choix": [
+      "Avoir faim",
+      "Avoir peur des chats",
+      "Être enroué",
+      "Chanter très bien"
+    ],
+    "reponse": 2,
+    "explication": "Notre voix est alors rauque et difficile à sortir.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0072",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Que veut dire « il pleut des cordes » ?",
+    "choix": [
+      "Il y a du vent",
+      "Il neige",
+      "Il va faire beau",
+      "Il pleut très fort"
+    ],
+    "reponse": 3,
+    "explication": "Les gouttes sont si serrées qu'on croit voir des cordes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0073",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel mot est un homonyme de « mer » ?",
+    "choix": [
+      "Mère",
+      "Lac",
+      "Vague",
+      "Plage"
+    ],
+    "reponse": 0,
+    "explication": "Mer, mère et maire se prononcent pareil.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0074",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Mes amis … arrivés hier. »",
+    "choix": [
+      "son",
+      "sont",
+      "s'ont",
+      "sons"
+    ],
+    "reponse": 1,
+    "explication": "« Son » indique ce qui lui appartient, comme dans « son vélo ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0075",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Léo … Lina jouent ensemble. »",
+    "choix": [
+      "est",
+      "ai",
+      "et",
+      "es"
+    ],
+    "reponse": 2,
+    "explication": "On peut remplacer « et » par « et puis ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0076",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Complète : « Il va … l'école. »",
+    "choix": [
+      "a",
+      "as",
+      "ah",
+      "à"
+    ],
+    "reponse": 3,
+    "explication": "On écrit « a » quand on peut dire « avait ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0077",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le passé simple de « il chante » ?",
+    "choix": [
+      "Il chanta",
+      "Il chantait",
+      "Il chantera",
+      "Il a chanté"
+    ],
+    "reponse": 0,
+    "explication": "On l'utilise surtout dans les récits et les contes.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0078",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Quel est le pluriel de « un cheval blanc » ?",
+    "choix": [
+      "Des chevals blancs",
+      "Des chevaux blancs",
+      "Des chevaux blanc",
+      "Des cheval blancs"
+    ],
+    "reponse": 1,
+    "explication": "Le nom et l'adjectif prennent tous les deux la marque du pluriel.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0079",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle la personne qui écrit des poèmes ?",
+    "choix": [
+      "Un éditeur ou une éditrice",
+      "Un imprimeur ou une imprimeuse",
+      "Un poète ou une poétesse",
+      "Un libraire ou une libraire"
+    ],
+    "reponse": 2,
+    "explication": "Les lignes d'un poème s'appellent des vers.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-3-0080",
+    "theme": "francais",
+    "niveau": 3,
+    "type": "qcm",
+    "question": "Comment s'appelle chaque ligne d'un poème ?",
+    "choix": [
+      "Une strophe",
+      "Un chapitre",
+      "Un paragraphe",
+      "Un vers"
+    ],
+    "reponse": 3,
+    "explication": "Un groupe de vers s'appelle une strophe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vers",
+    "verif": [
+      "poésie"
+    ]
+  },
+  {
+    "id": "fr-5-0418",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La Reine morte » de Montherlant, quel roi fait mettre à mort Inès de Castro, épouse secrète de son fils ?",
+    "choix": [
+      "Le roi Philippe d'Espagne",
+      "Le roi Alphonse d'Aragon",
+      "Le roi Ferrante de Portugal",
+      "Le roi Jean de Castille"
+    ],
+    "reponse": 2,
+    "explication": "Créée en 1942 à la Comédie-Française, la pièce s'inspire d'une histoire vraie du XIVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_morte",
+    "verif": [
+      "Ferrante",
+      "Portugal"
+    ]
+  },
+  {
+    "id": "fr-5-0419",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de guerre fut devancé en 1919 par « À l'ombre des jeunes filles en fleurs » de Proust pour le prix Goncourt ?",
+    "choix": [
+      "Les Croix de bois, de Roland Dorgelès",
+      "Le Feu, d'Henri Barbusse",
+      "Ceux de 14, de Maurice Genevoix",
+      "Civilisation, de Georges Duhamel"
+    ],
+    "reponse": 0,
+    "explication": "Dorgelès reçut à la place le prix Femina (alors appelé Vie heureuse). Son livre raconte la vie d'une escouade dans les tranchées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Croix_de_bois",
+    "verif": [
+      "Goncourt",
+      "Dorgelès",
+      "Femina"
+    ]
+  },
+  {
+    "id": "fr-5-0420",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel livre de 1955 s'ouvre sur la phrase : « Je hais les voyages et les explorateurs » ?",
+    "choix": [
+      "Un barbare en Asie, d'Henri Michaux",
+      "Voyage au Congo, d'André Gide",
+      "Tristes Tropiques, de Claude Lévi-Strauss",
+      "L'Afrique fantôme, de Michel Leiris"
+    ],
+    "reponse": 2,
+    "explication": "L'ethnologue y raconte notamment ses séjours chez les Indiens du Brésil. Le jury Goncourt regretta de ne pouvoir couronner ce livre, qui n'était pas un roman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristes_Tropiques",
+    "verif": [
+      "Je hais les voyages"
+    ]
+  },
+  {
+    "id": "fr-5-0421",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel recueil de 1957 Roland Barthes analyse-t-il le catch, le bifteck-frites ou la nouvelle Citroën ?",
+    "choix": [
+      "Fragments d'un discours amoureux",
+      "Mythologies",
+      "Le Degré zéro de l'écriture",
+      "La Chambre claire"
+    ],
+    "reponse": 1,
+    "explication": "Il y décrypte les « mythes » de la vie quotidienne des Français. Il compare la DS aux grandes cathédrales gothiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roland_Barthes",
+    "verif": [
+      "Mythologies",
+      "1957"
+    ]
+  },
+  {
+    "id": "fr-5-0422",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Michel Tournier, paru en 1967, réécrit l'histoire de Robinson Crusoé ?",
+    "choix": [
+      "Les Météores",
+      "La Goutte d'or",
+      "Gaspard, Melchior et Balthazar",
+      "Vendredi ou les Limbes du Pacifique"
+    ],
+    "reponse": 3,
+    "explication": "L'auteur en tira ensuite une version plus courte pour la jeunesse, « Vendredi ou la Vie sauvage ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vendredi_ou_les_Limbes_du_Pacifique",
+    "verif": [
+      "Tournier",
+      "1967"
+    ]
+  },
+  {
+    "id": "fr-5-0423",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux Morel, le héros des « Racines du ciel » de Romain Gary, veut-il sauver en Afrique ?",
+    "choix": [
+      "Les éléphants",
+      "Les gorilles",
+      "Les lions",
+      "Les girafes"
+    ],
+    "reponse": 0,
+    "explication": "Prix Goncourt 1956, c'est souvent présenté comme l'un des premiers romans écologistes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Racines_du_ciel",
+    "verif": [
+      "Morel",
+      "éléphants"
+    ]
+  },
+  {
+    "id": "fr-5-0424",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dramaturge a écrit « Le Soulier de satin », pièce qui dure une dizaine d'heures en version intégrale ?",
+    "choix": [
+      "Jean Anouilh",
+      "Jean Cocteau",
+      "Paul Claudel",
+      "Edmond Rostand"
+    ],
+    "reponse": 2,
+    "explication": "Elle raconte l'amour impossible de Rodrigue et Prouhèze au temps des conquistadors. Jean-Louis Barrault la créa en version abrégée en 1943.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Soulier_de_satin",
+    "verif": [
+      "Claudel",
+      "Prouhèze"
+    ]
+  },
+  {
+    "id": "fr-5-0425",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le roman de la Sénégalaise Aminata Sow Fall paru en 1979, qui sont les « bàttu » qui se mettent en grève ?",
+    "choix": [
+      "Les instituteurs",
+      "Les griots",
+      "Les pêcheurs",
+      "Les mendiants"
+    ],
+    "reponse": 3,
+    "explication": "Chassés de la ville, ils refusent de venir recevoir l'aumône, et les puissants découvrent qu'ils ont besoin d'eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Gr%C3%A8ve_des_b%C3%A0ttu",
+    "verif": [
+      "mendiants"
+    ]
+  },
+  {
+    "id": "fr-5-0426",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle langue Frédéric Mistral, prix Nobel de littérature 1904, a-t-il écrit son poème « Mirèio » ?",
+    "choix": [
+      "Le francoprovençal",
+      "Le corse",
+      "L'occitan provençal",
+      "Le catalan"
+    ],
+    "reponse": 2,
+    "explication": "Il fut l'un des fondateurs du Félibrige, mouvement de défense de la langue d'oc. Gounod a tiré de l'œuvre l'opéra « Mireille ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Mistral",
+    "verif": [
+      "provençal",
+      "1904",
+      "Félibrige"
+    ]
+  },
+  {
+    "id": "fr-5-0427",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mouvement littéraire Jean Moréas définit-il dans un manifeste publié par Le Figaro en septembre 1886 ?",
+    "choix": [
+      "Le symbolisme",
+      "Le futurisme",
+      "Le dadaïsme",
+      "Le Parnasse"
+    ],
+    "reponse": 0,
+    "explication": "Né à Athènes sous le nom de Papadiamantopoulos, il abandonna vite cette école pour fonder l'École romane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Mor%C3%A9as",
+    "verif": [
+      "symbolisme",
+      "1886"
+    ]
+  },
+  {
+    "id": "fr-5-0428",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment se lit un texte écrit en « boustrophédon » ?",
+    "choix": [
+      "De bas en haut, en colonnes",
+      "En changeant de sens à chaque ligne",
+      "En spirale, à partir du centre",
+      "En sautant une lettre sur deux"
+    ],
+    "reponse": 1,
+    "explication": "Le mot grec évoque le bœuf qui fait demi-tour au bout du sillon. On trouve cette écriture dans des inscriptions grecques archaïques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boustroph%C3%A9don",
+    "verif": [
+      "bœuf"
+    ]
+  },
+  {
+    "id": "fr-5-0429",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain s'est inspiré de sa propre enfance pour créer Poil de Carotte, mal aimé de Mme Lepic ?",
+    "choix": [
+      "Jules Vallès",
+      "Jules Renard",
+      "Alphonse Daudet",
+      "Hector Malot"
+    ],
+    "reponse": 1,
+    "explication": "Le récit date de 1894 et Renard l'adapta lui-même au théâtre. Son « Journal » est également célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poil_de_Carotte",
+    "verif": [
+      "Jules Renard",
+      "Lepic"
+    ]
+  },
+  {
+    "id": "fr-5-0430",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nom commun, désignant un tombeau monumental, vient du nom d'un souverain de Carie enterré à Halicarnasse ?",
+    "reponse": "mausolée",
+    "variantes": [
+      "un mausolée",
+      "le mausolée"
+    ],
+    "explication": "Le tombeau de Mausole, mort en 353 av. J.-C., comptait parmi les Sept Merveilles du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mausole",
+    "verif": [
+      "mausolée",
+      "Halicarnasse"
+    ]
+  },
+  {
+    "id": "fr-5-0431",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Tristan Tzara, l'un des fondateurs du mouvement Dada à Zurich, était né en Roumanie.",
+    "reponse": true,
+    "explication": "Né Samuel Rosenstock à Moinești, il lança Dada en 1916 au Cabaret Voltaire, puis s'installa à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_Tzara",
+    "verif": [
+      "Roumanie",
+      "Zurich"
+    ]
+  },
+  {
+    "id": "fr-5-0432",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « nyctalope » ?",
+    "choix": [
+      "Qui dort pendant la journée",
+      "Qui voit bien dans la pénombre",
+      "Qui ne distingue pas les couleurs",
+      "Qui a peur de l'obscurité"
+    ],
+    "reponse": 1,
+    "explication": "Le chat ou la chouette sont nyctalopes. Le mot vient du grec « nux, nuktos », la nuit.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0433",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie le verbe « obvier (à un inconvénient) » ?",
+    "choix": [
+      "Y remédier d'avance, le prévenir",
+      "Le faire remarquer à tous",
+      "Le subir avec patience",
+      "Le provoquer sans le vouloir"
+    ],
+    "reponse": 0,
+    "explication": "Il se construit toujours avec « à ». Il vient du latin « obviare », aller à la rencontre.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0434",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe « pourvoir » au passé simple, à la 3e personne du singulier ?",
+    "choix": [
+      "Il pourvut",
+      "Il pourva",
+      "Il pourvoya",
+      "Il pourvit"
+    ],
+    "reponse": 0,
+    "explication": "« Voir » donne « il vit », mais « pourvoir » donne « il pourvut ». Au futur, on dit « il pourvoira ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0435",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un seul de ces noms est du féminin. Lequel ?",
+    "choix": [
+      "Armistice",
+      "Anagramme",
+      "Astérisque",
+      "Antidote"
+    ],
+    "reponse": 1,
+    "explication": "On dit « une anagramme », comme « une épigramme ». Les trois autres sont masculins.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0436",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « dilatoire », comme dans « une réponse dilatoire » ?",
+    "choix": [
+      "Qui dit le contraire de la vérité",
+      "Qui s'étend sur de longues pages",
+      "Qui vise à gagner du temps",
+      "Qui blesse l'interlocuteur"
+    ],
+    "reponse": 2,
+    "explication": "Le mot vient du latin juridique : une manœuvre dilatoire retarde un procès. Il n'a rien à voir avec « dilater » au sens de gonfler.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0437",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « assaillir » au présent de l'indicatif : « Le doute l'… soudain. »",
+    "reponse": "assaille",
+    "explication": "« Assaillir » se conjugue au présent comme un verbe en -er : j'assaille, tu assailles, il assaille.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0438",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Elle s'est permis quelques remarques », le participe passé « permis » s'écrit sans « e ».",
+    "reponse": true,
+    "explication": "Elle a permis quoi ? « quelques remarques », placé après le verbe. « S' » signifie « à elle-même » : on n'accorde donc pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0439",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la bonne orthographe de ce mot qui désigne un raisonnement faux malgré une apparence de vérité ?",
+    "choix": [
+      "Sofisme",
+      "Sophysme",
+      "Sophisme",
+      "Saufisme"
+    ],
+    "reponse": 2,
+    "explication": "Il vient du grec « sophisma ». Un paralogisme est aussi un raisonnement faux, mais commis de bonne foi.",
+    "valide": true,
+    "source": "langue"
   }
 ]
