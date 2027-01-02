@@ -14588,5 +14588,465 @@
       "Déméter",
       "Enfers"
     ]
+  },
+  {
+    "id": "myt-5-0425",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie grecque, comment le centaure Nessos cause-t-il, après sa propre mort, celle d'Héraclès ?",
+    "choix": [
+      "Par une flèche cachée dans un arbre",
+      "Par une tunique imprégnée de son sang empoisonné",
+      "Par un anneau maudit",
+      "Par une énigme sans réponse"
+    ],
+    "reponse": 1,
+    "explication": "Mourant, il avait fait croire à Déjanire que son sang était un philtre d'amour. On parle encore de « tunique de Nessus » pour un cadeau funeste.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nessos",
+    "verif": [
+      "tunique",
+      "Déjanire",
+      "sang"
+    ]
+  },
+  {
+    "id": "myt-5-0426",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans l'« Odyssée », comment Ulysse échappe-t-il aux sortilèges de la magicienne Circé ?",
+    "choix": [
+      "Grâce à un fil donné par Athéna",
+      "Grâce à un bouclier poli comme un miroir",
+      "Grâce à de la cire placée dans ses oreilles",
+      "Grâce à une plante, le moly, donnée par Hermès"
+    ],
+    "reponse": 3,
+    "explication": "Ses compagnons, eux, avaient été changés en porcs. Ulysse resta ensuite un an auprès d'elle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Circ%C3%A9",
+    "verif": [
+      "Ulysse",
+      "moly"
+    ]
+  },
+  {
+    "id": "myt-5-0427",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En quels oiseaux les sœurs Procné et Philomèle sont-elles le plus souvent changées dans la mythologie grecque ?",
+    "choix": [
+      "En cygne et en oie",
+      "En rossignol et en hirondelle",
+      "En aigle et en colombe",
+      "En chouette et en corneille"
+    ],
+    "reponse": 1,
+    "explication": "Elles fuyaient Térée, le roi de Thrace, lui-même changé en huppe. Les auteurs ne s'accordent pas sur qui devient quoi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Philom%C3%A8le_et_Procn%C3%A9",
+    "verif": [
+      "rossignol",
+      "hirondelle",
+      "Térée"
+    ]
+  },
+  {
+    "id": "myt-5-0428",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui était Œnone, la nymphe du mont Ida que Pâris abandonna pour Hélène ?",
+    "choix": [
+      "Sa première épouse",
+      "Sa nourrice",
+      "Sa demi-sœur",
+      "Sa prêtresse"
+    ],
+    "reponse": 0,
+    "explication": "Elle seule pouvait soigner la blessure de Pâris à la fin de la guerre de Troie, mais elle refusa, puis s'en repentit.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C5%92none",
+    "verif": [
+      "Pâris",
+      "Ida"
+    ]
+  },
+  {
+    "id": "myt-5-0429",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métier exerce traditionnellement le leprechaun, petit être barbu du folklore irlandais ?",
+    "choix": [
+      "Tisserand",
+      "Meunier",
+      "Cordonnier",
+      "Forgeron"
+    ],
+    "reponse": 2,
+    "explication": "On dit qu'il cache un chaudron rempli d'or au pied de l'arc-en-ciel. Il passe son temps à fabriquer des chaussures.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leprechaun",
+    "verif": [
+      "chaussures",
+      "chaudron"
+    ]
+  },
+  {
+    "id": "myt-5-0430",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quelle déesse étaient consacrées les fêtes romaines célébrées à la fin d'avril et au début de mai, lors de la pleine floraison ?",
+    "choix": [
+      "Cérès",
+      "Flore",
+      "Minerve",
+      "Junon"
+    ],
+    "reponse": 1,
+    "explication": "Les Floralia comportaient des jeux et des spectacles. Ovide l'assimile à la nymphe grecque Chloris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Flore_(mythologie)",
+    "verif": [
+      "Floralia",
+      "Chloris"
+    ]
+  },
+  {
+    "id": "myt-5-0431",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans la mythologie nordique, à partir de quoi est né Kvasir, l'être le plus sage du monde ?",
+    "choix": [
+      "D'une racine d'Yggdrasil",
+      "D'une corne d'auroch",
+      "De la salive des dieux",
+      "D'un rayon de lune"
+    ],
+    "reponse": 2,
+    "explication": "Ases et Vanes crachèrent dans une cuve pour sceller leur paix. Son sang, mêlé à du miel, devint l'hydromel poétique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kvasir",
+    "verif": [
+      "Vanes",
+      "hydromel"
+    ]
+  },
+  {
+    "id": "myt-5-0432",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel domaine le dieu nordique Forseti, fils de Baldr, s'occupe-t-il dans sa salle au toit d'argent ?",
+    "choix": [
+      "La navigation et les tempêtes",
+      "La justice et la conciliation",
+      "La forge et le feu",
+      "La chasse et l'hiver"
+    ],
+    "reponse": 1,
+    "explication": "Sa demeure s'appelle Glitnir. Aujourd'hui, le mot islandais « forseti » désigne le président de la République.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Forseti_(dieu)",
+    "verif": [
+      "Glitnir",
+      "justice",
+      "Baldr"
+    ]
+  },
+  {
+    "id": "myt-5-0433",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le rôle du dieu égyptien Shou, souvent représenté les bras levés ?",
+    "choix": [
+      "Guider la barque du Nil",
+      "Peser le cœur des morts",
+      "Compter les années du pharaon",
+      "Séparer le ciel de la terre"
+    ],
+    "reponse": 3,
+    "explication": "Dieu de l'air, il soutient sa fille Nout, le ciel, au-dessus de son fils Geb, la terre. Sa sœur et épouse est Tefnout.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shou",
+    "verif": [
+      "Nout",
+      "Geb",
+      "air"
+    ]
+  },
+  {
+    "id": "myt-5-0434",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville du delta du Nil se trouvait le principal sanctuaire de la déesse-chatte Bastet ?",
+    "choix": [
+      "Éléphantine",
+      "Bubastis",
+      "Thèbes",
+      "Abydos"
+    ],
+    "reponse": 1,
+    "explication": "Sa grande fête attirait des foules, selon Hérodote. Elle représente l'aspect apaisé de la redoutable lionne Sekhmet.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bastet",
+    "verif": [
+      "chat",
+      "Bubastis"
+    ]
+  },
+  {
+    "id": "myt-5-0435",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le « Mahabharata », quel lien unit Draupadi aux cinq frères Pandava ?",
+    "choix": [
+      "Elle est leur nourrice",
+      "Elle est leur ennemie jurée",
+      "Elle est leur mère",
+      "Elle est leur épouse commune"
+    ],
+    "reponse": 3,
+    "explication": "Arjuna l'avait gagnée lors d'un concours de tir à l'arc. Elle serait née d'un feu sacrificiel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Draupadi",
+    "verif": [
+      "Pandava",
+      "Arjuna"
+    ]
+  },
+  {
+    "id": "myt-5-0436",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle cité antique Tanit était-elle l'une des principales divinités, aux côtés de Baal Hammon ?",
+    "choix": [
+      "Athènes",
+      "Memphis",
+      "Carthage",
+      "Babylone"
+    ],
+    "reponse": 2,
+    "explication": "Le « signe de Tanit », un triangle surmonté d'une barre et d'un disque, figure sur de nombreuses stèles puniques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tanit",
+    "verif": [
+      "Carthage",
+      "Baal Hammon"
+    ]
+  },
+  {
+    "id": "myt-5-0437",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel animal réel se cache derrière le tanuki, esprit farceur et métamorphe des contes japonais ?",
+    "choix": [
+      "Le blaireau d'Europe",
+      "Le chien viverrin",
+      "Le macaque japonais",
+      "Le renard polaire"
+    ],
+    "reponse": 1,
+    "explication": "Ses statues au gros ventre, coiffées d'un chapeau de paille, accueillent les clients à l'entrée des restaurants.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nyctereutes",
+    "verif": [
+      "viverrin",
+      "chapeau"
+    ]
+  },
+  {
+    "id": "myt-5-0438",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans le folklore japonais, en quel animal la séduisante Jorōgumo peut-elle se changer ?",
+    "reponse": "araignée",
+    "variantes": [
+      "une araignée",
+      "en araignée",
+      "araignée géante"
+    ],
+    "explication": "Son nom désigne aussi une espèce réelle, aux grandes toiles dorées. La légende la fait vivre notamment près de la cascade de Jōren.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jor%C5%8Dgumo",
+    "verif": [
+      "araignée",
+      "Jōren"
+    ]
+  },
+  {
+    "id": "myt-5-0439",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que fait le géant chinois Xingtian après avoir été décapité par l'Empereur jaune ?",
+    "choix": [
+      "Il se transforme en pin",
+      "Il se change en fleuve",
+      "Il continue à se battre, avec un visage sur le torse",
+      "Il devient l'étoile du soir"
+    ],
+    "reponse": 2,
+    "explication": "Son nombril lui sert de bouche. Il symbolise la volonté qui ne renonce jamais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xingtian",
+    "verif": [
+      "nombril",
+      "yeux"
+    ]
+  },
+  {
+    "id": "myt-5-0440",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle héroïne irlandaise, destinée au roi Conchobar, s'enfuit en Écosse avec le guerrier Noísi ?",
+    "choix": [
+      "Medb",
+      "Grainne",
+      "Deirdre",
+      "Étain"
+    ],
+    "reponse": 2,
+    "explication": "Dès sa naissance, le druide Cathbad avait prédit que sa beauté causerait de grands malheurs en Ulster.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Deirdre",
+    "verif": [
+      "Conchobar",
+      "Cathbad"
+    ]
+  },
+  {
+    "id": "myt-5-0441",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi ressemble Oannès, qui enseigna l'écriture et les arts aux hommes selon le prêtre babylonien Bérose ?",
+    "choix": [
+      "À un lion ailé",
+      "À un être mi-homme, mi-poisson",
+      "À un vieillard à deux têtes",
+      "À un grand arbre parlant"
+    ],
+    "reponse": 1,
+    "explication": "Il sortait de la mer le jour et y retournait la nuit. Il correspond à l'un des « apkallu », les sages mésopotamiens.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oann%C3%A8s",
+    "verif": [
+      "Bérose",
+      "poisson"
+    ]
+  },
+  {
+    "id": "myt-5-0442",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel phénomène naturel symbolisait le dieu aztèque Xipe Totec, « notre seigneur l'écorché » ?",
+    "choix": [
+      "Les éruptions volcaniques",
+      "Les éclipses de Lune",
+      "La chute des étoiles",
+      "Le renouveau de la végétation"
+    ],
+    "reponse": 3,
+    "explication": "Sa peau évoque l'enveloppe du grain de maïs qui s'ouvre pour laisser sortir la jeune pousse. Il était aussi le patron des orfèvres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Xipe_Totec",
+    "verif": [
+      "orfèvres",
+      "végétation"
+    ]
+  },
+  {
+    "id": "myt-5-0443",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le folklore russe, de qui Snégourotchka, la « fille des neiges », est-elle la petite-fille ?",
+    "choix": [
+      "Du prince Vladimir",
+      "De Kochtcheï l'Immortel",
+      "De Ded Moroz, le Grand-père Gel",
+      "De Baba Yaga"
+    ],
+    "reponse": 2,
+    "explication": "Elle l'aide à distribuer les cadeaux du Nouvel An. Rimski-Korsakov lui a consacré un opéra.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snegourotchka",
+    "verif": [
+      "Moroz",
+      "Rimski-Korsakov"
+    ]
+  },
+  {
+    "id": "myt-5-0444",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Selon une croyance japonaise, de vieux objets du quotidien peuvent prendre vie vers leur centième anniversaire : ce sont les tsukumogami.",
+    "reponse": true,
+    "explication": "Parapluies, lanternes ou sandales de paille se fâchent parfois d'avoir été jetés. Le parapluie à un œil et une jambe est le plus célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tsukumogami",
+    "verif": [
+      "objets",
+      "anniversaire"
+    ]
+  },
+  {
+    "id": "myt-5-0445",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle cité phénicienne Melqart, souvent assimilé à Héraclès par les Grecs, était-il le dieu protecteur ?",
+    "choix": [
+      "Tyr",
+      "Ougarit",
+      "Sidon",
+      "Byblos"
+    ],
+    "reponse": 0,
+    "explication": "Son nom signifie « roi de la ville ». Son culte voyagea avec les marins phéniciens jusqu'à Gadès, l'actuelle Cadix, en Espagne.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Melqart",
+    "verif": [
+      "Tyr",
+      "Héraclès"
+    ]
+  },
+  {
+    "id": "myt-5-0446",
+    "theme": "mythologie",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astre représentait le dieu mésopotamien Sîn, appelé Nanna en sumérien et vénéré à Ur ?",
+    "choix": [
+      "Vénus",
+      "La Lune",
+      "Mercure",
+      "Le Soleil"
+    ],
+    "reponse": 1,
+    "explication": "Son symbole était un croissant. Il passait pour le père du dieu-soleil Shamash et de la déesse Ishtar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/S%C3%AEn",
+    "verif": [
+      "Lune",
+      "Ur",
+      "croissant"
+    ]
   }
 ]

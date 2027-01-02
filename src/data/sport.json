@@ -13871,5 +13871,465 @@
     "verif": [
       "40"
     ]
+  },
+  {
+    "id": "spo-5-0396",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel nageur offrit au Suriname sa première médaille d'or olympique, sur 100 m papillon à Séoul en 1988 ?",
+    "choix": [
+      "Enith Brigitha",
+      "Anthony Nesty",
+      "Matt Biondi",
+      "Ranomi Kromowidjojo"
+    ],
+    "reponse": 1,
+    "explication": "Il devança l'Américain Matt Biondi d'un centième de seconde, et fut le premier champion olympique noir en natation.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Anthony_Nesty",
+    "verif": [
+      "Suriname",
+      "Biondi",
+      "1988"
+    ]
+  },
+  {
+    "id": "spo-5-0397",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle épreuve la Bulgare Stefka Kostadinova a-t-elle établi en 1987 à Rome un record du monde resté inégalé plus de 35 ans ?",
+    "choix": [
+      "Le saut en hauteur",
+      "Le 400 m haies",
+      "Le triple saut",
+      "Le lancer du disque"
+    ],
+    "reponse": 0,
+    "explication": "Elle franchit 2,09 m. L'Ukrainienne Yaroslava Mahuchikh a fait mieux en juillet 2024, avec 2,10 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Stefka_Kostadinova",
+    "verif": [
+      "hauteur",
+      "1987"
+    ]
+  },
+  {
+    "id": "spo-5-0398",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle distance la Tchécoslovaque Jarmila Kratochvílová court-elle en 1 min 53 s 28 à Munich, en juillet 1983 ?",
+    "choix": [
+      "1 500 mètres",
+      "1 000 mètres",
+      "800 mètres",
+      "400 mètres"
+    ],
+    "reponse": 2,
+    "explication": "Ce record du monde compte parmi les plus anciens de l'athlétisme. La même année, elle fut championne du monde du 400 m et du 800 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1",
+    "verif": [
+      "800",
+      "1983",
+      "Munich"
+    ]
+  },
+  {
+    "id": "spo-5-0399",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En 1991 à Tokyo, qui bat avec 8,95 m le record du monde de la longueur que Bob Beamon détenait depuis 1968 ?",
+    "choix": [
+      "Iván Pedroso",
+      "Carl Lewis",
+      "Larry Myricks",
+      "Mike Powell"
+    ],
+    "reponse": 3,
+    "explication": "Il gagna ce jour-là l'un des plus grands duels de l'athlétisme, face à Carl Lewis, auteur de quatre sauts à plus de 8,80 m.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mike_Powell",
+    "verif": [
+      "1991",
+      "Tokyo"
+    ]
+  },
+  {
+    "id": "spo-5-0400",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qu'a de particulier la victoire du Croate Goran Ivanišević à Wimbledon en 2001 ?",
+    "choix": [
+      "Il n'a pas perdu un seul set",
+      "Il avait 17 ans",
+      "Il jouait sans entraîneur ni raquette de rechange",
+      "Il était invité par les organisateurs"
+    ],
+    "reponse": 3,
+    "explication": "Classé au-delà de la 100e place mondiale, il avait reçu une wild card. Il avait déjà perdu trois finales à Wimbledon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Goran_Ivani%C5%A1evi%C4%87",
+    "verif": [
+      "2001",
+      "invitation"
+    ]
+  },
+  {
+    "id": "spo-5-0401",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "En combien de temps le Turc Hakan Şükür marque-t-il le but le plus rapide de la Coupe du monde, en 2002 contre la Corée du Sud ?",
+    "choix": [
+      "Environ 11 secondes",
+      "Environ 1 minute",
+      "Environ 45 secondes",
+      "Environ 27 secondes"
+    ],
+    "reponse": 0,
+    "explication": "Il profita d'une erreur de la défense dès l'engagement. La Turquie gagna 3-2 et prit la troisième place du tournoi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
+    "verif": [
+      "2002",
+      "Corée du Sud"
+    ]
+  },
+  {
+    "id": "spo-5-0402",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel footballeur brésilien est le seul à avoir disputé trois finales de Coupe du monde, en 1994, 1998 et 2002 ?",
+    "choix": [
+      "Dunga",
+      "Ronaldo",
+      "Roberto Carlos",
+      "Cafu"
+    ],
+    "reponse": 3,
+    "explication": "Cet arrière droit en a gagné deux et souleva le trophée comme capitaine en 2002.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cafu",
+    "verif": [
+      "1994",
+      "1998",
+      "2002",
+      "finales"
+    ]
+  },
+  {
+    "id": "spo-5-0403",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel gardien de but brésilien a inscrit plus de 100 buts dans sa carrière, sur coups francs et penaltys ?",
+    "choix": [
+      "Júlio César",
+      "Rogério Ceni",
+      "Dida",
+      "Cláudio Taffarel"
+    ],
+    "reponse": 1,
+    "explication": "Il a passé presque toute sa carrière au São Paulo FC. Il détient le record de buts pour un gardien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rog%C3%A9rio_Ceni",
+    "verif": [
+      "São Paulo",
+      "gardien",
+      "buts"
+    ]
+  },
+  {
+    "id": "spo-5-0404",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel autre sport la joueuse de tennis Ashleigh Barty a-t-elle pratiqué comme professionnelle lors d'une pause en 2015-2016 ?",
+    "choix": [
+      "Le cricket",
+      "Le surf",
+      "Le basket-ball",
+      "Le rugby à sept"
+    ],
+    "reponse": 0,
+    "explication": "Revenue au tennis, l'Australienne gagna Roland-Garros 2019, Wimbledon 2021 et l'Open d'Australie 2022, puis prit sa retraite à 25 ans.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ashleigh_Barty",
+    "verif": [
+      "cricket",
+      "2022"
+    ]
+  },
+  {
+    "id": "spo-5-0405",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle course Luc Alphand, vainqueur de la Coupe du monde de ski alpin en 1997, a-t-il remportée en 2006 ?",
+    "choix": [
+      "Le Vendée Globe",
+      "Le Marathon des sables",
+      "Le Rallye Dakar",
+      "Les 24 Heures du Mans"
+    ],
+    "reponse": 2,
+    "explication": "Le descendeur de Serre Chevalier s'est reconverti dans la course automobile. Il gagna le Dakar sur une Mitsubishi.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Luc_Alphand",
+    "verif": [
+      "Dakar",
+      "2006",
+      "1997"
+    ]
+  },
+  {
+    "id": "spo-5-0406",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle paroi du Yosemite l'Américain Alex Honnold a-t-il gravie sans corde en juin 2017 ?",
+    "choix": [
+      "El Capitan",
+      "Half Dome",
+      "Le Grand Teton",
+      "La tour du Diable"
+    ],
+    "reponse": 0,
+    "explication": "Il mit un peu moins de quatre heures pour franchir environ 900 mètres de granite. Le film « Free Solo » a reçu un Oscar.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Alex_Honnold",
+    "verif": [
+      "El Capitan",
+      "2017"
+    ]
+  },
+  {
+    "id": "spo-5-0407",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays le pickleball, qui mélange tennis, badminton et tennis de table, a-t-il été inventé en 1965 ?",
+    "choix": [
+      "L'Inde",
+      "Le Canada",
+      "La Nouvelle-Zélande",
+      "Les États-Unis"
+    ],
+    "reponse": 3,
+    "explication": "Il est né sur l'île de Bainbridge, près de Seattle. On y joue avec une raquette pleine et une balle en plastique à trous.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pickleball",
+    "verif": [
+      "Bainbridge",
+      "1965"
+    ]
+  },
+  {
+    "id": "spo-5-0408",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sport, ancêtre du tennis, se jouait d'abord avec la main nue avant l'apparition des raquettes ?",
+    "choix": [
+      "La soule",
+      "Le jeu de paume",
+      "La balle au tambourin",
+      "Le mail"
+    ],
+    "reponse": 1,
+    "explication": "Il a laissé des expressions comme « épater la galerie » ou « rester sur le carreau ». Le mot « tennis » viendrait de « tenez ! ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeu_de_paume",
+    "verif": [
+      "tenez",
+      "raquette"
+    ]
+  },
+  {
+    "id": "spo-5-0409",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel sport gaélique la camogie est-elle la version féminine ?",
+    "choix": [
+      "Le hurling",
+      "Le handball gaélique",
+      "Le football gaélique",
+      "Le shinty"
+    ],
+    "reponse": 0,
+    "explication": "On y joue à quinze avec une crosse de bois. Ce sport irlandais s'est organisé au début du XXe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Camogie",
+    "verif": [
+      "hurling",
+      "joueuses"
+    ]
+  },
+  {
+    "id": "spo-5-0410",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel boxeur devint en 1908, à Sydney, le premier champion du monde noir des poids lourds ?",
+    "choix": [
+      "Joe Frazier",
+      "Jack Johnson",
+      "Peter Jackson",
+      "Sam Langford"
+    ],
+    "reponse": 1,
+    "explication": "Il battit le Canadien Tommy Burns. Il conserva son titre en 1910 face à Jim Jeffries, sorti de sa retraite.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jack_Johnson_(boxe_anglaise)",
+    "verif": [
+      "1908",
+      "Sydney",
+      "Burns"
+    ]
+  },
+  {
+    "id": "spo-5-0411",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui est le premier pilote américain champion du monde de Formule 1, en 1961 ?",
+    "choix": [
+      "Phil Hill",
+      "Richie Ginther",
+      "Mario Andretti",
+      "Dan Gurney"
+    ],
+    "reponse": 0,
+    "explication": "Il courait pour Ferrari. Il a aussi gagné trois fois les 24 Heures du Mans avec le Belge Olivier Gendebien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Phil_Hill",
+    "verif": [
+      "1961",
+      "Ferrari"
+    ]
+  },
+  {
+    "id": "spo-5-0412",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Combien de fois l'Autrichienne Annemarie Moser-Pröll a-t-elle gagné le classement général de la Coupe du monde de ski, dans les années 1970 ?",
+    "choix": [
+      "Une fois",
+      "Trois fois",
+      "Six fois",
+      "Neuf fois"
+    ],
+    "reponse": 2,
+    "explication": "Elle fut aussi championne olympique de descente à Lake Placid en 1980. Ses 62 victoires furent longtemps un record féminin.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Annemarie_Moser-Pr%C3%B6ll",
+    "verif": [
+      "62",
+      "1980"
+    ]
+  },
+  {
+    "id": "spo-5-0413",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel sport l'Américain Kelly Slater a-t-il été onze fois champion du monde, entre 1992 et 2011 ?",
+    "choix": [
+      "Le surf",
+      "Le snowboard",
+      "La planche à voile",
+      "Le skateboard"
+    ],
+    "reponse": 0,
+    "explication": "Il fut à la fois le plus jeune et le plus âgé des champions du monde. Il a aussi conçu une piscine à vagues en Californie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kelly_Slater",
+    "verif": [
+      "surf",
+      "1992",
+      "2011"
+    ]
+  },
+  {
+    "id": "spo-5-0414",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Pour quel pays la patineuse artistique Kim Yuna est-elle devenue championne olympique en 2010, à Vancouver ?",
+    "reponse": "Corée du Sud",
+    "variantes": [
+      "la Corée du Sud",
+      "Corée",
+      "République de Corée"
+    ],
+    "explication": "Elle y établit un record de points de l'époque. Elle alluma la vasque des Jeux de Pyeongchang en 2018.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Kim_Yuna",
+    "verif": [
+      "2010",
+      "Vancouver",
+      "sud-coréenne"
+    ]
+  },
+  {
+    "id": "spo-5-0415",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Jappeloup, champion olympique de saut d'obstacles en 1988, était un cheval de très petite taille pour cette discipline.",
+    "reponse": true,
+    "explication": "Monté par Pierre Durand, il mesurait environ 1,58 m au garrot. Un film avec Guillaume Canet raconte leur histoire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jappeloup",
+    "verif": [
+      "Durand",
+      "1988",
+      "Séoul"
+    ]
+  },
+  {
+    "id": "spo-5-0416",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quel poste jouait Philippe Sella, premier rugbyman à dépasser les 100 sélections internationales ?",
+    "choix": [
+      "Trois-quarts centre",
+      "Talonneur",
+      "Demi de mêlée",
+      "Arrière"
+    ],
+    "reponse": 0,
+    "explication": "Joueur d'Agen, il compta 111 sélections avec le XV de France entre 1982 et 1995.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Philippe_Sella",
+    "verif": [
+      "centre",
+      "111",
+      "Agen"
+    ]
+  },
+  {
+    "id": "spo-5-0417",
+    "theme": "sport",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Aux Jeux d'hiver de Nagano, en 1998, le snowboard était pour la première fois au programme olympique.",
+    "reponse": true,
+    "explication": "Le hockey féminin faisait aussi ses débuts, et le curling son retour officiel au programme.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1998",
+    "verif": [
+      "snowboard",
+      "Nagano"
+    ]
   }
 ]

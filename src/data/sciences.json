@@ -15556,5 +15556,478 @@
     "verif": [
       "trois cornes"
     ]
+  },
+  {
+    "id": "sci-5-0467",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel élément radioactif artificiel a longtemps été utilisé dans les détecteurs de fumée ioniques ?",
+    "choix": [
+      "Le berkélium",
+      "L'américium",
+      "Le plutonium",
+      "Le thorium"
+    ],
+    "reponse": 1,
+    "explication": "Découvert en 1944 par l'équipe de Glenn Seaborg, il porte le nom du continent américain, comme l'europium celui de l'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Am%C3%A9ricium",
+    "verif": [
+      "détecteurs de fumée",
+      "Seaborg"
+    ]
+  },
+  {
+    "id": "sci-5-0468",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal léger et résistant à la corrosion, de numéro atomique 22, est très utilisé pour les prothèses et l'aéronautique ?",
+    "choix": [
+      "Le magnésium",
+      "Le zirconium",
+      "Le titane",
+      "Le molybdène"
+    ],
+    "reponse": 2,
+    "explication": "Son nom évoque les Titans de la mythologie grecque. Son oxyde, d'un blanc éclatant, sert de pigment.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Titane",
+    "verif": [
+      "prothèses"
+    ]
+  },
+  {
+    "id": "sci-5-0469",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel métal est responsable de la maladie « itai-itai », apparue au Japon dans le bassin du fleuve Jinzū ?",
+    "choix": [
+      "Le cadmium",
+      "L'arsenic",
+      "Le béryllium",
+      "Le mercure"
+    ],
+    "reponse": 0,
+    "explication": "Rejeté par des mines, il fragilisait les os des habitants. « Itai » veut dire « ça fait mal » en japonais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cadmium",
+    "verif": [
+      "Japon",
+      "itai"
+    ]
+  },
+  {
+    "id": "sci-5-0470",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant danois remarqua en 1820 qu'un courant électrique fait dévier l'aiguille d'une boussole ?",
+    "choix": [
+      "Niels Bohr",
+      "Thomas Bartholin",
+      "Ole Rømer",
+      "Hans Christian Ørsted"
+    ],
+    "reponse": 3,
+    "explication": "Cette expérience révéla le lien entre électricité et magnétisme. Ampère en développa la théorie dans les semaines qui suivirent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Hans_Christian_%C3%98rsted",
+    "verif": [
+      "1820",
+      "aiguille"
+    ]
+  },
+  {
+    "id": "sci-5-0471",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel savant genevois, pionnier de l'exploration du mont Blanc, a inventé l'hygromètre à cheveu ?",
+    "choix": [
+      "Louis Agassiz",
+      "Jacques Balmat",
+      "Jean-André Deluc",
+      "Horace Bénédict de Saussure"
+    ],
+    "reponse": 3,
+    "explication": "Un cheveu s'allonge quand l'air est humide, ce qui permet de mesurer l'humidité. Saussure atteignit le sommet du mont Blanc en 1787, un an après la première ascension.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Horace_B%C3%A9n%C3%A9dict_de_Saussure",
+    "verif": [
+      "hygromètre",
+      "1787"
+    ]
+  },
+  {
+    "id": "sci-5-0472",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle constellation se trouve Algol, l'« étoile du Démon », dont l'éclat baisse tous les 2,87 jours environ ?",
+    "choix": [
+      "Orion",
+      "Le Lion",
+      "Le Cygne",
+      "Persée"
+    ],
+    "reponse": 3,
+    "explication": "C'est une binaire à éclipses : une étoile passe régulièrement devant l'autre. Son nom arabe signifie « la tête de la goule ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Algol_(%C3%A9toile)",
+    "verif": [
+      "Persée",
+      "éclipses"
+    ]
+  },
+  {
+    "id": "sci-5-0473",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle étoile géante orangée marque l'œil du Taureau ?",
+    "choix": [
+      "Régulus",
+      "Deneb",
+      "Aldébaran",
+      "Spica"
+    ],
+    "reponse": 2,
+    "explication": "Son nom arabe signifie « la suiveuse », car elle semble suivre les Pléiades dans le ciel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ald%C3%A9baran",
+    "verif": [
+      "Taureau",
+      "Pléiades"
+    ]
+  },
+  {
+    "id": "sci-5-0474",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel astre la sonde Parker Solar Probe, lancée en 2018, a-t-elle pour mission d'étudier de très près ?",
+    "choix": [
+      "La Lune",
+      "Le Soleil",
+      "Mercure",
+      "Vénus"
+    ],
+    "reponse": 1,
+    "explication": "Elle traverse la couronne solaire, protégée par un bouclier thermique. Elle porte le nom du physicien Eugene Parker.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Parker_(sonde_spatiale)",
+    "verif": [
+      "Soleil",
+      "2018",
+      "Eugene Parker"
+    ]
+  },
+  {
+    "id": "sci-5-0475",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que calculait la machine d'Anticythère, mécanisme grec à engrenages retrouvé dans une épave en 1901 ?",
+    "choix": [
+      "Les positions des astres et les éclipses",
+      "Les impôts dus par chaque cité",
+      "La vitesse des navires",
+      "La trajectoire des projectiles"
+    ],
+    "reponse": 0,
+    "explication": "Vieille d'environ 2 000 ans, elle est conservée au musée archéologique d'Athènes et passe pour le plus ancien calculateur analogique connu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Machine_d'Anticyth%C3%A8re",
+    "verif": [
+      "engrenages",
+      "éclipses",
+      "épave"
+    ]
+  },
+  {
+    "id": "sci-5-0476",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle anomalie Marthe Gautier, Jérôme Lejeune et Raymond Turpin annoncèrent-ils la cause en 1959 : un chromosome 21 en trop ?",
+    "choix": [
+      "La drépanocytose",
+      "La mucoviscidose",
+      "La trisomie 21",
+      "La myopathie de Duchenne"
+    ],
+    "reponse": 2,
+    "explication": "C'était la première fois que l'on reliait un handicap à une anomalie chromosomique. La part de chacun dans la découverte a été débattue.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Lejeune",
+    "verif": [
+      "trisomie 21",
+      "Gautier",
+      "1959"
+    ]
+  },
+  {
+    "id": "sci-5-0477",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel médecin norvégien découvrit en 1873 le bacille responsable de la lèpre ?",
+    "choix": [
+      "Niels Finsen",
+      "Thorvald Madsen",
+      "Kristian Birkeland",
+      "Gerhard Armauer Hansen"
+    ],
+    "reponse": 3,
+    "explication": "On parle aussi de « maladie de Hansen ». Elle se soigne aujourd'hui par une association d'antibiotiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L%C3%A8pre",
+    "verif": [
+      "Hansen",
+      "1873"
+    ]
+  },
+  {
+    "id": "sci-5-0478",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel langage de programmation l'informaticien suisse Niklaus Wirth a-t-il créé, en hommage à un savant français ?",
+    "choix": [
+      "Pascal",
+      "Fortran",
+      "Ada",
+      "Eiffel"
+    ],
+    "reponse": 0,
+    "explication": "Publié vers 1970, il fut longtemps la référence pour enseigner la programmation. Wirth a reçu le prix Turing en 1984.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Niklaus_Wirth",
+    "verif": [
+      "Pascal",
+      "Turing",
+      "1984"
+    ]
+  },
+  {
+    "id": "sci-5-0479",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Pendant quelle période géologique se sont formés une grande partie des gisements de charbon d'Europe ?",
+    "choix": [
+      "Le Trias",
+      "L'Ordovicien",
+      "Le Crétacé",
+      "Le Carbonifère"
+    ],
+    "reponse": 3,
+    "explication": "De vastes forêts marécageuses couvraient alors ces régions, il y a environ 359 à 299 millions d'années.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carbonif%C3%A8re",
+    "verif": [
+      "charbon"
+    ]
+  },
+  {
+    "id": "sci-5-0480",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quelle chaîne de montagnes vient le nom d'une roche volcanique fréquente au-dessus des zones de subduction ?",
+    "choix": [
+      "Des Andes",
+      "Des Carpates",
+      "Des Apennins",
+      "Du Caucase"
+    ],
+    "reponse": 0,
+    "explication": "L'andésite, de teinte grise, est intermédiaire entre le basalte et la rhyolite. On la trouve tout autour du Pacifique.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/And%C3%A9site",
+    "verif": [
+      "Andes",
+      "subduction"
+    ]
+  },
+  {
+    "id": "sci-5-0481",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel matériau de construction obtient-on en chauffant du gypse, puis en le réduisant en poudre ?",
+    "reponse": "plâtre",
+    "variantes": [
+      "le plâtre",
+      "du plâtre"
+    ],
+    "explication": "Le gypse perd une partie de son eau vers 150 °C. Mélangée à de l'eau, la poudre durcit de nouveau.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gypse",
+    "verif": [
+      "plâtre"
+    ]
+  },
+  {
+    "id": "sci-5-0482",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur quelle molécule portaient les recherches de la biochimiste Katalin Karikó, prix Nobel de médecine 2023 avec Drew Weissman ?",
+    "choix": [
+      "L'insuline",
+      "L'ARN messager",
+      "L'hémoglobine",
+      "Le collagène"
+    ],
+    "reponse": 1,
+    "explication": "Leurs travaux ont permis de mettre au point rapidement des vaccins contre le Covid-19.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+    "verif": [
+      "messager",
+      "Weissman",
+      "2023"
+    ]
+  },
+  {
+    "id": "sci-5-0483",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la première femme à avoir reçu le prix Nobel de physiologie ou médecine, en 1947 ?",
+    "choix": [
+      "Rita Levi-Montalcini",
+      "Barbara McClintock",
+      "Rosalyn Yalow",
+      "Gerty Cori"
+    ],
+    "reponse": 3,
+    "explication": "Née à Prague, elle partagea le prix avec son mari Carl pour leurs travaux sur le métabolisme du glycogène.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Gerty_Theresa_Cori",
+    "verif": [
+      "1947",
+      "glycogène"
+    ]
+  },
+  {
+    "id": "sci-5-0484",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel chercheur israélien a reçu le prix Nobel de chimie en 2011 pour avoir découvert les quasi-cristaux ?",
+    "choix": [
+      "Aaron Ciechanover",
+      "Daniel Kahneman",
+      "Ada Yonath",
+      "Dan Shechtman"
+    ],
+    "reponse": 3,
+    "explication": "Ces solides sont ordonnés mais jamais périodiques, un peu comme un pavage de Penrose. Lorsqu'il les observa en 1982, peu de collègues le crurent.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Quasi-cristal",
+    "verif": [
+      "Shechtman",
+      "2011"
+    ]
+  },
+  {
+    "id": "sci-5-0485",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle comète la sonde européenne Giotto a-t-elle photographiée de près en mars 1986 ?",
+    "choix": [
+      "La comète Tchouri",
+      "La comète Hale-Bopp",
+      "La comète de Halley",
+      "La comète Borrelly"
+    ],
+    "reponse": 2,
+    "explication": "Le peintre Giotto avait représenté une comète dans sa fresque de l'Adoration des mages, d'où le nom de la sonde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Giotto_(sonde_spatiale)",
+    "verif": [
+      "Halley",
+      "1986"
+    ]
+  },
+  {
+    "id": "sci-5-0486",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se trouve le Krakatoa, volcan dont l'éruption de 1883 fut entendue à des milliers de kilomètres ?",
+    "choix": [
+      "L'Indonésie",
+      "Les Philippines",
+      "Le Japon",
+      "La Papouasie-Nouvelle-Guinée"
+    ],
+    "reponse": 0,
+    "explication": "Il se dresse entre Java et Sumatra. Un nouveau volcan, l'Anak Krakatau, a émergé à cet endroit à la fin des années 1920.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Krakatoa",
+    "verif": [
+      "Indonésie",
+      "1883",
+      "Anak"
+    ]
+  },
+  {
+    "id": "sci-5-0487",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel os du pied le tendon d'Achille relie-t-il aux muscles du mollet ?",
+    "choix": [
+      "Le calcanéus",
+      "Le cuboïde",
+      "L'os naviculaire",
+      "Le talus"
+    ],
+    "reponse": 0,
+    "explication": "C'est le tendon le plus épais et le plus puissant du corps. Le calcanéus est l'os du talon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tendon_calcan%C3%A9en",
+    "verif": [
+      "calcanéus",
+      "Achille"
+    ]
+  },
+  {
+    "id": "sci-5-0488",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Vesta est l'un des plus gros objets de la ceinture d'astéroïdes, située entre Mars et Jupiter.",
+    "reponse": true,
+    "explication": "Découvert en 1807 par Heinrich Olbers, Vesta mesure environ 530 km de diamètre. C'est l'astéroïde le plus brillant vu de la Terre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/(4)_Vesta",
+    "verif": [
+      "Olbers",
+      "1807",
+      "ceinture"
+    ]
+  },
+  {
+    "id": "sci-5-0489",
+    "theme": "sciences",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Rigel, l'une des étoiles les plus brillantes de la constellation d'Orion, est une supergéante bleue.",
+    "reponse": true,
+    "explication": "Elle marque un pied du chasseur, à l'opposé de Bételgeuse, qui est une supergéante rouge.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rigel",
+    "verif": [
+      "supergéante bleue",
+      "Orion"
+    ]
   }
 ]

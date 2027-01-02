@@ -13980,5 +13980,456 @@
     "verif": [
       "pianiste"
     ]
+  },
+  {
+    "id": "div-5-0413",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle ville peut-on voir « Cloud Gate », immense sculpture d'Anish Kapoor surnommée « le haricot » ?",
+    "choix": [
+      "New York",
+      "Londres",
+      "Sydney",
+      "Chicago"
+    ],
+    "reponse": 3,
+    "explication": "Installée dans le Millennium Park, elle est couverte de plaques d'acier poli qui reflètent les gratte-ciel.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cloud_Gate",
+    "verif": [
+      "Chicago",
+      "haricot"
+    ]
+  },
+  {
+    "id": "div-5-0414",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel sculpteur français est l'auteur du Christ rédempteur qui domine Rio de Janeiro ?",
+    "choix": [
+      "Auguste Bartholdi",
+      "Aristide Maillol",
+      "Paul Landowski",
+      "Antoine Bourdelle"
+    ],
+    "reponse": 2,
+    "explication": "La statue, inaugurée en 1931 au sommet du Corcovado, mesure 30 mètres sans son socle. L'ingénieur était Heitor da Silva Costa.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Statue_du_Christ_R%C3%A9dempteur",
+    "verif": [
+      "Landowski",
+      "1931"
+    ]
+  },
+  {
+    "id": "div-5-0415",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À qui Johnny Clegg rend-il hommage dans sa chanson « Asimbonanga », sortie en 1987 ?",
+    "choix": [
+      "Le roi Shaka",
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Miriam Makeba"
+    ],
+    "reponse": 1,
+    "explication": "Le titre signifie « nous ne l'avons pas vu » en zoulou : Mandela était alors en prison. Il rejoignit un jour le chanteur sur scène, en 1999.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Asimbonanga",
+    "verif": [
+      "Mandela",
+      "Clegg"
+    ]
+  },
+  {
+    "id": "div-5-0416",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels commerçants occupent traditionnellement les boutiques du Ponte Vecchio, à Florence ?",
+    "choix": [
+      "Des verriers",
+      "Des bijoutiers et des orfèvres",
+      "Des libraires",
+      "Des marchands de tissus"
+    ],
+    "reponse": 1,
+    "explication": "À la fin du XVIe siècle, le grand-duc chassa du pont les bouchers, dont l'odeur le gênait. Le corridor de Vasari passe au-dessus des boutiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ponte_Vecchio",
+    "verif": [
+      "bouchers",
+      "Vasari"
+    ]
+  },
+  {
+    "id": "div-5-0417",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel style musical le pianiste américain Scott Joplin, auteur de « Maple Leaf Rag », est-il le maître ?",
+    "choix": [
+      "Le boogie-woogie",
+      "Le gospel",
+      "Le swing",
+      "Le ragtime"
+    ],
+    "reponse": 3,
+    "explication": "Le film « L'Arnaque » a remis sa musique à la mode en 1973, avec « The Entertainer ». Il a aussi composé l'opéra « Treemonisha ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Scott_Joplin",
+    "verif": [
+      "ragtime",
+      "Treemonisha"
+    ]
+  },
+  {
+    "id": "div-5-0418",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel maître de la peinture vénitienne a peint la « Vénus d'Urbin », qui inspira l'« Olympia » de Manet ?",
+    "choix": [
+      "Giovanni Bellini",
+      "Tintoret",
+      "Véronèse",
+      "Titien"
+    ],
+    "reponse": 3,
+    "explication": "Le tableau, achevé en 1538 pour le duc d'Urbin, est conservé au musée des Offices de Florence.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_d'Urbin",
+    "verif": [
+      "Titien",
+      "Offices"
+    ]
+  },
+  {
+    "id": "div-5-0419",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre du XVIIIe siècle fut admis à l'Académie royale grâce à une nature morte montrant une raie ouverte ?",
+    "choix": [
+      "Jean Siméon Chardin",
+      "Jean-Baptiste Greuze",
+      "Nicolas de Largillierre",
+      "François Boucher"
+    ],
+    "reponse": 0,
+    "explication": "Diderot admirait ce tableau, aujourd'hui au Louvre. Matisse l'a copié dans sa jeunesse.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Raie",
+    "verif": [
+      "Chardin",
+      "Académie",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0420",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel tableau de Watteau, montrant un personnage de théâtre en habit blanc, fut longtemps appelé « Gilles » ?",
+    "choix": [
+      "Arlequin",
+      "Scaramouche",
+      "Pierrot",
+      "Mezzetin"
+    ],
+    "reponse": 2,
+    "explication": "Conservé au Louvre, il a appartenu à Dominique Vivant Denon, premier directeur du musée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pierrot_(Watteau)",
+    "verif": [
+      "Gilles",
+      "Louvre"
+    ]
+  },
+  {
+    "id": "div-5-0421",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peintre américain né en Lettonie est célèbre pour ses grands rectangles de couleur aux bords flous ?",
+    "choix": [
+      "Jasper Johns",
+      "Willem de Kooning",
+      "Mark Rothko",
+      "Barnett Newman"
+    ],
+    "reponse": 2,
+    "explication": "Une chapelle de Houston, au Texas, abrite quatorze de ses toiles sombres. On parle à son sujet de « colorfield painting ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mark_Rothko",
+    "verif": [
+      "Houston",
+      "Lettonie"
+    ]
+  },
+  {
+    "id": "div-5-0422",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Où l'artiste américain Keith Haring se fit-il connaître au début des années 1980 avec ses dessins à la craie blanche ?",
+    "choix": [
+      "Sur les trottoirs de Paris",
+      "Dans le métro de New York",
+      "Sur les plages de Californie",
+      "Dans les écoles de Chicago"
+    ],
+    "reponse": 1,
+    "explication": "Il dessinait sur les panneaux publicitaires vides, recouverts de papier noir. Son bébé à quatre pattes entouré de rayons est devenu son emblème.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Keith_Haring",
+    "verif": [
+      "métro",
+      "craie"
+    ]
+  },
+  {
+    "id": "div-5-0423",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au sommet de quel gratte-ciel se termine le film « King Kong » de 1933 ?",
+    "choix": [
+      "Le Chrysler Building",
+      "L'Empire State Building",
+      "Le Rockefeller Center",
+      "Le Woolworth Building"
+    ],
+    "reponse": 1,
+    "explication": "L'immeuble n'avait que deux ans. Le gorille était animé image par image par Willis O'Brien.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/King_Kong_(film,_1933)",
+    "verif": [
+      "Empire State Building",
+      "O'Brien"
+    ]
+  },
+  {
+    "id": "div-5-0424",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Les Temps modernes » de Chaplin, quel travail Charlot répète-t-il à la chaîne jusqu'à en perdre la raison ?",
+    "choix": [
+      "Serrer des boulons",
+      "Plier des chemises",
+      "Coller des étiquettes",
+      "Peindre des roues"
+    ],
+    "reponse": 0,
+    "explication": "Sorti en 1936, c'est le dernier film où apparaît le personnage de Charlot. On y entend sa voix, dans une chanson au charabia inventé.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film)",
+    "verif": [
+      "1936",
+      "boulons"
+    ]
+  },
+  {
+    "id": "div-5-0425",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel personnage aide George Bailey, joué par James Stewart, dans « La vie est belle » de Frank Capra ?",
+    "choix": [
+      "Un fantôme nommé Marley",
+      "Un lutin nommé Elliott",
+      "Un ange nommé Clarence",
+      "Un génie nommé Oscar"
+    ],
+    "reponse": 2,
+    "explication": "Clarence lui montre ce que serait devenue sa ville sans lui. Peu rentable à sa sortie, le film est devenu un classique de Noël aux États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_vie_est_belle_(film,_1946)",
+    "verif": [
+      "Clarence",
+      "Capra"
+    ]
+  },
+  {
+    "id": "div-5-0426",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel réalisateur d'origine tchécoslovaque a signé « Amadeus », Oscar du meilleur film en 1985 ?",
+    "choix": [
+      "Andrzej Wajda",
+      "Miloš Forman",
+      "Jiří Menzel",
+      "Roman Polanski"
+    ],
+    "reponse": 1,
+    "explication": "Une grande partie du film a été tournée à Prague. Le scénario imagine la jalousie de Salieri envers Mozart.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Amadeus_(film)",
+    "verif": [
+      "Forman",
+      "Prague",
+      "Salieri"
+    ]
+  },
+  {
+    "id": "div-5-0427",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel auteur raconte en bande dessinée son enfance entre la Libye, la Syrie et la Bretagne dans « L'Arabe du futur » ?",
+    "choix": [
+      "Lewis Trondheim",
+      "Riad Sattouf",
+      "Zeina Abirached",
+      "Joann Sfar"
+    ],
+    "reponse": 1,
+    "explication": "La série compte six tomes, parus de 2014 à 2022. L'auteur a aussi créé « Les Cahiers d'Esther ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/L'Arabe_du_futur",
+    "verif": [
+      "Sattouf",
+      "Libye",
+      "Syrie"
+    ]
+  },
+  {
+    "id": "div-5-0428",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se déroule la bande dessinée « Aya de Yopougon », de Marguerite Abouet et Clément Oubrerie ?",
+    "choix": [
+      "Le Cameroun",
+      "Le Togo",
+      "La Côte d'Ivoire",
+      "Le Sénégal"
+    ],
+    "reponse": 2,
+    "explication": "Yopougon est un quartier populaire d'Abidjan. L'histoire se passe à la fin des années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aya_de_Yopougon",
+    "verif": [
+      "Côte d'Ivoire",
+      "Abidjan"
+    ]
+  },
+  {
+    "id": "div-5-0429",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel héros de bande dessinée, « fils des âges farouches », porte un collier de griffes léguées par son père adoptif ?",
+    "choix": [
+      "Tounga",
+      "Akim",
+      "Rahan",
+      "Tarzan"
+    ],
+    "reponse": 2,
+    "explication": "Chaque griffe symbolise une qualité, comme le courage ou la générosité. Il est né en 1969 dans Pif Gadget.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rahan",
+    "verif": [
+      "griffes",
+      "Pif"
+    ]
+  },
+  {
+    "id": "div-5-0430",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel film de 1984 de Hayao Miyazaki met en scène une princesse amie des insectes géants, les Ômus ?",
+    "choix": [
+      "Le Château ambulant",
+      "Le Château dans le ciel",
+      "Kiki la petite sorcière",
+      "Nausicaä de la vallée du vent"
+    ],
+    "reponse": 3,
+    "explication": "Son succès a permis la création du studio Ghibli l'année suivante. Miyazaki l'a tiré de son propre manga.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nausica%C3%A4_de_la_Vall%C3%A9e_du_Vent_(film_d'animation)",
+    "verif": [
+      "1984",
+      "Ghibli"
+    ]
+  },
+  {
+    "id": "div-5-0431",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Dans quelle capitale européenne peut-on voir la statue de la Petite Sirène, inspirée du conte d'Andersen ?",
+    "reponse": "Copenhague",
+    "variantes": [
+      "København"
+    ],
+    "explication": "Œuvre d'Edvard Eriksen, elle fut offerte à la ville en 1913 par le brasseur Carl Jacobsen.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_(Copenhague)",
+    "verif": [
+      "Copenhague",
+      "Eriksen",
+      "1913"
+    ]
+  },
+  {
+    "id": "div-5-0432",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Casa Batlló, à la façade ondulée couverte de mosaïques, est une œuvre d'Antoni Gaudí à Barcelone.",
+    "reponse": true,
+    "explication": "Gaudí transforma entre 1904 et 1906 un immeuble existant. Son toit évoque l'échine d'un dragon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "verif": [
+      "Gaudí",
+      "dragon"
+    ]
+  },
+  {
+    "id": "div-5-0433",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La tour londonienne The Shard, inaugurée en 2012, a été dessinée par l'architecte italien Renzo Piano.",
+    "reponse": true,
+    "explication": "Sa silhouette évoque un éclat de verre. Renzo Piano est aussi l'un des architectes du Centre Pompidou.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Shard",
+    "verif": [
+      "Renzo Piano",
+      "2012"
+    ]
+  },
+  {
+    "id": "div-5-0434",
+    "theme": "divertissement",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel orfèvre et sculpteur de la Renaissance a réalisé le bronze « Persée tenant la tête de Méduse », à Florence ?",
+    "choix": [
+      "Benvenuto Cellini",
+      "Donatello",
+      "Andrea del Verrocchio",
+      "Lorenzo Ghiberti"
+    ],
+    "reponse": 0,
+    "explication": "L'œuvre se dresse sous la Loggia dei Lanzi. Cellini raconte sa fonte mouvementée dans son autobiographie.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e_tenant_la_t%C3%AAte_de_M%C3%A9duse_(Cellini)",
+    "verif": [
+      "Cellini",
+      "Loggia"
+    ]
   }
 ]

@@ -14903,5 +14903,472 @@
     "verif": [
       "siècle"
     ]
+  },
+  {
+    "id": "geo-5-0441",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur qui Jules César remporte-t-il la bataille de Pharsale, en Thessalie, en 48 av. J.-C. ?",
+    "choix": [
+      "Vercingétorix",
+      "Pompée",
+      "Marc Antoine",
+      "Crassus"
+    ],
+    "reponse": 1,
+    "explication": "Vaincu, Pompée s'enfuit en Égypte, où il fut assassiné à son arrivée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Pharsale",
+    "verif": [
+      "Pompée",
+      "Thessalie"
+    ]
+  },
+  {
+    "id": "geo-5-0442",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel peuple semi-nomade de la steppe, maître des rives de la Caspienne au VIIIe siècle, vit, selon les sources de l'époque, son élite adopter le judaïsme ?",
+    "choix": [
+      "Les Coumans",
+      "Les Avars",
+      "Les Khazars",
+      "Les Petchénègues"
+    ],
+    "reponse": 2,
+    "explication": "Leur khaganat contrôlait les routes commerciales entre l'Orient, Byzance et le nord de l'Europe.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Khazars",
+    "verif": [
+      "judaïsme",
+      "Caspienne"
+    ]
+  },
+  {
+    "id": "geo-5-0443",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays actuel se trouvent les ruines de Leptis Magna, ville natale de l'empereur Septime Sévère ?",
+    "choix": [
+      "La Syrie",
+      "L'Algérie",
+      "La Tunisie",
+      "La Libye"
+    ],
+    "reponse": 3,
+    "explication": "Le « premier empereur africain » y fit construire un forum et une basilique grandioses. Le site est classé au patrimoine mondial.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Leptis_Magna",
+    "verif": [
+      "Libye",
+      "Septime Sévère"
+    ]
+  },
+  {
+    "id": "geo-5-0444",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain maya reposait sous le temple des Inscriptions de Palenque, dans une tombe découverte en 1952 ?",
+    "choix": [
+      "Yax Pasaj",
+      "Atahualpa",
+      "Moctezuma Ier",
+      "K'inich Janaab Pakal"
+    ],
+    "reponse": 3,
+    "explication": "L'archéologue Alberto Ruz y trouva son sarcophage et un masque de jade. Pakal avait régné près de 70 ans, au VIIe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Palenque",
+    "verif": [
+      "Pakal",
+      "Ruz"
+    ]
+  },
+  {
+    "id": "geo-5-0445",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays se dresse le rocher de Sigirîya, ancienne forteresse royale ornée de fresques et d'une porte aux pattes de lion ?",
+    "choix": [
+      "Le Népal",
+      "L'Inde",
+      "La Birmanie",
+      "Le Sri Lanka"
+    ],
+    "reponse": 3,
+    "explication": "Le roi Kassapa y installa son palais à la fin du Ve siècle, au sommet d'un bloc haut d'environ 200 mètres.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Sigir%C3%AEya",
+    "verif": [
+      "Sri Lanka",
+      "lion"
+    ]
+  },
+  {
+    "id": "geo-5-0446",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel archéologue britannique fouilla et reconstitua en partie le palais de Cnossos, en Crète, à partir de 1900 ?",
+    "choix": [
+      "Mortimer Wheeler",
+      "Heinrich Schliemann",
+      "Arthur Evans",
+      "Howard Carter"
+    ],
+    "reponse": 2,
+    "explication": "C'est lui qui baptisa « minoenne » cette civilisation, d'après le roi légendaire Minos. Ses restaurations en béton restent discutées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Cnossos",
+    "verif": [
+      "Evans",
+      "1900"
+    ]
+  },
+  {
+    "id": "geo-5-0447",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel navigateur basque ramena en Espagne en 1522 le dernier navire de l'expédition de Magellan, achevant le premier tour du monde ?",
+    "choix": [
+      "Miguel López de Legazpi",
+      "Antonio Pigafetta",
+      "Andrés de Urdaneta",
+      "Juan Sebastián Elcano"
+    ],
+    "reponse": 3,
+    "explication": "Partis à plus de 230, ils ne furent que 18 à rentrer avec lui à bord de la Victoria. Magellan avait été tué aux Philippines.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano",
+    "verif": [
+      "1522",
+      "Victoria"
+    ]
+  },
+  {
+    "id": "geo-5-0448",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel spectacle, joué à Bruxelles le 25 août 1830, déclencha les émeutes qui menèrent à l'indépendance de la Belgique ?",
+    "choix": [
+      "La pièce « Guillaume Tell »",
+      "La pièce « Hernani »",
+      "L'opéra « Fidelio »",
+      "L'opéra « La Muette de Portici »"
+    ],
+    "reponse": 3,
+    "explication": "L'air « Amour sacré de la patrie » enflamma la salle du théâtre de la Monnaie. Le pays se sépara alors du royaume des Pays-Bas.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_belge",
+    "verif": [
+      "Muette de Portici"
+    ]
+  },
+  {
+    "id": "geo-5-0449",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels sont les deux pays qui normalisent leurs relations par le traité de Rapallo, en avril 1922 ?",
+    "choix": [
+      "L'Allemagne et la Russie soviétique",
+      "Le Royaume-Uni et la Turquie",
+      "La Pologne et la Hongrie",
+      "La France et l'Italie"
+    ],
+    "reponse": 0,
+    "explication": "Ces deux puissances, isolées après la guerre, renonçaient à leurs dettes mutuelles et reprenaient leurs échanges.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Rapallo_(1922)",
+    "verif": [
+      "Allemagne",
+      "soviétique"
+    ]
+  },
+  {
+    "id": "geo-5-0450",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle capitale de l'Union européenne est coupée en deux par une « ligne verte » surveillée par l'ONU ?",
+    "choix": [
+      "Riga",
+      "Nicosie",
+      "La Valette",
+      "Sofia"
+    ],
+    "reponse": 1,
+    "explication": "Chypre est divisée depuis 1974. Le centre historique est entouré de remparts vénitiens en forme d'étoile.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Nicosie",
+    "verif": [
+      "ligne verte"
+    ]
+  },
+  {
+    "id": "geo-5-0451",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle ville, située sur le Nil Blanc, est la capitale du Soudan du Sud, indépendant depuis 2011 ?",
+    "choix": [
+      "Djouba",
+      "Entebbe",
+      "Malakal",
+      "Khartoum"
+    ],
+    "reponse": 0,
+    "explication": "Le Soudan du Sud est né le 9 juillet 2011 d'un référendum d'autodétermination.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Djouba",
+    "verif": [
+      "Nil Blanc",
+      "Soudan du Sud"
+    ]
+  },
+  {
+    "id": "geo-5-0452",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le point culminant des Pyrénées, avec environ 3 404 mètres ?",
+    "choix": [
+      "Le pic d'Aneto",
+      "La pique d'Estats",
+      "Le Vignemale",
+      "Le mont Perdu"
+    ],
+    "reponse": 0,
+    "explication": "Il se trouve entièrement en Espagne, en Aragon, dans le massif de la Maladeta.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Aneto",
+    "verif": [
+      "3404",
+      "Maladeta"
+    ]
+  },
+  {
+    "id": "geo-5-0453",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le seul pays d'Amérique du Sud dont l'anglais est la langue officielle, avec Georgetown pour capitale ?",
+    "choix": [
+      "Le Guyana",
+      "Le Venezuela",
+      "Le Suriname",
+      "Le Belize"
+    ],
+    "reponse": 0,
+    "explication": "Ancienne colonie britannique, il est indépendant depuis 1966. Au Suriname voisin, la langue officielle est le néerlandais.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Guyana",
+    "verif": [
+      "anglais",
+      "Georgetown"
+    ]
+  },
+  {
+    "id": "geo-5-0454",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel océan se jette le fleuve Limpopo, qui sert de frontière entre l'Afrique du Sud, le Botswana et le Zimbabwe ?",
+    "choix": [
+      "L'océan Austral",
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Pacifique"
+    ],
+    "reponse": 2,
+    "explication": "Il finit sa course au Mozambique après environ 1 800 km. Kipling l'évoque dans ses « Histoires comme ça ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Limpopo_(fleuve)",
+    "verif": [
+      "océan Indien",
+      "Mozambique"
+    ]
+  },
+  {
+    "id": "geo-5-0455",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Au large de quelle ville se trouve l'île de Gorée, lieu de mémoire de la traite négrière ?",
+    "choix": [
+      "Conakry",
+      "Dakar",
+      "Cotonou",
+      "Abidjan"
+    ],
+    "reponse": 1,
+    "explication": "L'île sénégalaise a été l'un des premiers sites classés au patrimoine mondial, en 1978.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_Gor%C3%A9e",
+    "verif": [
+      "Dakar",
+      "1978"
+    ]
+  },
+  {
+    "id": "geo-5-0456",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel souverain unifia la Chine en 221 av. J.-C. et fit garder son mausolée par une armée de soldats en terre cuite ?",
+    "choix": [
+      "Kubilai Khan",
+      "Qin Shi Huang",
+      "Han Wudi",
+      "Taizong"
+    ],
+    "reponse": 1,
+    "explication": "Il imposa une écriture, une monnaie et des mesures communes. Son armée fut découverte par des paysans en 1974, près de Xi'an.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Qin_Shi_Huang",
+    "verif": [
+      "221",
+      "terre cuite"
+    ]
+  },
+  {
+    "id": "geo-5-0457",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Qui étaient les Voortrekkers, qui quittèrent la colonie du Cap dans les années 1830 lors du « Grand Trek » ?",
+    "choix": [
+      "Des soldats zoulous",
+      "Des mineurs britanniques",
+      "Des Boers, colons d'origine surtout néerlandaise",
+      "Des marchands portugais"
+    ],
+    "reponse": 2,
+    "explication": "Fuyant l'administration britannique, ils gagnèrent l'intérieur en chariots et fondèrent des républiques comme le Transvaal.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Grand_Trek",
+    "verif": [
+      "Boers",
+      "Cap"
+    ]
+  },
+  {
+    "id": "geo-5-0458",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "La victoire de Sucre à la bataille de Pichincha, le 24 mai 1822, libéra quelle ville des Espagnols ?",
+    "choix": [
+      "Quito",
+      "Bogota",
+      "Caracas",
+      "Lima"
+    ],
+    "reponse": 0,
+    "explication": "Le combat eut lieu sur les pentes d'un volcan, à plus de 3 000 mètres d'altitude. Le 24 mai est resté une fête nationale en Équateur.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Bataille_de_Pichincha",
+    "verif": [
+      "Quito",
+      "1822"
+    ]
+  },
+  {
+    "id": "geo-5-0459",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quelle ville nord-américaine Samuel de Champlain a-t-il fondée en 1608 sur le Saint-Laurent ?",
+    "reponse": "Québec",
+    "variantes": [
+      "ville de Québec",
+      "la ville de Québec"
+    ],
+    "explication": "Le nom vient d'un mot algonquien signifiant « là où le fleuve se rétrécit ». Montréal ne fut fondée qu'en 1642.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain",
+    "verif": [
+      "Québec",
+      "1608"
+    ]
+  },
+  {
+    "id": "geo-5-0460",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel royaume la ville d'Ayutthaya fut-elle la capitale, de 1351 à sa destruction en 1767 ?",
+    "choix": [
+      "Le Champa",
+      "Le Siam",
+      "Le Lan Xang",
+      "Le Cambodge"
+    ],
+    "reponse": 1,
+    "explication": "Elle fut prise par les Birmans. La capitale du pays fut ensuite installée à Thonburi, puis à Bangkok.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ayutthaya",
+    "verif": [
+      "1351",
+      "1767"
+    ]
+  },
+  {
+    "id": "geo-5-0461",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La guerre de Crimée s'est achevée par un traité signé à Paris en 1856.",
+    "reponse": true,
+    "explication": "La Russie, vaincue par une coalition réunissant la France, le Royaume-Uni, l'Empire ottoman et la Sardaigne, dut accepter la neutralité de la mer Noire.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Paris_(1856)",
+    "verif": [
+      "Crimée",
+      "mer Noire",
+      "Russie"
+    ]
+  },
+  {
+    "id": "geo-5-0462",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Le Dniepr, qui traverse Kiev, se jette dans la mer Caspienne.",
+    "reponse": false,
+    "explication": "Il se jette dans la mer Noire, près de Kherson. C'est l'un des plus longs fleuves d'Europe, avec environ 2 200 km.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Dniepr",
+    "verif": [
+      "mer Noire",
+      "Kherson"
+    ]
+  },
+  {
+    "id": "geo-5-0463",
+    "theme": "histoire-geo",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment s'appelait officiellement la capitale de Madagascar, Antananarivo, pendant la période coloniale française ?",
+    "choix": [
+      "Fort-Dauphin",
+      "Diégo-Suarez",
+      "Majunga",
+      "Tananarive"
+    ],
+    "reponse": 3,
+    "explication": "Le nom malgache signifie « la ville des mille ». Il a été rétabli dans les années 1970.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Antananarivo",
+    "verif": [
+      "Tananarive"
+    ]
   }
 ]

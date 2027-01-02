@@ -13342,5 +13342,414 @@
     "verif": [
       "poésie"
     ]
+  },
+  {
+    "id": "fr-5-0418",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « La Reine morte » de Montherlant, quel roi fait mettre à mort Inès de Castro, épouse secrète de son fils ?",
+    "choix": [
+      "Le roi Philippe d'Espagne",
+      "Le roi Alphonse d'Aragon",
+      "Le roi Ferrante de Portugal",
+      "Le roi Jean de Castille"
+    ],
+    "reponse": 2,
+    "explication": "Créée en 1942 à la Comédie-Française, la pièce s'inspire d'une histoire vraie du XIVe siècle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Reine_morte",
+    "verif": [
+      "Ferrante",
+      "Portugal"
+    ]
+  },
+  {
+    "id": "fr-5-0419",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de guerre fut devancé en 1919 par « À l'ombre des jeunes filles en fleurs » de Proust pour le prix Goncourt ?",
+    "choix": [
+      "Les Croix de bois, de Roland Dorgelès",
+      "Le Feu, d'Henri Barbusse",
+      "Ceux de 14, de Maurice Genevoix",
+      "Civilisation, de Georges Duhamel"
+    ],
+    "reponse": 0,
+    "explication": "Dorgelès reçut à la place le prix Femina (alors appelé Vie heureuse). Son livre raconte la vie d'une escouade dans les tranchées.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Croix_de_bois",
+    "verif": [
+      "Goncourt",
+      "Dorgelès",
+      "Femina"
+    ]
+  },
+  {
+    "id": "fr-5-0420",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel livre de 1955 s'ouvre sur la phrase : « Je hais les voyages et les explorateurs » ?",
+    "choix": [
+      "Un barbare en Asie, d'Henri Michaux",
+      "Voyage au Congo, d'André Gide",
+      "Tristes Tropiques, de Claude Lévi-Strauss",
+      "L'Afrique fantôme, de Michel Leiris"
+    ],
+    "reponse": 2,
+    "explication": "L'ethnologue y raconte notamment ses séjours chez les Indiens du Brésil. Le jury Goncourt regretta de ne pouvoir couronner ce livre, qui n'était pas un roman.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristes_Tropiques",
+    "verif": [
+      "Je hais les voyages"
+    ]
+  },
+  {
+    "id": "fr-5-0421",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel recueil de 1957 Roland Barthes analyse-t-il le catch, le bifteck-frites ou la nouvelle Citroën ?",
+    "choix": [
+      "Fragments d'un discours amoureux",
+      "Mythologies",
+      "Le Degré zéro de l'écriture",
+      "La Chambre claire"
+    ],
+    "reponse": 1,
+    "explication": "Il y décrypte les « mythes » de la vie quotidienne des Français. Il compare la DS aux grandes cathédrales gothiques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Roland_Barthes",
+    "verif": [
+      "Mythologies",
+      "1957"
+    ]
+  },
+  {
+    "id": "fr-5-0422",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel roman de Michel Tournier, paru en 1967, réécrit l'histoire de Robinson Crusoé ?",
+    "choix": [
+      "Les Météores",
+      "La Goutte d'or",
+      "Gaspard, Melchior et Balthazar",
+      "Vendredi ou les Limbes du Pacifique"
+    ],
+    "reponse": 3,
+    "explication": "L'auteur en tira ensuite une version plus courte pour la jeunesse, « Vendredi ou la Vie sauvage ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Vendredi_ou_les_Limbes_du_Pacifique",
+    "verif": [
+      "Tournier",
+      "1967"
+    ]
+  },
+  {
+    "id": "fr-5-0423",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quels animaux Morel, le héros des « Racines du ciel » de Romain Gary, veut-il sauver en Afrique ?",
+    "choix": [
+      "Les éléphants",
+      "Les gorilles",
+      "Les lions",
+      "Les girafes"
+    ],
+    "reponse": 0,
+    "explication": "Prix Goncourt 1956, c'est souvent présenté comme l'un des premiers romans écologistes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Les_Racines_du_ciel",
+    "verif": [
+      "Morel",
+      "éléphants"
+    ]
+  },
+  {
+    "id": "fr-5-0424",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel dramaturge a écrit « Le Soulier de satin », pièce qui dure une dizaine d'heures en version intégrale ?",
+    "choix": [
+      "Jean Anouilh",
+      "Jean Cocteau",
+      "Paul Claudel",
+      "Edmond Rostand"
+    ],
+    "reponse": 2,
+    "explication": "Elle raconte l'amour impossible de Rodrigue et Prouhèze au temps des conquistadors. Jean-Louis Barrault la créa en version abrégée en 1943.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Le_Soulier_de_satin",
+    "verif": [
+      "Claudel",
+      "Prouhèze"
+    ]
+  },
+  {
+    "id": "fr-5-0425",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans le roman de la Sénégalaise Aminata Sow Fall paru en 1979, qui sont les « bàttu » qui se mettent en grève ?",
+    "choix": [
+      "Les instituteurs",
+      "Les griots",
+      "Les pêcheurs",
+      "Les mendiants"
+    ],
+    "reponse": 3,
+    "explication": "Chassés de la ville, ils refusent de venir recevoir l'aumône, et les puissants découvrent qu'ils ont besoin d'eux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/La_Gr%C3%A8ve_des_b%C3%A0ttu",
+    "verif": [
+      "mendiants"
+    ]
+  },
+  {
+    "id": "fr-5-0426",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quelle langue Frédéric Mistral, prix Nobel de littérature 1904, a-t-il écrit son poème « Mirèio » ?",
+    "choix": [
+      "Le francoprovençal",
+      "Le corse",
+      "L'occitan provençal",
+      "Le catalan"
+    ],
+    "reponse": 2,
+    "explication": "Il fut l'un des fondateurs du Félibrige, mouvement de défense de la langue d'oc. Gounod a tiré de l'œuvre l'opéra « Mireille ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Mistral",
+    "verif": [
+      "provençal",
+      "1904",
+      "Félibrige"
+    ]
+  },
+  {
+    "id": "fr-5-0427",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel mouvement littéraire Jean Moréas définit-il dans un manifeste publié par Le Figaro en septembre 1886 ?",
+    "choix": [
+      "Le symbolisme",
+      "Le futurisme",
+      "Le dadaïsme",
+      "Le Parnasse"
+    ],
+    "reponse": 0,
+    "explication": "Né à Athènes sous le nom de Papadiamantopoulos, il abandonna vite cette école pour fonder l'École romane.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Jean_Mor%C3%A9as",
+    "verif": [
+      "symbolisme",
+      "1886"
+    ]
+  },
+  {
+    "id": "fr-5-0428",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Comment se lit un texte écrit en « boustrophédon » ?",
+    "choix": [
+      "De bas en haut, en colonnes",
+      "En changeant de sens à chaque ligne",
+      "En spirale, à partir du centre",
+      "En sautant une lettre sur deux"
+    ],
+    "reponse": 1,
+    "explication": "Le mot grec évoque le bœuf qui fait demi-tour au bout du sillon. On trouve cette écriture dans des inscriptions grecques archaïques.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Boustroph%C3%A9don",
+    "verif": [
+      "bœuf"
+    ]
+  },
+  {
+    "id": "fr-5-0429",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel écrivain s'est inspiré de sa propre enfance pour créer Poil de Carotte, mal aimé de Mme Lepic ?",
+    "choix": [
+      "Jules Vallès",
+      "Jules Renard",
+      "Alphonse Daudet",
+      "Hector Malot"
+    ],
+    "reponse": 1,
+    "explication": "Le récit date de 1894 et Renard l'adapta lui-même au théâtre. Son « Journal » est également célèbre.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Poil_de_Carotte",
+    "verif": [
+      "Jules Renard",
+      "Lepic"
+    ]
+  },
+  {
+    "id": "fr-5-0430",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Quel nom commun, désignant un tombeau monumental, vient du nom d'un souverain de Carie enterré à Halicarnasse ?",
+    "reponse": "mausolée",
+    "variantes": [
+      "un mausolée",
+      "le mausolée"
+    ],
+    "explication": "Le tombeau de Mausole, mort en 353 av. J.-C., comptait parmi les Sept Merveilles du monde.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Mausole",
+    "verif": [
+      "mausolée",
+      "Halicarnasse"
+    ]
+  },
+  {
+    "id": "fr-5-0431",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Tristan Tzara, l'un des fondateurs du mouvement Dada à Zurich, était né en Roumanie.",
+    "reponse": true,
+    "explication": "Né Samuel Rosenstock à Moinești, il lança Dada en 1916 au Cabaret Voltaire, puis s'installa à Paris.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tristan_Tzara",
+    "verif": [
+      "Roumanie",
+      "Zurich"
+    ]
+  },
+  {
+    "id": "fr-5-0432",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « nyctalope » ?",
+    "choix": [
+      "Qui dort pendant la journée",
+      "Qui voit bien dans la pénombre",
+      "Qui ne distingue pas les couleurs",
+      "Qui a peur de l'obscurité"
+    ],
+    "reponse": 1,
+    "explication": "Le chat ou la chouette sont nyctalopes. Le mot vient du grec « nux, nuktos », la nuit.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0433",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie le verbe « obvier (à un inconvénient) » ?",
+    "choix": [
+      "Y remédier d'avance, le prévenir",
+      "Le faire remarquer à tous",
+      "Le subir avec patience",
+      "Le provoquer sans le vouloir"
+    ],
+    "reponse": 0,
+    "explication": "Il se construit toujours avec « à ». Il vient du latin « obviare », aller à la rencontre.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0434",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la forme correcte du verbe « pourvoir » au passé simple, à la 3e personne du singulier ?",
+    "choix": [
+      "Il pourvut",
+      "Il pourva",
+      "Il pourvoya",
+      "Il pourvit"
+    ],
+    "reponse": 0,
+    "explication": "« Voir » donne « il vit », mais « pourvoir » donne « il pourvut ». Au futur, on dit « il pourvoira ».",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0435",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Un seul de ces noms est du féminin. Lequel ?",
+    "choix": [
+      "Armistice",
+      "Anagramme",
+      "Astérisque",
+      "Antidote"
+    ],
+    "reponse": 1,
+    "explication": "On dit « une anagramme », comme « une épigramme ». Les trois autres sont masculins.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0436",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Que signifie l'adjectif « dilatoire », comme dans « une réponse dilatoire » ?",
+    "choix": [
+      "Qui dit le contraire de la vérité",
+      "Qui s'étend sur de longues pages",
+      "Qui vise à gagner du temps",
+      "Qui blesse l'interlocuteur"
+    ],
+    "reponse": 2,
+    "explication": "Le mot vient du latin juridique : une manœuvre dilatoire retarde un procès. Il n'a rien à voir avec « dilater » au sens de gonfler.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0437",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète avec le verbe « assaillir » au présent de l'indicatif : « Le doute l'… soudain. »",
+    "reponse": "assaille",
+    "explication": "« Assaillir » se conjugue au présent comme un verbe en -er : j'assaille, tu assailles, il assaille.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0438",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Dans « Elle s'est permis quelques remarques », le participe passé « permis » s'écrit sans « e ».",
+    "reponse": true,
+    "explication": "Elle a permis quoi ? « quelques remarques », placé après le verbe. « S' » signifie « à elle-même » : on n'accorde donc pas.",
+    "valide": true,
+    "source": "langue"
+  },
+  {
+    "id": "fr-5-0439",
+    "theme": "francais",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle est la bonne orthographe de ce mot qui désigne un raisonnement faux malgré une apparence de vérité ?",
+    "choix": [
+      "Sofisme",
+      "Sophysme",
+      "Sophisme",
+      "Saufisme"
+    ],
+    "reponse": 2,
+    "explication": "Il vient du grec « sophisma ». Un paralogisme est aussi un raisonnement faux, mais commis de bonne foi.",
+    "valide": true,
+    "source": "langue"
   }
 ]

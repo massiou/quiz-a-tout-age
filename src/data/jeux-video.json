@@ -13531,5 +13531,458 @@
       "Blinky",
       "Pinky"
     ]
+  },
+  {
+    "id": "jv-5-0398",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio, fondé par David Perry, a créé en 1994 « Earthworm Jim », un ver de terre en combinaison spatiale ?",
+    "choix": [
+      "Virgin Interactive",
+      "Naughty Dog",
+      "Treasure",
+      "Shiny Entertainment"
+    ],
+    "reponse": 3,
+    "explication": "Le personnage a été imaginé par le dessinateur Doug TenNapel. Il a eu droit à sa propre série animée.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Earthworm_Jim_(jeu_vid%C3%A9o)",
+    "verif": [
+      "Shiny",
+      "1994",
+      "TenNapel"
+    ]
+  },
+  {
+    "id": "jv-5-0399",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Lode Runner » (1983), comment le joueur se débarrasse-t-il des gardes qui le poursuivent ?",
+    "choix": [
+      "En leur lançant des tonneaux",
+      "En creusant des trous dans le sol",
+      "En mangeant une pastille",
+      "En allumant des projecteurs"
+    ],
+    "reponse": 1,
+    "explication": "Le jeu de Douglas E. Smith fut aussi l'un des premiers à proposer un éditeur de niveaux.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Lode_Runner_(jeu_vid%C3%A9o,_1983)",
+    "verif": [
+      "trous",
+      "éditeur",
+      "1983"
+    ]
+  },
+  {
+    "id": "jv-5-0400",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Lors de quel événement le jeu « Halo » fut-il présenté au public par Steve Jobs, en 1999, avant que Microsoft ne rachète le studio Bungie ?",
+    "choix": [
+      "Le Tokyo Game Show",
+      "La cérémonie des Oscars",
+      "Le salon Macworld, consacré aux produits Apple",
+      "La Gamescom de Cologne"
+    ],
+    "reponse": 2,
+    "explication": "Prévu d'abord pour Mac et PC, le jeu devint finalement le titre phare de lancement de la Xbox en 2001.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Halo:_Combat_Evolved",
+    "verif": [
+      "Macworld",
+      "Bungie",
+      "1999"
+    ]
+  },
+  {
+    "id": "jv-5-0401",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel concepteur de Taito a créé presque seul « Space Invaders » en 1978 ?",
+    "choix": [
+      "Tomohiro Nishikado",
+      "Gunpei Yokoi",
+      "Masaya Nakamura",
+      "Hiroshi Yamauchi"
+    ],
+    "reponse": 0,
+    "explication": "Il dut même concevoir le matériel. Les envahisseurs accélèrent quand leur nombre diminue, car la machine a moins d'images à afficher.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tomohiro_Nishikado",
+    "verif": [
+      "Taito",
+      "1978"
+    ]
+  },
+  {
+    "id": "jv-5-0402",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel programmeur, cofondateur d'id Software, a conçu les moteurs de « Doom » et de « Quake » ?",
+    "choix": [
+      "Gabe Newell",
+      "John Carmack",
+      "Tim Sweeney",
+      "Ken Levine"
+    ],
+    "reponse": 1,
+    "explication": "Passionné de fusées, il a aussi fondé Armadillo Aerospace, puis travaillé sur le casque de réalité virtuelle Oculus.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/John_Carmack",
+    "verif": [
+      "id Software",
+      "Oculus",
+      "Armadillo"
+    ]
+  },
+  {
+    "id": "jv-5-0403",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio Tim Schafer a-t-il fondé en 2000, après avoir quitté LucasArts ?",
+    "choix": [
+      "Double Fine Productions",
+      "Obsidian Entertainment",
+      "Telltale Games",
+      "Insomniac Games"
+    ],
+    "reponse": 0,
+    "explication": "Le studio est célèbre pour « Psychonauts » et « Brütal Legend ». En 2012, il récolta plus de 3 millions de dollars sur Kickstarter.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Tim_Schafer",
+    "verif": [
+      "Double Fine",
+      "LucasArts"
+    ]
+  },
+  {
+    "id": "jv-5-0404",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio britannique, fondé par les frères Gower, exploite le jeu de rôle en ligne « RuneScape » depuis 2001 ?",
+    "choix": [
+      "Codemasters",
+      "Bullfrog",
+      "Rockstar North",
+      "Jagex"
+    ],
+    "reponse": 3,
+    "explication": "Jouable à l'origine dans un simple navigateur, il a réuni des centaines de millions de comptes.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/RuneScape",
+    "verif": [
+      "Jagex",
+      "2001",
+      "Gower"
+    ]
+  },
+  {
+    "id": "jv-5-0405",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle entreprise a lancé en 2003 le monde virtuel « Second Life », où les habitants créent et vendent des objets ?",
+    "choix": [
+      "Maxis",
+      "Linden Lab",
+      "Zynga",
+      "Blizzard"
+    ],
+    "reponse": 1,
+    "explication": "Sa monnaie, le dollar Linden, peut être échangée contre de vrais dollars. Des pays y ont même ouvert une ambassade virtuelle.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Second_Life",
+    "verif": [
+      "Linden",
+      "2003"
+    ]
+  },
+  {
+    "id": "jv-5-0406",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel studio américain a créé « Rocket League », sorti en 2015 ?",
+    "choix": [
+      "Bungie",
+      "Psyonix",
+      "Turn 10",
+      "Epic Games"
+    ],
+    "reponse": 1,
+    "explication": "Ce football joué avec des voitures-fusées est la suite d'un jeu au titre interminable : « Supersonic Acrobatic Rocket-Powered Battle-Cars ».",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Rocket_League",
+    "verif": [
+      "Psyonix",
+      "2015"
+    ]
+  },
+  {
+    "id": "jv-5-0407",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle matière scolaire le premier jeu « Carmen Sandiego », sorti en 1985, faisait-il surtout réviser en poursuivant une bande de voleurs ?",
+    "choix": [
+      "La géographie",
+      "La musique",
+      "Les mathématiques",
+      "La chimie"
+    ],
+    "reponse": 0,
+    "explication": "Il fallait suivre des indices de pays en pays pour retrouver Carmen et ses complices. La série a aussi donné des émissions de télévision et des dessins animés.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Carmen_Sandiego",
+    "verif": [
+      "1985",
+      "géograph"
+    ]
+  },
+  {
+    "id": "jv-5-0408",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quelle région de « Pokémon Noir et Blanc » s'inspire de la ville de New York ?",
+    "choix": [
+      "Unys",
+      "Hoenn",
+      "Sinnoh",
+      "Johto"
+    ],
+    "reponse": 0,
+    "explication": "C'était la première région de la série principale inspirée d'un lieu situé hors du Japon.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Noir_et_Blanc",
+    "verif": [
+      "Unys",
+      "New York"
+    ]
+  },
+  {
+    "id": "jv-5-0409",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Sur les téléphones de quelle marque le jeu « Snake » est-il devenu mondialement célèbre, à partir de la fin des années 1990 ?",
+    "choix": [
+      "Siemens",
+      "Nokia",
+      "Ericsson",
+      "Motorola"
+    ],
+    "reponse": 1,
+    "explication": "Le principe est bien plus ancien : il remonte à « Blockade », une borne d'arcade de 1976.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Snake_(genre_de_jeu_vid%C3%A9o)",
+    "verif": [
+      "Nokia",
+      "Blockade",
+      "1976"
+    ]
+  },
+  {
+    "id": "jv-5-0410",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays est originaire Larian Studios, le studio de « Divinity » et de « Baldur's Gate 3 » ?",
+    "choix": [
+      "La République tchèque",
+      "La Pologne",
+      "La Suède",
+      "La Belgique"
+    ],
+    "reponse": 3,
+    "explication": "Il a été fondé en 1996 par Swen Vincke et son siège se trouve à Gand.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Larian_Studios",
+    "verif": [
+      "Gand",
+      "Vincke",
+      "1996"
+    ]
+  },
+  {
+    "id": "jv-5-0411",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "De quel pays vient le studio Supercell, à qui l'on doit « Clash of Clans » et « Brawl Stars » ?",
+    "choix": [
+      "La Finlande",
+      "La Corée du Sud",
+      "Le Danemark",
+      "L'Estonie"
+    ],
+    "reponse": 0,
+    "explication": "Installé à Helsinki depuis 2010, il travaille en petites équipes, les « cellules », d'où son nom.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Supercell_(entreprise)",
+    "verif": [
+      "Helsinki",
+      "2010",
+      "Clash of Clans"
+    ]
+  },
+  {
+    "id": "jv-5-0412",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Quel est le principe du jeu de tir « Ikaruga », sorti en 2001 ?",
+    "choix": [
+      "Le temps n'avance que si l'on bouge",
+      "Le vaisseau grossit à chaque tir reçu",
+      "Le joueur dirige les ennemis",
+      "Le vaisseau change de couleur et absorbe les tirs de la même couleur"
+    ],
+    "reponse": 3,
+    "explication": "Ce jeu exigeant du studio Treasure alterne sans cesse entre noir et blanc.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Ikaruga",
+    "verif": [
+      "Treasure",
+      "couleur"
+    ]
+  },
+  {
+    "id": "jv-5-0413",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « The Talos Principle », jeu d'énigmes philosophique de 2014, quel genre de personnage incarne-t-on ?",
+    "choix": [
+      "Un archéologue",
+      "Un dieu grec",
+      "Un enfant",
+      "Un robot"
+    ],
+    "reponse": 3,
+    "explication": "Le studio croate Croteam, connu pour « Serious Sam », y aborde la conscience et l'humanité.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/The_Talos_Principle",
+    "verif": [
+      "Croteam",
+      "2014"
+    ]
+  },
+  {
+    "id": "jv-5-0414",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "À quoi servait le Satellaview, accessoire de la Super Famicom vendu uniquement au Japon en 1995 ?",
+    "choix": [
+      "À voir ses amis en vidéo",
+      "À regarder des cassettes",
+      "À jouer en relief",
+      "À recevoir des jeux par satellite"
+    ],
+    "reponse": 3,
+    "explication": "Certains jeux étaient commentés en direct par des acteurs, à des heures fixes. Une partie d'entre eux a disparu.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Satellaview",
+    "verif": [
+      "satellite",
+      "1995"
+    ]
+  },
+  {
+    "id": "jv-5-0415",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans quel pays l'ordinateur familial britannique Oric 1 connut-il un succès particulier, au point d'être élu « ordinateur de l'année » 1983 ?",
+    "choix": [
+      "Les États-Unis",
+      "L'Italie",
+      "Le Japon",
+      "La France"
+    ],
+    "reponse": 3,
+    "explication": "Son successeur, l'Atmos, s'y vendit bien aussi. La marque fut même reprise par une société française.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Oric",
+    "verif": [
+      "France",
+      "1983",
+      "Atmos"
+    ]
+  },
+  {
+    "id": "jv-5-0416",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "La Neo-Geo Pocket est une console portable lancée par SNK à la fin des années 1990.",
+    "reponse": true,
+    "explication": "Sortie au Japon en 1998, elle fut vite remplacée par une version couleur. Son mini-stick à déclics était très apprécié.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Neo-Geo_Pocket",
+    "verif": [
+      "SNK",
+      "1998"
+    ]
+  },
+  {
+    "id": "jv-5-0417",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "vf",
+    "question": "Shigeru Miyamoto, le père de Mario et de Zelda, a commencé sa carrière chez Sega.",
+    "reponse": false,
+    "explication": "Diplômé d'une école d'art, il est entré chez Nintendo en 1977 comme dessinateur. « Donkey Kong » fut son premier grand succès.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "verif": [
+      "1977",
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "jv-5-0418",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "saisie",
+    "question": "Complète le titre de cette célèbre série de stratégie au tour par tour : « Heroes of Might and … »",
+    "reponse": "Magic",
+    "explication": "Créée par Jon Van Caneghem chez New World Computing, la série a connu son sommet avec le troisième épisode, en 1999.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Heroes_of_Might_and_Magic_III",
+    "verif": [
+      "New World Computing",
+      "1999"
+    ]
+  },
+  {
+    "id": "jv-5-0419",
+    "theme": "jeux-video",
+    "niveau": 5,
+    "type": "qcm",
+    "question": "Dans « Night in the Woods » (2017), quel animal est Mae, étudiante qui revient dans sa petite ville ?",
+    "choix": [
+      "Une ourse",
+      "Une lapine",
+      "Une renarde",
+      "Une chatte"
+    ],
+    "reponse": 3,
+    "explication": "Le jeu évoque l'amitié et le déclin d'une ancienne ville minière des États-Unis.",
+    "valide": true,
+    "source": "https://fr.wikipedia.org/wiki/Night_in_the_Woods",
+    "verif": [
+      "Mae",
+      "2017"
+    ]
   }
 ]
