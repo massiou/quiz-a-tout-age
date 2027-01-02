@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { choisir, construirePartie, construirePartieCommune, dureeChrono,  estRecente, preparerTour, scores, tirerQuestion, type Memoire } from './game'
+import { choisir, construirePartie, construirePartieCommune, dureeChrono, estRecente, preparerTour, scores, tirerQuestion, verifierSaisie, type Memoire } from './game'
 import { QUESTIONS } from './data'
 import { THEMES } from './themes'
-import type { Joueur, Reglages } from './types'
+import type { Joueur, Question, Reglages } from './types'
 
 const tousThemes = THEMES.map((t) => t.id)
 const joueurs: Joueur[] = [
@@ -139,7 +139,7 @@ describe('règles', () => {
 
 describe('V2', () => {
   it('accepte les réponses tapées sans accents, majuscules ni article', async () => {
-    const { normaliser, verifierSaisie } = await import('./game')
+    const { normaliser } = await import('./game')
     expect(normaliser("  L'Oxygène ")).toBe('oxygene')
     expect(normaliser('Le Mont-Blanc')).toBe('mont blanc')
     expect(normaliser('des yeux')).toBe('yeux')
@@ -150,6 +150,15 @@ describe('V2', () => {
     expect(verifierSaisie(q, 'Antoine de Saint-Exupéry')).toBe(true)
     expect(verifierSaisie(q, 'Hugo')).toBe(false)
     expect(verifierSaisie(q, '   ')).toBe(false)
+  })
+  it('accepte les espaces de milliers et distingue un nombre de son opposé', () => {
+    const q = (reponse: string) => ({ type: 'saisie', reponse }) as Extract<Question, { type: 'saisie' }>
+    for (const t of ['6174', '6 174', '6\u00a0174', '6\u202f174']) expect(verifierSaisie(q('6174'), t)).toBe(true)
+    expect(verifierSaisie(q('1 000 000'), '1000000')).toBe(true)
+    expect(verifierSaisie(q('6174'), '61 74')).toBe(false)
+    expect(verifierSaisie(q('5'), '-5')).toBe(false)
+    expect(verifierSaisie(q('-5'), '5')).toBe(false)
+    expect(verifierSaisie(q('-5'), '− 5')).toBe(true)
   })
   it('a des questions à saisir et en images', () => {
     expect(QUESTIONS.filter((q) => q.type === 'saisie').length).toBeGreaterThanOrEqual(24)
